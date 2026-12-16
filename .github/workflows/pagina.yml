@@ -18,11 +18,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  publicar:
+  montar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - name: Montar el sitio
@@ -35,5 +32,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _sitio
+
+  # En un trabajo aparte, como en el ejemplo oficial: en el mismo trabajo, deploy-pages a veces buscaba el
+  # sitio antes de que GitHub lo registrara («No artifacts named github-pages»).
+  publicar:
+    needs: montar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
       - id: despliegue
         uses: actions/deploy-pages@v5
