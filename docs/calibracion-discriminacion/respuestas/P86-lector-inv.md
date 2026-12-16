@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: En B el regreso (c. 61) conserva la melodía y cambia el portador: el piano canta el tema y el violonchelo hace los acordes a contratiempo. Después repite hasta su cadencia y se desvía en c. 69–73 hacia la cima sol5 en *f*, y el color de mi♭ (c. 16, 72, 75, 80) vuelve en la coda sobre el pedal de sol para cerrar en *ppp* (c. 87–88). A, en cambio, abre casi todas sus frases con la misma bordadura do♯6–re6–do♯6 (c. 1, 5, 13, 23, 61, 79, 86, 117…) sobre un «oom-pah» que apenas cambia en 170 compases, y su clímax (do♯7 *ff* con trémolo, c. 102–105) une el agudo y la dinámica sin haberlo preparado. A tiene aciertos, como la napolitana sol mayor sembrada (c. 58, 68–69, 77) y recogida en la coda (c. 162), o el trío con los papeles cambiados (c. 121–140), pero es largo para lo que tiene que decir, y sus cadencias de bloque i–V (c. 166–170) suenan a fórmula.
+Qué la decide: B es breve y cada regreso cambia una capa con intención; A repite la misma célula y la misma textura hasta gastarlas.
+¿Reconoces alguna?: ninguna

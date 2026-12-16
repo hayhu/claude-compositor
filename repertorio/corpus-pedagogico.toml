@@ -1,0 +1,1651 @@
+# Corpus pedagógico (docs/investigacion/bueno-frente-a-simple.md): piezas breves de compositores menores
+# y pedagógicos (Burgmüller, Czerny, Kuhlau, Clementi, Dussek, Vanhal, Pleyel, Streabbog, Behr, A. E. Müller,
+# Smallwood, Blumenthal, Laub, Petzold) y de maestros escribiendo sencillo (Schumann, Mozart, Haydn,
+# Beethoven, Brahms, Bach, Chopin), todas de Mutopia.
+#
+# Mismo esquema que repertorio/corpus.toml, más:
+#   nivel = "menor" | "maestro"   — quién la escribió: un compositor correcto pero menor (pedagógico o de
+#                                   salón) o un maestro del canon. Es el campo que separa los dos grupos
+#                                   del estudio; `tipo` sigue siendo el género (minueto, sonatina…).
+# Grupos: pedagogico-menor, pedagogico-maestro y pedagogico-<caracter>.
+#
+# No está dentro de corpus.toml a propósito: las calibraciones leen corpus.toml como «obras reales de
+# maestros». Los maestros de aquí se pueden pasar a corpus.toml cuando se recalibre.
+
+# >>> corpus pedagógico: sección generada por docs/investigacion/bueno-frente-a-simple/corpus.py (no editar a mano)
+
+[[pieza]]
+id = "burgmuller-op100-1"
+titulo = "25 estudios fáciles op. 100, n.º 1, La candeur"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-1.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (38 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=202 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-2"
+titulo = "op. 100, n.º 2, L'arabesque"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-2.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro scherzando, negra = 152 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 152
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (55 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=203 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-3"
+titulo = "op. 100, n.º 3, La pastorale"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-3.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Andantino, negra = 84 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 84
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (37 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=218 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-4"
+titulo = "op. 100, n.º 4, La petite réunion"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-4.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro non troppo, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (54 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=219 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-5"
+titulo = "op. 100, n.º 5, Innocence"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-5.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Moderato, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=214 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-6"
+titulo = "op. 100, n.º 6, Progrès"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-6.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=215 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-7"
+titulo = "op. 100, n.º 7, Le courant limpide"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-7.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro vivace, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=216 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-8"
+titulo = "op. 100, n.º 8, La gracieuse"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-8.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Moderato, negra = 100 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=217 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-9"
+titulo = "op. 100, n.º 9, La chasse"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-9.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro vivace, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (64 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=220 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-10"
+titulo = "op. 100, n.º 10, Tendre fleur"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-10.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Moderato, negra = 100 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=221 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-11"
+titulo = "op. 100, n.º 11, La bergeronnette"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-11.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegretto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (45 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=222 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-12"
+titulo = "op. 100, n.º 12, L'adieu"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-12.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro molto agitato, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (41 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=223 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-13"
+titulo = "op. 100, n.º 13, Consolation"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-13.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato, negra = 100 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (42 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=224 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-14"
+titulo = "op. 100, n.º 14, La styrienne"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-14.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "vals"
+tempo = "Tempo di valse, negra = 160 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 160
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (96 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=225 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-15"
+titulo = "op. 100, n.º 15, Ballade"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-15.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro con brio, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (112 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=227 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-16"
+titulo = "op. 100, n.º 16, Douce plainte"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-16.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato, negra = 100 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=228 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-17"
+titulo = "op. 100, n.º 17, La babillarde"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-17.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (58 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=229 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "burgmuller-op100-18"
+titulo = "op. 100, n.º 18, Inquiétude"
+compositor = "J. F. F. Burgmüller"
+ly = "repertorio/corpus/burgmuller-op100-18.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro agitato, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (46 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=230 (Collection Litolff, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-1"
+titulo = "50 piezas melódicas op. 840, n.º 1"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-1.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (81 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2146 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-2"
+titulo = "op. 840, n.º 2"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-2.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2147 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-3"
+titulo = "op. 840, n.º 3"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-3.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (128 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2148 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-4"
+titulo = "op. 840, n.º 4"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-4.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (161 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2149 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-5"
+titulo = "op. 840, n.º 5"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-5.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (104 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2150 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-6"
+titulo = "op. 840, n.º 6"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-6.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2151 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-7"
+titulo = "op. 840, n.º 7"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-7.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (129 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2152 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-8"
+titulo = "op. 840, n.º 8"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-8.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (72 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2153 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-9"
+titulo = "op. 840, n.º 9"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-9.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (120 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2154 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "czerny-op840-10"
+titulo = "op. 840, n.º 10"
+compositor = "C. Czerny"
+ly = "repertorio/corpus/czerny-op840-10.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2177 (IMSLP; Mainz: Schott, n.d.[1855]. Plate 13253; tip. Manuela)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "kuhlau-op20-1-1"
+titulo = "Sonatina op. 20 n.º 1, I. Allegro"
+compositor = "F. Kuhlau"
+ly = "repertorio/corpus/kuhlau-op20-1-1.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (111 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=232 (B. Schott's Söhnen, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "kuhlau-op20-1-2"
+titulo = "Sonatina op. 20 n.º 1, II. Andante"
+compositor = "F. Kuhlau"
+ly = "repertorio/corpus/kuhlau-op20-1-2.ly"
+grupos = ["pedagogico-menor", "pedagogico-lento"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonatina"
+tempo = "Andante, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (24 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=233 (B. Schott's Söhnen, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "kuhlau-op20-1-3"
+titulo = "Sonatina op. 20 n.º 1, III. Rondo"
+compositor = "F. Kuhlau"
+ly = "repertorio/corpus/kuhlau-op20-1-3.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro (Rondo), negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (157 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=234 (B. Schott's Söhnen, 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "clementi-op36"
+titulo = "Sonatina op. 36 n.º 1, I. Allegro"
+compositor = "M. Clementi"
+ly = "repertorio/corpus/clementi-op36.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (76 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=804 (Sonatina Album, G. Schirmer, Inc. Copyright 1893; tip. Brian D. Rude)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "dussek-op46-1"
+titulo = "Seis sonatas fáciles op. 46, n.º 1"
+compositor = "J. L. Dussek"
+ly = "repertorio/corpus/dussek-op46-1.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 120)"
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (126 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1605 (Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris ; tip. Kris Van Bruwaene)"
+licencia = "CC BY-SA 3.0 (atribución: Kris Van Bruwaene, Mutopia Project)"
+
+[[pieza]]
+id = "dussek-op46-2"
+titulo = "op. 46, n.º 2"
+compositor = "J. L. Dussek"
+ly = "repertorio/corpus/dussek-op46-2.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 120)"
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (166 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1607 (Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris ; tip. Kris Van Bruwaene)"
+licencia = "CC BY-SA 3.0 (atribución: Kris Van Bruwaene, Mutopia Project)"
+
+[[pieza]]
+id = "dussek-op46-3"
+titulo = "op. 46, n.º 3"
+compositor = "J. L. Dussek"
+ly = "repertorio/corpus/dussek-op46-3.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 100)"
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (154 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1608 (Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris ; tip. Kris Van Bruwaene)"
+licencia = "CC BY-SA 3.0 (atribución: Kris Van Bruwaene, Mutopia Project)"
+
+[[pieza]]
+id = "dussek-op46-4"
+titulo = "op. 46, n.º 4"
+compositor = "J. L. Dussek"
+ly = "repertorio/corpus/dussek-op46-4.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (218 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1609 (Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris ; tip. Kris Van Bruwaene)"
+licencia = "CC BY-SA 3.0 (atribución: Kris Van Bruwaene, Mutopia Project)"
+
+[[pieza]]
+id = "dussek-op46-5"
+titulo = "op. 46, n.º 5"
+compositor = "J. L. Dussek"
+ly = "repertorio/corpus/dussek-op46-5.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "sonatina"
+tempo = "Allegro moderato, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (186 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1610 (Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris ; tip. Kris Van Bruwaene)"
+licencia = "CC BY-SA 3.0 (atribución: Kris Van Bruwaene, Mutopia Project)"
+
+[[pieza]]
+id = "dussek-op46-6"
+titulo = "op. 46, n.º 6"
+compositor = "J. L. Dussek"
+ly = "repertorio/corpus/dussek-op46-6.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 120)"
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (180 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1611 (Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris ; tip. Kris Van Bruwaene)"
+licencia = "CC BY-SA 3.0 (atribución: Kris Van Bruwaene, Mutopia Project)"
+
+[[pieza]]
+id = "vanhal-op42-1"
+titulo = "Rondó op. 42 n.º 1"
+compositor = "J. B. Vanhal"
+ly = "repertorio/corpus/vanhal-op42-1.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Allegretto, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=192 (Unknown, late 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "pleyel-rondo"
+titulo = "Rondó"
+compositor = "I. Pleyel"
+ly = "repertorio/corpus/pleyel-rondo.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Moderato, negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=191 (Unknown, late 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "streabbog-etoiles-1"
+titulo = "Les étoiles d'or, n.º 1, Valse"
+compositor = "J. L. Gobbaerts (Streabbog)"
+ly = "repertorio/corpus/streabbog-etoiles-1.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "vals"
+tempo = "Tempo di valse, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (128 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2092 (G. Morosini & Co., 1882. The Crown Edition.; tip. Masamichi Hosoda)"
+licencia = "CC BY-SA 4.0 (atribución: Masamichi Hosoda, Mutopia Project)"
+
+[[pieza]]
+id = "behr-in-may"
+titulo = "In May"
+compositor = "F. Behr"
+ly = "repertorio/corpus/behr-in-may.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2155 (Thiebes-Stierlin Music Co. c.1903; tip. John Mamoun)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "muller-siciliano"
+titulo = "Siciliano"
+compositor = "A. E. Müller"
+ly = "repertorio/corpus/muller-siciliano.ly"
+grupos = ["pedagogico-menor", "pedagogico-lento"]
+nivel = "menor"
+tonalidad = "la menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "siciliana"
+tempo = "negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (30 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=208 (Unknown, late 19th Century; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "smallwood-harebell"
+titulo = "The Harebell"
+compositor = "W. Smallwood"
+ly = "repertorio/corpus/smallwood-harebell.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 100)"
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2156 (Century Music Publishing Co. c.1916; tip. John Mamoun)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "blumenthal-deux-anges"
+titulo = "Les deux anges"
+compositor = "J. Blumenthal"
+ly = "repertorio/corpus/blumenthal-deux-anges.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (64 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=611 (C. M. Cady, Pub. 1878; tip. Stan Sanderson)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "laub-op7"
+titulo = "Romanze op. 7, violín y piano"
+compositor = "F. Laub"
+ly = "repertorio/corpus/laub-op7.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "romanza"
+tempo = "Moderato, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (112 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1949 (Praha: Edice Koc ho, No. 2, 1908 (IMSLP #18744); tip. Felix Janda)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "petzold-anh114"
+titulo = "Minueto en sol, BWV Anh. 114 (Cuaderno de Anna Magdalena)"
+compositor = "C. Petzold"
+ly = "repertorio/corpus/petzold-anh114.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (64 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=75 (Bach-Gesellschaft; tip. Allen Garvin)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "petzold-anh115"
+titulo = "Minueto en sol menor, BWV Anh. 115 (Cuaderno de Anna Magdalena)"
+compositor = "C. Petzold"
+ly = "repertorio/corpus/petzold-anh115.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "negra = 108 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 108
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (64 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=76 (Bach-Gesellschaft; tip. Allen Garvin)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schumann-op68-4"
+titulo = "Álbum para la juventud op. 68, n.º 4, Choral"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-4.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 46 (metrónomo de la fuente)"
+tempo_negra = 46
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=782 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-5"
+titulo = "op. 68, n.º 5, Stückchen"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-5.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Nicht schnell, negra = 100 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (24 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=653 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-9"
+titulo = "op. 68, n.º 9, Volksliedchen"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-9.ly"
+grupos = ["pedagogico-maestro", "pedagogico-lento"]
+nivel = "maestro"
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Im klagenden Ton, negra = 60 (metrónomo de la fuente)"
+tempo_negra = 60
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (24 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=675 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-13"
+titulo = "op. 68, n.º 13, Mai, lieber Mai"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-13.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Nicht schnell, negra ≈ 80 (referencia habitual; la fuente dice negra = 52, que no se toma)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (52 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=662 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-14"
+titulo = "op. 68, n.º 14, Kleine Studie"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-14.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "sol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "estudio"
+tempo = "Leise und sehr egal, negra = 96 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 96
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (96 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=786 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-25"
+titulo = "op. 68, n.º 25, Nachklänge aus dem Theater"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-25.ly"
+grupos = ["pedagogico-maestro", "pedagogico-rapido"]
+nivel = "maestro"
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Etwas agitato, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (62 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=787 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-32"
+titulo = "op. 68, n.º 32, Scheherazade"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-32.ly"
+grupos = ["pedagogico-maestro", "pedagogico-lento"]
+nivel = "maestro"
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Ziemlich langsam, negra = 64 (metrónomo de la fuente)"
+tempo_negra = 64
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (54 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=692 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-36"
+titulo = "op. 68, n.º 36, Matrosenlied"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-36.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra ≈ 120 (referencia habitual; la fuente dice negra = 30, que no se toma)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (58 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=688 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op124-16"
+titulo = "Albumblätter op. 124, n.º 16, Schlummerlied"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op124-16.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi bemol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "canción de cuna"
+tempo = "Allegretto, negra ≈ 120 (referencia habitual; la fuente dice negra = 70, que no se toma)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (99 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=665 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "mozart-k2"
+titulo = "Minueto en fa, K. 2"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k2.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1770 (Leipzig: Breitkopf & Härtel, 1877-1910. Plate W.A.M. 2.4.; tip. Nicolas Morant)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-hobxvi28-1"
+titulo = "Sonata Hob. XVI:28, I. Allegro moderato"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-hobxvi28-1.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Allegro moderato, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (193 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=210 (C. F. Peters, 1880s; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-hobxvi28-2"
+titulo = "Sonata Hob. XVI:28, II. Menuetto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-hobxvi28-2.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Menuetto, negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones y el da capo desplegados (125 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=211 (C. F. Peters, 1880s; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-hobxvi28-3"
+titulo = "Sonata Hob. XVI:28, III. Presto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-hobxvi28-3.ly"
+grupos = ["pedagogico-maestro", "pedagogico-rapido"]
+nivel = "maestro"
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (248 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=212 (C. F. Peters, 1880s; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op49-2-1"
+titulo = "Sonata op. 49 n.º 2, I. Allegro ma non troppo"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op49-2-1.ly"
+grupos = ["pedagogico-maestro", "pedagogico-rapido"]
+nivel = "maestro"
+tonalidad = "sol mayor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, ma non troppo, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (174 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=776 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op10-2-2"
+titulo = "Sonata op. 10 n.º 2, II. Allegretto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op10-2-2.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "fa menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "scherzo"
+tempo = "Allegretto, negra = 178 (metrónomo de la fuente)"
+tempo_negra = 178
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (208 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=993 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-woo82"
+titulo = "Minueto en mi bemol, WoO 82"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-woo82.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Moderato, negra = 112 (metrónomo de la fuente)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (156 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=904 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-woo55"
+titulo = "Preludio en fa menor, WoO 55"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-woo55.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "fa menor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 98 (metrónomo de la fuente)"
+tempo_negra = 98
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=939 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "brahms-op39-10"
+titulo = "Vals op. 39 n.º 10"
+compositor = "J. Brahms"
+ly = "repertorio/corpus/brahms-op39-10.ly"
+grupos = ["pedagogico-maestro", "pedagogico-rapido"]
+nivel = "maestro"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "vals"
+tempo = "negra = 160 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 160
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2164 (Winterthur & Leipzig: J. Rieter-Biedermann c.1866; tip. John Mamoun)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv772"
+titulo = "Invención n.º 1, BWV 772"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv772.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "do mayor"   # (sin deducir: revisar)
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "invencion"
+tempo = "negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (22 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=40 (Bach-Gesellschaft; tip. jeff covey)"
+licencia = "CC BY-SA 3.0 (atribución: jeff covey, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv775"
+titulo = "Invención n.º 4, BWV 775"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv775.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "re menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 90)"
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (52 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=67 (Bach-Gesellschaft; tip. Allen Garvin)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv779"
+titulo = "Invención n.º 8, BWV 779"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv779.ly"
+grupos = ["pedagogico-maestro", "pedagogico-rapido"]
+nivel = "maestro"
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "invencion"
+tempo = "negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (34 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=61 (Bach-Gesellschaft; tip. Allen Garvin)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv784"
+titulo = "Invención n.º 13, BWV 784"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv784.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 100)"
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (25 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=59 (Bach-Gesellschaft; tip. Allen Garvin)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv924"
+titulo = "Pequeño preludio en do, BWV 924"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv924.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (18 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=978 (Bach-Gesellschaft, 1853; tip. JD Erickson)"
+licencia = "CC BY-SA 3.0 (atribución: JD Erickson, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op28-9"
+titulo = "Preludio op. 28 n.º 9"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-9.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 30)"
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (12 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2168 (CFEO, http://www.chopinonline.ac.uk/cfeo/browse/pageview/71899/; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op28-17"
+titulo = "Preludio op. 28 n.º 17"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-17.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "la bemol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "preludio"
+tempo = "Allegretto, negra con puntillo = 69 (metrónomo de la fuente)"
+tempo_negra = 104
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (90 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2190 (CFEO, http://www.chopinonline.ac.uk/cfeo/browse/pageview/73659/; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op28-23"
+titulo = "Preludio op. 28 n.º 23"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-23.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 100 (metrónomo de la fuente)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (22 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2220 (CFEO, http://www.chopinonline.ac.uk/cfeo/browse/pageview/73671/; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv816-gavotte"
+titulo = "Suite francesa n.º 5 BWV 816, Gavotte"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv816-gavotte.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "sol mayor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "danza"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=99 (Unknown; tip. Joel Mayes)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv816-bourree"
+titulo = "Suite francesa n.º 5 BWV 816, Bourrée"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv816-bourree.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "sol mayor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "danza"
+tempo = ""
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (60 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=99 (Unknown; tip. Joel Mayes)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv816-loure"
+titulo = "Suite francesa n.º 5 BWV 816, Loure"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv816-loure.ly"
+grupos = ["pedagogico-maestro", "pedagogico-lento"]
+nivel = "maestro"
+tonalidad = "sol mayor"
+pulso = "2."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "loure"
+tempo = "negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=99 (Unknown; tip. Joel Mayes)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv817-menuet"
+titulo = "Suite francesa n.º 6 BWV 817, Menuet"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv817-menuet.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1935 (Bach-Gesellschaft, 1863; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv817-polonaise"
+titulo = "Suite francesa n.º 6 BWV 817, Polonaise"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv817-polonaise.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "polonesa"
+tempo = "negra = 100 (metrónomo de la fuente)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1935 (Bach-Gesellschaft, 1863; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv817-gavotte"
+titulo = "Suite francesa n.º 6 BWV 817, Gavotte"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv817-gavotte.ly"
+grupos = ["pedagogico-maestro", "pedagogico-moderado"]
+nivel = "maestro"
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "danza"
+tempo = "(sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 100)"
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (40 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1935 (Bach-Gesellschaft, 1863; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "clementi-op36-2"
+titulo = "Sonatina op. 36 n.º 1, II. Andante"
+compositor = "M. Clementi"
+ly = "repertorio/corpus/clementi-op36-2.ly"
+grupos = ["pedagogico-menor", "pedagogico-lento"]
+nivel = "menor"
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonatina"
+tempo = "Andante (sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 156)"
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (26 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=804 (Sonatina Album, G. Schirmer, Inc. Copyright 1893; tip. Brian D. Rude)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "clementi-op36-3"
+titulo = "Sonatina op. 36 n.º 1, III. Vivace"
+compositor = "M. Clementi"
+ly = "repertorio/corpus/clementi-op36-3.ly"
+grupos = ["pedagogico-menor", "pedagogico-rapido"]
+nivel = "menor"
+tonalidad = "do mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Vivace (sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 156)"
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (70 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=804 (Sonatina Album, G. Schirmer, Inc. Copyright 1893; tip. Brian D. Rude)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "dussek-op46-6-2"
+titulo = "Seis sonatas fáciles op. 46, n.º 6, II. Tempo di minuetto (tema)"
+compositor = "J. L. Dussek"
+ly = "repertorio/corpus/dussek-op46-6-2.ly"
+grupos = ["pedagogico-menor", "pedagogico-moderado"]
+nivel = "menor"
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Tempo di minuetto (sin tempo de referencia; el MIDI va al \\midi de la fuente, 4 = 120)"
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1611 (Six SONATES Faciles Pour le Piano Forte AVEC ACCOMPAGNEMENT de Violon Ad Libitum; à Paris ; tip. Kris Van Bruwaene)"
+licencia = "CC BY-SA 3.0 (atribución: Kris Van Bruwaene, Mutopia Project)"
+
+# <<< fin del corpus pedagógico

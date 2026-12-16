@@ -1,0 +1,143 @@
+# Plan de «Largo en do menor» (H8: composición desde modelo). Validar:
+#   python herramientas/validar_plan.py obras/2026-12-13-largo-en-do/plan.toml
+# Modelo: references/modelos/largo-vivaldi.md (procedimientos) y el grupo vivaldi-lento del corpus
+# (RV 310, 549, 578, Invierno, Primavera): el largo de concierto con «tamburo» y solo cantabile.
+
+[obra]
+titulo = "Largo en do menor"
+slug = "largo-en-do"
+plantilla = "violonchelo-piano"
+estilo = "barroco"
+caracter = "largo"
+tonalidad = "do menor"
+compas = "4/4"
+tempo = 42
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 1.6
+compases_totales = 17
+recurso_firma = "Eco f/p de un compás entero (c. 8–9) que en la repetición gira hacia fa menor; corcheas de «tamburo» bajo el solo"
+modo = "autonomo"
+
+[modelo]
+id = "largo-vivaldi"
+perfil = "vivaldi-lento"
+obra_modelo = "vivaldi-rv356-nachez"
+pulso_estructural = "2"
+
+[estilo]
+melodia = ["cello"]
+bajo = ["piano-izq"]
+
+[texto]
+poema = """
+Llora la noche en la torre,
+nadie responde a mi voz;
+cruza el río la barca
+sin remero y sin farol.
+
+(eco) sin remero y sin farol…
+
+Sube el agua, sube el llanto,
+ya no veo la otra orilla:
+¡ábreme, puerta del alba!
+Y amanece, de rodillas.
+"""
+
+[concepto]
+imagen = "Una barca de noche en un río ancho; desde la orilla, una voz que llama"
+narrativa = """
+El piano abre con dos compases de corcheas pulsantes, como la cuerda de un concierto en sordina.
+El chelo entra con un lamento cantabile (ritmo lombardo, suspiros) y se pone en marcha por el
+círculo de quintas hasta mi bemol mayor, donde una frase f se repite p, como un eco en el agua,
+y en la repetición se tuerce hacia fa menor. Sobre un pedal de sol, el chelo sube por peldaños
+hasta la napolitana (re bemol), f, y cae a la cadencia. El piano recuerda el ritornello y todo
+termina, contra lo esperado, en do mayor: amanece.
+"""
+
+[motivo]
+descripcion = "Nota larga (5̂) + ritmo lombardo descendente (semicorchea–corchea con puntillo) que cae a 3̂ con suspiro"
+ritmo = "negra | semicorchea + corchea con puntillo | corchea – corchea (suspiro)"
+
+[climax]
+compas = 13
+descripcion = "Napolitana (re♭ mayor en 1.ª inversión): el chelo toca su nota más aguda (la♭4) tras subir por peldaños sobre el pedal de sol, f"
+
+[[secciones]]
+id = "R1"
+funcion = "ritornello: el piano solo, corcheas pulsantes"
+inicio = 1
+fin = 2
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 1
+armonia = "i V43 | i6 i6 iv6 SC:V"
+melodia = "piano"
+textura = "m.d.: corcheas repetidas en acordes de 3 voces, registro medio; m.i.: corcheas repetidas («tamburo»), el motivo apenas en la voz superior"
+dinamica = "p sempre"
+
+[[secciones]]
+id = "S1"
+funcion = "solo: motivo dos veces (sobre i y sobre V)"
+inicio = 3
+fin = 4
+tonalidad = "do menor"
+cadencia_final = "-"
+tension = 3
+armonia = "i V65 | V7 i"
+melodia = "cello"
+textura = "chelo cantabile en la cuerda Re; piano: las mismas corcheas, acordes más finos"
+dinamica = "mp espressivo"
+
+[[secciones]]
+id = "S2"
+funcion = "Fortspinnung: célula de 4 semicorcheas por el círculo de quintas hasta mi bemol"
+inicio = 5
+fin = 7
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "ii7 V7 | I IV | ii65 V7"
+melodia = "cello"
+textura = "chelo en semicorcheas (célula y su repetición por medio compás); piano igual"
+dinamica = "mp, cresc. hasta mf en la cadencia"
+
+[[secciones]]
+id = "E"
+funcion = "eco: una frase de un compás, f y después p; la repetición gira hacia fa menor"
+inicio = 8
+fin = 9
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "CAP:I V7 | I V65/ii"
+melodia = "cello"
+textura = "c. 8 tutti (acordes más llenos, bajo que camina en corcheas); c. 9 igual en p, y la 2.ª mitad gira a Do7/mi"
+dinamica = "f en el c. 8; p súbito en el c. 9"
+
+[[secciones]]
+id = "S3"
+funcion = "vuelta a do menor; pedal de dominante; peldaños hasta la napolitana y cadencia"
+inicio = 10
+fin = 14
+tonalidad = "do menor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "iv iio65 | Cad64 V7 | Cad64 V7 | N6 | V7 CAP:i"
+melodia = "cello"
+textura = "pedal de fa (redonda) en el c. 10; pedal de sol en corcheas (c. 11–12); el chelo sube por medio compás; en el c. 13 el bajo calla y el chelo hace una pequeña cadenza"
+dinamica = "p, cresc. por peldaños, f en el c. 13, dim. en la cadencia"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: el ritornello en el piano y cadencia final con tercera de picardía"
+inicio = 15
+fin = 17
+tonalidad = "do menor"
+cadencia_final = "CAP"
+tension = 2
+armonia = "i V43 | iv6 V | CAP:I"
+melodia = "piano"
+textura = "el piano recuerda el ritornello; el chelo sostiene y canta el último suspiro; acorde final tenido"
+dinamica = "p, rit. molto, pp en el acorde final"
+sorpresa = "Tercera de picardía: el último acorde es do mayor"

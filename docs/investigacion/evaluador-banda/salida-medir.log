@@ -1,0 +1,665 @@
+cargada arioso-bach
+cargada bach-air
+cargada bach-brandenburgo1-adagio
+cargada handel-cara-sposa
+cargada vivaldi-rv356-largo
+cargada vivaldi-rv356-nachez
+cargada vivaldi-invierno-largo
+cargada vivaldi-rv519-largo
+cargada vivaldi-rv549-largo
+cargada vivaldi-rv578-larghetto
+cargada vivaldi-rv310-largo
+cargada vivaldi-primavera-largo
+cargada vivaldi-verano-adagio
+cargada dvorak-op75-1
+cargada dvorak-op75-2
+cargada dvorak-op75-3
+cargada dvorak-op75-4
+cargada dvorak-sinf9-largo
+cargada beethoven-kreutzer-presto
+cargada beethoven-op30-2-finale
+cargada beethoven-op69-scherzo
+cargada rieding-op35-allegro
+cargada mozart-alla-turca
+cargada beethoven-patetica-rondo
+cargada beethoven-op10-2-presto
+cargada beethoven-op79-vivace
+cargada mendelssohn-scherzo-op16-2
+cargada schubert-ungarische
+cargada beethoven-op47-1
+cargada beethoven-op30-2-1
+cargada beethoven-op69-1
+cargada beethoven-op69-3
+cargada beethoven-op66
+cargada mozart-k379-adagio
+cargada mozart-k379-allegro
+cargada mozart-k379-tema
+cargada mozart-k478-1
+cargada mozart-k478-2
+cargada mozart-k478-3
+cargada bach-bwv1017-1
+cargada bach-bwv1017-2
+cargada bach-bwv1017-3
+cargada bach-bwv1017-4
+cargada handel-hwv361-1
+cargada handel-hwv361-2
+cargada handel-hwv361-4
+cargada handel-hwv370-1
+cargada handel-hwv370-2
+cargada handel-hwv370-3
+cargada handel-hwv370-4
+cargada mendelssohn-op19-5
+cargada mendelssohn-op19-6
+cargada mendelssohn-op30-6
+cargada mendelssohn-op53-5
+cargada mendelssohn-op85-1
+cargada mendelssohn-op102-3
+cargada schumann-op15-1
+cargada schumann-op15-2
+cargada schumann-op15-3
+cargada schumann-op15-4
+cargada schumann-op15-5
+cargada schumann-op15-6
+cargada schumann-op15-7
+cargada schumann-op68-1
+cargada schumann-op68-2
+cargada schumann-op68-3
+cargada schumann-op68-6
+cargada schumann-op68-7
+cargada schumann-op68-8
+cargada schumann-op68-10
+cargada schumann-op68-11
+cargada schumann-op68-12
+cargada schumann-op68-16
+cargada schumann-op68-18
+cargada schumann-op68-26
+cargada schumann-op28-2
+cargada grieg-op12-7
+cargada grieg-op46-2-pf
+cargada grieg-op46-4-pf
+cargada grieg-op54-3
+cargada grieg-op65-6
+cargada grieg-op73-7
+cargada chaikovski-op37-1
+cargada chaikovski-op37-2
+cargada chaikovski-op37-8
+cargada chaikovski-op39-1
+cargada chaikovski-op39-5
+cargada chaikovski-op39-16
+cargada chaikovski-op59
+cargada chopin-op6-1
+cargada chopin-op33-1
+cargada chopin-op9-1
+cargada chopin-op9-2
+cargada chopin-op27-2
+cargada chopin-op72-1
+cargada chopin-op28-3
+cargada chopin-op28-4
+cargada chopin-op28-6
+cargada chopin-op28-7
+cargada chopin-op28-15
+cargada chopin-op28-16
+cargada chopin-op28-20
+cargada chopin-op28-24
+cargada chopin-op64-1
+cargada chopin-op69-2
+cargada chopin-op66
+cargada chopin-op10-12
+cargada schubert-d780-3
+cargada schubert-d899-1
+cargada schubert-d899-2
+cargada schubert-d899-3
+cargada schubert-d899-4
+cargada schubert-d935-1
+cargada schubert-d935-2
+cargada schubert-d935-3
+cargada schubert-d935-4
+cargada beethoven-woo59
+cargada beethoven-op2-1-1
+cargada beethoven-op2-1-3
+cargada beethoven-op2-1-4
+cargada beethoven-op10-2-1
+cargada beethoven-op13-2
+cargada beethoven-op49-1-1
+cargada beethoven-op49-1-2
+cargada beethoven-op49-2-2
+cargada beethoven-op57-3
+cargada beethoven-op79-1
+cargada beethoven-op79-2
+cargada beethoven-op90-2
+cargada beethoven-op129
+cargada beethoven-op31-2-2
+cargada mozart-k331-tema
+cargada mozart-k331-menuetto
+cargada mozart-k545-1
+cargada mozart-k545-2
+cargada mozart-k545-3
+cargada mozart-k457-1
+cargada mozart-k457-3
+cargada mozart-k397
+cargada haydn-hobxvi27-1
+cargada haydn-hobxvi27-2
+cargada haydn-hobxvi27-3
+cargada brahms-op39-15
+cargada brahms-op118-2
+cargada field-nocturno-h37
+cargada beethoven-op18-4-1
+cargada beethoven-op18-4-2
+cargada beethoven-op18-4-3
+cargada beethoven-op18-4-4
+cargada beethoven-op59-3-2
+cargada mozart-k387-1
+cargada mozart-k387-2
+cargada mozart-k387-3
+cargada mozart-k387-4
+cargada mozart-k421-1
+cargada mozart-k421-2
+cargada mozart-k421-3
+cargada mozart-k421-4
+cargada haydn-op76-2-1
+cargada haydn-op76-2-2
+cargada haydn-op76-2-3
+cargada haydn-op76-2-4
+cargada haydn-op76-3-1
+cargada haydn-op76-3-2
+cargada haydn-op76-3-3
+cargada haydn-op76-3-4
+cargada schubert-d703
+cargada mozart-k525-1
+cargada burgmuller-op100-1
+cargada burgmuller-op100-2
+cargada burgmuller-op100-3
+cargada burgmuller-op100-4
+cargada burgmuller-op100-5
+cargada burgmuller-op100-6
+cargada burgmuller-op100-7
+cargada burgmuller-op100-8
+cargada burgmuller-op100-9
+cargada burgmuller-op100-10
+cargada burgmuller-op100-11
+cargada burgmuller-op100-12
+cargada burgmuller-op100-13
+cargada burgmuller-op100-14
+cargada burgmuller-op100-15
+cargada burgmuller-op100-16
+cargada burgmuller-op100-17
+cargada burgmuller-op100-18
+cargada czerny-op840-1
+cargada czerny-op840-2
+cargada czerny-op840-3
+cargada czerny-op840-4
+cargada czerny-op840-5
+cargada czerny-op840-6
+cargada czerny-op840-7
+cargada czerny-op840-8
+cargada czerny-op840-9
+cargada czerny-op840-10
+cargada kuhlau-op20-1-1
+cargada kuhlau-op20-1-2
+cargada kuhlau-op20-1-3
+cargada clementi-op36
+cargada dussek-op46-1
+cargada dussek-op46-2
+cargada dussek-op46-3
+cargada dussek-op46-4
+cargada dussek-op46-5
+cargada dussek-op46-6
+cargada vanhal-op42-1
+cargada pleyel-rondo
+cargada streabbog-etoiles-1
+cargada behr-in-may
+cargada muller-siciliano
+cargada smallwood-harebell
+cargada blumenthal-deux-anges
+cargada laub-op7
+cargada petzold-anh114
+cargada petzold-anh115
+cargada schumann-op68-4
+cargada schumann-op68-5
+cargada schumann-op68-9
+cargada schumann-op68-13
+cargada schumann-op68-14
+cargada schumann-op68-25
+cargada schumann-op68-32
+cargada schumann-op68-36
+cargada schumann-op124-16
+cargada mozart-k2
+cargada haydn-hobxvi28-1
+cargada haydn-hobxvi28-2
+cargada haydn-hobxvi28-3
+cargada beethoven-op49-2-1
+cargada beethoven-op10-2-2
+cargada beethoven-woo82
+cargada beethoven-woo55
+cargada brahms-op39-10
+cargada bach-bwv772
+cargada bach-bwv775
+cargada bach-bwv779
+cargada bach-bwv784
+cargada bach-bwv924
+cargada chopin-op28-9
+cargada chopin-op28-17
+cargada chopin-op28-23
+cargada bach-bwv816-gavotte
+cargada bach-bwv816-bourree
+cargada bach-bwv816-loure
+cargada bach-bwv817-menuet
+cargada bach-bwv817-polonaise
+cargada bach-bwv817-gavotte
+cargada clementi-op36-2
+cargada clementi-op36-3
+cargada dussek-op46-6-2
+cargada PS01
+cargada PS02
+cargada PS03
+cargada PS04
+cargada PS05
+cargada PS06
+cargada PS07
+cargada PS08
+cargada PS09
+cargada PS10
+cargada PS11
+cargada PS12
+cargada PS13
+cargada PS14
+cargada PS15
+cargada PS16
+cargada PS17
+cargada PS18
+cargada PS19
+cargada PS20
+cargada PS21
+cargada PS22
+cargada PS23
+cargada PS24
+cargada PS25
+cargada PS26
+cargada PI01
+cargada PI02
+cargada PI03
+cargada PI04
+cargada PI05
+cargada PI06
+cargada PI07
+cargada PI08
+cargada PV01
+cargada PV02
+cargada PV03
+cargada PV04
+cargada PV05
+cargada PV06
+cargada PV07
+cargada PV08
+cargada PV09
+cargada PV10
+cargada PV11
+cargada PV12
+cargada AC01
+cargada AC02
+cargada AC03
+cargada AC04
+cargada AC05
+cargada AC06
+cargada AC07
+cargada AC08
+cargada AC09
+cargada AC10
+cargada AC11
+cargada AC12
+cargada AC13
+cargada AC14
+cargada AC15
+cargada AC16
+cargada AC17
+cargada AC18
+cargada AC19
+cargada AC20
+cargada AC21
+cargada AC22
+cargada AC23
+cargada AC24
+cargada AC25
+cargada AC26
+cargada AC27
+cargada AC28
+cargada AC29
+cargada AC30
+maestro arioso-bach 20
+maestro bach-air 18
+maestro bach-brandenburgo1-adagio 16
+maestro handel-cara-sposa 16
+maestro vivaldi-rv356-largo 14
+maestro vivaldi-rv356-nachez 14
+maestro vivaldi-invierno-largo 16
+maestro vivaldi-rv519-largo 12
+maestro vivaldi-rv549-largo 8
+maestro vivaldi-rv578-larghetto 18
+maestro vivaldi-rv310-largo 16
+maestro vivaldi-primavera-largo 16
+maestro vivaldi-verano-adagio 16
+maestro dvorak-op75-1 16
+maestro dvorak-op75-2 25
+maestro dvorak-op75-3 16
+maestro dvorak-op75-4 16
+maestro dvorak-sinf9-largo 16
+maestro beethoven-kreutzer-presto 18
+maestro beethoven-op30-2-finale 16
+maestro beethoven-op69-scherzo 18
+maestro rieding-op35-allegro 20
+maestro mozart-alla-turca 24
+maestro beethoven-patetica-rondo 17
+maestro beethoven-op10-2-presto 24
+maestro beethoven-op79-vivace 24
+maestro mendelssohn-scherzo-op16-2 16
+maestro schubert-ungarische 24
+maestro beethoven-op47-1 16
+maestro beethoven-op30-2-1 16
+maestro beethoven-op69-1 16
+maestro beethoven-op69-3 16
+maestro beethoven-op66 24
+maestro mozart-k379-adagio 25
+maestro mozart-k379-allegro 16
+maestro mozart-k379-tema 24
+maestro mozart-k478-1 16
+maestro mozart-k478-2 32
+maestro mozart-k478-3 16
+maestro bach-bwv1017-1 16
+maestro bach-bwv1017-2 20
+maestro bach-bwv1017-3 16
+maestro bach-bwv1017-4 24
+maestro handel-hwv361-1 20
+maestro handel-hwv361-2 16
+maestro handel-hwv361-4 16
+maestro handel-hwv370-1 16
+maestro handel-hwv370-2 16
+maestro handel-hwv370-3 12
+maestro handel-hwv370-4 16
+maestro mendelssohn-op19-5 12
+maestro mendelssohn-op19-6 16
+maestro mendelssohn-op30-6 19
+maestro mendelssohn-op53-5 16
+maestro mendelssohn-op85-1 24
+maestro mendelssohn-op102-3 16
+maestro schumann-op15-1 22
+maestro schumann-op15-2 20
+maestro schumann-op15-3 16
+maestro schumann-op15-4 17
+maestro schumann-op15-5 16
+maestro schumann-op15-6 16
+maestro schumann-op15-7 16
+maestro schumann-op68-1 12
+maestro schumann-op68-2 24
+maestro schumann-op68-3 18
+maestro schumann-op68-6 20
+maestro schumann-op68-7 16
+maestro schumann-op68-8 16
+maestro schumann-op68-10 14
+maestro schumann-op68-11 16
+maestro schumann-op68-12 24
+maestro schumann-op68-16 24
+maestro schumann-op68-18 16
+maestro schumann-op68-26 16
+maestro schumann-op28-2 16
+maestro grieg-op12-7 24
+maestro grieg-op46-2-pf 16
+maestro grieg-op46-4-pf 17
+maestro grieg-op54-3 24
+maestro grieg-op65-6 20
+maestro grieg-op73-7 16
+maestro chaikovski-op37-1 16
+maestro chaikovski-op37-2 24
+maestro chaikovski-op37-8 16
+maestro chaikovski-op39-1 16
+maestro chaikovski-op39-5 24
+maestro chaikovski-op39-16 24
+maestro chaikovski-op59 16
+maestro chopin-op6-1 16
+maestro chopin-op33-1 16
+maestro chopin-op9-1 12
+maestro chopin-op9-2 12
+maestro chopin-op27-2 16
+maestro chopin-op72-1 19
+maestro chopin-op28-3 16
+maestro chopin-op28-4 16
+maestro chopin-op28-6 16
+maestro chopin-op28-7 16
+maestro chopin-op28-15 16
+maestro chopin-op28-16 16
+maestro chopin-op28-20 9
+maestro chopin-op28-24 17
+maestro chopin-op64-1 16
+maestro chopin-op69-2 16
+maestro chopin-op66 16
+maestro chopin-op10-12 18
+maestro schubert-d780-3 24
+maestro schubert-d899-1 16
+maestro schubert-d899-2 16
+maestro schubert-d899-3 12
+maestro schubert-d899-4 16
+maestro schubert-d935-1 16
+maestro schubert-d935-2 16
+maestro schubert-d935-3 18
+maestro schubert-d935-4 32
+maestro beethoven-woo59 32
+maestro beethoven-op2-1-1 16
+maestro beethoven-op2-1-3 16
+maestro beethoven-op2-1-4 19
+maestro beethoven-op10-2-1 26
+maestro beethoven-op13-2 24
+maestro beethoven-op49-1-1 24
+maestro beethoven-op49-1-2 16
+maestro beethoven-op49-2-2 16
+maestro beethoven-op57-3 24
+maestro beethoven-op79-1 16
+maestro beethoven-op79-2 16
+maestro beethoven-op90-2 24
+maestro beethoven-op129 24
+maestro beethoven-op31-2-2 16
+maestro mozart-k331-tema 18
+maestro mozart-k331-menuetto 18
+maestro mozart-k545-1 17
+maestro mozart-k545-2 16
+maestro mozart-k545-3 28
+maestro mozart-k457-1 16
+maestro mozart-k457-3 16
+maestro mozart-k397 27
+maestro haydn-hobxvi27-1 24
+maestro haydn-hobxvi27-2 16
+maestro haydn-hobxvi27-3 24
+maestro brahms-op39-15 16
+maestro brahms-op118-2 16
+maestro field-nocturno-h37 12
+maestro beethoven-op18-4-1 17
+maestro beethoven-op18-4-2 32
+maestro beethoven-op18-4-3 16
+maestro beethoven-op18-4-4 16
+maestro beethoven-op59-3-2 16
+maestro mozart-k387-1 17
+maestro mozart-k387-2 16
+maestro mozart-k387-3 18
+maestro mozart-k387-4 19
+maestro mozart-k421-1 18
+maestro mozart-k421-2 16
+maestro mozart-k421-3 17
+maestro mozart-k421-4 16
+maestro haydn-op76-2-1 20
+maestro haydn-op76-2-2 16
+maestro haydn-op76-2-3 16
+maestro haydn-op76-2-4 24
+maestro haydn-op76-3-1 16
+maestro haydn-op76-3-2 16
+maestro haydn-op76-3-3 16
+maestro haydn-op76-3-4 18
+maestro schubert-d703 16
+maestro mozart-k525-1 16
+menor burgmuller-op100-1 20
+menor burgmuller-op100-2 24
+menor burgmuller-op100-3 16
+menor burgmuller-op100-4 16
+menor burgmuller-op100-5 16
+menor burgmuller-op100-6 20
+menor burgmuller-op100-7 16
+menor burgmuller-op100-8 17
+menor burgmuller-op100-9 16
+menor burgmuller-op100-10 18
+menor burgmuller-op100-11 24
+menor burgmuller-op100-12 16
+menor burgmuller-op100-13 16
+menor burgmuller-op100-14 16
+menor burgmuller-op100-15 32
+menor burgmuller-op100-16 16
+menor burgmuller-op100-17 34
+menor burgmuller-op100-18 24
+menor czerny-op840-1 19
+menor czerny-op840-2 16
+menor czerny-op840-3 32
+menor czerny-op840-4 16
+menor czerny-op840-5 24
+menor czerny-op840-6 16
+menor czerny-op840-7 24
+menor czerny-op840-8 24
+menor czerny-op840-9 24
+menor czerny-op840-10 16
+menor kuhlau-op20-1-1 20
+menor kuhlau-op20-1-2 16
+menor kuhlau-op20-1-3 24
+menor clementi-op36 16
+menor dussek-op46-1 16
+menor dussek-op46-2 19
+menor dussek-op46-3 16
+menor dussek-op46-4 16
+menor dussek-op46-5 16
+menor dussek-op46-6 16
+menor vanhal-op42-1 24
+menor pleyel-rondo 16
+menor streabbog-etoiles-1 16
+menor behr-in-may 16
+menor muller-siciliano 16
+menor smallwood-harebell 32
+menor blumenthal-deux-anges 16
+menor laub-op7 24
+menor petzold-anh114 16
+menor petzold-anh115 16
+maestro schumann-op68-4 16
+maestro schumann-op68-5 16
+maestro schumann-op68-9 16
+maestro schumann-op68-13 26
+maestro schumann-op68-14 16
+maestro schumann-op68-25 24
+maestro schumann-op68-32 16
+maestro schumann-op68-36 16
+maestro schumann-op124-16 16
+maestro mozart-k2 16
+maestro haydn-hobxvi28-1 16
+maestro haydn-hobxvi28-2 16
+maestro haydn-hobxvi28-3 24
+maestro beethoven-op49-2-1 16
+maestro beethoven-op10-2-2 16
+maestro beethoven-woo82 16
+maestro beethoven-woo55 12
+maestro brahms-op39-10 16
+maestro bach-bwv772 16
+maestro bach-bwv775 32
+maestro bach-bwv779 16
+maestro bach-bwv784 16
+maestro bach-bwv924 18
+maestro chopin-op28-9 12
+maestro chopin-op28-17 16
+maestro chopin-op28-23 16
+maestro bach-bwv816-gavotte 16
+maestro bach-bwv816-bourree 16
+maestro bach-bwv816-loure 16
+maestro bach-bwv817-menuet 16
+maestro bach-bwv817-polonaise 16
+maestro bach-bwv817-gavotte 20
+menor clementi-op36-2 18
+menor clementi-op36-3 34
+menor dussek-op46-6-2 16
+llm PS01 19
+llm PS02 16
+llm PS03 16
+llm PS04 16
+llm PS05 24
+llm PS06 16
+llm PS07 16
+llm PS08 12
+llm PS09 16
+llm PS10 16
+llm PS11 16
+llm PS12 24
+llm PS13 16
+llm PS14 18
+llm PS15 19
+llm PS16 20
+llm PS17 24
+llm PS18 24
+llm PS19 16
+llm PS20 19
+llm PS21 16
+llm PS22 16
+llm PS23 16
+llm PS24 16
+llm PS25 16
+llm PS26 25
+llm PI01 16
+llm PI02 16
+llm PI03 18
+llm PI04 10
+llm PI05 12
+llm PI06 24
+llm PI07 16
+llm PI08 32
+llm PV01 16
+llm PV02 24
+llm PV03 16
+llm PV04 16
+llm PV05 16
+llm PV06 16
+llm PV07 18
+llm PV08 32
+llm PV09 16
+llm PV10 16
+llm PV11 16
+llm PV12 24
+llm AC01 16
+llm AC02 16
+llm AC03 16
+llm AC04 18
+llm AC05 18
+llm AC06 12
+llm AC07 16
+llm AC08 16
+llm AC09 17
+llm AC10 16
+llm AC11 16
+llm AC12 32
+llm AC13 12
+llm AC14 17
+llm AC15 17
+llm AC16 28
+llm AC17 24
+llm AC18 16
+llm AC19 17
+llm AC20 27
+llm AC21 24
+llm AC22 16
+llm AC23 16
+llm AC24 17
+llm AC25 19
+llm AC26 16
+llm AC27 16
+llm AC28 16
+llm AC29 12
+llm AC30 16
+nuestra arioso-en-re
+nuestra intermezzo-primera-luz
+nuestra lamento-camino-alto
+nuestra largo-en-do
+nuestra romanza-en-sol
+nuestra romanza-en-vela
+nuestra humoresque-en-fa
+nuestra rondo-brillante
+nuestra tarantela-en-mi
+nuestra csardas
+361 fragmentos; {'superficie': 46, 'bajo': 18, 'capas': 69, 'forma': 11}

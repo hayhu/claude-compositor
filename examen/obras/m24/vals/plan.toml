@@ -1,0 +1,311 @@
+# Plan de «Vals en la menor "La carta"» (examen m24, encargo `vals`; método 2.4 «canon», modo autónomo).
+# Validar:  python herramientas/validar_plan.py examen/obras/m24/vals/plan.toml
+#
+# Cuentas del plan (F3), a mano:
+#   materiales (forma.materiales): A (el tema), B (el canto en corcheas, en do mayor) y la cabeza de A liquidada
+#     (retransición y coda): 2 materiales y una derivada; ninguno suena una sola vez (B vuelve en la coda, en la menor).
+#   compases de material ya oído (forma.vuelve): el consecuente de A (8), B2 c. 23–25 (3), la retransición (3,
+#     cabeza de A), A′ (11) y la coda (5, cabeza de A y pie de B): 30 de 48 = 62 %. El encargo da 16 c. a un B nuevo:
+#     no se llega a 2/3 (licencia de encargo, ver [[licencias]]).
+#   el tema entero: A1–A2 (período) y A′ (antecedente + cadencia del consecuente, 8 c. literales); con la cabeza en la
+#     retransición y la coda, ~55 % de la obra (forma.tema-veces).
+#   regresos que menguan (forma.regresos-menguan): A 16, A′ 11 (69 %) + coda 5.
+#   asimetría (forma.asimetria): A1–A2 cuadrado (primera exposición); B 6 + 7 + 3; A′ 8 + 3; coda 5.
+#   clímax: c. 28 de 48 (58 %), la hemiolia al final de B con la cima tenida y el bajo que sube por semitono.
+#   Cad64 y 6.ª aumentada solo en la llegada fuerte de A′ (c. 41–42) (cad.formula).
+
+[obra]
+titulo = "Vals en la menor «La carta»"
+slug = "vals"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "vals"
+tonalidad = "la menor"
+compas = "3/4"
+tempo = 144
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 1.0
+compases_totales = 48                # 1,0 × 144 ÷ 3 (forma.compases)
+recurso_firma = "La melodía termina siempre en una nota abierta (Mi, la 5.ª; Do, la 3.ª) hasta la última vez: la cadencia de A′ (c. 43) llega por fin a La"
+modo = "autonomo"
+version_metodo = 2                   # proc.version
+
+[concepto]
+imagen = "Una carta que no se llegó a enviar"
+narrativa = """
+El violín empieza la carta: cada frase se queda colgada en una nota abierta, Mi o Do, como una frase que no se
+atreve a terminar. El consecuente la repite y también se queda en Do. B es la
+carta que se escribe deprisa y con ilusión, en do mayor y en corcheas; sube, se atasca en una hemiolia con la cima
+tenida mientras el bajo sube por semitonos y se tuerce hacia la dominante de la menor. La cabeza del tema, liquidada,
+devuelve la carta: la misma melodía sobre otro bajo que baja; la cadencia se rompe (otra vez Do, ahora sobre Fa), y
+la sexta alemana la obliga a cerrar, por fin, en La. La coda recuerda el pie de B en la menor y dobla la carta.
+"""
+promesa = "El Re♯ (♯4̂): bordadura cromática del Mi en la semicadencia del c. 7; sensible de la dominante en el clímax (viiø7/V de do mayor hacia la menor, c. 27) y en la retransición (c. 32); la 6.ª aumentada que fuerza el cierre en A′ (c. 41)"
+linea_fondo = "Mi5 (5.ª) prolongado en A por el retardo Fa–Mi; Do5 (3.ª) en las cadencias; Mi6 tenido en el clímax; el descenso a La (1̂) guardado para el c. 43 (mel.cima, recurso firma)"
+
+[motivo]
+descripcion = "Provisional (F4): la nota que cruza la barra y se hace retardo: silencio en el 1, dos negras en el 2–3, la segunda ligada al compás siguiente donde resuelve por grado (Mi–Fa | Fa–Mi). Ritmo fijo y altura móvil; la elige F5 (tematico.md)"
+ritmo = "silencio – negra – negra ligada | negra – blanca"
+
+[climax]
+compas = 28                          # clim.sitio: lírico, final de B (58 %); orientativo
+descripcion = "Clímax rítmico (clim.tipo): el violín llega al Mi6 en el c. 27 tras una subida en corcheas (sup.capa-rapida) y lo sostiene dos compases mientras el bajo sube Fa–Fa♯–Sol♯ en hemiolia (tres blancas en dos compases); el c. 29 cae a la dominante de la menor, ff. El piano conserva el bajo en el 1 y el acorde (clim.caracter), en blancas de la hemiolia"
+
+# MATRIZ DE CONTRASTE, por material (rep.matriz):
+# | Material | Ritmo de la melodía | Registro | Piano | Bajo | Dinámica | Carácter |
+# | A tema | negras y ligaduras sobre la barra (retardo) | Si4–Do6 | vals: bajo en el 1, acordes en el 2–3 con una voz interior por grados | grados que suben | p – mf | nostálgico, contenido |
+# | B canto | corcheas en arco, cuerdas cruzadas | Mi5–Mi6 | el 3.er tiempo calla; la m.d. contracanto en blancas | mixto, luego cromático | mp – ff | ilusión, prisa |
+# | cabeza liquidada (RT, coda) | la célula de A, sola | Mi5–Do6 / Mi5–Fa5 | pedal; en la coda, el pie de B en la m.d. | pedal | f – p | recuerdo |
+
+[[secciones]]
+id = "A1"
+funcion = "tema, antecedente: oración 2 + 2 + 4 (forma.exposicion-cuadrada) que se queda en la semicadencia con Mi5 en la melodía (nota abierta)"
+inicio = 1
+fin = 8
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "i | i6 | iv | ii/o65 | i6 | ii/o7 | V | SC:V"
+melodia = "violin"
+textura = "vals: la m.i. lleva bajo y acorde (1–2–3); la m.d., una voz interior que se mueve por grados donde el violín se queda (c. 2, 4, 6, 8) y se queda donde el violín se mueve (piano.voz-interior)"
+dinamica = "p espressivo; < en c. 5–6, > hacia la semicadencia"
+
+[secciones.bajo]
+salida = "la2"
+meta = "mi2"
+grave = "mi2"
+tipo = "grados"
+duo = "el bajo sube La–Do–Re mientras la melodía gira en torno a Mi (oblicuo); se queda en Re dos compases (iv → iiø65) bajo el retardo 9–8; baja Do–Si–Mi a la semicadencia"
+
+[[secciones]]
+id = "A2"
+funcion = "tema, consecuente: repite el bloque de A1 (melodía, bajo y armonía de c. 9–12) y cambia la llegada (rep.inmediata): CAP con Do5 arriba (nota abierta)"
+inicio = 9
+fin = 16
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "i | i6 | iv | ii/o65 | i6 | iv | V7 | CAP:i"
+melodia = "violin"
+textura = "la del A1 (repetición inmediata); en la llegada la voz interior hace la bordadura La–Sol–La bajo el Do6 (c. 14)"
+dinamica = "p; mf en la subida del c. 13"
+cambia = "nada debajo en c. 9–12 (repetición inmediata dentro del tema: rep.inmediata); cambia la cadencia (c. 13–16), con el bajo que sube Do–Re–Mi"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la2"
+grave = "la2"
+tipo = "grados"
+repite_de = "A1"
+duo = "el bajo de A1 en c. 9–12; en la cadencia sube Do–Re–Mi en contrario con la melodía que baja, y cae a La"
+
+[[secciones]]
+id = "B1"
+funcion = "B en do mayor con su propio pie (forma.b-pie-rapido): corcheas en arco del violín; 4 + 2, semicadencia en Sol"
+inicio = 17
+fin = 22
+tonalidad = "do mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "I | V65 | vi7 | IV | ii6 | SC:V"
+melodia = "violin"
+textura = "el piano varía el vals: bajo en el 1 y acorde en el 2, el 3.er tiempo de la m.i. calla; la m.d., una línea en blancas con puntillo que sube despacio (Sol4–Do5–Re5) bajo la célula de corcheas del violín, que se secuencia (c. 17 → c. 19); el bajo camina a Do en el c. 22"
+dinamica = "mp con moto, < hacia el c. 20"
+
+[secciones.bajo]
+salida = "do3"
+meta = "sol2"
+grave = "fa2"
+tipo = "mixto"
+duo = "el bajo baja Do–Si–La–Fa en contrario con las corcheas que suben; Fa se queda dos compases (IV → ii6) mientras el violín gira; Sol en la semicadencia"
+
+[[secciones]]
+id = "B2"
+funcion = "B, repetición inmediata de c. 17–19 con otro portador: el piano canta las corcheas de B y el violín le hace un contracanto en notas largas (rep.inmediata: el cambio de portador es el cambio; piano.portador)"
+inicio = 23
+fin = 25
+tonalidad = "do mayor"
+cadencia_final = "-"
+tension = 6
+armonia = "I | V65 | vi7"
+melodia = "piano"
+textura = "la m.d. canta las corcheas de B (Mi4–Do5, una 8.ª abajo); la m.i., bajo en el 1 y acorde en el 2 (el 3.º calla); el violín, contracanto en blancas por encima (Sol5–La5)"
+dinamica = "mf, cresc. desde el c. 23"
+cambia = "el portador (el piano) con el bajo y la armonía de B1"
+
+[secciones.bajo]
+salida = "do3"
+meta = "la2"
+grave = "la2"
+tipo = "mixto"
+repite_de = "B1"
+duo = "el bajo de B1 (Do–Si–La)"
+
+[[secciones]]
+id = "B3"
+funcion = "B, desvío hacia la meta: el violín retoma las corcheas y sube (c. 26), la hemiolia con la cima tenida (c. 27–28) y la caída a la dominante de la menor (c. 29); 4 c. tras 6 + 3 (asimetría)"
+inicio = 26
+fin = 29
+tonalidad = "do mayor"
+cadencia_final = "SC"
+tension = 9
+armonia = "IV | IV7 % vii/o7/V | % V6/vi % | SC:V7/vi"
+melodia = "violin"
+textura = "la m.d. sube en 10.as con la célula del violín (c. 26); en la cima (c. 27–28) la hemiolia en las dos manos: bajo con su 5.ª y acordes en blancas bajo el Mi6 rearticulado (clim.caracter, candidato X); el vals vuelve en ff en el c. 29"
+dinamica = "< desde el c. 23; f en la hemiolia (c. 27–28) con acento en cada blanca del violín; ff guardado para la llegada al V de la menor (c. 29)"
+sorpresa = "La hemiolia de los c. 27–28: la cima tenida y el bajo que sube por semitonos tuercen do mayor hacia la dominante de la menor"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "mi2"
+grave = "mi2"
+tipo = "cromatico"
+duo = "Fa–Fa♯–Sol♯ por semitonos bajo el Mi6 tenido (oblicuo) y Mi en el c. 29"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición sobre V (forma.retransicion): la cabeza de A liquidada, Do6–Si5 y Fa5–Mi5, cada vez más grave y más p; el Re♯ de la promesa lleva al Mi del regreso"
+inicio = 30
+fin = 32
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "V | V | SC:V"
+melodia = "violin"
+textura = "pedal de Mi en la m.i. (bajo y acorde tenido); la m.d. dice la cabeza en eco (Si4–Do5–Si4, Mi4–Re♯4) mientras el violín baja por grados Si5–La5–Sol♯5 (costura b; bajo.quietud)"
+dinamica = "f que se apaga a p; poco rit. en el c. 32"
+
+[secciones.bajo]
+salida = "mi2"
+meta = "mi2"
+grave = "mi2"
+tipo = "pedal"
+duo = "pedal de dominante; la cabeza del tema encima (oblicuo)"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso de A (A′): la melodía literal (antecedente y cadencia del consecuente, 8 c.) con otro bajo; la cadencia se rompe (c. 40) y la 6.ª alemana la obliga a cerrar en La (c. 41–43): la primera vez que la melodía termina en la tónica"
+inicio = 33
+fin = 43
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 7
+armonia = "i | VII7 | iv6 | V7 | iv | viio7/V | V7 | i6 | Al6 | Cad64 V7 | CAP:i"
+melodia = "violin"
+textura = "vals con otra voz interior en la m.d. (Do5–Si4–La4–Sol♯4…, por grados) y el bajo nuevo; la m.i. con acordes de tres notas (más cuerpo que A1) y el bajo en 8.as en la cadencia fuerte (c. 41–43); el violín canta el tema literal"
+dinamica = "p, mf en la cadencia evitada (c. 40), f en la 6.ª alemana, rit. en el c. 42"
+sorpresa = "Cadencia evitada en el c. 40: el V7 va a i6 (Do en el bajo) y el Do5 del final del tema queda otra vez abierto"
+cambia = "el bajo (baja La–Sol–Fa–Mi por grados donde en A1 subía; luego sube por semitonos Re–Re♯–Mi y va a Do–Fa) y, con él, la armonía; la textura (contracanto en el pulgar); la cadencia (evitada y alemana)"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la2"
+grave = "re2"
+tipo = "mixto"
+duo = "contrario con la cabeza del tema: el bajo baja por grados mientras la célula sube; retardo 7–6 sobre Sol (c. 34); en la cadencia, cromático Re–Re♯–Mi–Fa en contrario con la melodía que baja; Do bajo la cadencia evitada y Fa bajo la alemana"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda (coda.duracion): la cabeza de A sobre el pedal de La y el pie de B, en la menor, en la m.d.; cierre plagal-auténtico con La en la melodía"
+inicio = 44
+fin = 48
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 2
+armonia = "i | i | iv | V7 | CAP:i"
+melodia = "violin"
+textura = "pedal de La en la m.i.; el violín, una 8.ª abajo en la cuerda Sol; la m.d. canta por encima el recuerdo de las corcheas de B; acordes finales"
+dinamica = "p, pp al final; poco rit. en c. 47–48"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la2"
+grave = "la2"
+tipo = "pedal"
+duo = "pedal de tónica dos compases (bajo.quietud: se mueven las corcheas de la m.d.); Re–Mi–La en la cadencia"
+
+[[licencias]]
+compases = "17-32"
+regla = "forma.vuelve (obra): 62 % de material ya oído frente a 2/3"
+justificacion = "el encargo fija B de 16 c. nuevo en 48; se compensa con B2 que repite B1 y la cabeza de A en la retransición"
+
+[[licencias]]
+compases = "27-28"
+regla = "sensible (Fa♯ del vii/o7/V que va a Sol♯)"
+justificacion = "el bajo cromático Fa–Fa♯–Sol♯ de la hemiolia es el plan del clímax: el vii/o7/V se desvía a la dominante de vi (resolución engañosa)"
+
+[[licencias]]
+compases = "31"
+regla = "apoyatura (Do5 del piano con su resolución Si5 en el violín)"
+justificacion = "eco de la cabeza del tema en la m.d. bajo el Si5 tenido del violín (costura b, elegida por J2 2–0); el Si5 está dos octavas arriba"
+
+[[licencias]]
+compases = "36-37"
+regla = "séptima (Re5 del violín que sube a Mi5)"
+justificacion = "rep.regreso-literal: la melodía de A vuelve tal cual sobre el bajo nuevo; la 7.ª salta a la cabeza del tema tras un silencio"
+
+[[licencias]]
+compases = "45"
+regla = "apoyatura (Fa5 del violín con Mi4 en la m.d.)"
+justificacion = "la m.d. recuerda las corcheas de B (Do–Mi–Re–Do) bajo la apoyatura del tema; el Mi4 está a más de una octava"
+
+[[licencias]]
+compases = "1-48"
+regla = "bajo.inversiones (26 % frente a 30 %)"
+justificacion = "el bajo del tema por grados con fundamentales (andamio Chopin op. 69/2); las inversiones están en A1 (i6, ii/o65), B (V65, ii6, V6/vi) y A3 (iv6, i6)"
+
+[[licencias]]
+compases = "1-48"
+regla = "mel.salto ([salto de manual], 3 de 12 saltos)"
+justificacion = "es el salto Mi5–La5 de la cabeza del tema (c. 5, 13, 37), la firma del tema elegida en el ancla; se repite por rep.regreso-literal"
+
+[[licencias]]
+compas = 27
+regla = "sensible"
+justificacion = "ver la licencia de c. 27 arriba"
+
+[[licencias]]
+compas = 28
+regla = "sensible"
+justificacion = "ver la licencia de c. 28 arriba"
+
+[[licencias]]
+compas = 31
+regla = "apoyatura"
+justificacion = "ver la licencia de c. 31 arriba"
+
+[[licencias]]
+compas = 36
+regla = "séptima"
+justificacion = "ver la licencia de c. 36 arriba"
+
+[[licencias]]
+compas = 37
+regla = "séptima"
+justificacion = "ver la licencia de c. 37 arriba"
+
+[[licencias]]
+compas = 45
+regla = "apoyatura"
+justificacion = "ver la licencia de c. 45 arriba"
+
+[[licencias]]
+compas = 18
+regla = "séptima (Fa5 del V65 que sube a Sol5)"
+justificacion = "la secuencia de la célula de B una 3.ª arriba (c. 19, crítica 1): el Fa5 pasa a Sol5 por la célula; la 7.ª se oye como nota de paso del arco"
+
+[[licencias]]
+compas = 19
+regla = "séptima"
+justificacion = "ver c. 18"
+
+[[licencias]]
+compas = 24
+regla = "séptima (la misma secuencia en la m.d., B2)"
+justificacion = "ver c. 18"
+
+[[licencias]]
+compas = 25
+regla = "séptima"
+justificacion = "ver c. 18"

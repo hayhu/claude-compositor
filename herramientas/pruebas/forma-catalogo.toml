@@ -1,0 +1,63 @@
+# Plan de forma-catalogo.ly (prueba de los avisos de forma, analisis_forma.py): solo lo que usa el analizador.
+[obra]
+titulo = "forma-catalogo"
+tonalidad = "do mayor"
+compas = "3/4"
+tempo = 144
+unidad_tempo = "4"
+compases_totales = 72
+estilo = "romantico"
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 8
+melodia = "violin"
+
+[[secciones]]
+id = "B"
+inicio = 9
+fin = 16
+melodia = "violin"
+
+[[secciones]]
+id = "C"
+inicio = 17
+fin = 24
+melodia = "violin"
+
+[[secciones]]
+id = "D"
+inicio = 25
+fin = 32
+melodia = "violin"
+
+[[secciones]]
+id = "E"
+inicio = 33
+fin = 40
+melodia = "violin"
+
+[[secciones]]
+id = "F"
+inicio = 41
+fin = 48
+melodia = "violin"
+
+[[secciones]]
+id = "G"
+inicio = 49
+fin = 56
+melodia = "violin"
+
+[[secciones]]
+id = "H"
+inicio = 57
+fin = 64
+melodia = "violin"
+
+[[secciones]]
+id = "I"
+inicio = 65
+fin = 72
+melodia = "violin"

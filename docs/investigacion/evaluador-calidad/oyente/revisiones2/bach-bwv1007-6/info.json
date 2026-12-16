@@ -1,0 +1,12 @@
+{
+ "id": "bach-bwv1007-6",
+ "caracter": "pieza breve para violonchelo solo, movimiento moderado",
+ "compases_cambiados": [
+  "13",
+  "14",
+  "15",
+  "16"
+ ],
+ "cambios": "Cambios: c. 13–16. En la versión original, la sección A (c. 1–16) repetía literalmente cuatro veces la misma célula, y cerraba de nuevo con la semicadencia del c. 8. La revisión convierte la última frase en una culminación y un cierre. En el c. 13 la melodía sube al registro agudo (hasta G4) con el bordado F#4–G4, lo que da a la frase un punto culminante que antes no tenía. En el c. 14 una escala descendente de Eb4 a G3 conduce de forma natural ese clímax hacia abajo. En el c. 15 el arpegio de do menor (subdominante) pasa a A3–F#3, que sugiere la dominante, y deja la sensible F#3 lista para resolver. En el c. 16 llega la cadencia perfecta sobre sol (F#3→G3, arpegio de sol menor hasta G2). Así la sección A termina cerrada en la tónica, en lugar de repetir la semicadencia. Además, el comienzo de B sobre el arpegio de re con séptima (c. 17) ya no es una continuación estática del acorde de re: ahora funciona como un arranque nuevo desde la dominante.",
+ "intento": 1
+}

@@ -1,0 +1,2176 @@
+{
+ "bocetos": "obras/2026-12-14-csardas/bocetos.ly",
+ "plan": "obras/2026-12-14-csardas/plan.toml",
+ "armonia": {
+  "c01": "armonía explícita",
+  "c02": "armonía explícita",
+  "c03": "armonía explícita",
+  "c04": "armonía explícita",
+  "c05": "armonía explícita",
+  "c06": "armonía explícita",
+  "c07": "armonía explícita",
+  "c08": "armonía explícita",
+  "c09": "armonía explícita",
+  "c10": "armonía explícita"
+ },
+ "grupo_estilo": "dvorak-lirico",
+ "modelos_copia": 69,
+ "umbral_ic_alto": 5.3357415104942625,
+ "anomalias": true,
+ "candidatos": [
+  {
+   "id": "c01",
+   "nombre": "lombardo + notas largas + giro; X' a la 4.ª",
+   "desde": 1,
+   "hasta": 4,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c01.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 1,
+    "armonía": 1
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 19,
+   "ic_medio": 2.5851175693520414,
+   "z_ic": -2.2672407972123887,
+   "ic_stm": 3.2739247826201816,
+   "z_stm": -1.6699984699108292,
+   "ref_k": 20,
+   "picos": [],
+   "cadencias": [],
+   "terceras": 11.11111111111111,
+   "celulas": 57.142857142857146,
+   "celulas_exactas": 57.142857142857146,
+   "umbrales_tema": {
+    "terceras": 36.30030959752322,
+    "celulas": 4.117647058823531,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 9.523809523809524,
+    "celulas": 52.63157894736842
+   },
+   "ambito": 12,
+   "ambito_txt": "Sol2–Sol3",
+   "culminacion": {
+    "nota": "Sol3",
+    "compas": 3,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.56
+   },
+   "dist_estilo": 0.167,
+   "estilo_fuera": [
+    "% intervalos: grado conjunto 88,9",
+    "notas seguidas en la misma dirección (media) 4,5",
+    "% intervalos: 4.ª–6.ª 0,0"
+   ],
+   "anomalias": [
+    "contorno global típico (F7) 0,76 (p98)",
+    "grados conjuntos 0,89 (p96)",
+    "IC del cierre de frase (F5) 1,24 (p0)",
+    "entropía de intervalos 2,04 (p2)",
+    "entropía de duraciones 2,44 (p98)",
+    "nPVI de los IOI 92,75 (p100)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.0625,
+     46
+    ],
+    [
+     0.0625,
+     0.1875,
+     49
+    ],
+    [
+     0.25,
+     0.3125,
+     50
+    ],
+    [
+     0.5625,
+     0.0625,
+     51
+    ],
+    [
+     0.625,
+     0.0625,
+     50
+    ],
+    [
+     0.6875,
+     0.0625,
+     48
+    ],
+    [
+     0.75,
+     0.1875,
+     46
+    ],
+    [
+     0.9375,
+     0.0625,
+     45
+    ],
+    [
+     1.0,
+     0.5,
+     43
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.0625,
+     51
+    ],
+    [
+     2.0625,
+     0.1875,
+     54
+    ],
+    [
+     2.25,
+     0.4375,
+     55
+    ],
+    [
+     2.6875,
+     0.03125,
+     53
+    ],
+    [
+     2.71875,
+     0.03125,
+     51
+    ],
+    [
+     2.75,
+     0.1875,
+     50
+    ],
+    [
+     2.9375,
+     0.0625,
+     48
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c02",
+   "nombre": "puntillo kuruc, sin lombardo",
+   "desde": 5,
+   "hasta": 8,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c02.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 2,
+    "armonía": 1,
+    "duplicación": 1
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 3 (iv64, Sol menor): la apoyatura Fa3 (Violonchelo) suena a la vez que su nota de resolución (Mi♭4) en otra voz.",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[duplicación] c. 2 (V7): la 7.ª suena duplicada (Do3, Do4); debe ir en una sola voz.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 21,
+   "ic_medio": 2.7756185395782276,
+   "z_ic": -1.6060784897796019,
+   "ic_stm": 3.651966182492081,
+   "z_stm": -0.7143430874275939,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 3,
+     "pulso": 4.75,
+     "nota": "Do3",
+     "ic": 5.59,
+     "metrica": "débil"
+    }
+   ],
+   "cadencias": [],
+   "terceras": 14.285714285714286,
+   "celulas": 52.63157894736842,
+   "celulas_exactas": 47.36842105263158,
+   "umbrales_tema": {
+    "terceras": 36.42857142857142,
+    "celulas": 11.508771929824562,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 13.636363636363637,
+    "celulas": 45.0
+   },
+   "ambito": 12,
+   "ambito_txt": "Sol2–Sol3",
+   "culminacion": {
+    "nota": "Sol3",
+    "compas": 3,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.56
+   },
+   "dist_estilo": 0.114,
+   "estilo_fuera": [
+    "% intervalos: grado conjunto 85,7",
+    "% intervalos: 4.ª–6.ª 0,0",
+    "% intervalos: nota repetida 0,0"
+   ],
+   "anomalias": [
+    "grados conjuntos 0,86 (p96)",
+    "sorpresa positiva (F4) 1,00 (p100)",
+    "IC del cierre de frase (F5) 1,67 (p0)",
+    "nPVI de los IOI 93,29 (p100)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.1875,
+     46
+    ],
+    [
+     0.1875,
+     0.0625,
+     49
+    ],
+    [
+     0.25,
+     0.25,
+     50
+    ],
+    [
+     0.5,
+     0.1875,
+     48
+    ],
+    [
+     0.6875,
+     0.0625,
+     46
+    ],
+    [
+     0.75,
+     0.1875,
+     45
+    ],
+    [
+     0.9375,
+     0.0625,
+     46
+    ],
+    [
+     1.0,
+     0.375,
+     43
+    ],
+    [
+     1.375,
+     0.0625,
+     45
+    ],
+    [
+     1.4375,
+     0.0625,
+     46
+    ],
+    [
+     1.5,
+     0.25,
+     48
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.1875,
+     51
+    ],
+    [
+     2.1875,
+     0.0625,
+     54
+    ],
+    [
+     2.25,
+     0.25,
+     55
+    ],
+    [
+     2.5,
+     0.1875,
+     53
+    ],
+    [
+     2.6875,
+     0.0625,
+     51
+    ],
+    [
+     2.75,
+     0.1875,
+     50
+    ],
+    [
+     2.9375,
+     0.0625,
+     48
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c03",
+   "nombre": "parlando: notas repetidas",
+   "desde": 9,
+   "hasta": 12,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c03.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "apoyatura": 1,
+    "armonía": 1,
+    "paralelas": 1
+   },
+   "otros_avisos_txt": [
+    "[apoyatura] c. 4 (i, Sol menor): la apoyatura Mi♭3 (Violonchelo) suena a la vez que su nota de resolución (Re4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 25,
+   "ic_medio": 2.759918325342395,
+   "z_ic": -1.400438413576186,
+   "ic_stm": 3.133086254126593,
+   "z_stm": -1.4376518832194616,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 1,
+     "pulso": 4.0,
+     "nota": "Si♭2",
+     "ic": 6.08,
+     "metrica": "pulso"
+    }
+   ],
+   "cadencias": [],
+   "terceras": 20.0,
+   "celulas": 69.56521739130434,
+   "celulas_exactas": 69.56521739130434,
+   "umbrales_tema": {
+    "terceras": 38.03478260869565,
+    "celulas": 15.666666666666668,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 18.51851851851852,
+    "celulas": 72.0
+   },
+   "ambito": 12,
+   "ambito_txt": "Sol2–Sol3",
+   "culminacion": {
+    "nota": "Sol3",
+    "compas": 3,
+    "pulso": 1.0,
+    "veces": 3,
+    "posicion": 0.5
+   },
+   "dist_estilo": 0.159,
+   "estilo_fuera": [
+    "% notas a contratiempo que cruzan el pulso 7,7",
+    "% saltos ≥ 4.ª compensados por grado contrario 0,0",
+    "% notas de ½ pulso 34,6"
+   ],
+   "anomalias": [
+    "IC del cierre de frase (F5) 1,92 (p0)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.125,
+     50
+    ],
+    [
+     0.125,
+     0.125,
+     50
+    ],
+    [
+     0.25,
+     0.0625,
+     50
+    ],
+    [
+     0.3125,
+     0.0625,
+     49
+    ],
+    [
+     0.375,
+     0.375,
+     50
+    ],
+    [
+     0.75,
+     0.0625,
+     46
+    ],
+    [
+     0.8125,
+     0.1875,
+     49
+    ],
+    [
+     1.0,
+     0.25,
+     50
+    ],
+    [
+     1.25,
+     0.125,
+     48
+    ],
+    [
+     1.375,
+     0.125,
+     46
+    ],
+    [
+     1.5,
+     0.25,
+     45
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.125,
+     55
+    ],
+    [
+     2.125,
+     0.125,
+     55
+    ],
+    [
+     2.25,
+     0.0625,
+     55
+    ],
+    [
+     2.3125,
+     0.0625,
+     54
+    ],
+    [
+     2.375,
+     0.375,
+     55
+    ],
+    [
+     2.75,
+     0.0625,
+     51
+    ],
+    [
+     2.8125,
+     0.1875,
+     54
+    ],
+    [
+     3.0,
+     0.1875,
+     55
+    ],
+    [
+     3.1875,
+     0.0625,
+     53
+    ],
+    [
+     3.25,
+     0.125,
+     51
+    ],
+    [
+     3.375,
+     0.125,
+     50
+    ],
+    [
+     3.5,
+     0.1875,
+     46
+    ],
+    [
+     3.6875,
+     0.0625,
+     45
+    ],
+    [
+     3.75,
+     0.25,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c04",
+   "nombre": "saltos románticos",
+   "desde": 13,
+   "hasta": 16,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c04.ly",
+   "errores": [],
+   "avisos_melodia": [
+    "[células] solo vuelve el 0 % de las células de 4 notas (por intervalos o por contorno y ritmo): menos que el 95 % de los temas de autor a igual longitud (umbral 14 %)"
+   ],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 1,
+    "armonía": 1,
+    "melodía": 1
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[melodía] Solo el 0 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 22,
+   "ic_medio": 3.884447185552458,
+   "z_ic": 0.8454045364497195,
+   "ic_stm": 4.3706817009004375,
+   "z_stm": 0.8051460740575109,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 3,
+     "pulso": 1.0,
+     "nota": "Do4",
+     "ic": 5.75,
+     "metrica": "fuerte"
+    },
+    {
+     "compas": 4,
+     "pulso": 1.0,
+     "nota": "Si♭2",
+     "ic": 5.92,
+     "metrica": "fuerte"
+    }
+   ],
+   "cadencias": [],
+   "terceras": 19.047619047619047,
+   "celulas": 0.0,
+   "celulas_exactas": 0.0,
+   "umbrales_tema": {
+    "terceras": 37.136363636363626,
+    "celulas": 13.666666666666668,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 18.181818181818183,
+    "celulas": 0.0
+   },
+   "ambito": 17,
+   "ambito_txt": "Sol2–Do4",
+   "culminacion": {
+    "nota": "Do4",
+    "compas": 3,
+    "pulso": 1.0,
+    "veces": 1,
+    "posicion": 0.5
+   },
+   "dist_estilo": 0.047,
+   "estilo_fuera": [
+    "% saltos ≥ 4.ª compensados por grado contrario 40,0",
+    "% intervalos: nota repetida 0,0"
+   ],
+   "anomalias": [],
+   "pasa": false,
+   "motivos": [
+    "oficio de melodía: células"
+   ],
+   "melodia": [
+    [
+     0.0,
+     0.1875,
+     43
+    ],
+    [
+     0.1875,
+     0.0625,
+     51
+    ],
+    [
+     0.25,
+     0.25,
+     50
+    ],
+    [
+     0.5,
+     0.0625,
+     49
+    ],
+    [
+     0.5625,
+     0.0625,
+     50
+    ],
+    [
+     0.625,
+     0.0625,
+     51
+    ],
+    [
+     0.6875,
+     0.0625,
+     50
+    ],
+    [
+     0.75,
+     0.25,
+     46
+    ],
+    [
+     1.0,
+     0.25,
+     50
+    ],
+    [
+     1.25,
+     0.125,
+     46
+    ],
+    [
+     1.375,
+     0.125,
+     43
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.1875,
+     60
+    ],
+    [
+     2.1875,
+     0.0625,
+     51
+    ],
+    [
+     2.25,
+     0.25,
+     50
+    ],
+    [
+     2.5,
+     0.0625,
+     55
+    ],
+    [
+     2.5625,
+     0.0625,
+     53
+    ],
+    [
+     2.625,
+     0.0625,
+     51
+    ],
+    [
+     2.6875,
+     0.0625,
+     53
+    ],
+    [
+     2.75,
+     0.25,
+     51
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c05",
+   "nombre": "arpegio (control)",
+   "desde": 17,
+   "hasta": 20,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c05.ly",
+   "errores": [],
+   "avisos_melodia": [
+    "[arpegio] el 59 % de los intervalos son 3.as: más que el 95 % de los temas de autor a igual longitud (umbral 35 %)"
+   ],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 1,
+    "armonía": 1,
+    "registro relativo": 1,
+    "melodía": 2
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[registro relativo] La m.d. del piano suena al unísono con el solista o por encima de él en el 17 % de los pulsos (umbral 10 %): le tapa la melodía.",
+    "[melodía] El 57 % de los intervalos de la melodía son 3.as (umbral 25 %; el repertorio ronda el 12–16 %): melodía de arpegio. Más grados conjuntos y notas de paso.",
+    "[melodía] Solo el 10 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 23,
+   "ic_medio": 3.426173907502552,
+   "z_ic": -0.12948400138046878,
+   "ic_stm": 3.956752163624402,
+   "z_stm": 0.0029257200559925918,
+   "ref_k": 20,
+   "picos": [],
+   "cadencias": [],
+   "terceras": 59.09090909090909,
+   "celulas": 77.77777777777777,
+   "celulas_exactas": 11.11111111111111,
+   "umbrales_tema": {
+    "terceras": 35.41407867494823,
+    "celulas": 13.333333333333334,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 56.52173913043478,
+    "celulas": 9.523809523809524
+   },
+   "ambito": 15,
+   "ambito_txt": "Sol2–Si♭3",
+   "culminacion": {
+    "nota": "Si♭3",
+    "compas": 2,
+    "pulso": 2.0,
+    "veces": 2,
+    "posicion": 0.31
+   },
+   "dist_estilo": 0.341,
+   "estilo_fuera": [
+    "% notas de ½ pulso 87,5",
+    "% intervalos: 3.ª 59,1",
+    "% intervalos: nota repetida 0,0"
+   ],
+   "anomalias": [
+    "grados conjuntos 0,18 (p4)"
+   ],
+   "pasa": false,
+   "motivos": [
+    "oficio de melodía: arpegio"
+   ],
+   "melodia": [
+    [
+     0.0,
+     0.125,
+     43
+    ],
+    [
+     0.125,
+     0.125,
+     46
+    ],
+    [
+     0.25,
+     0.125,
+     50
+    ],
+    [
+     0.375,
+     0.125,
+     55
+    ],
+    [
+     0.5,
+     0.125,
+     50
+    ],
+    [
+     0.625,
+     0.125,
+     46
+    ],
+    [
+     0.75,
+     0.125,
+     43
+    ],
+    [
+     0.875,
+     0.125,
+     46
+    ],
+    [
+     1.0,
+     0.125,
+     50
+    ],
+    [
+     1.125,
+     0.125,
+     55
+    ],
+    [
+     1.25,
+     0.125,
+     58
+    ],
+    [
+     1.375,
+     0.125,
+     55
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.125,
+     51
+    ],
+    [
+     2.125,
+     0.125,
+     55
+    ],
+    [
+     2.25,
+     0.125,
+     58
+    ],
+    [
+     2.375,
+     0.125,
+     55
+    ],
+    [
+     2.5,
+     0.125,
+     51
+    ],
+    [
+     2.625,
+     0.125,
+     48
+    ],
+    [
+     2.75,
+     0.125,
+     43
+    ],
+    [
+     2.875,
+     0.125,
+     48
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c06",
+   "nombre": "lamento que baja, sin la célula",
+   "desde": 21,
+   "hasta": 24,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c06.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 1,
+    "armonía": 1
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 20,
+   "ic_medio": 2.4209642763696833,
+   "z_ic": -2.433842086258185,
+   "ic_stm": 3.6804014708100152,
+   "z_stm": -0.6954637612708726,
+   "ref_k": 20,
+   "picos": [],
+   "cadencias": [],
+   "terceras": 5.2631578947368425,
+   "celulas": 60.0,
+   "celulas_exactas": 40.0,
+   "umbrales_tema": {
+    "terceras": 37.52777777777777,
+    "celulas": 11.88888888888889,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 5.0,
+    "celulas": 44.44444444444444
+   },
+   "ambito": 19,
+   "ambito_txt": "Sol2–Re4",
+   "culminacion": {
+    "nota": "Re4",
+    "compas": 1,
+    "pulso": 1.0,
+    "veces": 1,
+    "posicion": 0.0
+   },
+   "dist_estilo": 0.125,
+   "estilo_fuera": [
+    "% intervalos: grado conjunto 84,2",
+    "% notas de ½ pulso 42,9",
+    "% intervalos: 4.ª–6.ª 0,0"
+   ],
+   "anomalias": [
+    "contorno global típico (F7) 0,11 (p2)",
+    "IC del cierre de frase (F5) 1,76 (p4)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.25,
+     62
+    ],
+    [
+     0.25,
+     0.125,
+     60
+    ],
+    [
+     0.375,
+     0.125,
+     58
+    ],
+    [
+     0.5,
+     0.1875,
+     57
+    ],
+    [
+     0.6875,
+     0.0625,
+     58
+    ],
+    [
+     0.75,
+     0.125,
+     57
+    ],
+    [
+     0.875,
+     0.125,
+     55
+    ],
+    [
+     1.0,
+     0.1875,
+     54
+    ],
+    [
+     1.1875,
+     0.0625,
+     55
+    ],
+    [
+     1.25,
+     0.25,
+     55
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.25,
+     51
+    ],
+    [
+     2.25,
+     0.125,
+     50
+    ],
+    [
+     2.375,
+     0.125,
+     48
+    ],
+    [
+     2.5,
+     0.1875,
+     48
+    ],
+    [
+     2.6875,
+     0.0625,
+     51
+    ],
+    [
+     2.75,
+     0.125,
+     50
+    ],
+    [
+     2.875,
+     0.125,
+     48
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c07",
+   "nombre": "tresillos fluidos",
+   "desde": 25,
+   "hasta": 28,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c07.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 1,
+    "armonía": 1,
+    "melodía": 1
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[melodía] Solo el 36 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 24,
+   "ic_medio": 3.0843111620871415,
+   "z_ic": -0.7669267005427255,
+   "ic_stm": 3.9867198301685867,
+   "z_stm": 0.14644644040485,
+   "ref_k": 20,
+   "picos": [],
+   "cadencias": [],
+   "terceras": 13.043478260869565,
+   "celulas": 57.89473684210526,
+   "celulas_exactas": 31.57894736842105,
+   "umbrales_tema": {
+    "terceras": 35.303030303030305,
+    "celulas": 12.791666666666668,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 12.5,
+    "celulas": 36.36363636363637
+   },
+   "ambito": 12,
+   "ambito_txt": "Sol2–Sol3",
+   "culminacion": {
+    "nota": "Sol3",
+    "compas": 3,
+    "pulso": 1.67,
+    "veces": 1,
+    "posicion": 0.54
+   },
+   "dist_estilo": 0.203,
+   "estilo_fuera": [
+    "% notas de tresillo 72,0",
+    "% intervalos: 4.ª–6.ª 0,0",
+    "% intervalos: grado conjunto 69,6"
+   ],
+   "anomalias": [],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.083333,
+     46
+    ],
+    [
+     0.083333,
+     0.083333,
+     49
+    ],
+    [
+     0.166667,
+     0.083333,
+     50
+    ],
+    [
+     0.25,
+     0.25,
+     50
+    ],
+    [
+     0.5,
+     0.083333,
+     48
+    ],
+    [
+     0.583333,
+     0.083333,
+     46
+    ],
+    [
+     0.666667,
+     0.083333,
+     45
+    ],
+    [
+     0.75,
+     0.083333,
+     46
+    ],
+    [
+     0.833333,
+     0.083333,
+     45
+    ],
+    [
+     0.916667,
+     0.083333,
+     43
+    ],
+    [
+     1.0,
+     0.5,
+     43
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.083333,
+     51
+    ],
+    [
+     2.083333,
+     0.083333,
+     54
+    ],
+    [
+     2.166667,
+     0.083333,
+     55
+    ],
+    [
+     2.25,
+     0.25,
+     55
+    ],
+    [
+     2.5,
+     0.083333,
+     55
+    ],
+    [
+     2.583333,
+     0.083333,
+     53
+    ],
+    [
+     2.666667,
+     0.083333,
+     51
+    ],
+    [
+     2.75,
+     0.083333,
+     50
+    ],
+    [
+     2.833333,
+     0.083333,
+     48
+    ],
+    [
+     2.916667,
+     0.083333,
+     50
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c08",
+   "nombre": "adornado: notas de adorno, trino, grupetos",
+   "desde": 29,
+   "hasta": 32,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c08.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 2,
+    "armonía": 1
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 3 (iv64, Sol menor): la apoyatura Fa3 (Violonchelo) suena a la vez que su nota de resolución (Mi♭4) en otra voz.",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 18,
+   "ic_medio": 2.8947987951129885,
+   "z_ic": -1.6856383828619463,
+   "ic_stm": 3.6360456928506206,
+   "z_stm": -0.9696033367334486,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 2,
+     "pulso": 4.5,
+     "nota": "Re3",
+     "ic": 5.62,
+     "metrica": "débil"
+    },
+    {
+     "compas": 3,
+     "pulso": 4.75,
+     "nota": "Do3",
+     "ic": 5.51,
+     "metrica": "débil"
+    }
+   ],
+   "cadencias": [],
+   "terceras": 17.647058823529413,
+   "celulas": 76.92307692307692,
+   "celulas_exactas": 69.23076923076923,
+   "umbrales_tema": {
+    "terceras": 36.944444444444436,
+    "celulas": 0.0,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 16.666666666666668,
+    "celulas": 56.25
+   },
+   "ambito": 12,
+   "ambito_txt": "Sol2–Sol3",
+   "culminacion": {
+    "nota": "Sol3",
+    "compas": 3,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.56
+   },
+   "dist_estilo": 0.102,
+   "estilo_fuera": [
+    "% intervalos: grado conjunto 82,4",
+    "% intervalos: 4.ª–6.ª 0,0",
+    "% intervalos: nota repetida 0,0"
+   ],
+   "anomalias": [
+    "contorno global típico (F7) 0,71 (p100)",
+    "sorpresa positiva (F4) 0,50 (p97)",
+    "IC del cierre de frase (F5) 1,77 (p4)",
+    "nPVI de los IOI 88,49 (p100)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.0625,
+     46
+    ],
+    [
+     0.0625,
+     0.1875,
+     49
+    ],
+    [
+     0.25,
+     0.25,
+     50
+    ],
+    [
+     0.5,
+     0.1875,
+     48
+    ],
+    [
+     0.6875,
+     0.0625,
+     46
+    ],
+    [
+     0.75,
+     0.1875,
+     45
+    ],
+    [
+     0.9375,
+     0.0625,
+     46
+    ],
+    [
+     1.0,
+     0.5,
+     43
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.0,
+     0.0625,
+     51
+    ],
+    [
+     2.0625,
+     0.1875,
+     54
+    ],
+    [
+     2.25,
+     0.25,
+     55
+    ],
+    [
+     2.5,
+     0.1875,
+     53
+    ],
+    [
+     2.6875,
+     0.0625,
+     51
+    ],
+    [
+     2.75,
+     0.1875,
+     50
+    ],
+    [
+     2.9375,
+     0.0625,
+     48
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c09",
+   "nombre": "a contratiempo",
+   "desde": 33,
+   "hasta": 36,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c09.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 1,
+    "armonía": 1
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 18,
+   "ic_medio": 3.07811153815565,
+   "z_ic": -1.2418716688080627,
+   "ic_stm": 3.929735663137664,
+   "z_stm": -0.2990892389992212,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 2,
+     "pulso": 4.5,
+     "nota": "Re3",
+     "ic": 6.28,
+     "metrica": "débil"
+    },
+    {
+     "compas": 4,
+     "pulso": 1.0,
+     "nota": "Si♭2",
+     "ic": 6.99,
+     "metrica": "fuerte"
+    }
+   ],
+   "cadencias": [],
+   "terceras": 22.22222222222222,
+   "celulas": 50.0,
+   "celulas_exactas": 37.5,
+   "umbrales_tema": {
+    "terceras": 36.944444444444436,
+    "celulas": 0.0,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 19.047619047619047,
+    "celulas": 42.10526315789474
+   },
+   "ambito": 12,
+   "ambito_txt": "Sol2–Sol3",
+   "culminacion": {
+    "nota": "Sol3",
+    "compas": 3,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.55
+   },
+   "dist_estilo": 0.164,
+   "estilo_fuera": [
+    "notas seguidas en la misma dirección (media) 4,5",
+    "% intervalos: grado conjunto 77,8",
+    "% notas de ½ pulso 42,1"
+   ],
+   "anomalias": [],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.125,
+     0.0625,
+     46
+    ],
+    [
+     0.1875,
+     0.0625,
+     49
+    ],
+    [
+     0.25,
+     0.375,
+     50
+    ],
+    [
+     0.625,
+     0.125,
+     48
+    ],
+    [
+     0.75,
+     0.125,
+     46
+    ],
+    [
+     0.875,
+     0.125,
+     45
+    ],
+    [
+     1.0,
+     0.375,
+     43
+    ],
+    [
+     1.375,
+     0.125,
+     45
+    ],
+    [
+     1.5,
+     0.25,
+     46
+    ],
+    [
+     1.875,
+     0.125,
+     50
+    ],
+    [
+     2.125,
+     0.0625,
+     51
+    ],
+    [
+     2.1875,
+     0.0625,
+     54
+    ],
+    [
+     2.25,
+     0.375,
+     55
+    ],
+    [
+     2.625,
+     0.125,
+     53
+    ],
+    [
+     2.75,
+     0.125,
+     51
+    ],
+    [
+     2.875,
+     0.125,
+     50
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c10",
+   "nombre": "de la cuerda Do a la Sol (X' grave)",
+   "desde": 37,
+   "hasta": 40,
+   "compila": true,
+   "ly": "obras/2026-12-14-csardas/cuaderno/csardas-c10.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "paralelas": 2,
+    "apoyatura": 2,
+    "armonía": 1,
+    "melodía": 2
+   },
+   "otros_avisos_txt": [
+    "[paralelas] 8.as paralelas entre Violonchelo y la voz superior del piano: La2/La4 → Sol2/Sol4 (c. 4).",
+    "[apoyatura] c. 3 (iv64, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (Do4) en otra voz.",
+    "[apoyatura] c. 4 (VII, Sol menor): la apoyatura Si♭2 (Violonchelo) suena a la vez que su nota de resolución (La4) en otra voz.",
+    "[armonía] c. 4 (i, Sol menor): falta la 3.ª del acorde (Si♭); suena Re–Sol.",
+    "[melodía] Violonchelo: la nota más aguda (Re3) aparece en 2 lugares (c. 1, 3): el culminante no es único.",
+    "[melodía] Solo el 35 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[paralelas] 8.as paralelas con una voz interior: Fa4/Fa1 → Sol4/Sol1 (c. 4)."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 19,
+   "ic_medio": 3.122370976740946,
+   "z_ic": -1.0115408976057636,
+   "ic_stm": 3.8801875451823866,
+   "z_stm": -0.32360523872096764,
+   "ref_k": 20,
+   "picos": [],
+   "cadencias": [],
+   "terceras": 22.22222222222222,
+   "celulas": 28.571428571428573,
+   "celulas_exactas": 28.571428571428573,
+   "umbrales_tema": {
+    "terceras": 36.30030959752322,
+    "celulas": 4.117647058823531,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 21.05263157894737,
+    "celulas": 35.294117647058826
+   },
+   "ambito": 12,
+   "ambito_txt": "Re2–Re3",
+   "culminacion": {
+    "nota": "Re3",
+    "compas": 1,
+    "pulso": 3.0,
+    "veces": 2,
+    "posicion": 0.12
+   },
+   "dist_estilo": 0.092,
+   "estilo_fuera": [
+    "notas seguidas en la misma dirección (media) 4,2",
+    "% intervalos: grado conjunto 72,2",
+    "% intervalos: 4.ª–6.ª 0,0"
+   ],
+   "anomalias": [
+    "IC del cierre de frase (F5) 1,90 (p4)",
+    "nPVI de los IOI 82,00 (p100)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.25,
+     43
+    ],
+    [
+     0.25,
+     0.0625,
+     46
+    ],
+    [
+     0.3125,
+     0.1875,
+     49
+    ],
+    [
+     0.5,
+     0.25,
+     50
+    ],
+    [
+     0.75,
+     0.125,
+     48
+    ],
+    [
+     0.875,
+     0.125,
+     46
+    ],
+    [
+     1.0,
+     0.1875,
+     45
+    ],
+    [
+     1.1875,
+     0.0625,
+     43
+    ],
+    [
+     1.25,
+     0.25,
+     43
+    ],
+    [
+     1.875,
+     0.125,
+     38
+    ],
+    [
+     2.0,
+     0.0625,
+     39
+    ],
+    [
+     2.0625,
+     0.1875,
+     42
+    ],
+    [
+     2.25,
+     0.25,
+     43
+    ],
+    [
+     2.5,
+     0.1875,
+     46
+    ],
+    [
+     2.6875,
+     0.0625,
+     48
+    ],
+    [
+     2.75,
+     0.1875,
+     50
+    ],
+    [
+     2.9375,
+     0.0625,
+     48
+    ],
+    [
+     3.0,
+     0.1875,
+     46
+    ],
+    [
+     3.1875,
+     0.0625,
+     45
+    ],
+    [
+     3.25,
+     0.75,
+     43
+    ]
+   ],
+   "u": 0.25
+  }
+ ],
+ "distancias": {
+  "c01|c02": {
+   "contorno": 0.047,
+   "ritmo": 0.352,
+   "intervalos": 0.459,
+   "total": 0.286
+  },
+  "c01|c03": {
+   "contorno": 0.121,
+   "ritmo": 0.587,
+   "intervalos": 0.617,
+   "total": 0.442
+  },
+  "c01|c04": {
+   "contorno": 0.12,
+   "ritmo": 0.42,
+   "intervalos": 0.72,
+   "total": 0.42
+  },
+  "c01|c05": {
+   "contorno": 0.363,
+   "ritmo": 0.725,
+   "intervalos": 0.844,
+   "total": 0.644
+  },
+  "c01|c06": {
+   "contorno": 0.434,
+   "ritmo": 0.529,
+   "intervalos": 0.533,
+   "total": 0.498
+  },
+  "c01|c07": {
+   "contorno": 0.014,
+   "ritmo": 0.738,
+   "intervalos": 0.529,
+   "total": 0.427
+  },
+  "c01|c08": {
+   "contorno": 0.006,
+   "ritmo": 0.229,
+   "intervalos": 0.319,
+   "total": 0.185
+  },
+  "c01|c09": {
+   "contorno": 0.026,
+   "ritmo": 0.62,
+   "intervalos": 0.467,
+   "total": 0.371
+  },
+  "c01|c10": {
+   "contorno": 0.417,
+   "ritmo": 0.406,
+   "intervalos": 0.544,
+   "total": 0.456
+  },
+  "c02|c03": {
+   "contorno": 0.184,
+   "ritmo": 0.48,
+   "intervalos": 0.651,
+   "total": 0.438
+  },
+  "c02|c04": {
+   "contorno": 0.18,
+   "ritmo": 0.284,
+   "intervalos": 0.747,
+   "total": 0.404
+  },
+  "c02|c05": {
+   "contorno": 0.254,
+   "ritmo": 0.696,
+   "intervalos": 0.826,
+   "total": 0.592
+  },
+  "c02|c06": {
+   "contorno": 0.408,
+   "ritmo": 0.428,
+   "intervalos": 0.582,
+   "total": 0.473
+  },
+  "c02|c07": {
+   "contorno": 0.046,
+   "ritmo": 0.689,
+   "intervalos": 0.568,
+   "total": 0.434
+  },
+  "c02|c08": {
+   "contorno": 0.041,
+   "ritmo": 0.204,
+   "intervalos": 0.344,
+   "total": 0.196
+  },
+  "c02|c09": {
+   "contorno": 0.018,
+   "ritmo": 0.515,
+   "intervalos": 0.462,
+   "total": 0.332
+  },
+  "c02|c10": {
+   "contorno": 0.476,
+   "ritmo": 0.309,
+   "intervalos": 0.506,
+   "total": 0.43
+  },
+  "c03|c04": {
+   "contorno": 0.147,
+   "ritmo": 0.477,
+   "intervalos": 0.695,
+   "total": 0.44
+  },
+  "c03|c05": {
+   "contorno": 0.411,
+   "ritmo": 0.528,
+   "intervalos": 0.79,
+   "total": 0.576
+  },
+  "c03|c06": {
+   "contorno": 0.522,
+   "ritmo": 0.385,
+   "intervalos": 0.633,
+   "total": 0.513
+  },
+  "c03|c07": {
+   "contorno": 0.124,
+   "ritmo": 0.762,
+   "intervalos": 0.565,
+   "total": 0.484
+  },
+  "c03|c08": {
+   "contorno": 0.119,
+   "ritmo": 0.529,
+   "intervalos": 0.631,
+   "total": 0.426
+  },
+  "c03|c09": {
+   "contorno": 0.154,
+   "ritmo": 0.401,
+   "intervalos": 0.533,
+   "total": 0.362
+  },
+  "c03|c10": {
+   "contorno": 0.413,
+   "ritmo": 0.443,
+   "intervalos": 0.647,
+   "total": 0.501
+  },
+  "c04|c05": {
+   "contorno": 0.339,
+   "ritmo": 0.589,
+   "intervalos": 0.779,
+   "total": 0.569
+  },
+  "c04|c06": {
+   "contorno": 0.415,
+   "ritmo": 0.395,
+   "intervalos": 0.727,
+   "total": 0.513
+  },
+  "c04|c07": {
+   "contorno": 0.132,
+   "ritmo": 0.694,
+   "intervalos": 0.718,
+   "total": 0.515
+  },
+  "c04|c08": {
+   "contorno": 0.126,
+   "ritmo": 0.372,
+   "intervalos": 0.735,
+   "total": 0.411
+  },
+  "c04|c09": {
+   "contorno": 0.165,
+   "ritmo": 0.479,
+   "intervalos": 0.707,
+   "total": 0.45
+  },
+  "c04|c10": {
+   "contorno": 0.423,
+   "ritmo": 0.33,
+   "intervalos": 0.766,
+   "total": 0.506
+  },
+  "c05|c06": {
+   "contorno": 0.305,
+   "ritmo": 0.39,
+   "intervalos": 0.848,
+   "total": 0.515
+  },
+  "c05|c07": {
+   "contorno": 0.343,
+   "ritmo": 0.739,
+   "intervalos": 0.837,
+   "total": 0.64
+  },
+  "c05|c08": {
+   "contorno": 0.346,
+   "ritmo": 0.695,
+   "intervalos": 0.813,
+   "total": 0.618
+  },
+  "c05|c09": {
+   "contorno": 0.287,
+   "ritmo": 0.431,
+   "intervalos": 0.786,
+   "total": 0.501
+  },
+  "c05|c10": {
+   "contorno": 0.582,
+   "ritmo": 0.604,
+   "intervalos": 0.785,
+   "total": 0.657
+  },
+  "c06|c07": {
+   "contorno": 0.453,
+   "ritmo": 0.683,
+   "intervalos": 0.514,
+   "total": 0.55
+  },
+  "c06|c08": {
+   "contorno": 0.443,
+   "ritmo": 0.407,
+   "intervalos": 0.551,
+   "total": 0.467
+  },
+  "c06|c09": {
+   "contorno": 0.416,
+   "ritmo": 0.428,
+   "intervalos": 0.612,
+   "total": 0.485
+  },
+  "c06|c10": {
+   "contorno": 0.384,
+   "ritmo": 0.285,
+   "intervalos": 0.561,
+   "total": 0.41
+  },
+  "c07|c08": {
+   "contorno": 0.008,
+   "ritmo": 0.65,
+   "intervalos": 0.525,
+   "total": 0.395
+  },
+  "c07|c09": {
+   "contorno": 0.02,
+   "ritmo": 0.765,
+   "intervalos": 0.512,
+   "total": 0.432
+  },
+  "c07|c10": {
+   "contorno": 0.476,
+   "ritmo": 0.677,
+   "intervalos": 0.567,
+   "total": 0.573
+  },
+  "c08|c09": {
+   "contorno": 0.025,
+   "ritmo": 0.608,
+   "intervalos": 0.452,
+   "total": 0.362
+  },
+  "c08|c10": {
+   "contorno": 0.455,
+   "ritmo": 0.248,
+   "intervalos": 0.536,
+   "total": 0.413
+  },
+  "c09|c10": {
+   "contorno": 0.456,
+   "ritmo": 0.543,
+   "intervalos": 0.518,
+   "total": 0.506
+  }
+ },
+ "finalistas": [
+  "c01",
+  "c03",
+  "c06"
+ ],
+ "eleccion": "distancia mínima entre ellos 0,44, suma 1,45 (de 20 combinaciones de 6 candidatos válidos)"
+}

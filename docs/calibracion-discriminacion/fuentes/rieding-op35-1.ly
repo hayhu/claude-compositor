@@ -1,0 +1,15 @@
+\version "2.24.0"
+% Banco de discriminación: O. Rieding, Concierto en si menor op. 35, movimiento 1 (envoltorio como
+% repertorio/corpus/rieding-op35-allegro.ly; la fuente no fija el metrónomo: 4 = 112, editorial).
+\include "../../../repertorio/corpus/corpus.ily"
+\include "recortar.ly"
+\include "../../../repertorio/corpus/fuentes-convertidas/rieding-op35/rieding_opus_35-lys/rieding_opus_35_violin.ly"
+\include "../../../repertorio/corpus/fuentes-convertidas/rieding-op35/rieding_opus_35-lys/rieding_opus_35_piano.ly"
+fuente = \desplegar \renombrarPentagramas #'(("RHOne" . "piano-der") ("LHOne" . "piano-izq")) <<
+  \new Staff = "violin" { \tempo 4 = 112 \quitarTempos \violinOne }
+  \new PianoStaff <<
+    \new Staff = "RHOne" \quitarTempos \pianoRHOne
+    \new Staff = "LHOne" \pianoLHOne
+  >>
+>>
+\score { \fuente \layout { } \midi { } }

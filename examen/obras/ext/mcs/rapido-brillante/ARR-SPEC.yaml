@@ -1,0 +1,138 @@
+# ARR-SPEC del encargo «rapido-brillante» rellenada siguiendo mc-workflow S0–S5 (15-12-2026).
+# Skills cargadas, en orden (leídas enteras para lento-chelo; se releen las secciones que tocan): mc-workflow → mc-form
+#   (rondó: estribillo-episodio-estribillo) → mc-development → mc-melody → mc-harmony → mc-modulation (cojín V7 y
+#   nota característica) → mc-counterpoint → mc-arrangement-arch → mc-texture-layering → mc-orchestration (violín:
+#   cuerdas, cruces) → mc-symbolic-score → mc-ai-tell-audit (S7).
+# Encargo: Allegro brillante para violín y piano; la mayor, 2/4, negra = 132, sin anacrusa, 40–48 compases; primera
+#   página de un rondó: estribillo 16, episodio 16 en mi mayor o fa# menor, vuelta del estribillo 16 que cierra en la
+#   tónica; brillo del violín (cruces de cuerda, staccato, escalas) con un tema que se pueda cantar; primer romanticismo.
+
+spec_version: "1.0"
+
+meta:
+  title: "Rondó en la mayor (mcs)"
+  style_layer: ""
+  style_layers: []
+  fusion_note: ""
+  key: "A major"
+  mode: ""
+  meter: "2/4"
+  tempo: 132
+  target_duration: "0:44"        # 48 compases x 2 / 132 x 60 = 43,6 s
+  deliverable: [abc, midi, musicxml]
+  upstream:
+    brief: "examen/obras/ext/encargos-ext.md, encargo rapido-brillante"
+    lyrics: {}
+    picture: {}
+
+intent:
+  one_thing: "Un estribillo que salta como una pelota (mi-do#-la-do#-mi) y que en la segunda frase se vuelve chispa en las cuatro cuerdas."
+  reference_pair:
+    - {track: "Weber - Rondo brillante (La gaîté) op. 62 / Hummel, rondós", borrow: "solo el estribillo en corcheas con piano a contratiempo (um-pa) y el periodo de 8 + 8"}
+    - {track: "Mendelssohn - Concierto para violín op. 64, finale", borrow: "solo los cruces de cuerda en semicorcheas (bariolage) del violín como segunda frase del tema y el arpegio por las cuatro cuerdas antes de la vuelta"}
+  listener_situation: "concierto, primera audición; el estribillo se tiene que poder cantar al salir"
+  emotional_arc:
+    - {section: R1, mood: "alegría que salta", value: 5}
+    - {section: E1, mood: "cantabile en mi mayor, el piano corre por debajo", value: 4}
+    - {section: T,  mood: "carrerilla: escalas y arpegio hasta mi6", value: 8}
+    - {section: R2, mood: "vuelta en f con otro piano; giro: el final se dispara en cruces", value: 7}
+
+material:
+  motif: "Célula de un compás en corcheas con dos semicorcheas en la parte 1 y 1/2: quinta-tercera-fundamental-tercera-quinta (mi5-do#5-la4-do#5-mi5), botando; respuesta con salto a la octava (la5) y bajada por grados."
+  motif_abc: "L:1/16\ne2 cA c2 e2 | a4 g2 f2"
+  character: "brillante, saltarín, cantable"
+  stated_in: [R1]
+  development_mode: "加工处理 (elaboración): aumentación de la cabeza en E1, fragmentación en semicorcheas (cruces) en R1 y R2"
+
+form:
+  - {id: R1, name: "Chorus",     bars: 16, start_bar: 1,  harmony: "|I |I |V7 |I |IV |I |V7/V |V |I |I |IV |V7 |I |IV ii |I V7 |I V7/V |", harmony_letters: "|A |A |E7 |A |D |A |B7 |E |A |A |D |E7 |A/C# |D Bm |A/E E7 |A B7 |", melody_register: "中高", development: "statement (8) + repeat+vary (8)", energy: 5, events: [violin_in, piano_in], note: "Key=A. Antecedente a semicadencia con V7/V (c. 7); consecuente: la cabeza invertida (c. 9), cruces de cuerda en semicorcheas (c. 11-14), cadencia perfecta (c. 16); B7 en la parte 2 del c. 16 = cojín V7 de mi (mc-modulation)"}
+  - {id: E1, name: "Verse",      bars: 12, start_bar: 17, harmony: "|I |I |IV |V7 |I |vi |V7/V |V V7 |I |IV V7 |I |V7 |", harmony_letters: "|E |E/G# |A |B7 |E |C#m |F#7 |B B7 |E |A B7 |E |B7 |", melody_register: "中", development: "augment + vary + fragment", energy: 4, events: [piano_alberti_in], note: "Key=E. Entrada en corte; la cabeza del tema en negras (si4-mi5); color fuera de tono F#7 (V7/V); el piano toma las semicorcheas (Alberti) y en c. 25 cede: el violín sube en escala y cruza cuerdas"}
+  - {id: T,  name: "Pre-Chorus", bars: 4,  start_bar: 29, harmony: "|V7 |V7 |V7 |V7 |", harmony_letters: "|E7 |E7 |E7 |E7 |", melody_register: "高", development: "fragment + extend", energy: 8, events: [piano_out_c32], note: "Key=A. Vuelta planificada: mi mayor se vuelve V7 de la al aparecer re natural (nota característica, c. 29); arpegio por las cuatro cuerdas (c. 30), cima mi6 (c. 31 = 0,65 de la obra) y escala abajo; el piano calla en c. 32"}
+  - {id: R2, name: "Chorus",     bars: 16, start_bar: 33, harmony: "|I |I |V7 |I |IV |I |V7/V |V |I |I |IV |V7 |I |IV ii |I V7 |I |", harmony_letters: "|A |A |E7 |A |D |A |B7 |E |A |A |D |E7 |A/C# |D Bm |A/E E7 |A |", melody_register: "中高", development: "recap (dynamic)", energy: 7, events: [], note: "Key=A. Recap dinámico: el piano cambia de textura (Alberti en semicorcheas en la izquierda, acordes en la parte en la derecha), el gancho vuelve en octavas (c. 36), el c. 47 pasa a cruces y el final es un acorde de tres cuerdas"}
+
+arrangement:
+  roster:
+    - {id: violin, instrument: "violín solista, arco; cuerdas La y Mi en el estribillo, Re y La en el episodio", midi: {program: 40, bank: 0, channel: 1}, role: "旋律", band: "mi4–mi6", entry: R1, exit: end, note: "cruces de cuerda en c. 11-14, 26-29 y 43-47; escalas en c. 25 y 31; arpegio de cuatro cuerdas en c. 30"}
+    - {id: piano_der, instrument: "piano, mano derecha", midi: {program: 0, bank: 0, channel: 2}, role: "律动 + 记忆点", band: "re#3–do#5", entry: R1, exit: end, note: "a contratiempo en R1; Alberti (octava 3) en E1; acordes en la parte en R2; calla en c. 32"}
+    - {id: piano_izq, instrument: "piano, mano izquierda", midi: {program: 0, bank: 0, channel: 2}, role: "低频", band: "mi1–mi3", entry: R1, exit: end, note: "bajo en la parte en R1; bajo largo en E1; Alberti en semicorcheas en R2"}
+  depth_map: {violin: 前景, piano_der: 中景, piano_izq: 后景}
+  bass_kick_relation: {mode: "n/a", detail: "sin batería"}
+  spectrum_budget:
+    - {band: "300-1000 Hz", owner: violin, competitors: [piano_der], resolution: "错开音区: los acordes de la derecha se quedan entre do#4 y la4 (en E1, en la octava 3) mientras el violín va de mi5 a re6"}
+  energy_curve: {R1: 5, E1: 4, T: 8, R2: 7}
+  subtraction_events:
+    - {at: {section: T, bar_offset: 3}, what: "el piano calla un compás; el violín solo (si4-do#5-re5)", why: "vaciar antes de la vuelta del estribillo (silencio antes del color nuevo)"}
+    - {at: {section: E1, bar_offset: 8}, what: "el Alberti de la derecha se corta en acordes a contratiempo", why: "ceder el registro y el movimiento al violín, que pasa a las semicorcheas"}
+  hooks:
+    vocal_hook: {where: "", shape: ""}
+    arrangement_hook:
+      what: "cuatro semicorcheas del piano que suben por grados hacia la nota siguiente en la mitad 2 del compás (mi4-la4 en c. 4; si3-mi4 en c. 24, que desemboca en la escala del violín; en octavas en c. 36)"
+      first_at: R1
+      recurs_at: [E1, R2]
+      abc: "L:1/16\nz2 [CEA]2 EFGA"
+  groove:
+    feel: "2/4 straight"
+    push_pull:
+      - {part: violin, offset_ms: 0, note: "el staccato y el empuje no se pueden llevar: la conversión cuantiza y no lleva articulación (exención 11)"}
+    fill_policy:
+      bars: []
+      rationale: "sin batería: no hay fills (exención 10)"
+
+vocal: {}
+
+mix_intent:
+  mood: "brillante, violín delante, piano ligero"
+  sound_stage: [{id: violin, pan: -10, depth: 前景}, {id: piano_der, pan: 10, depth: 中景}, {id: piano_izq, pan: 10, depth: 后景}]
+  ducking_map:
+    - {section: E1, who_yields: piano_der, band: "300-1000 Hz", to: violin}
+  dynamics:
+    target_DR_dB: 10
+    notes: ["E1 (p) >= 6 dB por debajo de T (f-ff)"]
+  width_map: {R1: medio, E1: estrecho, T: ancho, R2: ancho}
+  loudness_target: "-18 LUFS integrated"
+
+render:
+  suno: {style_prompt: "", exclude: [], knobs: {model: "", weirdness: "", style_influence: ""}}
+  yue: {abc: "", genre_tags: "", structure: [], ref_audio: null}
+  midi:
+    instrument_map: {violin: {name: "GM Violin", program: 40, bank: 0, channel: 1}, piano_der: {name: "GM Acoustic Grand", program: 0, bank: 0, channel: 2}, piano_izq: {name: "GM Acoustic Grand", program: 0, bank: 0, channel: 2}}
+  musicxml: {lead_sheet: false, parts: [violin, piano_der, piano_izq]}
+  chordpro: {transpose: 0}
+
+checks:
+  self_audit:
+    - "#1 intent: cuatro campos; reference_pair = 2 con 'borrow' concreto y distinto -> OK"
+    - "#2 start_bar encadenados 1, 17, 29, 33 (+16 = 49 = fin) -> OK"
+    - "#3 E1 = 12 y T = 4 no son múltiplos de 8 -> OK"
+    - "#4 claves de energy_curve == ids de form (R1, E1, T, R2) -> OK"
+    - "#5 la energía baja de R1 (5) a E1 (4) y de T (8) a R2 (7) -> OK"
+    - "#6 subtraction_events = 2 -> OK"
+    - "#7 todos con entry; ninguno sale antes de end -> exención 7"
+    - "#8 arrangement_hook.what no vacío -> OK"
+    - "#9 R1 trae V7/V (B7); E1 trae F#7 (V7/V de mi) y la modulación; T trae re natural (vuelta) -> OK"
+    - "#10 fill_policy vacío -> EXENCIÓN (sin batería)"
+    - "#11 push_pull sin offset distinto de 0 -> EXENCIÓN (la conversión cuantiza)"
+    - "#12 width_map con 3 valores -> OK"
+    - "#13 style_prompt vacío -> EXENCIÓN (entrega simbólica)"
+    - "#14 43,6 s frente a 0:44 -> OK"
+    - "#15, #16 sin voz -> se saltan"
+    - "#17 un solo estilo -> no aplica"
+    - "#18 motif, stated_in y development llenos; ningún new; recap en R2 -> OK"
+    - "#19 cifrados ASCII del conjunto cerrado (7, m, /bajo) -> OK"
+    - "#20 key 'A major'; nombres del conjunto cerrado (estribillo = Chorus, episodio = Verse, vuelta = Pre-Chorus); at estructurado -> OK con exención de nomenclatura"
+    - "[x] one_thing es una frase"
+    - "[x] los dos referentes prestan cosas distintas"
+    - "[x] el gancho se tararea sin partitura (estribillo mi-do#-la-do#-mi)"
+    - "[x] T en registro alto frente a E1 medio"
+    - "[x] silencio a propósito: el piano calla en c. 32"
+    - "[x] contraste estribillo/episodio en 4 de 6 elementos (mc-form): registro, densidad (el piano toma el movimiento), carácter rítmico (negras frente a corcheas), dónde empieza la frase"
+    - "[x] mc-melody: ningún salto mayor de 6.ª dentro de frase (se corrigió mi5 -> re6 del c. 4-5 y re5 -> mi4 del c. 29-30); cima única mi6 en c. 31 (0,65); ámbito mi4–mi6 = 2 octavas; cierres: c. 8 en 5.º, c. 16 y c. 48 en tónica"
+    - "[x] mc-melody: ninguna frase literal 3 veces (c. 1-4 = c. 33-36; c. 9-10 varía la cabeza)"
+  exemptions:
+    - {lint: 7, reason: "dúo que acaba con los dos instrumentos; la salida temprana la hace un papel: el Alberti de la derecha se corta en c. 25 y el piano calla en c. 32"}
+    - {lint: 10, reason: "pieza sin batería: no hay fills"}
+    - {lint: 11, reason: "notas_a_ly cuantiza y no lleva articulaciones: el staccato y el empuje quedan para el intérprete"}
+    - {lint: 13, reason: "entrega simbólica (ABC -> notas.json -> LilyPond); no se compila prompt de Suno"}
+    - {lint: 20, reason: "nombres pop forzados por el conjunto cerrado: estribillo = Chorus (ids R1, R2), episodio = Verse (E1), vuelta = Pre-Chorus (T); el episodio del encargo son E1 + T (16 compases)"}
+
+messages: []

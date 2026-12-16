@@ -1,0 +1,6 @@
+\version "2.24.4"
+\include "compositor.ly"
+\header { title = "Tema" tagline = ##f }
+\paper { #(set-paper-size "a4") }
+global = { \key d \minor \time 6/8 }
+marcas = { \tempo 4. = 50 s2.*16 \bar "|." }

@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: En A, el grupeto del c. 1 (F#4-G#4-F#4-E#4) genera toda la secuencia descendente de los c. 5-8, sobre un bajo que baja por semitonos (A3-G3-F3-Eb3) con séptimas de dominante encadenadas: es una progresión cromática real, con conducción de voces, muy de mazurca romántica. En B, esa misma secuencia (c. 5-8) se queda sin bajo, con acordes que flotan, y se trocea en síncopas ligadas; además, el f súbito del c. 5 no se ha preparado. B tiene a su favor la variación ornamental del c. 10 y una cima más alta en los c. 13-14 (G5-F5), pero acaba con el tónico en primera inversión (A2 en el bajo, c. 16), un final débil, mientras que A cierra en la tónica con movimiento paralelo en las dos manos (c. 16), aunque repite tal cual los c. 13-14 y casi tal cual los c. 9-12.
+Qué la decide: la secuencia cromática de los c. 5-8, motívica y con bajo real en A, frente a la versión fragmentada y sin bajo de B.
+¿Reconoces alguna?: A (me recuerda a Chopin, la Mazurca op. 6 n.º 1 en fa sostenido menor, por el grupeto C#5-D#5-C#5-B#4 y la secuencia descendente; no estoy seguro)

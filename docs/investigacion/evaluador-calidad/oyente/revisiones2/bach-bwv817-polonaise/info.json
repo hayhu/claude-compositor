@@ -1,0 +1,12 @@
+{
+ "id": "bach-bwv817-polonaise",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "45",
+  "46",
+  "47",
+  "48"
+ ],
+ "cambios": "Cambios: c. 45–48 (cierre final; antes era una copia literal de c. 29–32, sin clímax propio y con una cadencia débil). c. 45: se mantiene la ligadura de B4 que viene de c. 44. La escala ya no gira sobre sí misma como en c. 29, sino que sube hasta A5 y se apoya en F#5 sobre el V. Así arranca el impulso final (<). c. 46: el clímax de toda la pieza, C#6 sobre IV (A) en el tiempo 2 y marcado f. El bajo pasa a ser funcional (vi – IV – V7) en lugar del arpegio ambiguo C#4/E3/D#4. c. 47: preparación cadencial clara, I6 – ii6 – 6/4 cadencial, con bajo por grados G#–A–B y movimiento contrario entre las voces extremas. Sustituye a la vuelta débil hacia V/V del original. c. 48: cadencia perfecta V7–I. La melodía final F#5–D#5–E5 retoma literalmente el motivo de c. 2 y c. 10, así que la pieza cierra con su propia idea inicial. El bajo B2–A3 da la séptima de dominante antes de la tónica.",
+ "intento": 1
+}

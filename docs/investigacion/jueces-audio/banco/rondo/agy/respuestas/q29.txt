@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve y vivaz para violín y piano (alrededor de 2:20), interpretada con timbres muestreados/sintéticos en una acústica muy seca y cercana. 1. Forma: estructura ternaria/conciertante con coda: exposición brillante en modo mayor A1 (0:00–0:24) y continuación enérgica A2 (0:24–0:49); sección central contrastante B con transición arpegiada (0:49–0:57), núcleo lírico en modo menor (0:57–1:09) y puente de arpegios centelleantes (1:09–1:17); impulso de desarrollo hacia el clímax (1:17–1:38); reexposición abreviada del tema principal A' (1:38–1:46) que, en lugar de repetir A2, se desvía hacia un episodio solista tipo cadencia del violín (1:46–1:58), un breve recuerdo lírico agudo (1:58–2:07) y una coda virtuosística (2:07–2:19). 2. Melodía principal: arranca en 0:00 con un motivo rítmico-melódico ágil de tres notas cortas repetidas seguidas de un giro ornamentado descendente y luminoso; tiene cimas parciales hacia 0:15–0:19 y 0:48–0:49, y alcanza su cima absoluta en la nota aguda sostenida del clímax en 1:30–1:33. 3. Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica y cadencial (no es estático) y el acompañamiento cambia por sección: acordes ligeros y articulados en A1 (0:00–0:24), más activos y fluidos en A2 (0:24–0:49), arpegios amplios y acordes sostenidos en B (0:49–1:09), figuración ondulante en 1:09–1:17, acordes densos de apoyo hacia 1:30–1:36, casi ausencia/acompañamiento mínimo en la cadencia del violín (1:46–1:58) y acordes firmes en la coda (2:07–2:19). 4. Contraste: fuerte y real en ritmo (danzable y staccato en A frente a valores largos y cantables en B), registro (medio-agudo brillante en A, medio-grave cálido en 0:57–1:09, sobreagudo en 1:30–1:33), tonalidad (mayor luminoso a menor expresivo en 0:57 y retorno al mayor en 1:38) y textura (diálogo acompañado, canto arpegiado, clímax denso y pasaje solista con dobles cuerdas). 5. Clímax: se sitúa en 1:30–1:33 y se prepara en dos etapas: acumulación armónica con arpegios rápidos (1:09–1:17) y escalada secuencial ascendente del violín en pulso motor (1:17–1:30), resolviendo en un descenso expresivo (1:33–1:37). Producción: mezcla clara pero muy seca, con mínima reverberación en las pausas (0:21–0:24, 1:37, 1:52 y final en 2:19) y un violín cercano con arista algo metálica/sintética.",
+    "B": "Es exactamente la misma composición y la misma ejecución/secuencia que A (mismas notas, tempo, articulación, dinámica y duración aproximada de 2:20), pero con una producción distinta. 1. Forma: idéntica a A, con A1 (0:00–0:24), A2 (0:24–0:49), sección B lírica en modo menor con transición previa y puente arpegiado posterior (0:49–1:17), escalada y clímax (1:17–1:38), regreso abreviado de A' (1:38–1:46) seguido del desvío en cadencia solista con dobles cuerdas (1:46–1:58), frase lírica aguda (1:58–2:07) y coda rápida (2:07–2:19). 2. Melodía principal: mismo motivo brillante de tres notas repetidas con giro ornamentado en 0:00–0:08 y misma cima absoluta en 1:30–1:33. 3. Bajo y acompañamiento: exactamente la misma conducción armónica direccional del bajo y los mismos cambios de escritura pianística entre secciones. 4. Contraste: idéntico contraste estructural de ritmo, registro, modo mayor/menor y textura entre la danza brillante inicial, el canto en menor (0:57–1:09), el clímax (1:30–1:33) y la cadencia solista (1:46–1:58). 5. Clímax: idéntica preparación (1:09–1:30) y cumbre en 1:30–1:33 con descenso hasta 1:37. Producción: frente a la sequedad de A, B añade una reverberación de sala claramente audible que suaviza el timbre sintético del violín, da mayor cuerpo y resonancia al piano, integra mejor ambos instrumentos y deja colas acústicas naturales en las pausas y cadencias, aunque el origen muestreado sigue siendo perceptible."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "0:00–0:24 — Mismas notas y ritmo, pero B presenta mayor reverberación de sala y un violín algo menos áspero y menos seco que A",
+    "0:21–0:24 — En las breves pausas cadenciales de A1, el sonido en A se corta muy seco mientras en B se percibe la cola de reverberación de la sala",
+    "0:57–1:09 — En el tema lírico en modo menor, A expone un timbre de violín más crudo y seco; B funde mejor el violín con los acordes del piano gracias al ambiente más cálido y resonante",
+    "1:46–1:58 — En el pasaje solista con dobles cuerdas y notas agudas aisladas (1:51–1:53), B deja un halo acústico audible entre notas, mientras A suena muy cercano y seco",
+    "2:17–2:20 — En el acorde final, A decae con rapidez y poca cola, mientras B sostiene una resonancia de sala más larga y natural"
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "0:00–0:08 — Motivo principal muy perfilado (tres notas cortas + giro ornamentado) fácil de recordar",
+      "0:21–0:24 — Silencios puntuados donde se nota la sequedad acústica de la producción A",
+      "0:57–1:09 — Cambio real a modo menor, registro medio-grave, legato cantabile y ritmo armónico más amplio",
+      "1:09–1:33 — Preparación progresiva del clímax mediante arpegios de tensión y secuencias ascendentes hasta la nota aguda sostenida de 1:30–1:33",
+      "1:38–1:58 — Regreso abreviado del tema principal que evita la repetición literal al girar hacia una cadencia con dobles cuerdas del violín",
+      "2:07–2:19 — Coda virtuosística breve y resolutiva que mantiene el impulso hasta la cadencia final"
+    ],
+    "B": [
+      "0:00–0:08 — Exactamente el mismo motivo principal, pero integrado en un espacio acústico más resonante",
+      "0:21–0:24 — Cola de reverberación audible en las pausas, mejorando la sensación de sala respecto a A",
+      "0:57–1:09 — Mismo núcleo lírico en modo menor; la reverberación suaviza la arista sintética del violín y mejora la mezcla con el piano",
+      "1:09–1:33 — Misma preparación y cumbre climática bien ganada en 1:30–1:33",
+      "1:38–1:58 — Mismo retorno condensado de A' y desvío solista en dobles cuerdas (1:46–1:58), beneficiado por el ambiente más amplio",
+      "2:07–2:20 — Misma coda brillante, cerrando con un acorde final de decaimiento más natural en la sala"
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

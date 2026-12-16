@@ -1,0 +1,239 @@
+# ============================================================================
+# Plan de «Allegro brillante» (examen rapido-brillante, versión m29: método 2.4 + P1–P5, desde cero).
+# Validar:  python herramientas/validar_plan.py examen/obras/m29/rapido-brillante/plan.toml
+#
+# Cuentas del plan (F3), a mano:
+#   materiales (forma.materiales): a (estribillo) y b (copla). La retransición se hace con la cabeza de a. Ninguno
+#     se queda sin volver: b vuelve en B2 con el piano de portador. En 44 s, 2 materiales (el rondó entero tendría
+#     más episodios; esta es su primera página).
+#   compases de material ya oído (forma.vuelve): consecuente de A1 (c. 9–16, 8), B2 (c. 23–28, 6), la cabeza en la
+#     RT (c. 29–32, 4) y A2 (c. 33–48, 16): 34 de 48, el 71 % (≥ 2/3).
+#   el tema entero: A1 y A2 (2 veces); con la RT, el 75 % de la obra. La cabeza: c. 1, 9, 29, 30, 31, 33, 41, 46 (8).
+#   asimetría (forma.asimetria): A1 cuadrado (primera exposición, 8 + 8); B = 6 + 6 + 4 (RT); A2 = 8 + (4 + 1 + 3):
+#     el consecuente se desvía en el c. 43, se para en el silencio general del c. 45 y cierra en 3 c.
+#   densidad (rep.densidad, rondó ≤ 3 por 32 c.): la presentación de 4 c. (c. 1–4) suena en c. 1, 9, 33 y 41, nunca
+#     idéntica en todas las capas (c. 9: la m.d. imita; c. 33: pedal y capa de semicorcheas; c. 41: el bajo de A1
+#     con la capa rápida y la m.d. en octavas).
+#   regresos que menguan (forma.regresos-menguan): el encargo fija 16 + 16; A2 se comprime por dentro (el
+#     consecuente pierde su continuación y la cambia por la subida, el silencio y la cadencia).
+#   clímax: c. 47 de 48 (98 %; elegido con J2, 2–0, frente a la cima en el c. 46), en la llegada final del estribillo
+#     (en lo brillante, en la coda; aquí no hay coda: la cola de A2 hace de coda).
+#   Cad64 (cad.formula): solo en la llegada del clímax (c. 46). Sexta aumentada: una, c. 44.
+# ============================================================================
+
+[obra]
+titulo = "Allegro brillante"
+slug = "rapido-brillante"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "rondo"
+tonalidad = "la mayor"
+compas = "2/4"
+tempo = 132
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 0.73
+compases_totales = 48                # 0,73 × 132 ÷ 2 = 48 (forma.compases); el encargo da 40–48
+recurso_firma = "Silencio general (calderón) antes del clímax: el estribillo final se para en seco tras la sexta aumentada (c. 44–45) y la cabeza entra ff en la llegada (c. 46)"
+modo = "autonomo"
+version_metodo = 2                   # proc.version; nota: m29 = método 2.4 + técnicas de concepción P1–P5
+
+[concepto]
+imagen = "Danza de sombras a la luz de una hoguera"
+narrativa = """
+El estribillo baila a la luz del fuego: una célula de nota repetida y bordadura en semicorcheas, en staccato, que
+gira en torno al Do♯5 y salta como una chispa; el Sol♮ de la continuación es la primera sombra que pasa por delante
+de la llama. La copla, en fa♯ menor, es la sombra misma: el violín canta lento, con notas que cruzan la barra, y el
+piano chisporrotea debajo; en la segunda vuelta el piano toma el canto y el violín cruza las cuerdas en
+semicorcheas. Una retransición sin bajo deja la cabeza del tema sola en el aire hasta que el bajo vuelve con ella.
+El estribillo regresa con la misma melodía y otra danza debajo (una pedal y un bajo que sube); su consecuente se
+desvía, sube en escalas mientras el bajo baja por semitonos, se detiene en seco sobre la sexta aumentada y, tras el
+silencio, la cabeza estalla dos octavas arriba antes de cerrar.
+"""
+promesa = "El Sol♮ (♭7̂ de la mayor): 7.ª de V7/IV en el bajo de la continuación del tema (c. 5, 13; la melodía salta por encima, a La5), en la melodía por fin en el regreso (Sol5 sobre Do♯3, c. 37), fundamental de la napolitana en la cadencia de la copla (c. 27) y bajo de la cuña que abre el clímax (c. 43), donde por fin baja por semitonos hasta el Mi de la llegada"
+linea_fondo = "Do♯5 (3̂) prolongado en la presentación (c. 1–4) y su bordadura Si4 sobre V; la continuación sube a La5 (sobre el Sol♮ del bajo) y el período baja a 1̂ en el c. 16. En la copla, Do♯5 (5̂ de fa♯) baja por grados hasta Mi♯4. La cima La6 se guarda para el c. 47 (mel.cima, clim.registro)"
+
+[motivo]
+descripcion = "Nota repetida y bordadura en semicorcheas que gira en torno al Do♯5 (Do♯ Do♯–Re Do♯) y una chispa de 3.ª a contratiempo (Mi5); se reconoce por el ritmo corchea – dos semicorcheas – corchea – corchea (mel.motivo). Candidato A, el único de los tres que pasó el ancla (2 de 2 juicios válidos frente a dos finales reales; tematico.md)"
+ritmo = "corchea – semicorchea semicorchea – corchea – corchea"
+
+[climax]
+compas = 47
+descripcion = "Clímax de ruptura y registral: tras la cuña (el violín sube en escalas de semicorcheas mientras el bajo baja La–Sol♮–Fa♯–Fa♮, c. 43–44), la sexta aumentada con el Re♯6 del violín en calderón, el silencio general (c. 45) la cabeza del tema ff dos octavas arriba (Mi6, que resuelve el Re♯6) sobre el 6/4 cadencial (c. 46), que sube por grados Sol♯6–La6 a la cima: La6 en el tiempo fuerte del c. 47, retardo 4–3 sobre el V7; la capa de semicorcheas del piano sigue en la llegada (clim.caracter)"
+
+[[secciones]]
+id = "A1"
+funcion = "estribillo: período de 8 + 8, cuadrado (forma.exposicion-cuadrada); el antecedente es una oración (presentación 2 + 2, continuación que fragmenta, semicadencia); el consecuente repite la presentación y cambia la continuación y la cadencia (rep.inmediata)"
+inicio = 1
+fin = 16
+tonalidad = "la mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | V65 I | ii6 | V7 | I V42/IV | IV6 | ii6 viio7/V | SC:V | I | V65 I | ii6 | V7 | I V42/IV | IV6 | ii6 V7 | CAP:I"
+melodia = "violin"
+textura = "violín en corcheas y semicorcheas, staccato (spiccato), en las cuerdas La y Mi. Piano (P1 adaptado al 2/4 rápido: dos planos): el bajo en corcheas staccato o negras en la m.i. y, en la m.d., una línea propia a dos voces en negras (Mi4–La4) que se mueve cuando el violín repite o tiene la negra. En el consecuente (c. 9) la m.d. imita la célula una 8.ª abajo a medio compás (socio), hace eco de la bajada (c. 12) y vuelve a la línea en la cadencia"
+dinamica = "p leggiero; crescendo en la continuación (c. 5–6); f en la cadencia del c. 15–16"
+sorpresa = "El Sol♮ del bajo en la continuación (c. 5, 13): la primera sombra, que la obra explicará; la melodía la salta (La5)"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la2"
+grave = "re2"
+tipo = "grados"
+duo = "c. 1–2: el bajo se queda en La (oblicuo) mientras la célula gira; presentación T–D (I, ii6–V7); continuación: el bajo baja La–Sol♮–Fa♯ por grados (V42/IV–IV6) bajo la escala del violín que sube (contrario) y llega a Mi por Re–Re♯ (♯4 cromático: una vez en el período); el consecuente repite el bajo y cambia solo la llegada (ii65–V7–I)"
+
+[[secciones]]
+id = "B1"
+funcion = "copla en fa♯ menor, primera frase (6 c., 2 + 2 + 2: dos eslabones de la secuencia y la semicadencia con retardo 4–3), con su propio pie: blancas ligadas y negras que cruzan la barra (forma.b-pie-rapido)"
+inicio = 17
+fin = 22
+tonalidad = "fa sostenido menor"
+cadencia_final = "SC"
+tension = 4
+armonia = "i | i | iv | iio6 | iv6 V | SC:V"
+melodia = "violin"
+textura = "violín cantabile, legato, en las cuerdas Re y La (Fa♯4–Re5). Piano socio: pedal de Fa♯ en corcheas repetidas en la m.i. (c. 17–18) y, en la m.d., contestaciones en semicorcheas (la chispa del estribillo, en menor) en los huecos que deja la nota larga del violín (diálogo por miembros, P2)"
+dinamica = "p dolce, espressivo; regulador en cada eslabón"
+sorpresa = "La entrada en fa♯ menor sin modulación: el Fa♯ del bajo es la nota común con la IV6 del estribillo, y el piano contesta con la chispa en menor"
+
+[secciones.bajo]
+salida = "fa#2"
+meta = "do#2"
+grave = "si1"
+tipo = "pedal"
+duo = "pedal de Fa♯ dos compases (c. 17–18) bajo la nota larga del violín (oblicuo; se mueve la m.d. del piano); luego el bajo salta a Si1 y se queda (iv–iio6, nota repetida) mientras el violín baja por grados, y llega a Do♯ por Re (iv65–V); retardo 4–3 del violín (Fa♯–Mi♯) sobre el V del c. 22"
+
+[[secciones]]
+id = "B2"
+funcion = "copla, segunda frase: repite el bloque de B1 con el piano de portador (piano.portador) y el violín en cuerdas cruzadas; cambia la cadencia: la napolitana (la promesa) y la CAP en fa♯ menor (6 c., 4 + 2)"
+inicio = 23
+fin = 28
+tonalidad = "fa sostenido menor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "i | i iv64 | iv | iio6 | N6 V7 | CAP:i"
+melodia = "piano"
+textura = "el piano canta la copla en la m.d. (en 8.as Fa♯4–Re5 / Fa♯3–Re4, con una 3.ª interior), la m.i. con el bajo de B1 en negras; el violín acompaña por encima en semicorcheas de cuerdas cruzadas (bariolage con la cuerda Mi al aire), staccato ligero: el brillo del encargo"
+dinamica = "mf cantabile en el piano; el violín p, leggiero; crescendo hacia la napolitana"
+sorpresa = "La napolitana (Sol mayor en primera inversión, c. 27): el Sol♮ de la promesa, ahora como fundamental"
+cambia = "el portador (el piano canta y el violín hace la figuración en cuerdas cruzadas) y la cadencia (N6–V7–i en lugar de la semicadencia)"
+
+[secciones.bajo]
+salida = "fa#2"
+meta = "fa#2"
+grave = "si1"
+tipo = "pedal"
+duo = "repite el bajo de B1 (si la melodía repite, el bajo repite) y cambia solo la llegada: Si1 (N6) – Do♯2 – Fa♯2"
+repite_de = "B1"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición sobre V de la mayor (forma.retransicion): la cabeza del estribillo, liquidada en el violín y contestada por la m.d., con el bajo callado; el último compás es el c. 1 con una nota cambiada (Re en lugar de Do♯) que resuelve en el tema"
+inicio = 29
+fin = 32
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "vi | V65/V | V7 | SC:V7"
+melodia = "violin"
+textura = "sin bajo desde el c. 30 (rasgo 1 del andamio): el violín liquida la cabeza (2 eslabones y el 3.º roto, mel.secuencia) y la m.d. del piano la contesta medio compás después sobre el V7 (Mi–Sol♯–Re en la m.d.); la cuerda y la m.d. se reparten la célula hasta que el bajo vuelve con el tema en el c. 33"
+dinamica = "p, crescendo poco a poco; diminuendo en el c. 32 para que el tema entre p"
+
+[secciones.bajo]
+salida = "fa#2"
+meta = "mi2"
+grave = "mi2"
+tipo = "saltos"
+duo = "Fa♯2 (vi) y Re♯ en la m.d. (V65/V); desde el c. 30 el bajo calla y el V7 lo sostiene la m.d.: la quietud la justifica la célula que se mueve en el violín y en la m.d. (bajo.quietud); el bajo vuelve con el tema (c. 33)"
+
+[[secciones]]
+id = "A2"
+funcion = "regreso del estribillo (16 c.): el antecedente con la melodía literal sobre un dúo nuevo (P5); el consecuente repite la presentación y se desvía en el c. 43 hacia el clímax: cuña, sexta aumentada, silencio general (c. 45), la cabeza ff en el 6/4 y la CAP final (8 = 4 + 1 + 3)"
+inicio = 33
+fin = 48
+tonalidad = "la mayor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "I | V65 I | ii6 | V7 | I6 V65/IV | IV | ii6 viio7/V | SC:V | I | I | I V42/IV | IV6 It6 | % | Cad64 | V7 | CAP:I"
+melodia = "violin"
+textura = "violín: el estribillo literal en staccato. Piano: la capa rápida (sup.capa-rapida) en la m.i., semicorcheas quebradas en el centro (Mi3–Mi4) sobre la nota grave de cada pulso (el bajo, que hace la línea nueva), y la m.d. con un halo de notas tenidas y una línea que baja por grados (P1). En el consecuente, la m.d. dobla la célula en 3.as debajo del violín (c. 41–42) y, en la subida (c. 43–44), acordes abiertos que crecen mientras la m.i. baja en octavas (cuña, P4); silencio general en el c. 45; en el c. 46 la figura de semicorcheas sigue en las dos manos bajo la cabeza del violín"
+dinamica = "p (un poco más brillante que A1) – crescendo desde el c. 41 – f en el c. 44 – silencio – ff en el c. 46; f hasta el final"
+sorpresa = "Silencio general con calderón en el c. 45 (recurso firma), tras la sexta aumentada"
+cambia = "debajo de la melodía: un solo cambio colocado en el bajo, en el portador de la promesa (c. 37–38: Do♯3–Re3 en lugar de La–Sol♮–Fa♯; la melodía canta por fin el Sol♮5 sobre el A7/Do♯; elegido con J2 tras un empate entre el pedal de tónica y el bajo literal) y la textura (la capa de semicorcheas en la m.i. y el halo en la m.d.); en el consecuente, la continuación (escalas en lugar de la bajada) y la cadencia"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la1"
+grave = "la1"
+tipo = "mixto"
+duo = "la pregunta del antecedente como en A1 (c. 33–36: La–Sol♯–La, Re, Mi; la semicadencia intacta); luego el bajo sube Do♯3–Re3 (c. 37–38) y Re–Re♯–Mi (c. 39–40): una sola línea que sube por grados hasta el V (P5: dúo nuevo donde pesa; el Sol♮5 sobre Do♯3 es un tritono que resuelve hacia dentro, a Re–Fa♯); en el consecuente, el bajo de A1 dos compases y la cuña cromática La–Sol♮–Fa♯–Fa♮ (c. 43–44) contra las escalas del violín que suben; Mi del 6/4 y La1 final"
+
+# ----------------------------------------------------------------------------
+# Licencias (proc.licencia): notas de paso de la célula y de las escalas del tema sobre el 1.er tiempo, y la
+# tonicización de IV que el consecuente repite en bloque.
+# ----------------------------------------------------------------------------
+[[licencias]]
+compas = 4
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (V7)"
+justificacion = "Re–Do♯–Si–La de la célula: notas de paso de la célula del tema en semicorcheas sobre el 1.er tiempo (bordadura y paso por grados del motivo elegido con el ancla); el acorde suena completo en el piano y el bajo"
+
+[[licencias]]
+compas = 12
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (V7)"
+justificacion = "Re–Do♯–Si–La de la célula: notas de paso de la célula del tema en semicorcheas sobre el 1.er tiempo (bordadura y paso por grados del motivo elegido con el ancla); el acorde suena completo en el piano y el bajo"
+
+[[licencias]]
+compas = 36
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (V7)"
+justificacion = "Re–Do♯–Si–La de la célula: notas de paso de la célula del tema en semicorcheas sobre el 1.er tiempo (bordadura y paso por grados del motivo elegido con el ancla); el acorde suena completo en el piano y el bajo"
+
+[[licencias]]
+compas = 5
+aviso = ["armonía", "cadencias"]
+regla = "armonía y cadencias: la escala de la continuación sobre I y el V42/IV–IV6 que repite el consecuente"
+justificacion = "escala Do♯–Re–Mi–Fa♯ de la continuación (notas de paso); la tonicización de IV se repite porque el consecuente repite en bloque la presentación y el arranque de la continuación (rep.inmediata): el cambio colocado está en la cadencia (c. 15–16)"
+
+[[licencias]]
+compas = 13
+aviso = ["armonía", "cadencias"]
+regla = "armonía y cadencias: la escala de la continuación sobre I y el V42/IV–IV6 que repite el consecuente"
+justificacion = "escala Do♯–Re–Mi–Fa♯ de la continuación (notas de paso); la tonicización de IV se repite porque el consecuente repite en bloque la presentación y el arranque de la continuación (rep.inmediata): el cambio colocado está en la cadencia (c. 15–16)"
+
+[[licencias]]
+compas = 16
+aviso = "cadencias"
+regla = "cadencias: V7–I del final del estribillo"
+justificacion = "la CAP del estribillo; el analizador la cuenta en el mismo camino que las tonicizaciones de IV de los c. 5 y 13, que no son cadencias de frase"
+
+[[licencias]]
+compas = 37
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (I6)"
+justificacion = "la escala Do♯–Re–Mi–Fa♯ de la continuación, ahora sobre el Do♯3 del dúo nuevo (P5): notas de paso"
+
+[[licencias]]
+compas = 38
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (IV)"
+justificacion = "Sol♮5 tenido sobre el IV: retardo 4–3 que resuelve en Fa♯5 en la 2.ª semicorchea (la promesa, por fin en la melodía); Mi5, nota de paso"
+
+[[licencias]]
+compas = 41
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (I)"
+justificacion = "la bordadura Do♯–Re–Do♯ de la célula, doblada en 3.as por la m.d. (socio): notas de paso sobre el pedal de tónica"
+
+[[licencias]]
+compas = 42
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (I)"
+justificacion = "la bordadura Do♯–Re–Do♯ de la célula, doblada en 3.as por la m.d. (socio): notas de paso sobre el pedal de tónica"
+
+[[licencias]]
+compas = 43
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (I)"
+justificacion = "la escala de semicorcheas que sube a la cuña (P4): notas de paso"

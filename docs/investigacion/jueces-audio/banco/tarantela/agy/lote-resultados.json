@@ -1,0 +1,998 @@
+[
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "clave": {
+   "A": "S6-sin-sfz",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q01",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S6-sin-sfz": 22,
+   "original": 22
+  },
+  "produccion": {
+   "S6-sin-sfz": 3,
+   "original": 2
+  },
+  "diferencias": [
+   "00:00-00:21 — Solo cambia la producción/timbre: mismas notas y ritmo exactos, pero B tiene un violín más fino, nasal y seco y un piano más metálico y con menos reverberación que A.",
+   "00:17-00:18 — En el pico agudo del violín, B suena más estridente y penetrante que A.",
+   "00:26-00:47 — En la sección lírica B, A presenta mayor calidez, cuerpo y cohesión de sala; B suena más plano, seco y con vibrato más artificial.",
+   "01:30-01:32 — En el clímax agudo del violín, B resulta más chirriante y estrecho tímbricamente que A.",
+   "01:46-01:57 — Diferencia de producción más llamativa: en el interludio de piano solo, A tiene un piano cálido, resonante y con pedal ligado; B suena muy seco, sin sustain, casi punteado/percusivo con ataques secos en cada nota.",
+   "01:58-02:14 — En las notas largas del violín sobre el piano, B exhibe un vibrato sintético muy pronunciado y mecánico con un timbre más áspero, mientras A integra mejor la línea en la reverberación.",
+   "02:34-02:39 — En los acordes finales, A tiene mayor peso grave y cola acústica; B suena más delgado, plano y seco."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "clave": {
+   "A": "F1-regresos-literales",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q02",
+  "valido": true,
+  "mejor": "A",
+  "elegido": "F1-regresos-literales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F1-regresos-literales": 24,
+   "original": 21
+  },
+  "produccion": {
+   "F1-regresos-literales": 3,
+   "original": 3
+  },
+  "diferencias": [
+   "01:26–01:36 — Única diferencia clara: en A vuelve claramente el tema principal (el de 00:04–00:17) con su ritmo saltarín y acompañamiento picado, dando cierre formal antes del pizzicato; en B ese regreso se sustituye por un pasaje continuo de semicorcheas/arpegios virtuosísticos del violín que prolonga la textura agitada previa sin recuperar la melodía principal. El resto de la obra (00:00–01:26 y 01:36–02:28) y la producción/sonido son idénticos."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "clave": {
+   "A": "original",
+   "B": "F4-b-ritmo-de-a"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q03",
+  "valido": true,
+  "mejor": "A",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 25,
+   "F4-b-ritmo-de-a": 20
+  },
+  "produccion": {
+   "original": 3,
+   "F4-b-ritmo-de-a": 3
+  },
+  "diferencias": [
+   "00:36–00:45 — En A el violín canta una melodía ligada de valores largos y fraseo expresivo sobre arpegios del piano; en B ese pasaje se sustituye por notas repetidas rápidas, picadas y secas de carácter motorizado sobre la misma base armónica.",
+   "00:46–00:55 — En A la segunda frase de la sección central mantiene el canto legato y asciende con fluidez a una nota expresiva sostenida hacia 00:49–00:51; en B el violín sigue troceando la línea en impulsos cortos y repetidos, restando lirismo, respiración y contraste antes de la retransición de 00:56."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "clave": {
+   "A": "S6-sin-sfz",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q04",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S6-sin-sfz": 24,
+   "original": 24
+  },
+  "produccion": {
+   "S6-sin-sfz": 4,
+   "original": 2
+  },
+  "diferencias": [
+   "0:00–0:30 — Misma música y tempo, pero en B el violín suena más delgado, brillante y nasal, y la mezcla tiene menos reverberación y cuerpo que en A.",
+   "0:30–0:54 — En la sección lírica mayor, A funde con calidez el violín legato y los arpegios del piano; en B el timbre del violín es más áspero/sintético y el piano suena menos resonante.",
+   "1:23–1:28 — En la cima sobreaguda del clímax, el violín de B resulta más estridente y seco frente al sonido más redondo y integrado de A.",
+   "1:34–1:46 — Diferencia más marcada: A ofrece arpegios de piano fluidos y resonantes con pedal, mientras que B reproduce el acompañamiento de forma seca, recortada y percusiva (ataques cortos sin sustain).",
+   "1:46–2:05 — En la entrada lírica y la larga nota tenida del violín, B deja el instrumento mucho más expuesto y seco, haciendo muy notorio un vibrato mecánico/sintético.",
+   "2:05–2:25 — Misma coda y acordes finales, pero en A tienen mayor peso grave y cola de sala, mientras que en B suenan más secos y planos."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "clave": {
+   "A": "original",
+   "B": "S6-sin-sfz"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q05",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 22,
+   "S6-sin-sfz": 22
+  },
+  "produccion": {
+   "original": 2,
+   "S6-sin-sfz": 3
+  },
+  "diferencias": [
+   "00:00–00:33 — Misma música y mismo pulso, pero B tiene más reverberación de sala, piano más redondo y violín menos delgado/nasal que A.",
+   "00:34–00:58 — En la sección lírica, el acompañamiento de piano en B respira con mayor resonancia y mezcla mejor con el violín; en A suena más seco y plano.",
+   "01:35–01:50 — En la subida al clímax agudo, el violín de A resulta más punzante y sintético; en B el agudo está mejor amortiguado por la acústica.",
+   "02:05–02:18 — Diferencia más notoria: el mismo patrón arpegiado de piano suena en A muy seco, cortado y percusivo (casi sin sustain/pedal, como notas apagadas), mientras que en B suena como un piano resonante con pedal ligado.",
+   "02:18–02:38 — En el solo lento y la nota larguísima sostenida del violín, el vibrato artificial queda mucho más expuesto y seco en A, mientras que en B se integra mejor gracias a la reverberación y al sostén del piano.",
+   "03:03–03:09 — Los acordes finales suenan más secos y cortantes en A, frente a una caída más llena y reverberante en B."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "clave": {
+   "A": "original",
+   "B": "F4-b-ritmo-de-a"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q06",
+  "valido": true,
+  "mejor": "A",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "F4-b-ritmo-de-a": 19
+  },
+  "produccion": {
+   "original": 3,
+   "F4-b-ritmo-de-a": 3
+  },
+  "diferencias": [
+   "00:00–00:32 — Sin diferencias audibles: misma composición, interpretación virtual y producción.",
+   "00:33–00:41 — Diferencia compositiva clara (no de producción): A desarrolla una melodía cantabile sostenida y legato en el violín sobre piano fluido, mientras B rompe ese lirismo con figuras rápidas de notas repetidas y articulación picada/mecánica.",
+   "00:42–00:52 — En la continuación de la sección B, ambas siguen una armonía y un contorno general parecidos, pero A mantiene notas largas y expresivas que respiran hasta el pico lírico (00:46–00:49), mientras B subdivide la melodía en notas reiteradas y cortas, restando aliento y contraste.",
+   "00:53–02:53 — Sin diferencias audibles: el regreso del tema, el desarrollo, el clímax (01:42–01:48), el episodio pizzicato/recitativo (02:00–02:31) y la coda final (02:32–02:53) son idénticos."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "clave": {
+   "A": "original",
+   "B": "F1-regresos-literales"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q07",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 22,
+   "F1-regresos-literales": 22
+  },
+  "produccion": {
+   "original": 2,
+   "F1-regresos-literales": 2
+  },
+  "diferencias": [
+   "00:00–02:38 — No se perciben diferencias claras ni en la composición ni en la interpretación, el timbre o la mezcla; A y B suenan prácticamente idénticas de principio a fin."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "clave": {
+   "A": "F2-climax-plano",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q08",
+  "valido": true,
+  "mejor": "B",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F2-climax-plano": 23,
+   "original": 24
+  },
+  "produccion": {
+   "F2-climax-plano": 2,
+   "original": 2
+  },
+  "diferencias": [
+   "01:31–01:35 — En el punto culminante del clímax, B lleva la melodía del violín al registro sobreagudo (alrededor de una octava más arriba que en A), logrando un pico más brillante y dramático; el resto de la música y la producción/sonido son prácticamente idénticos."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "clave": {
+   "A": "original",
+   "B": "S1-transporte"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q09",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "S1-transporte": 24
+  },
+  "produccion": {
+   "original": 3,
+   "S1-transporte": 3
+  },
+  "diferencias": [
+   "00:00 — B está transportada aproximadamente un tono completo más aguda que A (aprox. fa# menor frente a mi menor) de principio a fin, manteniendo exactamente las mismas relaciones melódicas, armónicas y rítmicas.",
+   "00:02 — En la primera nota larga del violín, A suena más cálida y seca, mientras que B presenta un brillo mayor y una cola acústica/reverberación ligeramente más perceptible.",
+   "00:28 — En la sección lírica (relativo mayor), el timbre de B resulta más luminoso y agudo en el violín, mientras que A mantiene un cuerpo algo más lleno en el registro medio-grave del piano.",
+   "01:18 — En el clímax sobreagudo, la transposición ascendente de B vuelve la sonoridad virtual del violín algo más afilada y penetrante que en A.",
+   "01:35 — En el pasaje rítmico con pizzicato y piano se oye exactamente el mismo ostinato y fraseo, solo un tono más alto en B y con resonancia levemente más espaciosa.",
+   "02:15 — En los acordes conclusivos, el ritmo y la cadencia son idénticos (un tono más arriba en B), apreciándose en B una caída de reverberación ligeramente más larga."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "clave": {
+   "A": "F2-climax-plano",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q10",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F2-climax-plano": 23,
+   "original": 23
+  },
+  "produccion": {
+   "F2-climax-plano": 2,
+   "original": 2
+  },
+  "diferencias": [],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "clave": {
+   "A": "S5-sin-sala",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q11",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S5-sin-sala": 25,
+   "original": 25
+  },
+  "produccion": {
+   "S5-sin-sala": 4,
+   "original": 2
+  },
+  "diferencias": [
+   "00:00 — Diferencia puramente de producción/timbre: en A el violín suena cálido con reverberación de sala y el piano tiene cuerpo grave; en B el violín suena nasal y sintético y el piano más delgado y seco.",
+   "00:36 — En la sección lírica en mayor, A presenta legato orgánico, vibrato natural y arpegios de piano envueltos en pedal; en B el violín exhibe un timbre zumbante/artificial y un acompañamiento más duro y plano.",
+   "01:07 — En el retorno del motivo lema y su nota tenida, A conserva amplitud acústica y calidez; en B el sonido resulta más comprimido y el vibrato mecánico.",
+   "01:45 — En el clímax agudo del violín, A mantiene equilibrio y cuerpo en la mezcla; en B el violín suena más chillón/sintético y el piano pierde peso en el registro grave.",
+   "02:02 — Contraste de producción más evidente: los mismos arpegios de piano que en A fluyen ligados con pedal de resonancia, en B suenan cortados, secos y percusivos, como ejecutados sin pedal.",
+   "02:13 — En la melodía lenta y la nota larga sostenida del violín (02:18–02:27), A suena envolvente y expresivo; en B queda muy expuesta la textura electrónica del violín sobre un fondo seco.",
+   "02:41 — En los acordes conclusivos de la coda, A tiene gran profundidad grave y resonancia de sala; en B los mismos acordes suenan delgados, secos y sin cola acústica."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "clave": {
+   "A": "original",
+   "B": "F3-bajo-clavado"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q12",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 22,
+   "F3-bajo-clavado": 22
+  },
+  "produccion": {
+   "original": 3,
+   "F3-bajo-clavado": 4
+  },
+  "diferencias": [
+   "00:00–00:04 — En A el acorde inicial y el violín suenan secos y muy cercanos, con caída rápida en la pausa; en B hay una reverberación de sala más amplia y un piano más cálido y resonante.",
+   "00:06–00:37 — En A los pasajes rápidos del violín suenan más secos y ligeramente afilados en el registro agudo; en B la sala suaviza el brillo y empasta mejor violín y piano.",
+   "00:37–01:04 — En la sección lírica, B envuelve el legato del violín y los arpegios del piano en un ambiente más cohesionado y menos clínico que A.",
+   "01:58–02:10 — En el interludio rítmico staccato, A suena muy seco y casi percusivo en primer plano, mientras que B deja oír la cola acústica de la sala alrededor de cada golpe.",
+   "02:17–02:26 — En la nota larga sostenida del violín, A expone más el carácter estático/muestreado del timbre; B lo suaviza con mayor profundidad espacial.",
+   "02:38–02:42 — En los acordes finales, A se apaga con una cola muy corta, mientras que B prolonga la resonancia final en la sala."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "clave": {
+   "A": "F4-b-ritmo-de-a",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q13",
+  "valido": true,
+  "mejor": "B",
+  "elegido": "original",
+  "misma_musica": false,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F4-b-ritmo-de-a": 19,
+   "original": 25
+  },
+  "produccion": {
+   "F4-b-ritmo-de-a": 3,
+   "original": 3
+  },
+  "diferencias": [
+   "00:00-00:30 — idénticas en composición (notas, ritmo, armonía) y en producción (timbre, mezcla y sala).",
+   "00:30-00:49 — diferencia compositiva principal sobre la misma sección en modo mayor: en A el violín mantiene una figuración rápida, picada y motórica (staccato/arpegios y notas repetidas sin melodía cantabile), mientras que en B el violín despliega una melodía lírica, amplia y ligada (legato cantabile) en notas largas con vibrato sobre acompañamiento arpegiado fluido.",
+   "00:49-02:42 — nuevamente idénticas en composición y producción hasta el acorde final."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "clave": {
+   "A": "F5-acomp-arpegiado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q14",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F5-acomp-arpegiado": 23,
+   "original": 23
+  },
+  "produccion": {
+   "F5-acomp-arpegiado": 3,
+   "original": 4
+  },
+  "diferencias": [
+   "00:00-00:05 — Ningún cambio musical; en B la entrada del violín y los acordes graves del piano tienen mayor reverberación y cuerpo de sala que en A, que suena más seca y directa.",
+   "00:06-00:28 — Mismas semicorcheas y tempo; en A los ataques rápidos del violín suenan más cercanos y ligeramente metálicos, mientras que en B la sala suaviza el brillo y los integra mejor con el piano.",
+   "00:28-00:46 — Misma melodía cantabile; en B la reverberación envuelve el vibrato del violín y los arpegios del piano con un timbre más cálido y menos expuesto que en A.",
+   "01:14-01:22 — Mismo clímax en registro sobreagudo; en A el agudo resulta algo más penetrante y seco, mientras que en B se percibe más espacioso y redondeado.",
+   "01:32-01:42 — Mismo ostinato rítmico del piano solo; en A cada acorde corta en seco con poca cola, mientras que en B se oye claramente la resonancia de sala entre pulsos.",
+   "01:42-01:55 — Mismas notas largas del violín; en B la reverberación suaviza el vibrato sintético que queda más al descubierto en A.",
+   "02:12-02:19 — Mismos acordes cadenciales finales; B presenta una caída de sala más larga y natural frente al corte más seco de A."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "clave": {
+   "A": "S1-transporte",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q15",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S1-transporte": 22,
+   "original": 22
+  },
+  "produccion": {
+   "S1-transporte": 3,
+   "original": 3
+  },
+  "diferencias": [
+   "00:00–03:25 — Misma música nota por nota, pero B suena aproximadamente un tono más grave y sensiblemente más lenta que A en todo el recorrido.",
+   "00:02–00:06 — En la nota larga inicial el vibrato de B suena más lento y el timbre del violín menos afilado que en A (00:02–00:05).",
+   "00:08–00:31 — Las semicorcheas de A1 en B resultan algo más reposadas y redondeadas; en A (00:07–00:28) son más nerviosas, brillantes y punzantes.",
+   "01:55–02:06 — En el clímax de B los agudos del violín resultan menos estridentes y el piano tiene algo más de peso en graves que en A (01:44–01:55).",
+   "02:17–02:55 — En la sección C el pulso del ostinato con pizzicatos suena más pausado y grave en B que en A (02:04–02:20), y la nota aguda sostenida (02:40–02:55 en B frente a 02:27–02:37 en A) dura más y muestra un vibrato claramente más lento."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "clave": {
+   "A": "F4-b-ritmo-de-a",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q16",
+  "valido": true,
+  "mejor": "B",
+  "elegido": "original",
+  "misma_musica": false,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F4-b-ritmo-de-a": 19,
+   "original": 25
+  },
+  "produccion": {
+   "F4-b-ritmo-de-a": 2,
+   "original": 2
+  },
+  "diferencias": [
+   "00:00–00:36 — Composición y producción idénticas en A y B (mismo lema inicial, tema rápido en menor y puente hacia el mayor).",
+   "00:36–00:57 — Diferencia compositiva central: en A el violín toca una figuración rápida, entrecortada, picada y repetitiva de notas cortas que mantiene la inquietud rítmica, mientras que en B canta una melodía ligada, amplia y expresiva con frases sostenidas y cima lírica hacia 00:50–00:53 sobre un acompañamiento más fluido.",
+   "00:57–02:40 — Composición y producción vuelven a ser idénticas en A y B (retransición, retorno A', clímax en 01:38–01:43, piano solo en 01:55–02:07, violín lento en 02:07–02:23 y coda final)."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "clave": {
+   "A": "original",
+   "B": "F1-regresos-literales"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q17",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 23,
+   "F1-regresos-literales": 23
+  },
+  "produccion": {
+   "original": 2,
+   "F1-regresos-literales": 2
+  },
+  "diferencias": [
+   "00:00-02:44 — No se perciben diferencias audibles claras entre A y B ni en la composición (notas, ritmo, tempo, estructura) ni en la producción (timbre muestreado del violín y el piano, balance y reverberación suenan prácticamente idénticos de principio a fin)."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "clave": {
+   "A": "original",
+   "B": "F3-bajo-clavado"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q18",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 25,
+   "F3-bajo-clavado": 25
+  },
+  "produccion": {
+   "original": 3,
+   "F3-bajo-clavado": 4
+  },
+  "diferencias": [
+   "00:00–00:05 — Mismas notas y ritmo, pero en B el piano grave tiene más cuerpo/resonancia y la sala es más reverberante; en A el ataque suena más seco y cercano.",
+   "00:35–00:58 — En la sección lírica B, el violín y el piano en la grabación B se funden mejor gracias a una reverberación más cálida; en A el violín suena más expuesto y ligeramente delgado.",
+   "01:40–01:44 — En el clímax agudo, A resulta más punzante y seco en frecuencias altas, mientras que B suaviza ligeramente la aspereza con mayor ambiente de sala.",
+   "01:56–02:12 — El ostinato rítmico suena muy seco y percusivo en A; en B adquiere más cola acústica y peso en el registro medio-grave.",
+   "02:50–02:56 — Los acordes finales tienen una caída más corta y seca en A, frente a una resonancia más plena y prolongada en B."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "clave": {
+   "A": "original",
+   "B": "F5-acomp-arpegiado"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q19",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "F5-acomp-arpegiado": 24
+  },
+  "produccion": {
+   "original": 2,
+   "F5-acomp-arpegiado": 3
+  },
+  "diferencias": [
+   "00:00-00:04 — En A el gesto inicial del violín y el acorde de piano se cortan en seco; en B se oye una cola clara de reverberación de sala.",
+   "00:26-00:51 — En la sección lírica B, A suena más cercana, seca y algo áspera en el violín; B integra mejor violín y piano en un espacio reverberante algo más cálido.",
+   "01:24-01:28 — En el clímax agudo, A resulta más hiriente y directa; en B la reverberación y un leve redondeo suavizan la estridencia del agudo.",
+   "01:38-01:47 — El ostinato staccato del piano solo suena completamente seco y cercano en A, mientras que en B cada acorde resuena con ambiente de sala.",
+   "01:54-02:05 — Ambas tienen exactamente el mismo vibrato sintético en la nota larga del violín (confirmando que es la misma base musical), pero B la envuelve en mayor reverberación.",
+   "02:20-02:25 — Los acordes finales se apagan de forma abrupta en A y se prolongan en una cola de sala naturalizada en B."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "clave": {
+   "A": "F5-acomp-arpegiado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q20",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F5-acomp-arpegiado": 22,
+   "original": 22
+  },
+  "produccion": {
+   "F5-acomp-arpegiado": 3,
+   "original": 3
+  },
+  "diferencias": [
+   "00:00–02:56 — No se perciben diferencias audibles claras entre A y B ni en la composición (notas, forma, ritmo, tiempos) ni en la producción (timbre de los instrumentos, mezcla y sala); ambas grabaciones suenan prácticamente idénticas."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "clave": {
+   "A": "original",
+   "B": "F2-climax-plano"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q21",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "F2-climax-plano": 24
+  },
+  "produccion": {
+   "original": 2,
+   "F2-climax-plano": 2
+  },
+  "diferencias": [],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "clave": {
+   "A": "S5-sin-sala",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q22",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S5-sin-sala": 22,
+   "original": 22
+  },
+  "produccion": {
+   "S5-sin-sala": 4,
+   "original": 2
+  },
+  "diferencias": [
+   "00:00 — mismo gesto inicial, pero en A el violín tiene más cuerpo y reverberación de sala; en B suena seco, delgado y nasal.",
+   "00:28 — en la sección lírica en mayor, A funde bien el violín con arpegios cálidos de piano; en B el piano suena más metálico y el violín más punzante y sintético.",
+   "01:37 — en el clímax sobreagudo, A conserva redondez acústica; en B el agudo resulta más áspero, chillón y estrecho.",
+   "01:53 — diferencia más clara de producción: en el interludio lento de piano solo, A usa resonancia y pedal logrando arpegios ligados; en B cada nota suena seca, recortada y percusiva, casi sin pedal ni cola.",
+   "02:18 — en la nota larga sostenida del violín, B deja muy expuesto un vibrato mecánico y un timbre sintético seco, mientras que A lo suaviza con mejor timbre y reverberación.",
+   "02:50 — en los acordes finales, A tiene mayor peso en graves y cola de sala; B suena más plano, seco y de corte abrupto."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "clave": {
+   "A": "S1-transporte",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q23",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S1-transporte": 23,
+   "original": 23
+  },
+  "produccion": {
+   "S1-transporte": 2,
+   "original": 2
+  },
+  "diferencias": [
+   "00:00 — B suena aproximadamente un tono más grave que A y a un tempo alrededor de un 10–12 % más lento desde la primera frase, diferencia que se mantiene proporcionalmente durante toda la pieza.",
+   "00:30 (A) / 00:33 (B) — Al entrar la sección cantabile, el violín en B resulta ligeramente más redondo y menos punzante que en A debido a la tesitura más grave, aunque conserva el mismo fraseo y acompañamiento.",
+   "01:30 (A) / 01:40 (B) — En el clímax agudo, A suena más tensa, brillante y algo estridente en el timbre del violín; B suena más pausada y ligeramente más opaca/oscura.",
+   "01:54 (A) / 02:06 (B) — El ostinato de piano solo tiene un pulso más apremiante en A y más pesado en B, con idéntico dibujo rítmico y armónico.",
+   "02:05 (A) / 02:19 (B) — En las notas largas sostenidas del violín, el tempo más lento de B hace más perceptible la periodicidad artificial del vibrato sintético.",
+   "02:40 (A) / 02:56 (B) — Los acordes finales son idénticos en ritmo y armonía, pero concluyen antes y un tono más arriba en A."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "clave": {
+   "A": "original",
+   "B": "S5-sin-sala"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q24",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 23,
+   "S5-sin-sala": 23
+  },
+  "produccion": {
+   "original": 2,
+   "S5-sin-sala": 4
+  },
+  "diferencias": [
+   "0:00–0:07 — Mismas notas y ritmo, pero en A el violín suena seco, delgado y sintético (tipo MIDI) y el piano carece de cuerpo; en B ambos tienen timbre más natural y reverberación de sala.",
+   "0:41–1:08 — En la sección lírica, A presenta un violín nasal con vibrato artificial y arpegios de piano secos; B ofrece un sonido mucho más cálido, legato y con pedal de resonancia en el piano.",
+   "1:50–1:57 — En la cima sobreaguda del violín, A resulta estridente y metálico; B integra ese registro con mayor redondez y profundidad acústica.",
+   "2:11–2:25 — Diferencia más notoria de sonido: el ostinato del piano suena en A extremadamente seco, cortado y casi percusivo (sin sustain), mientras que en B resuena como arpegios cálidos y sostenidos con pedal.",
+   "2:25–2:43 — En el pasaje lento y la nota larga del violín, A delata un vibrato mecánico muy sintético; B suena mucho más orgánico y mejor empastado con el piano.",
+   "2:43–3:04 — En la coda y los acordes finales, A mantiene una mezcla plana y seca, mientras B aporta pegada grave, aire de sala y mejor separación estéreo."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "clave": {
+   "A": "original",
+   "B": "F5-acomp-arpegiado"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q25",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 25,
+   "F5-acomp-arpegiado": 25
+  },
+  "produccion": {
+   "original": 3,
+   "F5-acomp-arpegiado": 4
+  },
+  "diferencias": [
+   "0:00–0:05 — Mismas notas y fraseo, pero en B se oye una cola de reverberación de sala claramente más larga tras el corte inicial del violín (~0:04), mientras A suena seca y cercana.",
+   "0:35–1:04 — En la sección lírica B, la mayor reverberación de la grabación B redondea y suaviza el timbre del violín y lo funde más con los arpegios del piano; en A el violín suena más frontal y ligeramente sintético.",
+   "1:35–2:16 — En los pasajes virtuosos rápidos y la cima aguda (1:57–2:01), A conserva un ataque más seco y directo, mientras B envuelve la textura en mayor resonancia espacial.",
+   "2:17–2:31 — En el ostinato solo de piano, A suena muy seca y percusiva entre acordes; en B cada acorde tiene un halo reverberante evidente de sala.",
+   "2:43–2:55 — En la nota larga sostenida del violín, el ambiente de B suaviza el carácter directo del vibrato sintético, más expuesto en A.",
+   "3:15–3:21 — En los acordes finales, B mantiene una caída reverberante más amplia y natural que el corte más seco de A."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "clave": {
+   "A": "original",
+   "B": "S6-sin-sfz"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q26",
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 23,
+   "S6-sin-sfz": 23
+  },
+  "produccion": {
+   "original": 2,
+   "S6-sin-sfz": 4
+  },
+  "diferencias": [
+   "00:00 — Mismas notas y ritmo, pero A suena más seca, cercana y metálica/nasal en el violín y más delgada en el piano, mientras B ofrece sala más cálida y timbre más redondo.",
+   "00:26 — En la sección lírica, A presenta un violín más áspero y un piano seco; B logra mejor empaste, resonancia y profundidad espacial.",
+   "01:18 — En la cima aguda del desarrollo, el violín en A se vuelve punzante y estridente; en B la misma nota aguda suena mejor contenida e integrada en la reverberación.",
+   "01:27 — Diferencia más notoria (solo de producción/sonido): el acompañamiento solo en A suena seco, corto y percusivo (sin pedal, casi como pizzicato o ataques secos), mientras en B suena como un piano de cola resonante y ligado con pedal.",
+   "01:39 — En las notas largas del violín del episodio lento, A deja muy expuesto un timbre y vibrato secos y sintéticos; en B la reverberación y el sostén del piano aportan amplitud y calidez.",
+   "02:13 — Los acordes finales en A suenan secos y algo encajonados; en B tienen mayor cuerpo grave, equilibrio y cola de sala natural."
+  ],
+  "rc": 0,
+  "segundos": 0
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "clave": {
+   "A": "F1-regresos-literales",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q27",
+  "valido": false,
+  "mejor": "",
+  "elegido": null,
+  "misma_musica": null,
+  "confianza": null,
+  "reconoce": null,
+  "suma_composicion": {
+   "F1-regresos-literales": 0,
+   "original": 0
+  },
+  "produccion": {
+   "F1-regresos-literales": null,
+   "original": null
+  },
+  "diferencias": null,
+  "rc": 3,
+  "segundos": 7
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "clave": {
+   "A": "original",
+   "B": "F2-climax-plano"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q28",
+  "valido": false,
+  "mejor": "",
+  "elegido": null,
+  "misma_musica": null,
+  "confianza": null,
+  "reconoce": null,
+  "suma_composicion": {
+   "original": 0,
+   "F2-climax-plano": 0
+  },
+  "produccion": {
+   "original": null,
+   "F2-climax-plano": null
+  },
+  "diferencias": null,
+  "rc": 3,
+  "segundos": 3
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "clave": {
+   "A": "original",
+   "B": "S5-sin-sala"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q29",
+  "valido": false,
+  "mejor": "",
+  "elegido": null,
+  "misma_musica": null,
+  "confianza": null,
+  "reconoce": null,
+  "suma_composicion": {
+   "original": 0,
+   "S5-sin-sala": 0
+  },
+  "produccion": {
+   "original": null,
+   "S5-sin-sala": null
+  },
+  "diferencias": null,
+  "rc": 3,
+  "segundos": 3
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "clave": {
+   "A": "original",
+   "B": "S1-transporte"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q30",
+  "valido": false,
+  "mejor": "",
+  "elegido": null,
+  "misma_musica": null,
+  "confianza": null,
+  "reconoce": null,
+  "suma_composicion": {
+   "original": 0,
+   "S1-transporte": 0
+  },
+  "produccion": {
+   "original": null,
+   "S1-transporte": null
+  },
+  "diferencias": null,
+  "rc": 3,
+  "segundos": 3
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "clave": {
+   "A": "F3-bajo-clavado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q31",
+  "valido": false,
+  "mejor": "",
+  "elegido": null,
+  "misma_musica": null,
+  "confianza": null,
+  "reconoce": null,
+  "suma_composicion": {
+   "F3-bajo-clavado": 0,
+   "original": 0
+  },
+  "produccion": {
+   "F3-bajo-clavado": null,
+   "original": null
+  },
+  "diferencias": null,
+  "rc": 3,
+  "segundos": 3
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "clave": {
+   "A": "F3-bajo-clavado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q32",
+  "valido": false,
+  "mejor": "",
+  "elegido": null,
+  "misma_musica": null,
+  "confianza": null,
+  "reconoce": null,
+  "suma_composicion": {
+   "F3-bajo-clavado": 0,
+   "original": 0
+  },
+  "produccion": {
+   "F3-bajo-clavado": null,
+   "original": null
+  },
+  "diferencias": null,
+  "rc": 3,
+  "segundos": 3
+ }
+]

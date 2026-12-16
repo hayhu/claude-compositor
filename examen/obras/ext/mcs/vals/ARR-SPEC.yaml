@@ -1,0 +1,138 @@
+# ARR-SPEC del encargo «vals» rellenada siguiendo mc-workflow S0–S5 (15-12-2026).
+# Skills cargadas, en orden (ya leídas para lento-chelo; se releen las secciones que tocan): mc-workflow → mc-form
+#   → mc-development → mc-melody (§5 cierres) → mc-harmony (§7) → mc-modulation (técnica 05 y nota común arriba)
+#   → mc-counterpoint → mc-arrangement-arch → mc-texture-layering → mc-orchestration (violín, piano)
+#   → mc-symbolic-score → mc-ai-tell-audit (S7).
+# Encargo: Tempo di valse para violín y piano; la menor, 3/4, negra = 144, sin anacrusa, 40–48 compases; A 16,
+#   B 16 en do mayor, A' 16 (se puede acortar, con coda breve); el violín canta, el piano lleva el vals;
+#   romántico, de salón de concierto.
+
+spec_version: "1.0"
+
+meta:
+  title: "Vals en la menor (mcs)"
+  style_layer: ""
+  style_layers: []
+  fusion_note: ""
+  key: "A minor"
+  mode: "menor con V armónico"
+  meter: "3/4"
+  tempo: 144
+  target_duration: "0:58"        # 46 compases x 3 / 144 x 60 = 57,5 s
+  deliverable: [abc, midi, musicxml]
+  upstream:
+    brief: "examen/obras/ext/encargos-ext.md, encargo vals"
+    lyrics: {}
+    picture: {}
+
+intent:
+  one_thing: "Un vals que se inclina: la nota larga que se apoya en su vecina de abajo (mi-re#-mi) y no se decide a girar hasta la tercera vez, que sube una octava."
+  reference_pair:
+    - {track: "Chopin - Vals en la menor op. 34 n.º 2", borrow: "solo la apoyatura melancólica sobre la nota larga y el bajo en la parte 1 con acordes en 2 y 3 en el registro medio"}
+    - {track: "Chaikovski - Valse sentimentale op. 51 n.º 6", borrow: "solo la sección central en el relativo mayor más baja y más quieta, y la hemiolia antes de volver"}
+  listener_situation: "concierto de salón, primera audición, atención media; la célula mi-re#-mi tiene que oírse a la primera"
+  emotional_arc:
+    - {section: A,     mood: "melancolía que se inclina", value: 4}
+    - {section: B,     mood: "consuelo en do mayor, en voz baja, que se enciende (hemiolia)", value: 5}
+    - {section: A2,    mood: "giro: la misma pregunta gritada una octava arriba", value: 7}
+    - {section: Outro, mood: "se apaga en la menor", value: 2}
+
+material:
+  motif: "Célula de un compás larga-corta: blanca y negra, nota tenida que baja medio tono a su vecina (mi5-re#5) y vuelve (mi5) para saltar una 4.ª (la5) y bajar por grados. Contorno 0 -1 | +1 +5 -2 (semitonos)."
+  motif_abc: "L:1/8\ne4 ^d2 | e2 a2 g2"
+  character: "melancólico, de salón, apoyado"
+  stated_in: [A]
+  development_mode: "加工处理 (elaboración) en A y A2; 对比 (contraste por inversión rítmica corta-larga) en B"
+
+form:
+  - {id: A,     name: "Verse",  bars: 16, start_bar: 1,  harmony: "|i |i |iv |iv(2) V7(1) |i |bVI(2) iv(1) |V7/V |V |i |i |iv |iv(2) V7(1) |bVI |ii |i(2) V7(1) |i(2) bVII7(1) |", harmony_letters: "|Am |Am |Dm |Dm(2) E7(1) |Am |F(2) Dm(1) |B7 |E |Am |Am |Dm |Dm(2) E7(1) |F |Bm7b5 |Am/E(2) E7(1) |Am(2) G7(1) |", melody_register: "中高", development: "statement (8) + repeat+vary (8)", energy: 4, events: [violin_in, piano_in], note: "Key=A. Antecedente a semicadencia con V7/V (B7, c. 7); consecuente con la segunda frase más alta (do6, c. 10) y cadencia perfecta (c. 16); G7 en la parte 3 del c. 16 = bVII7 = V7 de do (técnica 05 de mc-modulation)"}
+  - {id: B,     name: "Bridge", bars: 16, start_bar: 17, harmony: "|I |I |V7 |V7 |ii7 |V7 |I |V7 |I |V7/IV |IV |iv |V7/vi |V7/vi |V7/vi |V7/vi |", harmony_letters: "|C |C |G7 |G7 |Dm7 |G7 |C/E |G7 |C |C7 |F |Fm |E7 |E7 |E7 |E7 |", melody_register: "中低", development: "contrast (rhythmic inversion) + sequence + repeat+vary", energy: 5, events: [piano_der_out, piano_der_in_c26, hemiola_c29], note: "Key=C. Entrada en corte; ritmo armónico más lento; c. 21-22 = secuencia de c. 17-18; colores fuera de tono C7 (V7/IV) y Fm (iv prestado); vuelta planificada por nota común arriba: lab5 de Fm = sol#5 de E7 (c. 28-29); E7 prolongado 4 compases con hemiolia (c. 29-30) y silencio del violín (c. 32)"}
+  - {id: A2,    name: "Verse",  bars: 10, start_bar: 33, harmony: "|i |i |iv |iv(2) V7(1) |i |bVI(2) iv(1) |ii |i(2) V7(1) |bVI |i(2) V7(1) |", harmony_letters: "|Am |Am |Dm |Dm(2) E7(1) |Am |F(2) Dm(1) |Bm7b5 |Am/E(2) E7(1) |F |Am/E(2) E7(1) |", melody_register: "高", development: "recap (dynamic) + extend", energy: 7, events: [], note: "Key=A. Recap dinámico y reducido: el compás 2 del tema salta una octava (mi5-mi6, cima en c. 34 = 0,74 de la obra); cadencia rota E7 -> F (c. 40-41, V en estado fundamental) y extensión de 2 compases hasta la cadencia"}
+  - {id: Outro, name: "Outro",  bars: 4,  start_bar: 43, harmony: "|i |iv(2) i(1) |iv(2) i(1) |i |", harmony_letters: "|Am |Dm/A(2) Am(1) |Dm/A(2) Am(1) |Am |", melody_register: "中", development: "recap (literal cadence) + fragment", energy: 2, events: [], note: "Key=A. Pedal de la, plagal; el piano se adelgaza a un acorde por compás y el final es un acorde corto"}
+
+arrangement:
+  roster:
+    - {id: violin, instrument: "violín solista, arco; B en la cuerda Sol y Re, A' en la Mi", midi: {program: 40, bank: 0, channel: 1}, role: "旋律", band: "mi4–mi6", entry: A, exit: end, note: "calla en c. 32 antes de A' (silencio antes del color nuevo)"}
+    - {id: piano_der, instrument: "piano, mano derecha", midi: {program: 0, bank: 0, channel: 2}, role: "律动 (pah-pah) + 记忆点", band: "sol#3–re#5", entry: A, exit: end, note: "acordes en 2 y 3 en A y A2; calla en c. 17-23 y 25; gancho en c. 8, 24 y 32"}
+    - {id: piano_izq, instrument: "piano, mano izquierda", midi: {program: 0, bank: 0, channel: 2}, role: "低频 + 律动", band: "la1–do4", entry: A, exit: end, note: "bajo en la parte 1 (fundamental y quinta) en A; vals entero (bajo + acordes) en B; octavas en A2"}
+  depth_map: {violin: 前景, piano_der: 中景, piano_izq: 后景}
+  bass_kick_relation: {mode: "n/a", detail: "sin batería: el bajo del piano marca la parte 1"}
+  spectrum_budget:
+    - {band: "200-700 Hz (la3-fa5)", owner: violin, competitors: [piano_der], resolution: "错开音区: los acordes de la derecha no pasan de mi4/la4 mientras el violín canta de la4 a mi6; en B la derecha calla mientras el violín baja a la cuerda Sol"}
+  energy_curve: {A: 4, B: 5, A2: 7, Outro: 2}
+  subtraction_events:
+    - {at: {section: B, bar_offset: 0}, what: "la mano derecha calla 7 compases; la izquierda hace sola el vals", why: "contraste de densidad y registro: el violín canta grave y quieto"}
+    - {at: {section: B, bar_offset: 15}, what: "el violín calla un compás entero; solo la escala del piano en octavas", why: "vaciar antes de A' para que la vuelta suene más fuerte sin añadir instrumentos"}
+  hooks:
+    vocal_hook: {where: "", shape: ""}
+    arrangement_hook:
+      what: "escala de enlace del piano en corcheas en las partes 2-3 que desemboca en la nota de entrada del violín (do4-re#4 en c. 8; mi4-sol4 en c. 24; en octavas y en f en c. 32)"
+      first_at: A
+      recurs_at: [B, B]
+      abc: "L:1/8\nz2 B, C ^C D ^D"
+  groove:
+    feel: "vals, straight; hemiolia en c. 29-30"
+    push_pull:
+      - {part: piano_der, offset_ms: 0, note: "la segunda parte vienesa adelantada no se puede llevar: la conversión cuantiza (exención 11)"}
+    fill_policy:
+      bars: []
+      rationale: "sin batería: no hay fills (exención 10)"
+
+vocal: {}
+
+mix_intent:
+  mood: "salón de concierto, el violín delante y brillante en A', el piano redondo"
+  sound_stage: [{id: violin, pan: -10, depth: 前景}, {id: piano_der, pan: 10, depth: 中景}, {id: piano_izq, pan: 10, depth: 后景}]
+  ducking_map:
+    - {section: A2, who_yields: piano_der, band: "1-3 kHz", to: violin}
+  dynamics:
+    target_DR_dB: 12
+    notes: ["A2 (f) >= 6 dB por encima de la primera mitad de B (p)"]
+  width_map: {A: medio, B: estrecho, A2: ancho, Outro: estrecho}
+  loudness_target: "-18 LUFS integrated"
+
+render:
+  suno: {style_prompt: "", exclude: [], knobs: {model: "", weirdness: "", style_influence: ""}}
+  yue: {abc: "", genre_tags: "", structure: [], ref_audio: null}
+  midi:
+    instrument_map: {violin: {name: "GM Violin", program: 40, bank: 0, channel: 1}, piano_der: {name: "GM Acoustic Grand", program: 0, bank: 0, channel: 2}, piano_izq: {name: "GM Acoustic Grand", program: 0, bank: 0, channel: 2}}
+  musicxml: {lead_sheet: false, parts: [violin, piano_der, piano_izq]}
+  chordpro: {transpose: 0}
+
+checks:
+  self_audit:
+    - "#1 intent: cuatro campos; reference_pair = 2 con 'borrow' concreto y distinto -> OK"
+    - "#2 start_bar encadenados 1, 17, 33, 43 (+4 = 47 = fin) -> OK"
+    - "#3 A2 = 10 y Outro = 4 no son múltiplos de 8 -> OK"
+    - "#4 claves de energy_curve == ids de form (A, B, A2, Outro) -> OK"
+    - "#5 la energía baja de A2 (7) al Outro (2) -> OK"
+    - "#6 subtraction_events = 2 -> OK"
+    - "#7 todos con entry; ninguno sale antes de end -> exención 7"
+    - "#8 arrangement_hook.what no vacío -> OK"
+    - "#9 A trae V7/V (B7); B trae V7/IV (C7), iv prestado (Fm) y V7/vi (E7) -> OK"
+    - "#10 fill_policy vacío -> EXENCIÓN (sin batería)"
+    - "#11 push_pull sin offset distinto de 0 -> EXENCIÓN (la conversión cuantiza)"
+    - "#12 width_map con 3 valores -> OK"
+    - "#13 style_prompt vacío -> EXENCIÓN (entrega simbólica)"
+    - "#14 57,5 s frente a 0:58 -> OK"
+    - "#15, #16 sin voz -> se saltan"
+    - "#17 un solo estilo -> no aplica"
+    - "#18 motif, stated_in y development llenos; ningún new; recap en A2 y Outro -> OK"
+    - "#19 cifrados ASCII del conjunto cerrado (m, 7, m7, m7b5, /bajo) -> OK"
+    - "#20 key 'A minor'; nombres del conjunto cerrado (A y A2 = Verse, B = Bridge); at estructurado -> OK con exención de nomenclatura"
+    - "[x] one_thing es una frase"
+    - "[x] los dos referentes prestan cosas distintas"
+    - "[x] el gancho se tararea sin partitura (escala que sube a la entrada del violín)"
+    - "[x] A2 en registro alto frente a B grave"
+    - "[x] silencio a propósito: el violín calla el c. 32 entero"
+    - "[x] contraste A/B en 4 de 6 elementos (mc-form): registro, densidad, carácter rítmico (corta-larga frente a larga-corta), ritmo armónico"
+    - "[x] mc-melody: ningún salto mayor de 6.ª salvo la octava mi5-mi6 (c. 34, con impulso desde re#5 y caída por grados); cima única mi6 en c. 34 (0,74); ámbito mi4–mi6 = 2 octavas; cierres: c. 8 en 5.º (5–8), c. 16 y c. 43 en tónica, final en la4 (1)"
+    - "[x] mc-harmony: 3 dominantes secundarias en ~50 acordes; cadencia rota con V en estado fundamental (c. 40-41)"
+  exemptions:
+    - {lint: 7, reason: "dúo que acaba con los dos instrumentos; la salida temprana la hace un papel: la mano derecha sale en B (c. 17-25) y el violín calla en c. 32"}
+    - {lint: 10, reason: "pieza sin batería: no hay fills"}
+    - {lint: 11, reason: "notas_a_ly cuantiza; la segunda parte vienesa y el rubato quedan para el intérprete"}
+    - {lint: 13, reason: "entrega simbólica (ABC -> notas.json -> LilyPond); no se compila prompt de Suno"}
+    - {lint: 20, reason: "nombres pop forzados por el conjunto cerrado: A y A' = Verse (ids A y A2), B = Bridge, coda = Outro"}
+
+messages: []

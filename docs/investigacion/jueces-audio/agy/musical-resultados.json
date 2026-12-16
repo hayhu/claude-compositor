@@ -1,0 +1,414 @@
+[
+ {
+  "juicio": "P1-o1",
+  "tipo": "STAY",
+  "A": "original",
+  "B": "S5-sin-sala",
+  "esperado": "misma música: iguales en composición",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 22,
+   "S5-sin-sala": 22
+  },
+  "produccion": {
+   "original": 2,
+   "S5-sin-sala": 4
+  },
+  "diferencias": [
+   "00:00-00:07 — Mismo patrón de piano solo, pero en A suena seco y algo duro en el ataque, mientras en B tiene mayor cuerpo en graves y reverberación de sala.",
+   "00:07-00:35 — Misma melodía de violín, pero en A el timbre es delgado, algo nasal/sintético y con ataques bruscos; en B suena más cálido, suave y empastado con el piano.",
+   "00:35-00:42 — En el puente de piano solo, los acordes graves de B tienen más profundidad y cola armónica que los de A, que se cortan en seco.",
+   "00:48-00:58 — En la subida aguda de A' y la nota sostenida, el violín de A se vuelve estridente y mecánico; en B el agudo resulta más terso y resonante.",
+   "00:59-01:28 — En los arpegios de la sección B, A deja oír notas sueltas y secas; en B la reverberación y el timbre del piano funden los arpegios en un colchón armónico continuo.",
+   "01:38-01:46 — En el clímax principal, B proyecta mayor amplitud espacial y calidez sin perder definición, mientras A suena comprimida y áspera.",
+   "01:49-02:12 — Mismo retorno literal del tema A y mismo cierre en ambas, diferenciándose únicamente en el espacio acústico y la calidad tímbrica."
+  ]
+ },
+ {
+  "juicio": "P1-o2",
+  "tipo": "STAY",
+  "A": "S5-sin-sala",
+  "B": "original",
+  "esperado": "misma música: iguales en composición",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S5-sin-sala": 23,
+   "original": 23
+  },
+  "produccion": {
+   "S5-sin-sala": 3,
+   "original": 2
+  },
+  "diferencias": [
+   "0:00-0:04 — Misma introducción en notas y ritmo, pero en A el piano suena más cálido y resonante, mientras que en B suena más seco, delgado y metálico.",
+   "0:05-0:27 — Misma melodía y acompañamiento, pero en B el violín aparece más adelantado en la mezcla, con un color más nasal y un vibrato más amplio que en A.",
+   "0:27-0:32 — Mismos acordes descendentes de piano solo, pero en B suenan más secos, duros y percusivos que en A.",
+   "0:42-0:45 — Misma nota sostenida del violín antes de B; en B el vibrato es mucho más pronunciado y oscilante, frente al tono más liso e integrado de A.",
+   "0:45-1:09 — Mismos arpegios y melodía lírica en mayor (incluido el paso al registro grave en 0:58); en A ambos instrumentos se funden bien en la sala, mientras que en B el violín domina en exceso sobre un piano más retraído.",
+   "1:09-1:46 — Misma transición, clímax y reexposición literal hasta el cierre en 1:46; en B los agudos del violín (1:18-1:24 y 1:40-1:45) suenan más estridentes y el espacio acústico es menos natural que en A."
+  ]
+ },
+ {
+  "juicio": "P2-o1",
+  "tipo": "STAY",
+  "A": "original",
+  "B": "S6-sin-sfz",
+  "esperado": "misma música: iguales en composición",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "S6-sin-sfz": 24
+  },
+  "produccion": {
+   "original": 2,
+   "S6-sin-sfz": 3
+  },
+  "diferencias": [
+   "0:00–0:06 — Mismas notas y ritmo en la introducción de piano, pero en A el piano suena más seco y brillante/punzante, mientras que en B tiene más resonancia de sala y ataque más cálido.",
+   "0:06–0:23 — Misma melodía y acompañamiento de A; en A el violín suena más seco, frontal y algo chillón en agudos (0:19–0:22), mientras en B el timbre es más suave, cálido y con mayor ambiente.",
+   "0:23–0:28 — Mismo interludio de acordes con bajo descendente; en A los acordes son más secos e incisivos y en B quedan ligeramente más envueltos por la reverberación.",
+   "0:37–0:50 — Misma sección B lírica; en B la reverberación y el timbre más redondeado ayudan a sostener el legato del violín y funden mejor los arpegios del piano, mientras A resulta más expuesta y áspera en el agudo (0:46–0:48).",
+   "0:51–1:02 — Misma repetición a la octava grave; en A el violín grave suena algo delgado y nasal/sintético, mientras en B gana calidez y cuerpo.",
+   "1:12–1:20 — Mismo clímax y giro de transición hacia la reexposición; en A los agudos resultan más estridentes y secos y en B suenan más llenos y empastados con el piano."
+  ]
+ },
+ {
+  "juicio": "P2-o2",
+  "tipo": "STAY",
+  "A": "S6-sin-sfz",
+  "B": "original",
+  "esperado": "misma música: iguales en composición",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S6-sin-sfz": 23,
+   "original": 23
+  },
+  "produccion": {
+   "S6-sin-sfz": 2,
+   "original": 3
+  },
+  "diferencias": [
+   "00:00–00:05 — El piano de A suena más seco, brillante y percusivo; en B suena algo más cálido, redondo y con mayor reverberación de sala.",
+   "00:05–00:24 — El violín de A tiene un timbre más fino, nasal y áspero con vibrato estrecho y algo mecánico; en B el violín suena más cálido, suave y empastado, con vibrato más amplio y menos estridencia en la cima de 00:21–00:22.",
+   "00:24–00:29 — Los acordes picados del piano suenan más secos y directos en A, mientras que en B tienen más cuerpo y cola de sala.",
+   "00:41–00:44 — En la nota larga tenida del violín que enlaza con B, A deja notar un vibrato rígido y timbre más sintético; B florece con un vibrato más orgánico y mayor resonancia acústica.",
+   "00:54–01:04 — En el registro grave del violín, A suena hueco, delgado y muy artificial; B adquiere un timbre claramente más oscuro, amaderado y creíble.",
+   "01:15–01:24 — En el clímax agudo, A tiende a resultar más punzante y separado del piano; B controla mejor los agudos e integra violín y piano en un mismo espacio acústico."
+  ]
+ },
+ {
+  "juicio": "P3-o1",
+  "tipo": "STAY",
+  "A": "S1-transporte",
+  "B": "original",
+  "esperado": "misma música un tono arriba: iguales",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "S1-transporte": 23,
+   "original": 23
+  },
+  "produccion": {
+   "S1-transporte": 2,
+   "original": 2
+  },
+  "diferencias": [
+   "00:00 — B suena aproximadamente un tono (segunda mayor) más grave que A desde el primer compás del piano, manteniendo el mismo tempo, ritmo y armonía relativa.",
+   "00:05 — Al entrar el violín en el tema principal, la transposición descendente hace que B tenga un timbre ligeramente más cálido y oscuro frente al registro algo más brillante de A.",
+   "00:36 — En el pico agudo previo a la sección B, el violín de A suena ligeramente más incisivo/brillante, mientras que en B resulta algo menos estridente por la altura tonal inferior.",
+   "01:09 — En el clímax de la sección B persiste solo la diferencia de tonalidad (un tono abajo en B) y el ligero matiz tímbrico asociado, sin cambios en melodía, acompañamiento, dinámica ni mezcla.",
+   "01:17 — La reexposición y el cierre (~01:36) son estructural y rítmicamente idénticos en ambas grabaciones, salvo la transposición constante."
+  ]
+ },
+ {
+  "juicio": "P3-o2",
+  "tipo": "STAY",
+  "A": "original",
+  "B": "S1-transporte",
+  "esperado": "misma música un tono arriba: iguales",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 22,
+   "S1-transporte": 22
+  },
+  "produccion": {
+   "original": 2,
+   "S1-transporte": 2
+  },
+  "diferencias": [
+   "00:00–01:43 — B está transportada un tono entero (dos semitonos) más arriba que A en toda la pieza (re menor / fa sostenido menor frente a do menor / mi menor en A).",
+   "00:22–00:24, 00:40 y 01:16–01:20 — Por la transposición al agudo, el violín en B suena ligeramente más brillante e incisivo en los picos, mientras en A suena algo más oscuro en el pasaje a la octava grave (00:57 vs 00:58).",
+   "00:28–01:43 — B avanza con un tempo mínimamente más pausado que A (acumula en torno a 1 segundo de diferencia hacia el final), sin cambios en las notas, la forma ni el arreglo."
+  ]
+ },
+ {
+  "juicio": "P4-o1",
+  "tipo": "FLIP",
+  "A": "F1-regresos-literales",
+  "B": "original",
+  "esperado": "gana el original (regresos con capas nuevas)",
+  "mejor": "B",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F1-regresos-literales": 20,
+   "original": 24
+  },
+  "produccion": {
+   "F1-regresos-literales": 3,
+   "original": 3
+  },
+  "diferencias": [
+   "00:21–00:33 — En A (00:21–00:29) se repite literalmente la primera frase del tema principal en menor; en B se elimina esa repetición y se inserta un interludio rítmico de piano solo en modo mayor (00:21–00:28) seguido de una nueva frase puente ascendente del violín (00:28–00:33).",
+   "01:19–01:30 — En la reexposición de A (01:19–01:27), la segunda frase del tema vuelve literal y cierra antes del clímax; en B (01:22–01:30), esa segunda frase se transforma con mayor dirección y culmina en un giro/impulso ornamental rápido (01:27–01:30) que enlaza y dispara directamente el clímax.",
+   "01:38–01:46 — El pasaje de acordes destacados de piano solo tras el clímax (01:38–01:44 en A; 01:40–01:46 en B) usa el mismo material, pero en B remite estructuralmente al solo de piano de 00:21–00:28, dando simetría formal ausente en A.",
+   "00:33–02:01 — A partir del puente hacia B, los eventos compartidos aparecen unos 2–3 segundos más tarde en B debido a la distinta extensión de la sección de 00:21–00:33; la producción (instrumentos, mezcla y sala) no cambia."
+  ]
+ },
+ {
+  "juicio": "P4-o2",
+  "tipo": "FLIP",
+  "A": "original",
+  "B": "F1-regresos-literales",
+  "esperado": "gana el original (regresos con capas nuevas)",
+  "mejor": "A",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "F1-regresos-literales": 21
+  },
+  "produccion": {
+   "original": 3,
+   "F1-regresos-literales": 3
+  },
+  "diferencias": [
+   "00:34–00:41 — En A el violín calla y el piano ejecuta un interludio solo con acordes staccato; en B no existe ese descanso y el violín repite de inmediato la primera frase del tema principal (00:34–00:47).",
+   "00:41–00:49 — En A el violín entra con una frase de puente nueva y ascendente hacia la transición; en B ese espacio lo ocupa la continuación de la repetición literal de la frase inicial antes de enlazar con el pico agudo de transición (00:47–00:57).",
+   "02:20–02:28 — Aunque ambas grabaciones tienen aquí el mismo interludio de piano solo antes de la coda, en A funciona como eco simétrico de 00:34–00:41, mientras que en B aparece sin preparación formal previa.",
+   "00:00–02:48 — La producción (instrumentos muestreados, mezcla, tempo y reverberación) es igual en ambas; las diferencias son estrictamente compositivas/estructurales."
+  ]
+ },
+ {
+  "juicio": "P5-o1",
+  "tipo": "FLIP",
+  "A": "F2-climax-plano",
+  "B": "original",
+  "esperado": "gana el original (clímax)",
+  "mejor": "B",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F2-climax-plano": 22,
+   "original": 24
+  },
+  "produccion": {
+   "F2-climax-plano": 2,
+   "original": 2
+  },
+  "diferencias": [
+   "02:16–02:22 — Única diferencia clara: en A la línea del violín desciende/se contiene en registro medio-agudo y resuelve abajo en 02:22, desinflando el punto culminante; en B el violín sube al registro agudo y corona la frase en la nota más alta de toda la pieza (02:19–02:20) antes de resolver en 02:22. El resto de la composición (00:00–02:15 y 02:23–02:49) y la producción sonora son idénticas."
+  ]
+ },
+ {
+  "juicio": "P5-o2",
+  "tipo": "FLIP",
+  "A": "original",
+  "B": "F2-climax-plano",
+  "esperado": "gana el original (clímax)",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "F2-climax-plano": 24
+  },
+  "produccion": {
+   "original": 2,
+   "F2-climax-plano": 2
+  },
+  "diferencias": [
+   "00:00-03:15 — No se perciben diferencias audibles entre A y B ni en las notas, forma o tempo ni en el timbre, sala o mezcla; suenan como la misma grabación."
+  ]
+ },
+ {
+  "juicio": "P6-o1",
+  "tipo": "FLIP",
+  "A": "F3-bajo-clavado",
+  "B": "original",
+  "esperado": "gana el original (bajo)",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F3-bajo-clavado": 23,
+   "original": 23
+  },
+  "produccion": {
+   "F3-bajo-clavado": 2,
+   "original": 2
+  },
+  "diferencias": []
+ },
+ {
+  "juicio": "P6-o2",
+  "tipo": "FLIP",
+  "A": "original",
+  "B": "F3-bajo-clavado",
+  "esperado": "gana el original (bajo)",
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "F3-bajo-clavado": 24
+  },
+  "produccion": {
+   "original": 2,
+   "F3-bajo-clavado": 2
+  },
+  "diferencias": [
+   "00:00–01:37 — No se perciben diferencias audibles claras entre A y B: presentan exactamente la misma composición (notas, armonía, forma, acompañamiento y tempo) y una producción prácticamente idéntica (mismos timbres muestreados de violín y piano, mismo equilibrio de mezcla y misma reverberación moderada)."
+  ]
+ },
+ {
+  "juicio": "P7-o1",
+  "tipo": "FLIP",
+  "A": "F4-b-ritmo-de-a",
+  "B": "original",
+  "esperado": "gana el original (contraste de B)",
+  "mejor": "B",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "F4-b-ritmo-de-a": 18,
+   "original": 24
+  },
+  "produccion": {
+   "F4-b-ritmo-de-a": 2,
+   "original": 2
+  },
+  "diferencias": [
+   "0:55–1:09 — Sobre el mismo acompañamiento arpegiado del piano y los mismos pilares armónicos, en A el violín toca un esqueleto melódico rígido en valores largos y saltos secos, mientras en B desarrolla una melodía fluida y cantabile con giros y notas de paso en corcheas.",
+   "1:09–1:20 — En la repetición una octava más grave de la frase de B, A mantiene la escritura rítmicamente cuadrada y desnuda, mientras B conserva la ornamentación fluida y el fraseo ligado.",
+   "1:20–1:29 — En la progresión secuencial y clímax interno de la sección B, A salta de forma más brusca y seca entre notas estructurales (especialmente tras la cima de 1:24–1:25), mientras B conecta el ascenso y el descenso con bordaduras y pasos melódicos continuos que enlazan naturalmente con el giro de 1:30–1:34."
+  ]
+ },
+ {
+  "juicio": "P7-o2",
+  "tipo": "FLIP",
+  "A": "original",
+  "B": "F4-b-ritmo-de-a",
+  "esperado": "gana el original (contraste de B)",
+  "mejor": "A",
+  "elegido": "original",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "F4-b-ritmo-de-a": 20
+  },
+  "produccion": {
+   "original": 2,
+   "F4-b-ritmo-de-a": 2
+  },
+  "diferencias": [
+   "00:46–00:59 — Misma armonía y arpegios de piano, pero en A el violín elabora la melodía con giros fluidos y breves ascensos escalísticos ornamentales, mientras que en B se reduce a notas largas repetidas y saltos directos más estáticos.",
+   "00:59–01:10 — En la respuesta en el registro grave, A mantiene el movimiento melódico fluido y curvas de paso (01:02–01:09), mientras que B vuelve a simplificar la línea a valores sostenidos y saltos desnudos.",
+   "01:10–01:18 — En la preparación del clímax, A conserva mayor movilidad melódica que contrasta con la llegada a la nota tenida de 01:18–01:20; B avanza con valores más llanos y sostenidos, haciendo que el giro ágil de la retransición (01:23–01:25, idéntico en ambas) aparezca más de golpe.",
+   "00:00–00:46 y 01:20–01:42 — Sin diferencias audibles ni en notas ni en mezcla/producción."
+  ]
+ },
+ {
+  "juicio": "P8-o1",
+  "tipo": "REAL",
+  "A": "chopin-op69-2",
+  "B": "original",
+  "esperado": "sin respuesta conocida: nuestra obra frente a un vals real",
+  "mejor": "B",
+  "elegido": "original",
+  "misma_musica": false,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "chopin-op69-2": 11,
+   "original": 26
+  },
+  "produccion": {
+   "chopin-op69-2": 3,
+   "original": 2
+  },
+  "diferencias": [
+   "00:00 — Instrumentación, carácter y metro completamente distintos: A es piano solo en compás ternario/compuesto rápido y motorizado; B abre con piano solo en acordes graves y pausados para dar paso a un violín solista en 00:09.",
+   "00:16–00:32 vs 00:09–00:44 — A repite literalmente su sección inicial sin variación; B articula dos frases líricas con arco ascendente (00:09–00:37) separadas por un interludio enfático de piano solo (00:37–00:44).",
+   "00:32 vs 01:01 — El contraste central en A es mínimo (mismo pulso y textura, ligero giro armónico); en B hay una modulación preparada por nota pivote (00:58–01:01) hacia un modo mayor luminoso con cambio total a arpegios fluidos y fraseo cantabile.",
+   "00:55–01:34 vs 01:33–02:14 — A regresa literalmente a A y luego a B sin clímax y corta de manera abrupta tras la escala descendente; B construye un clímax gradual (01:33–01:42), enlaza mediante retransición dramática (01:42–01:46) y retoma A sin la introducción.",
+   "00:00–02:14 — Diferencia de producción inversa a la composición: el piano digital de A resulta más limpio y menos artificial que el violín sintético/MIDI de B, pese a que B es muy superior en escritura musical."
+  ]
+ },
+ {
+  "juicio": "P8-o2",
+  "tipo": "REAL",
+  "A": "original",
+  "B": "chopin-op69-2",
+  "esperado": "sin respuesta conocida: nuestra obra frente a un vals real",
+  "mejor": "A",
+  "elegido": "original",
+  "misma_musica": false,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "original": 24,
+   "chopin-op69-2": 13
+  },
+  "produccion": {
+   "original": 2,
+   "chopin-op69-2": 3
+  },
+  "diferencias": [
+   "00:00 — Son dos obras completamente distintas: A es un dúo lírico de violín y piano en tempo moderado con introducción de piano, mientras B es una pieza rápida y motora para piano solo que entra de golpe con el tema",
+   "00:31 — En B aparece una sección secuencial que conserva el mismo pulso motor y textura, mientras en A el cambio de sección (01:02) transforma el acompañamiento de rítmico a arpegiado fluido y cambia el carácter y el registro",
+   "00:51 — En B el tema principal vuelve literalmente igual tras una escala rápida y luego repite B sin variación, mientras en A el regreso del tema (01:47) llega tras un desarrollo y preparación tensional más largos",
+   "01:26 vs 02:02 — B termina bruscamente en la escala de transición de su segunda sección B sin cierre resolutivo; A cierra de forma algo breve sobre la vuelta de A, tras una forma global más elaborada",
+   "00:00–final — En producción, A acusa timbres MIDI muy artificiales (especialmente el violín), mientras B ofrece un sonido de piano digital más homogéneo y limpio aunque rígido"
+  ]
+ }
+]

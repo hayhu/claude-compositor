@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b43-a5fd-7bb2-b189-858f0eb51d69"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: A  \nConfianza: 5  \nPor qué: A muestra mayor variedad contrapuntística, desarrollo motívico y tensión armónica, especialmente en c. 17–26 y c. 35–43. B resulta muy repetitiva y esquemática, con bloques casi idénticos en c. 5–12, c. 21–28 y c. 37–44.  \n¿Reconoces alguna?: Sonata para violín y piano n.º 4 en la menor, Op. 23, I. Presto, de Beethoven (A)"}}
+{"type":"turn.completed","usage":{"input_tokens":21026,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":7376,"reasoning_output_tokens":7250}}

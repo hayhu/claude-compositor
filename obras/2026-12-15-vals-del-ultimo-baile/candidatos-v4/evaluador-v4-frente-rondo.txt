@@ -1,0 +1,9 @@
+A = vals-del-ultimo-baile-v4.ly   B = rondo-brillante.ly
+  todas: A -0.79  B -1.24  Δ +0.45  →  A (empate en la práctica)
+  melodia  Δ +0.05
+  textura  Δ -0.76
+  superficie  Δ -0.80   (A -0.52, B +0.28)
+  bajo        Δ -0.48   (A -1.09, B -0.61)
+  capas       Δ +0.54   (A -0.97, B -1.51)
+  forma       Δ +1.62   (A +1.79, B +0.17)
+  Si las dos versiones difieren en sencillez (repetir, bajo quieto) más que en «sucesos», el modelo acierta la mitad de las veces: que lo decida el juez J2.

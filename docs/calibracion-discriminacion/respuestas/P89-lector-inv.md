@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: Las dos partituras solo se diferencian en el bajo y en la figura de la mano izquierda. En el consecuente (c. 12–17), B rearmoniza el tema con un bajo nuevo, y eso le cuesta octavas consecutivas entre las voces extremas: violín do♯5–mi5–fa♯5 sobre el bajo do♯2–mi2–fa♯1 (c. 16–17), con un 6/4 de paso suelto en c. 16. A mantiene el bajo del antecedente y cambia solo el portador, que es lo que pide un regreso: la melodía pasa al tenor del piano y el violín canta por encima, en décimas y sextas limpias. En el medio (c. 20–25), A deja la mano izquierda en octavas de blanca bajo los acordes sincopados y estrena el arpegio de corcheas justo en el *ff* de c. 26, de modo que la cima la marca un cambio de figura. B adelanta ese arpegio a c. 20, y en c. 26 la cima ya no trae textura nueva (B tiene a su favor el ii6–V7 de c. 6 y el bajo más cantable de c. 3).
+Qué la decide: las octavas paralelas de B en c. 16–17, y que A reserva el arpegio del bajo para el clímax de c. 26.
+¿Reconoces alguna?: ninguna

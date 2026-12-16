@@ -1,0 +1,19 @@
+{"fragmento": "F15", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 3, "tiempo": 1, "nivel": "inciso", "razones": ["otro"], "confianza": 1, "explicacion": "La m.d. es un pedal de sol#3 en corcheas; la frase la lleva la voz superior de la m.i. (do#–re#–mi–re#…), que se agrupa en 2+2 compases."},
+  {"compas": 5, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "cadencia"], "confianza": 2, "explicacion": "Semicadencia en sol# con acorde tenido en el c. 4; empieza la segunda frase del tema."},
+  {"compas": 7, "tiempo": 1, "nivel": "inciso", "razones": ["otro"], "confianza": 1, "explicacion": "Segunda mitad de la frase, que sube hacia el acorde tenido del c. 8."},
+  {"compas": 9, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "repeticion"], "confianza": 2, "explicacion": "Tras el acorde tenido del c. 8 se repite la primera frase; ahora la m.d. dobla el pedal a la octava y canta la melodía (do#4, si#3…) a la octava de la m.i."},
+  {"compas": 11, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1, "explicacion": "Como en el c. 3: do#4–re#4–mi4–re#4 hacia el re#4 largo del c. 12."},
+  {"compas": 13, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "cambio_material"], "confianza": 3, "explicacion": "Tras el re#4 de redonda, sección contrastante en ff: acordes de blanca sobre pedal de mi y si."},
+  {"compas": 15, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion", "cambio_material"], "confianza": 2, "explicacion": "Tras dos compases iguales cambia la armonía y la frase va a la cadencia en sol# del c. 16."},
+  {"compas": 17, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "repeticion"], "confianza": 2, "explicacion": "Tras el acorde cadencial del c. 16 (el pedal de corcheas ya se reanuda en el t. 1.5), vuelve el comienzo en p."},
+  {"compas": 19, "tiempo": 1, "nivel": "inciso", "razones": ["otro"], "confianza": 1, "explicacion": "Como en el c. 3."},
+  {"compas": 21, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "cadencia", "repeticion"], "confianza": 2, "explicacion": "Como en el c. 5."},
+  {"compas": 23, "tiempo": 1, "nivel": "inciso", "razones": ["otro"], "confianza": 1, "explicacion": "Como en el c. 7."},
+  {"compas": 25, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "repeticion"], "confianza": 2, "explicacion": "Como en el c. 9."},
+  {"compas": 27, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1, "explicacion": "Como en el c. 11."},
+  {"compas": 29, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "cambio_material"], "confianza": 3, "explicacion": "Como en el c. 13: el contraste en ff."},
+  {"compas": 31, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion", "cambio_material"], "confianza": 2, "explicacion": "Como en el c. 15, hacia el acorde final en fz."}
+ ],
+ "comentario": "En do# menor (4/4): la m.d. es casi siempre un pedal de sol# en corcheas, y la melodía, en la voz superior de la m.i. (luego doblada por la m.d. a la octava), avanza por grados conjuntos en frases de cuatro compases que acaban en acordes tenidos de dominante. Son 16 compases (tres frases y un contraste en ff de cuatro compases) que se repiten enteros en los cc. 17–32. No identifico la obra."}

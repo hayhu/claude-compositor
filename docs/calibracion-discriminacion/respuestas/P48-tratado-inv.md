@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: En los c. 8–9, A le da al violonchelo un arpegio mecánico en semicorcheas (C5-A4-F4-A4…) que rellena la armonía sin cantar; B, en cambio, deriva esos compases de la célula del c. 6 (A4-A3 y el giro A-Bb-A-G) y los secuencia, de modo que el motivo del grupeto que abre B en los c. 3–4 recorre la obra entera (c. 6, 10, 11, 12). El clímax de B está mejor preparado y es más singular: el Eb5 del c. 10 anuncia el color de Mi bemol, el c. 12 pasa por Fa7/La hacia Si bemol, y el c. 13 cae en la sexta napolitana (Eb/G) con el F5 en f; luego el violonchelo baja solo, con el piano callado, por la séptima disminuida (Bb-G-E-C#) hasta la cadencia del c. 14. En A, el pico es un La7 arpegiado (c. 13), más convencional. A tiene a su favor una entrada más expresiva (c. 3: salto A4-D5 y apoyatura Bb-A) y más respiración en el c. 5, mientras que la secuencia descendente de B en los c. 3–4 es algo de fórmula.
+Qué la decide: la napolitana y el descenso solista del violonchelo en el c. 13 de B, frente al arpegio de relleno de A en los c. 8–9.
+¿Reconoces alguna?: ninguna (B suena a arioso barroco o temprano-romántico en re menor, pero no la identifico)

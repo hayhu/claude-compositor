@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: A tiene una armonía con dirección y color de verdad: la napolitana (Ab) en los c. 12–13 y 15, la sexta aumentada sobre Eb–C# del c. 17 y el bajo cromático que sube desde el c. 9 hasta el ff del c. 11 llevan a un clímax bien preparado, y el retorno en Eb (c. 21–23) hace que la reexposición se oiga como una llegada y no como una repetición. La coda de A (c. 34–40), con el fz en Bb5 del c. 35, el descenso al registro grave y la disolución sobre G hasta el ppp, cierra la obra con un gesto memorable. B (17 compases) es correcta pero plana: un acompañamiento de corcheas repetidas en bloques (c. 1–5, 10–12), una melodía casi siempre por grados que no tiene una célula reconocible, arpegios de semicorcheas de relleno en el chelo (c. 8–9) y un final (c. 15–17) que solo repite el principio una octava más grave.
+Qué la decide: la armonía y la forma de A crean tensión y llegadas; B es un acompañamiento genérico con una melodía que no se recuerda.
+¿Reconoces alguna?: ninguna (A suena a pieza romántica auténtica para violín y piano, de tipo elegía o romanza, pero no sé identificarla)

@@ -1,0 +1,55 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano (~02:56) de carácter concertante y contrastante. Forma: introducción breve (00:00–00:07), sección A rápida en modo menor (00:07–00:37), sección B lírica en mayor (00:37–01:05), regreso ampliado A' (01:05–01:58), episodio contrastante C con ostinato y recitativo (01:59–02:38) y coda rápida conclusiva (02:38–02:56). Al volver en 01:05, el tema rápido reaparece más extenso, con secuencias ascendentes y mayor carga dramática; en 02:38 regresa condensado como cierre. Melodía principal: arranca con un motivo declamatorio ornamentado en el violín (00:00–00:04, retomado en 00:07 y 01:09), deriva en un moto perpetuo de semicorcheas y se contrapone a una melodía cantabile amplia en 00:37–01:05 (con cima lírica en 00:55–01:02) y a un lamento ascendente en 02:18–02:38; la cima más alta llega en 01:45–01:52. Bajo y acompañamiento: en A, B y A' el bajo del piano se mueve con clara dirección armónica y el acompañamiento cambia de acordes rítmicos marcados (A) a arpegios fluidos (B) y apoyo más denso (A'); en 01:59–02:17 cambia bruscamente a un ostinato seco, staccato y más estático/repetitivo. Contraste: hay cambios reales de ritmo, registro, tonalidad (menor en A/A'/coda frente a mayor luminoso en B) y textura (virtuosismo denso frente a cantabile ligado y luego piano solo percusivo). Clímax: el principal está en 01:45–01:52 (nota aguda sostenida del violín sobre acordes firmes), preparado por escalas y secuencias ascendentes rápidas desde 01:32; además hay un segundo pico de tensión sostenida en 02:27–02:38 que desemboca en la coda. Separando composición y producción: la escritura tiene buena arquitectura, contraste y sentido dramático (aunque los pasajes rápidos recurren a figuraciones algo convencionales); en producción, la mezcla es clara y equilibrada con reverberación moderada, pero los instrumentos suenan claramente sintetizados/muestreados (vibrato uniforme del violín en notas largas y ataques mecánicos en el piano staccato).",
+    "B": "Es la misma música que A, con idéntica estructura, notas, fraseo y marcas de tiempo aproximadas (~02:56): introducción declamatoria del violín y respuesta grave del piano (00:00–00:07); sección A de semicorcheas rápidas en modo menor con bajo direccional (00:07–00:37); sección B lírica y cantabile en tonalidad mayor con arpegios fluidos en el piano y cima expresiva en 00:55–01:02 (00:37–01:05); regreso expandido A' que retoma el gesto inicial y escala en intensidad hasta el clímax agudo sostenido de 01:45–01:52 seguido de una bajada rápida (01:05–01:58); sección C de contraste radical con ostinato staccato de piano solo (01:59–02:17) y entrada lenta del violín hasta una larga nota tensa sostenida en 02:27–02:38; y coda vertiginosa cerrada por acordes martilleados entre 02:51 y 02:56. En composición y producción se comporta igual que A: forma sólida y contrastes genuinos por un lado, y sonido limpio pero de carácter digital/muestreado (vibrato parejo en el violín y ataques secos muy regulares en el piano) prácticamente indistinguible del de A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–02:56 — No se perciben diferencias audibles claras entre A y B ni en la composición (notas, forma, ritmo, tiempos) ni en la producción (timbre de los instrumentos, mezcla y sala); ambas grabaciones suenan prácticamente idénticas."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 3,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 3,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:07 — Gesto declamatorio inicial del violín y respuesta grave del piano que fijan el motivo y la tonalidad menor.",
+      "00:07–00:37 — Moto perpetuo rápido en el violín con bajo del piano en movimiento armónico direccional.",
+      "00:37–01:05 — Cambio real a sección lírica cantabile en mayor con acompañamiento arpegiado y arco melódico que culmina en 00:55–01:02.",
+      "01:05–01:58 — Regreso desarrollado del material rápido; escalas ascendentes desde 01:32 preparan el clímax agudo sostenido en 01:45–01:52.",
+      "01:59–02:38 — Contraste textural brusco con ostinato staccato de piano solo (01:59–02:17) y línea lenta del violín que mantiene la tensión en una nota larga (02:27–02:38).",
+      "02:38–02:56 — Coda rápida que retoma el impulso inicial y remata con acordes secos y rotundos (02:51–02:56)."
+    ],
+    "B": [
+      "00:00–00:07 — Mismo motivo declamatorio de apertura en el violín y acorde grave del piano.",
+      "00:07–00:37 — Misma exposición rápida de semicorcheas con bajo direccional y articulación idéntica.",
+      "00:37–01:05 — Misma sección cantabile en mayor con piano arpegiado y cima lírica hacia 00:55–01:02.",
+      "01:05–01:58 — Mismo regreso ampliado y preparación escalar hacia el clímax agudo de 01:45–01:52.",
+      "01:59–02:38 — Mismo ostinato percusivo de piano solo y lamento sostenido del violín en 02:27–02:38 (donde se nota el vibrato muestreado uniforme).",
+      "02:38–02:56 — Misma coda acelerada y cierre en acordes martilleados."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

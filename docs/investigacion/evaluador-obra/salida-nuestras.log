@@ -1,0 +1,74 @@
+maestros de entrenamiento (sin lentos): z P10 -0.98 · P50 +0.00 · P90 +1.55
+
+arioso-en-re                       z -0.44 (pct  32) repetitivo     [lenta: fuera de ámbito]  cima_ganada banda (-4.29; banda -2.77–8.47) -0.39 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · eco_variado bajo (0.10; banda 0.12–0.46) -0.05
+arioso-en-re-v1                    z -0.33 (pct  33) repetitivo     [lenta: fuera de ámbito]  eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · eco_variado bajo (0.09; banda 0.12–0.46) -0.06
+arioso-en-re-v2                    z -0.07 (pct  46) repetitivo     [lenta: fuera de ámbito]  eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · eco_variado bajo (0.10; banda 0.12–0.46) -0.05
+arioso-en-re-v3                    z -0.39 (pct  33) en banda       [lenta: fuera de ámbito]  cima_ganada banda (-4.21; banda -2.77–8.47) -0.39 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ganada bajo (-4.21; banda -2.77–8.47) -0.01
+arioso-en-re-v3-1                  z -0.39 (pct  33) en banda       [lenta: fuera de ámbito]  cima_ganada banda (-4.29; banda -2.77–8.47) -0.39 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ganada bajo (-4.29; banda -2.77–8.47) -0.01
+intermezzo-primera-luz             z -1.15 (pct   3) sin identidad   eco_variado alto (0.64; banda 0.12–0.46) -1.12 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25
+lamento-camino-alto                z -0.84 (pct  16) sin identidad  [lenta: fuera de ámbito]  eco_variado alto (0.54; banda 0.12–0.46) -0.51 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27
+largo-en-do                        z -0.59 (pct  26) sin identidad  [lenta: fuera de ámbito]  eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · cima_pos banda (0.69; banda 0.04–0.75) -0.26
+largo-en-do-v1                     z +1.16 (pct  88) en banda       [lenta: fuera de ámbito]  eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_pos bajo (0.00; banda 0.04–0.75) -0.00
+largo-en-do-v3-1                   z +1.15 (pct  87) en banda       [lenta: fuera de ámbito]  eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_pos bajo (0.00; banda 0.04–0.75) -0.00
+largo-en-do-v4                     z -0.84 (pct  16) repetitivo     [lenta: fuera de ámbito]  eco_nuevo alto (1.00; banda 0.13–0.51) -0.35 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_pos banda (0.69; banda 0.04–0.75) -0.26
+largo-en-do-v5                     z -0.58 (pct  29) sin identidad  [lenta: fuera de ámbito]  eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · cima_pos banda (0.69; banda 0.04–0.75) -0.26
+romanza-en-sol                     z -2.25 (pct   0) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (4.21; banda 0.00–2.18) -2.49 · reg_capas_todos alto (4.21; banda 0.00–2.18) -0.75 · reg_capas alto (4.21; banda 0.00–2.31) -0.61
+romanza-en-sol-v1                  z -0.30 (pct  35) sin identidad  [lenta: fuera de ámbito]  eco_variado alto (0.55; banda 0.12–0.46) -0.53 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27
+romanza-en-sol-v2-1                z -1.58 (pct   1) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (3.75; banda 0.00–2.18) -1.92 · reg_capas_todos alto (3.75; banda 0.00–2.18) -0.43 · reg_capas alto (3.75; banda 0.00–2.31) -0.42
+romanza-en-sol-v3                  z -0.98 (pct  10) sin identidad  [lenta: fuera de ámbito]  eco_variado alto (0.61; banda 0.12–0.46) -0.94 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · cima_pos banda (0.58; banda 0.04–0.75) -0.18
+romanza-en-sol-v4                  z -1.60 (pct   1) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (4.00; banda 0.00–2.18) -2.22 · reg_capas_todos alto (4.00; banda 0.00–2.18) -0.60 · reg_capas alto (4.00; banda 0.00–2.31) -0.52
+romanza-en-sol-v5                  z -0.81 (pct  19) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (3.75; banda 0.00–2.18) -1.92 · reg_capas_todos alto (3.75; banda 0.00–2.18) -0.43 · reg_capas alto (3.75; banda 0.00–2.31) -0.42
+romanza-en-sol-v6                  z +0.27 (pct  65) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (3.14; banda 0.00–2.18) -1.17 · cima_ganada banda (-2.01; banda -2.77–8.47) -0.33 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27
+romanza-en-sol-v7                  z +0.15 (pct  55) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (3.33; banda 0.00–2.18) -1.41 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · reg_capas alto (3.33; banda 0.00–2.31) -0.29
+romanza-en-sol-v8                  z -2.25 (pct   0) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (4.21; banda 0.00–2.18) -2.49 · reg_capas_todos alto (4.21; banda 0.00–2.18) -0.75 · reg_capas alto (4.21; banda 0.00–2.31) -0.61
+romanza-en-sol-v9                  z -2.76 (pct   0) sin identidad  [lenta: fuera de ámbito]  reg_capas_todos alto (4.43; banda 0.00–2.18) -2.75 · reg_capas_todos alto (4.43; banda 0.00–2.18) -0.91 · reg_capas alto (4.43; banda 0.00–2.31) -0.70
+romanza-en-vela                    z -0.23 (pct  36) sin identidad  [lenta: fuera de ámbito]  eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · eco_variado alto (0.50; banda 0.12–0.46) -0.26
+humoresque-en-fa                   z -1.85 (pct   1) sin identidad   reg_capas_todos alto (4.75; banda 0.00–2.18) -3.14 · reg_capas_todos alto (4.75; banda 0.00–2.18) -1.13 · bl_no_mult4 banda (0.00; banda 0.00–1.00) -0.36
+rondo-brillante                    z -4.00 (pct   0) sin identidad   reg_capas_todos alto (5.33; banda 0.00–2.18) -3.86 · reg_capas_todos alto (5.33; banda 0.00–2.18) -1.55 · eco_variado alto (0.56; banda 0.12–0.46) -0.64
+rondo-brillante-v1                 z -4.00 (pct   0) sin identidad   reg_capas_todos alto (5.33; banda 0.00–2.18) -3.86 · reg_capas_todos alto (5.33; banda 0.00–2.18) -1.55 · eco_variado alto (0.56; banda 0.12–0.46) -0.64
+tarantela-en-mi                    z -3.78 (pct   0) sin identidad   reg_capas_todos alto (4.38; banda 0.00–2.18) -2.68 · eco_variado alto (0.61; banda 0.12–0.46) -0.93 · reg_capas_todos alto (4.38; banda 0.00–2.18) -0.87
+csardas                            z +0.21 (pct  59) en banda        cima_ganada alto (21.60; banda -2.77–8.47) -0.65 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30 · cima_ataques banda (2.00; banda 1.00–12.00) -0.18
+intermezzo-primera-luz@8ca8064     z -2.49 (pct   0) sin identidad   eco_ideas_32 alto (8.00; banda 0.29–2.06) -1.81 · eco_nuevo alto (1.00; banda 0.13–0.51) -0.35 · eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30
+intermezzo-primera-luz@c1c8911     z -0.98 (pct  10) sin identidad   eco_variado alto (0.60; banda 0.12–0.46) -0.86 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25
+intermezzo-primera-luz@63e3d23     z -0.88 (pct  14) sin identidad   eco_variado alto (0.64; banda 0.12–0.46) -1.12 · arco_reg_final alto (28.32; banda 0.00–12.53) -0.30 · eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25
+intermezzo-primera-luz@06a23c9     z -1.15 (pct   3) sin identidad   eco_variado alto (0.64; banda 0.12–0.46) -1.12 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25
+scherzo-v1                         z -1.59 (pct   1) repetitivo      dens_u4 alto (4.00; banda 1.00–2.20) -1.46 · dens_u4 alto (4.00; banda 1.00–2.20) -0.50 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27
+scherzo-v2                         z -0.71 (pct  22) repetitivo      dens_u4 alto (4.00; banda 1.00–2.20) -1.46 · dens_u4 alto (4.00; banda 1.00–2.20) -0.50 · eco_nuevo banda (0.11; banda 0.13–0.51) -0.21
+scherzo-v3                         z +0.55 (pct  77) sin identidad   reg_capas_todos alto (2.97; banda 0.00–2.18) -0.96 · eco_variado alto (0.53; banda 0.12–0.46) -0.44 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27
+rondo-ref-scherzo                  z -2.83 (pct   0) sin identidad   reg_capas_todos alto (4.67; banda 0.00–2.18) -3.04 · reg_capas_todos alto (4.67; banda 0.00–2.18) -1.08 · eco_variado alto (0.56; banda 0.12–0.46) -0.64
+variante-a                         z -0.71 (pct  22) repetitivo      dens_u4 alto (4.00; banda 1.00–2.20) -1.46 · dens_u4 alto (4.00; banda 1.00–2.20) -0.50 · eco_nuevo banda (0.11; banda 0.13–0.51) -0.21
+particella-a                       z -0.70 (pct  22) repetitivo      dens_u4 alto (4.00; banda 1.00–2.20) -1.46 · dens_u4 alto (4.00; banda 1.00–2.20) -0.50 · eco_nuevo banda (0.08; banda 0.13–0.51) -0.21
+variante-b                         z +1.61 (pct  90) sin identidad   eco_variado alto (0.51; banda 0.12–0.46) -0.30 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27 · eco_nuevo banda (0.12; banda 0.13–0.51) -0.21
+particella-b                       z +0.78 (pct  84) sin identidad   reg_capas_todos alto (2.75; banda 0.00–2.18) -0.69 · reg_capas alto (3.59; banda 0.00–2.31) -0.36 · reg_capas alto (3.59; banda 0.00–2.31) -0.35
+variante-c                         z +0.55 (pct  77) sin identidad   reg_capas_todos alto (2.97; banda 0.00–2.18) -0.96 · eco_variado alto (0.53; banda 0.12–0.46) -0.44 · cima_ataques banda (1.00; banda 1.00–12.00) -0.27
+particella-c                       z -0.32 (pct  33) sin identidad   reg_capas_todos alto (3.54; banda 0.00–2.18) -1.66 · reg_capas alto (3.59; banda 0.00–2.31) -0.36 · reg_capas alto (3.59; banda 0.00–2.31) -0.35
+
+✓ Scherzo v2 > v1 (crítica 1; el crítico se queda en 3,0)        Δz +0.89
+✓ Scherzo v3 > v2 (método 2.1; J2 prefiere la v3)                Δz +1.26
+✗ Rondó > Scherzo v2 (J2, dos órdenes)                           Δz -3.30
+✗ Rondó > Scherzo v3 (J2 3–1, con un empate en el kit limpio)    Δz -4.56
+✓ variante b > a (J2, dos órdenes)                               Δz +2.32
+✓ variante c > a (J2, dos órdenes)                               Δz +1.26
+✗ variante c > b (J2, dos órdenes)                               Δz -1.06
+✓ particella b > a (J2)                                          Δz +1.48
+✓ particella c > a (J2)                                          Δz +0.39
+✗ particella c > b (J2)                                          Δz -1.10
+✗ Rondó > Tarantela (gusto del usuario)                          Δz -0.22
+✗ Tarantela > Humoresque (gusto del usuario)                     Δz -1.93
+✗ Rondó > Humoresque (gusto del usuario)                         Δz -2.15
+✗ Rondó > Csárdás (gusto del usuario)                            Δz -4.22
+✓ Primera luz, crítica 1 aplicada (3,4 → 3,5)                    Δz +0.10
+✗ Primera luz, crítica 2 aplicada                                Δz -0.26
+✗ Largo, crítica 3 aplicada (v5 → v6) [lento]                    Δz -0.01
+✗ Romanza, crítica 3 aplicada (v7 → v8) [lento]                  Δz -2.40
+✗ Largo, escucha h8 → h8b (v3.1 → v6) [lento]                    Δz -1.73
+✗ Romanza, escucha h8 → h8b (v2.1 → v10) [lento]                 Δz -0.67
+
+acuerdo: {'crítica, sin mejora clara': '1/1', 'J2': '5/9', 'usuario': '0/4', 'revisión': '1/4', 'escucha': '0/2'}
+
+sondas rondo-brillante          bucle8 -0.4 (rep)  todo +3.0 (sin)  sin +3.0 (sin)  bmel -4.6 (rep)  doble +3.1 (sin)  secuencia +1.6 (sin)  baraja +3.9 (sin)
+sondas tarantela-en-mi          bucle8 -0.6 (rep)  todo -1.6 (sin)  sin +2.6 (sin)  bmel +1.1 (sin)  doble +3.3 (sin)  secuencia +0.6 (sin)  baraja +0.3 (sin)
+sondas humoresque-en-fa         bucle8 -1.4 (rep)  todo +2.8 (en )  sin -0.2 (en )  bmel -2.4 (sin)  doble +0.1 (sin)  secuencia -9.3 (sin)  baraja +2.0 (en )
+sondas csardas                  bucle8 -5.1 (rep)  todo +0.0 (en )  sin +0.2 (en )  bmel -0.7 (rep)  doble +0.1 (en )  secuencia -5.9 (sin)  baraja -0.7 (en )
+sondas scherzo-v3               bucle8 -4.0 (rep)  todo -3.6 (sin)  sin -2.4 (sin)  bmel -7.3 (sin)  doble +1.1 (sin)  secuencia -5.3 (sin)  baraja +0.5 (sin)
+sondas intermezzo-primera-luz   bucle8 -2.2 (rep)  todo +0.3 (sin)  sin -0.3 (sin)  bmel +0.6 (sin)  doble -1.3 (sin)  secuencia -14.6 (sin)  baraja -0.1 (sin)

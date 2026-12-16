@@ -1,0 +1,4 @@
+Mejor: B
+Confianza: 3
+Por qué: En B el bajo es una línea con dirección: baja por grados de re a si bemol (c. 1–2, D3 C3 Bb2), sube de F2 a A2 hasta la dominante (c. 3–4) y vuelve a bajar F3 E3 D3 Bb2 A2 (c. 5–8), hasta una semicadencia frigia iv6–V muy clásica en c. 7–8. En A el bajo salta casi siempre de fundamental en fundamental (Bb2 G2 F2 Bb2 en c. 2–3, A2 a F3 a Bb2 en c. 4–5, C3 E3 F3 E3 A3 en c. 6–7), y en c. 5 el D5 repetido de la melodía queda como sexta añadida sobre fa mayor, mientras que en B suena consonante sobre re menor/fa. A tiene a su favor la cadencia perfecta final (c. 7–8) y un ritmo armónico más vivo, y B tiene dos puntos flojos: el acorde de 6/4 (E3 A3 C4) que dura todo el c. 6 y la quinta directa de c. 6–7. Aun así, la conducción del bajo de B es claramente más musical.
+¿Reconoces alguna?: ninguna

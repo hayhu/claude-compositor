@@ -1,0 +1,274 @@
+{
+ "pares": {
+  "J01": {
+   "tipo": "MN",
+   "A": "PV06",
+   "B": "beethoven-op18-4-3",
+   "primero": "beethoven-op18-4-3",
+   "elegido": "beethoven-op18-4-3",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J02": {
+   "tipo": "MN",
+   "A": "PV08",
+   "B": "mozart-k478-2",
+   "primero": "mozart-k478-2",
+   "elegido": "mozart-k478-2",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J03": {
+   "tipo": "NI",
+   "A": "PV05",
+   "B": "PI07",
+   "primero": "PV05",
+   "elegido": "PI07",
+   "confianza": 3,
+   "primero_gana": false
+  },
+  "J04": {
+   "tipo": "MI",
+   "A": "PI03",
+   "B": "mozart-k387-3",
+   "primero": "mozart-k387-3",
+   "elegido": "mozart-k387-3",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J05": {
+   "tipo": "NI",
+   "A": "PI03",
+   "B": "PV07",
+   "primero": "PV07",
+   "elegido": "PI03",
+   "confianza": 4,
+   "primero_gana": false
+  },
+  "J06": {
+   "tipo": "MN",
+   "A": "PV09",
+   "B": "handel-hwv361-4",
+   "primero": "handel-hwv361-4",
+   "elegido": "handel-hwv361-4",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J07": {
+   "tipo": "MI",
+   "A": "beethoven-op18-4-3",
+   "B": "PI01",
+   "primero": "beethoven-op18-4-3",
+   "elegido": "beethoven-op18-4-3",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J08": {
+   "tipo": "NI",
+   "A": "PI04",
+   "B": "PV04",
+   "primero": "PV04",
+   "elegido": "PI04",
+   "confianza": 4,
+   "primero_gana": false
+  },
+  "J09": {
+   "tipo": "MN",
+   "A": "haydn-op76-2-2",
+   "B": "PV01",
+   "primero": "haydn-op76-2-2",
+   "elegido": "haydn-op76-2-2",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J10": {
+   "tipo": "MI",
+   "A": "PI04",
+   "B": "beethoven-op59-3-2",
+   "primero": "beethoven-op59-3-2",
+   "elegido": "beethoven-op59-3-2",
+   "confianza": 3,
+   "primero_gana": true
+  },
+  "J11": {
+   "tipo": "NI",
+   "A": "PV06",
+   "B": "PI01",
+   "primero": "PV06",
+   "elegido": "PI01",
+   "confianza": 4,
+   "primero_gana": false
+  },
+  "J12": {
+   "tipo": "MN",
+   "A": "schumann-op68-18",
+   "B": "PV11",
+   "primero": "schumann-op68-18",
+   "elegido": "schumann-op68-18",
+   "confianza": 3,
+   "primero_gana": true
+  },
+  "J13": {
+   "tipo": "MN",
+   "A": "handel-hwv370-1",
+   "B": "PV05",
+   "primero": "handel-hwv370-1",
+   "elegido": "handel-hwv370-1",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J14": {
+   "tipo": "MN",
+   "A": "beethoven-op59-3-2",
+   "B": "PV04",
+   "primero": "beethoven-op59-3-2",
+   "elegido": "beethoven-op59-3-2",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J15": {
+   "tipo": "MI",
+   "A": "handel-hwv361-4",
+   "B": "PI05",
+   "primero": "handel-hwv361-4",
+   "elegido": "handel-hwv361-4",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J16": {
+   "tipo": "MI",
+   "A": "handel-hwv370-1",
+   "B": "PI07",
+   "primero": "handel-hwv370-1",
+   "elegido": "handel-hwv370-1",
+   "confianza": 3,
+   "primero_gana": true
+  },
+  "J17": {
+   "tipo": "MN",
+   "A": "beethoven-op49-1-1",
+   "B": "PV02",
+   "primero": "beethoven-op49-1-1",
+   "elegido": "beethoven-op49-1-1",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J18": {
+   "tipo": "MN",
+   "A": "schumann-op68-26",
+   "B": "PV03",
+   "primero": "schumann-op68-26",
+   "elegido": "schumann-op68-26",
+   "confianza": 3,
+   "primero_gana": true
+  },
+  "J19": {
+   "tipo": "MN",
+   "A": "PV10",
+   "B": "mozart-k379-allegro",
+   "primero": "mozart-k379-allegro",
+   "elegido": "mozart-k379-allegro",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J20": {
+   "tipo": "MI",
+   "A": "PI08",
+   "B": "mozart-k478-2",
+   "primero": "mozart-k478-2",
+   "elegido": "mozart-k478-2",
+   "confianza": 3,
+   "primero_gana": true
+  },
+  "J21": {
+   "tipo": "NI",
+   "A": "PI08",
+   "B": "PV08",
+   "primero": "PV08",
+   "elegido": "PI08",
+   "confianza": 4,
+   "primero_gana": false
+  },
+  "J22": {
+   "tipo": "NI",
+   "A": "PV01",
+   "B": "PI02",
+   "primero": "PV01",
+   "elegido": "PI02",
+   "confianza": 3,
+   "primero_gana": false
+  },
+  "J23": {
+   "tipo": "MI",
+   "A": "haydn-op76-2-2",
+   "B": "PI02",
+   "primero": "haydn-op76-2-2",
+   "elegido": "haydn-op76-2-2",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J24": {
+   "tipo": "MN",
+   "A": "mozart-k387-3",
+   "B": "PV07",
+   "primero": "mozart-k387-3",
+   "elegido": "mozart-k387-3",
+   "confianza": 4,
+   "primero_gana": true
+  },
+  "J25": {
+   "tipo": "NI",
+   "A": "PI05",
+   "B": "PV09",
+   "primero": "PV09",
+   "elegido": "PI05",
+   "confianza": 4,
+   "primero_gana": false
+  }
+ },
+ "resumen": {
+  "MN": {
+   "n": 11,
+   "gana_primero": 11,
+   "detalle": {
+    "beethoven-op18-4-3/PV06": "beethoven-op18-4-3",
+    "mozart-k478-2/PV08": "mozart-k478-2",
+    "handel-hwv361-4/PV09": "handel-hwv361-4",
+    "haydn-op76-2-2/PV01": "haydn-op76-2-2",
+    "schumann-op68-18/PV11": "schumann-op68-18",
+    "handel-hwv370-1/PV05": "handel-hwv370-1",
+    "beethoven-op59-3-2/PV04": "beethoven-op59-3-2",
+    "beethoven-op49-1-1/PV02": "beethoven-op49-1-1",
+    "schumann-op68-26/PV03": "schumann-op68-26",
+    "mozart-k379-allegro/PV10": "mozart-k379-allegro",
+    "mozart-k387-3/PV07": "mozart-k387-3"
+   }
+  },
+  "NI": {
+   "n": 7,
+   "gana_primero": 0,
+   "detalle": {
+    "PV05/PI07": "PI07",
+    "PV07/PI03": "PI03",
+    "PV04/PI04": "PI04",
+    "PV06/PI01": "PI01",
+    "PV08/PI08": "PI08",
+    "PV01/PI02": "PI02",
+    "PV09/PI05": "PI05"
+   }
+  },
+  "MI": {
+   "n": 7,
+   "gana_primero": 7,
+   "detalle": {
+    "mozart-k387-3/PI03": "mozart-k387-3",
+    "beethoven-op18-4-3/PI01": "beethoven-op18-4-3",
+    "beethoven-op59-3-2/PI04": "beethoven-op59-3-2",
+    "handel-hwv361-4/PI05": "handel-hwv361-4",
+    "handel-hwv370-1/PI07": "handel-hwv370-1",
+    "mozart-k478-2/PI08": "mozart-k478-2",
+    "haydn-op76-2-2/PI02": "haydn-op76-2-2"
+   }
+  }
+ }
+}

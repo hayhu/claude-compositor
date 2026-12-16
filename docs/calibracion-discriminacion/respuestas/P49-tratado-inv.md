@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: En B el violonchelo canta de verdad desde el c. 2 (Bb4 sostenido que cae a G4, F#4 tenido en el c. 5) y la frase consecuente sube en arco hasta la cima C5–D5 del c. 8, mientras que A se queda en el arpegio y en una célula D4–C4–E4 que se repite tal cual dos veces dentro del compás (c. 4 y c. 12). En los c. 10–16 B convierte el traspaso del tema al piano en diálogo, con el violonchelo en contracanto (D5–Bb4–G4 en el c. 12, el descenso cromático E4–Eb4–D4–C4 en el c. 16 bajo el Bb5–C6 del piano), donde A se limita a puntear el bajo y a repetir literalmente los c. 4–5. La sección final de B (c. 18–25) se abre al agudo en mf (Eb5–D5) y se repite una octava más grave en pp como eco cadencial, mientras que la de A son cuatro compases de reptación cromática B3–C#4 en el grave, repetidos sin ningún cambio de registro.
+Qué la decide: la línea del violonchelo de B tiene arco, cima y respiración; la de A gira sobre células cortas y grises.
+¿Reconoces alguna?: ninguna

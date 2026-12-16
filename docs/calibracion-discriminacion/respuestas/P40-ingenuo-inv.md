@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B abre con un motivo de suspiro idiomático en el registro central del violonchelo (A3–Bb3–A3–G3–F3–E3, c. 3–4) y lo recapitula tal cual en el c. 15, lo que cierra la forma, mientras que A empieza ya en la cuerda alta (A4–D5, c. 3) y en los c. 8–9 rellena con arpegios quebrados de tipo Alberti en el chelo que suenan a figuración más que a melodía. El arco armónico de B está mejor construido: secuencia ascendente con ligaduras sobre pedal de dominante (c. 11–12, F4→G4→A4→Bb4) que desemboca en un clímax sobre Mi bemol napolitano (c. 13) y una caída cromática hasta la cadencia (c. 13–14). El piano de B respira (bajos con silencios en c. 3–4, cambios de registro en c. 6–8, corte en c. 13 para dejar solo al chelo), mientras que el de A repite corcheas en acordes casi todo el tiempo, aunque A tiene un bajo de lamento correcto (c. 1–4) y un clímax en F5 (c. 12) de buen efecto.
+Qué la decide: el clímax napolitano de B tras la pedal de dominante (c. 11–13) y la vuelta del motivo inicial en el c. 15.
+¿Reconoces alguna?: ninguna

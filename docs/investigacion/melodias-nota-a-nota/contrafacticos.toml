@@ -1,0 +1,89 @@
+# Contrafácticos de una sola nota para poner a prueba las «notas decisivas» de
+# docs/investigacion/melodias-nota-a-nota.md (§7).
+#
+# Cada melodía tiene dos cambios:
+#   a = la nota decisiva, sustituida por la «correcta» que propuso el análisis (§1, contrafácticos);
+#   b = control: una nota que el análisis NO marcó como decisiva, en la misma clase métrica y
+#       duración, movida el mismo intervalo (en semitonos; si no hay ninguna candidata diatónica, el
+#       mismo intervalo diatónico) y que sigue siendo diatónica.
+# compas = número de compás del .ly (0 = anacrusa); nota = posición de la nota en el compás (1 = la
+# primera; solo cuentan las notas, no los silencios); nuevo = la altura nueva en LilyPond (\fixed c').
+# Si la nota está ligada a la siguiente, se cambian las dos (es un solo sonido).
+#
+# Las 12 se eligieron antes de ver ningún juicio, entre las 28 del estudio, con tres condiciones:
+# la nota decisiva y su alternativa «correcta» están escritas en §1; el cambio es de una sola nota;
+# hay una nota de control que cumple las condiciones de b. Quedan fuera, por ejemplo, la Oda (el
+# contrafáctico de c. 12 no es de una nota), K. 525 (el do6 se repite y cambiar uno solo no prueba
+# nada), el Danubio (el si4 de c. 9 se repite en c. 10) y Satie.
+
+[[melodia]]
+id = "dvorak-largo-9"
+tipo = "nota repetida que niega el movimiento"
+a = { compas = 1, nota = 3, nuevo = "bes", antes = "la♭4 (repetida)", despues = "si♭4", por_que = "§1 A7: «lo correcto: la♭4 → si♭4 (seguir subiendo)»; nota decisiva n.º 1" }
+b = { compas = 5, nota = 3, nuevo = "ees'", antes = "re♭5 (repetida)", despues = "mi♭5", por_que = "misma figura (𝅘𝅥𝅮. 𝅘𝅥𝅯 ♩, t. 2), +2 st; c. 5–8 no tiene notas decisivas" }
+
+[[melodia]]
+id = "brahms-cancion-de-cuna"
+tipo = "nota repetida que niega el movimiento"
+a = { compas = 1, nota = 3, nuevo = "aes", antes = "sol4 (repetida)", despues = "la♭4", por_que = "§1 A6: «c. 1, t. 2½–3. Lo correcto: sol4–la♭4»; decisiva n.º 1" }
+b = { compas = 7, nota = 4, nuevo = "ees'", antes = "re5", despues = "mi♭5", por_que = "negra en el t. 3, +1 st diatónico; c. 7 no tiene notas decisivas" }
+
+[[melodia]]
+id = "gounod-ave-maria"
+tipo = "la nota que se separa del arpegio"
+a = { compas = 3, nota = 1, nuevo = "f'", antes = "sol5", despues = "fa5", por_que = "§1 A4: «c. 3. Lo correcto, o lo de Bach: fa5»; decisiva n.º 1" }
+b = { compas = 7, nota = 1, nuevo = "f'", antes = "sol5 (ligada)", despues = "fa5", por_que = "nota larga en el t. 1, −2 st; c. 7 no tiene notas decisivas" }
+
+[[melodia]]
+id = "chopin-nocturno-9-2"
+tipo = "apoyatura en el sitio del nombre"
+a = { compas = 1, nota = 5, nuevo = "ees'", antes = "fa5 (apoyatura, corchea 7)", despues = "mi♭5", por_que = "§1 C2: «c. 1/7, fa5 … → mi♭5 consonante»; decisiva n.º 2" }
+b = { compas = 3, nota = 1, nuevo = "ees'", antes = "fa5 (corchea 1)", despues = "mi♭5", por_que = "negra con puntillo en un tiempo, −2 st; c. 3 no tiene notas decisivas" }
+
+[[melodia]]
+id = "brahms-vals-15"
+tipo = "intervalo cambiado en el sitio conocido"
+a = { compas = 4, nota = 4, nuevo = "c'", antes = "mi♭5", despues = "do5", por_que = "§1 C5: «c. 4/3½, mi♭5 → do5 (literal)»; decisiva n.º 2" }
+b = { compas = 6, nota = 4, nuevo = "c'", antes = "mi♭5", despues = "do5", por_que = "corchea en el t. 3½, −3 st; c. 6 no tiene notas decisivas" }
+
+[[melodia]]
+id = "bizet-toreador"
+tipo = "la llegada que desobedece a la secuencia"
+a = { compas = 8, nota = 1, nuevo = "e", antes = "do4 (ligada)", despues = "mi4", por_que = "§1 D2: «c. 8, n.º 18: mi4 (secuencia exacta)»; decisiva n.º 3" }
+b = { compas = 4, nota = 1, nuevo = "c'", antes = "la4 (ligada)", despues = "do5", por_que = "nota larga de final de frase en el t. 1, +2 grados (3.ª); c. 4 no tiene notas decisivas" }
+
+[[melodia]]
+id = "verdi-brindisi"
+tipo = "la única nota ajena"
+a = { compas = 4, nota = 2, nuevo = "c'", antes = "do♯5", despues = "do5", por_que = "§1 D4: «c. 4: do5 o mi♭5»; decisiva n.º 3" }
+b = { compas = 6, nota = 2, nuevo = "d'", antes = "mi♭5", despues = "re5", por_que = "2.ª corchea del compás, −1 st diatónico; c. 6 no tiene notas decisivas" }
+
+[[melodia]]
+id = "handel-aleluya"
+tipo = "la nota común que no se mueve"
+a = { compas = 5, nota = 2, nuevo = "b", antes = "la4", despues = "si4", por_que = "§1 D5: «c. 5: transportar c. 1 un grado arriba (mi5 si4 …)»; decisiva n.º 3" }
+b = { compas = 8, nota = 2, nuevo = "fis'", antes = "mi5", despues = "fa♯5", por_que = "corchea a contratiempo, +2 st; c. 8 no tiene notas decisivas" }
+
+[[melodia]]
+id = "grieg-rey-montana"
+tipo = "la única nota ajena"
+a = { compas = 2, nota = 5, nuevo = "cis", antes = "do♮4", despues = "do♯4", por_que = "§1 D6: «c. 2: … re4 si3 re4 (secuencia diatónica)» ; decisiva n.º 2 (do♮4)" }
+b = { compas = 4, nota = 2, nuevo = "g", antes = "fa♯4", despues = "sol4", por_que = "corchea a contratiempo, +1 st diatónico; el fa♯4 de c. 4 no es decisivo" }
+
+[[melodia]]
+id = "vivaldi-primavera-i"
+tipo = "nota repetida que niega el movimiento"
+a = { compas = 1, nota = 2, nuevo = "a", antes = "sol♯4 (2.º de tres)", despues = "la4", por_que = "§1 D1: «c. 1, n.º 1–3: sol♯ la si (escala)»; decisiva n.º 1" }
+b = { compas = 3, nota = 5, nuevo = "a", antes = "sol♯4", despues = "la4", por_que = "corchea a contratiempo (t. 2½), +1 st; c. 3 no tiene notas decisivas" }
+
+[[melodia]]
+id = "beethoven-para-elisa"
+tipo = "intervalo cambiado en el sitio conocido"
+a = { compas = 7, nota = 3, nuevo = "gis", antes = "do5", despues = "sol♯4", por_que = "§1 B6: «c. 7, do5. Lo correcto: repetir c. 3 (mi4 sol♯4 si4)»" }
+b = { compas = 2, nota = 3, nuevo = "c", antes = "mi4", despues = "do4", por_que = "semicorchea en el t. 3, −4 st; c. 2 no tiene notas decisivas" }
+
+[[melodia]]
+id = "schumann-traumerei"
+tipo = "intervalo cambiado en el sitio conocido"
+a = { compas = 6, nota = 2, nuevo = "f'", antes = "la5 (corchea, el salto de 6.ª)", despues = "fa5", por_que = "§1 C1: «c. 6, la5 (do5–la5, una 6.ª) → fa5 otra vez»; decisiva n.º 3" }
+b = { compas = 3, nota = 4, nuevo = "f", antes = "la4", despues = "fa4", por_que = "corchea a contratiempo, −4 st; el análisis dice que el la4 «se puede cambiar»" }

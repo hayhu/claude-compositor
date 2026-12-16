@@ -1,0 +1,222 @@
+entrenamiento: 244 fragmentos; pares maestro–menor 18, original–pastiche 56
+superficie a          AUC M–m 0.502 ped 0.437  M–L 0.779  pares m [10, 18]  L [25, 33]
+superficie b-1        AUC M–m 0.683 ped 0.591  M–L 0.927  pares m [8, 18]  L [31, 33]  3cl 0.688
+superficie b-1-p4     AUC M–m 0.682 ped 0.613  M–L 0.913  pares m [8, 18]  L [31, 33]  3cl 0.686
+superficie b-3        AUC M–m 0.678 ped 0.588  M–L 0.935  pares m [8, 18]  L [30, 33]  3cl 0.693
+superficie b-3-p4     AUC M–m 0.677 ped 0.603  M–L 0.918  pares m [6, 18]  L [30, 33]  3cl 0.697
+superficie b-10       AUC M–m 0.667 ped 0.562  M–L 0.947  pares m [7, 18]  L [31, 33]  3cl 0.687
+superficie b-10-p4    AUC M–m 0.667 ped 0.582  M–L 0.930  pares m [6, 18]  L [31, 33]  3cl 0.670
+superficie b-30       AUC M–m 0.641 ped 0.526  M–L 0.954  pares m [8, 18]  L [32, 33]  3cl 0.689
+superficie b-30-p4    AUC M–m 0.644 ped 0.554  M–L 0.942  pares m [5, 18]  L [32, 33]  3cl 0.662
+superficie b-100      AUC M–m 0.590 ped 0.468  M–L 0.960  pares m [6, 18]  L [32, 33]  3cl 0.654
+superficie b-100-p4   AUC M–m 0.607 ped 0.478  M–L 0.955  pares m [7, 18]  L [32, 33]  3cl 0.657
+superficie c1-1       AUC M–m 0.670 ped 0.607  M–L 0.926  pares m [9, 18]  L [31, 33]  3cl 0.688
+superficie c1-1-p4    AUC M–m 0.684 ped 0.631  M–L 0.918  pares m [8, 18]  L [31, 33]  3cl 0.674
+superficie c1-3       AUC M–m 0.667 ped 0.586  M–L 0.933  pares m [6, 18]  L [32, 33]  3cl 0.683
+superficie c1-3-p4    AUC M–m 0.679 ped 0.610  M–L 0.923  pares m [6, 18]  L [31, 33]  3cl 0.692
+superficie c1-10      AUC M–m 0.663 ped 0.557  M–L 0.946  pares m [5, 18]  L [32, 33]  3cl 0.689
+superficie c1-10-p4   AUC M–m 0.668 ped 0.587  M–L 0.931  pares m [6, 18]  L [31, 33]  3cl 0.659
+superficie c1-30      AUC M–m 0.638 ped 0.527  M–L 0.955  pares m [6, 18]  L [32, 33]  3cl 0.669
+superficie c1-30-p4   AUC M–m 0.646 ped 0.556  M–L 0.942  pares m [5, 18]  L [32, 33]  3cl 0.662
+superficie c1-100     AUC M–m 0.593 ped 0.471  M–L 0.959  pares m [6, 18]  L [32, 33]  3cl 0.663
+superficie c1-100-p4  AUC M–m 0.610 ped 0.496  M–L 0.954  pares m [7, 18]  L [32, 33]  3cl 0.653
+superficie c2-1       AUC M–m 0.447 ped 0.353  M–L 0.844  pares m [10, 18]  L [29, 33]
+superficie c2-1-p4    AUC M–m 0.451 ped 0.381  M–L 0.820  pares m [9, 18]  L [30, 33]
+superficie c2-3       AUC M–m 0.432 ped 0.343  M–L 0.840  pares m [9, 18]  L [29, 33]
+superficie c2-3-p4    AUC M–m 0.429 ped 0.360  M–L 0.812  pares m [8, 18]  L [29, 33]
+superficie c2-10      AUC M–m 0.406 ped 0.325  M–L 0.827  pares m [8, 18]  L [29, 33]
+superficie c2-10-p4   AUC M–m 0.423 ped 0.328  M–L 0.794  pares m [9, 18]  L [28, 33]
+superficie c2-30      AUC M–m 0.388 ped 0.335  M–L 0.813  pares m [8, 18]  L [29, 33]
+superficie c2-30-p4   AUC M–m 0.435 ped 0.326  M–L 0.780  pares m [9, 18]  L [28, 33]
+superficie c2-100     AUC M–m 0.384 ped 0.330  M–L 0.797  pares m [8, 18]  L [29, 33]
+superficie c2-100-p4  AUC M–m 0.478 ped 0.330  M–L 0.757  pares m [9, 18]  L [28, 33]
+superficie b-1-k4     AUC M–m 0.594 ped 0.425  M–L 0.858  pares m [9, 18]  L [31, 33]  3cl 0.651
+superficie b-1-k8     AUC M–m 0.574 ped 0.377  M–L 0.859  pares m [4, 18]  L [29, 33]  3cl 0.627
+superficie b-1-k12    AUC M–m 0.610 ped 0.449  M–L 0.892  pares m [9, 18]  L [31, 33]  3cl 0.654
+superficie b-1-p4-k4  AUC M–m 0.590 ped 0.402  M–L 0.857  pares m [10, 18]  L [31, 33]  3cl 0.592
+superficie b-1-p4-k8  AUC M–m 0.557 ped 0.391  M–L 0.859  pares m [6, 18]  L [29, 33]  3cl 0.596
+superficie b-1-p4-k12 AUC M–m 0.596 ped 0.479  M–L 0.894  pares m [8, 18]  L [31, 33]  3cl 0.651
+superficie b-10-k4    AUC M–m 0.587 ped 0.410  M–L 0.861  pares m [9, 18]  L [32, 33]  3cl 0.649
+superficie b-10-k8    AUC M–m 0.561 ped 0.396  M–L 0.868  pares m [4, 18]  L [30, 33]  3cl 0.639
+superficie b-10-k12   AUC M–m 0.555 ped 0.397  M–L 0.881  pares m [6, 18]  L [29, 33]  3cl 0.638
+superficie b-10-p4-k4 AUC M–m 0.587 ped 0.366  M–L 0.859  pares m [9, 18]  L [33, 33]  3cl 0.578
+superficie b-10-p4-k8 AUC M–m 0.536 ped 0.378  M–L 0.865  pares m [5, 18]  L [29, 33]  3cl 0.552
+superficie b-10-p4-k12 AUC M–m 0.543 ped 0.403  M–L 0.881  pares m [8, 18]  L [30, 33]  3cl 0.608
+superficie c1-1-k4    AUC M–m 0.600 ped 0.432  M–L 0.870  pares m [7, 18]  L [32, 33]  3cl 0.652
+superficie c1-1-k8    AUC M–m 0.619 ped 0.458  M–L 0.872  pares m [6, 18]  L [31, 33]  3cl 0.656
+superficie c1-1-k12   AUC M–m 0.645 ped 0.563  M–L 0.907  pares m [8, 18]  L [30, 33]  3cl 0.651
+superficie c1-1-p4-k4 AUC M–m 0.589 ped 0.383  M–L 0.864  pares m [7, 18]  L [32, 33]  3cl 0.598
+superficie c1-1-p4-k8 AUC M–m 0.616 ped 0.458  M–L 0.868  pares m [5, 18]  L [31, 33]  3cl 0.597
+superficie c1-1-p4-k12 AUC M–m 0.636 ped 0.574  M–L 0.903  pares m [8, 18]  L [30, 33]  3cl 0.634
+superficie c1-10-k4   AUC M–m 0.588 ped 0.403  M–L 0.862  pares m [8, 18]  L [32, 33]  3cl 0.656
+superficie c1-10-k8   AUC M–m 0.572 ped 0.393  M–L 0.877  pares m [5, 18]  L [29, 33]  3cl 0.661
+superficie c1-10-k12  AUC M–m 0.559 ped 0.398  M–L 0.888  pares m [7, 18]  L [29, 33]  3cl 0.653
+superficie c1-10-p4-k4 AUC M–m 0.594 ped 0.365  M–L 0.862  pares m [7, 18]  L [33, 33]  3cl 0.581
+superficie c1-10-p4-k8 AUC M–m 0.564 ped 0.393  M–L 0.877  pares m [6, 18]  L [29, 33]  3cl 0.584
+superficie c1-10-p4-k12 AUC M–m 0.560 ped 0.425  M–L 0.885  pares m [8, 18]  L [30, 33]  3cl 0.612
+bajo       a          AUC M–m 0.290 ped 0.289  M–L 0.508  pares m [4, 18]  L [39, 56]
+bajo       b-1        AUC M–m 0.509 ped 0.509  M–L 0.890  pares m [7, 18]  L [53, 56]  3cl 0.610
+bajo       b-1-p4     AUC M–m 0.526 ped 0.549  M–L 0.893  pares m [7, 18]  L [53, 56]  3cl 0.589
+bajo       b-3        AUC M–m 0.509 ped 0.511  M–L 0.883  pares m [7, 18]  L [53, 56]  3cl 0.603
+bajo       b-3-p4     AUC M–m 0.534 ped 0.556  M–L 0.888  pares m [7, 18]  L [53, 56]  3cl 0.603
+bajo       b-10       AUC M–m 0.509 ped 0.503  M–L 0.871  pares m [8, 18]  L [52, 56]  3cl 0.632
+bajo       b-10-p4    AUC M–m 0.537 ped 0.558  M–L 0.874  pares m [8, 18]  L [55, 56]  3cl 0.627
+bajo       b-30       AUC M–m 0.509 ped 0.489  M–L 0.850  pares m [6, 18]  L [51, 56]  3cl 0.639
+bajo       b-30-p4    AUC M–m 0.536 ped 0.530  M–L 0.844  pares m [5, 18]  L [52, 56]  3cl 0.626
+bajo       b-100      AUC M–m 0.488 ped 0.452  M–L 0.811  pares m [5, 18]  L [50, 56]  3cl 0.604
+bajo       b-100-p4   AUC M–m 0.525 ped 0.481  M–L 0.783  pares m [5, 18]  L [52, 56]  3cl 0.533
+bajo       c1-1       AUC M–m 0.580 ped 0.591  M–L 0.896  pares m [7, 18]  L [54, 56]  3cl 0.623
+bajo       c1-1-p4    AUC M–m 0.571 ped 0.587  M–L 0.896  pares m [7, 18]  L [54, 56]  3cl 0.612
+bajo       c1-3       AUC M–m 0.571 ped 0.595  M–L 0.902  pares m [7, 18]  L [55, 56]  3cl 0.654
+bajo       c1-3-p4    AUC M–m 0.578 ped 0.611  M–L 0.901  pares m [7, 18]  L [55, 56]  3cl 0.630
+bajo       c1-10      AUC M–m 0.561 ped 0.581  M–L 0.894  pares m [8, 18]  L [55, 56]  3cl 0.645
+bajo       c1-10-p4   AUC M–m 0.583 ped 0.613  M–L 0.897  pares m [8, 18]  L [56, 56]  3cl 0.627
+bajo       c1-30      AUC M–m 0.549 ped 0.552  M–L 0.868  pares m [8, 18]  L [54, 56]  3cl 0.643
+bajo       c1-30-p4   AUC M–m 0.576 ped 0.590  M–L 0.865  pares m [6, 18]  L [55, 56]  3cl 0.610
+bajo       c1-100     AUC M–m 0.526 ped 0.503  M–L 0.820  pares m [6, 18]  L [53, 56]  3cl 0.618
+bajo       c1-100-p4  AUC M–m 0.560 ped 0.535  M–L 0.800  pares m [5, 18]  L [53, 56]  3cl 0.557
+bajo       c2-1       AUC M–m 0.356 ped 0.297  M–L 0.689  pares m [4, 18]  L [48, 56]
+bajo       c2-1-p4    AUC M–m 0.410 ped 0.317  M–L 0.646  pares m [6, 18]  L [47, 56]
+bajo       c2-3       AUC M–m 0.339 ped 0.286  M–L 0.675  pares m [4, 18]  L [47, 56]
+bajo       c2-3-p4    AUC M–m 0.401 ped 0.300  M–L 0.613  pares m [5, 18]  L [48, 56]
+bajo       c2-10      AUC M–m 0.319 ped 0.258  M–L 0.649  pares m [4, 18]  L [46, 56]
+bajo       c2-10-p4   AUC M–m 0.410 ped 0.290  M–L 0.573  pares m [5, 18]  L [44, 56]
+bajo       c2-30      AUC M–m 0.297 ped 0.238  M–L 0.637  pares m [5, 18]  L [46, 56]
+bajo       c2-30-p4   AUC M–m 0.444 ped 0.275  M–L 0.540  pares m [5, 18]  L [45, 56]
+bajo       c2-100     AUC M–m 0.282 ped 0.241  M–L 0.632  pares m [6, 18]  L [44, 56]
+bajo       c2-100-p4  AUC M–m 0.500 ped 0.332  M–L 0.524  pares m [7, 18]  L [46, 56]
+bajo       b-1-k4     AUC M–m 0.414 ped 0.476  M–L 0.796  pares m [4, 18]  L [52, 56]  3cl 0.555
+bajo       b-1-k8     AUC M–m 0.390 ped 0.374  M–L 0.846  pares m [7, 18]  L [51, 56]  3cl 0.533
+bajo       b-1-k12    AUC M–m 0.425 ped 0.401  M–L 0.868  pares m [6, 18]  L [53, 56]  3cl 0.548
+bajo       b-1-p4-k4  AUC M–m 0.436 ped 0.502  M–L 0.780  pares m [5, 18]  L [52, 56]  3cl 0.522
+bajo       b-1-p4-k8  AUC M–m 0.413 ped 0.406  M–L 0.826  pares m [7, 18]  L [52, 56]  3cl 0.545
+bajo       b-1-p4-k12 AUC M–m 0.447 ped 0.441  M–L 0.854  pares m [8, 18]  L [54, 56]  3cl 0.551
+bajo       b-10-k4    AUC M–m 0.419 ped 0.490  M–L 0.785  pares m [5, 18]  L [51, 56]  3cl 0.542
+bajo       b-10-k8    AUC M–m 0.395 ped 0.373  M–L 0.826  pares m [5, 18]  L [54, 56]  3cl 0.577
+bajo       b-10-k12   AUC M–m 0.441 ped 0.423  M–L 0.851  pares m [4, 18]  L [53, 56]  3cl 0.580
+bajo       b-10-p4-k4 AUC M–m 0.450 ped 0.514  M–L 0.763  pares m [6, 18]  L [52, 56]  3cl 0.522
+bajo       b-10-p4-k8 AUC M–m 0.424 ped 0.422  M–L 0.802  pares m [5, 18]  L [54, 56]  3cl 0.535
+bajo       b-10-p4-k12 AUC M–m 0.468 ped 0.464  M–L 0.829  pares m [5, 18]  L [54, 56]  3cl 0.571
+bajo       c1-1-k4    AUC M–m 0.407 ped 0.488  M–L 0.829  pares m [3, 18]  L [52, 56]  3cl 0.512
+bajo       c1-1-k8    AUC M–m 0.425 ped 0.411  M–L 0.874  pares m [6, 18]  L [51, 56]  3cl 0.571
+bajo       c1-1-k12   AUC M–m 0.474 ped 0.445  M–L 0.896  pares m [9, 18]  L [53, 56]  3cl 0.579
+bajo       c1-1-p4-k4 AUC M–m 0.416 ped 0.485  M–L 0.818  pares m [6, 18]  L [55, 56]  3cl 0.518
+bajo       c1-1-p4-k8 AUC M–m 0.427 ped 0.405  M–L 0.856  pares m [9, 18]  L [51, 56]  3cl 0.552
+bajo       c1-1-p4-k12 AUC M–m 0.471 ped 0.427  M–L 0.882  pares m [8, 18]  L [54, 56]  3cl 0.571
+bajo       c1-10-k4   AUC M–m 0.414 ped 0.485  M–L 0.791  pares m [4, 18]  L [52, 56]  3cl 0.533
+bajo       c1-10-k8   AUC M–m 0.407 ped 0.399  M–L 0.839  pares m [6, 18]  L [54, 56]  3cl 0.576
+bajo       c1-10-k12  AUC M–m 0.454 ped 0.442  M–L 0.870  pares m [5, 18]  L [55, 56]  3cl 0.599
+bajo       c1-10-p4-k4 AUC M–m 0.444 ped 0.504  M–L 0.766  pares m [6, 18]  L [54, 56]  3cl 0.517
+bajo       c1-10-p4-k8 AUC M–m 0.421 ped 0.413  M–L 0.820  pares m [4, 18]  L [54, 56]  3cl 0.563
+bajo       c1-10-p4-k12 AUC M–m 0.470 ped 0.455  M–L 0.851  pares m [4, 18]  L [55, 56]  3cl 0.586
+capas      a          AUC M–m 0.617 ped 0.565  M–L 0.598  pares m [11, 18]  L [18, 23]
+capas      b-1        AUC M–m 0.589 ped 0.520  M–L 0.809  pares m [9, 18]  L [20, 23]  3cl 0.557
+capas      b-1-p4     AUC M–m 0.585 ped 0.514  M–L 0.815  pares m [10, 18]  L [22, 23]  3cl 0.579
+capas      b-3        AUC M–m 0.573 ped 0.515  M–L 0.817  pares m [7, 18]  L [20, 23]  3cl 0.584
+capas      b-3-p4     AUC M–m 0.570 ped 0.501  M–L 0.823  pares m [8, 18]  L [23, 23]  3cl 0.610
+capas      b-10       AUC M–m 0.572 ped 0.517  M–L 0.820  pares m [7, 18]  L [21, 23]  3cl 0.620
+capas      b-10-p4    AUC M–m 0.566 ped 0.506  M–L 0.830  pares m [7, 18]  L [22, 23]  3cl 0.590
+capas      b-30       AUC M–m 0.572 ped 0.535  M–L 0.823  pares m [8, 18]  L [20, 23]  3cl 0.635
+capas      b-30-p4    AUC M–m 0.560 ped 0.525  M–L 0.824  pares m [7, 18]  L [21, 23]  3cl 0.628
+capas      b-100      AUC M–m 0.582 ped 0.577  M–L 0.811  pares m [9, 18]  L [19, 23]  3cl 0.716
+capas      b-100-p4   AUC M–m 0.567 ped 0.556  M–L 0.811  pares m [7, 18]  L [21, 23]  3cl 0.626
+capas      c1-1       AUC M–m 0.637 ped 0.585  M–L 0.816  pares m [9, 18]  L [21, 23]  3cl 0.559
+capas      c1-1-p4    AUC M–m 0.625 ped 0.561  M–L 0.825  pares m [8, 18]  L [20, 23]  3cl 0.536
+capas      c1-3       AUC M–m 0.615 ped 0.559  M–L 0.819  pares m [7, 18]  L [21, 23]  3cl 0.574
+capas      c1-3-p4    AUC M–m 0.609 ped 0.550  M–L 0.823  pares m [7, 18]  L [20, 23]  3cl 0.532
+capas      c1-10      AUC M–m 0.594 ped 0.550  M–L 0.816  pares m [6, 18]  L [21, 23]  3cl 0.570
+capas      c1-10-p4   AUC M–m 0.590 ped 0.534  M–L 0.819  pares m [7, 18]  L [20, 23]  3cl 0.543
+capas      c1-30      AUC M–m 0.585 ped 0.545  M–L 0.813  pares m [7, 18]  L [19, 23]  3cl 0.614
+capas      c1-30-p4   AUC M–m 0.572 ped 0.519  M–L 0.818  pares m [6, 18]  L [20, 23]  3cl 0.550
+capas      c1-100     AUC M–m 0.575 ped 0.564  M–L 0.798  pares m [7, 18]  L [19, 23]  3cl 0.657
+capas      c1-100-p4  AUC M–m 0.564 ped 0.541  M–L 0.799  pares m [7, 18]  L [21, 23]  3cl 0.612
+capas      c2-1       AUC M–m 0.427 ped 0.404  M–L 0.506  pares m [4, 18]  L [11, 23]
+capas      c2-1-p4    AUC M–m 0.464 ped 0.443  M–L 0.512  pares m [5, 18]  L [12, 23]
+capas      c2-3       AUC M–m 0.425 ped 0.405  M–L 0.476  pares m [3, 18]  L [9, 23]
+capas      c2-3-p4    AUC M–m 0.454 ped 0.422  M–L 0.488  pares m [6, 18]  L [11, 23]
+capas      c2-10      AUC M–m 0.429 ped 0.407  M–L 0.448  pares m [5, 18]  L [8, 23]
+capas      c2-10-p4   AUC M–m 0.453 ped 0.406  M–L 0.465  pares m [8, 18]  L [12, 23]
+capas      c2-30      AUC M–m 0.435 ped 0.410  M–L 0.440  pares m [6, 18]  L [9, 23]
+capas      c2-30-p4   AUC M–m 0.469 ped 0.407  M–L 0.444  pares m [8, 18]  L [11, 23]
+capas      c2-100     AUC M–m 0.451 ped 0.415  M–L 0.464  pares m [8, 18]  L [10, 23]
+capas      c2-100-p4  AUC M–m 0.495 ped 0.419  M–L 0.433  pares m [8, 18]  L [12, 23]
+capas      b-1-k4     AUC M–m 0.606 ped 0.575  M–L 0.685  pares m [5, 18]  L [20, 23]  3cl 0.568
+capas      b-1-k8     AUC M–m 0.634 ped 0.514  M–L 0.800  pares m [5, 18]  L [20, 23]  3cl 0.619
+capas      b-1-k12    AUC M–m 0.656 ped 0.589  M–L 0.826  pares m [6, 18]  L [22, 23]  3cl 0.646
+capas      b-1-p4-k4  AUC M–m 0.614 ped 0.604  M–L 0.717  pares m [6, 18]  L [21, 23]  3cl 0.532
+capas      b-1-p4-k8  AUC M–m 0.638 ped 0.536  M–L 0.821  pares m [7, 18]  L [22, 23]  3cl 0.589
+capas      b-1-p4-k12 AUC M–m 0.648 ped 0.586  M–L 0.842  pares m [10, 18]  L [22, 23]  3cl 0.613
+capas      b-10-k4    AUC M–m 0.585 ped 0.548  M–L 0.684  pares m [6, 18]  L [20, 23]  3cl 0.562
+capas      b-10-k8    AUC M–m 0.633 ped 0.555  M–L 0.797  pares m [4, 18]  L [21, 23]  3cl 0.617
+capas      b-10-k12   AUC M–m 0.656 ped 0.606  M–L 0.833  pares m [7, 18]  L [21, 23]  3cl 0.665
+capas      b-10-p4-k4 AUC M–m 0.600 ped 0.579  M–L 0.714  pares m [6, 18]  L [21, 23]  3cl 0.536
+capas      b-10-p4-k8 AUC M–m 0.642 ped 0.581  M–L 0.816  pares m [6, 18]  L [21, 23]  3cl 0.593
+capas      b-10-p4-k12 AUC M–m 0.649 ped 0.610  M–L 0.850  pares m [8, 18]  L [21, 23]  3cl 0.605
+capas      c1-1-k4    AUC M–m 0.605 ped 0.560  M–L 0.739  pares m [6, 18]  L [21, 23]  3cl 0.589
+capas      c1-1-k8    AUC M–m 0.651 ped 0.533  M–L 0.874  pares m [6, 18]  L [21, 23]  3cl 0.626
+capas      c1-1-k12   AUC M–m 0.669 ped 0.598  M–L 0.885  pares m [8, 18]  L [22, 23]  3cl 0.663
+capas      c1-1-p4-k4 AUC M–m 0.612 ped 0.576  M–L 0.760  pares m [6, 18]  L [21, 23]  3cl 0.590
+capas      c1-1-p4-k8 AUC M–m 0.650 ped 0.544  M–L 0.881  pares m [8, 18]  L [22, 23]  3cl 0.618
+capas      c1-1-p4-k12 AUC M–m 0.661 ped 0.593  M–L 0.888  pares m [10, 18]  L [21, 23]  3cl 0.671
+capas      c1-10-k4   AUC M–m 0.585 ped 0.547  M–L 0.694  pares m [7, 18]  L [20, 23]  3cl 0.557
+capas      c1-10-k8   AUC M–m 0.632 ped 0.546  M–L 0.818  pares m [4, 18]  L [21, 23]  3cl 0.615
+capas      c1-10-k12  AUC M–m 0.659 ped 0.606  M–L 0.857  pares m [9, 18]  L [22, 23]  3cl 0.656
+capas      c1-10-p4-k4 AUC M–m 0.596 ped 0.567  M–L 0.719  pares m [6, 18]  L [21, 23]  3cl 0.539
+capas      c1-10-p4-k8 AUC M–m 0.640 ped 0.575  M–L 0.830  pares m [6, 18]  L [22, 23]  3cl 0.598
+capas      c1-10-p4-k12 AUC M–m 0.653 ped 0.608  M–L 0.864  pares m [9, 18]  L [22, 23]  3cl 0.636
+forma      a          AUC M–m 0.618 ped 0.662  M–L 0.546  pares m [14, 18]  L [17, 31]
+forma      b-1        AUC M–m 0.576 ped 0.524  M–L 0.743  pares m [10, 18]  L [26, 33]  3cl 0.616
+forma      b-1-p4     AUC M–m 0.587 ped 0.571  M–L 0.717  pares m [10, 18]  L [25, 33]  3cl 0.541
+forma      b-3        AUC M–m 0.581 ped 0.528  M–L 0.742  pares m [9, 18]  L [26, 33]  3cl 0.610
+forma      b-3-p4     AUC M–m 0.593 ped 0.573  M–L 0.710  pares m [10, 18]  L [25, 33]  3cl 0.544
+forma      b-10       AUC M–m 0.594 ped 0.555  M–L 0.744  pares m [10, 18]  L [25, 33]  3cl 0.603
+forma      b-10-p4    AUC M–m 0.601 ped 0.583  M–L 0.699  pares m [12, 18]  L [25, 33]  3cl 0.501
+forma      b-30       AUC M–m 0.599 ped 0.580  M–L 0.729  pares m [10, 18]  L [24, 33]  3cl 0.586
+forma      b-30-p4    AUC M–m 0.607 ped 0.601  M–L 0.680  pares m [11, 18]  L [25, 33]  3cl 0.515
+forma      b-100      AUC M–m 0.604 ped 0.606  M–L 0.702  pares m [12, 18]  L [24, 33]  3cl 0.573
+forma      b-100-p4   AUC M–m 0.635 ped 0.632  M–L 0.643  pares m [13, 18]  L [24, 33]  3cl 0.504
+forma      c1-1       AUC M–m 0.608 ped 0.571  M–L 0.730  pares m [12, 18]  L [25, 33]  3cl 0.527
+forma      c1-1-p4    AUC M–m 0.612 ped 0.583  M–L 0.706  pares m [10, 18]  L [27, 33]  3cl 0.530
+forma      c1-3       AUC M–m 0.604 ped 0.563  M–L 0.738  pares m [12, 18]  L [26, 33]  3cl 0.534
+forma      c1-3-p4    AUC M–m 0.611 ped 0.593  M–L 0.712  pares m [11, 18]  L [25, 33]  3cl 0.526
+forma      c1-10      AUC M–m 0.604 ped 0.564  M–L 0.739  pares m [11, 18]  L [27, 33]  3cl 0.554
+forma      c1-10-p4   AUC M–m 0.614 ped 0.597  M–L 0.701  pares m [11, 18]  L [26, 33]  3cl 0.515
+forma      c1-30      AUC M–m 0.605 ped 0.585  M–L 0.724  pares m [11, 18]  L [26, 33]  3cl 0.558
+forma      c1-30-p4   AUC M–m 0.614 ped 0.596  M–L 0.681  pares m [12, 18]  L [24, 33]  3cl 0.514
+forma      c1-100     AUC M–m 0.607 ped 0.608  M–L 0.693  pares m [11, 18]  L [24, 33]  3cl 0.567
+forma      c1-100-p4  AUC M–m 0.625 ped 0.619  M–L 0.635  pares m [13, 18]  L [23, 33]  3cl 0.509
+forma      c2-1       AUC M–m 0.548 ped 0.554  M–L 0.637  pares m [12, 18]  L [20, 32]
+forma      c2-1-p4    AUC M–m 0.597 ped 0.603  M–L 0.586  pares m [13, 18]  L [21, 33]
+forma      c2-3       AUC M–m 0.543 ped 0.569  M–L 0.629  pares m [13, 18]  L [19, 32]
+forma      c2-3-p4    AUC M–m 0.601 ped 0.614  M–L 0.572  pares m [13, 18]  L [21, 33]
+forma      c2-10      AUC M–m 0.527 ped 0.596  M–L 0.600  pares m [13, 18]  L [20, 32]
+forma      c2-10-p4   AUC M–m 0.602 ped 0.624  M–L 0.550  pares m [13, 18]  L [21, 33]
+forma      c2-30      AUC M–m 0.516 ped 0.616  M–L 0.570  pares m [12, 18]  L [20, 32]
+forma      c2-30-p4   AUC M–m 0.604 ped 0.631  M–L 0.542  pares m [12, 18]  L [20, 33]
+forma      c2-100     AUC M–m 0.504 ped 0.634  M–L 0.571  pares m [12, 18]  L [20, 33]
+forma      c2-100-p4  AUC M–m 0.611 ped 0.632  M–L 0.529  pares m [13, 18]  L [20, 33]
+forma      b-1-k4     AUC M–m 0.565 ped 0.559  M–L 0.654  pares m [10, 18]  L [20, 33]  3cl 0.581
+forma      b-1-k8     AUC M–m 0.584 ped 0.589  M–L 0.748  pares m [10, 18]  L [26, 33]  3cl 0.556
+forma      b-1-p4-k4  AUC M–m 0.581 ped 0.574  M–L 0.636  pares m [11, 18]  L [21, 33]  3cl 0.527
+forma      b-1-p4-k8  AUC M–m 0.604 ped 0.620  M–L 0.719  pares m [12, 18]  L [25, 33]  3cl 0.539
+forma      b-10-k4    AUC M–m 0.569 ped 0.555  M–L 0.656  pares m [10, 18]  L [21, 33]  3cl 0.533
+forma      b-10-k8    AUC M–m 0.603 ped 0.610  M–L 0.750  pares m [11, 18]  L [26, 33]  3cl 0.564
+forma      b-10-p4-k4 AUC M–m 0.587 ped 0.562  M–L 0.626  pares m [10, 18]  L [22, 33]  3cl 0.496
+forma      b-10-p4-k8 AUC M–m 0.619 ped 0.620  M–L 0.705  pares m [12, 18]  L [25, 33]  3cl 0.510
+forma      c1-1-k4    AUC M–m 0.564 ped 0.563  M–L 0.670  pares m [10, 18]  L [24, 33]  3cl 0.537
+forma      c1-1-k8    AUC M–m 0.608 ped 0.607  M–L 0.758  pares m [9, 18]  L [27, 33]  3cl 0.531
+forma      c1-1-p4-k4 AUC M–m 0.565 ped 0.562  M–L 0.648  pares m [10, 18]  L [24, 33]  3cl 0.524
+forma      c1-1-p4-k8 AUC M–m 0.616 ped 0.628  M–L 0.733  pares m [11, 18]  L [26, 33]  3cl 0.528
+forma      c1-10-k4   AUC M–m 0.574 ped 0.563  M–L 0.662  pares m [10, 18]  L [22, 33]  3cl 0.531
+forma      c1-10-k8   AUC M–m 0.614 ped 0.613  M–L 0.754  pares m [11, 18]  L [26, 33]  3cl 0.546
+forma      c1-10-p4-k4 AUC M–m 0.583 ped 0.565  M–L 0.631  pares m [9, 18]  L [23, 33]  3cl 0.495
+forma      c1-10-p4-k8 AUC M–m 0.626 ped 0.625  M–L 0.716  pares m [13, 18]  L [26, 33]  3cl 0.532
+elección (AUC): {'superficie': 'b-10', 'bajo': 'c1-3-p4', 'capas': 'c1-1-k12', 'forma': 'c1-10-k8'}
+elección (tres clases): {'superficie': 'b-3', 'bajo': 'c1-3', 'capas': 'c1-1-p4-k12', 'forma': 'b-1'}
+combinación todas {'auc_menor': 0.695, 'auc_llm_melodia': nan, 'auc_llm_acomp': nan, 'pares_menor': [8, 18], 'pares_llm': [0, 0]}
+combinación superficie+bajo+forma {'auc_menor': 0.672, 'auc_llm_melodia': 0.95, 'auc_llm_acomp': nan, 'pares_menor': [7, 18], 'pares_llm': [32, 33]}
+combinación bajo+capas {'auc_menor': 0.651, 'auc_llm_melodia': nan, 'auc_llm_acomp': 0.906, 'pares_menor': [7, 18], 'pares_llm': [23, 23]}
+combinación sin_superficie {'auc_menor': 0.665, 'auc_llm_melodia': nan, 'auc_llm_acomp': nan, 'pares_menor': [7, 18], 'pares_llm': [0, 0]}
+tres clases (CV) melodia {'por_clase': {'maestro': [114, 151], 'menor': [22, 37], 'llm': [30, 33]}, 'exactitud_equilibrada': 0.7528841303675741}
+tres clases (CV) textura {'por_clase': {'maestro': [110, 151], 'menor': [13, 37], 'llm': [20, 23]}, 'exactitud_equilibrada': 0.6497977966449029}
+modelo final → <repo>\docs\investigacion\evaluador-banda\datos\modelo.pkl

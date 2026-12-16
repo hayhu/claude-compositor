@@ -1,0 +1,22 @@
+{
+ "encargo": "lento-chelo",
+ "ronda": "m32b-r2",
+ "version": "m32b",
+ "kit": "examen/lento-chelo/m32b-r2",
+ "carpeta": "tools/kit-examen/834912ed",
+ "creado": "2026-12-16",
+ "modelo": "claude-opus-5-5",
+ "normalizado": false,
+ "pares": {
+  "p01/o1": {
+   "A": "examen-lento-chelo@m29",
+   "B": "examen-lento-chelo@m32b",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-lento-chelo@m32b",
+   "B": "examen-lento-chelo@m29",
+   "orden": 2
+  }
+ }
+}

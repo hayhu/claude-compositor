@@ -1,0 +1,14 @@
+12 juicios en <repo>\tools\kit-gemini\83ac1357
+q03 lento-chelo p02/o2 0 149 s B 5
+q01 lento-chelo p01/o1 0 160 s B 5
+q02 lento-chelo p01/o2 0 171 s A 5
+q04 lento-chelo p03/o1 0 197 s B 5
+q06 lento-chelo p05/o1 0 281 s B 5
+q05 lento-chelo p04/o2 0 294 s A 5
+q07 lento-violin p01/o1 0 246 s A 5
+q09 lento-violin p03/o1 0 177 s B 5
+q08 lento-violin p02/o2 0 248 s B 5
+q10 lento-violin p03/o2 0 160 s A 5
+q11 lento-violin p04/o2 0 241 s A 5
+q12 lento-violin p05/o1 0 299 s B 5
+{'registrado': 12}

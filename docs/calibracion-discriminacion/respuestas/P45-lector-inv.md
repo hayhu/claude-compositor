@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A tiene oficio de forma. La misma puerta del piano (c. 33 = c. 69) abre cada regreso del tema. En c. 10–11 el regreso cambia de portador: el piano canta en octavas y el violonchelo hace el bajo. Los regresos menguan (17 → 8 → 8 compases). El episodio en Mi♭ (c. 42–61) se colorea con do♭, sol♭ y re♭, y su pedal de mi♭ se desliza por nota común al bloque *f*/*p* sobre el VI de sol menor (c. 61 → 62); ese mi♭ vuelve como color en la coda (c. 77–82). B tiene un solo arco, bien llevado: el canto del piano de c. 19 pasa al violonchelo en c. 47, y la vuelta en Do♯ mayor lleva la♮ (c. 58–60) y cierra iv–I *ppp* (c. 69–70). Pero su melodía es una escalera secuencial (c. 3–17), el ciclo de quintas de c. 31–38 es de manual y el *ff* cae en la nota más aguda (fa♯5, c. 44), sobre un acompañamiento de acordes repetidos que no cambia.
+Qué la decide: A escribe sus costuras y regresos como los maestros (puerta fija, nota común, color lejano que vuelve); B es un arco correcto con material genérico.
+¿Reconoces alguna?: ninguna

@@ -1,0 +1,43 @@
+X:1
+T:Rondo en la mayor (mcs, rapido-brillante)
+C:music-composition-skills (mc-workflow S0-S7)
+M:2/4
+L:1/16
+Q:1/4=132
+K:A
+V:1 clef=treble name="Violin" snm="Vl."
+% R1 = estribillo (c. 1-16): periodo; antecedente a semicadencia (c. 8), consecuente con cruces de cuerda (c. 11-14)
+!mf!e2 cA c2 e2 | a4 g2 f2 | e2 dB G2 B2 | A2 c2 e4 | f4 e2 d2 | c2 Ac e2 a2 | f2 ^dB ^d2 f2 | eB GB e4 |
+!f!a2 ec e2 a2 | c'4 b2 a2 | d'afa d'afa | bgeg bgeg | c'aea c'aea | d'afa d'bfb | c'2 a2 b2 g2 | a4 z4 |
+% E1 = episodio (c. 17-28) en mi mayor: cantabile en negras (aumentacion de la cabeza), luego escala y cruces
+!p!B4 e4 | g4 f2 e2 | c4 B2 A2 | c2 B2 A2 F2 | B4 e4 | g4 f2 g2 | ^a4 g2 f2 | f2 ^d2 B4 |
+!mf!EFGA Bc^de | aeca bf^da | gebe gebe | f^dB^d f^dB^d |
+% T = vuelta (c. 29-32): re natural (nota caracteristica de la mayor), arpegio por las cuatro cuerdas, cima mi6 (c. 31)
+!f!edBd edBG | EGBd egbd' | !ff!e'd'ba gfed | !mf!B2 c2 d4 |
+% R2 = estribillo (c. 33-48) con otro piano y final cambiado
+!f!e2 cA c2 e2 | a4 g2 f2 | e2 dB G2 B2 | A2 c2 e4 | f4 e2 d2 | c2 Ac e2 a2 | f2 ^dB ^d2 f2 | eB GB e4 |
+a2 ec e2 a2 | c'4 b2 a2 | d'afa d'afa | bgeg bgeg | c'aea c'aea | d'afa d'bfb | !ff!c'aea bgdg | a2 z2 [Aea]2 z2 |]
+V:2 clef=treble name="Piano" snm="Pno."
+% R1: acordes a contratiempo; gancho = cuatro semicorcheas que suben a la nota siguiente (c. 4)
+!mp!z2 [CEA]2 z2 [CEA]2 | z2 [CEA]2 z2 [CEA]2 | z2 [DEG]2 z2 [DEG]2 | z2 [CEA]2 EFGA | z2 [DFA]2 z2 [DFA]2 | z2 [CEA]2 z2 [CEA]2 | z2 [^DFA]2 z2 [^DFA]2 | z2 [EGB]2 z2 [EGB]2 |
+!mf!z2 [CEA]2 z2 [CEA]2 | z2 [CEA]2 z2 [CEA]2 | z2 [DFA]2 z2 [DFA]2 | z2 [DEG]2 z2 [DEG]2 | z2 [CEA]2 z2 [CEA]2 | z2 [DFA]2 z2 [DFB]2 | z2 [CEA]2 z2 [DEG]2 | z2 [CEA]2 z2 [^DFA]2 |
+% E1: el piano toma las semicorcheas (Alberti en la octava 3) y el violin canta; luego cede
+!p!E,B,G,B, E,B,G,B, | E,B,G,B, E,B,G,B, | A,ECE A,ECE | B,F^DF B,F^DF | E,B,G,B, E,B,G,B, | C,G,E,G, C,G,E,G, | F,C^A,C F,C^A,C | B,F^DF B,C^DE |
+!mp!z2 [E,G,B,]2 z2 [E,G,B,]2 | z2 [E,A,C]2 z2 [^D,F,A,]2 | z2 [E,G,B,]2 z2 [E,G,B,]2 | z2 [^D,F,A,]2 z2 [^D,F,A,]2 |
+% T: pedal de mi; silencio del piano en c. 32
+!f!z2 [D,E,G,]2 z2 [D,E,G,]2 | z2 [D,E,G,]2 z2 [D,E,G,]2 | !ff![DEGB]4 [DEGB]4 | z8 |
+% R2: acordes en la parte; gancho en octavas (c. 36)
+!f![CEA]4 [CEA]4 | [CEA]4 [CEA]4 | [DEG]4 [DEG]4 | [CEA]4 [E,E][F,F][G,G][A,A] | [DFA]4 [DFA]4 | [CEA]4 [CEA]4 | [^DFA]4 [^DFA]4 | [EGB]4 [EGB]4 |
+[CEA]4 [CEA]4 | [CEA]4 [CEA]4 | [DFA]4 [DFA]4 | [DEG]4 [DEG]4 | [CEA]4 [CEA]4 | [DFA]4 [DFB]4 | !ff![CEA]4 [DEG]4 | [A,CEA]2 z2 [A,CEA]2 z2 |]
+V:3 clef=bass name="Piano izq."
+% R1: bajo en la parte (fundamental y quinta)
+!mp!"A"A,,2 z2 E,,2 z2 | "A"A,,2 z2 E,,2 z2 | "E7"E,,2 z2 B,,2 z2 | "A"A,,2 z2 E,,2 z2 | "D"D,,2 z2 A,,2 z2 | "A"A,,2 z2 E,,2 z2 | "B7"B,,2 z2 F,,2 z2 | "E"E,,2 z2 B,,2 z2 |
+!mf!"A"A,,2 z2 E,,2 z2 | "A"A,,2 z2 E,,2 z2 | "D"D,,2 z2 A,,2 z2 | "E7"E,,2 z2 B,,2 z2 | "A/C#"C,,2 z2 E,,2 z2 | "D"D,,2 z2 "Bm"B,,2 z2 | "A/E"E,,2 z2 "E7"E,,2 z2 | "A"A,,2 z2 "B7"B,,2 z2 |
+% E1: bajo largo
+!p!"E"E,,8 | "E/G#"G,,8 | "A"A,,8 | "B7"B,,8 | "E"E,,8 | "C#m"C,,8 | "F#7"F,,8 | "B"B,,4 "B7"B,,4 |
+!mp!"E"E,,2 z2 E,,2 z2 | "A"A,,2 z2 "B7"B,,2 z2 | "E"E,,2 z2 B,,2 z2 | "B7"B,,2 z2 F,,2 z2 |
+% T
+!f!"E7"E,,2 z2 E,,2 z2 | "E7"E,,2 z2 E,,2 z2 | !ff!"E7"[E,,,E,,]4 [E,,,E,,]4 | "E7"z8 |
+% R2: Alberti en semicorcheas
+!f!"A"A,,E,C,E, A,,E,C,E, | "A"A,,E,C,E, A,,E,C,E, | "E7"E,,B,,D,B,, E,,B,,D,B,, | "A"A,,E,C,E, A,,E,C,E, | "D"D,,A,,F,A,, D,,A,,F,A,, | "A"A,,E,C,E, A,,E,C,E, | "B7"B,,F,^D,F, B,,F,^D,F, | "E"E,,B,,G,B,, E,,B,,G,B,, |
+"A"A,,E,C,E, A,,E,C,E, | "A"A,,E,C,E, A,,E,C,E, | "D"D,,A,,F,A,, D,,A,,F,A,, | "E7"E,,B,,D,B,, E,,B,,D,B,, | "A/C#"C,,A,,E,A,, C,,A,,E,A,, | "D"D,,A,,F,A,, "Bm"B,,F,D,F, | !ff!"A/E"E,,A,,C,A,, "E7"E,,B,,D,B,, | "A"A,,2 z2 [A,,,A,,]2 z2 |]

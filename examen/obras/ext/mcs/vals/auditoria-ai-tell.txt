@@ -1,0 +1,27 @@
+Auditoría S7 (mc-ai-tell-audit §2, catorce rasgos) de «Vals en la menor (mcs)», encargo vals.
+Ruta simbólica: ABC -> music21 (verificar_abc_ext.py) -> notas.json -> notas_a_ly.py -> LilyPond.
+Fecha: 15-12-2026. Revisada leyendo la partitura (Claude no oye); los rasgos de voz no aplican.
+
+Grado de cumplimiento:
+  - Compases: 46 = suma de form[].bars; todos duran 3/4 en las 3 partes (tras corregir las escalas del gancho, que
+    tenían 7 corcheas en c. 8, 24 y 32: lo encontró la verificación). OK
+  - Cifrado del ABC = harmony_letters (57 acordes, letra y sitio); letras = grados. OK
+  - Clave, compás, tempo: la menor, 3/4, negra = 144. OK
+  - energy_curve -> matices por frase en las 3 partes. OK
+  - Hemiolia (c. 29-30): music21 no lee ligaduras de acorde en ABC; se reescribió con ataques cada dos partes y
+    silencio en la parte 1 del c. 30 (la cubre el violín). Cumple a medias.
+  - push_pull: no se lleva (exención 11).
+  Estimación del grado de cumplimiento: unos 90.
+
+Rasgos (1 = presente):
+  #1  secciones múltiplos de 8 ........ 0 (16, 16, 10, 4)
+  #2  energía solo sube ................ 0 (4, 5, 7, 2; B empieza en p)
+  #3  misma plantilla todo el tiempo ... 0 (bajo + «pah-pah» de la derecha en A; la izquierda sola en B; hemiolia; octavas en A'; se adelgaza en el Outro)
+  #4  un solo bucle armónico ........... 0 (V7/V, modulación a do, C7, Fm prestado, vuelta por nota común lab = sol#, cadencia rota)
+  #5  fills cada 4 compases ............ n/a (sin batería)
+  #6  sin gancho no vocal .............. 0 (escala de enlace del piano en c. 8, 24 y 32, cambiada la última vez)
+  #7  dinámica plana ................... 0 (p a f)
+  #8  todo en la rejilla ............... 1 (cuantizado; la segunda parte vienesa no se puede escribir)
+  #9  3:30 y sin final ................. 0 (0:58, final con acorde corto)
+  #10-#14 voz .......................... n/a
+  Total: 1 rasgo (#8, estructural de la ruta simbólica).

@@ -1,0 +1,134 @@
+{
+ "encargo": "vals",
+ "ronda": "m32-r1",
+ "version": "m32",
+ "kit": "examen/vals/m32-r1",
+ "carpeta": "tools/kit-examen/232f4075",
+ "creado": "2026-12-16",
+ "modelo": "claude-opus-5-5",
+ "normalizado": true,
+ "pares": {
+  "p01/o1": {
+   "A": "examen-vals@m32",
+   "B": "examen-vals@m29",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-vals@m29",
+   "B": "examen-vals@m32",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "examen-vals@m32",
+   "B": "real:streabbog-etoiles-1",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "real:streabbog-etoiles-1",
+   "B": "examen-vals@m32",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "examen-vals@m32",
+   "B": "real:zemlinsky-op6-1",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "real:zemlinsky-op6-1",
+   "B": "examen-vals@m32",
+   "orden": 2
+  },
+  "p04/o1": {
+   "A": "real:zemlinsky-op6-3",
+   "B": "examen-vals@m32",
+   "orden": 1
+  },
+  "p04/o2": {
+   "A": "examen-vals@m32",
+   "B": "real:zemlinsky-op6-3",
+   "orden": 2
+  },
+  "p05/o1": {
+   "A": "real:brahms-op48-1",
+   "B": "examen-vals@m32",
+   "orden": 1
+  },
+  "p05/o2": {
+   "A": "examen-vals@m32",
+   "B": "real:brahms-op48-1",
+   "orden": 2
+  }
+ },
+ "normalizacion": {
+  "examen-vals@m32": {
+   "solista": [
+    "Violín"
+   ],
+   "octavas": 0,
+   "motivo": "",
+   "tempos": 1,
+   "repetidas": 12,
+   "vacias": 0,
+   "dinamicas_agrupadas": 2,
+   "dinamicas_redundantes": 5
+  },
+  "real:zemlinsky-op6-1": {
+   "solista": [
+    "Violín"
+   ],
+   "octavas": 0,
+   "motivo": "",
+   "tempos": 1,
+   "repetidas": 1,
+   "vacias": 0,
+   "dinamicas_agrupadas": 0,
+   "dinamicas_redundantes": 3
+  },
+  "real:zemlinsky-op6-3": {
+   "solista": [
+    "Violín"
+   ],
+   "octavas": 0,
+   "motivo": "",
+   "tempos": 1,
+   "repetidas": 0,
+   "vacias": 0,
+   "dinamicas_agrupadas": 0,
+   "dinamicas_redundantes": 2
+  },
+  "real:brahms-op48-1": {
+   "solista": [
+    "Violín"
+   ],
+   "octavas": 0,
+   "motivo": "",
+   "tempos": 1,
+   "repetidas": 0,
+   "vacias": 0,
+   "dinamicas_agrupadas": 0,
+   "dinamicas_redundantes": 2
+  },
+  "real:streabbog-etoiles-1": {
+   "solista": [],
+   "octavas": 0,
+   "motivo": "",
+   "tempos": 1,
+   "repetidas": 0,
+   "vacias": 0,
+   "dinamicas_agrupadas": 1,
+   "dinamicas_redundantes": 1
+  },
+  "examen-vals@m29": {
+   "solista": [
+    "Violín"
+   ],
+   "octavas": 0,
+   "motivo": "",
+   "tempos": 1,
+   "repetidas": 12,
+   "vacias": 0,
+   "dinamicas_agrupadas": 2,
+   "dinamicas_redundantes": 4
+  }
+ }
+}

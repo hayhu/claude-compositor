@@ -1,0 +1,142 @@
+# Plan de «Romanza en sol» v2 (H8: composición desde modelo, Dvořák). Validar:
+#   python herramientas/validar_plan.py obras/2026-12-13-romanza-en-sol/plan.toml
+# v1 (plan-v1.toml): 80 % detectada por los jueces; calcaba el esqueleto de la op. 75 n.º 1.
+# v2: el idioma común a varias obras (references/adn/dvorak.md): bajo que conduce por semitonos,
+# dominantes secundarias, 7.ª disminuida, sexta aumentada, iv prestado, floreo irregular y frases
+# reelaboradas. Del modelo (references/modelos/romanza-dvorak.md) solo queda el procedimiento:
+# «la misma melodía, otra armonía», y los acordes a contratiempo del comienzo.
+
+[obra]
+titulo = "Romanza en sol"
+slug = "romanza-en-sol"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "sol mayor"
+compas = "4/4"
+tempo = 88
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.0
+compases_totales = 44
+recurso_firma = "Un tema pentatónico de suspiros que vuelve tres veces con otra armonía (V42/IV, el iv prestado, iv6) sobre un bajo que conduce por semitonos"
+modo = "autonomo"
+
+[modelo]
+id = "romanza-dvorak"
+perfil = "dvorak-lirico"
+obra_modelo = "dvorak-op75-1"
+pulso_estructural = "4"
+
+[estilo]
+melodia = ["violin"]
+bajo = ["piano-izq"]
+
+[concepto]
+imagen = "Un camino de tierra entre campos al atardecer; una canción que alguien silba y que el viento cambia de color"
+narrativa = """
+El piano abre con acordes a contratiempo sobre un sol grave; una voz interior sube un semitono
+(re–re♯) y vuelve. El violín canta una frase de suspiros que se alarga a nueve compases: la primera
+cadencia se engaña hacia mi menor y solo la segunda cierra. El tema vuelve con otra armonía (sol
+con séptima sobre fa, el do menor prestado, una séptima disminuida) y la dominante, común a sol
+mayor y a sol menor, abre la puerta a la sección central: un lamento con el bajo bajando por
+semitonos, una sexta aumentada y un floreo que lleva a la cima en mi bemol. El tema regresa grave,
+en la cuerda de sol, recordando el do menor; el piano canta la cabeza en la coda.
+"""
+
+[motivo]
+descripcion = "Impulso con puntillo (corchea con puntillo + semicorchea) hacia una nota larga, y respuesta en suspiros descendentes (negra + dos corcheas)"
+ritmo = "silencio de negra, corchea con puntillo + semicorchea, negra con puntillo + corchea | negra + 2 corcheas, negra + 2 corcheas"
+
+[climax]
+compas = 26
+descripcion = "Mi♭6 del violín sobre mi bemol mayor (VI, cadencia rota), f, tras el lamento cromático, la sexta aumentada y el quintillo"
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: acordes a contratiempo sobre sol grave, con una voz interior cromática"
+inicio = 1
+fin = 2
+tonalidad = "sol mayor"
+cadencia_final = "-"
+tension = 1
+armonia = "I | IV64 I"
+melodia = "piano"
+textura = "m.i. sol grave corto + octava tenida; m.d. acordes a contratiempo"
+dinamica = "p"
+
+[[secciones]]
+id = "A1"
+funcion = "tema: oración de 9 compases; la primera cadencia se engaña (V–vi) y la segunda cierra"
+inicio = 3
+fin = 11
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | I6 vi | IV | IV V65/V | V V7 | CR:vi | ii65 Cad64 | V7 | CAP:I"
+melodia = "violin"
+textura = "m.i. nota grave corta + octava tenida, con cambios a mitad de compás y bajo cromático (do–do♯–re); m.d. acordes a contratiempo"
+dinamica = "mp dolce"
+
+[[secciones]]
+id = "A2"
+funcion = "el tema reelaborado: otra armonía (V42/IV, iv prestado, 7.ª disminuida) y la dominante común que abre a sol menor"
+inicio = 12
+fin = 19
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "V42/IV | IV6 | iv | viio7/V | Cad64 V7 | CAI:I | V7/IV iv | SC:V7"
+melodia = "violin"
+textura = "m.i. arpegios de corcheas que cambian de dibujo; m.d. acordes tenidos bajo el violín"
+dinamica = "mp → mf"
+
+[[secciones]]
+id = "B"
+funcion = "lamento: el bajo baja por semitonos (sol–fa♯–fa–mi–mi♭–re), sexta aumentada, floreo y cima en ♭VI"
+inicio = 20
+fin = 29
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 8
+armonia = "i | V65 | v6 | IV6 | iv6 Al6 | Cad64 V7 | CR:VI | iio65 | Cad64 V | SC:V7"
+melodia = "violin"
+textura = "m.i. bajo cromático en notas graves con su octava; arpegio en la cima; m.d. acordes a contratiempo"
+dinamica = "mf, cresc., f en el c. 26, dim."
+sorpresa = "Cadencia rota a mi bemol mayor (VI) en la cima, tras un quintillo que sube por la dominante"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso del tema una octava más grave, en la cuerda de sol, con el do menor del lamento (iv6) antes de cerrar"
+inicio = 30
+fin = 37
+tonalidad = "sol mayor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "I | I6 vi | IV | IV V65/V | V | iv6 | Cad64 V7 | CAI:I"
+melodia = "violin"
+textura = "m.i. arpegios graves; m.d. acordes en el agudo, por encima del violín"
+dinamica = "p dolce"
+
+[[secciones]]
+id = "Coda"
+funcion = "el piano canta la cabeza del tema; iv prestado sobre el pedal; el violín responde y se apaga"
+inicio = 38
+fin = 44
+tonalidad = "sol mayor"
+cadencia_final = "PL"
+tension = 1
+armonia = "I | iv64 I | I | iv64 | I | IV64 I | PL:I"
+melodia = "piano"
+textura = "m.i. pedal de sol; m.d. la cabeza del tema en terceras (c. 38–39); el violín la responde"
+dinamica = "pp"
+
+[[licencias]]
+compas = 21
+regla = "Sensible en el bajo que baja (V65 → v6)"
+justificacion = "Bajo de lamento cromático (sol–fa♯–fa–mi–mi♭–re): el fa♯ es un paso de la línea, no la sensible con función cadencial."
+
+[[licencias]]
+compas = 25
+regla = "Notas ajenas en el 1.er tiempo del V7"
+justificacion = "Floreo en quintillo (fa♯–sol–la–si♭–do) que sube por la escala de la dominante hacia su raíz: notas de paso de un impulso hacia la cima; la dominante (con su sensible) la da el piano."

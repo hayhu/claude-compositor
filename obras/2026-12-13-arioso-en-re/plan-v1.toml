@@ -1,0 +1,145 @@
+# Plan de «Arioso en re» (H8: composición desde modelo). Validar:
+#   python herramientas/validar_plan.py obras/2026-12-13-arioso-en-re/plan.toml
+# Modelo: references/modelos/arioso-bach.md · Esquemas: references/esquemas.md
+
+[obra]
+titulo = "Arioso en re"
+slug = "arioso-en-re"
+plantilla = "violonchelo-piano"
+estilo = "barroco"
+caracter = "arioso"
+tonalidad = "re mayor"
+compas = "4/4"
+tempo = 32
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.75
+compases_totales = 22
+recurso_firma = "Línea en sierra con célula propia: nota larga + bordadura inferior y arpegio que sube; el esqueleto baja de la4 a la3 en la parte A"
+modo = "autonomo"
+
+[modelo]
+id = "arioso-bach"                 # references/modelos/arioso-bach.md
+perfil = "barroco-cantabile"       # repertorio/perfiles/<perfil>.json
+obra_modelo = "arioso-bach"        # id del corpus para la comprobación de no-copia
+pulso_estructural = "2"            # una nota del esqueleto por medio compás
+
+[estilo]
+melodia = ["cello"]
+bajo = ["piano-izq"]
+
+[texto]
+# Texto escondido (no se canta): da las respiraciones y pone cada sílaba tónica en una nota larga.
+poema = """
+Cae la tarde, y en tu mano
+duerme el mundo sin temor.
+Todo vuelve a su reposo,
+todo encuentra su canción.
+
+Pero el alma, aún desvelada,
+busca lejos tu fulgor;
+ve la noche, teme el frío,
+y te llama, mi Señor.
+
+Cae la tarde, y en tu mano
+duerme el mundo… y duermo yo.
+"""
+
+[concepto]
+imagen = "Atardecer: una nana devota, de cantata"
+narrativa = """
+A: la tarde cae (el esqueleto baja despacio de la4 a la3 en dos frases) y la música se va a la
+dominante por una cadena de séptimas preparadas. B: el alma no duerme: un Monte cromático sube
+paso a paso hasta si menor, donde el chelo toca su nota más aguda (fa♯5, f). Un Fonte la devuelve
+a casa y se detiene, pp, en una semicadencia. A': vuelve la primera frase; la cadencia se rompe
+(vi) y, tras un IV con la 7.ª rebajada, el chelo baja a su registro grave para dormirse en re.
+"""
+
+[motivo]
+descripcion = "Nota larga (sílaba tónica) + bordadura inferior y arpegio que sube (≠ escala de Bach); el salto que cae a la nota larga siguiente"
+ritmo = "negra ligada a semicorchea + tres semicorcheas"
+
+[climax]
+compas = 10
+descripcion = "Llegada a si menor (vi) tras el Monte: fa♯5, la nota más aguda, f, tras una escala menor armónica sobre Fa♯7"
+
+[[secciones]]
+id = "A1"
+funcion = "exposición: frase 1 (apertura 5̂-4̂-3̂ sobre 1̂-7̂-1̂, IV-V7-I)"
+inicio = 1
+fin = 3
+tonalidad = "re mayor"
+cadencia_final = "CAI"
+tension = 2
+armonia = "I V65 | I IV | V7 CAI:I"
+melodia = "cello"
+textura = "piano en pizzicato: m.i. octavas (negra con puntillo + corchea); m.d. silencio-acorde-acorde-silencio por medio compás"
+dinamica = "mf con suono, molto espressivo"
+
+[[secciones]]
+id = "A2"
+funcion = "exposición: frase 2, cadena de 7.as por quintas y cadencia en la dominante"
+inicio = 4
+fin = 7
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I IV7 | V65 iii7 | vi V/V | CAP:V V7"
+melodia = "cello"
+textura = "igual; la m.d. rellena las corcheas en la cadencia (c. 6)"
+dinamica = "p, mf en la cadencia"
+
+[[secciones]]
+id = "B1"
+funcion = "contraste: Monte cromático hacia vi y clímax"
+inicio = 8
+fin = 12
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "V65/IV IV | V65/V V | V65/vi vi | ii6 V7/vi | CAP:vi V65/ii"
+melodia = "cello"
+textura = "igual; reguladores por compás; acordes más llenos en el c. 10"
+dinamica = "mf, cresc. por peldaños, f en el c. 10"
+
+[[secciones]]
+id = "B2"
+funcion = "Fonte y semicadencia antes de la vuelta"
+inicio = 13
+fin = 16
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "ii V65 | I V42/IV | IV6 ii65 | Cad64 SC:V"
+melodia = "cello"
+textura = "igual; en el c. 16, 6–5 en el chelo y 4–3 en el piano"
+dinamica = "p, poco rit., pp en la semicadencia"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso: frase 1, cadencia rota, IV con 7.ª rebajada y cadencia final grave"
+inicio = 17
+fin = 22
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I V65 | I IV | V7 CR:vi | V7/IV IV | V65/V V7 | CAP:I"
+melodia = "cello"
+textura = "igual; el chelo baja a su registro grave en la cadencia final; eco del piano"
+dinamica = "mf, f en la cadencia final, molto rit."
+sorpresa = "Cadencia rota (c. 19) donde vuelve el final de la frase 1"
+
+[[licencias]]
+compas = 17
+regla = "5.as entre esqueleto y bajo (mi4/la2 → la4/re3)"
+justificacion = "Frontera de frase: el chelo respira (silencio) tras la semicadencia 6–5 y la vuelta empieza en la4; las quintas no se oyen seguidas."
+
+[[licencias]]
+compas = 10
+regla = "Violonchelo por encima del registro cómodo (fa♯5)"
+justificacion = "Es el clímax y la única vez que suena; el Arioso de Bach (arr. Franko) llega al do6. En la cuerda La, f, con el arco lento."
+
+[[licencias]]
+compas = 5
+regla = "La sensible del bajo (do♯) no sube: baja a fa♯"
+justificacion = "Cadena de quintas descendentes (I–IV7–V65–iii7–vi–V/V): en una progresión secuencial la sensible no tiene función de sensible, como en la regla de la octava y en el propio Arioso (c. 4–5)."

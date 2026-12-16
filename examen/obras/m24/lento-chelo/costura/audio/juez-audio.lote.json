@@ -1,0 +1,38 @@
+[
+ {
+  "id": "q01",
+  "A": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\x.mp3",
+  "B": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\y.mp3",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  }
+ },
+ {
+  "id": "q02",
+  "A": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\y.mp3",
+  "B": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\x.mp3",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  }
+ },
+ {
+  "id": "q03",
+  "A": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\x.mp3",
+  "B": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\y.mp3",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  }
+ },
+ {
+  "id": "q04",
+  "A": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\y.mp3",
+  "B": "examen\\obras\\m24\\lento-chelo\\costura\\audio\\x.mp3",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  }
+ }
+]

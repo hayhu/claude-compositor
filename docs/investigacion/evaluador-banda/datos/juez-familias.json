@@ -1,0 +1,1816 @@
+{
+ "casos": [
+  {
+   "cod": "B01",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B01",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B01",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B02",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B02",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B02",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B03",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B03",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B03",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B06",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B06",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B06",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B07",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo",
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B07",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo",
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B07",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B09",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B09",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B09",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B10",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B10",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B11",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B11",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B11",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B12",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B12",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "forma"
+   ],
+   "fam_razon": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B12",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B14",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo",
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B14",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B15",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B15",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B15",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo",
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B16",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": null,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B16",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": null,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B16",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": null,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B18",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia",
+    "forma"
+   ],
+   "fam_razon": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B18",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B18",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B19",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B19",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B19",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B20",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B20",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "B21",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B21",
+   "cond": "J",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "forma"
+   ],
+   "fam_razon": [
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B21",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B24",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "B25",
+   "cond": "J0",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L02",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L02",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L03",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L03",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L04",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L04",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": null,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L06",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "L07",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "L07",
+   "cond": "J2",
+   "frente": "llm",
+   "acierta": true,
+   "fam_decide": [
+    "bajo"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "quietud": false,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T01",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T02",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T02",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T03",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T03",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T04",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "T04",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "T05",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T05",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T06",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": false,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T06",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T07",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo",
+    "capas"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "T07",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": false,
+   "fam_decide": [
+    "bajo",
+    "melodia"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "T08",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T08",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": true,
+   "maestro_mueve_mas": true,
+   "modelo_bajo_acierta": true
+  },
+  {
+   "cod": "T09",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [
+    "bajo"
+   ],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": false
+  },
+  {
+   "cod": "T09",
+   "cond": "J2",
+   "frente": "menor",
+   "acierta": true,
+   "fam_decide": [],
+   "fam_razon": [
+    "bajo",
+    "melodia",
+    "forma",
+    "capas"
+   ],
+   "quietud": true,
+   "quietud_estricta": true,
+   "elige_bajo_que_mas_se_mueve": false,
+   "maestro_mueve_mas": false,
+   "modelo_bajo_acierta": false
+  }
+ ],
+ "tabla": {
+  "J · menor": {
+   "total": [
+    16,
+    29
+   ],
+   "decide bajo": [
+    5,
+    8
+   ],
+   "decide melodia": [
+    11,
+    19
+   ],
+   "decide forma": [
+    8,
+    16
+   ],
+   "decide capas": [
+    7,
+    12
+   ],
+   "elige el bajo que más se mueve": [
+    11,
+    23
+   ],
+   "el maestro mueve más el bajo": [
+    17,
+    23
+   ],
+   "acierta si el maestro mueve más": [
+    9,
+    17
+   ],
+   "acierta si el maestro mueve menos": [
+    4,
+    6
+   ],
+   "razón de quietud del bajo": [
+    13,
+    20
+   ],
+   "razón de quietud (estricta)": [
+    13,
+    20
+   ],
+   "modelo (bajo) en la estricta": [
+    10,
+    20
+   ],
+   "modelo (bajo) en todos": [
+    15,
+    29
+   ],
+   "modelo (familia bajo) en los mismos": [
+    10,
+    20
+   ],
+   "juez con la regla": [
+    13,
+    29
+   ],
+   "juez con la regla (estricta)": [
+    13,
+    29
+   ]
+  },
+  "J0 · menor": {
+   "total": [
+    13,
+    18
+   ],
+   "decide bajo": [
+    1,
+    2
+   ],
+   "decide melodia": [
+    3,
+    4
+   ],
+   "decide forma": [
+    4,
+    6
+   ],
+   "decide capas": [
+    2,
+    3
+   ],
+   "elige el bajo que más se mueve": [
+    7,
+    13
+   ],
+   "el maestro mueve más el bajo": [
+    9,
+    13
+   ],
+   "acierta si el maestro mueve más": [
+    6,
+    9
+   ],
+   "acierta si el maestro mueve menos": [
+    3,
+    4
+   ],
+   "razón de quietud del bajo": [
+    6,
+    9
+   ],
+   "razón de quietud (estricta)": [
+    6,
+    9
+   ],
+   "modelo (bajo) en la estricta": [
+    4,
+    9
+   ],
+   "modelo (bajo) en todos": [
+    10,
+    18
+   ],
+   "modelo (familia bajo) en los mismos": [
+    4,
+    9
+   ],
+   "juez con la regla": [
+    11,
+    18
+   ],
+   "juez con la regla (estricta)": [
+    11,
+    18
+   ]
+  },
+  "J2 · menor": {
+   "total": [
+    12,
+    17
+   ],
+   "decide bajo": [
+    8,
+    12
+   ],
+   "decide melodia": [
+    6,
+    10
+   ],
+   "decide forma": [
+    1,
+    2
+   ],
+   "decide capas": [
+    4,
+    5
+   ],
+   "elige el bajo que más se mueve": [
+    8,
+    17
+   ],
+   "el maestro mueve más el bajo": [
+    11,
+    17
+   ],
+   "acierta si el maestro mueve más": [
+    7,
+    11
+   ],
+   "acierta si el maestro mueve menos": [
+    5,
+    6
+   ],
+   "razón de quietud del bajo": [
+    12,
+    17
+   ],
+   "razón de quietud (estricta)": [
+    10,
+    15
+   ],
+   "modelo (bajo) en la estricta": [
+    9,
+    15
+   ],
+   "modelo (bajo) en todos": [
+    11,
+    17
+   ],
+   "modelo (familia bajo) en los mismos": [
+    11,
+    17
+   ],
+   "juez con la regla": [
+    11,
+    17
+   ],
+   "juez con la regla (estricta)": [
+    11,
+    17
+   ]
+  },
+  "J2 · llm": {
+   "total": [
+    9,
+    9
+   ],
+   "decide bajo": [
+    4,
+    4
+   ],
+   "decide melodia": [
+    4,
+    4
+   ],
+   "decide forma": [
+    2,
+    2
+   ],
+   "decide capas": [
+    7,
+    7
+   ],
+   "elige el bajo que más se mueve": [
+    5,
+    7
+   ],
+   "el maestro mueve más el bajo": [
+    5,
+    7
+   ],
+   "acierta si el maestro mueve más": [
+    5,
+    5
+   ],
+   "acierta si el maestro mueve menos": [
+    2,
+    2
+   ],
+   "razón de quietud del bajo": [
+    4,
+    4
+   ],
+   "razón de quietud (estricta)": [
+    4,
+    4
+   ],
+   "modelo (bajo) en la estricta": [
+    3,
+    4
+   ],
+   "modelo (bajo) en todos": [
+    8,
+    9
+   ],
+   "modelo (familia bajo) en los mismos": [
+    3,
+    4
+   ],
+   "juez con la regla": [
+    8,
+    9
+   ],
+   "juez con la regla (estricta)": [
+    8,
+    9
+   ]
+  },
+  "todos · menor": {
+   "total": [
+    41,
+    64
+   ],
+   "decide bajo": [
+    14,
+    22
+   ],
+   "decide melodia": [
+    20,
+    33
+   ],
+   "decide forma": [
+    13,
+    24
+   ],
+   "decide capas": [
+    13,
+    20
+   ],
+   "elige el bajo que más se mueve": [
+    26,
+    53
+   ],
+   "el maestro mueve más el bajo": [
+    37,
+    53
+   ],
+   "acierta si el maestro mueve más": [
+    22,
+    37
+   ],
+   "acierta si el maestro mueve menos": [
+    12,
+    16
+   ],
+   "razón de quietud del bajo": [
+    31,
+    46
+   ],
+   "razón de quietud (estricta)": [
+    29,
+    44
+   ],
+   "modelo (bajo) en la estricta": [
+    23,
+    44
+   ],
+   "modelo (bajo) en todos": [
+    36,
+    64
+   ],
+   "modelo (familia bajo) en los mismos": [
+    25,
+    46
+   ],
+   "juez con la regla": [
+    35,
+    64
+   ],
+   "juez con la regla (estricta)": [
+    35,
+    64
+   ]
+  },
+  "todos · llm": {
+   "total": [
+    9,
+    9
+   ],
+   "decide bajo": [
+    4,
+    4
+   ],
+   "decide melodia": [
+    4,
+    4
+   ],
+   "decide forma": [
+    2,
+    2
+   ],
+   "decide capas": [
+    7,
+    7
+   ],
+   "elige el bajo que más se mueve": [
+    5,
+    7
+   ],
+   "el maestro mueve más el bajo": [
+    5,
+    7
+   ],
+   "acierta si el maestro mueve más": [
+    5,
+    5
+   ],
+   "acierta si el maestro mueve menos": [
+    2,
+    2
+   ],
+   "razón de quietud del bajo": [
+    4,
+    4
+   ],
+   "razón de quietud (estricta)": [
+    4,
+    4
+   ],
+   "modelo (bajo) en la estricta": [
+    3,
+    4
+   ],
+   "modelo (bajo) en todos": [
+    8,
+    9
+   ],
+   "modelo (familia bajo) en los mismos": [
+    3,
+    4
+   ],
+   "juez con la regla": [
+    8,
+    9
+   ],
+   "juez con la regla (estricta)": [
+    8,
+    9
+   ]
+  }
+ }
+}

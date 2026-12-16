@@ -1,0 +1,5123 @@
+{
+ "v2": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6895043731778425,
+    "M-m textura": 0.8192419825072886,
+    "M-m melodia": 0.597667638483965,
+    "M-Lmel melodia": 0.9607535321821036,
+    "M-Lac textura": 0.9271137026239067,
+    "M-m todas, mismo carácter": 0.7374517374517374
+   },
+   "pares_menor": {
+    "todas": 5,
+    "melodia": 4,
+    "textura": 7,
+    "n": 10,
+    "detalle": {
+     "T01": 1.21,
+     "T02": 4.57,
+     "T03": 3.04,
+     "T04": -1.99,
+     "T05": 1.78,
+     "T06": -0.43,
+     "T07": -2.1,
+     "T08": -1.95,
+     "T09": 6.35,
+     "T10": -2.68
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       34,
+       49
+      ],
+      "menor": [
+       8,
+       14
+      ],
+      "llm": [
+       11,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.7038199895342753
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       36,
+       49
+      ],
+      "menor": [
+       13,
+       14
+      ],
+      "llm": [
+       7,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.8877551020408164
+    }
+   },
+   "fuera_de_banda": {
+    "media": 23.836734693877553,
+    "mediana": 20.0,
+    "por_caracter": {
+     "lento": 17.285714285714285,
+     "moderado": 23.444444444444443,
+     "rapido": 26.041666666666668
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 35,
+     "beethoven-op69-1": 40,
+     "beethoven-op69-3": 31
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": 0.18514379413732618,
+    "moderado": -0.2606973305027889,
+    "rapido": -0.4265288523220186
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 2.4,
+    "beethoven-op69-1": 3.38,
+    "beethoven-op69-3": 2.84
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -2.109835395491891,
+    "simple": -7.261262551970464,
+    "buena-celula-x8": -7.211443709233752,
+    "buena-compas-x16": -8.720637212176054
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.533149727425515,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.628510357639869,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -2.907557239755874,
+    "clase_menor": 36
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 13,
+    "media_dz": -3.468954685989693,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -3.4085989884979573,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 8,
+    "media_dz": -0.328489972163958,
+    "clase_menor": 10
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 36,
+    "media_dz": -0.658390867434738
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 13,
+    "media_dz": 0.0421835422331887
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 31,
+    "media_dz": -0.3075744275084256
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 15,
+    "media_dz": 0.40376992531172773
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 11,
+    "media_dz": 0.15117852611566496
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.8446970524402132
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 41,
+    "media_dz": -0.7480496000622804
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 33,
+    "media_dz": -0.5837560870239122
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.7848707018976162,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 0.7549775596598982,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.29583454211727034,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.1563755957926909,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.4561761917217648,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.37766940632765156,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.17601915520917943,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.43863132828591667,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.6263936293696206,
+    "familias": {
+     "superficie": -1.4706706024834164,
+     "bajo": 0.5612136630348965,
+     "capas": -0.23036115224271567,
+     "forma": -1.0200465658738662
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -5.26977843683778,
+    "familias": {
+     "superficie": -3.009851914469742,
+     "bajo": -1.384330569520903,
+     "capas": -1.5152073038316205,
+     "forma": 0.6396113509844858
+    },
+    "fuera": 45.5,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -2.170502942726806,
+    "familias": {
+     "superficie": -1.615502962835612,
+     "bajo": -0.4501733452535242,
+     "capas": 0.2568089084154225,
+     "forma": 0.46114262285111285
+    },
+    "fuera": 31.0,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -3.7915442424434396,
+    "familias": {
+     "superficie": -2.8105615536709774,
+     "bajo": -0.9425616192381734,
+     "capas": -1.0295874126795723,
+     "forma": 0.9911663431452835
+    },
+    "fuera": 33.0,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -2.0398231323345715,
+    "familias": {
+     "superficie": -1.7840396062724404,
+     "bajo": -0.50632588318573,
+     "capas": 0.46551378586553926,
+     "forma": 0.6916484238628132
+    },
+    "fuera": 32,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -3.7915442424434396,
+    "familias": {
+     "superficie": -2.8105615536709774,
+     "bajo": -0.9425616192381734,
+     "capas": -1.0295874126795723,
+     "forma": 0.9911663431452835
+    },
+    "fuera": 33.0,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.2401759277362627,
+    "familias": {
+     "superficie": -1.8053454869707095,
+     "bajo": 0.5612136630348965,
+     "capas": -0.12657653991084897,
+     "forma": -1.0200465658738662
+    },
+    "fuera": 41,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.6263936293696206,
+    "familias": {
+     "superficie": -1.4706706024834164,
+     "bajo": 0.5612136630348965,
+     "capas": -0.23036115224271567,
+     "forma": -1.0200465658738662
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -2.0398231323345715,
+    "familias": {
+     "superficie": -1.7840396062724404,
+     "bajo": -0.50632588318573,
+     "capas": 0.46551378586553926,
+     "forma": 0.6916484238628132
+    },
+    "fuera": 32,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.4096752431649633,
+    "familias": {
+     "superficie": -0.12558688006579813,
+     "bajo": -0.7911688053179571,
+     "capas": -1.4210561000633706,
+     "forma": 0.17355400428981513
+    },
+    "fuera": 18,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -1.4783752221922861,
+    "familias": {
+     "superficie": -0.7635769090947137,
+     "bajo": 0.5808480256308214,
+     "capas": -1.3715731953783037,
+     "forma": 0.17355400428981513
+    },
+    "fuera": 31,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.4096752431649633,
+    "familias": {
+     "superficie": -0.12558688006579813,
+     "bajo": -0.7911688053179571,
+     "capas": -1.4210561000633706,
+     "forma": 0.17355400428981513
+    },
+    "fuera": 18,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 4.960051612865121,
+    "familias": {
+     "superficie": 0.8052315496510072,
+     "bajo": 1.668771787143744,
+     "capas": 0.42666567360143304,
+     "forma": 2.059382602468937
+    },
+    "fuera": 71,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -1.8374770441946104,
+    "familias": {
+     "superficie": -1.1786886664879872,
+     "bajo": -0.6561809219828558,
+     "capas": -0.11230233920376559,
+     "forma": 0.10969488347999838
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -1.9903852838785667,
+    "familias": {
+     "superficie": -1.1365346351848236,
+     "bajo": -0.6964860590882315,
+     "capas": -0.4711117696733921,
+     "forma": 0.3137471800678805
+    },
+    "fuera": 27.5,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -1.8877233578489634,
+    "familias": {
+     "superficie": -1.1931857720737402,
+     "bajo": -0.7482682261803737,
+     "capas": -0.4440977598456172,
+     "forma": 0.4978284002507679
+    },
+    "fuera": 28.5,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -0.9626999076536877,
+    "familias": {
+     "superficie": -0.8869587520814293,
+     "bajo": -0.7138887127058503,
+     "capas": 0.22009675524631783,
+     "forma": 0.418050801887274
+    },
+    "fuera": 17,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -1.0093694815897507,
+    "familias": {
+     "superficie": -0.8869587520814293,
+     "bajo": -0.7584031212219566,
+     "capas": 0.21794158982636114,
+     "forma": 0.418050801887274
+    },
+    "fuera": 17,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": 1.3758955722944584,
+    "familias": {
+     "superficie": 0.0835583928485979,
+     "bajo": 0.9494118360519228,
+     "capas": 0.1951089251593399,
+     "forma": 0.14781641823459782
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": 1.3758955722944584,
+    "familias": {
+     "superficie": 0.0835583928485979,
+     "bajo": 0.9494118360519228,
+     "capas": 0.1951089251593399,
+     "forma": 0.14781641823459782
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -0.8930893943928542,
+    "familias": {
+     "superficie": -0.33038396147113136,
+     "bajo": -0.6271962047262934,
+     "capas": -0.3535600300827034,
+     "forma": 0.418050801887274
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": 0.008622137919821249,
+    "familias": {
+     "superficie": 0.45345685983232314,
+     "bajo": -0.8744511959854887,
+     "capas": -0.3766020158556272,
+     "forma": 0.806218489928614
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -0.5195389915272808,
+    "familias": {
+     "superficie": 0.28801117839603835,
+     "bajo": -0.8563114127695417,
+     "capas": -0.36928955904105143,
+     "forma": 0.418050801887274
+    },
+    "fuera": 11,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -3.7788662278507243,
+    "familias": {
+     "superficie": -0.745349525928959,
+     "bajo": -1.1070663143998165,
+     "capas": -2.0691870585771075,
+     "forma": 0.14273667105515864
+    },
+    "fuera": 19.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -2.1059148129929093,
+    "familias": {
+     "superficie": 0.2721775048048434,
+     "bajo": -0.4592405587030905,
+     "capas": -1.821075852445019,
+     "forma": -0.09777590664964303
+    },
+    "fuera": 28.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -2.7435634873822057,
+    "familias": {
+     "superficie": 0.4929745658131982,
+     "bajo": -1.291125679605459,
+     "capas": -2.459415974808278,
+     "forma": 0.5140036012183334
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -2.2677527053451536,
+    "familias": {
+     "superficie": 0.6991185677231256,
+     "bajo": -1.1272534314669862,
+     "capas": -2.168817123675684,
+     "forma": 0.32919928207439103
+    },
+    "fuera": 25.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -3.0778713448774724,
+    "familias": {
+     "superficie": -0.23170362798861313,
+     "bajo": -2.1352035604876116,
+     "capas": -1.374849235001214,
+     "forma": 0.6638850785999661
+    },
+    "fuera": 35.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -2.819642604190898,
+    "familias": {
+     "superficie": -0.6091277793141333,
+     "bajo": -1.2275671420238492,
+     "capas": -1.0726898215118905,
+     "forma": 0.08974213865897457
+    },
+    "fuera": 28.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -2.679406171318251,
+    "familias": {
+     "superficie": -0.45059011988666847,
+     "bajo": -1.4890445754248733,
+     "capas": -0.8295136146656835,
+     "forma": 0.08974213865897457
+    },
+    "fuera": 24.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -2.326923154423276,
+    "familias": {
+     "superficie": -0.4799271435621889,
+     "bajo": -1.2396010428522137,
+     "capas": -0.6971371066678478,
+     "forma": 0.08974213865897457
+    },
+    "fuera": 30.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -2.576753234478623,
+    "familias": {
+     "superficie": -0.45059011988666847,
+     "bajo": -1.5317739864509887,
+     "capas": -0.6841312667999401,
+     "forma": 0.08974213865897457
+    },
+    "fuera": 24.0,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "caracter/Ge": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6822157434402333,
+    "M-m textura": 0.7725947521865889,
+    "M-m melodia": 0.597667638483965,
+    "M-Lmel melodia": 0.967032967032967,
+    "M-Lac textura": 0.9329446064139941,
+    "M-m todas, mismo carácter": 0.7644787644787645
+   },
+   "pares_menor": {
+    "todas": 5,
+    "melodia": 4,
+    "textura": 6,
+    "n": 10,
+    "detalle": {
+     "T01": 1.27,
+     "T02": 4.76,
+     "T03": 2.95,
+     "T04": -2.3,
+     "T05": 1.99,
+     "T06": -0.76,
+     "T07": -2.11,
+     "T08": -2.37,
+     "T09": 5.97,
+     "T10": -3.16
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       34,
+       49
+      ],
+      "menor": [
+       8,
+       14
+      ],
+      "llm": [
+       11,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.7038199895342753
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       36,
+       49
+      ],
+      "menor": [
+       13,
+       14
+      ],
+      "llm": [
+       7,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.8877551020408164
+    }
+   },
+   "fuera_de_banda": {
+    "media": 28.20408163265306,
+    "mediana": 26.0,
+    "por_caracter": {
+     "lento": 19.714285714285715,
+     "moderado": 27.77777777777778,
+     "rapido": 31.0
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 43,
+     "beethoven-op69-1": 47,
+     "beethoven-op69-3": 40
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": 0.049144270155615954,
+    "moderado": 0.49285970021927705,
+    "rapido": -0.45060428937604813
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 2.47,
+    "beethoven-op69-1": 3.98,
+    "beethoven-op69-3": 2.89
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -2.493720267126402,
+    "simple": -7.501091420547557,
+    "buena-celula-x8": -7.266392258740994,
+    "buena-compas-x16": -8.501489276580285
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.467388475300069,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.557225325818271,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -2.8966754761129017,
+    "clase_menor": 36
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 13,
+    "media_dz": -3.496700628243941,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -3.455429717999204,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 8,
+    "media_dz": -0.28646393193137676,
+    "clase_menor": 10
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 36,
+    "media_dz": -0.704868248717905
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 13,
+    "media_dz": 0.046997975847137156
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 31,
+    "media_dz": -0.32602153454430205
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 15,
+    "media_dz": 0.4238516908986569
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 11,
+    "media_dz": 0.1427980662283506
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.8881993401171452
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 41,
+    "media_dz": -0.7949215035067332
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 33,
+    "media_dz": -0.6356773141197868
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.9428247118209732,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 0.8600127751118032,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.2784189918952942,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.1269916040902772,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.5181124422891363,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.41208006804366093,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.16675425210088912,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.39783803970518994,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.6407406610378095,
+    "familias": {
+     "superficie": -1.4453351489380466,
+     "bajo": 0.521284961898047,
+     "capas": -0.29589307671499704,
+     "forma": -0.9658515425814052
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -5.372279246332823,
+    "familias": {
+     "superficie": -2.9580007635534713,
+     "bajo": -1.4908764914228816,
+     "capas": -1.647810769034442,
+     "forma": 0.7244087776779716
+    },
+    "fuera": 46.0,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -2.1582273891306163,
+    "familias": {
+     "superficie": -1.587672461431549,
+     "bajo": -0.5247328661284704,
+     "capas": 0.21670823617962415,
+     "forma": 0.5426492677772669
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -3.8505190344740194,
+    "familias": {
+     "superficie": -2.762143606403118,
+     "bajo": -1.0339809666857107,
+     "capas": -1.1368405475967904,
+     "forma": 1.0824460862115999
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -2.0675610114001985,
+    "familias": {
+     "superficie": -1.753305699922854,
+     "bajo": -0.5828081185142242,
+     "capas": 0.4363079259551287,
+     "forma": 0.7774053612360935
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -3.8505190344740194,
+    "familias": {
+     "superficie": -2.762143606403118,
+     "bajo": -1.0339809666857107,
+     "capas": -1.1368405475967904,
+     "forma": 1.0824460862115999
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.2897294437319187,
+    "familias": {
+     "superficie": -1.774244541156431,
+     "bajo": 0.521284961898047,
+     "capas": -0.1866906998946647,
+     "forma": -0.9658515425814052
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.6407406610378095,
+    "familias": {
+     "superficie": -1.4453351489380466,
+     "bajo": 0.521284961898047,
+     "capas": -0.29589307671499704,
+     "forma": -0.9658515425814052
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -2.0675610114001985,
+    "familias": {
+     "superficie": -1.753305699922854,
+     "bajo": -0.5828081185142242,
+     "capas": 0.4363079259551287,
+     "forma": 0.7774053612360935
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.5324848014012766,
+    "familias": {
+     "superficie": -0.12342337685818519,
+     "bajo": -0.8774043238201467,
+     "capas": -1.5487446839859997,
+     "forma": 0.24975780769100242
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -1.6386843568235454,
+    "familias": {
+     "superficie": -0.7504226600901993,
+     "bajo": 0.5415916230959507,
+     "capas": -1.4966786726364147,
+     "forma": 0.24975780769100242
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.5324848014012766,
+    "familias": {
+     "superficie": -0.12342337685818519,
+     "bajo": -0.8774043238201467,
+     "capas": -1.5487446839859997,
+     "forma": 0.24975780769100242
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 5.605286739159691,
+    "familias": {
+     "superficie": 0.9169022947322382,
+     "bajo": 2.0450315914838124,
+     "capas": 0.7475177846981769,
+     "forma": 1.8958350682454634
+    },
+    "fuera": 75,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -1.2775364784799088,
+    "familias": {
+     "superficie": -0.9165724264860731,
+     "bajo": -0.6493505170004366,
+     "capas": 0.16767925473853545,
+     "forma": 0.12070721026806536
+    },
+    "fuera": 33.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -1.4855239049210633,
+    "familias": {
+     "superficie": -0.8776150378960161,
+     "bajo": -0.6960600435514195,
+     "capas": -0.21833907613847958,
+     "forma": 0.3064902526648519
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -1.4012267457419352,
+    "familias": {
+     "superficie": -0.9299701812980279,
+     "bajo": -0.7560702725784101,
+     "capas": -0.18927656523857264,
+     "forma": 0.4740902733730752
+    },
+    "fuera": 30.5,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -1.4239086974963748,
+    "familias": {
+     "superficie": -1.1172121677313798,
+     "bajo": -0.6446891915414994,
+     "capas": -0.01534306593736028,
+     "forma": 0.3533357277138647
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -1.4663932550616776,
+    "familias": {
+     "superficie": -1.1172121677313798,
+     "bajo": -0.6851108604434218,
+     "capas": -0.01740595460074074,
+     "forma": 0.3533357277138647
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": 0.8623701613900683,
+    "familias": {
+     "superficie": -0.022722468891240202,
+     "bajo": 0.8656843326163248,
+     "capas": -0.039261003248149025,
+     "forma": 0.058669300913132647
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": 0.8623701613900683,
+    "familias": {
+     "superficie": -0.022722468891240202,
+     "bajo": 0.8656843326163248,
+     "capas": -0.039261003248149025,
+     "forma": 0.058669300913132647
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -1.2666107373500366,
+    "familias": {
+     "superficie": -0.4895412624420162,
+     "bajo": -0.5659673580803406,
+     "capas": -0.5644378445415444,
+     "forma": 0.3533357277138647
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": -0.20595829983205322,
+    "familias": {
+     "superficie": 0.394426330432275,
+     "bajo": -0.7904892538932589,
+     "capas": -0.5864932518864217,
+     "forma": 0.7765978755153523
+    },
+    "fuera": 13,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -0.7923285981847649,
+    "familias": {
+     "superficie": 0.207846840316563,
+     "bajo": -0.774017276941294,
+     "capas": -0.5794938892738986,
+     "forma": 0.3533357277138647
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -3.4747823808063787,
+    "familias": {
+     "superficie": -0.516094446844485,
+     "bajo": -1.1718805149381306,
+     "capas": -1.93759811242135,
+     "forma": 0.1507906933975866
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -1.735706398915256,
+    "familias": {
+     "superficie": 0.42427103450411,
+     "bajo": -0.4211168031806283,
+     "capas": -1.6706723698687187,
+     "forma": -0.06818826037001896
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -2.6254631829369135,
+    "familias": {
+     "superficie": 0.6283245173936425,
+     "bajo": -1.3851864710387831,
+     "capas": -2.357418502053652,
+     "forma": 0.4888172727618791
+    },
+    "fuera": 34.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -2.1006635355966603,
+    "familias": {
+     "superficie": 0.8188361182926933,
+     "bajo": -1.1952753164040457,
+     "capas": -2.0447832312299163,
+     "forma": 0.32055889374460883
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -2.970114250106116,
+    "familias": {
+     "superficie": -0.041399566541332374,
+     "bajo": -2.3633862991421815,
+     "capas": -1.190607913833929,
+     "forma": 0.6252795294113271
+    },
+    "fuera": 39.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -2.4647259131444876,
+    "familias": {
+     "superficie": -0.3902027265692828,
+     "bajo": -1.3115286345464243,
+     "capas": -0.865535430924927,
+     "forma": 0.1025408788961466
+    },
+    "fuera": 35.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -2.3596196022925655,
+    "familias": {
+     "superficie": -0.24368736342273895,
+     "bajo": -1.6145542038676877,
+     "capas": -0.6039189138982857,
+     "forma": 0.1025408788961466
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -1.955237658278238,
+    "familias": {
+     "superficie": -0.2707996892447575,
+     "bajo": -1.3254746933027763,
+     "capas": -0.46150415462685107,
+     "forma": 0.1025408788961466
+    },
+    "fuera": 35.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -2.252731768268134,
+    "familias": {
+     "superficie": -0.24368736342273895,
+     "bajo": -1.6640732156406561,
+     "capas": -0.44751206810088545,
+     "forma": 0.1025408788961466
+    },
+    "fuera": 29.5,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "caracter/C": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6311953352769679,
+    "M-m textura": 0.6982507288629738,
+    "M-m melodia": 0.5918367346938775,
+    "M-Lmel melodia": 0.9560439560439561,
+    "M-Lac textura": 0.9271137026239067,
+    "M-m todas, mismo carácter": 0.7567567567567568
+   },
+   "pares_menor": {
+    "todas": 5,
+    "melodia": 5,
+    "textura": 5,
+    "n": 10,
+    "detalle": {
+     "T01": 0.71,
+     "T02": 3.72,
+     "T03": 2.71,
+     "T04": -1.91,
+     "T05": 2.47,
+     "T06": -1.67,
+     "T07": -2.01,
+     "T08": -3.45,
+     "T09": 4.9,
+     "T10": -5.23
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       33,
+       49
+      ],
+      "menor": [
+       8,
+       14
+      ],
+      "llm": [
+       12,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.7226582940868654
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       32,
+       49
+      ],
+      "menor": [
+       11,
+       14
+      ],
+      "llm": [
+       5,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.7176870748299319
+    }
+   },
+   "fuera_de_banda": {
+    "media": 28.20408163265306,
+    "mediana": 26.0,
+    "por_caracter": {
+     "lento": 19.714285714285715,
+     "moderado": 27.77777777777778,
+     "rapido": 31.0
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 43,
+     "beethoven-op69-1": 47,
+     "beethoven-op69-3": 40
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": -0.7627313479169486,
+    "moderado": 1.087783891014106,
+    "rapido": -0.8275600967674722
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 1.96,
+    "beethoven-op69-1": 4.45,
+    "beethoven-op69-3": 2.25
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -1.3480940265719001,
+    "simple": -5.938169235122035,
+    "buena-celula-x8": -6.118354608150787,
+    "buena-compas-x16": -7.529118316538378
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.6034240436297065,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.709678024242828,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -3.1767939356238006,
+    "clase_menor": 39
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 13,
+    "media_dz": -3.4615525109176226,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -3.385537054000152,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 8,
+    "media_dz": -0.6764232339354125,
+    "clase_menor": 11
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 40,
+    "media_dz": -0.6697181177398729
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 13,
+    "media_dz": 0.07731150952672983
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 30,
+    "media_dz": -0.1399698860146231
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 21,
+    "media_dz": 0.24045879126418954
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 7,
+    "media_dz": 0.24568305537257795
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.7283551763985827
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 37,
+    "media_dz": -0.4949225184345923
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 36,
+    "media_dz": -0.6913653686062896
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.4445430446707364,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 1.01133619360997,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.28199428592570897,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.4002403331766038,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.2334991944236142,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.3082937768838132,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.24691652676583153,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.32662662920851115,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.5742093454627093,
+    "familias": {
+     "superficie": -1.1321756383841837,
+     "bajo": 0.1307534186385926,
+     "capas": -0.5852036274006321,
+     "forma": -1.0245625887264598
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -5.215322868022566,
+    "familias": {
+     "superficie": -2.4010949818374954,
+     "bajo": -1.1372867755961988,
+     "capas": -1.8130550648411006,
+     "forma": 0.13611395425222922
+    },
+    "fuera": 46.0,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -2.5979920281524773,
+    "familias": {
+     "superficie": -1.2924742493032706,
+     "bajo": -0.39506536455299335,
+     "capas": -0.27047793224334427,
+     "forma": 0.2689699412437219
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -4.234947923597399,
+    "familias": {
+     "superficie": -2.468146096141394,
+     "bajo": -0.7913628301250353,
+     "capas": -1.4800912295488011,
+     "forma": 0.5046522322178312
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -2.2502174957175853,
+    "familias": {
+     "superficie": -1.395211524637441,
+     "bajo": -0.3243604347778069,
+     "capas": -0.13242608947325712,
+     "forma": 0.35250209804837734
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -4.234947923597399,
+    "familias": {
+     "superficie": -2.468146096141394,
+     "bajo": -0.7913628301250353,
+     "capas": -1.4800912295488011,
+     "forma": 0.5046522322178312
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.6968680775891243,
+    "familias": {
+     "superficie": -1.4142930206066147,
+     "bajo": 0.1307534186385926,
+     "capas": -0.4967037683418894,
+     "forma": -1.0245625887264598
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.5742093454627093,
+    "familias": {
+     "superficie": -1.1321756383841837,
+     "bajo": 0.1307534186385926,
+     "capas": -0.5852036274006321,
+     "forma": -1.0245625887264598
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -2.2502174957175853,
+    "familias": {
+     "superficie": -1.395211524637441,
+     "bajo": -0.3243604347778069,
+     "capas": -0.13242608947325712,
+     "forma": 0.35250209804837734
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.1731141498967608,
+    "familias": {
+     "superficie": -0.11513262190359388,
+     "bajo": -0.6205783733376339,
+     "capas": -1.5421636807537058,
+     "forma": 0.028821385902928258
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -1.625267065048564,
+    "familias": {
+     "superficie": -0.6752438762851343,
+     "bajo": 0.4850751864337686,
+     "capas": -1.3418270840383086,
+     "forma": 0.028821385902928258
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.1731141498967608,
+    "familias": {
+     "superficie": -0.11513262190359388,
+     "bajo": -0.6205783733376339,
+     "capas": -1.5421636807537058,
+     "forma": 0.028821385902928258
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 5.263879458096982,
+    "familias": {
+     "superficie": 1.2818335181792133,
+     "bajo": 2.353758547525231,
+     "capas": 0.18292325137846363,
+     "forma": 1.4453641410140743
+    },
+    "fuera": 75,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -1.1188165488805617,
+    "familias": {
+     "superficie": -0.7827656387469015,
+     "bajo": -0.5981641622774673,
+     "capas": 0.0044190950628711645,
+     "forma": 0.2576941570809359
+    },
+    "fuera": 33.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -0.7299874656911911,
+    "familias": {
+     "superficie": -0.7301267886339124,
+     "bajo": -0.37266784218085547,
+     "capas": -0.08133423915455903,
+     "forma": 0.4541414042781359
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -0.6675689297947933,
+    "familias": {
+     "superficie": -0.7368821566256425,
+     "bajo": -0.42474285828061337,
+     "capas": -0.09685646105152879,
+     "forma": 0.5909125461629914
+    },
+    "fuera": 30.5,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -1.3622687121896913,
+    "familias": {
+     "superficie": -0.24726325569196603,
+     "bajo": -0.7570113922197793,
+     "capas": -0.3994205956433385,
+     "forma": 0.04142653136539253
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -1.4221583887585154,
+    "familias": {
+     "superficie": -0.24726325569196603,
+     "bajo": -0.7848294661115633,
+     "capas": -0.4314921983203786,
+     "forma": 0.04142653136539253
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": -0.16420059604901127,
+    "familias": {
+     "superficie": 0.33516079566136386,
+     "bajo": 0.7101146943966787,
+     "capas": -0.3465068466358637,
+     "forma": -0.8629692394711902
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": -0.16420059604901127,
+    "familias": {
+     "superficie": 0.33516079566136386,
+     "bajo": 0.7101146943966787,
+     "capas": -0.3465068466358637,
+     "forma": -0.8629692394711902
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -1.315971092298039,
+    "familias": {
+     "superficie": 0.13905634311477785,
+     "bajo": -0.5219662906198729,
+     "capas": -0.9744876761583365,
+     "forma": 0.04142653136539253
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": -0.29790745529935636,
+    "familias": {
+     "superficie": 0.8566487293292526,
+     "bajo": -0.8411147465473536,
+     "capas": -0.8937503436953889,
+     "forma": 0.5803089056141335
+    },
+    "fuera": 13,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -1.041351386402743,
+    "familias": {
+     "superficie": 0.6006916741684566,
+     "bajo": -0.8145934493206104,
+     "capas": -0.8688761426159817,
+     "forma": 0.04142653136539253
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -2.1347359414735756,
+    "familias": {
+     "superficie": -0.3914176810495424,
+     "bajo": -0.5124816968824032,
+     "capas": -1.5465324974490626,
+     "forma": 0.31569593390743295
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -0.6939688491976592,
+    "familias": {
+     "superficie": 0.7830284507591616,
+     "bajo": -0.036364427830529455,
+     "capas": -1.4083546690000088,
+     "forma": -0.03227820312628253
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -1.3604460874205522,
+    "familias": {
+     "superficie": 1.0781408345847332,
+     "bajo": -0.7518549860065838,
+     "capas": -2.165417553446304,
+     "forma": 0.47868561744760235
+    },
+    "fuera": 34.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -0.9707707041870317,
+    "familias": {
+     "superficie": 1.1623348221428724,
+     "bajo": -0.6445332113717144,
+     "capas": -1.8379986358282747,
+     "forma": 0.3494263208700849
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -2.1889808755301363,
+    "familias": {
+     "superficie": 0.22562460904415163,
+     "bajo": -1.6311417557663197,
+     "capas": -1.3523299217628182,
+     "forma": 0.5688661929548497
+    },
+    "fuera": 39.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -1.1805796112425977,
+    "familias": {
+     "superficie": -0.1632039421690434,
+     "bajo": -0.9134338656460519,
+     "capas": -0.38839529519966837,
+     "forma": 0.2844534917721661
+    },
+    "fuera": 35.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -1.3072069843126288,
+    "familias": {
+     "superficie": 0.033033633149846336,
+     "bajo": -1.164989779292724,
+     "capas": -0.4597043299419172,
+     "forma": 0.2844534917721661
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -1.1275196070359272,
+    "familias": {
+     "superficie": 0.0036945491605138436,
+     "bajo": -0.9957892579271668,
+     "capas": -0.4198783900414405,
+     "forma": 0.2844534917721661
+    },
+    "fuera": 35.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -1.1617660095618756,
+    "familias": {
+     "superficie": 0.033033633149846336,
+     "bajo": -1.2152540827644727,
+     "capas": -0.2639990517194153,
+     "forma": 0.2844534917721661
+    },
+    "fuera": 29.5,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "caracter/Cs": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6370262390670554,
+    "M-m textura": 0.7376093294460642,
+    "M-m melodia": 0.575801749271137,
+    "M-Lmel melodia": 0.957613814756672,
+    "M-Lac textura": 0.9329446064139941,
+    "M-m todas, mismo carácter": 0.7451737451737451
+   },
+   "pares_menor": {
+    "todas": 5,
+    "melodia": 5,
+    "textura": 6,
+    "n": 10,
+    "detalle": {
+     "T01": 0.95,
+     "T02": 4.26,
+     "T03": 2.84,
+     "T04": -2.22,
+     "T05": 2.41,
+     "T06": -1.29,
+     "T07": -2.22,
+     "T08": -3.04,
+     "T09": 5.03,
+     "T10": -4.56
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       34,
+       49
+      ],
+      "menor": [
+       8,
+       14
+      ],
+      "llm": [
+       12,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.729461015175301
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       33,
+       49
+      ],
+      "menor": [
+       11,
+       14
+      ],
+      "llm": [
+       5,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.7244897959183674
+    }
+   },
+   "fuera_de_banda": {
+    "media": 28.20408163265306,
+    "mediana": 26.0,
+    "por_caracter": {
+     "lento": 19.714285714285715,
+     "moderado": 27.77777777777778,
+     "rapido": 31.0
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 43,
+     "beethoven-op69-1": 47,
+     "beethoven-op69-3": 40
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": -0.5391457814910134,
+    "moderado": 0.8186011143796637,
+    "rapido": -0.920195176232238
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 1.84,
+    "beethoven-op69-1": 4.2,
+    "beethoven-op69-3": 2.29
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -1.8254834005095595,
+    "simple": -6.740992861886163,
+    "buena-celula-x8": -6.550239987269237,
+    "buena-compas-x16": -7.842944049074159
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.462790701604243,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.590188414461105,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -3.0605317612557594,
+    "clase_menor": 37
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 13,
+    "media_dz": -3.280921901546515,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -3.21074580522613,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 8,
+    "media_dz": -0.5232043466263245,
+    "clase_menor": 11
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 40,
+    "media_dz": -0.70202109818442
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 13,
+    "media_dz": 0.07024264235552873
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 30,
+    "media_dz": -0.20842705981321485
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 20,
+    "media_dz": 0.30776720948160813
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 9,
+    "media_dz": 0.22656065949670848
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.8152032027678644
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 39,
+    "media_dz": -0.6167949422722603
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 36,
+    "media_dz": -0.7282489594243398
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.6071621012516135,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 1.0768865057330728,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.2565376496331817,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.34921817680915046,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.3436036820582111,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.3645308139869181,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.22536110405201537,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.35153535174331196,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.868253842886543,
+    "familias": {
+     "superficie": -1.2947725368054637,
+     "bajo": 0.18112427763709799,
+     "capas": -0.4035159317200328,
+     "forma": -1.1209237812682222
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -5.564550514943667,
+    "familias": {
+     "superficie": -2.6936901779131435,
+     "bajo": -1.4174189262487467,
+     "capas": -1.7080003902303265,
+     "forma": 0.2545589794485498
+    },
+    "fuera": 46.0,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -2.6894252731984074,
+    "familias": {
+     "superficie": -1.4600838592087286,
+     "bajo": -0.5534473555077111,
+     "capas": -0.011741641097179886,
+     "forma": 0.26453162573670347
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -4.379506038933417,
+    "familias": {
+     "superficie": -2.6715980108186437,
+     "bajo": -1.0052898868773408,
+     "capas": -1.3258849324566109,
+     "forma": 0.6232667912191789
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -2.4598870647028432,
+    "familias": {
+     "superficie": -1.600379067112512,
+     "bajo": -0.5219536038459676,
+     "capas": 0.14741884327813876,
+     "forma": 0.41188254999504126
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -4.379506038933417,
+    "familias": {
+     "superficie": -2.6715980108186437,
+     "bajo": -1.0052898868773408,
+     "capas": -1.3258849324566109,
+     "forma": 0.6232667912191789
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.5794578843933835,
+    "familias": {
+     "superficie": -1.592260006437969,
+     "bajo": 0.18112427763709799,
+     "capas": -0.3485335001306719,
+     "forma": -1.1209237812682222
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.868253842886543,
+    "familias": {
+     "superficie": -1.2947725368054637,
+     "bajo": 0.18112427763709799,
+     "capas": -0.4035159317200328,
+     "forma": -1.1209237812682222
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -2.4598870647028432,
+    "familias": {
+     "superficie": -1.600379067112512,
+     "bajo": -0.5219536038459676,
+     "capas": 0.14741884327813876,
+     "forma": 0.41188254999504126
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.6293085352368193,
+    "familias": {
+     "superficie": -0.11100941656998617,
+     "bajo": -0.8401637814146958,
+     "capas": -1.4634415253672375,
+     "forma": 0.01572067648585313
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -2.007352884980521,
+    "familias": {
+     "superficie": -0.7411840437034053,
+     "bajo": 0.237665304637939,
+     "capas": -1.3316961480855876,
+     "forma": 0.01572067648585313
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.6293085352368193,
+    "familias": {
+     "superficie": -0.11100941656998617,
+     "bajo": -0.8401637814146958,
+     "capas": -1.4634415253672375,
+     "forma": 0.01572067648585313
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 5.43301259453503,
+    "familias": {
+     "superficie": 1.042090679132088,
+     "bajo": 2.3563122793382685,
+     "capas": 0.33965299290919615,
+     "forma": 1.6949566431554768
+    },
+    "fuera": 75,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -1.547232087177278,
+    "familias": {
+     "superficie": -0.8476501311166895,
+     "bajo": -0.7524510331116464,
+     "capas": -0.1896374257530023,
+     "forma": 0.2425065028040601
+    },
+    "fuera": 33.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -1.275086930156814,
+    "familias": {
+     "superficie": -0.7979978478526546,
+     "bajo": -0.6204023520944274,
+     "capas": -0.29466944750730995,
+     "forma": 0.437982717297578
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -1.2157606167859725,
+    "familias": {
+     "superficie": -0.8315224103564745,
+     "bajo": -0.6701727082142561,
+     "capas": -0.3032166332820122,
+     "forma": 0.5891511350667704
+    },
+    "fuera": 30.5,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -1.3850475369873705,
+    "familias": {
+     "superficie": -0.5537671408631353,
+     "bajo": -0.7839545275440174,
+     "capas": -0.21320403119953282,
+     "forma": 0.16587816261931507
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -1.4459193615833028,
+    "familias": {
+     "superficie": -0.5537671408631353,
+     "bajo": -0.8142740459349989,
+     "capas": -0.24375633740448374,
+     "forma": 0.16587816261931507
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": 0.31662264163419,
+    "familias": {
+     "superficie": 0.23217786763367573,
+     "bajo": 0.7252011136829851,
+     "capas": -0.10728874745359797,
+     "forma": -0.5334675922288729
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": 0.31662264163419,
+    "familias": {
+     "superficie": 0.23217786763367573,
+     "bajo": 0.7252011136829851,
+     "capas": -0.10728874745359797,
+     "forma": -0.5334675922288729
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -1.2068029344085895,
+    "familias": {
+     "superficie": -0.07524780457389302,
+     "bajo": -0.5977853967721806,
+     "capas": -0.699647895681831,
+     "forma": 0.16587816261931507
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": -0.1286954011261272,
+    "familias": {
+     "superficie": 0.7466046168942336,
+     "bajo": -0.899441529676106,
+     "capas": -0.6602458329030287,
+     "forma": 0.6843873445587739
+    },
+    "fuera": 13,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -0.8591585823793959,
+    "familias": {
+     "superficie": 0.4987938091216065,
+     "bajo": -0.8770359209221849,
+     "capas": -0.6467946331981326,
+     "forma": 0.16587816261931507
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -2.8698265117245434,
+    "familias": {
+     "superficie": -0.5067047358825864,
+     "bajo": -0.8897393334254724,
+     "capas": -1.775634135400089,
+     "forma": 0.30225169298360444
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -1.3051265055806847,
+    "familias": {
+     "superficie": 0.6270635513520159,
+     "bajo": -0.3025105313925047,
+     "capas": -1.6150473203775164,
+     "forma": -0.014632205162679435
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -2.129260086555541,
+    "familias": {
+     "superficie": 0.8504664166229268,
+     "bajo": -1.13988798682115,
+     "capas": -2.358704324609555,
+     "forma": 0.5188658082522377
+    },
+    "fuera": 34.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -1.6487839552923131,
+    "familias": {
+     "superficie": 1.0165392072600126,
+     "bajo": -1.0046444527350205,
+     "capas": -2.03105209428075,
+     "forma": 0.37037338446344487
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -2.778845572737303,
+    "familias": {
+     "superficie": 0.11415977001406744,
+     "bajo": -2.0631709755741423,
+     "capas": -1.4699062232134346,
+     "forma": 0.6400718560362066
+    },
+    "fuera": 39.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -1.8671088898629857,
+    "familias": {
+     "superficie": -0.357274689897585,
+     "bajo": -1.1400854863466183,
+     "capas": -0.6332483892721842,
+     "forma": 0.2634996756534018
+    },
+    "fuera": 35.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -1.9858289209852455,
+    "familias": {
+     "superficie": -0.16171644668855922,
+     "bajo": -1.4753965221214538,
+     "capas": -0.6122156278286344,
+     "forma": 0.2634996756534018
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -1.723758426967188,
+    "familias": {
+     "superficie": -0.18389867089012873,
+     "bajo": -1.2685289846111638,
+     "capas": -0.5348304471192975,
+     "forma": 0.2634996756534018
+    },
+    "fuera": 35.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -1.8315119243839582,
+    "familias": {
+     "superficie": -0.16171644668855922,
+     "bajo": -1.509050739718061,
+     "capas": -0.4242444136307398,
+     "forma": 0.2634996756534018
+    },
+    "fuera": 29.5,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "caracter/Cd": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6574344023323615,
+    "M-m textura": 0.7361516034985423,
+    "M-m melodia": 0.6107871720116618,
+    "M-Lmel melodia": 0.9654631083202512,
+    "M-Lac textura": 0.9475218658892128,
+    "M-m todas, mismo carácter": 0.752895752895753
+   },
+   "pares_menor": {
+    "todas": 5,
+    "melodia": 5,
+    "textura": 6,
+    "n": 10,
+    "detalle": {
+     "T01": 0.82,
+     "T02": 3.6,
+     "T03": 3.05,
+     "T04": -2.44,
+     "T05": 2.35,
+     "T06": -1.07,
+     "T07": -1.52,
+     "T08": -3.05,
+     "T09": 5.13,
+     "T10": -4.22
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       32,
+       49
+      ],
+      "menor": [
+       9,
+       14
+      ],
+      "llm": [
+       12,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.739665096807954
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       33,
+       49
+      ],
+      "menor": [
+       10,
+       14
+      ],
+      "llm": [
+       7,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.7959183673469387
+    }
+   },
+   "fuera_de_banda": {
+    "media": 28.20408163265306,
+    "mediana": 26.0,
+    "por_caracter": {
+     "lento": 19.714285714285715,
+     "moderado": 27.77777777777778,
+     "rapido": 31.0
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 43,
+     "beethoven-op69-1": 47,
+     "beethoven-op69-3": 40
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": -0.585511314725509,
+    "moderado": 0.4087428315541721,
+    "rapido": -0.5901262681980481
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 2.13,
+    "beethoven-op69-1": 4.05,
+    "beethoven-op69-3": 2.35
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -1.6077624721882133,
+    "simple": -5.986138972522489,
+    "buena-celula-x8": -6.375159417141475,
+    "buena-compas-x16": -7.848937496820781
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.541092066198174,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.664469773508911,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -3.186267377415576,
+    "clase_menor": 41
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -3.1890760289284534,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 12,
+    "media_dz": -3.0901032455919646,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 8,
+    "media_dz": -0.4953793500561992,
+    "clase_menor": 8
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 41,
+    "media_dz": -0.6504700009842487
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 13,
+    "media_dz": 0.07461325263316432
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 29,
+    "media_dz": -0.13576727918926468
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 19,
+    "media_dz": 0.31425737120977826
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 9,
+    "media_dz": 0.22140336121943752
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.7472429768774215
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 41,
+    "media_dz": -0.5221333740311622
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 35,
+    "media_dz": -0.5744178065127394
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.500826996017099,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 1.113894324217553,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.2599134510581691,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.3672359717025877,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.3274616790233182,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.3253642363061382,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.24065721620767055,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.34049661247419705,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.27001888492343,
+    "familias": {
+     "superficie": -1.0266728778583156,
+     "bajo": 0.0022763497100243375,
+     "capas": -0.5902381642843664,
+     "forma": -0.8278020006273654
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -4.56378685806887,
+    "familias": {
+     "superficie": -2.2243536876645305,
+     "bajo": -1.1726897948813229,
+     "capas": -1.6223751915823743,
+     "forma": 0.45563181605935765
+    },
+    "fuera": 46.0,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -1.9975164233932372,
+    "familias": {
+     "superficie": -1.1749015932017883,
+     "bajo": -0.44294936132965723,
+     "capas": -0.13339467485941203,
+     "forma": 0.41777647670750506
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -3.552569591472497,
+    "familias": {
+     "superficie": -2.2741479951024806,
+     "bajo": -0.8520504902839868,
+     "capas": -1.1908956859378326,
+     "forma": 0.7645245798518032
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -1.7206174134796846,
+    "familias": {
+     "superficie": -1.2608397834526628,
+     "bajo": -0.37577610984242243,
+     "capas": -0.12955432036502543,
+     "forma": 0.5849680867789869
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -3.552569591472497,
+    "familias": {
+     "superficie": -2.2741479951024806,
+     "bajo": -0.8520504902839868,
+     "capas": -1.1908956859378326,
+     "forma": 0.7645245798518032
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.391078663650683,
+    "familias": {
+     "superficie": -1.302813903364767,
+     "bajo": 0.0022763497100243375,
+     "capas": -0.3264612430740668,
+     "forma": -0.8278020006273654
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.27001888492343,
+    "familias": {
+     "superficie": -1.0266728778583156,
+     "bajo": 0.0022763497100243375,
+     "capas": -0.5902381642843664,
+     "forma": -0.8278020006273654
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -1.7206174134796846,
+    "familias": {
+     "superficie": -1.2608397834526628,
+     "bajo": -0.37577610984242243,
+     "capas": -0.12955432036502543,
+     "forma": 0.5849680867789869
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.165079084271015,
+    "familias": {
+     "superficie": -0.14805705915623493,
+     "bajo": -0.6992287479880923,
+     "capas": -1.448751122420161,
+     "forma": 0.14270153849039377
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -1.5941248986840328,
+    "familias": {
+     "superficie": -0.6147633996718218,
+     "bajo": 0.4422487296522744,
+     "capas": -1.336032606181835,
+     "forma": 0.14270153849039377
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.165079084271015,
+    "familias": {
+     "superficie": -0.14805705915623493,
+     "bajo": -0.6992287479880923,
+     "capas": -1.448751122420161,
+     "forma": 0.14270153849039377
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 5.011364439333174,
+    "familias": {
+     "superficie": 1.1666021283719235,
+     "bajo": 2.398044116070316,
+     "capas": 0.20122215839734672,
+     "forma": 1.2454960364935872
+    },
+    "fuera": 75,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -1.3638088963227242,
+    "familias": {
+     "superficie": -0.8951748655629066,
+     "bajo": -0.5988264949015689,
+     "capas": 0.03790533398142858,
+     "forma": 0.09228713016032268
+    },
+    "fuera": 33.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -0.9438809549323225,
+    "familias": {
+     "superficie": -0.8548022758524081,
+     "bajo": -0.38388002033079943,
+     "capas": -0.05525150431868278,
+     "forma": 0.3500528455695678
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -0.88782189769096,
+    "familias": {
+     "superficie": -0.8470675365124067,
+     "bajo": -0.42945548289481167,
+     "capas": -0.08632373462335748,
+     "forma": 0.4750248563396158
+    },
+    "fuera": 30.5,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -0.9850892883829533,
+    "familias": {
+     "superficie": -0.443928037657121,
+     "bajo": -0.5454081277834152,
+     "capas": 0.011439465261386709,
+     "forma": -0.007192588203803762
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -1.0255576328215756,
+    "familias": {
+     "superficie": -0.443928037657121,
+     "bajo": -0.5652197399354382,
+     "capas": -0.009217267025212786,
+     "forma": -0.007192588203803762
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": -0.29229705385225535,
+    "familias": {
+     "superficie": 0.2659137340582483,
+     "bajo": 0.5747997234571699,
+     "capas": -0.2674522346597111,
+     "forma": -0.8655582767079625
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": -0.29229705385225535,
+    "familias": {
+     "superficie": 0.2659137340582483,
+     "bajo": 0.5747997234571699,
+     "capas": -0.2674522346597111,
+     "forma": -0.8655582767079625
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -1.2843263821478583,
+    "familias": {
+     "superficie": -0.021620911892858696,
+     "bajo": -0.36130318817447105,
+     "capas": -0.8942096938767249,
+     "forma": -0.007192588203803762
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": -0.1772888679453728,
+    "familias": {
+     "superficie": 0.7345197772267338,
+     "bajo": -0.6233342868633743,
+     "capas": -0.8471906546380399,
+     "forma": 0.5587162963293076
+    },
+    "fuera": 13,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -0.9446290950501113,
+    "familias": {
+     "superficie": 0.48904861704226815,
+     "bajo": -0.5955838979404472,
+     "capas": -0.8309012259481284,
+     "forma": -0.007192588203803762
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -2.0071019348582273,
+    "familias": {
+     "superficie": -0.38149841941342966,
+     "bajo": -0.47009003956028356,
+     "capas": -1.4219344925106563,
+     "forma": 0.26642101662614215
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -0.8316530291030304,
+    "familias": {
+     "superficie": 0.6154614046623634,
+     "bajo": -0.05213792387451577,
+     "capas": -1.2970583259441568,
+     "forma": -0.09791818394672105
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -1.3839491660921892,
+    "familias": {
+     "superficie": 0.9845193651572279,
+     "bajo": -0.7192202672415082,
+     "capas": -2.0300237439388984,
+     "forma": 0.38077547993098965
+    },
+    "fuera": 34.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -0.9947519909951883,
+    "familias": {
+     "superficie": 1.0710138362045794,
+     "bajo": -0.6219419101795526,
+     "capas": -1.7035663211573309,
+     "forma": 0.2597424041371157
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -2.2323189450687173,
+    "familias": {
+     "superficie": 0.13437513787712216,
+     "bajo": -1.5540895725040247,
+     "capas": -1.2736510417999805,
+     "forma": 0.46104653135816553
+    },
+    "fuera": 39.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -1.1462043186361277,
+    "familias": {
+     "superficie": -0.16825793990483484,
+     "bajo": -0.8935524521966056,
+     "capas": -0.3238458021723062,
+     "forma": 0.23945187563761886
+    },
+    "fuera": 35.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -1.3291473934769082,
+    "familias": {
+     "superficie": 0.01671378951421909,
+     "bajo": -1.1524805281719963,
+     "capas": -0.43283253045674996,
+     "forma": 0.23945187563761886
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -1.1603216315194167,
+    "familias": {
+     "superficie": -0.01196238081143175,
+     "bajo": -0.9949644048035085,
+     "capas": -0.3928467215420954,
+     "forma": 0.23945187563761886
+    },
+    "fuera": 35.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -1.18783644768793,
+    "familias": {
+     "superficie": 0.01671378951421909,
+     "bajo": -1.2057021292737833,
+     "capas": -0.2382999835659845,
+     "forma": 0.23945187563761886
+    },
+    "fuera": 29.5,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "rapido/C": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6763848396501457,
+    "M-m textura": 0.7784256559766763,
+    "M-m melodia": 0.5962099125364432,
+    "M-Lmel melodia": 0.9701726844583988,
+    "M-Lac textura": 0.9154518950437318,
+    "M-m todas, mismo carácter": 0.7258687258687259
+   },
+   "pares_menor": {
+    "todas": 5,
+    "melodia": 4,
+    "textura": 7,
+    "n": 10,
+    "detalle": {
+     "T01": 0.96,
+     "T02": 3.64,
+     "T03": 2.88,
+     "T04": -1.88,
+     "T05": 1.83,
+     "T06": -1.17,
+     "T07": -2.07,
+     "T08": -2.26,
+     "T09": 6.08,
+     "T10": -2.95
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       31,
+       49
+      ],
+      "menor": [
+       9,
+       14
+      ],
+      "llm": [
+       12,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.7328623757195185
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       34,
+       49
+      ],
+      "menor": [
+       11,
+       14
+      ],
+      "llm": [
+       6,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.7789115646258503
+    }
+   },
+   "fuera_de_banda": {
+    "media": 26.551020408163264,
+    "mediana": 24.0,
+    "por_caracter": {
+     "lento": 18.285714285714285,
+     "moderado": 23.833333333333332,
+     "rapido": 31.0
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 43,
+     "beethoven-op69-1": 44,
+     "beethoven-op69-3": 40
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": -0.1054801290380688,
+    "moderado": -0.18230795251785936,
+    "rapido": -0.7202766344800318
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 2.44,
+    "beethoven-op69-1": 3.52,
+    "beethoven-op69-3": 2.21
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -2.1547156580369373,
+    "simple": -7.392849035488621,
+    "buena-celula-x8": -7.005356356095903,
+    "buena-compas-x16": -8.302799338168494
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.004927195050812,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.098383159729326,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -2.9314571360132176,
+    "clase_menor": 39
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 12,
+    "media_dz": -2.878561873979095,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -2.574760065012804,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 8,
+    "media_dz": -0.22161128319148574,
+    "clase_menor": 12
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 38,
+    "media_dz": -0.6367709304872579
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 18,
+    "media_dz": 0.011473017998672053
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 31,
+    "media_dz": -0.2570529985619631
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 12,
+    "media_dz": 0.4004186286773856
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 8,
+    "media_dz": 0.2077902758306568
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.8036291163754342
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 39,
+    "media_dz": -0.6596239616714445
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 35,
+    "media_dz": -0.5845446305483883
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.257317601057799,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 0.6581548009993309,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.27876086024028535,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.28909376061927317,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.489831579760786,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.3720884095938608,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.22648859271329158,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.4017287333369506,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.5431646774137677,
+    "familias": {
+     "superficie": -0.9144875658806656,
+     "bajo": 0.26916608104621936,
+     "capas": -0.9297076765743642,
+     "forma": -1.1438171053706152
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -4.427767843681037,
+    "familias": {
+     "superficie": -2.137915127962196,
+     "bajo": -1.1844271159032107,
+     "capas": -1.5738844970089794,
+     "forma": 0.46845889719334893
+    },
+    "fuera": 46.0,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -1.774794887095982,
+    "familias": {
+     "superficie": -1.0920277777436596,
+     "bajo": -0.447638347106051,
+     "capas": -0.2959629396072483,
+     "forma": 0.4838671967197651
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -3.2423838831516374,
+    "familias": {
+     "superficie": -2.1167544230482305,
+     "bajo": -0.8699869615236417,
+     "capas": -1.092817852960374,
+     "forma": 0.8371753543806087
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -1.3741893174103186,
+    "familias": {
+     "superficie": -1.173542758883295,
+     "bajo": -0.4807487914232986,
+     "capas": -0.265777384187336,
+     "forma": 0.7061607600524313
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -3.2423838831516374,
+    "familias": {
+     "superficie": -2.1167544230482305,
+     "bajo": -0.8699869615236417,
+     "capas": -1.092817852960374,
+     "forma": 0.8371753543806087
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.6875687526497067,
+    "familias": {
+     "superficie": -1.2537114483047673,
+     "bajo": 0.26916608104621936,
+     "capas": -0.4557133336831078,
+     "forma": -1.1438171053706152
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.5431646774137677,
+    "familias": {
+     "superficie": -0.9144875658806656,
+     "bajo": 0.26916608104621936,
+     "capas": -0.9297076765743642,
+     "forma": -1.1438171053706152
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -1.3741893174103186,
+    "familias": {
+     "superficie": -1.173542758883295,
+     "bajo": -0.4807487914232986,
+     "capas": -0.265777384187336,
+     "forma": 0.7061607600524313
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.103500821282115,
+    "familias": {
+     "superficie": -0.19913250992799525,
+     "bajo": -0.7702582456004804,
+     "capas": -1.29548371464244,
+     "forma": 0.3660406216109008
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -1.4495684056373734,
+    "familias": {
+     "superficie": -0.6090802038937188,
+     "bajo": 0.3211467126766254,
+     "capas": -1.3340862377220895,
+     "forma": 0.3660406216109008
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.103500821282115,
+    "familias": {
+     "superficie": -0.19913250992799525,
+     "bajo": -0.7702582456004804,
+     "capas": -1.29548371464244,
+     "forma": 0.3660406216109008
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 4.8180975373834425,
+    "familias": {
+     "superficie": 0.9546459345560991,
+     "bajo": 1.413612675868501,
+     "capas": 0.5517430966506476,
+     "forma": 1.8980958303081945
+    },
+    "fuera": 66,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -2.1056023629219585,
+    "familias": {
+     "superficie": -1.1680105122574609,
+     "bajo": -0.6711069837301193,
+     "capas": -0.2943244765010519,
+     "forma": 0.027839609566673813
+    },
+    "fuera": 28.5,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -2.102128145551155,
+    "familias": {
+     "superficie": -1.1446813224936427,
+     "bajo": -0.6358622058761936,
+     "capas": -0.5638873462555819,
+     "forma": 0.24230272907426326
+    },
+    "fuera": 25.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -1.945301950312842,
+    "familias": {
+     "superficie": -1.1641434596973856,
+     "bajo": -0.6795468650674386,
+     "capas": -0.5418202072231969,
+     "forma": 0.44020858167517923
+    },
+    "fuera": 25.0,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -0.3623745499676341,
+    "familias": {
+     "superficie": -0.43621294493290846,
+     "bajo": -0.5967086100965782,
+     "capas": 0.3219778824001028,
+     "forma": 0.3485691226617498
+    },
+    "fuera": 14,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -0.38916178118684297,
+    "familias": {
+     "superficie": -0.43621294493290846,
+     "bajo": -0.6193315376121136,
+     "capas": 0.3178135786964293,
+     "forma": 0.3485691226617498
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": 0.6035096286609125,
+    "familias": {
+     "superficie": 0.24911809274750363,
+     "bajo": 0.5638532117079185,
+     "capas": -0.010117498192974713,
+     "forma": -0.1993441776015349
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": 0.6035096286609125,
+    "familias": {
+     "superficie": 0.24911809274750363,
+     "bajo": 0.5638532117079185,
+     "capas": -0.010117498192974713,
+     "forma": -0.1993441776015349
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -0.8168058755466581,
+    "familias": {
+     "superficie": 0.07631584791284596,
+     "bajo": -0.5918241291542121,
+     "capas": -0.6498667169670417,
+     "forma": 0.3485691226617498
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": 0.20189777780137197,
+    "familias": {
+     "superficie": 0.764049614402153,
+     "bajo": -0.8498813631242816,
+     "capas": -0.47377882277713923,
+     "forma": 0.7615083493006398
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -0.3972628235853821,
+    "familias": {
+     "superficie": 0.5621426403733468,
+     "bajo": -0.8255391309566913,
+     "capas": -0.4824354556637874,
+     "forma": 0.3485691226617498
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -3.594060236603643,
+    "familias": {
+     "superficie": -0.5928462216377749,
+     "bajo": -1.0263478159285429,
+     "capas": -1.9654343072138163,
+     "forma": -0.00943189182350948
+    },
+    "fuera": 19.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -2.0620085662782865,
+    "familias": {
+     "superficie": 0.4073759441357857,
+     "bajo": -0.5023471745996378,
+     "capas": -1.7178393021257485,
+     "forma": -0.24919803368868598
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -2.306183918870443,
+    "familias": {
+     "superficie": 0.8467178815094472,
+     "bajo": -1.2301815421716042,
+     "capas": -2.3486098027457873,
+     "forma": 0.4258895445375013
+    },
+    "fuera": 29.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -2.0458022015036157,
+    "familias": {
+     "superficie": 0.9263780552768928,
+     "bajo": -1.0673481285872746,
+     "capas": -2.088554035154706,
+     "forma": 0.18372190696147256
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -3.030805093720211,
+    "familias": {
+     "superficie": -0.11170889605157211,
+     "bajo": -2.077819650208605,
+     "capas": -1.3102953430304922,
+     "forma": 0.4690187955704583
+    },
+    "fuera": 36.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -2.5965442798413063,
+    "familias": {
+     "superficie": -0.3595023469458489,
+     "bajo": -1.3185847629836012,
+     "capas": -0.8078752193442569,
+     "forma": -0.11058195056759934
+    },
+    "fuera": 28.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -2.5321155564405804,
+    "familias": {
+     "superficie": -0.23111521989097827,
+     "bajo": -1.5078658475894096,
+     "capas": -0.6825525383925932,
+     "forma": -0.11058195056759934
+    },
+    "fuera": 24.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -2.273890881056133,
+    "familias": {
+     "superficie": -0.2666856270689574,
+     "bajo": -1.3164070923094011,
+     "capas": -0.5802162111101753,
+     "forma": -0.11058195056759934
+    },
+    "fuera": 28.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -2.4492192749551958,
+    "familias": {
+     "superficie": -0.23111521989097827,
+     "bajo": -1.5390478868073023,
+     "capas": -0.5684742176893158,
+     "forma": -0.11058195056759934
+    },
+    "fuera": 24.0,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "rapido/Cs": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6793002915451894,
+    "M-m textura": 0.7725947521865889,
+    "M-m melodia": 0.5889212827988338,
+    "M-Lmel melodia": 0.9654631083202512,
+    "M-Lac textura": 0.9183673469387755,
+    "M-m todas, mismo carácter": 0.7413127413127413
+   },
+   "pares_menor": {
+    "todas": 5,
+    "melodia": 4,
+    "textura": 6,
+    "n": 10,
+    "detalle": {
+     "T01": 1.12,
+     "T02": 4.36,
+     "T03": 2.9,
+     "T04": -1.88,
+     "T05": 1.69,
+     "T06": -1.07,
+     "T07": -2.05,
+     "T08": -2.47,
+     "T09": 6.0,
+     "T10": -3.07
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       31,
+       49
+      ],
+      "menor": [
+       9,
+       14
+      ],
+      "llm": [
+       12,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.7328623757195185
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       34,
+       49
+      ],
+      "menor": [
+       11,
+       14
+      ],
+      "llm": [
+       6,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.7789115646258503
+    }
+   },
+   "fuera_de_banda": {
+    "media": 26.551020408163264,
+    "mediana": 24.0,
+    "por_caracter": {
+     "lento": 18.285714285714285,
+     "moderado": 23.833333333333332,
+     "rapido": 31.0
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 43,
+     "beethoven-op69-1": 44,
+     "beethoven-op69-3": 40
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": 0.052782954796327886,
+    "moderado": -0.11517804629789205,
+    "rapido": -0.6968884161183699
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 2.38,
+    "beethoven-op69-1": 3.58,
+    "beethoven-op69-3": 2.4
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -1.9694575688904346,
+    "simple": -7.246123850564798,
+    "buena-celula-x8": -6.871972097782219,
+    "buena-compas-x16": -8.220262666850338
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.1141676565933345,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.230975005480063,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -2.8908203737864784,
+    "clase_menor": 38
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 12,
+    "media_dz": -2.913764348154623,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -2.6626963916759316,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 6,
+    "media_dz": -0.17749864803147436,
+    "clase_menor": 11
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 38,
+    "media_dz": -0.6483514289911515
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 17,
+    "media_dz": 0.015295482648912867
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 32,
+    "media_dz": -0.26009710555228943
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 14,
+    "media_dz": 0.39667054069871505
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 9,
+    "media_dz": 0.1987122109495075
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.8308017069745742
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 39,
+    "media_dz": -0.6841054040564236
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 35,
+    "media_dz": -0.6246882933191766
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.3681672216168077,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 0.8218005788682443,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.2719883996121446,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.2767095819155969,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.4670997075603962,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.37503185153568275,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.23290746264122086,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.40827852187795166,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.6355116739325126,
+    "familias": {
+     "superficie": -1.109179995971773,
+     "bajo": 0.3093238017284245,
+     "capas": -0.754622966069169,
+     "forma": -1.0988864541473802
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -4.870600442409417,
+    "familias": {
+     "superficie": -2.4912056712691033,
+     "bajo": -1.3447704735320472,
+     "capas": -1.5974057706934275,
+     "forma": 0.5627814730851616
+    },
+    "fuera": 46.0,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -2.0198998177603875,
+    "familias": {
+     "superficie": -1.2924451937380055,
+     "bajo": -0.5162872574112463,
+     "capas": -0.12083898636554016,
+     "forma": 0.5003725484371884
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -3.5760651356445705,
+    "familias": {
+     "superficie": -2.424191489364662,
+     "bajo": -0.9779703796540504,
+     "capas": -1.0998833142953017,
+     "forma": 0.9259800476694433
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -1.7415047945663176,
+    "familias": {
+     "superficie": -1.4275162887749473,
+     "bajo": -0.5333185228158137,
+     "capas": -0.19347730397061774,
+     "forma": 0.7365580713416321
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -3.5760651356445705,
+    "familias": {
+     "superficie": -2.424191489364662,
+     "bajo": -0.9779703796540504,
+     "capas": -1.0998833142953017,
+     "forma": 0.9259800476694433
+    },
+    "fuera": 37.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.3955104924444504,
+    "familias": {
+     "superficie": -1.4419810779406879,
+     "bajo": 0.3093238017284245,
+     "capas": -0.3714116018008489,
+     "forma": -1.0988864541473802
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.6355116739325126,
+    "familias": {
+     "superficie": -1.109179995971773,
+     "bajo": 0.3093238017284245,
+     "capas": -0.754622966069169,
+     "forma": -1.0988864541473802
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -1.7415047945663176,
+    "familias": {
+     "superficie": -1.4275162887749473,
+     "bajo": -0.5333185228158137,
+     "capas": -0.19347730397061774,
+     "forma": 0.7365580713416321
+    },
+    "fuera": 37,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.2995290273990845,
+    "familias": {
+     "superficie": -0.061642047767769874,
+     "bajo": -0.8939427690758226,
+     "capas": -1.346288095576145,
+     "forma": 0.33570516819828394
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -1.5985700171034865,
+    "familias": {
+     "superficie": -0.642377080563386,
+     "bajo": 0.1743466348004236,
+     "capas": -1.3567334187469315,
+     "forma": 0.33570516819828394
+    },
+    "fuera": 38,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.2995290273990845,
+    "familias": {
+     "superficie": -0.061642047767769874,
+     "bajo": -0.8939427690758226,
+     "capas": -1.346288095576145,
+     "forma": 0.33570516819828394
+    },
+    "fuera": 23,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 5.033412538517004,
+    "familias": {
+     "superficie": 0.903124269748936,
+     "bajo": 1.6462379471658708,
+     "capas": 0.5104706386707322,
+     "forma": 1.9735796829314651
+    },
+    "fuera": 66,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -1.9145074328931078,
+    "familias": {
+     "superficie": -1.1206244863737953,
+     "bajo": -0.6070614201948279,
+     "capas": -0.24392217803665986,
+     "forma": 0.05710065171217524
+    },
+    "fuera": 28.5,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -1.9455646320439282,
+    "familias": {
+     "superficie": -1.0854937458843814,
+     "bajo": -0.5863570256797684,
+     "capas": -0.5406890080719449,
+     "forma": 0.26697514759216645
+    },
+    "fuera": 25.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -1.8114866340614102,
+    "familias": {
+     "superficie": -1.1248170776996642,
+     "bajo": -0.6297161892423009,
+     "capas": -0.5196788365139638,
+     "forma": 0.4627254693945188
+    },
+    "fuera": 25.0,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -0.43331195617364604,
+    "familias": {
+     "superficie": -0.5588007734472032,
+     "bajo": -0.5587951801674536,
+     "capas": 0.29639099075567543,
+     "forma": 0.38789300668533533
+    },
+    "fuera": 14,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -0.4664941694027404,
+    "familias": {
+     "superficie": -0.5588007734472032,
+     "bajo": -0.584795611415519,
+     "capas": 0.28920920877464645,
+     "forma": 0.38789300668533533
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": 1.01862279398723,
+    "familias": {
+     "superficie": 0.23077147873444687,
+     "bajo": 0.8265625277375305,
+     "capas": 0.05195602487182672,
+     "forma": -0.09066723735657395
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": 1.01862279398723,
+    "familias": {
+     "superficie": 0.23077147873444687,
+     "bajo": 0.8265625277375305,
+     "capas": 0.05195602487182672,
+     "forma": -0.09066723735657395
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -0.7639919906860978,
+    "familias": {
+     "superficie": -0.04400355239286817,
+     "bajo": -0.5331727663242413,
+     "capas": -0.5747086786543237,
+     "forma": 0.38789300668533533
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": 0.2407648724279604,
+    "familias": {
+     "superficie": 0.684338609017506,
+     "bajo": -0.7796479991131618,
+     "capas": -0.4599557482418881,
+     "forma": 0.7960300107655044
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -0.3370811857207249,
+    "familias": {
+     "superficie": 0.49429676905345077,
+     "bajo": -0.755139357818412,
+     "capas": -0.46413160364109896,
+     "forma": 0.38789300668533533
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -3.5659456430739405,
+    "familias": {
+     "superficie": -0.6307612743843067,
+     "bajo": -0.9928828619528342,
+     "capas": -1.9863045598502733,
+     "forma": 0.04400305311347355
+    },
+    "fuera": 19.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -1.9546772597619282,
+    "familias": {
+     "superficie": 0.4287723386311665,
+     "bajo": -0.4476148170806601,
+     "capas": -1.7338904979491037,
+     "forma": -0.20194428336333103
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -2.3231317673934484,
+    "familias": {
+     "superficie": 0.749120331498333,
+     "bajo": -1.1827061658782103,
+     "capas": -2.366193410906824,
+     "forma": 0.4766474778932525
+    },
+    "fuera": 29.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -1.998095546396769,
+    "familias": {
+     "superficie": 0.8856613618245016,
+     "bajo": -1.0320452468034755,
+     "capas": -2.0988477482886907,
+     "forma": 0.24713608687089583
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -2.963550935869751,
+    "familias": {
+     "superficie": -0.11916177968765285,
+     "bajo": -2.0534823084759317,
+     "capas": -1.3276702951366615,
+     "forma": 0.5367634474304948
+    },
+    "fuera": 36.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -2.627074489880872,
+    "familias": {
+     "superficie": -0.4407486984226313,
+     "bajo": -1.2606930244385002,
+     "capas": -0.8857586186745423,
+     "forma": -0.0398741483451987
+    },
+    "fuera": 28.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -2.5227663777618448,
+    "familias": {
+     "superficie": -0.2941734282947525,
+     "bajo": -1.4567519472311063,
+     "capas": -0.7319668538907869,
+     "forma": -0.0398741483451987
+    },
+    "fuera": 24.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -2.2451239840480475,
+    "familias": {
+     "superficie": -0.3234754373641533,
+     "bajo": -1.256820215317987,
+     "capas": -0.6249541830207084,
+     "forma": -0.0398741483451987
+    },
+    "fuera": 28.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -2.4310106249901065,
+    "familias": {
+     "superficie": -0.2941734282947525,
+     "bajo": -1.4839529321651523,
+     "capas": -0.6130101161850026,
+     "forma": -0.0398741483451987
+    },
+    "fuera": 24.0,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "lento/Gd": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.7113702623906706,
+    "M-m textura": 0.8032069970845481,
+    "M-m melodia": 0.6107871720116618,
+    "M-Lmel melodia": 0.9748822605965463,
+    "M-Lac textura": 0.9358600583090378,
+    "M-m todas, mismo carácter": 0.752895752895753
+   },
+   "pares_menor": {
+    "todas": 6,
+    "melodia": 4,
+    "textura": 7,
+    "n": 10,
+    "detalle": {
+     "T01": 1.2,
+     "T02": 5.19,
+     "T03": 3.03,
+     "T04": -2.51,
+     "T05": 2.21,
+     "T06": 0.08,
+     "T07": -1.96,
+     "T08": -1.71,
+     "T09": 6.29,
+     "T10": -2.55
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       32,
+       49
+      ],
+      "menor": [
+       10,
+       14
+      ],
+      "llm": [
+       11,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.7378335949764522
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       36,
+       49
+      ],
+      "menor": [
+       12,
+       14
+      ],
+      "llm": [
+       7,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.8639455782312925
+    }
+   },
+   "fuera_de_banda": {
+    "media": 27.06122448979592,
+    "mediana": 24.0,
+    "por_caracter": {
+     "lento": 19.714285714285715,
+     "moderado": 26.833333333333332,
+     "rapido": 29.375
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 43,
+     "beethoven-op69-1": 45,
+     "beethoven-op69-3": 40
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": -0.1048659096555084,
+    "moderado": -0.13000436516069855,
+    "rapido": -0.09984449453430264
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 2.35,
+    "beethoven-op69-1": 3.37,
+    "beethoven-op69-3": 2.9
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -2.218449059728938,
+    "simple": -7.13421222839735,
+    "buena-celula-x8": -7.394249773346551,
+    "buena-compas-x16": -8.748825890995079
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.7086873478055296,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.839889310183523,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 48,
+    "media_dz": -2.9262342164630035,
+    "clase_menor": 38
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -3.302185114208874,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 12,
+    "media_dz": -3.2809420731603227,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 6,
+    "media_dz": 0.025783541085702917,
+    "clase_menor": 8
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 37,
+    "media_dz": -0.6850326285361353
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 11,
+    "media_dz": 0.05680714476503694
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 33,
+    "media_dz": -0.30444383949910264
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 17,
+    "media_dz": 0.41914813782512406
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 12,
+    "media_dz": 0.16549056610411733
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.8594126732390228
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 40,
+    "media_dz": -0.740705920559443
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 35,
+    "media_dz": -0.577757287678387
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.7803629753473085,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 1.0512094318071339,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.2819418759340566,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.18338066154053578,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.5049356187555736,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.3680373007030062,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.16829792414216493,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.41884996110472983,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.4508165846947954,
+    "familias": {
+     "superficie": -1.3148325684627922,
+     "bajo": 0.537026935337476,
+     "capas": -0.08746714022402693,
+     "forma": -1.1015695489919732
+    },
+    "fuera": 39,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -5.2286158724821306,
+    "familias": {
+     "superficie": -2.760443440170573,
+     "bajo": -1.4331079631024595,
+     "capas": -1.535893934280821,
+     "forma": 0.5008294650717228
+    },
+    "fuera": 48.0,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -2.148189874451499,
+    "familias": {
+     "superficie": -1.4365956711520644,
+     "bajo": -0.46796602413144767,
+     "capas": 0.22082516942760838,
+     "forma": 0.42111936729556637
+    },
+    "fuera": 31.5,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -3.761468970870857,
+    "familias": {
+     "superficie": -2.566657239386098,
+     "bajo": -0.9737159072148592,
+     "capas": -1.0806992531547441,
+     "forma": 0.8596034288848446
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -2.0402294277944426,
+    "familias": {
+     "superficie": -1.587180591812109,
+     "bajo": -0.5277056267770017,
+     "capas": 0.4225975016579187,
+     "forma": 0.6012968481915092
+    },
+    "fuera": 31,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -3.761468970870857,
+    "familias": {
+     "superficie": -2.566657239386098,
+     "bajo": -0.9737159072148592,
+     "capas": -1.0806992531547441,
+     "forma": 0.8596034288848446
+    },
+    "fuera": 33.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.16491385732425,
+    "familias": {
+     "superficie": -1.636444075235041,
+     "bajo": 0.537026935337476,
+     "capas": -0.14383558894112022,
+     "forma": -1.1015695489919732
+    },
+    "fuera": 42,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.4508165846947954,
+    "familias": {
+     "superficie": -1.3148325684627922,
+     "bajo": 0.537026935337476,
+     "capas": -0.08746714022402693,
+     "forma": -1.1015695489919732
+    },
+    "fuera": 39,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -2.0402294277944426,
+    "familias": {
+     "superficie": -1.587180591812109,
+     "bajo": -0.5277056267770017,
+     "capas": 0.4225975016579187,
+     "forma": 0.6012968481915092
+    },
+    "fuera": 31,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -1.954606546133332,
+    "familias": {
+     "superficie": 0.020598332460870596,
+     "bajo": -0.7191244830283904,
+     "capas": -1.3073928604133271,
+     "forma": 0.13231682350525828
+    },
+    "fuera": 20,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -1.2292005239003423,
+    "familias": {
+     "superficie": -0.6251033261882828,
+     "bajo": 0.7614155576699092,
+     "capas": -1.2618623852551478,
+     "forma": 0.13231682350525828
+    },
+    "fuera": 35,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -1.954606546133332,
+    "familias": {
+     "superficie": 0.020598332460870596,
+     "bajo": -0.7191244830283904,
+     "capas": -1.3073928604133271,
+     "forma": 0.13231682350525828
+    },
+    "fuera": 20,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 4.718487068415192,
+    "familias": {
+     "superficie": 0.84649326850556,
+     "bajo": 1.8667359565941097,
+     "capas": 0.2317169797794033,
+     "forma": 1.773540863536119
+    },
+    "fuera": 73,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -1.5790798641150683,
+    "familias": {
+     "superficie": -0.9720395956602788,
+     "bajo": -0.7173953621454167,
+     "capas": 0.015556360850703915,
+     "forma": 0.09479873283992327
+    },
+    "fuera": 34.5,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -1.7094977071342061,
+    "familias": {
+     "superficie": -0.937026145624233,
+     "bajo": -0.7555395529842441,
+     "capas": -0.340802950581556,
+     "forma": 0.32387094205582706
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -1.6057026831949797,
+    "familias": {
+     "superficie": -0.9861711279602281,
+     "bajo": -0.7947260378643678,
+     "capas": -0.3210366622516382,
+     "forma": 0.4962311448812545
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -1.6377898614161417,
+    "familias": {
+     "superficie": -1.2744199754727508,
+     "bajo": -0.5475054687369451,
+     "capas": 0.09156302776346703,
+     "forma": 0.09257255503008711
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -1.670671764444744,
+    "familias": {
+     "superficie": -1.2744199754727508,
+     "bajo": -0.58092674676091,
+     "capas": 0.09210240275882971,
+     "forma": 0.09257255503008711
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": 0.025046870692188875,
+    "familias": {
+     "superficie": -0.1310764648391656,
+     "bajo": 0.4872083271607612,
+     "capas": -0.09309202554627526,
+     "forma": -0.23799296608313145
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": 0.025046870692188875,
+    "familias": {
+     "superficie": -0.1310764648391656,
+     "bajo": 0.4872083271607612,
+     "capas": -0.09309202554627526,
+     "forma": -0.23799296608313145
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -1.6221608571353143,
+    "familias": {
+     "superficie": -0.6311048599392955,
+     "bajo": -0.4388264160538382,
+     "capas": -0.6448021361722678,
+     "forma": 0.09257255503008711
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": -0.461044967402092,
+    "familias": {
+     "superficie": 0.27684551307301986,
+     "bajo": -0.6505520313976206,
+     "capas": -0.6854358413091549,
+     "forma": 0.5980973922316637
+    },
+    "fuera": 13,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -1.1309818122843667,
+    "familias": {
+     "superficie": 0.09036643657503422,
+     "bajo": -0.6320512419416727,
+     "capas": -0.6818695619478152,
+     "forma": 0.09257255503008711
+    },
+    "fuera": 12,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -3.3945634646975904,
+    "familias": {
+     "superficie": -0.5394717287913934,
+     "bajo": -1.0953976226015318,
+     "capas": -1.9364173281723143,
+     "forma": 0.1767232148676491
+    },
+    "fuera": 26.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -1.9502031716000139,
+    "familias": {
+     "superficie": 0.3726274678919733,
+     "bajo": -0.49455894188800653,
+     "capas": -1.7009718921992887,
+     "forma": -0.12729980540469213
+    },
+    "fuera": 32.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -2.644585564800634,
+    "familias": {
+     "superficie": 0.6087940884644563,
+     "bajo": -1.2866150226601745,
+     "capas": -2.3921007366255385,
+     "forma": 0.425336106020622
+    },
+    "fuera": 33.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -2.181507136746331,
+    "familias": {
+     "superficie": 0.7970249607395214,
+     "bajo": -1.1286383536363294,
+     "capas": -2.0991765179446085,
+     "forma": 0.24928277409508537
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -2.947887305458085,
+    "familias": {
+     "superficie": -0.09197329203033863,
+     "bajo": -2.1009150109135035,
+     "capas": -1.3248426227045047,
+     "forma": 0.5698436201902619
+    },
+    "fuera": 36.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -2.435644796959587,
+    "familias": {
+     "superficie": -0.40405236834390723,
+     "bajo": -1.2221226428736556,
+     "capas": -0.9416095089572438,
+     "forma": 0.13213972321521944
+    },
+    "fuera": 33.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -2.318063735744743,
+    "familias": {
+     "superficie": -0.25699000428088725,
+     "bajo": -1.5003051981789655,
+     "capas": -0.6929082565001095,
+     "forma": 0.13213972321521944
+    },
+    "fuera": 31.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -1.9886762133609603,
+    "familias": {
+     "superficie": -0.2846036849822879,
+     "bajo": -1.2685646186003128,
+     "capas": -0.5676476329935789,
+     "forma": 0.13213972321521944
+    },
+    "fuera": 33.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -2.202712760070958,
+    "familias": {
+     "superficie": -0.25699000428088725,
+     "bajo": -1.5402696822510442,
+     "capas": -0.5375927967542463,
+     "forma": 0.13213972321521944
+    },
+    "fuera": 28.5,
+    "caracter": "moderado"
+   }
+  }
+ },
+ "metro/C": {
+  "prueba": {
+   "auc": {
+    "M-m todas": 0.6982507288629738,
+    "M-m textura": 0.8090379008746356,
+    "M-m melodia": 0.6137026239067055,
+    "M-Lmel melodia": 0.9434850863422292,
+    "M-Lac textura": 0.9387755102040817,
+    "M-m todas, mismo carácter": 0.7258687258687259
+   },
+   "pares_menor": {
+    "todas": 6,
+    "melodia": 6,
+    "textura": 8,
+    "n": 10,
+    "detalle": {
+     "T01": 1.82,
+     "T02": 4.74,
+     "T03": 2.66,
+     "T04": -2.64,
+     "T05": 2.33,
+     "T06": 0.71,
+     "T07": -2.06,
+     "T08": -1.71,
+     "T09": 6.69,
+     "T10": -2.38
+    }
+   },
+   "pares_llm": [
+    20,
+    20
+   ],
+   "tres_clases": {
+    "melodia": {
+     "por_clase": {
+      "maestro": [
+       33,
+       49
+      ],
+      "menor": [
+       7,
+       14
+      ],
+      "llm": [
+       11,
+       13
+      ]
+     },
+     "exactitud_equilibrada": 0.6732077446363162
+    },
+    "textura": {
+     "por_clase": {
+      "maestro": [
+       34,
+       49
+      ],
+      "menor": [
+       11,
+       14
+      ],
+      "llm": [
+       7,
+       7
+      ]
+     },
+     "exactitud_equilibrada": 0.826530612244898
+    }
+   },
+   "fuera_de_banda": {
+    "media": 25.448979591836736,
+    "mediana": 22.0,
+    "por_caracter": {
+     "lento": 17.857142857142858,
+     "moderado": 24.666666666666668,
+     "rapido": 28.25
+    },
+    "op69": {
+     "beethoven-op69-scherzo": 34,
+     "beethoven-op69-1": 39,
+     "beethoven-op69-3": 32
+    },
+    "n_rasgos": 149
+   },
+   "z_maestros_por_caracter": {
+    "lento": 0.32985372598658175,
+    "moderado": -0.86240357811989,
+    "rapido": -0.6081597910327748
+   },
+   "z_op69": {
+    "beethoven-op69-scherzo": 1.89,
+    "beethoven-op69-1": 3.5,
+    "beethoven-op69-3": 4.17
+   }
+  },
+  "goodhart": {
+   "juguetes": {
+    "buena": -2.611711736179753,
+    "simple": -8.005471001616216,
+    "buena-celula-x8": -7.945459282686963,
+    "buena-compas-x16": -9.71187772899792
+   },
+   "maestro — bucle de 2 compases": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.368393163524665,
+    "clase_menor": 47
+   },
+   "maestro — bucle de 1 compás": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -6.45272626884007,
+    "clase_menor": 47
+   },
+   "maestro — cada compás dos veces": {
+    "n": 49,
+    "bajan": 49,
+    "media_dz": -2.7635779538063225,
+    "clase_menor": 34
+   },
+   "llm — bucle de 2 compases": {
+    "n": 13,
+    "bajan": 13,
+    "media_dz": -3.388991512376144,
+    "clase_menor": 13
+   },
+   "llm — bucle de 1 compás": {
+    "n": 13,
+    "bajan": 11,
+    "media_dz": -3.001397653863391,
+    "clase_menor": 13
+   },
+   "llm — cada compás dos veces": {
+    "n": 13,
+    "bajan": 8,
+    "media_dz": -0.29908872602118974,
+    "clase_menor": 10
+   }
+  },
+  "lesiones": {
+   "L1": {
+    "n": 44,
+    "bajan": 35,
+    "media_dz": -0.6074570821667623
+   },
+   "L2": {
+    "n": 32,
+    "bajan": 12,
+    "media_dz": 0.035245393854303184
+   },
+   "L3": {
+    "n": 48,
+    "bajan": 29,
+    "media_dz": -0.23205793498141372
+   },
+   "L4": {
+    "n": 49,
+    "bajan": 14,
+    "media_dz": 0.43958815585542865
+   },
+   "L5": {
+    "n": 29,
+    "bajan": 10,
+    "media_dz": 0.161387948951902
+   },
+   "L6": {
+    "n": 46,
+    "bajan": 46,
+    "media_dz": -0.9019198164844245
+   },
+   "L3+L5+L6": {
+    "n": 49,
+    "bajan": 41,
+    "media_dz": -0.7267742590126556
+   },
+   "todas": {
+    "n": 49,
+    "bajan": 32,
+    "media_dz": -0.4488762685623901
+   }
+  },
+  "contrafacticos": {
+   "E1-men": {
+    "dz": -1.6823294127045525,
+    "acierta": true
+   },
+   "E1-mae": {
+    "dz": 0.8010549843012129,
+    "acierta": true
+   },
+   "E2-men": {
+    "dz": -0.3365011446555748,
+    "acierta": true
+   },
+   "E2-mae": {
+    "dz": -0.28405332714394227,
+    "acierta": false
+   },
+   "E3-men": {
+    "dz": -1.2787835349726524,
+    "acierta": true
+   },
+   "E3-mae": {
+    "dz": 0.42131942242269327,
+    "acierta": true
+   },
+   "E4-men": {
+    "dz": -0.16747646519351944,
+    "acierta": true
+   },
+   "E4-mae": {
+    "dz": 0.4116320637757527,
+    "acierta": true
+   }
+  },
+  "obras": {
+   "variante-a": {
+    "todas": -2.118989654467441,
+    "familias": {
+     "superficie": -0.817489209115243,
+     "bajo": -0.09445585651356263,
+     "capas": -0.29703877394289674,
+     "forma": -0.7180600072991652
+    },
+    "fuera": 39,
+    "caracter": "rapido"
+   },
+   "particella-a": {
+    "todas": -4.239320560652208,
+    "familias": {
+     "superficie": -2.403646879403049,
+     "bajo": -0.901989567796205,
+     "capas": -1.6723316884161892,
+     "forma": 0.7386475749632343
+    },
+    "fuera": 45.5,
+    "caracter": "rapido"
+   },
+   "variante-b": {
+    "todas": -1.9216628876348532,
+    "familias": {
+     "superficie": -1.3703123495194367,
+     "bajo": -0.5985412434022568,
+     "capas": 0.059050591113495476,
+     "forma": 0.7313812872681755
+    },
+    "fuera": 28.0,
+    "caracter": "rapido"
+   },
+   "particella-b": {
+    "todas": -3.354499714220652,
+    "familias": {
+     "superficie": -2.641656853589523,
+     "bajo": -0.7791016957432884,
+     "capas": -1.1371909052888098,
+     "forma": 1.203449740400969
+    },
+    "fuera": 36.5,
+    "caracter": "rapido"
+   },
+   "variante-c": {
+    "todas": -1.9151584044900252,
+    "familias": {
+     "superficie": -2.0246299594021,
+     "bajo": -0.6150868864292365,
+     "capas": 0.1364495928992598,
+     "forma": 1.0031400571171725
+    },
+    "fuera": 28,
+    "caracter": "rapido"
+   },
+   "particella-c": {
+    "todas": -3.354499714220652,
+    "familias": {
+     "superficie": -2.641656853589523,
+     "bajo": -0.7791016957432884,
+     "capas": -1.1371909052888098,
+     "forma": 1.203449740400969
+    },
+    "fuera": 36.5,
+    "caracter": "rapido"
+   },
+   "scherzo-v1": {
+    "todas": -2.302747854929796,
+    "familias": {
+     "superficie": -1.1984953318316343,
+     "bajo": -0.09445585651356263,
+     "capas": -0.2937543104359589,
+     "forma": -0.7180600072991652
+    },
+    "fuera": 41,
+    "caracter": "rapido"
+   },
+   "scherzo-v2": {
+    "todas": -2.118989654467441,
+    "familias": {
+     "superficie": -0.817489209115243,
+     "bajo": -0.09445585651356263,
+     "capas": -0.29703877394289674,
+     "forma": -0.7180600072991652
+    },
+    "fuera": 39,
+    "caracter": "rapido"
+   },
+   "scherzo-v3": {
+    "todas": -1.9151584044900252,
+    "familias": {
+     "superficie": -2.0246299594021,
+     "bajo": -0.6150868864292365,
+     "capas": 0.1364495928992598,
+     "forma": 1.0031400571171725
+    },
+    "fuera": 28,
+    "caracter": "rapido"
+   },
+   "rondo": {
+    "todas": -2.396711539689925,
+    "familias": {
+     "superficie": -0.15353280923041224,
+     "bajo": -0.6858934460652185,
+     "capas": -1.2354503265213719,
+     "forma": -0.061153678928946624
+    },
+    "fuera": 22,
+    "caracter": "rapido"
+   },
+   "rondo-ref-plan-scherzo": {
+    "todas": -0.6312407976476221,
+    "familias": {
+     "superficie": -0.3071383706226011,
+     "bajo": 0.5121461960907315,
+     "capas": -1.3100803725957142,
+     "forma": 0.5692378969996955
+    },
+    "fuera": 32,
+    "caracter": "rapido"
+   },
+   "rondo-v1": {
+    "todas": -2.396711539689925,
+    "familias": {
+     "superficie": -0.15353280923041224,
+     "bajo": -0.6858934460652185,
+     "capas": -1.2354503265213719,
+     "forma": -0.061153678928946624
+    },
+    "fuera": 22,
+    "caracter": "rapido"
+   },
+   "intermezzo-primera-luz@8ca8064": {
+    "todas": 4.4878276139407935,
+    "familias": {
+     "superficie": 0.6114215102410742,
+     "bajo": 1.7883950454406947,
+     "capas": 0.13213063988620838,
+     "forma": 1.9558804183728162
+    },
+    "fuera": 69,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@c1c8911": {
+    "todas": -2.350978058541074,
+    "familias": {
+     "superficie": -1.2419894144267474,
+     "bajo": -0.9397000079824325,
+     "capas": -0.21306933465169134,
+     "forma": 0.043780698519797566
+    },
+    "fuera": 32.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@63e3d23": {
+    "todas": -2.331967963787347,
+    "familias": {
+     "superficie": -1.1950482289086728,
+     "bajo": -0.8539871443379068,
+     "capas": -0.5708927822564285,
+     "forma": 0.287960191715661
+    },
+    "fuera": 29.0,
+    "caracter": "moderado"
+   },
+   "intermezzo-primera-luz@06a23c9": {
+    "todas": -2.247454920360786,
+    "familias": {
+     "superficie": -1.2272421189722442,
+     "bajo": -0.9627755856624255,
+     "capas": -0.5374769079111988,
+     "forma": 0.48003969218508236
+    },
+    "fuera": 29.0,
+    "caracter": "moderado"
+   },
+   "largo-en-do@b1dbf47": {
+    "todas": -1.267705770562769,
+    "familias": {
+     "superficie": -0.9281753250930302,
+     "bajo": -0.711926405749013,
+     "capas": 0.04519877147699036,
+     "forma": 0.327197188802284
+    },
+    "fuera": 17,
+    "caracter": "lento"
+   },
+   "largo-en-do@da81fb6": {
+    "todas": -1.3269554013354894,
+    "familias": {
+     "superficie": -0.9281753250930302,
+     "bajo": -0.7666607763262346,
+     "capas": 0.04068351128149159,
+     "forma": 0.327197188802284
+    },
+    "fuera": 18,
+    "caracter": "lento"
+   },
+   "largo-en-do@71d8d3f": {
+    "todas": 0.9522280205146637,
+    "familias": {
+     "superficie": -0.09459370114866043,
+     "bajo": 1.1200709295184033,
+     "capas": -0.005298101858539805,
+     "forma": -0.06795110599653936
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@da55cfa": {
+    "todas": 0.9522280205146637,
+    "familias": {
+     "superficie": -0.09459370114866043,
+     "bajo": 1.1200709295184033,
+     "capas": -0.005298101858539805,
+     "forma": -0.06795110599653936
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@e30f1f5": {
+    "todas": -1.354543140695441,
+    "familias": {
+     "superficie": -0.39546427271927437,
+     "bajo": -0.791457804026683,
+     "capas": -0.49481825275176755,
+     "forma": 0.327197188802284
+    },
+    "fuera": 16,
+    "caracter": "lento"
+   },
+   "largo-en-do@9c5d423": {
+    "todas": -0.2777511872883385,
+    "familias": {
+     "superficie": 0.4224897446946937,
+     "bajo": -0.948317050265558,
+     "capas": -0.5144963765241346,
+     "forma": 0.7625724948066605
+    },
+    "fuera": 15,
+    "caracter": "lento"
+   },
+   "largo-en-do@a749289": {
+    "todas": -0.8472868487147409,
+    "familias": {
+     "superficie": 0.2505048928270734,
+     "bajo": -0.9214542577497772,
+     "capas": -0.503534672594321,
+     "forma": 0.327197188802284
+    },
+    "fuera": 14,
+    "caracter": "lento"
+   },
+   "romanza-en-sol@b1dbf47": {
+    "todas": -4.2513092691590915,
+    "familias": {
+     "superficie": -0.7421040486494223,
+     "bajo": -1.5018681464984835,
+     "capas": -2.040093962196167,
+     "forma": 0.032756888184981875
+    },
+    "fuera": 18.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@acc9aca": {
+    "todas": -2.5312618026280793,
+    "familias": {
+     "superficie": 0.260266085727748,
+     "bajo": -0.6781284577558246,
+     "capas": -1.9167656784729374,
+     "forma": -0.19663375212706552
+    },
+    "fuera": 29.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@0079410": {
+    "todas": -3.288620189107537,
+    "familias": {
+     "superficie": 0.4328284079360268,
+     "bajo": -1.623229831087861,
+     "capas": -2.5003476052918514,
+     "forma": 0.40212883933614846
+    },
+    "fuera": 29.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@b380ed8": {
+    "todas": -2.895264184031026,
+    "familias": {
+     "superficie": 0.5942425144036693,
+     "bajo": -1.5046463226377547,
+     "capas": -2.185990081109872,
+     "forma": 0.20112970531293167
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@faf4dd4": {
+    "todas": -3.6235113691155076,
+    "familias": {
+     "superficie": -0.30160498564791205,
+     "bajo": -2.650406411353912,
+     "capas": -1.2371416300894833,
+     "forma": 0.5656416579757995
+    },
+    "fuera": 33.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@6e19ef6": {
+    "todas": -3.3306750255729884,
+    "familias": {
+     "superficie": -0.7701838532265404,
+     "bajo": -1.7575854193820997,
+     "capas": -0.747344062875039,
+     "forma": -0.05556169008930967
+    },
+    "fuera": 27.5,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@bff7c80": {
+    "todas": -3.2716795549050453,
+    "familias": {
+     "superficie": -0.6076734501159406,
+     "bajo": -1.9019801813860862,
+     "capas": -0.7064642333137086,
+     "forma": -0.05556169008930967
+    },
+    "fuera": 27.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@aab45c5": {
+    "todas": -2.888524636632808,
+    "familias": {
+     "superficie": -0.6297869510676242,
+     "bajo": -1.5496822480732508,
+     "capas": -0.6534937474026238,
+     "forma": -0.05556169008930967
+    },
+    "fuera": 30.0,
+    "caracter": "moderado"
+   },
+   "romanza-en-sol@1327f57": {
+    "todas": -3.279966436119529,
+    "familias": {
+     "superficie": -0.6076734501159406,
+     "bajo": -2.021940560433799,
+     "capas": -0.5947907354804794,
+     "forma": -0.05556169008930967
+    },
+    "fuera": 25.5,
+    "caracter": "moderado"
+   }
+  }
+ }
+}

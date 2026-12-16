@@ -1,0 +1,2672 @@
+{
+ "F01": {
+  "pieza": "chopin-op28-20",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 13,
+  "long_compas": 1.0,
+  "duracion": 13.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 2.0,
+   "4": 3.0,
+   "5": 4.0,
+   "6": 5.0,
+   "7": 6.0,
+   "8": 7.0,
+   "9": 8.0,
+   "10": 9.0,
+   "11": 10.0,
+   "12": 11.0,
+   "13": 12.0
+  },
+  "limites": [
+   {
+    "t": 1.0,
+    "compas": 2,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.0,
+    "compas": 3,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F02": {
+  "pieza": "chopin-op28-4",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 25,
+  "long_compas": 1.0,
+  "duracion": 25.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 2.0,
+   "4": 3.0,
+   "5": 4.0,
+   "6": 5.0,
+   "7": 6.0,
+   "8": 7.0,
+   "9": 8.0,
+   "10": 9.0,
+   "11": 10.0,
+   "12": 11.0,
+   "13": 12.0,
+   "14": 13.0,
+   "15": 14.0,
+   "16": 15.0,
+   "17": 16.0,
+   "18": 17.0,
+   "19": 18.0,
+   "20": 19.0,
+   "21": 20.0,
+   "22": 21.0,
+   "23": 22.0,
+   "24": 23.0,
+   "25": 24.0
+  },
+  "limites": [
+   {
+    "t": 7.75,
+    "compas": 8,
+    "tiempo": 4.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.75,
+    "compas": 11,
+    "tiempo": 4.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 18.75,
+    "compas": 19,
+    "tiempo": 4.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 23.0,
+    "compas": 24,
+    "tiempo": 1.0,
+    "tipos": [
+     "calderon",
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F03": {
+  "pieza": "chopin-op28-7",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 16,
+  "long_compas": 0.75,
+  "duracion": 12.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25
+  },
+  "limites": [
+   {
+    "t": 1.25,
+    "compas": 2,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.75,
+    "compas": 4,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.25,
+    "compas": 6,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.75,
+    "compas": 8,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.25,
+    "compas": 10,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.75,
+    "compas": 12,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.25,
+    "compas": 14,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F04": {
+  "pieza": "chopin-op33-1",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 24,
+  "long_compas": 0.75,
+  "duracion": 18.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5,
+   "24": 17.25
+  },
+  "limites": [
+   {
+    "t": 1.25,
+    "compas": 2,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.5,
+    "compas": 4,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.75,
+    "compas": 6,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.5,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.75,
+    "compas": 10,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.5,
+    "compas": 11,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.75,
+    "compas": 12,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.0,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.75,
+    "compas": 18,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 14.25,
+    "compas": 20,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.0,
+    "compas": 21,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 16.5,
+    "compas": 23,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F05": {
+  "pieza": "chopin-op33-1",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 25,
+  "hasta": 48,
+  "long_compas": 0.75,
+  "duracion": 18.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5,
+   "24": 17.25
+  },
+  "limites": [
+   {
+    "t": 2.75,
+    "compas": 4,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.5,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.75,
+    "compas": 12,
+    "tiempo": 3.0,
+    "tipos": [
+     "calderon",
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.25,
+    "compas": 14,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.0,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.75,
+    "compas": 18,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 13.5,
+    "compas": 19,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.0,
+    "compas": 21,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.75,
+    "compas": 22,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 17.5,
+    "compas": 24,
+    "tiempo": 2.0,
+    "tipos": [
+     "calderon"
+    ]
+   }
+  ]
+ },
+ "F06": {
+  "pieza": "schumann-op15-1",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 22,
+  "long_compas": 0.5,
+  "duracion": 11.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.5,
+   "3": 1.0,
+   "4": 1.5,
+   "5": 2.0,
+   "6": 2.5,
+   "7": 3.0,
+   "8": 3.5,
+   "9": 4.0,
+   "10": 4.5,
+   "11": 5.0,
+   "12": 5.5,
+   "13": 6.0,
+   "14": 6.5,
+   "15": 7.0,
+   "16": 7.5,
+   "17": 8.0,
+   "18": 8.5,
+   "19": 9.0,
+   "20": 9.5,
+   "21": 10.0,
+   "22": 10.5
+  },
+  "limites": [
+   {
+    "t": 1.0,
+    "compas": 3,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.0,
+    "compas": 11,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.916667,
+    "compas": 14,
+    "tiempo": 2.667,
+    "tipos": [
+     "calderon",
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.0,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.0,
+    "compas": 19,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F07": {
+  "pieza": "schumann-op15-4",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 17,
+  "long_compas": 0.5,
+  "duracion": 8.5,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.5,
+   "3": 1.0,
+   "4": 1.5,
+   "5": 2.0,
+   "6": 2.5,
+   "7": 3.0,
+   "8": 3.5,
+   "9": 4.0,
+   "10": 4.5,
+   "11": 5.0,
+   "12": 5.5,
+   "13": 6.0,
+   "14": 6.5,
+   "15": 7.0,
+   "16": 7.5,
+   "17": 8.0
+  },
+  "limites": [
+   {
+    "t": 1.0,
+    "compas": 3,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.0,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.0,
+    "compas": 11,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.0,
+    "compas": 15,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F08": {
+  "pieza": "schumann-op68-18",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 32,
+  "long_compas": 0.75,
+  "duracion": 24.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5,
+   "24": 17.25,
+   "25": 18.0,
+   "26": 18.75,
+   "27": 19.5,
+   "28": 20.25,
+   "29": 21.0,
+   "30": 21.75,
+   "31": 22.5,
+   "32": 23.25
+  },
+  "limites": [
+   {
+    "t": 1.5,
+    "compas": 3,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.5,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.5,
+    "compas": 11,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.5,
+    "compas": 15,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.0,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 13.5,
+    "compas": 19,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 14.875,
+    "compas": 20,
+    "tiempo": 3.5,
+    "tipos": [
+     "barra",
+     "fraseo"
+    ]
+   },
+   {
+    "t": 17.875,
+    "compas": 24,
+    "tiempo": 3.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 21.0,
+    "compas": 29,
+    "tiempo": 1.0,
+    "tipos": [
+     "barra",
+     "fraseo"
+    ]
+   },
+   {
+    "t": 22.5,
+    "compas": 31,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F09": {
+  "pieza": "brahms-op118-2",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 25,
+  "hasta": 56,
+  "long_compas": 0.75,
+  "duracion": 24.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5,
+   "24": 17.25,
+   "25": 18.0,
+   "26": 18.75,
+   "27": 19.5,
+   "28": 20.25,
+   "29": 21.0,
+   "30": 21.75,
+   "31": 22.5,
+   "32": 23.25
+  },
+  "limites": [
+   {
+    "t": 3.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 10.25,
+    "compas": 14,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 11.0,
+    "compas": 15,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.25,
+    "compas": 17,
+    "tiempo": 2.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 17.75,
+    "compas": 24,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 21.0,
+    "compas": 29,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F10": {
+  "pieza": "brahms-op118-2",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 57,
+  "hasta": 80,
+  "long_compas": 0.75,
+  "duracion": 18.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5,
+   "24": 17.25
+  },
+  "limites": [
+   {
+    "t": 3.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.875,
+    "compas": 8,
+    "tiempo": 3.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 11.875,
+    "compas": 16,
+    "tiempo": 3.5,
+    "tipos": [
+     "calderon"
+    ]
+   },
+   {
+    "t": 12.25,
+    "compas": 17,
+    "tiempo": 2.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 15.0,
+    "compas": 21,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F11": {
+  "pieza": "schumann-op68-12",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 41,
+  "hasta": 72,
+  "long_compas": 0.5,
+  "duracion": 16.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.5,
+   "3": 1.0,
+   "4": 1.5,
+   "5": 2.0,
+   "6": 2.5,
+   "7": 3.0,
+   "8": 3.5,
+   "9": 4.0,
+   "10": 4.5,
+   "11": 5.0,
+   "12": 5.5,
+   "13": 6.0,
+   "14": 6.5,
+   "15": 7.0,
+   "16": 7.5,
+   "17": 8.0,
+   "18": 8.5,
+   "19": 9.0,
+   "20": 9.5,
+   "21": 10.0,
+   "22": 10.5,
+   "23": 11.0,
+   "24": 11.5,
+   "25": 12.0,
+   "26": 12.5,
+   "27": 13.0,
+   "28": 13.5,
+   "29": 14.0,
+   "30": 14.5,
+   "31": 15.0,
+   "32": 15.5
+  },
+  "limites": [
+   {
+    "t": 1.0,
+    "compas": 3,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.0,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.0,
+    "compas": 11,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.0,
+    "compas": 15,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.0,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.0,
+    "compas": 19,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.0,
+    "compas": 21,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 11.0,
+    "compas": 23,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 11.5,
+    "compas": 24,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.0,
+    "compas": 25,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 13.0,
+    "compas": 27,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 14.0,
+    "compas": 29,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.0,
+    "compas": 31,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F12": {
+  "pieza": "beethoven-op2-1-2",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 1,
+  "hasta": 16,
+  "long_compas": 0.75,
+  "duracion": 12.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25
+  },
+  "limites": [
+   {
+    "t": 1.125,
+    "compas": 2,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.5625,
+    "compas": 4,
+    "tiempo": 2.25,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.75,
+    "compas": 6,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.75,
+    "compas": 8,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.0,
+    "compas": 10,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.375,
+    "compas": 12,
+    "tiempo": 1.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.25,
+    "compas": 14,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F13": {
+  "pieza": "chopin-op6-1",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 9,
+  "hasta": 40,
+  "long_compas": 0.75,
+  "duracion": 24.25,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 7.0,
+   "11": 7.75,
+   "12": 8.5,
+   "13": 9.25,
+   "14": 10.0,
+   "15": 10.75,
+   "16": 11.5,
+   "17": 12.25,
+   "18": 13.0,
+   "19": 13.75,
+   "20": 14.5,
+   "21": 15.25,
+   "22": 16.0,
+   "23": 16.75,
+   "24": 17.5,
+   "25": 18.25,
+   "26": 19.0,
+   "27": 19.75,
+   "28": 20.5,
+   "29": 21.25,
+   "30": 22.0,
+   "31": 22.75,
+   "32": 23.5
+  },
+  "limites": [
+   {
+    "t": 1.25,
+    "compas": 2,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.75,
+    "compas": 6,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.5,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "barra"
+    ]
+   },
+   {
+    "t": 6.5,
+    "compas": 9,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.0,
+    "compas": 11,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.5,
+    "compas": 13,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 11.0,
+    "compas": 15,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.25,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 13.5,
+    "compas": 18,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.75,
+    "compas": 21,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 16.75,
+    "compas": 23,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 17.25,
+    "compas": 23,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 19.5,
+    "compas": 26,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 21.25,
+    "compas": 29,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 22.0,
+    "compas": 30,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 22.75,
+    "compas": 31,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F14": {
+  "pieza": "chopin-op28-15",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 1,
+  "hasta": 27,
+  "long_compas": 1.0,
+  "duracion": 27.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 2.0,
+   "4": 3.0,
+   "5": 4.0,
+   "6": 5.0,
+   "7": 6.0,
+   "8": 7.0,
+   "9": 8.0,
+   "10": 9.0,
+   "11": 10.0,
+   "12": 11.0,
+   "13": 12.0,
+   "14": 13.0,
+   "15": 14.0,
+   "16": 15.0,
+   "17": 16.0,
+   "18": 17.0,
+   "19": 18.0,
+   "20": 19.0,
+   "21": 20.0,
+   "22": 21.0,
+   "23": 22.0,
+   "24": 23.0,
+   "25": 24.0,
+   "26": 25.0,
+   "27": 26.0
+  },
+  "limites": [
+   {
+    "t": 3.5,
+    "compas": 4,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 7.75,
+    "compas": 8,
+    "tiempo": 4.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 11.25,
+    "compas": 12,
+    "tiempo": 2.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 15.25,
+    "compas": 16,
+    "tiempo": 2.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 17.25,
+    "compas": 18,
+    "tiempo": 2.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 19.0,
+    "compas": 20,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 23.0,
+    "compas": 24,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F15": {
+  "pieza": "chopin-op28-15",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 28,
+  "hasta": 59,
+  "long_compas": 1.0,
+  "duracion": 32.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 2.0,
+   "4": 3.0,
+   "5": 4.0,
+   "6": 5.0,
+   "7": 6.0,
+   "8": 7.0,
+   "9": 8.0,
+   "10": 9.0,
+   "11": 10.0,
+   "12": 11.0,
+   "13": 12.0,
+   "14": 13.0,
+   "15": 14.0,
+   "16": 15.0,
+   "17": 16.0,
+   "18": 17.0,
+   "19": 18.0,
+   "20": 19.0,
+   "21": 20.0,
+   "22": 21.0,
+   "23": 22.0,
+   "24": 23.0,
+   "25": 24.0,
+   "26": 25.0,
+   "27": 26.0,
+   "28": 27.0,
+   "29": 28.0,
+   "30": 29.0,
+   "31": 30.0,
+   "32": 31.0
+  },
+  "limites": [
+   {
+    "t": 8.0,
+    "compas": 9,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 16.0,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 24.0,
+    "compas": 25,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F16": {
+  "pieza": "schumann-op15-5",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 1,
+  "hasta": 24,
+  "long_compas": 0.5,
+  "duracion": 12.125,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.625,
+   "3": 1.125,
+   "4": 1.625,
+   "5": 2.125,
+   "6": 2.625,
+   "7": 3.125,
+   "8": 3.625,
+   "9": 4.125,
+   "10": 4.625,
+   "11": 5.125,
+   "12": 5.625,
+   "13": 6.125,
+   "14": 6.625,
+   "15": 7.125,
+   "16": 7.625,
+   "17": 8.125,
+   "18": 8.625,
+   "19": 9.125,
+   "20": 9.625,
+   "21": 10.125,
+   "22": 10.625,
+   "23": 11.125,
+   "24": 11.625
+  },
+  "limites": [
+   {
+    "t": 1.25,
+    "compas": 3,
+    "tiempo": 1.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 2.5,
+    "compas": 5,
+    "tiempo": 2.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 4.0,
+    "compas": 8,
+    "tiempo": 2.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 5.25,
+    "compas": 11,
+    "tiempo": 1.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 6.5,
+    "compas": 13,
+    "tiempo": 2.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 8.0,
+    "compas": 16,
+    "tiempo": 2.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 9.25,
+    "compas": 19,
+    "tiempo": 1.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 10.0,
+    "compas": 20,
+    "tiempo": 2.5,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F17": {
+  "pieza": "mozart-k545-1",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 58,
+  "hasta": 73,
+  "long_compas": 1.0,
+  "duracion": 16.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 2.0,
+   "4": 3.0,
+   "5": 4.0,
+   "6": 5.0,
+   "7": 6.0,
+   "8": 7.0,
+   "9": 8.0,
+   "10": 9.0,
+   "11": 10.0,
+   "12": 11.0,
+   "13": 12.0,
+   "14": 13.0,
+   "15": 14.0,
+   "16": 15.0
+  },
+  "limites": [
+   {
+    "t": 12.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 14.0,
+    "compas": 15,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F18": {
+  "pieza": "chopin-op69-2",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 1,
+  "hasta": 32,
+  "long_compas": 0.75,
+  "duracion": 24.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5,
+   "24": 17.25,
+   "25": 18.0,
+   "26": 18.75,
+   "27": 19.5,
+   "28": 20.25,
+   "29": 21.0,
+   "30": 21.75,
+   "31": 22.5,
+   "32": 23.25
+  },
+  "limites": [
+   {
+    "t": 1.25,
+    "compas": 2,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 2.75,
+    "compas": 4,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 4.75,
+    "compas": 7,
+    "tiempo": 2.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 5.875,
+    "compas": 8,
+    "tiempo": 3.5,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 7.25,
+    "compas": 10,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 8.75,
+    "compas": 12,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 10.5,
+    "compas": 15,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 12.0,
+    "compas": 17,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 13.25,
+    "compas": 18,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 14.75,
+    "compas": 20,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 16.75,
+    "compas": 23,
+    "tiempo": 2.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 18.0,
+    "compas": 25,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 19.25,
+    "compas": 26,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 20.75,
+    "compas": 28,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 22.5,
+    "compas": 31,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F19": {
+  "pieza": "chopin-op69-2",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 129,
+  "hasta": 145,
+  "long_compas": 0.75,
+  "duracion": 12.75,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0
+  },
+  "limites": [
+   {
+    "t": 2.25,
+    "compas": 4,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 3.5,
+    "compas": 5,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 5.5,
+    "compas": 8,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.0,
+    "compas": 11,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 9.5,
+    "compas": 13,
+    "tiempo": 3.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 11.25,
+    "compas": 16,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F20": {
+  "pieza": "schumann-op68-10",
+  "pentagrama": "piano-izq",
+  "largas": false,
+  "desde": 1,
+  "hasta": 20,
+  "long_compas": 1.0,
+  "duracion": 20.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 2.0,
+   "4": 3.0,
+   "5": 4.0,
+   "6": 5.0,
+   "7": 6.0,
+   "8": 7.0,
+   "9": 8.0,
+   "10": 9.0,
+   "11": 10.0,
+   "12": 11.0,
+   "13": 12.0,
+   "14": 13.0,
+   "15": 14.0,
+   "16": 15.0,
+   "17": 16.0,
+   "18": 17.0,
+   "19": 18.0,
+   "20": 19.0
+  },
+  "limites": [
+   {
+    "t": 1.875,
+    "compas": 2,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.875,
+    "compas": 4,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.875,
+    "compas": 6,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.875,
+    "compas": 8,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.875,
+    "compas": 9,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.875,
+    "compas": 10,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.375,
+    "compas": 11,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.875,
+    "compas": 11,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 11.875,
+    "compas": 12,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 13.875,
+    "compas": 14,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 14.875,
+    "compas": 15,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.875,
+    "compas": 16,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 16.375,
+    "compas": 17,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 16.875,
+    "compas": 17,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 17.875,
+    "compas": 18,
+    "tiempo": 4.5,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F21": {
+  "pieza": "chopin-op27-2",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 49,
+  "hasta": 77,
+  "long_compas": 0.75,
+  "duracion": 21.75,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5,
+   "24": 17.25,
+   "25": 18.0,
+   "26": 18.75,
+   "27": 19.5,
+   "28": 20.25,
+   "29": 21.0
+  },
+  "limites": [
+   {
+    "t": 1.125,
+    "compas": 2,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.0,
+    "compas": 3,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.0,
+    "compas": 5,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 3.625,
+    "compas": 5,
+    "tiempo": 3.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.25,
+    "compas": 6,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.75,
+    "compas": 7,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.25,
+    "compas": 8,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.625,
+    "compas": 8,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.979167,
+    "compas": 8,
+    "tiempo": 3.917,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.375,
+    "compas": 9,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.75,
+    "compas": 10,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.4375,
+    "compas": 12,
+    "tiempo": 1.75,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 8.8125,
+    "compas": 12,
+    "tiempo": 3.25,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.375,
+    "compas": 13,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.25,
+    "compas": 17,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.375,
+    "compas": 21,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 16.125,
+    "compas": 22,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 16.875,
+    "compas": 23,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 17.125,
+    "compas": 23,
+    "tiempo": 3.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 17.625,
+    "compas": 24,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 18.375,
+    "compas": 25,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 19.5,
+    "compas": 27,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ },
+ "F22": {
+  "pieza": "chopin-op72-1",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 41,
+  "hasta": 56,
+  "long_compas": 1.0,
+  "duracion": 16.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.0,
+   "3": 2.0,
+   "4": 3.0,
+   "5": 4.0,
+   "6": 5.0,
+   "7": 6.0,
+   "8": 7.0,
+   "9": 8.0,
+   "10": 9.0,
+   "11": 10.0,
+   "12": 11.0,
+   "13": 12.0,
+   "14": 13.0,
+   "15": 14.0,
+   "16": 15.0
+  },
+  "limites": [
+   {
+    "t": 0.333333,
+    "compas": 1,
+    "tiempo": 2.333,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.0,
+    "compas": 3,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.0,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.75,
+    "compas": 8,
+    "tiempo": 4.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 10.0,
+    "compas": 11,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 14.0,
+    "compas": 15,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F23": {
+  "pieza": "chopin-op9-1",
+  "pentagrama": "piano-der",
+  "largas": true,
+  "desde": 17,
+  "hasta": 32,
+  "long_compas": 1.5,
+  "duracion": 24.0,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 1.5,
+   "3": 3.0,
+   "4": 4.5,
+   "5": 6.0,
+   "6": 7.5,
+   "7": 9.0,
+   "8": 10.5,
+   "9": 12.0,
+   "10": 13.5,
+   "11": 15.0,
+   "12": 16.5,
+   "13": 18.0,
+   "14": 19.5,
+   "15": 21.0,
+   "16": 22.5
+  },
+  "limites": [
+   {
+    "t": 3.0,
+    "compas": 3,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 9.0,
+    "compas": 7,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 12.75,
+    "compas": 9,
+    "tiempo": 4.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 15.0,
+    "compas": 11,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   },
+   {
+    "t": 21.0,
+    "compas": 15,
+    "tiempo": 1.0,
+    "tipos": [
+     "ligadura"
+    ]
+   }
+  ]
+ },
+ "F24": {
+  "pieza": "beethoven-op2-1-2",
+  "pentagrama": "piano-der",
+  "largas": false,
+  "desde": 25,
+  "hasta": 47,
+  "long_compas": 0.75,
+  "duracion": 17.25,
+  "inicio_compas": {
+   "1": 0.0,
+   "2": 0.75,
+   "3": 1.5,
+   "4": 2.25,
+   "5": 3.0,
+   "6": 3.75,
+   "7": 4.5,
+   "8": 5.25,
+   "9": 6.0,
+   "10": 6.75,
+   "11": 7.5,
+   "12": 8.25,
+   "13": 9.0,
+   "14": 9.75,
+   "15": 10.5,
+   "16": 11.25,
+   "17": 12.0,
+   "18": 12.75,
+   "19": 13.5,
+   "20": 14.25,
+   "21": 15.0,
+   "22": 15.75,
+   "23": 16.5
+  },
+  "limites": [
+   {
+    "t": 1.625,
+    "compas": 3,
+    "tiempo": 1.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 2.75,
+    "compas": 4,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 4.75,
+    "compas": 7,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 5.25,
+    "compas": 8,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 6.375,
+    "compas": 9,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 7.875,
+    "compas": 11,
+    "tiempo": 2.5,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 9.0,
+    "compas": 13,
+    "tiempo": 1.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 10.0,
+    "compas": 14,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 11.0,
+    "compas": 15,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 12.25,
+    "compas": 17,
+    "tiempo": 2.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 15.5,
+    "compas": 21,
+    "tiempo": 3.0,
+    "tipos": [
+     "fraseo"
+    ]
+   },
+   {
+    "t": 16.8125,
+    "compas": 23,
+    "tiempo": 2.25,
+    "tipos": [
+     "fraseo"
+    ]
+   }
+  ]
+ }
+}

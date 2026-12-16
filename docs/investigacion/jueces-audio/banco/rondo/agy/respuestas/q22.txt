@@ -1,0 +1,54 @@
+{
+  "descripcion": {
+    "A": "Pieza breve y vivaz para violín y piano (~02:53 de oído), con sonido claramente sintético/MIDI (violín algo nasal y de vibrato uniforme, piano digital limpio y acústica seca, aunque mezcla equilibrada y clara). 1) Forma: estructura tripartita con desarrollo, breve episodio cadencial y coda. Sección A (00:00–00:46): exposición del tema principal en modo mayor (00:00–00:21) con pausa breve en 00:21, seguida de una continuación más acentuada y brillante (00:22–00:46) con figuraciones oscilantes rápidas (00:30–00:36) hasta una nota aguda sostenida (00:44–00:46). Transición descendente y lírica (00:46–00:56) hacia la sección B (00:57–01:15), más lenta, oscura y cantabile. Desarrollo/puente (01:15–01:54): arpegios rápidos centelleantes (01:15–01:24) y secuencias ascendentes cada vez más tensas (01:25–01:43) que desembocan en el clímax (01:44–01:52) y una cesura clara (01:53–01:54). Reexposición de A (01:55–02:10): regresa el tema principal en la tonalidad inicial, pero condensado y sin toda la expansión de la primera parte. Episodio contrastante/cadencial (02:11–02:35): irrupción súbita de dobles cuerdas/acordes sostenidos en el violín (02:11–02:17), dos gestos secos aislados (02:17–02:19), floreo rápido ascendente tipo cadencia hasta un agudo mantenido (02:19–02:25) y un breve puente lírico (02:26–02:35). Coda rápida y brillante (02:35–02:53) con escalas, arpegios y acordes rotundos de cierre. 2) Melodía principal: motivo ágil, picado y saltarín del violín basado en ataques cortos y giros rápidos ornamentales; alcanza picos locales hacia 00:15–00:19 y 00:44–00:46, y su cima absoluta llega en el agudo largo y tenso del clímax en 01:44–01:48 (con un pico brillante secundario en 02:24–02:25). 3) Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica (cadencias definidas y progresiones secuenciales ascendentes en 01:25–01:43), no se queda fijo; el acompañamiento cambia mucho de textura: acordes ligeros y picados en A (00:00–00:21) y reexposición (01:55–02:10), acordes más acentuados en 00:22–00:46, arpegios suaves en 00:46–00:56, acordes sostenidos y más graves en B (00:57–01:15), trama rápida y densificación progresiva hasta acordes plenos en 01:44–01:52, repliegue mínimo durante la cadencia de 02:11–02:25 y pulso veloz en la coda (02:35–02:53). 4) Contraste entre secciones: real y marcado en ritmo (danza picada rápida frente al pulso amplio y ligado de B y la libertad retórica de 02:11–02:25), registro (agudo brillante en A/coda frente a medio-grave cálido en B), tonalidad/color (luminoso en mayor frente a menor/sombrío en 00:57–01:15 e inestable en 01:25–01:43) y textura. 5) Clímax: situado en 01:44–01:52 (nota aguda sostenida del violín sobre acordes densos del piano seguida de descenso dramático), preparado paso a paso desde 01:15 mediante arpegios rápidos y desde 01:25 con secuencias rítmicas ascendentes cada vez más insistentes. Separando composición y producción: la composición está bien construida, variada y expresiva en su diseño formal y melódico, mientras que la producción es limitada por sus timbres sintéticos y falta de naturalidad acústica.",
+    "B": "Suena completamente idéntica a la grabación A tanto en composición (las mismas notas, forma, desarrollo, contrastes y duración aproximada de ~02:53) como en producción (exactamente el mismo sonido sintético/MIDI de violín y piano, igual vibrato uniforme, sala seca y balance de mezcla). 1) Forma: sección A (00:00–00:46, con pausa en 00:21 y continuación enérgica hasta 00:46), transición lírica (00:46–00:56), sección B cantabile y oscura (00:57–01:15), desarrollo con arpegios centelleantes y secuencias ascendentes (01:15–01:43) hacia el clímax (01:44–01:52) y pausa (01:53–01:54), reexposición condensada de A (01:55–02:10), interrupción expresiva y cadencia del violín (02:11–02:35) y coda brillante (02:35–02:53). 2) Melodía principal: mismo motivo ágil y saltarín de ataques cortos y floreos rápidos, con cima absoluta en el agudo sostenido de 01:44–01:48 y cima secundaria en 02:24–02:25. 3) Bajo y acompañamiento: mismo bajo direccional y misma variedad de texturas pianísticas (acordes picados en A, arpegios en 00:46–00:56, acordes sostenidos graves en B, densificación hacia 01:44, retiro casi total en 02:11–02:25 y acompañamiento ágil en la coda). 4) Contraste: mismo contraste fuerte de ritmo, registro, modo/color armónico y textura entre secciones. 5) Clímax: mismo pico en 01:44–01:52 preparado desde 01:15–01:43. No se percibe cambio de interpretación ni de producción respecto a A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:21 — Exposición del tema principal: violín picado con motivos cortos y giros rápidos sobre piano ligero y direccional; breve pausa cadencial en 00:21.",
+      "00:22–00:46 — Continuación más acentuada con figuraciones oscilantes rápidas en 00:30–00:36 y ascenso hasta agudo sostenido en 00:44–00:46.",
+      "00:57–01:15 — Contraste real en sección B: pulso más amplio, modo más oscuro, registro medio-grave del violín y acordes sostenidos en el piano.",
+      "01:15–01:43 — Preparación del clímax mediante arpegios rápidos (01:15) seguidos de secuencias rítmicas ascendentes cada vez más tensas (01:25–01:43).",
+      "01:44–01:54 — Clímax principal en agudo sostenido y tenso del violín con caída declamatoria (01:48–01:52) y cesura antes del retorno.",
+      "01:55–02:10 — Reexposición condensada del tema principal en su carácter y tonalidad originales.",
+      "02:11–02:35 — Paréntesis expresivo con dobles cuerdas sostenidas, dos gestos secos (02:17–02:19), cadencia rápida hasta agudo sostenido (02:24–02:25) y enlace lírico.",
+      "02:35–02:53 — Coda brillante y veloz con cierre rotundo en acordes finales; producción sintética/MIDI limpia pero mecánica en timbre y vibrato."
+    ],
+    "B": [
+      "00:00–00:21 — Mismo tema principal, tempo, articulación y timbres sintéticos que A; misma pausa en 00:21.",
+      "00:22–00:46 — Idéntica continuación acentuada, figuración rápida en 00:30–00:36 y agudo sostenido en 00:44–00:46.",
+      "00:57–01:15 — Idéntica sección B lenta y oscura, con el mismo timbre sostenido y vibrato uniforme del violín sintético.",
+      "01:15–01:54 — Misma preparación secuencial ascendente y mismo clímax agudo en 01:44–01:52 seguido de cesura en 01:53–01:54.",
+      "01:55–02:10 — Misma reexposición condensada de A.",
+      "02:11–02:35 — Misma interrupción expresiva, cadencia de arpegios hasta 02:25 y transición cantabile.",
+      "02:35–02:53 — Misma coda veloz y mismos acordes finales sin diferencias audibles de mezcla, sala o notas respecto a A."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

@@ -1,0 +1,178 @@
+# ============================================================================
+# PLAN DE LA PIEZA SB4 (calibración de discriminación, exp. 3, «sin alma»).
+# Plan armónico, formal y de textura sacado de una obra real de repertorio, entera
+# (22 compases). No contiene ninguna nota de la melodía: el compositor inventa el tema,
+# sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB4/plan.toml
+#
+# Notas del análisis:
+# - El c. 1 es completo (no hay anacrusa) y no hay introducción: solista y piano empiezan
+#   juntos en el primer tiempo. El final es conclusivo (CAP en la tónica menor, sin tercera
+#   de Picardía): no enlaza con otro movimiento.
+# - Forma binaria en dos partes (en el original, cada una con repetición; aquí sin repetir):
+#   1.ª parte c. 1–8 (de la tónica a la semicadencia sobre V); 2.ª parte c. 9–22 (arranca en
+#   la dominante, pasa por III y iv en secuencia y regresa a la tónica con una línea
+#   ascendente larga hasta la cadencia final).
+# - Compás de 3/2: seis negras por compás. Los cifrados van en 6 posiciones (una por negra)
+#   cuando el acorde cambia en cada negra; «%» mantiene el acorde anterior. El ritmo armónico
+#   es rápido (casi un acorde por negra) salvo en los compases de pedal (c. 4, 8, 12, 22).
+# - El color del Mi bemol (región de iv, sol menor) aparece dos veces con el mismo acorde
+#   (VI6/iv): en el c. 5 y en el c. 17, el clímax.
+# ----------------------------------------------------------------------------
+# Bajo implícito, por negras (piano, m.i.; entre corchetes, notas de paso de una corchea):
+#   c. 1–4:   Re (3 tiempos) Mi Fa Sol | La Sol Fa Mi Fa Re | Mi Re Do# (3) Do# | Re (pedal, 6)
+#   c. 5–8:   La Sol Fa# Sol[La] Re Mi[Fa#] | Sol Re Sib Sol (silencio) La | Sib La Sol (2) Sol# (2)
+#             | La arpegiado en saltos (La Mi Do# La La La)
+#   c. 9–12:  La (3) Si Do# Re | Mi Re Do# La Re (2) | Sol Mi Fa La Sol Fa | Do (pedal, con saltos de 8.ª)
+#   c. 13–16: Re Do Sib Sol Fa# Re | Sol La Sib Sol (silencio) Sib | Do Sib La Fa Mi Do
+#             | Fa Sol La Fa (silencio) Fa
+#   c. 17–22: Sol La Sib La Sol Mi | Fa Do# Re Mi Fa Fa# | Sol Mi Fa Do# Re Sol | La (3) Do# (3)
+#             | Re Sol# La (4) | Re (6)
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB4"
+slug = "pieza-sb4"
+plantilla = "violin-piano"
+estilo = "barroco"
+caracter = "movimiento lento grave y noble, de canto sostenido"
+tonalidad = "re menor"
+compas = "3/2"
+tempo = 54                           # negra = 54 (blanca ≈ 27): lento y amplio
+unidad_tempo = "4"
+anacrusa = false                     # el c. 1 es completo; sin introducción
+duracion_min = 2.4                   # 22 compases × 6 negras ÷ 54
+compases_totales = 22
+recurso_firma = "Bajo continuo que camina en negras (por grados, con la sensible a menudo en el bajo) bajo voces interiores tenidas con retardos ligados; ritmo armónico de casi un acorde por negra, que se detiene en pedales en los puntos de articulación"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un lamento grave y digno, de luto contenido más que de queja"
+narrativa = """
+Movimiento lento barroco para violín y teclado, en compás ternario amplio: una sola línea cantable
+del solista sobre un bajo que camina sin pausa y voces interiores llenas de retardos. La primera
+parte afirma la tónica menor, se inclina hacia la subdominante, la evita con una cadencia rota y se
+detiene en suspenso sobre la dominante. La segunda parte parte de ese suspenso, cierra pronto en la
+tónica y se abre hacia la luz del relativo mayor, que se oscurece enseguida; una secuencia
+descendente atraviesa la subdominante y el relativo, y desde ahí una subida larga y obstinada,
+con el color sombrío del Mi bemol, lleva al punto más tenso y, por fin, a una cadencia final
+grave y sin consuelo.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 17
+descripcion = "Arranque de la subida final: VI6/iv (acorde de Mi bemol sobre Sol, color napolitano) seguido de séptimas disminuidas de iv y de i, con el bajo que sube por grados hacia la tónica; forte, el solista en el agudo del solista (la nota más aguda de la pieza, que ya se ha tocado antes, aquí como meta de una subida por compases); el piano en su registro medio, por debajo del solista, con voces interiores ligadas. La tensión se sostiene en los c. 18–19, que prolongan la tónica con dominantes en primera inversión, y se resuelve en la cadencia de los c. 20–22"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "1.ª parte, frase 1 (c. 1–4): presentación de la tónica; el bajo sube por grados de la tónica a la subdominante y vuelve a bajar; prolongación de la dominante con séptima disminuida sobre la sensible en el bajo (c. 3) y llegada a la tónica en el c. 4, t. 1 sobre un pedal de tónica (cadencia imperfecta: bajo sensible–tónica). En la 2.ª mitad del c. 4 el pedal se convierte en V7/iv y abre la frase siguiente"
+inicio = 1
+fin = 4
+tonalidad = "re menor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "i % % V43 i6 ii/o65 | V V42 i6 ii/o7 (de paso) i6 i | V43 iv64 (de paso) viio7 % V65 % | CAI:i (pedal de tónica; arriba, bordadura de viio7 en el t. 1) % % % V7/iv V7/iv (9.ª menor que anticipa el c. 5)"
+melodia = "violin"
+textura = "solista en su registro medio-agudo, siempre por encima del piano; piano: bajo continuo en negras (el c. 1 empieza con una nota larga de tres tiempos), m.d. a dos voces en blancas y negras, en el registro medio, con notas tenidas y retardos ligados; en el c. 4 el bajo tiene un pedal de tónica de compás entero y la m.d. se mueve en terceras y sextas por negras"
+dinamica = "f sostenuto y noble (la única indicación de la fuente), con amplitud; ligero diminuendo al llegar al pedal del c. 4"
+
+[[secciones]]
+id = "A2"
+funcion = "1.ª parte, frase 2 (c. 5–8): tonicización de la subdominante (sol menor) con su séptima semidisminuida, el acorde de Mi bemol y su séptima disminuida; el bajo sube cromáticamente al iv (c. 5) y lo arpegia hacia abajo (c. 6); V7 → VI: cadencia rota en el c. 7, t. 1; el bajo baja por grados y sube por semitono a la dominante, y la 1.ª parte se detiene en una semicadencia (c. 8), sobre un V tenido todo el compás"
+inicio = 5
+fin = 8
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "ii/o7/iv VI6/iv viio7/iv iv (bajo de paso) V/iv V7/iv | iv % iv6 iv V7 (el bajo calla en el 5.º tiempo) % | CR:VI i64 (de paso) ii/o65 % V65/V % | SC:V"
+melodia = "violin"
+textura = "piano: el bajo pasa a moverse en negras y corcheas (c. 5), arpegia el iv hacia el grave con un silencio en el 5.º tiempo (c. 6) y, en el c. 8, arpegia el acorde de dominante en negras con saltos de octava; m.d. a dos voces, notas tenidas con retardos; en el c. 8, un acorde tenido todo el compás bajo la nota larga del solista"
+dinamica = "f que se recoge en el c. 5; crescendo en el c. 6 hacia el V7; p súbito en la cadencia rota del c. 7; diminuendo hasta la semicadencia del c. 8, tenida"
+sorpresa = "Cadencia rota (V7 → VI) en el c. 7, t. 1, donde se espera la tónica: la frase se alarga y acaba en suspenso sobre la dominante"
+
+[[secciones]]
+id = "B1"
+funcion = "2.ª parte, frase 1 (c. 9–10): arranca en la dominante; el bajo sube por grados desde la dominante hasta el 6.º grado (c. 9–10) con V/V y V65 de por medio, y vuelve a bajar a la dominante; cadencia perfecta en la tónica a mitad del c. 10 (t. 5). Frase breve que confirma la tónica antes de abandonarla"
+inicio = 9
+fin = 10
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "V % % V43/V V65 i | V43 % (bajo de paso) V65 V (apoyatura 6–5 arriba) CAP:i %"
+melodia = "violin"
+textura = "piano: bajo en negras que sube por grados (el c. 9 empieza con una nota larga de tres tiempos); m.d. con una voz grave tenida (la quinta del acorde, casi pedal interior) y otra que se mueve en negras; registro medio-grave, dejando espacio al solista"
+dinamica = "p al empezar la 2.ª parte, crescendo con la subida del bajo; mf en la cadencia del c. 10"
+
+[[secciones]]
+id = "B2"
+funcion = "2.ª parte, frase 2 (c. 11–12): giro al relativo mayor (fa mayor) por su dominante en inversiones; el c. 11 alterna V y I por negras; semicadencia en fa (c. 12, t. 1) con un pedal de dominante que, en la 2.ª mitad del compás, se oscurece (el Mi bemol entra sobre el bajo de Do: ii/o65 de sol menor) y lleva a sol menor sin cadenciar en fa"
+inicio = 11
+fin = 12
+tonalidad = "fa mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V43 V6 I I6 V43 I | SC:V % % % ii/o65/ii (pivote hacia sol menor) %"
+melodia = "violin"
+textura = "piano: bajo en negras por terceras y grados (c. 11) y pedal de dominante con salto de octava (c. 12); m.d. con una voz interior tenida todo el c. 11 y una superior en negras; en el c. 12, acorde tenido que cambia de color en el 5.º tiempo"
+dinamica = "mf, más luminoso; en el c. 12, p súbito cuando el acorde se oscurece"
+sorpresa = "La dominante del relativo mayor no resuelve: sobre el mismo bajo entra el Mi bemol y la música cae a sol menor (c. 12, t. 5)"
+
+[[secciones]]
+id = "B3"
+funcion = "2.ª parte, secuencia descendente por tono, eslabón 1 (c. 13–14) en sol menor (iv): un compás de dominante en inversiones (V7–V42–i6–i–V6–V7) y cadencia perfecta en sol menor en el c. 14, t. 1, que se prolonga medio compás; el piano calla en el 5.º tiempo y en el 6.º entra la dominante del eslabón siguiente"
+inicio = 13
+fin = 14
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "V7 V42 i6 i V6 V7 | CAP:i viio6 (de paso) i6 i % (silencio del piano: solo el solista) V42/VII"
+melodia = "violin"
+textura = "piano: bajo en negras que dibuja el acorde con saltos amplios (de 7.ª y de octava), m.d. a dos voces en negras y blancas; en el c. 14, un tiempo de silencio del piano entero (5.º tiempo) en el que solo suena el solista"
+dinamica = "mf; pequeño regulador < > en cada compás de la secuencia"
+
+[[secciones]]
+id = "B4"
+funcion = "2.ª parte, secuencia descendente por tono, eslabón 2 (c. 15–16): el mismo modelo un tono más bajo, en fa mayor (III): dominante en inversiones, cadencia perfecta en fa en el c. 16, t. 1, silencio del piano en el 5.º tiempo y, en el 6.º, V7/IV, que abre la subida final"
+inicio = 15
+fin = 16
+tonalidad = "fa mayor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "V7 V42 I6 I V6 V7 | CAP:I viio6 (de paso) I6 I % (silencio del piano: solo el solista) V7/IV"
+melodia = "violin"
+textura = "la misma textura del eslabón anterior, un tono más baja: bajo en negras con saltos amplios, m.d. a dos voces, y el tiempo de silencio del piano en el c. 16, t. 5"
+dinamica = "algo menos que el eslabón anterior (eco), mp; crescendo en el 6.º tiempo del c. 16 hacia la subida"
+
+[[secciones]]
+id = "C1"
+funcion = "2.ª parte, subida final (c. 17–19): vuelta a re menor por la región de iv; el V7/IV del c. 16 resuelve de forma inesperada en el acorde de Mi bemol sobre Sol (VI6/iv, color napolitano), seguido de séptimas disminuidas; luego la tónica se prolonga dos compases con dominantes en inversión (V65, viio65) y el bajo sube por grados con la sensible en el bajo; el solista sube compás a compás hasta el agudo; el c. 19 acaba en ii/o65, predominante de la cadencia"
+inicio = 17
+fin = 19
+tonalidad = "re menor"
+cadencia_final = "-"
+tension = 8
+armonia = "VI6/iv (clímax; color napolitano) viio65/iv iv6 viio6/iv iv viio65 | i6 V65 i viio6 i6 V65/iv | iv viio65 i6 V65 i ii/o65"
+melodia = "violin"
+textura = "piano: bajo en negras por grados y terceras, con la sensible (Do#) en el bajo en cada compás; m.d. a dos voces en negras y blancas, con retardos ligados, en el registro medio, siempre por debajo del solista, que se escapa hacia el agudo"
+dinamica = "f desde el c. 17, sostenido y amplio; se mantiene en los c. 18–19, con crescendo hacia el final del c. 19"
+
+[[secciones]]
+id = "C2"
+funcion = "cadencia final (c. 20–22): dominante prolongada (V7, V, V6–V65 con 9.ª menor y apoyaturas en la m.d.), llegada a la tónica en el c. 21, t. 1, séptima disminuida de V y dominante con 4.ª suspendida durante dos tiempos (4–3) antes del V7; cadencia perfecta en la tónica menor (c. 22), tenida todo el compás"
+inicio = 20
+fin = 22
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "V7 % V V6 V65 (9.ª menor) V65 (apoyatura 6–5) | i viio7/V V (4.ª suspendida, 4–3) % V7 % | CAP:i"
+melodia = "violin"
+textura = "piano: el bajo se ensancha (dominante de tres tiempos y sensible de tres tiempos en el c. 20; tónica, sensible de la dominante y dominante de cuatro tiempos en el c. 21; tónica de compás entero en el c. 22); m.d. con retardos 7–6 y apoyaturas en dos voces; en el c. 21, t. 3, el violín toca un acorde de tres notas (V con la 4.ª suspendida); acorde final de tónica menor, sin tercera de Picardía, tenido"
+dinamica = "f que se recoge; poco rit. en el c. 21; final tenido, sin diminuendo excesivo (grave, no apagado)"

@@ -1,0 +1,14 @@
+{
+ "encargo": "neoclasico",
+ "id": "real:handel-gavotte-sol",
+ "compases_cambiados": [
+  "24",
+  "25",
+  "26",
+  "36",
+  "37",
+  "38"
+ ],
+ "cambios": "Cambios: c. 24–26 y su repetición literal en c. 36–38 (6 compases en total). En el original, la mano derecha de estos compases era el punto más débil de la pieza. Tenía díadas absurdas: unísonos como [A3 A3], [B3 B3] y [C#4 C#4], y un [C#3 D4] que choca sin función. Estaba metida en el registro grave, encima de la mano izquierda, y no tenía una línea melódica clara.",
+ "intento": 1
+}

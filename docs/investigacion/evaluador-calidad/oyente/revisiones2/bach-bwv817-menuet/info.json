@@ -1,0 +1,12 @@
+{
+ "id": "bach-bwv817-menuet",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "17",
+  "19",
+  "20",
+  "21"
+ ],
+ "cambios": "Cambios: c. 17 (m.i.): se sustituye el silencio por un arpegio B2–F#3–B3, que asienta la tonicización de si mayor al comienzo de la sección central y da peso a la entrada del contraste. c. 19 (m.i.): se añade un bajo cromático ascendente A2–B2–B#2, por movimiento contrario a la escala descendente de la melodía. Este bajo prepara la llegada a C# (c. 20) como dominante de do# menor y evita el hueco textural. c. 20 (m.d.): el salto torpe B#4→A5 se reemplaza por un arpegio ascendente de B#dim7 (B#4–D#5–F#5–A5) que resuelve por grados (G#5–F#5) hacia el E5 del c. 21. Así la melodía gana dirección y el clímax de la frase queda mejor preparado. c. 21 (m.i.): se añade C#3–G#3–E3, que confirma la llegada a do# menor y enlaza por cuarta con el A3 del c. 22. La reexposición de este pasaje (cc. 33–37) se deja intacta como variante más desnuda.",
+ "intento": 1
+}

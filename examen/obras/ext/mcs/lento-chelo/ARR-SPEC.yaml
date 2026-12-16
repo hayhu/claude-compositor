@@ -1,0 +1,142 @@
+# ARR-SPEC del encargo «lento-chelo» rellenada siguiendo mc-workflow S0–S5 (15-12-2026).
+# Skills cargadas, en orden: mc-workflow → mc-form → mc-development → mc-melody → mc-harmony (+ reference §7)
+#   → mc-modulation (+ reference §2.8–2.10) → mc-counterpoint → mc-arrangement-arch → mc-texture-layering
+#   → mc-orchestration (+ reference §2.1–2.3 cuerda, reference-keyboard-harp §3 piano) → mc-symbolic-score
+#   → mc-ai-tell-audit (S7).
+# Encargo: Lento cantabile (nocturno o romanza) para violonchelo y piano; re menor, 6/8, negra con puntillo = 50,
+#   sin anacrusa, 36–44 compases; ternaria breve: A 16, B ~12 en fa mayor o sol menor, A' variada que cierra en la
+#   tónica; el violonchelo canta, el piano acompaña y conversa; estilo romántico; introducción de 2 compases como mucho.
+
+spec_version: "1.0"
+
+meta:
+  title: "Romanza en re menor (mcs)"
+  style_layer: ""
+  style_layers: []
+  fusion_note: ""
+  key: "D minor"
+  mode: "eólico con V armónico"
+  meter: "6/8"
+  tempo: 50                      # negra con puntillo
+  target_duration: "1:41"        # 42 compases x 2 pulsos / 50 x 60 = 100,8 s
+  deliverable: [abc, midi, musicxml]
+  upstream:
+    brief: "examen/obras/ext/encargos-ext.md, encargo lento-chelo"
+    lyrics: {}
+    picture: {}
+
+intent:
+  one_thing: "Una pregunta que se canta tres veces en voz baja y solo la tercera se queda en paz: el violonchelo sube desde abajo y cae en suspiro."
+  reference_pair:
+    - {track: "Fauré - Élégie op. 24 (violonchelo y piano)", borrow: "solo la mano izquierda en arpegio de corcheas por debajo del violonchelo en la cuerda Re, y el silencio de la mano derecha al principio"}
+    - {track: "Chaikovski - Romanza op. 51 n.º 5 / Nocturno op. 19 n.º 4 (arr. violonchelo)", borrow: "solo la sección central en el relativo mayor con la melodía alta en la cuerda La y acordes que laten por debajo"}
+  listener_situation: "escucha atenta, sala pequeña, primera audición; tiene que poder tararear la célula de 3 notas que sube"
+  emotional_arc:
+    - {section: Intro, mood: "noche quieta, solo el arpegio", value: 2}
+    - {section: A,     mood: "pregunta en voz baja; la napolitana oscurece", value: 3}
+    - {section: B,     mood: "se abre a fa mayor y sube hasta romper (cima re5, c. 28)", value: 7}
+    - {section: A2,    mood: "vuelve la pregunta, ahora acompañada por una voz arriba", value: 4}
+    - {section: Outro, mood: "giro: la tercera de picardía, paz", value: 2}
+
+material:
+  motif: "Célula de compás entero larga-media-corta (negra con puntillo, negra, corchea) que sube una 4.ª justa y luego un grado (la3-re4-mi4) y cae en suspiro por grados al compás siguiente (fa4-mi4-re4). Contorno +4 +1 | +1 -1 -1 (en semitonos de grado: +5 +2 +1 -1 -2)."
+  motif_abc: "L:1/8\nA,3 D2 E | F3 E2 D"
+  character: "cantabile, a media voz, suspiro descendente"
+  stated_in: [A]
+  development_mode: "加工处理 (elaboración del motivo) en A y A2; 对比 (contraste por inversión rítmica) en B"
+
+form:
+  - {id: Intro, name: "Intro",  bars: 2,  start_bar: 1,  harmony: "|i |iv i |", harmony_letters: "|Dm |Gm/D Dm |", melody_register: "低", development: new, energy: 2, events: [piano_izq_in], note: "Key=D. Solo la mano izquierda en arpegio; iv/i sobre pedal de re (mismo gesto que el Outro: espejo)"}
+  - {id: A,     name: "Verse",  bars: 16, start_bar: 3,  harmony: "|i |bVI V7 |iv V7 |i |bVI iv |ii V7 |i V7/V |V |i |bVI V7/iv |iv |bII V7 |i V7 |bVI iv |i V7 |i bVII7 |", harmony_letters: "|Dm |Bb A7 |Gm A7 |Dm |Bb Gm |Em7b5 A7 |Dm/F E7 |A |Dm |Bb D7 |Gm |Eb/G A7 |Dm/A A7 |Bb Gm |Dm/A A7 |Dm C7 |", melody_register: "中", development: "statement (8) + repeat+vary (8)", energy: 3, events: [cello_in, piano_der_in_c11], note: "Key=D. Período: antecedente c. 3-10 a semicadencia (c. 10); consecuente c. 11-18: V7/iv (c. 12), napolitana Eb/G -> A7 (c. 14), cadencia rota A7 -> Bb (c. 15-16, V en estado fundamental) y extensión hasta la cadencia perfecta (c. 18); C7 = bVII7 = V7 de fa (bisagra)"}
+  - {id: B,     name: "Bridge", bars: 12, start_bar: 19, harmony: "|I |IV V7 |iii vi |ii V7 |I V7/IV |IV iv |ii V7 |I V7/ii |ii V7 |IV |vii V7/vi |V7/vi |", harmony_letters: "|F |Bb C7 |Am Dm |Gm7 C7 |F F7/Eb |Bb Bbm7 |Gm7 C7 |F D7 |Gm C7 |Bb |Em7b5 A7 |A7 |", melody_register: "高", development: "contrast (rhythmic inversion) + sequence + fragment", energy: 7, events: [], note: "Key=F. Entrada en corte (técnica 05 de mc-modulation: C7 = bVII de re = V de fa, c. 18); colores fuera de tono F7/Eb, Bbm7 (mixtura), D7; cima re5 en c. 28 sobre IV; vuelta planificada: IV de fa = bVI de re (bisagra) -> ii-V de re (Em7b5 A7), c. 29-30"}
+  - {id: A2,    name: "Verse",  bars: 8,  start_bar: 31, harmony: "|i |iv V7 |iv V7 |i i |bVI iv |bII V7 |i V7 |i |", harmony_letters: "|Dm |Gm/Bb A7 |Gm A7 |Dm Dm/C |Bb Gm |Eb/G A7 |Dm/A A7 |Dm |", melody_register: "中", development: "recap (dynamic) + counterpoint", energy: 4, events: [], note: "Key=D. Recap dinámico y reducido (8 en vez de 16): la melodía del antecedente con armonía oscurecida (Gm/Bb, bajo de lamento re-do, napolitana antes) y contralínea del piano en blancas con puntillo arriba (contrario y complementario en ritmo)"}
+  - {id: Outro, name: "Outro",  bars: 4,  start_bar: 39, harmony: "|i |bVI i |iv i |I |", harmony_letters: "|Dm |Bb/D Dm |Gm/D Dm |D |", melody_register: "低", development: "recap (literal head) + augment", energy: 2, events: [piano_arpegio_out], note: "Key=D. Espejo de la Intro (iv/i sobre pedal de re); la mano derecha canta la cabeza del motivo una octava arriba; el violonchelo baja la-sib-la-sol-fa-re; tercera de picardía"}
+
+arrangement:
+  roster:
+    - {id: cello, instrument: "violonchelo solista, arco, cuerdas Re y La en A/B; Sol y Do solo en el Outro", midi: {program: 42, bank: 0, channel: 1}, role: "旋律", band: "re3–re5 (A: la3–sib4; B: mi4–re5)", entry: A, exit: end, note: "calla en la Intro y en los finales de frase (c. 10, 18, 30, 38) para que conteste el piano"}
+    - {id: piano_der, instrument: "piano, mano derecha", midi: {program: 0, bank: 0, channel: 2}, role: "记忆点 + 和声铺底 + 对位", band: "fa3–fa5", entry: A, exit: end, note: "calla en Intro y antecedente salvo el gancho; acordes a contratiempo arriba (c. 11-18), acordes que laten por debajo del violonchelo (B), contralínea arriba (A2)"}
+    - {id: piano_izq, instrument: "piano, mano izquierda", midi: {program: 0, bank: 0, channel: 2}, role: "低频 + 律动", band: "sib1–sib3", entry: Intro, exit: end, note: "arpegio de corcheas en Intro/A/A2; bajo largo en B; pedal de re sin arpegio en el Outro"}
+  depth_map: {cello: 前景, piano_der: 中景, piano_izq: 后景}
+  bass_kick_relation: {mode: "n/a", detail: "sin batería"}
+  spectrum_budget:
+    - {band: "150-400 Hz (re3-sol4)", owner: cello, competitors: [piano_izq], resolution: "错开音区: el arpegio de la izquierda no pasa de fa3/sib3 mientras el violonchelo canta en la3–sib4"}
+    - {band: "400-1000 Hz", owner: cello, competitors: [piano_der], resolution: "错开音区 + 让位: en A la derecha va arriba (re5-sol5) y a contratiempo; en B late por debajo (fa3-re4) y el violonchelo sube a la cuerda La"}
+  energy_curve: {Intro: 2, A: 3, B: 7, A2: 4, Outro: 2}
+  subtraction_events:
+    - {at: {section: A, bar_offset: 0}, what: "la mano derecha calla 8 compases (solo el gancho en c. 10)", why: "que el violonchelo exponga el tema solo sobre el arpegio; la entrada de la derecha en c. 11 es el primer aumento de densidad"}
+    - {at: {section: Outro, bar_offset: 0}, what: "se acaba el arpegio de la izquierda: quinta re-la tenida", why: "vaciar para el final en espejo; el violonchelo baja solo"}
+  hooks:
+    vocal_hook: {where: "", shape: ""}
+    arrangement_hook:
+      what: "respuesta de tres corcheas del piano en el hueco de fin de frase del violonchelo (mi5-do#5-la4 en c. 10); vuelve en c. 18 (sol5-mi5-do5, bisagra a fa), c. 30 (sol5-mi5-do#5) y c. 38 cambiada (en terceras y sextas)"
+      first_at: A
+      recurs_at: [A, B, A2]
+      abc: "L:1/8\nz3 e ^c A"
+  groove:
+    feel: "6/8 lento, straight"
+    push_pull:
+      - {part: cello, offset_ms: 0, note: "la salida simbólica se cuantiza al convertir (ver exención 11)"}
+    fill_policy:
+      bars: []
+      rationale: "sin batería: no hay fills (exención 10)"
+
+vocal: {}
+
+mix_intent:
+  mood: "íntimo, nocturno, el violonchelo cerca y el piano detrás"
+  sound_stage: [{id: cello, pan: 10, depth: 前景}, {id: piano_der, pan: -10, depth: 中景}, {id: piano_izq, pan: -10, depth: 后景}]
+  ducking_map:
+    - {section: B, who_yields: piano_der, band: "400-1000 Hz", to: cello}
+  dynamics:
+    target_DR_dB: 14
+    notes: ["la cima de B (c. 28, f) debe quedar >= 8 dB por encima de la Intro y el Outro (pp)"]
+  width_map: {Intro: estrecho, A: medio, B: ancho, A2: medio, Outro: estrecho}
+  loudness_target: "-18 LUFS integrated"
+
+render:
+  suno: {style_prompt: "", exclude: [], knobs: {model: "", weirdness: "", style_influence: ""}}
+  yue: {abc: "", genre_tags: "", structure: [], ref_audio: null}
+  midi:
+    instrument_map: {cello: {name: "GM Cello", program: 42, bank: 0, channel: 1}, piano_der: {name: "GM Acoustic Grand", program: 0, bank: 0, channel: 2}, piano_izq: {name: "GM Acoustic Grand", program: 0, bank: 0, channel: 2}}
+  musicxml: {lead_sheet: false, parts: [cello, piano_der, piano_izq]}
+  chordpro: {transpose: 0}
+
+checks:
+  self_audit:
+    - "#1 intent: cuatro campos; reference_pair = 2, cada uno con 'borrow' concreto y distinto -> OK"
+    - "#2 start_bar encadenados 1, 3, 19, 31, 39 (+4 = 43 = fin) -> OK"
+    - "#3 Intro = 2, B = 12, Outro = 4 no son múltiplos de 8 -> OK"
+    - "#4 claves de energy_curve == ids de form (Intro, A, B, A2, Outro) -> OK"
+    - "#5 la energía baja de B (7) a A2 (4) y al Outro (2) -> OK"
+    - "#6 subtraction_events = 2 -> OK"
+    - "#7 todos con entry; ninguno sale antes de end -> FALLO corregido: ver exención 7"
+    - "#8 arrangement_hook.what no vacío -> OK"
+    - "#9 A trae bII (napolitana Eb/G), V7/iv (D7) y V7/V (E7); B trae F7/Eb, Bbm7 (mixtura) y D7 -> OK"
+    - "#10 fill_policy vacío -> EXENCIÓN (sin batería)"
+    - "#11 push_pull sin offset distinto de 0 -> EXENCIÓN (la conversión a LilyPond cuantiza)"
+    - "#12 width_map con 3 valores -> OK"
+    - "#13 style_prompt vacío -> EXENCIÓN (entrega simbólica)"
+    - "#14 100,8 s frente a 1:41 -> OK"
+    - "#15, #16 sin voz -> se saltan"
+    - "#17 un solo estilo -> no aplica"
+    - "#18 motif, stated_in y development llenos; new solo en Intro (1 de 5); recap en A2 y Outro -> OK"
+    - "#19 cifrados ASCII del conjunto cerrado (m, 7, m7, m7b5, /bajo) -> OK"
+    - "#20 key 'D minor'; nombres de sección del conjunto cerrado (A y A2 = Verse, B = Bridge); at estructurado -> OK con exención de nomenclatura"
+    - "[x] one_thing es una frase"
+    - "[x] los dos referentes prestan cosas distintas (textura de A; sección central de B)"
+    - "[x] el gancho se tararea sin partitura (tres corcheas que bajan en el hueco)"
+    - "[x] B en registro alto (cuerda La) frente a A medio (cuerda Re)"
+    - "[x] silencio a propósito: la mano derecha calla 8 compases; el violonchelo calla en cada fin de frase"
+    - "[x] contraste A/B en 4 de 6 elementos (mc-form): registro, densidad, punto de arranque de la frase (a contratiempo), carácter rítmico (corta-corta-larga frente a larga-media-corta)"
+    - "[x] mc-melody: ningún salto mayor de 6.ª dentro de frase; cima única re5 en c. 28 (28/42 = 0,67); ámbito re3–re5 = 2 octavas; cierres: c. 10 en 5.º grado (5–8), c. 18 y c. 38 en tónica (1–4), final en re3 (1)"
+    - "[x] mc-harmony: dominantes secundarias 4 en ~60 acordes; cadencia rota con V en estado fundamental (c. 15-16); napolitana como II cadencial"
+    - "[x] mc-counterpoint en A2: contralínea en blancas con puntillo contra corcheas (densidad), movimiento contrario en c. 31 y c. 35 (2 de 4 ejes)"
+  exemptions:
+    - {lint: 7, reason: "el encargo es un dúo que acaba con los dos instrumentos; la salida temprana la hace un papel, no un instrumento: el arpegio de la mano izquierda se retira en el Outro (c. 39) y la derecha calla en Intro y antecedente"}
+    - {lint: 10, reason: "pieza sin batería: no hay fills"}
+    - {lint: 11, reason: "notas_a_ly cuantiza; el rubato lo pone el intérprete, no el MIDI"}
+    - {lint: 13, reason: "entrega simbólica (ABC -> notas.json -> LilyPond); no se compila prompt de Suno"}
+    - {lint: 20, reason: "nombres pop forzados por el conjunto cerrado: A y A' del encargo = Verse (ids A y A2), B = Bridge; la letra queda en el id"}
+
+messages: []

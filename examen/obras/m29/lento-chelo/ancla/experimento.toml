@@ -1,0 +1,46 @@
+# Ancla del tema (eleg.ancla, elegir-versiones.md §8), m29 lento-chelo.
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar <este fichero> <destino fuera de la obra>
+semilla = 20261216
+
+[[tema]]
+id = "tema-a"
+ly = "examen/obras/m29/lento-chelo/candidatos/tema-a.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-b"
+ly = "examen/obras/m29/lento-chelo/candidatos/tema-b.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-c"
+ly = "examen/obras/m29/lento-chelo/candidatos/tema-c.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "d774"
+corpus = "ancla-schubert-d774"
+tramos = [[9, 20], [22, 25]]
+
+[[tema]]
+id = "bwv1031-2"
+corpus = "ancla-bach-bwv1031-2"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "lento-6-8-menor"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["tema-a", "tema-b", "tema-c"]
+anclas = ["d774", "bwv1031-2"]
+encargo = "Tema lento y cantable en 6/8, modo menor (nocturno, barcarola o siciliana); los primeros 16 compases. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

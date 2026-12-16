@@ -1,0 +1,24 @@
+# Resultados generados
+salida/
+
+# Binarios descargados (FluidSynth, SoundFonts)
+tools/
+
+__pycache__/
+
+# Partituras descargadas (PDF y .ly originales del repertorio de referencia)
+repertorio/fuentes/
+
+# Copias convertidas (convert-ly) de las fuentes del corpus H8: se regeneran con
+# python repertorio/corpus/preparar_fuentes.py
+repertorio/corpus/fuentes-convertidas/
+
+# Fuentes de Tobis Notenarchiv (CC BY-NC-SA 4.0: no libres; se descargan en local, ver fuente.md de cada carpeta)
+docs/investigacion/evaluador-calidad/revisiones-autor/bach-*/*.zip
+docs/investigacion/evaluador-calidad/revisiones-autor/bach-*/*.mid
+docs/investigacion/evaluador-calidad/amt/eventos-autor.json
+
+# Configuración local y secretos
+.env
+.env.*
+.claude/settings.local.json

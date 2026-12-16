@@ -1,0 +1,2014 @@
+# Corpus ampliado: la lista de partida de repertorio/corpus/tuberia.py (docs/investigacion/corpus-ampliado.md).
+#
+# Una [[obra]] por movimiento: id, mutopia (número de piece-info.cgi), carpeta (en repertorio/fuentes/),
+# partitura (n.º de \score de la fuente, desde 1, sin contar las solo-MIDI), inst (plantilla de
+# pentagramas de tuberia.PLANTILLAS), titulo, compositor, caracter (lento | moderado | rapido),
+# tipo (género o danza), tempo (indicación y metrónomo de referencia) y tempo_negra (negras por
+# minuto; si se omite, el metrónomo de la fuente). Opcionales: fichero (el .ly principal de la
+# fuente), tonalidad y pulso (si no, los deduce la tubería), nombres (los pentagramas a mano),
+# compases, descartar = "motivo".
+
+[[obra]]
+id = "beethoven-op47-1"
+mutopia = 922
+carpeta = "beethoven-op47-1"
+inst = "vn-pf"
+titulo = "Sonata para violín y piano n.º 9 op. 47 «Kreutzer», I. Adagio sostenuto – Presto"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto"
+tempo_negra = 264
+tonalidad = "la menor"
+
+[[obra]]
+id = "beethoven-op30-2-1"
+mutopia = 945
+carpeta = "beethoven-op30-2-1"
+inst = "vn-pf"
+titulo = "Sonata para violín y piano n.º 7 op. 30 n.º 2, I. Allegro con brio"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro con brio"
+tempo_negra = 144
+
+[[obra]]
+id = "beethoven-op69-1"
+mutopia = 683
+carpeta = "beethoven-op69-1"
+inst = "vc-pf"
+titulo = "Sonata para violonchelo y piano n.º 3 op. 69, I. Allegro ma non tanto"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Allegro ma non tanto"
+tempo_negra = 132
+
+[[obra]]
+id = "beethoven-op69-3"
+mutopia = 685
+carpeta = "beethoven-op69-3"
+inst = "vc-pf"
+titulo = "Sonata para violonchelo y piano n.º 3 op. 69, III. Adagio cantabile – Allegro vivace"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro vivace"
+tempo_negra = 152
+tonalidad = "la mayor"
+
+[[obra]]
+id = "beethoven-op66"
+mutopia = 1008
+carpeta = "beethoven-op66"
+inst = "vc-pf"
+titulo = "12 Variaciones sobre «Ein Mädchen oder Weibchen» op. 66, violonchelo y piano"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Allegretto"
+tempo_negra = 104
+
+[[obra]]
+id = "mozart-k379-adagio"
+mutopia = 571
+carpeta = "mozart-k379"
+partitura = 1
+inst = "vn-pf"
+titulo = "Sonata para violín y piano K. 379, I. Adagio"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio"
+tempo_negra = 50
+
+[[obra]]
+id = "mozart-k379-allegro"
+mutopia = 571
+carpeta = "mozart-k379"
+partitura = 2
+inst = "vn-pf"
+titulo = "Sonata para violín y piano K. 379, I. Allegro"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 168
+
+[[obra]]
+id = "mozart-k379-tema"
+mutopia = 571
+carpeta = "mozart-k379"
+partitura = 3
+inst = "vn-pf"
+titulo = "Sonata para violín y piano K. 379, II. Tema con variaciones: Andantino cantabile"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Andantino cantabile"
+tempo_negra = 80
+# La última barra del violín es «:|.» y la del piano «|.», con el calderón de final: es una errata de
+# la fuente, no una repetición de la coda (correccion-corpus.md)
+repeticiones_barras = false
+
+[[obra]]
+id = "mozart-k478-1"
+mutopia = 499
+carpeta = "mozart-k478"
+partitura = 1
+inst = "cuarteto-pf"
+titulo = "Cuarteto con piano n.º 1 K. 478, I. Allegro"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 144
+
+[[obra]]
+id = "mozart-k478-2"
+mutopia = 499
+carpeta = "mozart-k478"
+partitura = 2
+inst = "cuarteto-pf"
+titulo = "Cuarteto con piano n.º 1 K. 478, II. Andante"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante"
+tempo_negra = 72
+
+[[obra]]
+id = "mozart-k478-3"
+mutopia = 499
+carpeta = "mozart-k478"
+partitura = 3
+inst = "cuarteto-pf"
+titulo = "Cuarteto con piano n.º 1 K. 478, III. Rondo: Allegro moderato"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Allegro moderato"
+tempo_negra = 120
+
+[[obra]]
+id = "bach-bwv1017-1"
+mutopia = 1733
+carpeta = "bach-bwv1017"
+partitura = 1
+inst = "vn-pf"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, I. Largo"
+compositor = "J. S. Bach"
+caracter = "lento"
+tipo = "siciliana"
+tempo = "Largo"
+tempo_negra = 40
+
+[[obra]]
+id = "bach-bwv1017-2"
+mutopia = 1733
+carpeta = "bach-bwv1017"
+partitura = 2
+inst = "vn-pf"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, II. Allegro"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "fuga"
+tempo = "Allegro"
+tempo_negra = 120
+
+[[obra]]
+id = "bach-bwv1017-3"
+mutopia = 1733
+carpeta = "bach-bwv1017"
+partitura = 3
+inst = "vn-pf"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, III. Adagio"
+compositor = "J. S. Bach"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio"
+tempo_negra = 50
+
+[[obra]]
+id = "bach-bwv1017-4"
+mutopia = 1733
+carpeta = "bach-bwv1017"
+partitura = 4
+inst = "vn-pf"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, IV. Allegro"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 132
+
+[[obra]]
+id = "handel-hwv361-1"
+mutopia = 652
+carpeta = "handel-hwv361"
+partitura = 1
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 361, I. Andante (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante"
+tempo_negra = 72
+
+[[obra]]
+id = "handel-hwv361-2"
+mutopia = 652
+carpeta = "handel-hwv361"
+partitura = 2
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 361, II. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 126
+
+[[obra]]
+id = "handel-hwv361-3"
+mutopia = 652
+carpeta = "handel-hwv361"
+partitura = 3
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 361, III. Adagio (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio"
+tempo_negra = 54
+descartar = "el Adagio de HWV 361 es una transición de 5 compases hacia el final, no un movimiento autónomo"
+
+[[obra]]
+id = "handel-hwv361-4"
+mutopia = 652
+carpeta = "handel-hwv361"
+partitura = 4
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 361, IV. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "rapido"
+tipo = "giga"
+tempo = "Allegro"
+tempo_negra = 132
+
+[[obra]]
+id = "handel-hwv370-1"
+mutopia = 654
+carpeta = "handel-hwv370"
+partitura = 1
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 370, I. Adagio (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio"
+tempo_negra = 56
+
+[[obra]]
+id = "handel-hwv370-2"
+mutopia = 654
+carpeta = "handel-hwv370"
+partitura = 2
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 370, II. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 126
+
+[[obra]]
+id = "handel-hwv370-3"
+mutopia = 654
+carpeta = "handel-hwv370"
+partitura = 3
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 370, III. Largo (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Largo"
+tempo_negra = 46
+
+[[obra]]
+id = "handel-hwv370-4"
+mutopia = 654
+carpeta = "handel-hwv370"
+partitura = 4
+inst = "vn-pf"
+titulo = "Sonata para violín y bajo continuo HWV 370, IV. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+caracter = "rapido"
+tipo = "giga"
+tempo = "Allegro"
+tempo_negra = 132
+
+[[obra]]
+id = "mendelssohn-op19-5"
+mutopia = 989
+carpeta = "mendelssohn-op19-5"
+inst = "pf"
+titulo = "Canciones sin palabras op. 19, n.º 5 (Piano agitato)"
+compositor = "F. Mendelssohn"
+caracter = "rapido"
+tipo = "cancion-sin-palabras"
+tempo = "Piano agitato"
+tempo_negra = 150
+
+[[obra]]
+id = "mendelssohn-op19-6"
+mutopia = 1679
+carpeta = "mendelssohn-op19-6"
+inst = "pf"
+titulo = "Canciones sin palabras op. 19, n.º 6, Venetianisches Gondellied"
+compositor = "F. Mendelssohn"
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Andante sostenuto"
+tempo_negra = 69
+
+[[obra]]
+id = "mendelssohn-op30-6"
+mutopia = 1741
+carpeta = "mendelssohn-op30-6"
+inst = "pf"
+titulo = "Canciones sin palabras op. 30, n.º 6, Venetianisches Gondellied"
+compositor = "F. Mendelssohn"
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Allegretto tranquillo"
+tempo_negra = 78
+
+[[obra]]
+id = "mendelssohn-op53-5"
+mutopia = 592
+carpeta = "mendelssohn-op53-5"
+inst = "pf"
+titulo = "Canciones sin palabras op. 53, n.º 5, Volkslied"
+compositor = "F. Mendelssohn"
+caracter = "rapido"
+tipo = "cancion-sin-palabras"
+tempo = "Allegro con fuoco"
+tempo_negra = 132
+
+[[obra]]
+id = "mendelssohn-op85-1"
+mutopia = 1744
+carpeta = "mendelssohn-op85-1"
+inst = "pf"
+titulo = "Canciones sin palabras op. 85, n.º 1"
+compositor = "F. Mendelssohn"
+caracter = "lento"
+tipo = "cancion-sin-palabras"
+tempo = "Andante espressivo"
+tempo_negra = 72
+tonalidad = "fa mayor"
+
+[[obra]]
+id = "mendelssohn-op102-3"
+mutopia = 589
+carpeta = "mendelssohn-op102-3"
+inst = "pf"
+titulo = "Canciones sin palabras op. 102, n.º 3"
+compositor = "F. Mendelssohn"
+caracter = "rapido"
+tipo = "cancion-sin-palabras"
+tempo = "Presto"
+tempo_negra = 168
+
+[[obra]]
+id = "schumann-op15-1"
+mutopia = 354
+carpeta = "schumann-op15-1"
+inst = "pf"
+titulo = "Kinderszenen op. 15, n.º 1, Von fremden Ländern und Menschen"
+compositor = "R. Schumann"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 108
+
+[[obra]]
+id = "schumann-op15-2"
+mutopia = 355
+carpeta = "schumann-op15-2"
+inst = "pf"
+titulo = "Kinderszenen op. 15, n.º 2, Curiose Geschichte"
+compositor = "R. Schumann"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 112
+
+[[obra]]
+id = "schumann-op15-3"
+mutopia = 365
+carpeta = "schumann-op15-3"
+inst = "pf"
+titulo = "Kinderszenen op. 15, n.º 3, Hasche-Mann"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 138
+tonalidad = "si menor"
+
+[[obra]]
+id = "schumann-op15-4"
+mutopia = 366
+carpeta = "schumann-op15-4"
+inst = "pf"
+titulo = "Kinderszenen op. 15, n.º 4, Bittendes Kind"
+compositor = "R. Schumann"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 69
+
+[[obra]]
+id = "schumann-op15-5"
+mutopia = 372
+carpeta = "schumann-op15-5"
+inst = "pf"
+titulo = "Kinderszenen op. 15, n.º 5, Glückes genug"
+compositor = "R. Schumann"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 132
+
+[[obra]]
+id = "schumann-op15-6"
+mutopia = 374
+carpeta = "schumann-op15-6"
+inst = "pf"
+titulo = "Kinderszenen op. 15, n.º 6, Wichtige Begebenheit"
+compositor = "R. Schumann"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 138
+
+[[obra]]
+id = "schumann-op15-7"
+mutopia = 504
+carpeta = "schumann-op15-7"
+inst = "pf"
+titulo = "Kinderszenen op. 15, n.º 7, Träumerei"
+compositor = "R. Schumann"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 100
+
+[[obra]]
+id = "schumann-op68-1"
+mutopia = 647
+carpeta = "schumann-op68-1"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 1, Melodie"
+compositor = "R. Schumann"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 96
+
+[[obra]]
+id = "schumann-op68-2"
+mutopia = 650
+carpeta = "schumann-op68-2"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 2, Soldatenmarsch"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "marcha"
+tempo = "—"
+tempo_negra = 126
+
+[[obra]]
+id = "schumann-op68-3"
+mutopia = 651
+carpeta = "schumann-op68-3"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 3, Trällerliedchen"
+compositor = "R. Schumann"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 80
+
+[[obra]]
+id = "schumann-op68-6"
+mutopia = 687
+carpeta = "schumann-op68-6"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 6, Armes Waisenkind"
+compositor = "R. Schumann"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 76
+
+[[obra]]
+id = "schumann-op68-7"
+mutopia = 691
+carpeta = "schumann-op68-7"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 7, Jägerliedchen"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 138
+
+[[obra]]
+id = "schumann-op68-8"
+mutopia = 655
+carpeta = "schumann-op68-8"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 8, Wilder Reiter"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 138
+tonalidad = "la menor"
+
+[[obra]]
+id = "schumann-op68-10"
+mutopia = 659
+carpeta = "schumann-op68-10"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 10, Fröhlicher Landmann"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 120
+
+[[obra]]
+id = "schumann-op68-11"
+mutopia = 783
+carpeta = "schumann-op68-11"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 11, Sicilianisch"
+compositor = "R. Schumann"
+caracter = "moderado"
+tipo = "siciliana"
+tempo = "—"
+tempo_negra = 92
+
+[[obra]]
+id = "schumann-op68-12"
+mutopia = 784
+carpeta = "schumann-op68-12"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 12, Knecht Ruprecht"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 144
+
+[[obra]]
+id = "schumann-op68-16"
+mutopia = 676
+carpeta = "schumann-op68-16"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 16, Erster Verlust"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 120
+
+[[obra]]
+id = "schumann-op68-18"
+mutopia = 663
+carpeta = "schumann-op68-18"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 18, Schnitterliedchen"
+compositor = "R. Schumann"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 104
+
+[[obra]]
+id = "schumann-op68-26"
+mutopia = 788
+carpeta = "schumann-op68-26"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 26, (sin título, «* * *»)"
+compositor = "R. Schumann"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 72
+
+[[obra]]
+id = "schumann-op28-2"
+mutopia = 314
+carpeta = "schumann-op28-2"
+inst = "pf"
+titulo = "Tres romanzas op. 28, n.º 2 (Einfach)"
+compositor = "R. Schumann"
+caracter = "lento"
+tipo = "romanza"
+tempo = "Einfach"
+tempo_negra = 72
+nombres = ["piano-der", "piano-med", "piano-izq"]
+melodia = ["piano-med"]
+bajo = ["piano-izq"]
+
+[[obra]]
+id = "grieg-op12-7"
+mutopia = 2194
+carpeta = "grieg-op12-7"
+inst = "pf"
+titulo = "Piezas líricas op. 12, n.º 7, Albumblad"
+compositor = "E. Grieg"
+caracter = "moderado"
+tipo = "pieza-lirica"
+tempo = "Allegretto e dolce"
+tempo_negra = 96
+
+[[obra]]
+id = "grieg-op46-2-pf"
+mutopia = 246
+carpeta = "grieg-op46-2-pf"
+inst = "pf"
+titulo = "Peer Gynt, suite n.º 1 op. 46, n.º 2, La muerte de Aase (piano)"
+compositor = "E. Grieg"
+caracter = "lento"
+tipo = "pieza-lirica"
+tempo = "Andante doloroso"
+tempo_negra = 50
+tonalidad = "si menor"
+
+[[obra]]
+id = "grieg-op46-4-pf"
+mutopia = 1888
+carpeta = "grieg-op46-4-pf"
+inst = "pf"
+titulo = "Peer Gynt, suite n.º 1 op. 46, n.º 4, En la gruta del rey de la montaña (piano)"
+compositor = "E. Grieg"
+caracter = "rapido"
+tipo = "marcha"
+tempo = "Alla marcia e molto marcato"
+tempo_negra = 138
+
+[[obra]]
+id = "grieg-op54-3"
+mutopia = 2014
+carpeta = "grieg-op54-3"
+inst = "pf"
+titulo = "Piezas líricas op. 54, n.º 3, Troldtog"
+compositor = "E. Grieg"
+caracter = "rapido"
+tipo = "pieza-lirica"
+tempo = "Allegro moderato"
+tempo_negra = 132
+
+[[obra]]
+id = "grieg-op65-6"
+mutopia = 781
+carpeta = "grieg-op65-6"
+inst = "pf"
+titulo = "Piezas líricas op. 65, n.º 6, Día de bodas en Troldhaugen"
+compositor = "E. Grieg"
+caracter = "rapido"
+tipo = "marcha"
+tempo = "Tempo di marcia un poco vivace"
+tempo_negra = 116
+
+[[obra]]
+id = "grieg-op73-7"
+mutopia = 1628
+carpeta = "grieg-op73-7"
+inst = "pf"
+titulo = "Piezas líricas op. 73, n.º 7, Lualåt"
+compositor = "E. Grieg"
+caracter = "moderado"
+tipo = "pieza-lirica"
+tempo = ""
+tempo_negra = 108
+
+[[obra]]
+id = "chaikovski-op37-1"
+mutopia = 1171
+carpeta = "chaikovski-op37-1"
+inst = "pf"
+titulo = "Las estaciones op. 37a, n.º 1, Enero: Junto al fuego"
+compositor = "P. I. Chaikovski"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Moderato semplice, ma espressivo"
+tempo_negra = 72
+
+[[obra]]
+id = "chaikovski-op37-2"
+mutopia = 1398
+carpeta = "chaikovski-op37-2"
+inst = "pf"
+titulo = "Las estaciones op. 37a, n.º 2, Febrero: Carnaval"
+compositor = "P. I. Chaikovski"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro giusto"
+tempo_negra = 132
+
+[[obra]]
+id = "chaikovski-op37-8"
+mutopia = 803
+carpeta = "chaikovski-op37-8"
+inst = "pf"
+titulo = "Las estaciones op. 37a, n.º 8, Agosto: La siega"
+compositor = "P. I. Chaikovski"
+caracter = "rapido"
+tipo = "scherzo"
+tempo = "Allegro vivace"
+tempo_negra = 168
+
+[[obra]]
+id = "chaikovski-op39-1"
+mutopia = 2032
+carpeta = "chaikovski-op39-1"
+inst = "pf"
+titulo = "Álbum para la juventud op. 39, n.º 1, Oración de la mañana"
+compositor = "P. I. Chaikovski"
+caracter = "lento"
+tipo = "coral"
+tempo = "Andante"
+tempo_negra = 60
+
+[[obra]]
+id = "chaikovski-op39-5"
+mutopia = 1806
+carpeta = "chaikovski-op39-5"
+inst = "pf"
+titulo = "Álbum para la juventud op. 39, n.º 5, Marcha de los soldados de madera"
+compositor = "P. I. Chaikovski"
+caracter = "moderado"
+tipo = "marcha"
+tempo = "Moderato"
+tempo_negra = 116
+
+[[obra]]
+id = "chaikovski-op39-16"
+mutopia = 2080
+carpeta = "chaikovski-op39-16"
+inst = "pf"
+titulo = "Álbum para la juventud op. 39, n.º 16, Vieja canción francesa"
+compositor = "P. I. Chaikovski"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Moderato"
+tempo_negra = 88
+
+[[obra]]
+id = "chaikovski-op59"
+mutopia = 341
+carpeta = "chaikovski-op59"
+inst = "pf"
+titulo = "Dumka op. 59"
+compositor = "P. I. Chaikovski"
+caracter = "moderado"
+tipo = "dumka"
+tempo = "Andantino cantabile"
+tempo_negra = 80
+
+[[obra]]
+id = "chopin-op6-1"
+mutopia = 1687
+carpeta = "chopin-op6-1"
+inst = "pf"
+titulo = "Mazurca op. 6, n.º 1"
+compositor = "F. Chopin"
+caracter = "moderado"
+tipo = "mazurca"
+tempo = "Mazurka"
+tempo_negra = 132
+
+[[obra]]
+id = "chopin-op33-1"
+mutopia = 1682
+carpeta = "chopin-op33-1"
+inst = "pf"
+titulo = "Mazurca op. 33, n.º 1"
+compositor = "F. Chopin"
+caracter = "moderado"
+tipo = "mazurca"
+tempo = "Mesto"
+tempo_negra = 112
+
+[[obra]]
+id = "chopin-op9-1"
+mutopia = 582
+carpeta = "chopin-op9-1"
+inst = "pf"
+titulo = "Nocturno op. 9, n.º 1"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Larghetto"
+tempo_negra = 116
+
+[[obra]]
+id = "chopin-op9-2"
+mutopia = 1590
+carpeta = "chopin-op9-2"
+inst = "pf"
+titulo = "Nocturno op. 9, n.º 2"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Andante"
+tempo_negra = 66
+
+[[obra]]
+id = "chopin-op27-2"
+mutopia = 486
+carpeta = "chopin-op27-2"
+inst = "pf"
+titulo = "Nocturno op. 27, n.º 2"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Lento sostenuto"
+tempo_negra = 50
+
+[[obra]]
+id = "chopin-op72-1"
+mutopia = 509
+carpeta = "chopin-op72-1"
+inst = "pf"
+titulo = "Nocturno op. 72, n.º 1"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Andante"
+tempo_negra = 69
+
+[[obra]]
+id = "chopin-op28-3"
+mutopia = 2159
+carpeta = "chopin-op28-3"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 3"
+compositor = "F. Chopin"
+caracter = "rapido"
+tipo = "preludio"
+tempo = "Vivace"
+tempo_negra = 168
+
+[[obra]]
+id = "chopin-op28-4"
+mutopia = 468
+carpeta = "chopin-op28-4"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 4"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "preludio"
+tempo = "Largo"
+tempo_negra = 60
+
+[[obra]]
+id = "chopin-op28-6"
+mutopia = 469
+carpeta = "chopin-op28-6"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 6"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "preludio"
+tempo = "Lento assai"
+tempo_negra = 66
+
+[[obra]]
+id = "chopin-op28-7"
+mutopia = 470
+carpeta = "chopin-op28-7"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 7"
+compositor = "F. Chopin"
+caracter = "moderado"
+tipo = "mazurca"
+tempo = "Andantino"
+tempo_negra = 80
+
+[[obra]]
+id = "chopin-op28-15"
+mutopia = 471
+carpeta = "chopin-op28-15"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 15"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "preludio"
+tempo = "Sostenuto"
+tempo_negra = 66
+
+[[obra]]
+id = "chopin-op28-16"
+mutopia = 2176
+carpeta = "chopin-op28-16"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 16"
+compositor = "F. Chopin"
+caracter = "rapido"
+tipo = "preludio"
+tempo = "Presto con fuoco"
+tempo_negra = 216
+
+[[obra]]
+id = "chopin-op28-20"
+mutopia = 472
+carpeta = "chopin-op28-20"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 20"
+compositor = "F. Chopin"
+caracter = "lento"
+tipo = "preludio"
+tempo = "Largo"
+tempo_negra = 50
+
+[[obra]]
+id = "chopin-op28-24"
+mutopia = 2221
+carpeta = "chopin-op28-24"
+inst = "pf"
+titulo = "Preludio op. 28, n.º 24"
+compositor = "F. Chopin"
+caracter = "rapido"
+tipo = "preludio"
+tempo = "Allegro appassionato"
+tempo_negra = 120
+
+[[obra]]
+id = "chopin-op64-1"
+mutopia = 483
+carpeta = "chopin-op64-1"
+inst = "pf"
+titulo = "Vals op. 64, n.º 1 («del minuto»)"
+compositor = "F. Chopin"
+caracter = "rapido"
+tipo = "vals"
+tempo = "Molto vivace"
+tempo_negra = 216
+
+[[obra]]
+id = "chopin-op69-2"
+mutopia = 511
+carpeta = "chopin-op69-2"
+inst = "pf"
+titulo = "Vals op. 69, n.º 2"
+compositor = "F. Chopin"
+caracter = "moderado"
+tipo = "vals"
+tempo = "Moderato"
+tempo_negra = 138
+# El \repeat volta solo está en la voz de espaciadores (global); las notas escriben la segunda parte
+# una vez con las dos casillas seguidas. Se toca: c. 0–64 (con la 1.ª casilla), c. 33–63 y c. 65–145
+# (correccion-corpus.md; numeración plegada, c. 0 = la anacrusa)
+tramos_compases = [[0, 64], [33, 63], [65, 145]]
+
+[[obra]]
+id = "chopin-op66"
+mutopia = 1693
+carpeta = "chopin-op66"
+inst = "pf"
+titulo = "Fantasía-impromptu op. 66"
+compositor = "F. Chopin"
+caracter = "rapido"
+tipo = "impromptu"
+tempo = "Allegro agitato"
+tempo_negra = 168
+
+[[obra]]
+id = "chopin-op10-12"
+mutopia = 743
+carpeta = "chopin-op10-12"
+inst = "pf"
+titulo = "Estudio op. 10, n.º 12 («Revolucionario»)"
+compositor = "F. Chopin"
+caracter = "rapido"
+tipo = "estudio"
+tempo = "Allegro con fuoco"
+tempo_negra = 152
+
+[[obra]]
+id = "chopin-op10-5"
+mutopia = 926
+carpeta = "chopin-op10-5"
+inst = "pf"
+titulo = "Estudio op. 10, n.º 5"
+compositor = "F. Chopin"
+caracter = "rapido"
+tipo = "estudio"
+tempo = "Vivace"
+tempo_negra = 232
+descartar = 'la fuente usa sintaxis de LilyPond anterior a 2.10 (\context Voice = "x" sin música, seguido de \override) que convert-ly no traduce; dos intentos'
+
+[[obra]]
+id = "schubert-d780-3"
+mutopia = 1023
+carpeta = "schubert-d780-3"
+inst = "pf"
+titulo = "Momento musical op. 94 (D 780), n.º 3"
+compositor = "F. Schubert"
+caracter = "moderado"
+tipo = "danza"
+tempo = "Allegro moderato"
+tempo_negra = 104
+tonalidad = "fa menor"
+
+[[obra]]
+id = "schubert-d899-1"
+mutopia = 1192
+carpeta = "schubert-d899-1"
+inst = "pf"
+titulo = "Impromptu op. 90 (D 899), n.º 1"
+compositor = "F. Schubert"
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegro molto moderato"
+tempo_negra = 120
+
+[[obra]]
+id = "schubert-d899-2"
+mutopia = 1551
+carpeta = "schubert-d899-2"
+inst = "pf"
+titulo = "Impromptu op. 90 (D 899), n.º 2"
+compositor = "F. Schubert"
+caracter = "rapido"
+tipo = "impromptu"
+tempo = "Allegro"
+tempo_negra = 176
+
+[[obra]]
+id = "schubert-d899-3"
+mutopia = 1193
+carpeta = "schubert-d899-3"
+inst = "pf"
+titulo = "Impromptu op. 90 (D 899), n.º 3"
+compositor = "F. Schubert"
+caracter = "lento"
+tipo = "impromptu"
+tempo = "Andante"
+tempo_negra = 80
+
+[[obra]]
+id = "schubert-d899-4"
+mutopia = 1552
+carpeta = "schubert-d899-4"
+inst = "pf"
+titulo = "Impromptu op. 90 (D 899), n.º 4"
+compositor = "F. Schubert"
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegretto"
+tempo_negra = 144
+
+[[obra]]
+id = "schubert-d935-1"
+mutopia = 1194
+carpeta = "schubert-d935-1"
+inst = "pf"
+titulo = "Impromptu op. 142 (D 935), n.º 1"
+compositor = "F. Schubert"
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegro moderato"
+tempo_negra = 120
+
+[[obra]]
+id = "schubert-d935-2"
+mutopia = 1195
+carpeta = "schubert-d935-2"
+inst = "pf"
+titulo = "Impromptu op. 142 (D 935), n.º 2"
+compositor = "F. Schubert"
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegretto"
+tempo_negra = 96
+
+[[obra]]
+id = "schubert-d935-3"
+mutopia = 1721
+carpeta = "schubert-d935-3"
+inst = "pf"
+titulo = "Impromptu op. 142 (D 935), n.º 3"
+compositor = "F. Schubert"
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Andante"
+tempo_negra = 88
+
+[[obra]]
+id = "schubert-d935-4"
+mutopia = 1689
+carpeta = "schubert-d935-4"
+inst = "pf"
+titulo = "Impromptu op. 142 (D 935), n.º 4"
+compositor = "F. Schubert"
+caracter = "rapido"
+tipo = "impromptu"
+tempo = "Allegro scherzando"
+tempo_negra = 108
+
+[[obra]]
+id = "beethoven-woo59"
+mutopia = 931
+carpeta = "beethoven-woo59"
+inst = "pf"
+titulo = "Bagatela WoO 59 «Para Elisa»"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "bagatela"
+tempo = "Poco moto"
+tempo_negra = 66
+
+[[obra]]
+id = "beethoven-op2-1-1"
+mutopia = 1211
+carpeta = "beethoven-op2-1-1"
+inst = "pf"
+titulo = "Sonata para piano n.º 1 op. 2 n.º 1, I. Allegro"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 216
+
+[[obra]]
+id = "beethoven-op2-1-2"
+mutopia = 2070
+carpeta = "beethoven-op2-1-2"
+inst = "pf"
+titulo = "Sonata para piano n.º 1 op. 2 n.º 1, II. Adagio"
+compositor = "L. van Beethoven"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio"
+tempo_negra = 50
+descartar = 'la fuente define su propia función \shapeII para otra versión de LilyPond y falla en 2.24 (error de tipos en los argumentos); dos intentos'
+
+[[obra]]
+id = "beethoven-op2-1-3"
+mutopia = 1276
+carpeta = "beethoven-op2-1-3"
+inst = "pf"
+titulo = "Sonata para piano n.º 1 op. 2 n.º 1, III. Menuetto: Allegretto"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto"
+tempo_negra = 144
+
+[[obra]]
+id = "beethoven-op2-1-4"
+mutopia = 1277
+carpeta = "beethoven-op2-1-4"
+inst = "pf"
+titulo = "Sonata para piano n.º 1 op. 2 n.º 1, IV. Prestissimo"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Prestissimo"
+tempo_negra = 208
+
+[[obra]]
+id = "beethoven-op10-2-1"
+mutopia = 992
+carpeta = "beethoven-op10-2-1"
+inst = "pf"
+titulo = "Sonata para piano n.º 6 op. 10 n.º 2, I. Allegro"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 152
+
+[[obra]]
+id = "beethoven-op13-2"
+mutopia = 295
+carpeta = "beethoven-op13-2"
+inst = "pf"
+titulo = "Sonata para piano n.º 8 op. 13 «Patética», II. Adagio cantabile"
+compositor = "L. van Beethoven"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio cantabile"
+tempo_negra = 34
+
+[[obra]]
+id = "beethoven-op49-1-1"
+mutopia = 912
+carpeta = "beethoven-op49-1-1"
+inst = "pf"
+titulo = "Sonata para piano n.º 19 op. 49 n.º 1, I. Andante"
+compositor = "L. van Beethoven"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante"
+tempo_negra = 60
+
+[[obra]]
+id = "beethoven-op49-1-2"
+mutopia = 913
+carpeta = "beethoven-op49-1-2"
+inst = "pf"
+titulo = "Sonata para piano n.º 19 op. 49 n.º 1, II. Rondo: Allegro"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro"
+tempo_negra = 168
+
+[[obra]]
+id = "beethoven-op49-2-2"
+mutopia = 777
+carpeta = "beethoven-op49-2-2"
+inst = "pf"
+titulo = "Sonata para piano n.º 20 op. 49 n.º 2, II. Tempo di Menuetto"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Tempo di Menuetto"
+tempo_negra = 120
+
+[[obra]]
+id = "beethoven-op57-3"
+mutopia = 937
+carpeta = "beethoven-op57-3"
+inst = "pf"
+titulo = "Sonata para piano n.º 23 op. 57 «Appassionata», III. Allegro ma non troppo – Presto"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro ma non troppo"
+tempo_negra = 152
+
+[[obra]]
+id = "beethoven-op79-1"
+mutopia = 955
+carpeta = "beethoven-op79-1"
+inst = "pf"
+titulo = "Sonata para piano n.º 25 op. 79, I. Presto alla tedesca"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "danza-alemana"
+tempo = "Presto alla tedesca"
+tempo_negra = 240
+
+[[obra]]
+id = "beethoven-op79-2"
+mutopia = 956
+carpeta = "beethoven-op79-2"
+inst = "pf"
+titulo = "Sonata para piano n.º 25 op. 79, II. Andante"
+compositor = "L. van Beethoven"
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Andante"
+tempo_negra = 75
+
+[[obra]]
+id = "beethoven-op90-2"
+mutopia = 909
+carpeta = "beethoven-op90-2"
+inst = "pf"
+titulo = "Sonata para piano n.º 27 op. 90, II. Nicht zu geschwind und sehr singbar vorgetragen"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Nicht zu geschwind"
+tempo_negra = 100
+
+[[obra]]
+id = "beethoven-op129"
+mutopia = 498
+carpeta = "beethoven-op129"
+inst = "pf"
+titulo = "Rondo a capriccio op. 129 «La furia por el penique perdido»"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro vivace"
+tempo_negra = 152
+
+[[obra]]
+id = "beethoven-op31-2-2"
+mutopia = 1510
+carpeta = "beethoven-op31-2-2"
+inst = "pf"
+titulo = "Sonata para piano n.º 17 op. 31 n.º 2 «La tempestad», II. Adagio"
+compositor = "L. van Beethoven"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio"
+tempo_negra = 50
+
+[[obra]]
+id = "mozart-k331-tema"
+mutopia = 614
+carpeta = "mozart-k331-tema"
+inst = "pf"
+titulo = "Sonata para piano K. 331, I. Tema: Andante grazioso"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "variaciones"
+tempo = "Andante grazioso"
+tempo_negra = 69
+
+[[obra]]
+id = "mozart-k331-menuetto"
+mutopia = 613
+carpeta = "mozart-k331-menuetto"
+inst = "pf"
+titulo = "Sonata para piano K. 331, II. Menuetto"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Menuetto"
+tempo_negra = 126
+
+[[obra]]
+id = "mozart-k545-1"
+mutopia = 998
+carpeta = "mozart-k545-1"
+inst = "pf"
+titulo = "Sonata para piano K. 545, I. Allegro"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 132
+
+[[obra]]
+id = "mozart-k545-2"
+mutopia = 1007
+carpeta = "mozart-k545-2"
+inst = "pf"
+titulo = "Sonata para piano K. 545, II. Andante"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante"
+tempo_negra = 80
+
+[[obra]]
+id = "mozart-k545-3"
+mutopia = 1027
+carpeta = "mozart-k545-3"
+inst = "pf"
+titulo = "Sonata para piano K. 545, III. Rondo: Allegretto"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Allegretto"
+tempo_negra = 116
+
+[[obra]]
+id = "mozart-k457-1"
+mutopia = 356
+carpeta = "mozart-k457-1"
+inst = "pf"
+titulo = "Sonata para piano K. 457, I. Molto allegro"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Molto allegro"
+tempo_negra = 168
+
+[[obra]]
+id = "mozart-k457-3"
+mutopia = 358
+carpeta = "mozart-k457-3"
+inst = "pf"
+titulo = "Sonata para piano K. 457, III. Allegro assai"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro assai"
+tempo_negra = 200
+
+[[obra]]
+id = "mozart-k397"
+mutopia = 2034
+carpeta = "mozart-k397"
+inst = "pf"
+titulo = "Fantasía en re menor K. 397"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "fantasia"
+tempo = "Andante – Adagio – Allegretto"
+tempo_negra = 56
+
+[[obra]]
+id = "haydn-hobxvi27-1"
+mutopia = 185
+carpeta = "haydn-hobxvi27-1"
+inst = "pf"
+titulo = "Sonata para piano Hob. XVI:27, I. Allegro con brio"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro con brio"
+tempo_negra = 160
+
+[[obra]]
+id = "haydn-hobxvi27-2"
+mutopia = 186
+carpeta = "haydn-hobxvi27-2"
+inst = "pf"
+titulo = "Sonata para piano Hob. XVI:27, II. Menuetto"
+compositor = "J. Haydn"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Menuetto"
+tempo_negra = 120
+# Menuetto da capo: la fuente acaba en el trío y no escribe «Trio» ni «Fine» (correccion-corpus.md)
+da_capo_bloques = 2
+
+[[obra]]
+id = "haydn-hobxvi27-3"
+mutopia = 187
+carpeta = "haydn-hobxvi27-3"
+inst = "pf"
+titulo = "Sonata para piano Hob. XVI:27, III. Presto"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto"
+tempo_negra = 168
+
+[[obra]]
+id = "brahms-op39-15"
+mutopia = 794
+carpeta = "brahms-op39-15"
+inst = "pf"
+titulo = "Valses op. 39, n.º 15"
+compositor = "J. Brahms"
+caracter = "moderado"
+tipo = "vals"
+tempo = ""
+tempo_negra = 120
+
+[[obra]]
+id = "brahms-op118-2"
+mutopia = 535
+carpeta = "brahms-op118-2"
+inst = "pf"
+titulo = "Seis piezas op. 118, n.º 2, Intermezzo"
+compositor = "J. Brahms"
+caracter = "lento"
+tipo = "intermezzo"
+tempo = "Andante teneramente"
+tempo_negra = 60
+
+[[obra]]
+id = "field-nocturno-h37"
+mutopia = 2137
+carpeta = "field-nocturno-h37"
+inst = "pf"
+titulo = "Nocturno H. 37"
+compositor = "J. Field"
+caracter = "lento"
+tipo = "nocturno"
+tempo = ""
+tempo_negra = 66
+musica = '\new PianoStaff << \new Staff = "rightNotes" \rightNotes \new Staff = "leftNotes" \leftNotes >>'
+
+[[obra]]
+id = "beethoven-op18-4-1"
+mutopia = 790
+carpeta = "beethoven-op18-4-1"
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, I. Allegro ma non tanto"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro ma non tanto"
+tempo_negra = 132
+
+[[obra]]
+id = "beethoven-op18-4-2"
+mutopia = 791
+carpeta = "beethoven-op18-4-2"
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, II. Andante scherzoso quasi Allegretto"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "scherzo"
+tempo = "Andante scherzoso quasi Allegretto"
+tempo_negra = 80
+
+[[obra]]
+id = "beethoven-op18-4-3"
+mutopia = 792
+carpeta = "beethoven-op18-4-3"
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, III. Menuetto: Allegretto"
+compositor = "L. van Beethoven"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto"
+tempo_negra = 138
+
+[[obra]]
+id = "beethoven-op18-4-4"
+mutopia = 793
+carpeta = "beethoven-op18-4-4"
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, IV. Allegro – Prestissimo"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro"
+tempo_negra = 252
+
+[[obra]]
+id = "beethoven-op59-3-2"
+mutopia = 1041
+carpeta = "beethoven-op59-3-2"
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 59 n.º 3, II. Andante con moto quasi Allegretto"
+compositor = "L. van Beethoven"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante con moto quasi Allegretto"
+tempo_negra = 84
+
+[[obra]]
+id = "mozart-k387-1"
+mutopia = 245
+carpeta = "mozart-k387"
+partitura = 1
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 387, I. Allegro vivace assai"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro vivace assai"
+tempo_negra = 144
+
+[[obra]]
+id = "mozart-k387-2"
+mutopia = 245
+carpeta = "mozart-k387"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 387, II. Menuetto: Allegretto"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto"
+tempo_negra = 132
+# Menuetto da capo: la fuente acaba en el trío y no escribe «Trio» ni «Fine» (correccion-corpus.md)
+da_capo_bloques = 2
+
+[[obra]]
+id = "mozart-k387-3"
+mutopia = 245
+carpeta = "mozart-k387"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 387, III. Andante cantabile"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante cantabile"
+tempo_negra = 56
+
+[[obra]]
+id = "mozart-k387-4"
+mutopia = 245
+carpeta = "mozart-k387"
+partitura = 4
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 387, IV. Molto allegro"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "fuga"
+tempo = "Molto allegro"
+tempo_negra = 264
+
+[[obra]]
+id = "mozart-k421-1"
+mutopia = 273
+carpeta = "mozart-k421"
+partitura = 1
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 421, I. Allegro moderato"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Allegro moderato"
+tempo_negra = 104
+
+[[obra]]
+id = "mozart-k421-2"
+mutopia = 273
+carpeta = "mozart-k421"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 421, II. Andante"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante"
+tempo_negra = 56
+
+[[obra]]
+id = "mozart-k421-3"
+mutopia = 273
+carpeta = "mozart-k421"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 421, III. Menuetto: Allegretto"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto"
+tempo_negra = 132
+# Menuetto da capo: la fuente acaba en el trío y no escribe «Trio» ni «Fine» (correccion-corpus.md)
+da_capo_bloques = 2
+
+[[obra]]
+id = "mozart-k421-4"
+mutopia = 273
+carpeta = "mozart-k421"
+partitura = 4
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 421, IV. Allegretto ma non troppo"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Allegretto ma non troppo"
+tempo_negra = 92
+
+[[obra]]
+id = "haydn-op76-2-1"
+mutopia = 384
+carpeta = "haydn-op76"
+partitura = 1
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», I. Allegro"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 144
+fichero = "op76-n3-lys/op76-n3-lys/2/score.ly"
+
+[[obra]]
+id = "haydn-op76-2-2"
+mutopia = 384
+carpeta = "haydn-op76"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», II. Andante o più tosto allegretto"
+compositor = "J. Haydn"
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Andante o più tosto allegretto"
+tempo_negra = 88
+fichero = "op76-n3-lys/op76-n3-lys/2/score.ly"
+
+[[obra]]
+id = "haydn-op76-2-3"
+mutopia = 384
+carpeta = "haydn-op76"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», III. Menuetto: Allegro ma non troppo"
+compositor = "J. Haydn"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro ma non troppo"
+tempo_negra = 138
+fichero = "op76-n3-lys/op76-n3-lys/2/score.ly"
+# Menuetto da capo: la fuente acaba en el trío y no escribe «Trio» ni «Fine» (correccion-corpus.md)
+da_capo_bloques = 2
+
+[[obra]]
+id = "haydn-op76-2-4"
+mutopia = 384
+carpeta = "haydn-op76"
+partitura = 4
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», IV. Finale: Vivace assai"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Vivace assai"
+tempo_negra = 152
+fichero = "op76-n3-lys/op76-n3-lys/2/score.ly"
+
+[[obra]]
+id = "haydn-op76-3-1"
+mutopia = 385
+carpeta = "haydn-op76"
+partitura = 1
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», I. Allegro"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 132
+fichero = "op76-n3-lys/op76-n3-lys/3/score.ly"
+
+[[obra]]
+id = "haydn-op76-3-2"
+mutopia = 385
+carpeta = "haydn-op76"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», II. Poco adagio, cantabile"
+compositor = "J. Haydn"
+caracter = "lento"
+tipo = "variaciones"
+tempo = "Poco adagio, cantabile"
+tempo_negra = 54
+fichero = "op76-n3-lys/op76-n3-lys/3/score.ly"
+
+[[obra]]
+id = "haydn-op76-3-3"
+mutopia = 385
+carpeta = "haydn-op76"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», III. Menuetto: Allegro"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "minueto"
+tempo = "Allegro"
+tempo_negra = 168
+fichero = "op76-n3-lys/op76-n3-lys/3/score.ly"
+# Menuetto da capo: la fuente acaba en el trío y no escribe «Trio» ni «Fine» (correccion-corpus.md)
+da_capo_bloques = 2
+
+[[obra]]
+id = "haydn-op76-3-4"
+mutopia = 385
+carpeta = "haydn-op76"
+partitura = 4
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», IV. Finale: Presto"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto"
+tempo_negra = 280
+fichero = "op76-n3-lys/op76-n3-lys/3/score.ly"
+
+[[obra]]
+id = "schubert-d703"
+mutopia = 1196
+carpeta = "schubert-d703"
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda n.º 12 D 703 «Quartettsatz»"
+compositor = "F. Schubert"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro assai"
+tempo_negra = 144
+tonalidad = "do menor"
+
+[[obra]]
+id = "mozart-k525-1"
+mutopia = 900
+carpeta = "mozart-k525-1"
+inst = "cuarteto"
+titulo = "Eine kleine Nachtmusik K. 525, I. Allegro"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro"
+tempo_negra = 138
+musica = '\nomidi \mvtOne'
+
+[[obra]]
+id = "bach-bwv1007-1"
+mutopia = 517
+carpeta = "bach-bwv1007"
+partitura = 1
+inst = "vc"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Prélude"
+compositor = "J. S. Bach"
+caracter = "moderado"
+tipo = "preludio"
+tempo = "—"
+tempo_negra = 80
+
+[[obra]]
+id = "bach-bwv1007-2"
+mutopia = 517
+carpeta = "bach-bwv1007"
+partitura = 2
+inst = "vc"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Allemande"
+compositor = "J. S. Bach"
+caracter = "moderado"
+tipo = "alemanda"
+tempo = "—"
+tempo_negra = 72
+
+[[obra]]
+id = "bach-bwv1007-3"
+mutopia = 517
+carpeta = "bach-bwv1007"
+partitura = 3
+inst = "vc"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Courante"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "corrente"
+tempo = "—"
+tempo_negra = 120
+
+[[obra]]
+id = "bach-bwv1007-4"
+mutopia = 517
+carpeta = "bach-bwv1007"
+partitura = 4
+inst = "vc"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Sarabande"
+compositor = "J. S. Bach"
+caracter = "lento"
+tipo = "zarabanda"
+tempo = "—"
+tempo_negra = 54
+
+[[obra]]
+id = "bach-bwv1007-5"
+mutopia = 517
+carpeta = "bach-bwv1007"
+partitura = 5
+inst = "vc"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Menuet I"
+compositor = "J. S. Bach"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "—"
+tempo_negra = 120
+
+[[obra]]
+id = "bach-bwv1007-6"
+mutopia = 517
+carpeta = "bach-bwv1007"
+partitura = 6
+inst = "vc"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Menuet II"
+compositor = "J. S. Bach"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "—"
+tempo_negra = 116
+tonalidad = "sol menor"
+
+[[obra]]
+id = "bach-bwv1007-7"
+mutopia = 517
+carpeta = "bach-bwv1007"
+partitura = 7
+inst = "vc"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Gigue"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "giga"
+tempo = "—"
+tempo_negra = 168
+
+[[obra]]
+id = "bach-bwv1004-alemanda"
+mutopia = 1423
+carpeta = "bach-bwv1004-alemanda"
+inst = "vn"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Allemanda"
+compositor = "J. S. Bach"
+caracter = "moderado"
+tipo = "alemanda"
+tempo = "—"
+tempo_negra = 72
+
+[[obra]]
+id = "bach-bwv1004-zarabanda"
+mutopia = 1427
+carpeta = "bach-bwv1004-zarabanda"
+inst = "vn"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Sarabanda"
+compositor = "J. S. Bach"
+caracter = "lento"
+tipo = "zarabanda"
+tempo = "—"
+tempo_negra = 50
+
+[[obra]]
+id = "bach-bwv1004-giga"
+mutopia = 1428
+carpeta = "bach-bwv1004-giga"
+inst = "vn"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Giga"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "giga"
+tempo = "—"
+tempo_negra = 168
+
+[[obra]]
+id = "bach-bwv1004-chacona"
+mutopia = 1426
+carpeta = "bach-bwv1004-chacona"
+inst = "vn"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Ciaccona"
+compositor = "J. S. Bach"
+caracter = "moderado"
+tipo = "chacona"
+tempo = "—"
+tempo_negra = 60
+
+[[obra]]
+id = "bach-bwv1006-preludio"
+mutopia = 1469
+carpeta = "bach-bwv1006-preludio"
+inst = "vn"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Preludio"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "preludio"
+tempo = "—"
+tempo_negra = 120
+
+[[obra]]
+id = "bach-bwv1006-loure"
+mutopia = 1470
+carpeta = "bach-bwv1006-loure"
+inst = "vn"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Loure"
+compositor = "J. S. Bach"
+caracter = "lento"
+tipo = "loure"
+tempo = "—"
+tempo_negra = 60
+
+[[obra]]
+id = "bach-bwv1006-gavota"
+mutopia = 1471
+carpeta = "bach-bwv1006-gavota"
+inst = "vn"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Gavotte en rondeau"
+compositor = "J. S. Bach"
+caracter = "moderado"
+tipo = "gavota"
+tempo = "—"
+tempo_negra = 112
+
+[[obra]]
+id = "bach-bwv1006-giga"
+mutopia = 1475
+carpeta = "bach-bwv1006-giga"
+inst = "vn"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Gigue"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "giga"
+tempo = "—"
+tempo_negra = 168
+
+[[obra]]
+id = "bach-bwv1001-siciliano"
+mutopia = 1448
+carpeta = "bach-bwv1001-siciliano"
+inst = "vn"
+titulo = "Sonata para violín solo n.º 1 BWV 1001, Siciliana"
+compositor = "J. S. Bach"
+caracter = "lento"
+tipo = "siciliana"
+tempo = "—"
+tempo_negra = 52
+tonalidad = "si bemol mayor"
+
+[[obra]]
+id = "bach-bwv1001-presto"
+mutopia = 1439
+carpeta = "bach-bwv1001-presto"
+inst = "vn"
+titulo = "Sonata para violín solo n.º 1 BWV 1001, Presto"
+compositor = "J. S. Bach"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto"
+tempo_negra = 132
+tonalidad = "sol menor"

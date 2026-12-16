@@ -1,0 +1,13 @@
+{
+ "encargo": "danza-compuesta",
+ "id": "real:schumann-op127-5",
+ "compases_cambiados": [
+  "31",
+  "32",
+  "33",
+  "34",
+  "35"
+ ],
+ "cambios": "Cambios: c. 31–35 (solo la línea del solista; el piano queda intacto). El pasaje más débil era la coda: el solista callaba desde el t. 2 del c. 29 hasta el final, así que la pieza terminaba como un solo de piano. Ahora el c. 30 se mantiene como llamada del piano y el solista responde. **c. 31:** entra sobre la quinta (D5) y acompaña en terceras paralelas la escala con puntillo del piano (B–C–D sobre G–A–B). **c. 32:** sigue en terceras la subida C–D–Eb, con el color de sol menor, y llega a F#5, la sensible, sobre la dominante pedal; así crea tensión hacia el c. 33. **c. 33:** resuelve en G5, baja por el arpegio de tónica y añade la séptima C5 sobre el D7. **c. 34:** la C5 resuelve en B4; el solista sube por el arpegio hasta G5 y baja por F5–E5–D5 sobre el acorde [F A D]/G, prolongando el impulso de giga. **c. 35:** termina en la tercera (B4) en el tiempo fuerte y toca G5 junto con el acorde final sf del piano, de modo que ambos instrumentos cierran juntos.",
+ "intento": 1
+}

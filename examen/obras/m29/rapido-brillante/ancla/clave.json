@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "rondo-2-4",
+  "A": "tema-c",
+  "B": "mozart-k428-4",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p01/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k428-4",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p02/o1": {
+  "grupo": "rondo-2-4",
+  "A": "tema-c",
+  "B": "mozart-k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p02/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k458-4",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p03/o1": {
+  "grupo": "rondo-2-4",
+  "A": "tema-b",
+  "B": "mozart-k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p03/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k458-4",
+  "B": "tema-b",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p04/o1": {
+  "grupo": "rondo-2-4",
+  "A": "tema-a",
+  "B": "mozart-k428-4",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p04/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k428-4",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p05/o1": {
+  "grupo": "rondo-2-4",
+  "A": "tema-b",
+  "B": "mozart-k428-4",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p05/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k428-4",
+  "B": "tema-b",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p06/o1": {
+  "grupo": "rondo-2-4",
+  "A": "tema-a",
+  "B": "mozart-k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p06/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k458-4",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ }
+}

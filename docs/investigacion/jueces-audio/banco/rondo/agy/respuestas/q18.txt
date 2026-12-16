@@ -1,0 +1,58 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza de concierto para violín y piano (de timbre limpio pero claramente muestreado/virtual, con reverberación de sala moderada). Forma: exposición en modo mayor vivo con tema principal A (00:00–00:25) y sección B enérgica en la dominante (00:25–00:46); en lugar de repetir A, entra un puente lírico y ligado (00:47–01:02) que suaviza la tensión y oscurece la armonía hacia un episodio central lento y expresivo en modo menor (01:02–01:22); sigue un desarrollo agitado con arpegios rápidos (01:22–01:36) y una progresión virtuosística ascendente (01:36–01:55) hasta el clímax (01:55–02:08); tras una breve pausa reaparece el tema principal A completo y brillante (02:09–02:27), seguido de una cadencia de violín solo con dobles cuerdas lentas, notas agudas aisladas y pasaje rápido ascendente (02:27–02:47), y una coda luminosa que retoma el motivo inicial antes de los acordes finales (02:47–03:06). Melodía principal: motivo ágil, saltado y rítmico con tres notas repetidas en staccato, salto ascendente y giros rápidos de semicorcheas; su primera cima brillante llega en el registro agudo hacia 00:18–00:22, mientras que la gran cima emocional de la obra ocurre en la nota aguda sostenida del clímax (01:55–02:00). Bajo y acompañamiento: el bajo del piano se mueve con dirección armónica clara (cadencias y modulaciones bien marcadas, nunca estático) y el acompañamiento cambia por sección: acordes rítmicos incisivos en A (00:00), figuraciones arpegiadas activas en B (00:25), acordes quebrados suaves y ondulantes en el puente lírico (00:47), acordes graves y sostenidos en el episodio menor (01:02), textura brillante de arpegios rápidos en el desarrollo (01:22) y silencio total durante la cadencia de violín solo (02:29–02:46). Contraste: muy real entre el carácter saltarín en mayor (00:00–00:46), la transición cantabile (00:47–01:02), el episodio grave y oscuro en menor (01:02–01:22) y la desnudez dramática de la cadencia sola (02:27–02:47). Clímax: en 01:55–02:05, preparado de forma convincente mediante la reactivación rítmica (01:22) y una secuencia ascendente tensa y virtuosística (01:36–01:55) que desemboca en una nota aguda sostenida sobre acordes densos antes de caer a un respiro. Producción aparte: mezcla clara y equilibrada, aunque el violín suena algo uniforme y sintético en ataques y vibrato.",
+    "B": "Misma pieza y exactamente la misma producción virtual/muestreada de violín y piano que A, pero con una variante formal clara en el bloque central-inicial. Forma: abre de forma idéntica con el tema principal A en mayor vivo (00:00–00:25) y la sección B en la dominante (00:25–00:46); sin embargo, en 00:47–00:59 no hay puente lírico sino una reexposición abreviada e inmediata del tema principal A en la tónica, cerrando un bloque de rondó (A–B–A) antes de cortar directamente hacia el episodio lento y oscuro en modo menor (01:00–01:20). A partir de ahí reproduce la misma música que A con unos 2–3 segundos de adelanto: transición agitada con arpegios (01:20–01:34), ascenso secuencial virtuosístico (01:34–01:53), clímax sobre nota aguda sostenida y descenso con pausa (01:53–02:06), nueva vuelta del tema A (02:07–02:24), cadencia de violín solo con dobles cuerdas lentas y ascenso rápido (02:24–02:44) y coda brillante con acordes finales (02:44–03:03). Melodía principal: idéntica idea saltada y rítmica con notas repetidas, oída tres veces (00:00, 00:47 y 02:07), con la misma cima expresiva en el clímax (01:53–01:58). Bajo y acompañamiento: misma movilidad armónica direccional del bajo y cambios de textura por sección, salvo en 00:47–00:59 donde mantiene el acompañamiento rítmico e incisivo del inicio en vez de los arpegios suaves de A. Contraste: el paso en 00:59–01:00 de la cadencia brillante en staccato directamente al episodio solemne en modo menor produce un contraste más brusco y recortado, a costa de perder el respiro lírico intermedio y de repetir el tema A muy pronto dentro del primer minuto. Clímax: idéntica preparación (01:20–01:53) y llegada en 01:53–02:03. Producción: indistinguible de A en timbre, reverberación y mezcla."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:47–01:02 (A) vs 00:47–00:59 (B) — Diferencia compositiva principal: A introduce un puente lírico y ligado sobre acordes quebrados suaves que prepara el modo menor, mientras que B reexpone de inmediato una versión abreviada y viva del tema principal A (esquema A–B–A).",
+    "00:59–01:02 — Transición al episodio menor: en A la armonía se oscurece de forma gradual y orgánica hasta 01:02; en B el cambio desde la cadencia luminosa de A hacia el episodio menor (01:00) es mucho más directo y abrupto.",
+    "01:00–03:06 — El resto de la obra (episodio menor, desarrollo, clímax, recapitulación, cadencia de violín solo y coda) coincide nota por nota entre ambas grabaciones, solo desplazado unos 2–3 segundos antes en B por ser más breve el pasaje de 00:47–00:59; la producción y el sonido son idénticos."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:25 — Tema principal A muy reconocible, ágil y con bajo direccional; asciende al agudo hacia 00:18–00:22.",
+      "00:25–00:46 — Sección B en la dominante con mayor impulso de semicorcheas y acompañamiento más arpegiado.",
+      "00:47–01:02 — Puente lírico legato sobre acordes quebrados del piano que da aire tras el inicio en staccato y prepara con naturalidad el modo menor.",
+      "01:02–01:22 — Episodio lento en modo menor con melodía cantada en registro medio-grave y acordes solemnes.",
+      "01:22–02:08 — Desarrollo agitado y secuencia ascendente tensa (01:36) que desembocan en el clímax agudo sostenido (01:55–02:00) y una pausa clara (02:08).",
+      "02:09–02:27 — Primer regreso completo del tema A, que suena fresco y ganado tras el arco dramático central.",
+      "02:27–03:06 — Cadencia de violín solo con dobles cuerdas lentas y notas aisladas agudas, resuelta en una coda brillante y contundente."
+    ],
+    "B": [
+      "00:00–00:46 — Idéntica exposición del tema A (00:00–00:25) y de la sección B en la dominante (00:25–00:46).",
+      "00:47–00:59 — Reaparición inmediata y abreviada del tema A en staccato, que aporta simetría de rondó pero prolonga el mismo carácter brillante durante casi todo el primer minuto.",
+      "00:59–01:20 — Corte directo al episodio lento en modo menor (01:00), de fuerte contraste pero menos mediado que en A.",
+      "01:20–02:06 — Misma transición agitada, ascenso secuencial (01:34) y clímax agudo sostenido (01:53–01:58).",
+      "02:07–02:24 — Segunda vuelta del tema A (tercera aparición total), ligeramente menos sorpresiva que en A al haberse oído ya en 00:47.",
+      "02:24–03:03 — Idéntica cadencia de violín solo con dobles cuerdas y coda final en mayor, con la misma producción virtual que A."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo compone Claude</title>
+<meta name="claude:search" content="Infografía que explica de forma sencilla cómo funciona un sistema en el que Claude compone música clásica para cuerda y piano. Muestra el recorrido de una obra paso a paso, las herramientas, los jueces que la miden sin oírla y cómo aprende de cada obra. Estilo de papel pautado con tinta negra y acentos bermellón.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121117);--ink:light-dark(#16151c,#efedf5);--soft:light-dark(#5d5b68,#a9a6b6);--line:light-dark(#d9d7e0,#34323f);--acc:#e5432a;--sup:light-dark(#3d3fb8,#8f91ff);--zone:light-dark(#f3f2f8,#1b1a23);--ok:light-dark(#1d7a4f,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:18px;margin:0 0 .3em}
+p{margin:0 0 1em;max-width:68ch}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero svg{width:100%;height:auto;display:block}
+.alt{background:var(--zone)}
+.ink{background:#16151c;color:#efedf5}
+.ink .lead,.ink p{color:#c9c6d6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:28px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:20px}
+.alt .card{background:var(--bg)}
+.card b{color:var(--acc)}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--sup);margin-bottom:6px}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.n{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:700 18px "Playfair Display",serif}
+.steps li.key .n{background:var(--acc);color:#fff}
+.steps p{margin:0;color:var(--soft)}
+.band-bar{margin:30px 0 10px;display:grid;grid-template-columns:1fr 1.2fr 1fr;border-radius:12px;overflow:hidden;font-weight:600;text-align:center}
+.band-bar div{padding:18px 10px}
+.l{background:light-dark(#e6e5ee,#2a2934);color:var(--ink)}
+.m{background:var(--acc);color:#fff}
+.band-cap{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:10px;font-size:14px;color:var(--soft)}
+.band-cap div:nth-child(2){color:var(--ink);font-weight:500}
+.judges{display:grid;gap:14px;margin-top:28px}
+.j{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.j p{margin:0;color:var(--soft)}
+.meter{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.meter span{display:block;height:100%;background:var(--sup)}
+.mlab{font-size:14px;margin-top:6px;color:var(--soft)}
+.loop{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px}
+.loop span{padding:10px 16px;border-radius:999px;border:2px solid #efedf5;font-weight:600}
+.loop i{font-style:normal;color:var(--acc);font-size:22px}
+.ladder{display:grid;gap:10px;margin-top:28px}
+.rung{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center}
+.bar{height:34px;border-radius:8px;background:var(--acc);color:#fff;display:flex;align-items:center;padding:0 12px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden}
+.rung small{font-size:14px;color:var(--soft)}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+.todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:24px}
+.todo div{border-left:4px solid var(--acc);padding:4px 0 4px 16px}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.j{grid-template-columns:1fr}.rung{grid-template-columns:1fr}.band-cap{font-size:13px}}
+</style>
+</head>
+<body>
+
+<section class="band">
+ <div class="in hero">
+  <div>
+   <h1>Cómo compone Claude: con un plano, reglas y jueces que no oyen</h1>
+   <p class="lead">Claude no puede escuchar. Por eso compone como un arquitecto: primero el plano, luego la obra, y cada paso lo comprueban herramientas y jueces independientes. Tú solo escuchas la obra terminada.</p>
+   <p>Escribe para violín, violonchelo y piano en LilyPond, un lenguaje que se convierte en partitura (PDF) y en sonido (MP3) con pianos y cuerdas grabados y una sala de conciertos real.</p>
+  </div>
+  <svg viewBox="0 0 520 360" role="img" aria-label="Un pentagrama con notas que suben hacia un clímax y vuelven, rodeado por una flecha circular de revisión">
+   <g stroke="var(--line)" stroke-width="2">
+    <line x1="20" y1="130" x2="500" y2="130"/><line x1="20" y1="152" x2="500" y2="152"/><line x1="20" y1="174" x2="500" y2="174"/><line x1="20" y1="196" x2="500" y2="196"/><line x1="20" y1="218" x2="500" y2="218"/>
+   </g>
+   <g fill="var(--ink)">
+    <ellipse cx="70" cy="207" rx="13" ry="9" transform="rotate(-20 70 207)"/>
+    <ellipse cx="120" cy="196" rx="13" ry="9" transform="rotate(-20 120 196)"/>
+    <ellipse cx="170" cy="174" rx="13" ry="9" transform="rotate(-20 170 174)"/>
+    <ellipse cx="220" cy="163" rx="13" ry="9" transform="rotate(-20 220 163)"/>
+    <ellipse cx="270" cy="141" rx="13" ry="9" transform="rotate(-20 270 141)"/>
+    <ellipse cx="370" cy="163" rx="13" ry="9" transform="rotate(-20 370 163)"/>
+    <ellipse cx="420" cy="185" rx="13" ry="9" transform="rotate(-20 420 185)"/>
+    <ellipse cx="465" cy="207" rx="13" ry="9" transform="rotate(-20 465 207)"/>
+   </g>
+   <g stroke="var(--ink)" stroke-width="2.5">
+    <line x1="82" y1="203" x2="82" y2="150"/><line x1="132" y1="192" x2="132" y2="139"/><line x1="182" y1="170" x2="182" y2="117"/><line x1="232" y1="159" x2="232" y2="106"/><line x1="282" y1="137" x2="282" y2="84"/><line x1="382" y1="159" x2="382" y2="106"/><line x1="432" y1="181" x2="432" y2="128"/><line x1="477" y1="203" x2="477" y2="150"/>
+   </g>
+   <ellipse cx="320" cy="108" rx="17" ry="12" transform="rotate(-20 320 108)" fill="var(--acc)"/>
+   <line x1="335" y1="103" x2="335" y2="40" stroke="var(--acc)" stroke-width="3"/>
+   <line x1="290" y1="108" x2="350" y2="108" stroke="var(--line)" stroke-width="2"/>
+   <path d="M60 280 C 160 340, 360 340, 460 280" fill="none" stroke="var(--sup)" stroke-width="4"/>
+   <path d="M460 280 l-4 18 l-14 -12 z" fill="var(--sup)"/>
+   <circle cx="260" cy="318" r="26" fill="var(--sup)"/>
+   <path d="M247 318 l9 9 l17 -19" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="in">
+  <h2>Cinco piezas trabajan juntas</h2>
+  <p class="lead">Es un equipo: un director que sigue el método y especialistas a los que consulta o encarga trabajo.</p>
+  <div class="grid">
+   <div class="card"><span class="tag">El director</span><h3>La skill «compositor»</h3><p>Un guion de fases, del encargo a la entrega. Ninguna fase empieza sin que la anterior haya dejado su documento y pasado su control.</p></div>
+   <div class="card"><span class="tag">La biblioteca</span><h3>El oficio escrito</h3><p>Forma, armonía, melodía, bajo, piano, cuerdas y el «ADN» de compositores reales. Antes de cada fase se lee la parte que toca.</p></div>
+   <div class="card"><span class="tag">Las herramientas</span><h3>Taller automático</h3><p>Convierten el texto en partitura y audio, y lo analizan: paralelas, armonía frente al plan, bajo, repeticiones… con límites medidos en <b>unas 190 obras de maestros</b>.</p></div>
+   <div class="card"><span class="tag">Los jueces</span><h3>Miden sin oír</h3><p>Un evaluador numérico, un juez a ciegas que compara dos partituras y un crítico exigente. Ninguno sabe cuál es la obra de Claude.</p></div>
+   <div class="card"><span class="tag">La memoria</span><h3>Lo que aprende</h3><p>Tu gusto (qué obras prefieres y por qué) y los errores que se repiten. Cada obra deja lecciones para la siguiente.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>El recorrido de una obra</h2>
+  <p class="lead">De la idea al MP3, en ocho pasos. Los rojos son donde se decide la calidad.</p>
+  <ol class="steps">
+   <li><div class="n">1</div><div><h3>Encargo</h3><p>Qué obra es: instrumentos, carácter, tonalidad, tempo y duración. Lo que no se fija se sortea, para no repetir siempre lo mismo.</p></div></li>
+   <li><div class="n">2</div><div><h3>Investigación</h3><p>Se eligen obras reales del mismo carácter como modelo (por ejemplo, un vals de Chopin) y se anotan tres técnicas concretas que imitar.</p></div></li>
+   <li class="key"><div class="n">3</div><div><h3>El plano</h3><p>La forma por secciones, dónde está el clímax, los acordes compás a compás y, primero de todo, el dúo de la melodía con el bajo: el bajo tiene que ser una línea con rumbo, no un relleno.</p></div></li>
+   <li class="key"><div class="n">4</div><div><h3>El tema</h3><p>Se escriben tres candidatos distintos y cada uno se enfrenta a ciegas con temas reales del mismo carácter. Si pierde con todos, no se usa aunque sea el mejor de los tres.</p></div></li>
+   <li class="key"><div class="n">5</div><div><h3>Varias versiones enteras</h3><p>Se esbozan dos o tres versiones completas de la obra y los jueces eligen la mejor. Elegir a lo grande funciona; retocar nota a nota, no.</p></div></li>
+   <li><div class="n">6</div><div><h3>Escritura</h3><p>La partitura se escribe sección a sección. Tras cada una, el analizador tiene que dar cero errores antes de seguir.</p></div></li>
+   <li class="key"><div class="n">7</div><div><h3>Crítica y medición</h3><p>El crítico puntúa y propone tres mejoras; el evaluador y el juez a ciegas comparan con tu obra favorita y con una obra real. Como mucho dos rondas: pulir de más aplana.</p></div></li>
+   <li><div class="n">8</div><div><h3>Entrega y aprendizaje</h3><p>PDF y MP3. Si la escuchas y comentas algo, va a la memoria y cambia cómo se compone la siguiente.</p></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="in">
+  <h2>Cómo sabe si suena a maestro sin oírlo</h2>
+  <p class="lead">La gran lección: la música buena no está en un extremo, sino en medio. Los maestros están en una franja entre dos errores.</p>
+  <div class="band-bar"><div class="l">Imitación de IA</div><div class="m">Maestro</div><div class="l">Compositor menor</div></div>
+  <div class="band-cap">
+   <div>Lo cambia todo: cada repetición con otros acordes, el bajo siempre caminando.</div>
+   <div>Lo que se oye por encima se reconoce; por debajo, algo cambia y avanza.</div>
+   <div>Lo repite todo igual: el bajo clavado en dos acordes.</div>
+  </div>
+  <div class="judges">
+   <div class="j"><div><h3>Evaluador de la franja</h3><p>Mide decenas de rasgos y dice a qué lado de la franja cae la obra.</p></div><div><div class="meter"><span style="width:100%"></span></div><div class="mlab">Distingue al maestro de la imitación de IA en 20 de 20 casos</div></div></div>
+   <div class="j"><div><h3>Juez a ciegas</h3><p>Lee dos partituras sin nombres, en los dos órdenes, y elige la mejor razonando.</p></div><div><div class="meter"><span style="width:71%"></span></div><div class="mlab">Acierta el 71 % frente a compositores menores, la comparación difícil</div></div></div>
+   <div class="j"><div><h3>Ancla del tema</h3><p>El tema se compara con temas reales. Así no basta con ser el mejor de los propios.</p></div><div><div class="meter"><span style="width:100%"></span></div><div class="mlab">El tema del Rondó gana sus 4 juicios a temas reales; un tema sin método, 0 de 2</div></div></div>
+   <div class="j"><div><h3>Crítico</h3><p>Puntúa de 1 a 5 con una rúbrica anclada en obras reales y señala compases concretos.</p></div><div><div class="meter"><span style="width:68%"></span></div><div class="mlab">Las últimas obras rondan el 3,4–3,6 de 5; el objetivo es 4</div></div></div>
+  </div>
+  <p class="note">Sabemos que los jueces van en tu misma dirección porque, donde lo hemos podido comprobar, han preferido las mismas obras que tú.</p>
+ </div>
+</section>
+
+<section class="band ink">
+ <div class="in">
+  <h2>Cómo mejora de una obra a otra</h2>
+  <p class="lead">Cada fallo que encuentran los jueces no se arregla solo en esa obra: se convierte en una regla o en un aviso para todas las siguientes.</p>
+  <div class="loop"><span>Obra</span><i>→</i><span>Medición</span><i>→</i><span>Fallo repetido</span><i>→</i><span>Se mide en obras reales</span><i>→</i><span>Regla o aviso nuevo</span><i>→</i><span>Obra siguiente</span></div>
+  <div class="ladder">
+   <div class="rung"><small>Scherzo, v2</small><div class="bar" style="width:40%">pierde con el Rondó</div></div>
+   <div class="rung"><small>Scherzo, v3</small><div class="bar" style="width:52%">pierde 1–3</div></div>
+   <div class="rung"><small>Vals, v2</small><div class="bar" style="width:72%">empata con el Rondó</div></div>
+   <div class="rung"><small>Vals, v3</small><div class="bar" style="width:88%">empata y gana a un vals de Brahms</div></div>
+  </div>
+  <p class="note" style="color:#c9c6d6">Comparación a ciegas con el Rondó brillante, tu obra favorita hasta ahora.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>Lo que todavía le falta</h2>
+  <p class="lead">El objetivo es que una obra no se distinga de una real a ciegas. Aún no está ahí.</p>
+  <div class="todo">
+   <div><h3>Forma de catálogo</h3><p>Demasiadas secciones en poco tiempo, y el tema vuelve pocas veces entero.</p></div>
+   <div><h3>Un solo ritmo</h3><p>Casi todo en las mismas figuras, también la parte que debería contrastar.</p></div>
+   <div><h3>No oye</h3><p>Lo que solo se percibe al escuchar depende de tu oído, que sigue siendo el veredicto final.</p></div>
+  </div>
+  <footer><p>Proyecto «musica», diciembre de 2026.</p></footer>
+ </div>
+</section>
+
+</body>
+</html>

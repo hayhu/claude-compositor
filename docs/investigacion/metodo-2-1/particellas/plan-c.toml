@@ -1,0 +1,386 @@
+# Plan de «Scherzo del reloj». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-15-scherzo-del-reloj/plan.toml
+
+[obra]
+titulo = "Scherzo del reloj"
+slug = "scherzo-del-reloj"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "scherzo"
+tonalidad = "sol mayor"
+compas = "3/4"
+tempo = 76                           # blanca con puntillo = 76 (♩ = 228); un solo tempo en toda la obra
+unidad_tempo = "2."
+anacrusa = false
+duracion_min = 2.0
+compases_totales = 138               # 2,0 min × 76 pulsos ÷ 1 pulso por compás
+recurso_firma = "Canon entre la cuerda y el piano en el regreso del scherzo (A', c. 113–126): el piano repite la línea del violonchelo una 8.ª arriba y un tiempo después, «dos relojes que no van a la par»; cada nota del violonchelo que sube por grado queda contra la nota anterior del piano y la nota anterior del violonchelo queda contra el bajo nuevo en el tiempo 1 (choques de 9.ª y 2.ª que resuelven subiendo, por el canon): la disonancia es el desfase"
+modo = "autonomo"
+version_metodo = 2  # 2.1: docs/investigacion/metodo-2-1.md
+
+[concepto]
+imagen = "Un reloj que se detiene"
+narrativa = """
+Un reloj de pared: el violonchelo marca el tic en notas repetidas, picadas, y en cada célula falta
+un golpe (el silencio del tiempo 2). El tema sube por grados, de Si3 a Si4, como la aguja, y se
+repite entero; la segunda vez la cadencia se va a Re. En el centro del scherzo el piano toma la
+célula al revés (baja) y el violonchelo, en mi menor, se retrasa en una hemiolia. El reloj se queda
+en la dominante, fragmenta su tic y se para un compás (silencio general). Vuelve el tema, ahora con
+la cadencia completa. El trío, en Do, es la canción que se oye mientras el reloj suena lejos: notas
+largas del violonchelo sobre un pedal; después el piano la canta y el violonchelo hace el tic en
+*pizz.* Vuelve el scherzo con dos relojes desfasados (el canon). En la coda, el trío suena en Sol
+mientras el tic sigue; el tic sube a Re5 y, cuando el mundo cambia debajo (Si♭ mayor, ff), el violonchelo sube por fin a Fa5 y baja por grados a la 7.ª:
+el reloj se para del todo (calderón), arranca otra vez, *p*, con la cabeza del tema, y da la hora
+con una cadencia completa.
+"""
+recurso_firma = "canon en el regreso (ver [obra])"
+promesa = """
+Promesa rítmica (no de altura, para no repetir el Fa♮ del Rondó): el tic que falta. Es el silencio
+del tiempo 2 en la célula (c. 2, 4, 6…). Se reinterpreta así:
+- en B2 (c. 45–46) el violonchelo se retrasa: la hemiolia de blancas ligadas, «el reloj atrasa»;
+- en la retransición (c. 53–55) el tic se fragmenta hasta que el reloj se para un compás entero
+  (c. 56, silencio general con calderón);
+- en el trío el tic del violonchelo en *pizz.* no salta ningún golpe (T2): el reloj lejano va
+  bien;
+- en A' el piano va un golpe detrás (el canon a un tiempo);
+- en la coda, el reloj se para del todo tras el clímax (c. 143, silencio con calderón) y arranca
+  con la cabeza del tema: la cadencia final es la primera vez que la célula cierra en 1̂ con un
+  golpe en cada tiempo (c. 149–150).
+"""
+linea_de_fondo = """
+3̂ (Si) en la cabeza del tema → la subida por grados Si3–Si4 (c. 1–6) → 5̂ (Re) en las semicadencias.
+El tema cierra en 3̂ (CAI, c. 16) hasta A3, que cierra en 1̂ (c. 72). En el clímax el tic sube a
+Re5 y, sobre ♭III (Si♭), la melodía llega a Fa5 y baja Fa–Mi♭–Re–Do a la 7.ª del V7 (elegido con J2
+frente a dejar el Re5 quieto con iv o con IV; ver tematico.md). El descenso 3̂–2̂–1̂ completo,
+en la coda (c. 147–149: La4–Sol4–Fa♯4 → Sol4).
+Cimas del violonchelo: Do5 en el tema del scherzo (c. 14, 30, 70, 126), Re5 en el trío (c. 84) y
+Fa5 solo en el clímax (c. 139), la cima reservada.
+"""
+tonalidades = "Sol (≈ 62 %), Re (c. 29–40), mi menor (c. 41–48), Do (trío, c. 73–104); ♭III (Si♭) solo como acorde en el clímax"
+
+[motivo]
+descripcion = "Célula X (idea germinal, F5: candidato C): tres negras repetidas y picadas (el tic) + una negra, un silencio (el tic que falta) y una negra un grado más arriba: Si3 Si3 Si3 | Do4 — Re4. Ritmo fijo y altura móvil: la célula sube por 4.as (Si → Mi → La) y la línea de fondo por grados. Gesto armónico: I – ii, el bajo en 10.as con el canto. Derivadas: (1) invertida y en el piano (B1, la célula baja La5 → Re4); (2) en mi menor con hemiolia y retardo 4–3 (B2); (3) fragmentada a una nota y luego al silencio (retransición); (4) aumentada: el tic se vuelve nota larga tenida (el tema del trío, Sol4 tenido sobre el pedal); (5) un tic sin silencio, en pizz. (T2); (6) en canon a un tiempo (A'); (7) en una sola altura, Re, que no cambia bajo el ♭III (coda)"
+ritmo = "negra negra negra | negra – silencio de negra – negra (♩♩♩ | ♩ 𝄽 ♩), picado"
+
+[climax]
+compas = 123                          # 139 / 152 = 91 %: lo brillante, en la coda
+tipo = "armonico"
+descripcion = """
+Tipo ARMÓNICO (el Rondó fue textural; la Tarantela, rítmico; la Csárdás, el lassú aumentado).
+Se gana desde el c. 121 (consecuente de A', mf, crescendo) y el trío en Sol en la coda (c. 129–136, f):
+el violonchelo hace el tic en Re4 bajo el canto del piano (ocho compases de la misma nota); en el c. 138
+salta a Re5 a contratiempo. En el c. 139 la armonía cae a ♭III (Si♭ mayor, ff) y el violonchelo sube por
+3.ª a Fa5, tenido un compás entero (la nota más aguda de la obra en el violonchelo, solo aquí), y baja
+por grados Fa–Mi♭–Re (c. 140) hasta Do5, la 7.ª del V7 (c. 141–142, diminuendo). El piano tiene el Re6
+común en los tres acordes (Si♭ → Re7), y el Si♭ y el Fa resuelven por semitono (Si♭ → La, Fa → Fa♯).
+El reloj se para (c. 143, silencio con calderón) y la cabeza del tema vuelve p, en el Si3 al que
+resuelve el Do5 una 8.ª abajo. Elegido entre tres candidatos (♭III, iv menor, IV diatónico) con el
+evaluador (empate) y J2 en los dos órdenes: ♭III gana al IV en los dos órdenes; frente al iv, uno a uno
+(cada juez prefirió la primera que leyó): se queda el ♭III del plan (tematico.md).
+"""
+
+# ----------------------------------------------------------------------------
+# MAPA DE REPETICIONES (F3) y tabla de ideas
+# ----------------------------------------------------------------------------
+# Andamio: Beethoven op. 69, II (scherzo 36 % · trío 28 % · scherzo 36 %; el trío, lo más repetido; el
+# scherzo final, literal). Nuestro reparto: scherzo 47 % · trío + RT 26 % · scherzo abreviado 11 % · coda 16 %.
+#
+# | Bloque | Compases | Material | De | Qué cambia (una cosa) y dónde |
+# | A1   | 1–16    | tema (período 8 + 8) | — | — |
+# | A2   | 17–32   | tema | A1 (repite_de) | la cadencia: c. 30–32 van a Re (CAP en V) en lugar de la CAI en Sol |
+# | B1   | 33–40   | célula invertida (piano) | X invertida | idea derivada (nueva en la superficie) |
+# | B2   | 41–48   | célula en mi menor + hemiolia | X transportada | derivada |
+# | RT   | 49–56   | célula fragmentada sobre pedal | X liquidada | — |
+# | A3   | 57–72   | tema (período entero, literal) | A1 (repite_de) | la nota final: c. 72 cierra en 1̂ (Sol4), CAP en lugar de CAI |
+# | T1   | 73–88   | tema del trío (8 + 8) | X aumentada | idea nueva 2 |
+# | T2   | 89–104  | tema del trío | T1 (repite_de) | el portador: canta el piano; el vc hace el tic en pizz. |
+# | RT2  | 105–112 | célula sobre pedal de V | X | — |
+# | A'   | 113–128 | tema (período entero, literal en el vc) | A1 (repite_de) | se añade una capa: el piano en canon a un tiempo, una 8.ª arriba (c. 113–126) |
+# | Coda | 129–152 | trío en Sol + tic; ♭III; cabeza del tema | T1 y X | — (sin material nuevo) |
+#
+# Regresos literales de ≥ 8 c.: A2 (c. 17–29), A3 (c. 57–71) y A' (c. 113–128, melodía). Los regresos
+# menguan respecto a la exposición (A1 + A2, 32 c.): A3 16 (50 %), A' 16 (50 %), cabeza en la coda 6.
+# Ideas: el tema (X) y el tema del trío (X aumentada): 2 ideas en 2 min (1 por minuto).
+#
+# MATRIZ DE CONTRASTE (composicion-global.md §5)
+# | Sección | Ritmo dominante | Registro de la melodía | Figura del piano | Ritmo armónico | Dinámica | Carácter |
+# | A1/A2 | ♩♩♩ picado (célula) | vc Si3–Do5 | bajo en t. 1 + acorde corto en t. 2 | 1/compás | p | leggiero, jocoso |
+# | B1 | célula invertida (piano) y blancas del vc | piano La5–Re4; vc La3–Do♯3 | el piano canta; m.i. bajo en t. 1 | 1/compás | mf | travieso |
+# | B2 | célula en negras + hemiolia de blancas | vc Sol4–Do5–Re♯4 | acordes en t. 1 y 3; bajo en fundamental | 1/compás | f → p | inquieto |
+# | RT | tic fragmentado; silencio | vc Fa♯4 → Do4 | pedal de Re con la célula en el bajo | pedal | p → pp | expectante |
+# | A3 | = A1 | = | = | = | p | = |
+# | T1 | blancas con puntillo ligadas | vc Si3–Re5 (cuerda La) | pedal de Do; acordes ligados en negras sincopadas | 1 cada 1–2 compases | p dolce → mf | lírico |
+# | T2 | = T1 en el piano; negras pizz. en el vc | piano Sol5–Re6 | el piano canta (m.d.); vc pizz. | = | mp | = (otro portador) |
+# | RT2 | tic arco en el vc | vc Re3–Re4 | pedal de Re, voz interior cromática | pedal | p → mf | despertar |
+# | A' | = A1 + canon | = | m.d. en canon | = | mf | dos relojes |
+# | Coda | trío (piano) + tic (vc); ♭III; cabeza | vc Re4–Re5; piano Sol4–Re6 | octavas, acordes | 1/compás | f → ff → silencio → p → ff | brillante |
+
+[[secciones]]
+id = "A1"
+funcion = "inicio: el antecedente del tema en el vc (8 c., SC)"
+inicio = 1
+fin = 8
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | ii | IV | V | V6 | I | V/V | SC:V"
+melodia = "cello"
+textura = "vc en las cuerdas Re y La (Si3–Do5), picado; piano: bajo en el tiempo 1 (picado) y un acorde corto en el tiempo 2 de la m.d., en el registro Re3–Sol4, siempre por debajo de la nota más grave del vc en ese compás; en el silencio de la célula (tiempo 2) el piano contesta con su acorde: el tic que falta lo da el piano. Una voz interior de la m.d. baja por grados en los c. 5–8 (Re4–Do♯4–Si3–La3)"
+dinamica = "p leggiero; poco cresc. en c. 13–14; p en la CAI"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "mi2"
+tipo = "grados"
+duo = "10.as con el canto en c. 1–4 (el bajo sube sol–la–do–re mientras la célula sube si–do–mi–fa♯); oblicuo dentro de cada compás (el canto repite, el bajo se queda); fa♯2 (V6) bajo el La4 repetido y vuelta a sol2: contrario; la2 (V/V) y re3 a la SC. En el consecuente, fa♯2–mi2 baja mientras el canto sube a Do5 (contrario, c. 13–14) y re3–sol2 a la CAI"
+
+[[secciones]]
+id = "A1c"
+funcion = "consecuente re-expuesto con otra capa: canta el piano una 8.ª arriba (Si4–Do6); el vc hace una línea de tenor (Re4–Mi4–Fa♯4–Re4–Mi4–Re4–Do4–Si3) que resuelve la 7.ª; el bajo gana el t. 3"
+inicio = 9
+fin = 16
+tonalidad = "sol mayor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "I | ii | IV | V | V6 | IV6 | V7 | CAI:I"
+melodia = "piano-der"
+textura = "piano m.d.: la melodía con una 3.ª o 6.ª debajo en el t. 1; vc: notas largas de tenor; m.i.: bajo en t. 1 y t. 3"
+dinamica = "p, el piano en primer plano"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "mi2"
+tipo = "grados"
+duo = "el bajo de A1 con nota en el t. 3 (8.ª o paso); 10.as con la melodía del piano"
+
+[[secciones]]
+id = "A2b"
+funcion = "continuación que modula a Re (10 c.): la célula en secuencia ascendente por grados (Mi–Fa♯–Sol) con el péndulo hacia abajo, y cadencia con la hemiolia de blancas (Fa♯–Mi, Mi–Do♯) → CAP en Re"
+inicio = 17
+fin = 26
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "bVII | vi | I64 | V7 | IV6 | I6 | IV | V | V7 | CAP:I"
+melodia = "cello"
+textura = "como A1: bajo en t. 1 y acorde en el t. 3 de los compases pares (el t. 2 queda vacío)"
+dinamica = "p → poco cresc. → mf en la cadencia"
+
+[secciones.bajo]
+salida = "do3"
+meta = "re3"
+grave = "fa#2"
+tipo = "grados"
+duo = "bajo que baja por grados Do–Si–La (pivote: IV de Sol = ♭VII de Re) mientras el canto sube Mi–Fa♯–Sol: contrario; pedal de La en la hemiolia"
+
+[[secciones]]
+id = "B1"
+funcion = "medio: la célula invertida en el piano (baja La5 → Re4 en 8 c.) con el contracanto del vc en notas largas; fragmenta y secuencia en Re; termina en SC"
+inicio = 27
+fin = 34
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "I | V65 | ii6 | V | vi | V42 | I6 | SC:V"
+melodia = "piano"
+textura = "el piano canta la célula invertida en la m.d. (La5 → Re4), picado; el vc contracanto en blancas con puntillo y blancas, legato, que bajan por grados La3–Sol3–Fa♯3–Mi3–Re3–Do♯3 (oblicuo con el piano: el vc se queda cuando el piano repite); m.i.: el bajo en el tiempo 1"
+dinamica = "mf; el vc p espressivo debajo"
+
+[secciones.bajo]
+salida = "re3"
+meta = "la2"
+grave = "fa#2"
+tipo = "mixto"
+duo = "baja re3–do♯3 por grado bajo la célula del piano (el V65 con la 7.ª Sol5 en el canto), salta a sol2 (ii6) y sube la2–si2 por grados; sol2 (V42, la 7.ª en el bajo) baja a fa♯2 (I6) y salta a la2 en la SC. Contrario con el piano en c. 33–36, paralelo en 10.as en c. 37–39"
+
+[[secciones]]
+id = "B2x"
+funcion = "medio: la cabeza del tema en mi menor en el vc (Sol4 → Do5), hemiolia de blancas ligadas (c. 45–46) con retardo 4–3 sobre el V (Mi4 → Re♯4); SC en Si; extendida a 11 c.: el reloj se atasca tres compases en el Mi (4–3 retenido sobre el pedal de Si) antes de resolver en Re♯"
+inicio = 35
+fin = 45
+tonalidad = "mi menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "i | iv | VI | i6 | iv7 | V | V | V | V | V | SC:V"
+melodia = "cello"
+textura = "vc en la cuerda La, f, picado y luego legato en la hemiolia; piano: la m.d. hace una línea propia en blancas y negras ligadas (Mi4–Re♯4–Do4–Si3–Mi4–Re4…), por debajo del vc, y el bajo en fundamental; en la hemiolia, la línea del piano sigue en blancas contra la síncopa del vc"
+dinamica = "f → diminuendo en el atasco → p"
+
+[secciones.bajo]
+salida = "mi2"
+meta = "si2"
+grave = "mi2"
+tipo = "mixto"
+duo = "fundamentales mi2–la2–do3–sol2 (i6)–la2–si2: 4.as y 3.as como un bordón; si2 se queda tres compases (c. 46–48) bajo el retardo 4–3 del vc (Mi4 tenido sobre el V que resuelve en Re♯4): oblicuo"
+
+[[secciones]]
+id = "RTc"
+funcion = "retransición acortada a 6 c.: el tic se fragmenta y se para (silencio general con calderón)"
+inicio = 46
+fin = 51
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V | V | V7 | V7 | V7 | SC:V7"
+melodia = "cello"
+textura = "pedal de Re2 en la m.i. con el ritmo de la célula (♩♩♩ | ♩ 𝄽 ♩); la m.d. contesta la célula del vc un compás después y una 8.ª arriba (c. 50–53: Fa♯5 ×3, La5–Fa♯5, Re5 ×3, Do5: el eco del reloj); el vc fragmenta: Fa♯4 ×3, Sol4–Fa♯4, Mi4–Re4, Do4 solo; c. 55, el piano solo pp; c. 56, todos callan"
+dinamica = "p → pp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de re2 con el ritmo de la célula (c. 49–55): la armonía V–V7 encima; el vc baja por grados (fa♯4–mi4–re4–do4) y la voz interior del piano también (do4–si3–la3): oblicuo con el pedal"
+
+[[secciones]]
+id = "A3b"
+funcion = "reexposición, 8 + 5: el antecedente con el bajo nuevo (nota en el t. 3, la línea se oye); el consecuente se comprime (entra por la cima, c. 13–15 del tema) y se atasca: la cadencia repite su compás antes de cerrar en 1̂; el antecedente lo canta el piano una 8.ª arriba, con el vc en notas largas"
+inicio = 52
+fin = 64
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I | ii | IV | V | V6 | I | V/V | SC:V | V6 | IV6 | V7 | V7 | CAP:I"
+melodia = "piano-der"
+textura = "como A1, con el bajo en t. 1 y t. 3 (otra capa bajo la misma melodía)"
+dinamica = "p → mf"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "mi2"
+tipo = "grados"
+duo = "la línea de A1 con nota de paso u 8.ª en el t. 3: el bajo dialoga con el péndulo del canto"
+
+[[secciones]]
+id = "T1"
+funcion = "trío (contraste): tema del trío, 8 + 8, en Do, la célula aumentada (el tic se vuelve nota tenida); antecedente sobre el pedal de Do → SC; consecuente igual dos compases y sube por grados a Re5 → CAP en Do"
+inicio = 65
+fin = 80
+tonalidad = "do mayor"
+cadencia_final = "CAP"
+tension = 2
+armonia = "I | IV64 | IV64 | V7 | vi | IV6 | V65 | SC:V | I | IV64 | I6 | ii6 | V | IV | Cad64 V | CAP:I"
+melodia = "cello"
+textura = "vc cantabile en la cuerda La (Si3–Re5), legato, notas largas; piano: pedal de Do3 tenido en la m.i., con una nota de paso en el t. 3 de los c. 76, 80 y 86; la m.d. hace un contracanto en Mi5–Si4 que se mueve en los tiempos 2–3 cuando el vc tiene (respuesta, no acorde): tres capas, sin relleno"
+dinamica = "p dolce; mf en la subida a Re5 (c. 83–84); p en la CAP"
+
+[secciones.bajo]
+salida = "do3"
+meta = "do2"
+grave = "do2"
+tipo = "mixto"
+duo = "pedal de do3 (c. 73–76) con la armonía que cambia encima (I–IV64–IV64–V7) y el Sol4 tenido del vc que se vuelve 9.ª sobre el IV64 y resuelve en La4: la nota que se queda mientras la armonía cambia; luego la2 (se queda dos compases, oblicuo)–si2–sol2 a la SC. Consecuente: pedal otra vez (c. 81–82), mi2–fa2–sol2 por grados bajo la subida del vc a Re5 (contrario), retardo 4–3 sobre sol2 (Do5 → Si4, c. 85) y fa2–sol2–do2 a la CAP"
+
+[[secciones]]
+id = "T2"
+funcion = "el tema del trío en el piano (vc pizz.), con el consecuente comprimido a 4 c. (8 + 4)"
+inicio = 81
+fin = 92
+tonalidad = "do mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | IV64 | IV64 | V7 | vi | IV6 | V65 | SC:V | V | IV | Cad64 V | CAP:I"
+melodia = "piano"
+textura = "el piano canta el tema del trío en la m.d. en su octava (Sol4–Re5, legato; no gasta la zona del clímax); m.i. el bajo de T1 con su acorde en los tiempos 2–3; el vc pizz. en los tiempos 2 y 3 (Re3–La3, una nota del acorde que no dobla el bajo): el tic a contratiempo"
+dinamica = "mp cantabile; el vc p"
+
+[secciones.bajo]
+salida = "do3"
+meta = "do2"
+grave = "do2"
+tipo = "mixto"
+duo = "el de T1, igual; el pizz. del vc dobla el bajo a la 8.ª o hace la 5.ª: no cambia la línea"
+
+[[secciones]]
+id = "RT2"
+funcion = "retransición al scherzo: Do (IV de Sol) – Do♯ (viio7/V) – pedal de Re (6 c.); el tic vuelve con arco en el vc y crece; el piano prepara el canon"
+inicio = 93
+fin = 100
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "IV | viio7/V | V | V | V7 | V | V7 | SC:V7"
+melodia = "cello"
+textura = "vc (costura elegida, c): el Sol4 que tenía el trío se queda (c. 105) y se vuelve tic (Sol4 ×3) y baja por grados Sol4–Fa♯4–Mi4–Re4–Do4 (c. 106–112), en contrario con la voz interior cromática del piano que sube La3–Si♭3–Si3–Do4; se juntan en la 7.ª (Do4), que resuelve en el Si3 del tema. Piano: Do3–Do♯3 y pedal de Re2 en la m.i.; en los c. 109–111 la m.d. repite la célula del vc un compás después (el eco). Elegida entre tres costuras con el evaluador y J2 (tematico.md)"
+dinamica = "p → cresc. → mf en el c. 112"
+
+[secciones.bajo]
+salida = "do3"
+meta = "re2"
+grave = "re2"
+tipo = "cromatico"
+duo = "do3–do♯3–re3 por semitonos (la única línea cromática de la obra) y pedal de re (c. 107–112), con el tic del vc encima: oblicuo; la voz interior del piano sube por semitonos sobre el pedal"
+
+[[secciones]]
+id = "Aprima"
+funcion = "regreso del scherzo, abreviado: el período entero, literal en el vc; la capa que se añade es el canon del piano (m.d., una 8.ª arriba y un tiempo detrás, c. 113–126), que deja la nota anterior contra el bajo nuevo en cada tiempo 1 de la subida; CAI como en A1; el antecedente rearmonizado: el bajo baja por grados Sol–Re bajo la misma melodía"
+inicio = 101
+fin = 116
+tonalidad = "sol mayor"
+cadencia_final = "CAI"
+tension = 6
+armonia = "I | viio7/V | vi | V | ii6 | I6 | ii | SC:V | I | ii | IV | V | V6 | IV6 | V7 | CAI:I"
+melodia = "cello"
+textura = "vc: el tema de A1, igual; piano: la m.d. en canon (la línea del vc, una 8.ª arriba, un tiempo detrás) en lugar de su acorde corto; m.i. el bajo de A1. En c. 119–120 y 127–128 el canon se suelta y la m.d. vuelve a su acorde"
+dinamica = "mf; cresc. desde el c. 121 hacia la coda"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "mi2"
+tipo = "grados"
+duo = "el de A1, igual"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: el trío en Sol (6 c., antes 8) sobre el tic; ♭III; la cabeza del tema y la cadencia"
+inicio = 117
+fin = 138
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "I | IV64 | IV64 | V7 | V65 | SC:V | I | I | bIII (climax) | bIII | V7 | V7 | V7 | I | ii | IV | V | V7 | CAP:I | V7 | I | I"
+melodia = "piano"
+textura = "c. 129–136: el piano canta el tema del trío en Sol (m.d., Re5–La5) con su acorde, f; el vc hace el tic arco en Re4 (♩♩♩ | ♩ 𝄽 ♩); m.i. pedal de Sol2 y luego el bajo del trío. c. 137–142: el vc salta a Re5 (c. 138), sube a Fa5 tenido sobre ♭III (c. 139) y baja Fa–Mi♭–Re–Do (c. 140–142); el piano, acordes acentuados con el Re6 común y octavas en el bajo (Si♭1 en el clímax). c. 143: silencio. c. 144–149: la cabeza del tema en el vc, p, con el piano de A1; c. 150–152: acordes del piano y el tic del vc en Sol"
+dinamica = "f (c. 129) → ff en el c. 139 → dim. a p (c. 142) → silencio con calderón → p (c. 144) → cresc. → f en la CAP (c. 149) → ff al final"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol1"
+grave = "sol1"
+tipo = "mixto"
+duo = "pedal de sol2 bajo el tema del trío (c. 129–132, la armonía cambia encima), mi2–mi2–fa♯2–re2 a la SC; sol2 dos compases bajo el tic que sube a Re5 (oblicuo); caída a si♭1 (♭III) bajo el Re5 que no cambia (oblicuo: la nota del reloj se queda y el bajo baja una 3.ª mayor); re2 (V7) tres compases; silencio; el bajo del tema (sol2–la2–do3–re3) y la cadencia re3–sol2; sol1 en octavas al final"
+
+[[licencias]]
+compas = 123
+regla = "clímax al 91 % (validar_plan) y [registro] Fa5 del violonchelo (c. 139–140)"
+justificacion = "carácter brillante: el clímax va en la coda, como en el Rondó y en los scherzos del corpus; Fa5 en la cuerda La, ff, una sola vez, es registro normal de solista: es la cima reservada"
+
+[[licencias]]
+compas = 1
+regla = "[bajo] solo el 23 % de los acordes invertidos"
+justificacion = "el bajo del scherzo sigue el de Beethoven op. 69 (una nota en el t. 1 y silencio; pedal en el trío): fundamentales con ritmo propio, saltos de 8.ª en el t. 3 y notas de paso; las inversiones están en las cadencias (V6, IV6, V65, I6, V42). Subirlo al 30 % pediría reescribir la armonía del tema, que ganó por su bajo en 10.as (J2)"
+
+[[licencias]]
+compas = 1
+regla = "[ritmo] poca variedad rítmica (los 3 ritmos más frecuentes, 72 %) y [línea larga] frases que avanzan compás a compás"
+justificacion = "es la promesa de la obra: la célula del reloj (♩♩♩ | ♩ 𝄽 ♩) es la obra; el contraste rítmico está en el trío (blancas con puntillo ligadas), la hemiolia de B2 y los silencios de RT y de la coda"
+
+[[licencias]]
+compas = 101
+regla = "[apoyatura] y [armonía] notas ajenas en el t. 1 en A' (c. 114–126) y en la coda (c. 130–134)"
+justificacion = "el canon a un tiempo: la nota anterior de la línea queda contra el bajo nuevo; es el recurso firma (dos relojes que no van a la par). En la coda, el canto del trío del piano sobre el pedal de Sol"
+
+[[licencias]]
+compas = 66
+regla = "[armonía] y [apoyatura] en el trío (c. 74–75, 82, 87, 90, 94, 98, 101): notas ajenas en el t. 1, 3.ª ausente"
+justificacion = "pedal de Do: el canto del vc (y del piano en T2) se queda en Sol o Mi sobre IV64; son notas tenidas sobre el pedal, no un acorde mal realizado. La 3.ª falta en texturas de tres voces (bajo, contracanto, canto)"
+
+[[licencias]]
+compas = 15
+regla = "[sensible] duplicada o que no sube (c. 15, 50, 76–96, 107–108, 116–150) y [armonía] 3.ª o 7.ª ausentes en RT, B1 y B2"
+justificacion = "la sensible duplicada está en el canto del vc y en una voz exterior del piano a la 8.ª, a nota breve y picado; donde no sube es una voz de la melodía que baja por grados a la cadencia (c. 15→16, Fa♯–Si: el tema) o un bajo que salta a la fundamental. Las 3.as y 7.as ausentes: texturas a dos o tres voces en el pedal de RT, donde el vc da la 7.ª sola"

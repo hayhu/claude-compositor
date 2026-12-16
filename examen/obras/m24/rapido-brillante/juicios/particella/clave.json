@@ -1,0 +1,10 @@
+{
+ "p01/o1": {
+  "A": "particella-a",
+  "B": "particella-b"
+ },
+ "p01/o2": {
+  "A": "particella-b",
+  "B": "particella-a"
+ }
+}

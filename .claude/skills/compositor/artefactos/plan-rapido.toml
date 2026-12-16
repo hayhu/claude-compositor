@@ -1,0 +1,224 @@
+# ============================================================================
+# PLAN MODELO DE LO RÁPIDO (método 2.4, «canon»): un rondó brillante para violín y piano.
+# Se rellena en F2 (concepto), F3 (forma), F4 (dúo y armonía) y F6 (textura). Es un ejemplo completo y válido:
+# sustituye los valores por los de tu obra. Las reglas se citan por su id del canon (references/reglas.toml);
+# las cifras están allí. Los campos de cada sección se explican en artefactos/plan-lento.toml.
+# Validar:  python herramientas/validar_plan.py obras/<fecha>-<slug>/plan.toml
+#
+# Cuentas del plan (F3), a mano:
+#   materiales (forma.materiales): a (estribillo), b (1.er episodio), c (episodio central); el único que no vuelve
+#     es c, y en un rondó sus episodios pueden no volver. b vuelve en la tónica en la coda (arm.regiones).
+#   compases de material ya oído (forma.vuelve): consecuente de A1 (8), b′ (6), A2 (12), c′ (8), la cabeza en RT2
+#     (6), A3 (8) y la coda, b en la tónica y la cabeza (16): 64 de 96, dos tercios.
+#   el tema entero: A1, A2 y A3 (abreviado); con sus regresos parciales, ~40 % (forma.tema-veces).
+#   regresos que menguan (forma.regresos-menguan): A1 16, A2 12, A3 8.
+#   asimetría (forma.asimetria): A1 cuadrado (primera exposición); B 6 + 6; C 8 + 8 + 6; RT2 6; coda 6 + 6 + 4.
+#   clímax: c. 63 de 96 (66 %), al final del episodio central; el segundo pico, en la coda (clim.sitio, rondó).
+#   Cad64 solo en las dos llegadas fuertes, c. 63 y c. 92 (cad.formula).
+# ============================================================================
+
+[obra]
+titulo = "Rondó en si bemol"
+slug = "rondo-en-si-bemol"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "rondo"
+tonalidad = "si bemol mayor"
+compas = "2/4"
+tempo = 128                          # bajo el techo (tempo.techo); la coda, un escalón de stretta (tempo.base)
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 1.5
+compases_totales = 96                # 1,5 × 128 ÷ 2 (forma.compases)
+recurso_firma = "Tres semicorcheas repetidas que lanzan el estribillo; en la retransición se vuelven pedal rítmico y en la coda, la última palabra"
+modo = "autonomo"
+version_metodo = 2                   # proc.version
+
+[concepto]
+imagen = "Una carrera en una plaza: el estribillo es el corredor que vuelve cada vez por otra calle"
+narrativa = """
+El estribillo, ligero y en semicorcheas, se expone entero. Un primer episodio cantabile en la dominante, con
+otro pie (corcheas ligadas que cruzan la barra), devuelve el estribillo con otro bajo. El episodio central, en
+sol menor y en síncopas, sube con una capa de semicorcheas del piano hasta el clímax, tras un silencio general.
+La retransición liquida la cabeza; el estribillo vuelve en el piano, corto, y una cadencia rota lo lanza a la
+coda, que recuerda el primer episodio en la tónica y acaba con las tres semicorcheas.
+"""
+promesa = "El Sol♭ de paso del c. 6 (tema.promesa): en el episodio central se vuelve bajo (la It6 del c. 62) y en la coda, el último color antes de la cadencia"
+linea_fondo = "Fa (5.º) prolongado en el estribillo; Do en el primer episodio; la cima Sib5 guardada para el c. 63 (mel.cima)"
+
+[motivo]
+descripcion = "Tres semicorcheas repetidas en Fa y una bordadura Sol–Fa a la corchea; en el segundo miembro, el mismo ritmo una 3.ª más arriba; la cabeza se reconoce por el ritmo (mel.motivo)"
+ritmo = "semicorchea ×3 – corchea | corchea – corchea – negra"
+
+[climax]
+compas = 63                          # clim.sitio: en el rondó, dos picos; el principal, al final del episodio central
+descripcion = "Clímax registral y rítmico: la cima Sib5 del violín con la capa de semicorcheas del piano (sup.capa-rapida), tras un silencio general (c. 61) y la It6; el piano conserva el motor de corcheas del rondó (clim.caracter)"
+
+[[secciones]]
+id = "A1"
+funcion = "estribillo: período de 8 + 8, cuadrado (forma.exposicion-cuadrada); el consecuente repite el bloque y cambia la cadencia (rep.inmediata)"
+inicio = 1
+fin = 16
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | V65 | I | ii6 V7 | I6 | IV | V7/V | SC:V | I | V65 | I | ii6 V7 | I6 | IV ii6 | V7 | CAP:I"
+melodia = "violin"
+textura = "violín en semicorcheas y corcheas, staccato; piano: corcheas secas en la m.i. (bajo en el 1, acorde en el y) y, en la m.d., una voz interior por grados en negras (piano.voz-interior)"
+dinamica = "p leggiero, f en la cadencia"
+
+[secciones.bajo]
+salida = "sib1"
+meta = "sib1"
+grave = "fa1"
+tipo = "grados"
+duo = "10.as con el violín en los c. 1–4; oblicuo en las semicorcheas repetidas; el consecuente repite el bajo y cambia solo la llegada"
+
+[[secciones]]
+id = "B"
+funcion = "primer episodio en la dominante, con su propio pie: corcheas ligadas que cruzan la barra (forma.b-pie-rapido); 6 + 6"
+inicio = 17
+fin = 28
+tonalidad = "fa mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I | vi | ii65 V7 | I | IV6 | V7 | I | vi | ii65 | V7/V | ii6 V7 | CAP:I"
+melodia = "violin"
+textura = "violín cantabile en la cuerda Re; piano socio (piano.socio): la m.d. contesta al violín en imitación en los huecos; la m.i. en negras ligadas"
+dinamica = "mp dolce, crescendo hacia la cadencia"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "fa2"
+grave = "do2"
+tipo = "arpegio"
+duo = "bajo en negras por las notas del acorde, en contrario con el violín en las cadencias; la imitación del piano encima"
+
+[[secciones]]
+id = "RT1"
+funcion = "retransición breve sobre V de si bemol (forma.retransicion)"
+inicio = 29
+fin = 32
+tonalidad = "si bemol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V | V7 | V9 | SC:V7"
+melodia = "violin"
+textura = "pedal de Fa en el piano en corcheas repetidas; el violín liquida la cabeza (las tres semicorcheas) subiendo por grados"
+dinamica = "p, crescendo"
+
+[secciones.bajo]
+salida = "fa1"
+meta = "fa1"
+grave = "fa1"
+tipo = "pedal"
+duo = "pedal de dominante; la cabeza del violín sube encima (oblicuo); la voz interior del piano, cromática (bajo.quietud)"
+
+[[secciones]]
+id = "A2"
+funcion = "regreso interno del estribillo, abreviado (8 + 4): melodía literal, otro bajo y otra textura (rep.regreso)"
+inicio = 33
+fin = 44
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I | V43 | I6 | IV V7 | vi | ii6 | V7/V | SC:V | I6 | ii65 | IV V7 | CAP:I"
+melodia = "violin"
+textura = "violín como en A1; piano: la m.d. en semicorcheas ligeras por encima del violín (la capa rápida), la m.i. en bajo de negras que sube por grados"
+dinamica = "p, más brillante que A1"
+cambia = "debajo del estribillo literal: el bajo (sube por grados donde en A1 bajaba; la armonía cambia porque cambia el bajo) y la textura (semicorcheas de la m.d. en lugar de la voz interior en negras)"
+
+[secciones.bajo]
+salida = "sib1"
+meta = "sib1"
+grave = "sib1"
+tipo = "mixto"
+duo = "contrario con el violín en los c. 33–36 (el bajo sube, la melodía baja); 10.as hacia la semicadencia; consecuente comprimido"
+
+[[secciones]]
+id = "C"
+funcion = "episodio central en el relativo menor, con otro pie (síncopas en negras); 8 + 8 + 6, con la subida al clímax"
+inicio = 45
+fin = 66
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "i | iv6 | V7 | i | VI | iio6 | V7 | CAI:i | i | iv6 | V7/iv | iv | VI | V7/iv | iv | iio6 | % | It6 | Cad64 | V7 | V9 | CAP:i"
+melodia = "violin"
+textura = "violín en síncopas de negras, sul G en los c. 45–52; piano: acordes a contratiempo en la m.d. y bajo en corcheas; desde el c. 53, la capa de semicorcheas en la m.d. que sube con el violín hasta la cima"
+dinamica = "mf marcato; crescendo largo desde el c. 53; silencio general en el c. 61; ff en el c. 63"
+sorpresa = "Silencio general en el c. 61, justo antes de la It6 y la cima"
+
+[secciones.bajo]
+salida = "sol1"
+meta = "sol1"
+grave = "re1"
+tipo = "cromatico"
+duo = "el bajo baja por semitonos sol–fa#–fa–mi (c. 53–60) mientras el violín sube: contrario hacia el clímax; Mib de la It6 y re en el 6/4"
+
+[[secciones]]
+id = "RT2"
+funcion = "retransición sobre V: la cabeza del estribillo, liquidada en el piano y el violín (forma.retransicion); 6 c."
+inicio = 67
+fin = 72
+tonalidad = "si bemol mayor"
+cadencia_final = "SC"
+tension = 6
+armonia = "V | V7 | V | V7 | viio7/V V7 | SC:V"
+melodia = "piano"
+textura = "las tres semicorcheas del recurso firma, de pedal rítmico en la m.i.; la cabeza, en imitación entre la m.d. y el violín, cada vez más corta"
+dinamica = "f que se retira a p"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "fa1"
+grave = "fa1"
+tipo = "pedal"
+duo = "pedal de Fa en semicorcheas repetidas; la cabeza encima en imitación (oblicuo)"
+
+[[secciones]]
+id = "A3"
+funcion = "último regreso del estribillo, corto (8 c.): el piano lleva el tema (piano.portador) y una cadencia rota lo lanza a la coda"
+inicio = 73
+fin = 80
+tonalidad = "si bemol mayor"
+cadencia_final = "CR"
+tension = 5
+armonia = "I | V65 | I | ii6 V7 | I6 | IV | V7 | CR:vi"
+melodia = "piano"
+textura = "el piano canta el estribillo en la m.d., una 8.ª arriba; el violín, contracanto en corcheas ligadas (el pie de B); la m.i. en corcheas"
+dinamica = "p scherzando"
+sorpresa = "Cadencia rota en el c. 80: el estribillo no cierra y la coda arranca sobre vi"
+cambia = "el portador (el piano lleva el tema y el violín el contracanto) y la textura; el bajo de A1"
+
+[secciones.bajo]
+salida = "sib1"
+meta = "sol1"
+grave = "sol1"
+tipo = "saltos"
+duo = "bajo de A1 en 8.as quebradas; 10.as con el piano; la rota baja a sol"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda (coda.duracion): el primer episodio en la tónica (6), la cabeza liquidada (6) y el cierre (4); Più mosso, un solo escalón"
+inicio = 81
+fin = 96
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 8
+armonia = "I | vi | ii65 V7 | I | IV6 | V7 | I | IV | I | ii6 | V7/V | Cad64 | V7 | I | IV V7 | CAP:I"
+melodia = "violin"
+textura = "el tema de B en el violín, en la tónica, sobre el motor de corcheas del piano; después la cabeza en el violín y la capa de semicorcheas en la m.d.; acordes finales en las dos manos"
+dinamica = "mf, Più mosso ♩ = 140 desde el c. 87; crescendo a ff; las tres semicorcheas, ff, en el último compás"
+
+[secciones.bajo]
+salida = "sib1"
+meta = "sib1"
+grave = "fa1"
+tipo = "grados"
+duo = "el bajo del primer episodio, transportado; después bajada por grados hacia el 6/4 y la cadencia, en contrario con el violín"
+
+# [[licencias]]
+# compases = "33-36"
+# regla = "rep.inmediata ([repetición rearmonizada])"
+# justificacion = "regreso interno con bajo nuevo (rep.regreso): la armonía cambia porque cambia el bajo"

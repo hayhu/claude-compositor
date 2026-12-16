@@ -1,0 +1,12 @@
+{
+ "id": "schumann-op15-1",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "21",
+  "22",
+  "35",
+  "36"
+ ],
+ "cambios": "Cambios: cc. 21–22 y 35–36 (la retransición de la sección central, idéntica en sus dos apariciones). En el original, c. 20 ya cerraba sobre sol y c. 22 volvía a descansar en la tónica (bajo B2–A2–G2), así que el regreso del tema en c. 23/37 llegaba sin preparación dominante, y la mano izquierda acumulaba voces duplicadas. **c. 21/35**: el bajo pasa a ser cromático (C3 → C#3) y armoniza do → la7/do#; la melodía sube E4 → G4, de modo que el sol es la séptima del la7 y resuelve en F#4. **c. 22/36**: un compás completo de re7 sobre pedal de D3. La melodía conserva el ritmo ¾–¼ del original (F#4–G4–A4–C5) y sube por grados hacia el D5 de c. 23/37. La séptima C (C5 y C4 en la voz interna) resuelve en el B3 del arranque del tema. La mano izquierda queda en dos voces limpias. Con ello, el retorno del tema se apoya en una cadencia auténtica real y no en una tónica ya agotada.",
+ "intento": 1
+}

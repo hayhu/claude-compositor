@@ -1,0 +1,270 @@
+# Plan de «Andante cantabile en mi♭» (examen fijo, encargo lento-violin, versión m24).
+# Modelo: .claude/skills/compositor/artefactos/plan-lento.toml
+# Validar:  python herramientas/validar_plan.py examen/obras/m24/lento-violin/plan.toml
+
+[obra]
+titulo = "Andante cantabile en mi bemol"
+slug = "lento-violin"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "mi bemol mayor"
+compas = "4/4"
+tempo = 66
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.06
+compases_totales = 34                # forma.compases: 2,06 min × 66 ÷ 4 = 34
+recurso_firma = "La melodía termina siempre en una nota abierta (3.º en a, 3.º de la dominante en a′, 5.º en la b) hasta la última vez: solo a″ cierra en 1̂"
+modo = "autonomo"
+version_metodo = 2
+
+[concepto]
+imagen = "Niebla que se levanta sobre un río al amanecer"
+narrativa = """
+El violín canta en el centro de su registro una melodía de notas largas que no termina de cerrar (a): cada frase se
+queda en una nota abierta, como un paisaje que la niebla no deja ver entero. La repetición (a′) sube el bajo y se va
+a la dominante, sin cerrar tampoco. En la b, en do menor, la niebla se espesa: el piano toma la cabeza del tema y el
+violín baja a la cuerda Sol con un contracanto intenso; la napolitana es el punto más denso (clímax textural). La
+retransición se aclara sobre la dominante. El tema vuelve igual, pero el bajo baja ahora por semitonos (a″), y esta
+vez la melodía cierra en la tónica: la niebla se ha levantado. Dos compases plagales con el Do♭ que se resuelve.
+"""
+promesa = "El Do♭ (♭6̂), la nota de la niebla: sembrado en la voz interior del iio6 prestado (c. 6); reinterpretado enarmónicamente como Si♮, sensible de do menor, en el bajo de la b (c. 17); en el bajo del iv6 bajo la melodía literal de a″ (c. 26), y resuelto Do♭–Si♭ en la coda plagal (c. 33–34) (tema.promesa)"
+linea_fondo = "Mi♭5–Re5–La♭5 y la cima del tema Do6–Si♭5 (c. 4) en el primer miembro; Mi♭5–Fa5–Re5 y Sol5 (3̂, c. 8) en el segundo; a′ se va a Re5 (3.º de la dominante); la cima de la obra, Re♭6, solo en el clímax (c. 22); en la b, Mi♭–Re–Do en la cuerda Sol; en a″ el descenso 3–2–1 (Sol–Fa–Mi♭) se cumple por primera vez en la cadencia del c. 32 (mel.linea-fondo, mel.cima)"
+
+[motivo]
+descripcion = "Célula de 4 notas (candidato B, elegido en F5): el «suspiro» que sube por grados (negra y dos corcheas: Si♭4–Do–Re) a la blanca (Mi♭5), y la respuesta que cae (Fa–Mi♭–Re: negra con puntillo, corchea, blanca). Ideas derivadas: (1) en la b, la cabeza en la m.d. del piano, en do menor; (2) la subida de corcheas, sola y en secuencia, como contracanto del violín en la cuerda Sol, hasta Re♭6; (3) en la retransición y la coda, la cabeza fragmentada sobre el pedal (tema.germinal)"
+ritmo = "negra – corchea – corchea – blanca | negra con puntillo – corchea – blanca"
+
+[climax]
+compas = 22                          # clim.sitio: en la b (22/34 = 0,65, al final de la b con la retransición después)
+descripcion = "Clímax textural (clim.tipo; el último del catálogo fue armónico): en do menor, la m.d. del piano canta la cabeza del tema (c. 17–19) con el violín en contracanto por la cuerda Sol; desde el c. 20 el violín recupera la cabeza y sube por la célula hasta Re♭6 sobre acordes repetidos de la m.d. (candidato y, elegido por J2); el bajo baja La♭–Fa y llega a la napolitana (Re♭/Fa), el color firma, una sola vez (arm.color-lento), en f; se gana con la subida de dos unidades de 3 c. (17–19, 20–22) y la textura que se densifica; el acompañamiento sigue en corcheas (clim.caracter)"
+
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "a"
+funcion = "exposición del tema: frase de 8 (4 + 4), termina en el 3.º sobre la tónica (cadencia imperfecta)"
+inicio = 1
+fin = 8
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "I I6 | ii6 V7 | vi ii | V | I V42/IV | IV6 iio6 | Cad64 V7 | CAI:I"
+melodia = "violin"
+textura = "m.d.: díada en el tiempo y una negra que se mueve por grados (voz interior propia: Mi♭–Re, Do–Si♭, Sol–Fa, Fa–Mi♭, Do♭–Si♭…), siempre por debajo del violín y moviéndose cuando él sostiene la blanca (piano.voz-interior, piano.voz-escritura); m.i.: el bajo del dúo en blancas"
+dinamica = "p dolce"
+
+[secciones.bajo]
+salida = "mib3"
+meta = "mib3"
+grave = "lab2"
+tipo = "grados"
+duo = "décimas: el bajo sube Mi♭–Sol, La♭–Si♭ y Do bajo la subida del violín (paralelo en 10.as, una frase), luego Fa–Si♭ a la dominante; en el segundo miembro baja Mi♭–Re♭–Do–La♭ (V42/IV, IV6, el ii° prestado con Do♭) bajo la blanca del violín (oblicuo) y Si♭ a la cadencia"
+
+[[secciones]]
+id = "a2"
+funcion = "repetición inmediata (a′): el bloque de a con otra cadencia, a la dominante (semicadencia)"
+inicio = 9
+fin = 16
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "I I6 | ii6 V7 | vi ii | V | I V42/IV | IV6 iio6 | I V7/V | SC:V"
+melodia = "violin"
+textura = "la melodía, el bajo y la armonía de a (rep.inmediata), con otra figura de piano: m.i. en corcheas quebradas desde el bajo (revisión r1) y m.d. en una voz que se queda en los t. 1–2 y contesta en las blancas del violín con el puntillo del tema (Si♭–La♭, Fa–La♭→Sol, Do–Si♭, Do♭–Si♭; revisión r3); en la cadencia la voz interior baja Re–Si♮ hacia la b (el Do♭ de la promesa, ahora Si♮)"
+dinamica = "p, mf hacia la cadencia"
+cambia = "rep.inmediata: el bloque de a se repite con su bajo y su armonía (c. 9–14 = c. 1–6); cambia la cadencia (c. 15–16: el La♮ del V7/V y la semicadencia en Re5, el 3.º de la dominante)"
+
+[secciones.bajo]
+salida = "mib3"
+meta = "sib2"
+grave = "lab2"
+tipo = "grados"
+duo = "el bloque de a (rep.inmediata); en c. 15 el bajo sube Mi♭–Fa (V7/V) hacia la dominante"
+repite_de = "a"
+
+[[secciones]]
+id = "b"
+funcion = "contraste (forma.b-lento) en do menor: dos unidades de 3 c. (asimetría), la segunda con el clímax; la m.d. canta la cabeza del tema, el violín en contracanto"
+inicio = 17
+fin = 22
+tonalidad = "do menor"
+cadencia_final = "-"
+tension = 10
+armonia = "i | V | VI SC:V | VI iv | ii/o7 V7 | N6 (clímax) V7"
+melodia = "piano"
+textura = "la m.d. canta la cabeza del tema en do menor (c. 17–19) y el violín va debajo en contracanto por la cuerda Sol y Re; la m.i., blancas partidas en negras (bajo–5.ª): figura nueva; desde el c. 20 el violín recupera el canto y sube, y la m.d. pasa a acordes repetidos en corcheas (la textura se densifica hasta el clímax, candidato y elegido por J2)"
+dinamica = "mp, crescendo hasta f en el c. 22"
+sorpresa = "La entrada en do menor tras la cadencia en si♭ (V → vi del tono): la niebla se espesa"
+
+[secciones.bajo]
+salida = "do3"
+meta = "sol2"
+grave = "mib2"
+tipo = "mixto"
+duo = "nota común Do con la bordadura Si♮ (la promesa como sensible) en la primera unidad; en la segunda, el bajo baja La♭–Fa hasta la napolitana y sube a Sol: contrario con el violín que sube"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición: pedal de dominante, la cabeza del tema liquidada en el violín"
+inicio = 23
+fin = 24
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 6
+armonia = "V | SC:V7"
+melodia = "violin"
+textura = "pedal Si♭ en la m.i.; el violín sostiene Si♭5 y la m.d. liquida la cabeza (Do–Re–Mi♭–Re–Do) sobre el V7 (costura y, elegida por J2)"
+dinamica = "diminuendo de f a p"
+
+[secciones.bajo]
+salida = "sib2"
+meta = "sib2"
+grave = "sib2"
+tipo = "pedal"
+duo = "pedal de dominante dos compases (bajo.quietud: en 5 antes de la vuelta); el violín liquida la cabeza encima: oblicuo"
+
+[[secciones]]
+id = "a3"
+funcion = "regreso interno (a″): la melodía de a literal hasta el c. 30, con otro bajo debajo; la cadencia, por primera vez, en 1̂"
+inicio = 25
+fin = 32
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I V42/IV | IV6 viio42 | I64 IV | I6 | I6 i6 | ii7 ii65 | Cad64 V7 | CAP:I"
+melodia = "violin"
+textura = "la figura de a (díada y negra), con otra voz interior sobre el bajo que baja por semitonos (la capa que cambia, rep.regreso); en el c. 32 la m.d. se queda en la tónica mientras el violín calla"
+dinamica = "p, dolce; mf en el c. 29"
+cambia = "debajo de la melodía literal de a: otro bajo, que baja por semitonos Mi♭–Re♭–Do–Do♭–Si♭–La♭–Sol–Fa (rep.regreso, bajo.regreso), y la armonía que sale de él (V42/IV, iv6 prestado, I64); la textura (F6); la cadencia cierra en 1̂ (el recurso firma)"
+
+[secciones.bajo]
+salida = "mib3"
+meta = "mib2"
+grave = "mib2"
+tipo = "cromatico"
+duo = "bajada por semitonos bajo la nota larga del violín (oblicuo) en c. 25–28; luego Si♭–La♭–Si♭–Mi♭ a la cadencia perfecta"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda breve: plagal con el iv prestado; el Do♭ resuelve en Si♭"
+inicio = 33
+fin = 34
+tonalidad = "mi bemol mayor"
+cadencia_final = "PL"
+tension = 2
+armonia = "I iv64 | PL:I"
+melodia = "violin"
+textura = "pedal Mi♭ en la m.i.; el violín, la cabeza en el grave; la m.d. entra en el 3.er tiempo con el Do♭ del iv64, que resuelve en Si♭"
+dinamica = "pp"
+
+[secciones.bajo]
+salida = "mib2"
+meta = "mib2"
+grave = "mib2"
+tipo = "pedal"
+duo = "pedal de tónica; encima, la cabeza del tema en el violín y el Do♭–Si♭ en la voz interior: oblicuo"
+
+[[notas]]
+texto = "clim.sitio: el clímax cae al 65 % (c. 22), fuera de la banda orientativa de la B (40–60 %). La forma de canción del encargo (a–a′–b–a″, 8 c. cada una) pone la b entre el 50 y el 70 %, y el clímax va al final de la b, ganado por sus dos unidades y antes de la retransición; el aviso se acepta."
+
+# ---- F8: licencias (proc.licencia) -------------------------------------------
+
+[[licencias]]
+compas = 3
+regla = "repetición rearmonizada"
+justificacion = "secuencia de la cabeza del tema (sube una 4.ª): no es repetición, la armonía la sigue"
+
+[[licencias]]
+compas = 5
+regla = "repetición rearmonizada"
+justificacion = "la cabeza vuelve con el V42/IV: es el segundo miembro de la frase, no una repetición del bloque"
+
+[[licencias]]
+compas = 18
+regla = "repetición rearmonizada"
+justificacion = "contracanto del violín en la b (do menor): el eco del c. 10 es casual y en otra región"
+
+[[licencias]]
+compas = 26
+regla = "repetición rearmonizada"
+justificacion = "regreso, regla 9: a″ con el bajo cromático (la capa que cambia)"
+
+[[licencias]]
+compas = 27
+regla = "repetición rearmonizada"
+justificacion = "regreso, regla 9"
+
+[[licencias]]
+compas = 29
+regla = "repetición rearmonizada"
+justificacion = "regreso, regla 9"
+
+[[licencias]]
+compas = 33
+regla = "repetición rearmonizada; falta la 3.ª"
+justificacion = "regreso, regla 9: la cabeza en el grave sobre el pedal de la coda; el Sol lo da el violín en el c. 34 por la cadencia plagal"
+
+[[licencias]]
+compas = 18
+regla = "sensible que no sube"
+justificacion = "el Si4 es la melodía del piano (cabeza del tema en do menor) y baja por salto de frase; el Si♮ de la promesa"
+
+[[licencias]]
+compas = 19
+regla = "sensible que no sube"
+justificacion = "fin de la primera unidad de la b: el Si4 del piano cae a La♭4 (VI), cadencia rota en la melodía"
+
+[[licencias]]
+compas = 21
+regla = "sensible que no sube"
+justificacion = "el Si♮5 del violín sube a Re♭6 de la napolitana: la cima, por salto de 3.ª disminuida (rasgo del clímax)"
+
+[[licencias]]
+compas = 22
+regla = "sensible que no sube"
+justificacion = "el Si♮5 se vuelve Si♭5 en la RT: la promesa (Do♭ = Si♮ → Si♭) cumplida en el violín"
+
+[[licencias]]
+compas = 23
+regla = "sensible que no sube"
+justificacion = "la misma del c. 22"
+
+[[licencias]]
+compas = 20
+regla = "sensible que no sube"
+justificacion = "la del c. 19: Si4 → La♭4 en la melodía del piano, sobre VI"
+
+[[notas]]
+texto = "Aviso [ritmo] en el umbral (35 % = 35 %): es el ritmo de la célula elegida en el ancla (negra–corchea–corchea–blanca), que vuelve en cada miembro del tema; el contraste rítmico va en la b (el violín en corcheas de contracanto, la m.d. en corcheas repetidas en el clímax)."
+
+[[licencias]]
+compas = 9
+regla = "repetición rearmonizada (rep.inmediata)"
+justificacion = "a′ repite melodía, bajo y armonía de a; cambia una sola capa, la figura del piano (m.i. en corcheas quebradas, m.d. en una voz tenida): revisión r1 de la crítica 1, aceptada por J2 3 de 3"
+
+[[licencias]]
+compas = 10
+regla = "repetición rearmonizada (rep.inmediata)"
+justificacion = "a′ repite melodía, bajo y armonía de a; cambia una sola capa, la figura del piano (m.i. en corcheas quebradas, m.d. en una voz tenida): revisión r1 de la crítica 1, aceptada por J2 3 de 3"
+
+[[licencias]]
+compas = 11
+regla = "repetición rearmonizada (rep.inmediata)"
+justificacion = "a′ repite melodía, bajo y armonía de a; cambia una sola capa, la figura del piano (m.i. en corcheas quebradas, m.d. en una voz tenida): revisión r1 de la crítica 1, aceptada por J2 3 de 3"
+
+[[licencias]]
+compas = 12
+regla = "repetición rearmonizada (rep.inmediata)"
+justificacion = "a′ repite melodía, bajo y armonía de a; cambia una sola capa, la figura del piano (m.i. en corcheas quebradas, m.d. en una voz tenida): revisión r1 de la crítica 1, aceptada por J2 3 de 3"
+
+[[licencias]]
+compas = 13
+regla = "repetición rearmonizada (rep.inmediata)"
+justificacion = "a′ repite melodía, bajo y armonía de a; cambia una sola capa, la figura del piano (m.i. en corcheas quebradas, m.d. en una voz tenida): revisión r1 de la crítica 1, aceptada por J2 3 de 3"
+
+[[licencias]]
+compas = 14
+regla = "repetición rearmonizada (rep.inmediata)"
+justificacion = "a′ repite melodía, bajo y armonía de a; cambia una sola capa, la figura del piano (m.i. en corcheas quebradas, m.d. en una voz tenida): revisión r1 de la crítica 1, aceptada por J2 3 de 3"

@@ -1,0 +1,9 @@
+A = vals-del-ultimo-baile-v3.ly   B = vals-del-ultimo-baile.ly
+  todas: A -1.01  B -1.88  Δ +0.87  →  A (leve)
+  melodia  Δ +0.74
+  textura  Δ +0.29
+  superficie  Δ +0.59   (A -0.43, B -1.02)
+  bajo        Δ +0.21   (A -1.10, B -1.31)
+  capas       Δ -0.20   (A -0.92, B -0.72)
+  forma       Δ -0.15   (A +0.84, B +0.99)
+  Si las dos versiones difieren en sencillez (repetir, bajo quieto) más que en «sucesos», el modelo acierta la mitad de las veces: que lo decida el juez J2.

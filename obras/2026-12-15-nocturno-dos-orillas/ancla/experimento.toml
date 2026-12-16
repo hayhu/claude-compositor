@@ -1,0 +1,51 @@
+# Ancla del tema del Nocturno (F5.5; elegir-versiones.md §8).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar obras/2026-12-15-nocturno-dos-orillas/ancla/experimento.toml <scratchpad>/ancla-noc
+# Reales lentos en 6/8 y en menor, fuera de la prueba apartada y que no son el andamio (Mendelssohn op. 30/6). El
+# corpus solo tiene uno de maestro (Mendelssohn, Venetianisches Gondellied op. 19/6, sol menor; c. 7–22): K. 421/II
+# está en mayor (montar_ancla2 exige el mismo modo) y Beethoven op. 59/3-II está en la prueba apartada. El segundo es
+# el más cercano: A. E. Müller, Siciliano (la menor, 6/8, lento; pedagógico, «menor»; c. 1–8 y 17–24: la
+# repetición literal c. 9–16 se salta).
+semilla = 20261221
+
+[[tema]]
+id = "noc-a"
+ly = "obras/2026-12-15-nocturno-dos-orillas/candidatos/tema-a.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "fa sostenido menor"
+tramos = [[3, 18]]
+
+[[tema]]
+id = "noc-b"
+ly = "obras/2026-12-15-nocturno-dos-orillas/candidatos/tema-b.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "fa sostenido menor"
+tramos = [[3, 18]]
+
+[[tema]]
+id = "noc-c"
+ly = "obras/2026-12-15-nocturno-dos-orillas/candidatos/tema-c.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "fa sostenido menor"
+tramos = [[3, 18]]
+
+[[tema]]
+id = "gondel19"
+corpus = "mendelssohn-op19-6"
+tramos = [[7, 22]]
+
+[[tema]]
+id = "siciliano"
+corpus = "muller-siciliano"
+tramos = [[1, 8], [17, 24]]
+
+[[grupo]]
+id = "lento-6-8"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["noc-a", "noc-b", "noc-c"]
+anclas = ["gondel19", "siciliano"]
+encargo = "Pieza lenta y cantable en 6/8 (nocturno, barcarola, romanza o andante); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete."

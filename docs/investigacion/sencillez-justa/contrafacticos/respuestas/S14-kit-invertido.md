@@ -1,0 +1,4 @@
+Mejor: A
+Confianza: 2
+Por qué: Las dos partituras son idénticas salvo los c. 1–2. En A, el bajo baja por grados (C3–B2–A2–G2 en el c. 1, F3–E3 en el c. 2), con la inversión de do sobre si y el la menor del c. 1, mientras que B mantiene la pedal de do en octavas. Con ese bajo, A tiene línea y movimiento armónico al principio, y el consecuente de los c. 5–6 (pedal de do con el color cromático de Bb y G#) contrasta de verdad. En B, en cambio, seis de los ocho compases quedan sobre la misma pedal de tónica y los c. 5–6 suenan casi como una repetición. Lo que hace discutible la elección es que A tiene octavas paralelas entre las voces extremas en el c. 2 (F5/F3 → E5/E3), y que el inicio en pedal de B, con su bordadura IV6/4–I, hace más coherente el paralelismo entre las dos frases.
+¿Reconoces alguna?: ninguna

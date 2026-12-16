@@ -1,0 +1,1312 @@
+{
+ "maestros_bajos": [
+  {
+   "id": "vivaldi-verano-adagio",
+   "caracter": "lento",
+   "puntuacion": -1.529943764264978,
+   "compases": [
+    1,
+    16
+   ],
+   "par": null,
+   "rasgos": {
+    "lz_complejidad": -0.7157538790337125,
+    "motivo_literal": -0.621441425618074,
+    "motivo_variado": -0.5974868516062186,
+    "ic_medio": -0.49742192084566794
+   },
+   "valores": {
+    "lz_complejidad": 4.384953629339301,
+    "motivo_literal": 0.0,
+    "motivo_variado": 0.52,
+    "ic_medio": 3.8146222087041113
+   }
+  },
+  {
+   "id": "vivaldi-primavera-largo",
+   "caracter": "lento",
+   "puntuacion": -1.4887073314042751,
+   "compases": [
+    2,
+    17
+   ],
+   "par": null,
+   "rasgos": {
+    "saltos": -0.6626253640736088,
+    "motivo_literal": -0.6372639029351018,
+    "ic_de": -0.5878296122930581,
+    "lz_complejidad": -0.508481703579556
+   },
+   "valores": {
+    "saltos": 0.71875,
+    "motivo_literal": 0.0,
+    "ic_de": 1.5374420354276035,
+    "lz_complejidad": 3.942289033448935
+   }
+  },
+  {
+   "id": "chaikovski-op39-1",
+   "caracter": "lento",
+   "puntuacion": -1.207062712972309,
+   "compases": [
+    1,
+    16
+   ],
+   "par": null,
+   "rasgos": {
+    "lz_contorno": -0.6177497620961321,
+    "ic_de": -0.5952815542753487,
+    "motivo_literal": -0.5088528936423095,
+    "lz_complejidad": -0.4592302360752594
+   },
+   "valores": {
+    "lz_contorno": 2.6761278649288873,
+    "ic_de": 1.5574077511459166,
+    "motivo_literal": 0.08695652173913043,
+    "lz_complejidad": 3.839661719245795
+   }
+  },
+  {
+   "id": "handel-hwv370-3",
+   "caracter": "lento",
+   "puntuacion": -0.6387668513470817,
+   "compases": [
+    1,
+    12
+   ],
+   "par": null,
+   "rasgos": {
+    "motivo_literal": -0.5589775414576088,
+    "motivo_variado": -0.5038694006808943,
+    "compas_transportado": -0.45008585193097284,
+    "ic_de": -0.40776966452110536
+   },
+   "valores": {
+    "motivo_literal": 0.0641025641025641,
+    "motivo_variado": 0.48717948717948717,
+    "compas_transportado": 0.0,
+    "ic_de": 1.6571644079222263
+   }
+  },
+  {
+   "id": "beethoven-op79-1",
+   "caracter": "rapido",
+   "puntuacion": -0.5219777442343145,
+   "compases": [
+    1,
+    16
+   ],
+   "par": "PS19",
+   "rasgos": {
+    "ic_de": -0.5601626637420567,
+    "motivo_variado": -0.48544742878973013,
+    "compas_transportado": -0.4839878567213772,
+    "repeticion_nota": -0.4481766663331894
+   },
+   "valores": {
+    "ic_de": 1.5458384902296345,
+    "motivo_variado": 0.4864864864864865,
+    "compas_transportado": 0.0,
+    "repeticion_nota": 0.0
+   }
+  },
+  {
+   "id": "haydn-op76-3-3",
+   "caracter": "rapido",
+   "puntuacion": -0.4808438001557647,
+   "compases": [
+    1,
+    16
+   ],
+   "par": null,
+   "rasgos": {
+    "motivo_literal": -0.5773488252664236,
+    "lz_contorno": -0.5622991427422923,
+    "ic_medio": -0.466931712188097,
+    "entropia_prediccion": -0.42848755381649506
+   },
+   "valores": {
+    "motivo_literal": 0.0392156862745098,
+    "lz_contorno": 2.593775300179562,
+    "ic_medio": 3.6928268498894212,
+    "entropia_prediccion": 3.535190524155307
+   }
+  },
+  {
+   "id": "beethoven-op69-3",
+   "caracter": "rapido",
+   "puntuacion": -0.3498734381875458,
+   "compases": [
+    2,
+    17
+   ],
+   "par": null,
+   "rasgos": {
+    "lz_contorno": -0.9070328343214862,
+    "lz_complejidad": -0.5742412430886532,
+    "motivo_literal": -0.541077302411719,
+    "ic_de": -0.5133060686793985
+   },
+   "valores": {
+    "lz_contorno": 3.036078691301545,
+    "lz_complejidad": 4.0797307414364505,
+    "motivo_literal": 0.06557377049180328,
+    "ic_de": 1.590337404159914
+   }
+  },
+  {
+   "id": "mozart-k545-2",
+   "caracter": "lento",
+   "puntuacion": -0.34239391356491655,
+   "compases": [
+    1,
+    16
+   ],
+   "par": null,
+   "rasgos": {
+    "saltos_grandes": -0.45485266256053497,
+    "repeticion_nota": -0.3347076966005137,
+    "compas_transportado": -0.3285372723278562,
+    "ic_de": -0.3026024367536412
+   },
+   "valores": {
+    "saltos_grandes": 0.037383177570093455,
+    "repeticion_nota": 0.028037383177570093,
+    "compas_transportado": 0.125,
+    "ic_de": 1.730283970449303
+   }
+  },
+  {
+   "id": "handel-hwv370-1",
+   "caracter": "lento",
+   "puntuacion": -0.08824894684359134,
+   "compases": [
+    1,
+    16
+   ],
+   "par": null,
+   "rasgos": {
+    "lz_complejidad": -0.49447445895871234,
+    "motivo_literal": -0.47462634726962855,
+    "compas_transportado": -0.4595061186530154,
+    "motivo_variado": -0.44235699775498294
+   },
+   "valores": {
+    "lz_complejidad": 3.895946060707966,
+    "motivo_literal": 0.125,
+    "compas_transportado": 0.0,
+    "motivo_variado": 0.48214285714285715
+   }
+  },
+  {
+   "id": "mendelssohn-op85-1",
+   "caracter": "lento",
+   "puntuacion": -0.041754236145797555,
+   "compases": [
+    1,
+    24
+   ],
+   "par": null,
+   "rasgos": {
+    "saltos": -0.8743338218918489,
+    "motivo_variado": -0.6010718795022568,
+    "lz_complejidad": -0.46412912928367034,
+    "entropia_prediccion": -0.4364108638477764
+   },
+   "valores": {
+    "saltos": 0.8047337278106509,
+    "motivo_variado": 0.5443786982248521,
+    "lz_complejidad": 3.860753648098508,
+    "entropia_prediccion": 3.5766764053952986
+   }
+  }
+ ],
+ "pastiches_altos": [
+  {
+   "id": "SA2",
+   "obra": "sicilienne-faure",
+   "puntuacion": 0.4883920263773998,
+   "rasgos": {
+    "ambito": 0.5497869102730288,
+    "motivo_variado": 0.23666151718787037,
+    "entropia_duraciones": 0.1465938872800497,
+    "final_duracion": 0.12368676043098863
+   }
+  },
+  {
+   "id": "SA3",
+   "obra": "dvorak-op75-1",
+   "puntuacion": 0.22731653872188348,
+   "rasgos": {
+    "frases_por_compas": 0.2898087591386734,
+    "frase_pulsos": 0.19356602025412423,
+    "sincopas_por_compas": 0.14970519833233287,
+    "puntillo_frac": 0.13045033372240442
+   }
+  },
+  {
+   "id": "PS10",
+   "obra": "beethoven-op2-1-1",
+   "puntuacion": 0.10939508650303133,
+   "rasgos": {
+    "largas_por_grado": 0.4187574559303299,
+    "arco_frase": 0.2590769239331785,
+    "largas_frac": 0.17411046459189958,
+    "rho_salto_duracion": 0.04387633442454323
+   }
+  },
+  {
+   "id": "SA1",
+   "obra": "arioso-bach",
+   "puntuacion": -0.23147133510590703,
+   "rasgos": {
+    "ambito": 0.4407610803689167,
+    "ritmo_compases_distintos": 0.31421380283342604,
+    "ritmo_compas_repetido": 0.300501923762447,
+    "frase_pulsos": 0.16074209659280936
+   }
+  },
+  {
+   "id": "PS05",
+   "obra": "haydn-hobxvi27-1",
+   "puntuacion": -0.6380019061727707,
+   "rasgos": {
+    "posicion_cima_frase": 0.21899927744292152,
+    "saltos_grandes": 0.1800135148509413,
+    "largas_en_tiempo": 0.17823844102369274,
+    "largas_por_grado": 0.15300882913145422
+   }
+  },
+  {
+   "id": "PS18",
+   "obra": "chaikovski-op37-2",
+   "puntuacion": -0.6532706010281747,
+   "rasgos": {
+    "rho_duracion_altura": 0.18358667394496106,
+    "largas_en_tiempo": 0.17034179586056322,
+    "recuperacion_salto": 0.13382675259615692,
+    "lz_contorno": 0.11220386261663692
+   }
+  }
+ ],
+ "todas": {
+  "arioso-bach": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 0.42954937973972585
+  },
+  "bach-air": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.0141414510794298
+  },
+  "bach-brandenburgo1-adagio": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.7041566008565194
+  },
+  "handel-cara-sposa": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 0.23615780871380856
+  },
+  "vivaldi-rv356-largo": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.5796692235971532
+  },
+  "vivaldi-rv356-nachez": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.3176264917582277
+  },
+  "vivaldi-invierno-largo": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.9304244606799332
+  },
+  "vivaldi-rv519-largo": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.0608829189642526
+  },
+  "vivaldi-rv549-largo": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 3.4985600650208917
+  },
+  "vivaldi-rv578-larghetto": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 6.062089184938304
+  },
+  "vivaldi-rv310-largo": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.1722954138167172
+  },
+  "vivaldi-primavera-largo": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": -1.4887073314042751
+  },
+  "vivaldi-verano-adagio": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": -1.529943764264978
+  },
+  "dvorak-op75-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 7.598459560437627
+  },
+  "dvorak-op75-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 4.530354004946698
+  },
+  "dvorak-op75-3": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.183508087520149
+  },
+  "dvorak-op75-4": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 3.7666950251709634
+  },
+  "dvorak-sinf9-largo": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 4.427399899184607
+  },
+  "beethoven-kreutzer-presto": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.414435901282225
+  },
+  "beethoven-op30-2-finale": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.573807504747489
+  },
+  "beethoven-op69-scherzo": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 1.7709482739321791
+  },
+  "rieding-op35-allegro": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.8718961857617984
+  },
+  "mozart-alla-turca": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.052560401936069
+  },
+  "beethoven-patetica-rondo": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.0944350059774166
+  },
+  "beethoven-op10-2-presto": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.014668781461056
+  },
+  "beethoven-op79-vivace": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.7184526523604413
+  },
+  "mendelssohn-scherzo-op16-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 6.300658389013829
+  },
+  "schubert-ungarische": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 7.4904636584937325
+  },
+  "beethoven-op47-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.791559203415861
+  },
+  "beethoven-op30-2-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.421925511316728
+  },
+  "beethoven-op69-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 1.358089134536822
+  },
+  "beethoven-op69-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": -0.3498734381875458
+  },
+  "beethoven-op66": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 0.08590163286017446
+  },
+  "mozart-k379-adagio": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.268667036086863
+  },
+  "mozart-k379-allegro": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 6.99052241002158
+  },
+  "mozart-k379-tema": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.2599396331002994
+  },
+  "mozart-k478-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 1.4341932114280946
+  },
+  "mozart-k478-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.0788079968309152
+  },
+  "mozart-k478-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 0.7142293285458791
+  },
+  "bach-bwv1017-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 0.9037849487489006
+  },
+  "bach-bwv1017-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 0.2920942129575094
+  },
+  "bach-bwv1017-3": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.2201708167992464
+  },
+  "bach-bwv1017-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 0.5302353925175137
+  },
+  "handel-hwv361-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.3772318312490666
+  },
+  "handel-hwv361-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 0.66961401619153
+  },
+  "handel-hwv361-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.2779819154496135
+  },
+  "handel-hwv370-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": -0.08824894684359134
+  },
+  "handel-hwv370-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.4864799218606306
+  },
+  "handel-hwv370-3": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": -0.6387668513470817
+  },
+  "handel-hwv370-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.5349425169976176
+  },
+  "mendelssohn-op19-5": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.737847107783123
+  },
+  "mendelssohn-op19-6": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 0.747083523728075
+  },
+  "mendelssohn-op30-6": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.8124923099196018
+  },
+  "mendelssohn-op53-5": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.664733826696123
+  },
+  "mendelssohn-op85-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": -0.041754236145797555
+  },
+  "mendelssohn-op102-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.956851044575994
+  },
+  "schumann-op15-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 5.7312086876865465
+  },
+  "schumann-op15-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 4.517703174970042
+  },
+  "schumann-op15-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.5701104457224453
+  },
+  "schumann-op15-4": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 7.926104723834627
+  },
+  "schumann-op15-5": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 5.316213243096456
+  },
+  "schumann-op15-6": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.992438996005939
+  },
+  "schumann-op15-7": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.6449737022278168
+  },
+  "schumann-op68-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 5.049032570101417
+  },
+  "schumann-op68-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.674758236173886
+  },
+  "schumann-op68-3": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 3.5592242525999973
+  },
+  "schumann-op68-6": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 3.380363302890585
+  },
+  "schumann-op68-7": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 6.028998550132444
+  },
+  "schumann-op68-8": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 6.114164131852462
+  },
+  "schumann-op68-10": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.322146917249142
+  },
+  "schumann-op68-11": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 4.72213673034174
+  },
+  "schumann-op68-12": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 1.9997841659641034
+  },
+  "schumann-op68-16": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.9602192659537017
+  },
+  "schumann-op68-18": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 4.910753157002155
+  },
+  "schumann-op68-26": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 6.413583909404306
+  },
+  "schumann-op28-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 6.665094692425366
+  },
+  "grieg-op12-7": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 5.891330925582161
+  },
+  "grieg-op46-2-pf": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 5.394163161725471
+  },
+  "grieg-op46-4-pf": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.21192543274339
+  },
+  "grieg-op54-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 6.086313402461659
+  },
+  "grieg-op65-6": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 7.601642690887002
+  },
+  "grieg-op73-7": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 0.831982175039071
+  },
+  "chaikovski-op37-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.109886777171371
+  },
+  "chaikovski-op37-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 6.093273781269835
+  },
+  "chaikovski-op37-8": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.929624116114298
+  },
+  "chaikovski-op39-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": -1.207062712972309
+  },
+  "chaikovski-op39-5": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 4.664407601568323
+  },
+  "chaikovski-op39-16": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.5163888532108056
+  },
+  "chaikovski-op59": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 1.32889215075744
+  },
+  "chopin-op6-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.922212273995607
+  },
+  "chopin-op33-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 1.5652623049262246
+  },
+  "chopin-op9-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.5915037811191395
+  },
+  "chopin-op9-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.431772240206186
+  },
+  "chopin-op27-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.653686152287412
+  },
+  "chopin-op72-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.771985798167614
+  },
+  "chopin-op28-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.3140202787549846
+  },
+  "chopin-op28-4": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.9895803759906965
+  },
+  "chopin-op28-6": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 10.797651948991946
+  },
+  "chopin-op28-7": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 2.1622650240446313
+  },
+  "chopin-op28-15": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.7883413501865935
+  },
+  "chopin-op28-16": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.4575394468387914
+  },
+  "chopin-op28-20": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.2419907632690825
+  },
+  "chopin-op28-24": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.9440379903527187
+  },
+  "chopin-op64-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.6224473047147248
+  },
+  "chopin-op69-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 1.9997836405235536
+  },
+  "chopin-op66": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.2537092720221
+  },
+  "chopin-op10-12": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.086886078722859
+  },
+  "schubert-d780-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 2.692250327118198
+  },
+  "schubert-d899-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.405850565181681
+  },
+  "schubert-d899-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.651612463892162
+  },
+  "schubert-d899-3": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.9929283674635223
+  },
+  "schubert-d899-4": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 7.182660099570405
+  },
+  "schubert-d935-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.199874035808347
+  },
+  "schubert-d935-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 2.937958567120667
+  },
+  "schubert-d935-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 6.742259013472828
+  },
+  "schubert-d935-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.015295766514496
+  },
+  "beethoven-woo59": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 5.365401520398918
+  },
+  "beethoven-op2-1-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 0.7213494630937323
+  },
+  "beethoven-op2-1-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 1.716089048814761
+  },
+  "beethoven-op2-1-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.4622313871132615
+  },
+  "beethoven-op10-2-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 0.7871575335714602
+  },
+  "beethoven-op13-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.3891676616732795
+  },
+  "beethoven-op49-1-1": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.7343094683169804
+  },
+  "beethoven-op49-1-2": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.9414313406719423
+  },
+  "beethoven-op49-2-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.138557993194915
+  },
+  "beethoven-op57-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 6.6613676485364035
+  },
+  "beethoven-op79-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": -0.5219777442343145
+  },
+  "beethoven-op79-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 0.9607176452782098
+  },
+  "beethoven-op90-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 2.4540386776882084
+  },
+  "beethoven-op129": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.454858706524382
+  },
+  "beethoven-op31-2-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.8987589749633782
+  },
+  "mozart-k331-tema": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 6.336386146377247
+  },
+  "mozart-k331-menuetto": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 2.1709176073543994
+  },
+  "mozart-k545-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.2974441659805187
+  },
+  "mozart-k545-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": -0.34239391356491655
+  },
+  "mozart-k545-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.629949291787314
+  },
+  "mozart-k457-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 0.7948690183993055
+  },
+  "mozart-k457-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.5128790347488934
+  },
+  "mozart-k397": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 3.104440380911459
+  },
+  "haydn-hobxvi27-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.7777037119852754
+  },
+  "haydn-hobxvi27-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 1.5443573561520072
+  },
+  "haydn-hobxvi27-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.778104457434578
+  },
+  "brahms-op39-15": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.2075573688236187
+  },
+  "brahms-op118-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 5.2858248183704815
+  },
+  "field-nocturno-h37": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.7345816601090105
+  },
+  "beethoven-op18-4-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.921571454432812
+  },
+  "beethoven-op18-4-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 4.0706324995937475
+  },
+  "beethoven-op18-4-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 5.225721190470636
+  },
+  "beethoven-op18-4-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.3637193937342715
+  },
+  "beethoven-op59-3-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 3.7017800076935474
+  },
+  "mozart-k387-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 0.8201775034145525
+  },
+  "mozart-k387-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 0.25579567787350393
+  },
+  "mozart-k387-3": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 2.6622208869200685
+  },
+  "mozart-k387-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 3.5112231718479006
+  },
+  "mozart-k421-1": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 3.0154516444077863
+  },
+  "mozart-k421-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 5.713728181787246
+  },
+  "mozart-k421-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 6.145854165852334
+  },
+  "mozart-k421-4": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 10.255697845142961
+  },
+  "haydn-op76-2-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 1.6833314514923556
+  },
+  "haydn-op76-2-2": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 2.1003551097789286
+  },
+  "haydn-op76-2-3": {
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "puntuacion": 2.3830622014335123
+  },
+  "haydn-op76-2-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 4.623632790417809
+  },
+  "haydn-op76-3-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 8.59245876611936
+  },
+  "haydn-op76-3-2": {
+   "grupo": "maestro",
+   "caracter": "lento",
+   "puntuacion": 1.126362700955388
+  },
+  "haydn-op76-3-3": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": -0.4808438001557647
+  },
+  "haydn-op76-3-4": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 1.3518026524746418
+  },
+  "schubert-d703": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 5.909598852376025
+  },
+  "mozart-k525-1": {
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "puntuacion": 2.0451837146075205
+  },
+  "berceuse-faure": {
+   "grupo": "maestro",
+   "caracter": null,
+   "puntuacion": 1.243454414778976
+  },
+  "sicilienne-faure": {
+   "grupo": "maestro",
+   "caracter": null,
+   "puntuacion": 2.3970734181416575
+  },
+  "PS01": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -2.3480729287797515
+  },
+  "PS02": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -3.0570363489486376
+  },
+  "PS03": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -1.0788136770731245
+  },
+  "PS04": {
+   "grupo": "pastiche",
+   "caracter": "rapido",
+   "puntuacion": -3.186467308710534
+  },
+  "PS05": {
+   "grupo": "pastiche",
+   "caracter": "rapido",
+   "puntuacion": -0.6380019061727707
+  },
+  "PS06": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -2.7751191610634374
+  },
+  "PS07": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -2.476827768972038
+  },
+  "PS08": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -0.8367463942841371
+  },
+  "PS09": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -3.6200217622778617
+  },
+  "PS10": {
+   "grupo": "pastiche",
+   "caracter": "rapido",
+   "puntuacion": 0.10939508650303133
+  },
+  "PS11": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -2.55033894322326
+  },
+  "PS12": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -2.523414246971289
+  },
+  "PS13": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -2.414720277134848
+  },
+  "PS14": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -3.6373980491447795
+  },
+  "PS15": {
+   "grupo": "pastiche",
+   "caracter": "moderado",
+   "puntuacion": -2.696216362647851
+  },
+  "PS16": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -3.6895663269684738
+  },
+  "PS17": {
+   "grupo": "pastiche",
+   "caracter": "rapido",
+   "puntuacion": -1.7222061936806612
+  },
+  "PS18": {
+   "grupo": "pastiche",
+   "caracter": "rapido",
+   "puntuacion": -0.6532706010281747
+  },
+  "PS19": {
+   "grupo": "pastiche",
+   "caracter": "rapido",
+   "puntuacion": -2.4931221693069863
+  },
+  "PS20": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -2.528626724748421
+  },
+  "PS21": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -4.121139817338089
+  },
+  "PS22": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -1.1914117887472089
+  },
+  "PS23": {
+   "grupo": "pastiche",
+   "caracter": "rapido",
+   "puntuacion": -2.8832122468509223
+  },
+  "PS24": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -2.745405886326282
+  },
+  "PS25": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -1.9237025030152803
+  },
+  "PS26": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -2.5690802620059485
+  },
+  "SA1": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": -0.23147133510590703
+  },
+  "SA2": {
+   "grupo": "pastiche",
+   "caracter": null,
+   "puntuacion": 0.4883920263773998
+  },
+  "SA3": {
+   "grupo": "pastiche",
+   "caracter": "lento",
+   "puntuacion": 0.22731653872188348
+  }
+ },
+ "auc_caracter": {
+  "lento": {
+   "auc": 0.9730769230769231,
+   "n_m": 60,
+   "n_p": 13,
+   "mediana_m": 2.2931467639225454,
+   "mediana_p": -2.3480729287797515
+  },
+  "moderado": {
+   "auc": 1.0,
+   "n_m": 42,
+   "n_p": 8,
+   "mediana_m": 3.2337485009619593,
+   "mediana_p": -2.6232776529355553
+  },
+  "rapido": {
+   "auc": 0.9935064935064936,
+   "n_m": 66,
+   "n_p": 7,
+   "mediana_m": 3.0545518937192364,
+   "mediana_p": -1.7222061936806612
+  }
+ }
+}

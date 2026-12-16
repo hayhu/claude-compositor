@@ -1,0 +1,71 @@
+{
+ "encargo": "danza-compuesta",
+ "ronda": "anclaje-r1",
+ "version": null,
+ "kit": "examen/danza-compuesta/anclaje-r1",
+ "carpeta": "tools/kit-examen/c3c20b99",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "real:bach-bwv1004-giga",
+   "B": "real:handel-hwv361-4",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "real:handel-hwv361-4",
+   "B": "real:bach-bwv1004-giga",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "real:handel-hwv361-4",
+   "B": "real:schumann-op127-5",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "real:schumann-op127-5",
+   "B": "real:handel-hwv361-4",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "real:schumann-op127-5",
+   "B": "real:bach-bwv1004-giga",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "real:bach-bwv1004-giga",
+   "B": "real:schumann-op127-5",
+   "orden": 2
+  },
+  "p04/o1": {
+   "A": "real:burgmuller-op100-9",
+   "B": "real:bach-bwv1004-giga",
+   "orden": 1
+  },
+  "p04/o2": {
+   "A": "real:bach-bwv1004-giga",
+   "B": "real:burgmuller-op100-9",
+   "orden": 2
+  },
+  "p05/o1": {
+   "A": "real:schumann-op127-5",
+   "B": "real:burgmuller-op100-9",
+   "orden": 1
+  },
+  "p05/o2": {
+   "A": "real:burgmuller-op100-9",
+   "B": "real:schumann-op127-5",
+   "orden": 2
+  },
+  "p06/o1": {
+   "A": "real:handel-hwv361-4",
+   "B": "real:burgmuller-op100-9",
+   "orden": 1
+  },
+  "p06/o2": {
+   "A": "real:burgmuller-op100-9",
+   "B": "real:handel-hwv361-4",
+   "orden": 2
+  }
+ }
+}

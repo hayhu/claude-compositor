@@ -1,0 +1,2743 @@
+{
+ "menor": [
+  {
+   "par": "P01",
+   "maestro": {
+    "id": "schumann-op68-1",
+    "estructura": 1.3125,
+    "superficie": 3.1458333333333335,
+    "reparto": 0.4172185430463576,
+    "imperfectas": 0.9545454545454546,
+    "cima_pos": 0.5,
+    "cima_compases": 1.3333333333333333,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.6666666666666666
+   },
+   "menor": {
+    "id": "burgmuller-op100-1",
+    "estructura": 0.4609375,
+    "superficie": 3.046875,
+    "reparto": 0.15128205128205127,
+    "imperfectas": 0.20967741935483872,
+    "cima_pos": 0.0625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P02",
+   "maestro": {
+    "id": "schumann-op68-26",
+    "estructura": 0.6640625,
+    "superficie": 3.984375,
+    "reparto": 0.16666666666666666,
+    "imperfectas": 0.4583333333333333,
+    "cima_pos": 0.99609375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.109375,
+    "crom_paso": 0.2857142857142857,
+    "crom_bordadura": 0.2857142857142857
+   },
+   "menor": {
+    "id": "burgmuller-op100-13",
+    "estructura": 0.4342105263157895,
+    "superficie": 2.8421052631578947,
+    "reparto": 0.1527777777777778,
+    "imperfectas": 0.29577464788732394,
+    "cima_pos": 0.2894736842105263,
+    "cima_compases": 0.42105263157894735,
+    "crom_por_pulso": 0.10526315789473684,
+    "crom_paso": 0.125,
+    "crom_bordadura": 0.625
+   }
+  },
+  {
+   "par": "P03",
+   "maestro": {
+    "id": "schumann-op68-5",
+    "estructura": 1.203125,
+    "superficie": 2.8125,
+    "reparto": 0.42777777777777776,
+    "imperfectas": 0.8870967741935484,
+    "cima_pos": 0.015625,
+    "cima_compases": 1.5,
+    "crom_por_pulso": 0.046875,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-10",
+    "estructura": 0.5859375,
+    "superficie": 2.78125,
+    "reparto": 0.21067415730337077,
+    "imperfectas": 0.4318181818181818,
+    "cima_pos": 0.1328125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.015625,
+    "crom_paso": 1.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P04",
+   "maestro": {
+    "id": "schumann-op68-13",
+    "estructura": 1.3942307692307692,
+    "superficie": 7.403846153846154,
+    "reparto": 0.1883116883116883,
+    "imperfectas": 0.5625,
+    "cima_pos": 0.46634615384615385,
+    "cima_compases": 0.3076923076923077,
+    "crom_por_pulso": 0.46153846153846156,
+    "crom_paso": 0.16666666666666666,
+    "crom_bordadura": 0.08333333333333333
+   },
+   "menor": {
+    "id": "behr-in-may",
+    "estructura": 0.6458333333333334,
+    "superficie": 1.7291666666666667,
+    "reparto": 0.37349397590361444,
+    "imperfectas": 0.3125,
+    "cima_pos": 0.0,
+    "cima_compases": 2.5,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P05",
+   "maestro": {
+    "id": "mozart-k379-tema",
+    "estructura": 1.22,
+    "superficie": 6.2,
+    "reparto": 0.1967741935483871,
+    "imperfectas": 0.6153846153846154,
+    "cima_pos": 0.42,
+    "cima_compases": 0.3333333333333333,
+    "crom_por_pulso": 0.14,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "laub-op7",
+    "estructura": 0.5104166666666666,
+    "superficie": 5.916666666666667,
+    "reparto": 0.08626760563380281,
+    "imperfectas": 0.5434782608695652,
+    "cima_pos": 0.22916666666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.16666666666666666,
+    "crom_paso": 0.375,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P06",
+   "maestro": {
+    "id": "bach-bwv816-loure",
+    "estructura": 2.28125,
+    "superficie": 8.4375,
+    "reparto": 0.27037037037037037,
+    "imperfectas": 0.5,
+    "cima_pos": 0.6510416666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.4375,
+    "crom_paso": 0.2857142857142857,
+    "crom_bordadura": 0.14285714285714285
+   },
+   "menor": {
+    "id": "muller-siciliano",
+    "estructura": 1.046875,
+    "superficie": 5.90625,
+    "reparto": 0.17724867724867724,
+    "imperfectas": 0.6666666666666666,
+    "cima_pos": 0.4270833333333333,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.09375,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P07",
+   "maestro": {
+    "id": "schumann-op124-16",
+    "estructura": 1.59375,
+    "superficie": 5.3125,
+    "reparto": 0.3,
+    "imperfectas": 0.6,
+    "cima_pos": 0.03125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.34375,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.36363636363636365
+   },
+   "menor": {
+    "id": "kuhlau-op20-1-2",
+    "estructura": 0.5625,
+    "superficie": 8.5,
+    "reparto": 0.0661764705882353,
+    "imperfectas": 0.375,
+    "cima_pos": 0.11458333333333333,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.65625,
+    "crom_paso": 0.047619047619047616,
+    "crom_bordadura": 0.23809523809523808
+   }
+  },
+  {
+   "par": "P08",
+   "maestro": {
+    "id": "mozart-k545-2",
+    "estructura": 1.8854166666666667,
+    "superficie": 5.833333333333333,
+    "reparto": 0.32321428571428573,
+    "imperfectas": 0.3902439024390244,
+    "cima_pos": 0.859375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.2916666666666667,
+    "crom_paso": 0.21428571428571427,
+    "crom_bordadura": 0.2857142857142857
+   },
+   "menor": {
+    "id": "clementi-op36-2",
+    "estructura": 0.9074074074074074,
+    "superficie": 4.185185185185185,
+    "reparto": 0.2168141592920354,
+    "imperfectas": 0.4523809523809524,
+    "cima_pos": 0.2962962962962963,
+    "cima_compases": 0.4444444444444444,
+    "crom_por_pulso": 0.12962962962962962,
+    "crom_paso": 0.14285714285714285,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P09",
+   "maestro": {
+    "id": "schumann-op68-9",
+    "estructura": 0.65625,
+    "superficie": 3.03125,
+    "reparto": 0.21649484536082475,
+    "imperfectas": 0.54,
+    "cima_pos": 0.625,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.15625,
+    "crom_paso": 0.1,
+    "crom_bordadura": 0.3
+   },
+   "menor": {
+    "id": "burgmuller-op100-16",
+    "estructura": 0.8046875,
+    "superficie": 3.265625,
+    "reparto": 0.24641148325358853,
+    "imperfectas": 0.38636363636363635,
+    "cima_pos": 0.109375,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.078125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.2
+   }
+  },
+  {
+   "par": "P10",
+   "maestro": {
+    "id": "schumann-op68-25",
+    "estructura": 0.7291666666666666,
+    "superficie": 8.145833333333334,
+    "reparto": 0.08951406649616367,
+    "imperfectas": 0.4,
+    "cima_pos": 0.2604166666666667,
+    "cima_compases": 0.3333333333333333,
+    "crom_por_pulso": 0.14583333333333334,
+    "crom_paso": 0.14285714285714285,
+    "crom_bordadura": 0.42857142857142855
+   },
+   "menor": {
+    "id": "burgmuller-op100-18",
+    "estructura": 0.40625,
+    "superficie": 5.729166666666667,
+    "reparto": 0.07090909090909091,
+    "imperfectas": 0.0,
+    "cima_pos": 0.3125,
+    "cima_compases": 1.3333333333333333,
+    "crom_por_pulso": 0.10416666666666667,
+    "crom_paso": 0.0,
+    "crom_bordadura": 1.0
+   }
+  },
+  {
+   "par": "P11",
+   "maestro": {
+    "id": "schumann-op15-3",
+    "estructura": 1.130952380952381,
+    "superficie": 6.357142857142857,
+    "reparto": 0.17790262172284646,
+    "imperfectas": 0.32432432432432434,
+    "cima_pos": 0.19047619047619047,
+    "cima_compases": 1.2,
+    "crom_por_pulso": 0.38095238095238093,
+    "crom_paso": 0.3125,
+    "crom_bordadura": 0.0625
+   },
+   "menor": {
+    "id": "burgmuller-op100-2",
+    "estructura": 0.63,
+    "superficie": 4.34,
+    "reparto": 0.14516129032258066,
+    "imperfectas": 0.25,
+    "cima_pos": 0.14,
+    "cima_compases": 0.64,
+    "crom_por_pulso": 0.06,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.3333333333333333
+   }
+  },
+  {
+   "par": "P12",
+   "maestro": {
+    "id": "beethoven-op10-2-2",
+    "estructura": 0.5,
+    "superficie": 2.625,
+    "reparto": 0.19047619047619047,
+    "imperfectas": 0.3953488372093023,
+    "cima_pos": 0.9166666666666666,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.041666666666666664,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-15",
+    "estructura": 0.734375,
+    "superficie": 7.46875,
+    "reparto": 0.09832635983263599,
+    "imperfectas": 0.3125,
+    "cima_pos": 0.90625,
+    "cima_compases": 0.25,
+    "crom_por_pulso": 0.5,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P13",
+   "maestro": {
+    "id": "schumann-op68-16",
+    "estructura": 0.8333333333333334,
+    "superficie": 3.3125,
+    "reparto": 0.25157232704402516,
+    "imperfectas": 0.48148148148148145,
+    "cima_pos": 0.53125,
+    "cima_compases": 0.6666666666666666,
+    "crom_por_pulso": 0.10416666666666667,
+    "crom_paso": 0.2,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-12",
+    "estructura": 0.546875,
+    "superficie": 3.65625,
+    "reparto": 0.14957264957264957,
+    "imperfectas": 0.5208333333333334,
+    "cima_pos": 0.75,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.09375,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.5
+   }
+  },
+  {
+   "par": "P14",
+   "maestro": {
+    "id": "schumann-op68-7",
+    "estructura": 1.086734693877551,
+    "superficie": 4.836734693877552,
+    "reparto": 0.22468354430379744,
+    "imperfectas": 0.36363636363636365,
+    "cima_pos": 0.41836734693877553,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.09183673469387756,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-9",
+    "estructura": 0.984375,
+    "superficie": 4.21875,
+    "reparto": 0.23333333333333334,
+    "imperfectas": 0.3333333333333333,
+    "cima_pos": 0.46875,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.53125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.7058823529411765
+   }
+  },
+  {
+   "par": "P15",
+   "maestro": {
+    "id": "schumann-op68-18",
+    "estructura": 0.2908163265306123,
+    "superficie": 5.020408163265307,
+    "reparto": 0.057926829268292686,
+    "imperfectas": 0.25,
+    "cima_pos": 0.1326530612244898,
+    "cima_compases": 1.5,
+    "crom_por_pulso": 0.12244897959183675,
+    "crom_paso": 0.5,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-3",
+    "estructura": 0.4375,
+    "superficie": 5.4375,
+    "reparto": 0.08045977011494253,
+    "imperfectas": 0.37037037037037035,
+    "cima_pos": 0.59375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.09375,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P16",
+   "maestro": {
+    "id": "schumann-op68-14",
+    "estructura": 0.71875,
+    "superficie": 3.0,
+    "reparto": 0.23958333333333334,
+    "imperfectas": NaN,
+    "cima_pos": 0.28125,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-7",
+    "estructura": 0.6328125,
+    "superficie": 3.4375,
+    "reparto": 0.18409090909090908,
+    "imperfectas": 0.4897959183673469,
+    "cima_pos": 0.46875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.109375,
+    "crom_paso": 0.2857142857142857,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P17",
+   "maestro": {
+    "id": "bach-bwv772",
+    "estructura": 1.4609375,
+    "superficie": 5.421875,
+    "reparto": 0.26945244956772335,
+    "imperfectas": 0.75,
+    "cima_pos": 0.82421875,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.4375,
+    "crom_paso": 0.32142857142857145,
+    "crom_bordadura": 0.07142857142857142
+   },
+   "menor": {
+    "id": "burgmuller-op100-6",
+    "estructura": 0.9140625,
+    "superficie": 3.71875,
+    "reparto": 0.24579831932773108,
+    "imperfectas": 0.4576271186440678,
+    "cima_pos": 0.1328125,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.15625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.6
+   }
+  },
+  {
+   "par": "P18",
+   "maestro": {
+    "id": "mozart-k2",
+    "estructura": 0.4375,
+    "superficie": 1.875,
+    "reparto": 0.23333333333333334,
+    "imperfectas": 0.4791666666666667,
+    "cima_pos": 0.010416666666666666,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.10416666666666667,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-5",
+    "estructura": 0.5625,
+    "superficie": 4.270833333333333,
+    "reparto": 0.13170731707317074,
+    "imperfectas": 0.34210526315789475,
+    "cima_pos": 0.18229166666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.20833333333333334,
+    "crom_paso": 0.2,
+    "crom_bordadura": 0.8
+   }
+  },
+  {
+   "par": "P19",
+   "maestro": {
+    "id": "brahms-op39-10",
+    "estructura": 0.375,
+    "superficie": 4.583333333333333,
+    "reparto": 0.08181818181818182,
+    "imperfectas": 0.3191489361702128,
+    "cima_pos": 0.28125,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.22916666666666666,
+    "crom_paso": 0.2727272727272727,
+    "crom_bordadura": 0.18181818181818182
+   },
+   "menor": {
+    "id": "burgmuller-op100-14",
+    "estructura": 0.3425925925925926,
+    "superficie": 3.0185185185185186,
+    "reparto": 0.11349693251533743,
+    "imperfectas": 0.0975609756097561,
+    "cima_pos": 0.2222222222222222,
+    "cima_compases": 1.7777777777777777,
+    "crom_por_pulso": 0.1111111111111111,
+    "crom_paso": 0.6666666666666666,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P20",
+   "maestro": {
+    "id": "haydn-hobxvi28-2",
+    "estructura": 0.5833333333333334,
+    "superficie": 2.75,
+    "reparto": 0.21212121212121213,
+    "imperfectas": 0.3157894736842105,
+    "cima_pos": 0.1,
+    "cima_compases": 1.2,
+    "crom_por_pulso": 0.18333333333333332,
+    "crom_paso": 0.45454545454545453,
+    "crom_bordadura": 0.36363636363636365
+   },
+   "menor": {
+    "id": "pleyel-rondo",
+    "estructura": 0.7916666666666666,
+    "superficie": 2.8958333333333335,
+    "reparto": 0.27338129496402874,
+    "imperfectas": 0.5,
+    "cima_pos": 0.375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.16666666666666666,
+    "crom_bordadura": 0.8333333333333334
+   }
+  },
+  {
+   "par": "P21",
+   "maestro": {
+    "id": "beethoven-woo82",
+    "estructura": 0.3541666666666667,
+    "superficie": 3.6041666666666665,
+    "reparto": 0.09826589595375723,
+    "imperfectas": 0.575,
+    "cima_pos": 0.6875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.3333333333333333
+   },
+   "menor": {
+    "id": "dussek-op46-6-2",
+    "estructura": 0.7083333333333334,
+    "superficie": 2.7083333333333335,
+    "reparto": 0.26153846153846155,
+    "imperfectas": 0.5609756097560976,
+    "cima_pos": 0.8958333333333334,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.020833333333333332,
+    "crom_paso": 1.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P22",
+   "maestro": {
+    "id": "bach-bwv817-menuet",
+    "estructura": 0.53125,
+    "superficie": 2.7083333333333335,
+    "reparto": 0.19615384615384615,
+    "imperfectas": 0.3181818181818182,
+    "cima_pos": 0.625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.16666666666666666,
+    "crom_bordadura": 0.5
+   },
+   "menor": {
+    "id": "petzold-anh114",
+    "estructura": 0.5416666666666666,
+    "superficie": 2.1041666666666665,
+    "reparto": 0.25742574257425743,
+    "imperfectas": 0.4791666666666667,
+    "cima_pos": 0.1875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P23",
+   "maestro": {
+    "id": "bach-bwv817-polonaise",
+    "estructura": 1.3645833333333333,
+    "superficie": 3.9166666666666665,
+    "reparto": 0.3484042553191489,
+    "imperfectas": 0.5208333333333334,
+    "cima_pos": 0.010416666666666666,
+    "cima_compases": 1.5,
+    "crom_por_pulso": 0.4791666666666667,
+    "crom_paso": 0.13043478260869565,
+    "crom_bordadura": 0.34782608695652173
+   },
+   "menor": {
+    "id": "petzold-anh115",
+    "estructura": 0.6145833333333334,
+    "superficie": 2.0208333333333335,
+    "reparto": 0.30412371134020616,
+    "imperfectas": 0.5416666666666666,
+    "cima_pos": 0.0,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.041666666666666664,
+    "crom_paso": 0.5,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P24",
+   "maestro": {
+    "id": "mozart-k545-1",
+    "estructura": 1.125,
+    "superficie": 4.279411764705882,
+    "reparto": 0.26288659793814434,
+    "imperfectas": 0.7346938775510204,
+    "cima_pos": 0.7647058823529411,
+    "cima_compases": 0.9411764705882353,
+    "crom_por_pulso": 0.14705882352941177,
+    "crom_paso": 0.2,
+    "crom_bordadura": 0.3
+   },
+   "menor": {
+    "id": "kuhlau-op20-1-1",
+    "estructura": 0.6875,
+    "superficie": 3.0125,
+    "reparto": 0.22821576763485477,
+    "imperfectas": 0.47692307692307695,
+    "cima_pos": 0.125,
+    "cima_compases": 0.4,
+    "crom_por_pulso": 0.175,
+    "crom_paso": 0.07142857142857142,
+    "crom_bordadura": 0.14285714285714285
+   }
+  },
+  {
+   "par": "P25",
+   "maestro": {
+    "id": "beethoven-op49-2-1",
+    "estructura": 1.21875,
+    "superficie": 5.5,
+    "reparto": 0.2215909090909091,
+    "imperfectas": 0.5789473684210527,
+    "cima_pos": 0.5078125,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.3125,
+    "crom_paso": 0.6,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "clementi-op36",
+    "estructura": 0.734375,
+    "superficie": 4.40625,
+    "reparto": 0.16666666666666666,
+    "imperfectas": 0.375,
+    "cima_pos": 0.7109375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.28125,
+    "crom_paso": 0.4444444444444444,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P26",
+   "maestro": {
+    "id": "haydn-hobxvi28-3",
+    "estructura": 0.75,
+    "superficie": 2.4583333333333335,
+    "reparto": 0.30508474576271183,
+    "imperfectas": 0.35714285714285715,
+    "cima_pos": 0.4270833333333333,
+    "cima_compases": 0.6666666666666666,
+    "crom_por_pulso": 0.08333333333333333,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "kuhlau-op20-1-3",
+    "estructura": 0.7604166666666666,
+    "superficie": 5.8125,
+    "reparto": 0.13082437275985662,
+    "imperfectas": 0.3225806451612903,
+    "cima_pos": 0.65625,
+    "cima_compases": 0.3333333333333333,
+    "crom_por_pulso": 0.22916666666666666,
+    "crom_paso": 0.18181818181818182,
+    "crom_bordadura": 0.8181818181818182
+   }
+  },
+  {
+   "par": "P27",
+   "maestro": {
+    "id": "beethoven-op79-1",
+    "estructura": 0.6666666666666666,
+    "superficie": 3.7083333333333335,
+    "reparto": 0.1797752808988764,
+    "imperfectas": 0.3142857142857143,
+    "cima_pos": 0.9166666666666666,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.08333333333333333,
+    "crom_paso": 0.25,
+    "crom_bordadura": 0.75
+   },
+   "menor": {
+    "id": "clementi-op36-3",
+    "estructura": 1.0147058823529411,
+    "superficie": 7.147058823529412,
+    "reparto": 0.1419753086419753,
+    "imperfectas": 0.2647058823529412,
+    "cima_pos": 0.47058823529411764,
+    "cima_compases": 0.9411764705882353,
+    "crom_por_pulso": 0.11764705882352941,
+    "crom_paso": 0.5,
+    "crom_bordadura": 0.25
+   }
+  },
+  {
+   "par": "P28",
+   "maestro": {
+    "id": "haydn-hobxvi28-1",
+    "estructura": 0.4895833333333333,
+    "superficie": 3.6666666666666665,
+    "reparto": 0.13352272727272727,
+    "imperfectas": 0.76,
+    "cima_pos": 0.6666666666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "dussek-op46-4",
+    "estructura": 0.5416666666666666,
+    "superficie": 2.9166666666666665,
+    "reparto": 0.18571428571428572,
+    "imperfectas": 0.425,
+    "cima_pos": 0.7916666666666666,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P29",
+   "maestro": {
+    "id": "schumann-op68-2",
+    "estructura": 0.85,
+    "superficie": 3.24,
+    "reparto": 0.2623456790123457,
+    "imperfectas": 0.5102040816326531,
+    "cima_pos": 0.28,
+    "cima_compases": 0.6666666666666666,
+    "crom_por_pulso": 0.02,
+    "crom_paso": 1.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "czerny-op840-7",
+    "estructura": 0.6145833333333334,
+    "superficie": 4.979166666666667,
+    "reparto": 0.12343096234309624,
+    "imperfectas": 0.5,
+    "cima_pos": 0.5104166666666666,
+    "cima_compases": 0.3333333333333333,
+    "crom_por_pulso": 0.16666666666666666,
+    "crom_paso": 0.375,
+    "crom_bordadura": 0.125
+   }
+  },
+  {
+   "par": "P30",
+   "maestro": {
+    "id": "schumann-op68-10",
+    "estructura": 0.8839285714285714,
+    "superficie": 4.357142857142857,
+    "reparto": 0.2028688524590164,
+    "imperfectas": 0.6,
+    "cima_pos": 0.8035714285714286,
+    "cima_compases": 0.5714285714285714,
+    "crom_por_pulso": 0.03571428571428571,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "czerny-op840-10",
+    "estructura": 0.5703125,
+    "superficie": 5.1875,
+    "reparto": 0.10993975903614457,
+    "imperfectas": 0.3404255319148936,
+    "cima_pos": 0.828125,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.390625,
+    "crom_paso": 0.68,
+    "crom_bordadura": 0.12
+   }
+  },
+  {
+   "par": "P31",
+   "maestro": {
+    "id": "haydn-hobxvi27-1",
+    "estructura": 0.71,
+    "superficie": 4.24,
+    "reparto": 0.16745283018867924,
+    "imperfectas": 0.3225806451612903,
+    "cima_pos": 0.255,
+    "cima_compases": 0.6666666666666666,
+    "crom_por_pulso": 0.1,
+    "crom_paso": 0.6,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "dussek-op46-5",
+    "estructura": 0.53125,
+    "superficie": 2.9375,
+    "reparto": 0.18085106382978725,
+    "imperfectas": 0.38461538461538464,
+    "cima_pos": 0.34375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.10416666666666667,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.2
+   }
+  },
+  {
+   "par": "P32",
+   "maestro": {
+    "id": "chopin-op28-17",
+    "estructura": 0.765625,
+    "superficie": 12.78125,
+    "reparto": 0.05990220048899755,
+    "imperfectas": 0.4230769230769231,
+    "cima_pos": 0.28125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.3125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "czerny-op840-6",
+    "estructura": 1.328125,
+    "superficie": 7.65625,
+    "reparto": 0.17346938775510204,
+    "imperfectas": 0.43333333333333335,
+    "cima_pos": 0.3333333333333333,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.46875,
+    "crom_paso": 0.13333333333333333,
+    "crom_bordadura": 0.06666666666666667
+   }
+  }
+ ],
+ "menor_8c": [
+  {
+   "par": "P01",
+   "maestro": {
+    "id": "schumann-op68-1",
+    "estructura": 1.3125,
+    "superficie": 3.0625,
+    "reparto": 0.42857142857142855,
+    "imperfectas": 0.9655172413793104,
+    "cima_pos": 0.75,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.09375,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.6666666666666666
+   },
+   "menor": {
+    "id": "burgmuller-op100-1",
+    "estructura": 0.15625,
+    "superficie": 2.53125,
+    "reparto": 0.06172839506172839,
+    "imperfectas": 0.16129032258064516,
+    "cima_pos": 0.125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P02",
+   "maestro": {
+    "id": "schumann-op68-26",
+    "estructura": 0.65625,
+    "superficie": 4.0,
+    "reparto": 0.1640625,
+    "imperfectas": 0.3,
+    "cima_pos": 0.03125,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.09375,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.3333333333333333
+   },
+   "menor": {
+    "id": "burgmuller-op100-13",
+    "estructura": 0.171875,
+    "superficie": 2.65625,
+    "reparto": 0.06470588235294118,
+    "imperfectas": 0.2903225806451613,
+    "cima_pos": 0.6875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 1.0
+   }
+  },
+  {
+   "par": "P03",
+   "maestro": {
+    "id": "schumann-op68-5",
+    "estructura": 1.171875,
+    "superficie": 2.90625,
+    "reparto": 0.4032258064516129,
+    "imperfectas": 0.84375,
+    "cima_pos": 0.03125,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-10",
+    "estructura": 0.71875,
+    "superficie": 2.9375,
+    "reparto": 0.24468085106382978,
+    "imperfectas": 0.7391304347826086,
+    "cima_pos": 0.265625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.03125,
+    "crom_paso": 1.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P04",
+   "maestro": {
+    "id": "schumann-op68-13",
+    "estructura": 1.53125,
+    "superficie": 7.1875,
+    "reparto": 0.21304347826086956,
+    "imperfectas": 0.8571428571428571,
+    "cima_pos": 0.765625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.5,
+    "crom_paso": 0.25,
+    "crom_bordadura": 0.125
+   },
+   "menor": {
+    "id": "behr-in-may",
+    "estructura": 0.625,
+    "superficie": 1.75,
+    "reparto": 0.35714285714285715,
+    "imperfectas": 0.3333333333333333,
+    "cima_pos": 0.0,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P05",
+   "maestro": {
+    "id": "mozart-k379-tema",
+    "estructura": 1.1944444444444444,
+    "superficie": 5.888888888888889,
+    "reparto": 0.20283018867924527,
+    "imperfectas": 0.6111111111111112,
+    "cima_pos": 0.0,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.2222222222222222,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "laub-op7",
+    "estructura": 0.4375,
+    "superficie": 6.0625,
+    "reparto": 0.07216494845360824,
+    "imperfectas": 0.6,
+    "cima_pos": 0.6875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P06",
+   "maestro": {
+    "id": "bach-bwv816-loure",
+    "estructura": 2.28125,
+    "superficie": 8.4375,
+    "reparto": 0.27037037037037037,
+    "imperfectas": 0.5,
+    "cima_pos": 0.6510416666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.4375,
+    "crom_paso": 0.2857142857142857,
+    "crom_bordadura": 0.14285714285714285
+   },
+   "menor": {
+    "id": "muller-siciliano",
+    "estructura": 1.09375,
+    "superficie": 6.125,
+    "reparto": 0.17857142857142858,
+    "imperfectas": 0.8125,
+    "cima_pos": 0.8541666666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P07",
+   "maestro": {
+    "id": "schumann-op124-16",
+    "estructura": 1.625,
+    "superficie": 5.0,
+    "reparto": 0.325,
+    "imperfectas": 0.6153846153846154,
+    "cima_pos": 0.0625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.3125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.4
+   },
+   "menor": {
+    "id": "kuhlau-op20-1-2",
+    "estructura": 0.625,
+    "superficie": 7.625,
+    "reparto": 0.08196721311475409,
+    "imperfectas": 0.46153846153846156,
+    "cima_pos": 0.22916666666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.25,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P08",
+   "maestro": {
+    "id": "mozart-k545-2",
+    "estructura": 1.7708333333333333,
+    "superficie": 5.208333333333333,
+    "reparto": 0.34,
+    "imperfectas": 0.4,
+    "cima_pos": 0.3125,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.16666666666666666,
+    "crom_bordadura": 0.3333333333333333
+   },
+   "menor": {
+    "id": "clementi-op36-2",
+    "estructura": 1.25,
+    "superficie": 3.875,
+    "reparto": 0.3225806451612903,
+    "imperfectas": 0.3157894736842105,
+    "cima_pos": 0.6666666666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P09",
+   "maestro": {
+    "id": "schumann-op68-9",
+    "estructura": 0.703125,
+    "superficie": 2.8125,
+    "reparto": 0.25,
+    "imperfectas": 0.6153846153846154,
+    "cima_pos": 0.25,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "burgmuller-op100-16",
+    "estructura": 0.9375,
+    "superficie": 3.0625,
+    "reparto": 0.30612244897959184,
+    "imperfectas": 0.4090909090909091,
+    "cima_pos": 0.21875,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.03125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P10",
+   "maestro": {
+    "id": "schumann-op68-25",
+    "estructura": 0.4375,
+    "superficie": 9.0625,
+    "reparto": 0.04827586206896552,
+    "imperfectas": 0.4375,
+    "cima_pos": 0.78125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.3125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.4
+   },
+   "menor": {
+    "id": "burgmuller-op100-18",
+    "estructura": 0.40625,
+    "superficie": 5.625,
+    "reparto": 0.07222222222222222,
+    "imperfectas": 0.0,
+    "cima_pos": 0.9375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.0,
+    "crom_bordadura": 1.0
+   }
+  },
+  {
+   "par": "P11",
+   "maestro": {
+    "id": "schumann-op15-3",
+    "estructura": 1.0,
+    "superficie": 6.666666666666667,
+    "reparto": 0.15,
+    "imperfectas": 0.2777777777777778,
+    "cima_pos": 0.4444444444444444,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "burgmuller-op100-2",
+    "estructura": 0.25,
+    "superficie": 4.6875,
+    "reparto": 0.05333333333333334,
+    "imperfectas": 0.06666666666666667,
+    "cima_pos": 0.4375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P12",
+   "maestro": {
+    "id": "beethoven-op10-2-2",
+    "estructura": 0.7083333333333334,
+    "superficie": 2.3333333333333335,
+    "reparto": 0.30357142857142855,
+    "imperfectas": 0.18181818181818182,
+    "cima_pos": 0.7083333333333334,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "burgmuller-op100-15",
+    "estructura": 1.125,
+    "superficie": 11.25,
+    "reparto": 0.1,
+    "imperfectas": 0.16666666666666666,
+    "cima_pos": 0.0,
+    "cima_compases": 7.0,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P13",
+   "maestro": {
+    "id": "schumann-op68-16",
+    "estructura": 0.6875,
+    "superficie": 2.5625,
+    "reparto": 0.2682926829268293,
+    "imperfectas": 0.5714285714285714,
+    "cima_pos": 0.0,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-12",
+    "estructura": 0.421875,
+    "superficie": 3.375,
+    "reparto": 0.125,
+    "imperfectas": 0.6,
+    "cima_pos": 0.25,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.09375,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.6666666666666666
+   }
+  },
+  {
+   "par": "P14",
+   "maestro": {
+    "id": "schumann-op68-7",
+    "estructura": 1.02,
+    "superficie": 4.4399999999999995,
+    "reparto": 0.22972972972972977,
+    "imperfectas": 0.0,
+    "cima_pos": 0.82,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "burgmuller-op100-9",
+    "estructura": 0.75,
+    "superficie": 4.6875,
+    "reparto": 0.16,
+    "imperfectas": 0.375,
+    "cima_pos": 0.9375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P15",
+   "maestro": {
+    "id": "schumann-op68-18",
+    "estructura": 0.0,
+    "superficie": 4.8,
+    "reparto": 0.0,
+    "imperfectas": 0.25,
+    "cima_pos": 0.26,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "burgmuller-op100-3",
+    "estructura": 0.0,
+    "superficie": 6.75,
+    "reparto": 0.0,
+    "imperfectas": 0.16666666666666666,
+    "cima_pos": 0.14583333333333334,
+    "cima_compases": 3.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P16",
+   "maestro": {
+    "id": "schumann-op68-14",
+    "estructura": 0.46875,
+    "superficie": 3.0,
+    "reparto": 0.15625,
+    "imperfectas": NaN,
+    "cima_pos": 0.5625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-7",
+    "estructura": 0.46875,
+    "superficie": 3.8125,
+    "reparto": 0.12295081967213115,
+    "imperfectas": 0.4838709677419355,
+    "cima_pos": 0.9375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P17",
+   "maestro": {
+    "id": "bach-bwv772",
+    "estructura": 1.3125,
+    "superficie": 5.375,
+    "reparto": 0.2441860465116279,
+    "imperfectas": 0.6818181818181818,
+    "cima_pos": 0.2578125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.34375,
+    "crom_paso": 0.45454545454545453,
+    "crom_bordadura": 0.09090909090909091
+   },
+   "menor": {
+    "id": "burgmuller-op100-6",
+    "estructura": 1.25,
+    "superficie": 4.25,
+    "reparto": 0.29411764705882354,
+    "imperfectas": 0.6451612903225806,
+    "cima_pos": 0.265625,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.6666666666666666
+   }
+  },
+  {
+   "par": "P18",
+   "maestro": {
+    "id": "mozart-k2",
+    "estructura": 0.375,
+    "superficie": 1.9166666666666667,
+    "reparto": 0.19565217391304346,
+    "imperfectas": 0.375,
+    "cima_pos": 0.020833333333333332,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "burgmuller-op100-5",
+    "estructura": 0.375,
+    "superficie": 4.583333333333333,
+    "reparto": 0.08181818181818182,
+    "imperfectas": 0.5,
+    "cima_pos": 0.3645833333333333,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.20833333333333334,
+    "crom_paso": 0.2,
+    "crom_bordadura": 0.8
+   }
+  },
+  {
+   "par": "P19",
+   "maestro": {
+    "id": "brahms-op39-10",
+    "estructura": 0.25,
+    "superficie": 4.75,
+    "reparto": 0.05263157894736842,
+    "imperfectas": 0.2916666666666667,
+    "cima_pos": 0.5625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.16666666666666666,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "burgmuller-op100-14",
+    "estructura": 0.2916666666666667,
+    "superficie": 2.75,
+    "reparto": 0.10606060606060606,
+    "imperfectas": 0.10526315789473684,
+    "cima_pos": 0.5,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P20",
+   "maestro": {
+    "id": "haydn-hobxvi28-2",
+    "estructura": 0.7083333333333334,
+    "superficie": 2.75,
+    "reparto": 0.25757575757575757,
+    "imperfectas": 0.4666666666666667,
+    "cima_pos": 0.25,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.20833333333333334,
+    "crom_paso": 0.4,
+    "crom_bordadura": 0.2
+   },
+   "menor": {
+    "id": "pleyel-rondo",
+    "estructura": 0.8333333333333334,
+    "superficie": 2.9166666666666665,
+    "reparto": 0.28571428571428575,
+    "imperfectas": 0.4583333333333333,
+    "cima_pos": 0.75,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.20833333333333334,
+    "crom_paso": 0.2,
+    "crom_bordadura": 0.8
+   }
+  },
+  {
+   "par": "P21",
+   "maestro": {
+    "id": "beethoven-woo82",
+    "estructura": 0.20833333333333334,
+    "superficie": 3.75,
+    "reparto": 0.05555555555555556,
+    "imperfectas": 0.5,
+    "cima_pos": 0.0,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "dussek-op46-6-2",
+    "estructura": 0.5416666666666666,
+    "superficie": 2.7916666666666665,
+    "reparto": 0.19402985074626866,
+    "imperfectas": 0.43478260869565216,
+    "cima_pos": 0.25,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P22",
+   "maestro": {
+    "id": "bach-bwv817-menuet",
+    "estructura": 0.5208333333333334,
+    "superficie": 2.75,
+    "reparto": 0.18939393939393942,
+    "imperfectas": 0.2727272727272727,
+    "cima_pos": 0.5,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.08333333333333333,
+    "crom_paso": 0.5,
+    "crom_bordadura": 0.5
+   },
+   "menor": {
+    "id": "petzold-anh114",
+    "estructura": 0.4583333333333333,
+    "superficie": 2.0416666666666665,
+    "reparto": 0.22448979591836735,
+    "imperfectas": 0.5416666666666666,
+    "cima_pos": 0.375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P23",
+   "maestro": {
+    "id": "bach-bwv817-polonaise",
+    "estructura": 1.3333333333333333,
+    "superficie": 3.7083333333333335,
+    "reparto": 0.3595505617977528,
+    "imperfectas": 0.625,
+    "cima_pos": 0.020833333333333332,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.16666666666666666,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "petzold-anh115",
+    "estructura": 0.6458333333333334,
+    "superficie": 2.0416666666666665,
+    "reparto": 0.3163265306122449,
+    "imperfectas": 0.5,
+    "cima_pos": 0.0,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P24",
+   "maestro": {
+    "id": "mozart-k545-1",
+    "estructura": 0.71875,
+    "superficie": 3.8125,
+    "reparto": 0.1885245901639344,
+    "imperfectas": 0.8181818181818182,
+    "cima_pos": 0.34375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "kuhlau-op20-1-1",
+    "estructura": 0.859375,
+    "superficie": 2.6875,
+    "reparto": 0.31976744186046513,
+    "imperfectas": 0.4230769230769231,
+    "cima_pos": 0.3125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.03125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P25",
+   "maestro": {
+    "id": "beethoven-op49-2-1",
+    "estructura": 1.1875,
+    "superficie": 4.9375,
+    "reparto": 0.24050632911392406,
+    "imperfectas": 0.6666666666666666,
+    "cima_pos": 0.59375,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.6666666666666666,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "clementi-op36",
+    "estructura": 0.4375,
+    "superficie": 4.1875,
+    "reparto": 0.1044776119402985,
+    "imperfectas": 0.18181818181818182,
+    "cima_pos": 0.21875,
+    "cima_compases": 3.0,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P26",
+   "maestro": {
+    "id": "haydn-hobxvi28-3",
+    "estructura": 0.71875,
+    "superficie": 2.375,
+    "reparto": 0.3026315789473684,
+    "imperfectas": 0.25,
+    "cima_pos": 0.25,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "kuhlau-op20-1-3",
+    "estructura": 0.15625,
+    "superficie": 6.0,
+    "reparto": 0.026041666666666668,
+    "imperfectas": 0.3,
+    "cima_pos": 0.09375,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.25,
+    "crom_bordadura": 0.75
+   }
+  },
+  {
+   "par": "P27",
+   "maestro": {
+    "id": "beethoven-op79-1",
+    "estructura": 0.9375,
+    "superficie": 4.541666666666667,
+    "reparto": 0.20642201834862384,
+    "imperfectas": 0.16666666666666666,
+    "cima_pos": 0.125,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.08333333333333333,
+    "crom_paso": 0.0,
+    "crom_bordadura": 1.0
+   },
+   "menor": {
+    "id": "clementi-op36-3",
+    "estructura": 1.625,
+    "superficie": 6.375,
+    "reparto": 0.2549019607843137,
+    "imperfectas": 0.25,
+    "cima_pos": 0.125,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P28",
+   "maestro": {
+    "id": "haydn-hobxvi28-1",
+    "estructura": 0.4791666666666667,
+    "superficie": 3.75,
+    "reparto": 0.1277777777777778,
+    "imperfectas": 0.6153846153846154,
+    "cima_pos": 0.6458333333333334,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "dussek-op46-4",
+    "estructura": 0.22916666666666666,
+    "superficie": 3.1666666666666665,
+    "reparto": 0.07236842105263158,
+    "imperfectas": 0.3684210526315789,
+    "cima_pos": 0.7083333333333334,
+    "cima_compases": 3.0,
+    "crom_por_pulso": 0.041666666666666664,
+    "crom_paso": 1.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P29",
+   "maestro": {
+    "id": "schumann-op68-2",
+    "estructura": 0.8333333333333334,
+    "superficie": 3.4444444444444446,
+    "reparto": 0.24193548387096775,
+    "imperfectas": 0.7222222222222222,
+    "cima_pos": 0.7777777777777778,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.05555555555555555,
+    "crom_paso": 1.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "czerny-op840-7",
+    "estructura": 0.46875,
+    "superficie": 4.25,
+    "reparto": 0.11029411764705882,
+    "imperfectas": 0.45454545454545453,
+    "cima_pos": 0.65625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "P30",
+   "maestro": {
+    "id": "schumann-op68-10",
+    "estructura": 0.875,
+    "superficie": 4.28125,
+    "reparto": 0.20437956204379562,
+    "imperfectas": 0.5833333333333334,
+    "cima_pos": 0.140625,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "czerny-op840-10",
+    "estructura": 0.453125,
+    "superficie": 5.28125,
+    "reparto": 0.08579881656804733,
+    "imperfectas": 0.4166666666666667,
+    "cima_pos": 0.5625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.4375,
+    "crom_paso": 0.5714285714285714,
+    "crom_bordadura": 0.21428571428571427
+   }
+  },
+  {
+   "par": "P31",
+   "maestro": {
+    "id": "haydn-hobxvi27-1",
+    "estructura": 0.6944444444444444,
+    "superficie": 4.277777777777778,
+    "reparto": 0.16233766233766234,
+    "imperfectas": 0.4444444444444444,
+    "cima_pos": 0.7083333333333334,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "menor": {
+    "id": "dussek-op46-5",
+    "estructura": 0.5833333333333334,
+    "superficie": 3.2083333333333335,
+    "reparto": 0.18181818181818182,
+    "imperfectas": 0.5263157894736842,
+    "cima_pos": 0.6875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.08333333333333333,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "P32",
+   "maestro": {
+    "id": "chopin-op28-17",
+    "estructura": 0.65625,
+    "superficie": 12.1875,
+    "reparto": 0.05384615384615385,
+    "imperfectas": 0.5,
+    "cima_pos": 0.5625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.3125,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "menor": {
+    "id": "czerny-op840-6",
+    "estructura": 1.28125,
+    "superficie": 7.5625,
+    "reparto": 0.16942148760330578,
+    "imperfectas": 0.4666666666666667,
+    "cima_pos": 0.6666666666666666,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.5,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.125
+   }
+  }
+ ],
+ "pastiche": [
+  {
+   "par": "AC01",
+   "maestro": {
+    "id": "chaikovski-op39-1",
+    "estructura": 0.7083333333333334,
+    "superficie": 3.3958333333333335,
+    "reparto": 0.2085889570552147,
+    "imperfectas": 0.6382978723404256,
+    "cima_pos": 0.9791666666666666,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.14583333333333334,
+    "crom_paso": 0.42857142857142855,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC01",
+    "estructura": 0.6979166666666666,
+    "superficie": 3.4166666666666665,
+    "reparto": 0.20426829268292682,
+    "imperfectas": 0.48936170212765956,
+    "cima_pos": 0.9791666666666666,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC02",
+   "maestro": {
+    "id": "mozart-k457-3",
+    "estructura": 0.4583333333333333,
+    "superficie": 1.6666666666666667,
+    "reparto": 0.27499999999999997,
+    "imperfectas": 0.4222222222222222,
+    "cima_pos": 0.2708333333333333,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.16666666666666666
+   },
+   "pastiche": {
+    "id": "AC02",
+    "estructura": 0.6979166666666666,
+    "superficie": 3.3541666666666665,
+    "reparto": 0.2080745341614907,
+    "imperfectas": 0.34782608695652173,
+    "cima_pos": 0.2708333333333333,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.1111111111111111,
+    "crom_bordadura": 0.1111111111111111
+   }
+  },
+  {
+   "par": "AC03",
+   "maestro": {
+    "id": "mozart-k545-2",
+    "estructura": 1.8854166666666667,
+    "superficie": 5.833333333333333,
+    "reparto": 0.32321428571428573,
+    "imperfectas": 0.3902439024390244,
+    "cima_pos": 0.859375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.2916666666666667,
+    "crom_paso": 0.21428571428571427,
+    "crom_bordadura": 0.2857142857142857
+   },
+   "pastiche": {
+    "id": "AC03",
+    "estructura": 1.28125,
+    "superficie": 5.0,
+    "reparto": 0.25625,
+    "imperfectas": 0.4523809523809524,
+    "cima_pos": 0.859375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.4444444444444444
+   }
+  },
+  {
+   "par": "AC04",
+   "maestro": {
+    "id": "schumann-op68-3",
+    "estructura": 1.0555555555555556,
+    "superficie": 2.9027777777777777,
+    "reparto": 0.36363636363636365,
+    "imperfectas": 0.9436619718309859,
+    "cima_pos": 0.08333333333333333,
+    "cima_compases": 2.2222222222222223,
+    "crom_por_pulso": 0.09722222222222222,
+    "crom_paso": 0.8571428571428571,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC04",
+    "estructura": 1.3888888888888888,
+    "superficie": 4.652777777777778,
+    "reparto": 0.29850746268656714,
+    "imperfectas": 0.5915492957746479,
+    "cima_pos": 0.08333333333333333,
+    "cima_compases": 2.2222222222222223,
+    "crom_por_pulso": 0.05555555555555555,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC05",
+   "maestro": {
+    "id": "mozart-k421-1",
+    "estructura": 0.8194444444444444,
+    "superficie": 5.486111111111111,
+    "reparto": 0.14936708860759496,
+    "imperfectas": 0.32727272727272727,
+    "cima_pos": 0.3263888888888889,
+    "cima_compases": 0.8888888888888888,
+    "crom_por_pulso": 0.3055555555555556,
+    "crom_paso": 0.09090909090909091,
+    "crom_bordadura": 0.4090909090909091
+   },
+   "pastiche": {
+    "id": "AC05",
+    "estructura": 0.8194444444444444,
+    "superficie": 4.805555555555555,
+    "reparto": 0.17052023121387283,
+    "imperfectas": 0.3770491803278688,
+    "cima_pos": 0.3263888888888889,
+    "cima_compases": 0.8888888888888888,
+    "crom_por_pulso": 0.09722222222222222,
+    "crom_paso": 0.42857142857142855,
+    "crom_bordadura": 0.42857142857142855
+   }
+  },
+  {
+   "par": "AC06",
+   "maestro": {
+    "id": "mendelssohn-op19-5",
+    "estructura": 1.25,
+    "superficie": 10.125,
+    "reparto": 0.12345679012345678,
+    "imperfectas": 0.2702702702702703,
+    "cima_pos": 0.9,
+    "cima_compases": 0.4,
+    "crom_por_pulso": 0.575,
+    "crom_paso": 0.21739130434782608,
+    "crom_bordadura": 0.043478260869565216
+   },
+   "pastiche": {
+    "id": "AC06",
+    "estructura": 3.2,
+    "superficie": 11.6,
+    "reparto": 0.27586206896551724,
+    "imperfectas": 0.375,
+    "cima_pos": 0.9,
+    "cima_compases": 0.4,
+    "crom_por_pulso": 0.75,
+    "crom_paso": 0.13333333333333333,
+    "crom_bordadura": 0.03333333333333333
+   }
+  },
+  {
+   "par": "AC07",
+   "maestro": {
+    "id": "schubert-d899-1",
+    "estructura": 0.265625,
+    "superficie": 3.03125,
+    "reparto": 0.08762886597938144,
+    "imperfectas": 0.375,
+    "cima_pos": 0.0,
+    "cima_compases": 1.5,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "pastiche": {
+    "id": "AC07",
+    "estructura": 1.1796875,
+    "superficie": 4.96875,
+    "reparto": 0.23742138364779874,
+    "imperfectas": 0.515625,
+    "cima_pos": 0.0,
+    "cima_compases": 1.5,
+    "crom_por_pulso": 0.015625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC08",
+   "maestro": {
+    "id": "mozart-k331-tema",
+    "estructura": 1.0625,
+    "superficie": 6.625,
+    "reparto": 0.16037735849056603,
+    "imperfectas": 0.9375,
+    "cima_pos": 0.03125,
+    "cima_compases": 3.0,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "pastiche": {
+    "id": "AC08",
+    "estructura": 1.484375,
+    "superficie": 6.78125,
+    "reparto": 0.21889400921658986,
+    "imperfectas": 0.59375,
+    "cima_pos": 0.03125,
+    "cima_compases": 3.0,
+    "crom_por_pulso": 0.0625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC09",
+   "maestro": {
+    "id": "mozart-k387-1",
+    "estructura": 0.7058823529411765,
+    "superficie": 3.8088235294117645,
+    "reparto": 0.18532818532818535,
+    "imperfectas": 0.5531914893617021,
+    "cima_pos": 0.39705882352941174,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.27941176470588236,
+    "crom_paso": 0.6842105263157895,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC09",
+    "estructura": 0.5955882352941176,
+    "superficie": 5.602941176470588,
+    "reparto": 0.1062992125984252,
+    "imperfectas": 0.4444444444444444,
+    "cima_pos": 0.39705882352941174,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.23529411764705882,
+    "crom_paso": 0.5625,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC10",
+   "maestro": {
+    "id": "chopin-op27-2",
+    "estructura": 3.140625,
+    "superficie": 12.375,
+    "reparto": 0.2537878787878788,
+    "imperfectas": 0.3225806451612903,
+    "cima_pos": 0.375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.8125,
+    "crom_paso": 0.11538461538461539,
+    "crom_bordadura": 0.11538461538461539
+   },
+   "pastiche": {
+    "id": "AC10",
+    "estructura": 1.828125,
+    "superficie": 7.53125,
+    "reparto": 0.24273858921161826,
+    "imperfectas": 0.3225806451612903,
+    "cima_pos": 0.375,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.4375,
+    "crom_paso": 0.21428571428571427,
+    "crom_bordadura": 0.21428571428571427
+   }
+  },
+  {
+   "par": "AC11",
+   "maestro": {
+    "id": "mozart-k387-2",
+    "estructura": 0.53125,
+    "superficie": 2.0625,
+    "reparto": 0.25757575757575757,
+    "imperfectas": 0.42105263157894735,
+    "cima_pos": 0.8645833333333334,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.6666666666666666,
+    "crom_bordadura": 0.08333333333333333
+   },
+   "pastiche": {
+    "id": "AC11",
+    "estructura": 0.59375,
+    "superficie": 3.4166666666666665,
+    "reparto": 0.17378048780487806,
+    "imperfectas": 0.46153846153846156,
+    "cima_pos": 0.8645833333333334,
+    "cima_compases": 0.5,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.6666666666666666,
+    "crom_bordadura": 0.1111111111111111
+   }
+  },
+  {
+   "par": "AC12",
+   "maestro": {
+    "id": "schubert-d935-4",
+    "estructura": 1.078125,
+    "superficie": 8.71875,
+    "reparto": 0.12365591397849462,
+    "imperfectas": 0.28125,
+    "cima_pos": 0.3229166666666667,
+    "cima_compases": 0.25,
+    "crom_por_pulso": 0.34375,
+    "crom_paso": 0.09090909090909091,
+    "crom_bordadura": 0.18181818181818182
+   },
+   "pastiche": {
+    "id": "AC12",
+    "estructura": 1.3125,
+    "superficie": 10.40625,
+    "reparto": 0.12612612612612611,
+    "imperfectas": 0.34375,
+    "cima_pos": 0.3229166666666667,
+    "cima_compases": 0.25,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.125,
+    "crom_bordadura": 0.25
+   }
+  },
+  {
+   "par": "AC13",
+   "maestro": {
+    "id": "chopin-op9-1",
+    "estructura": 2.6805555555555554,
+    "superficie": 10.61111111111111,
+    "reparto": 0.2526178010471204,
+    "imperfectas": 0.3142857142857143,
+    "cima_pos": 0.5586419751851852,
+    "cima_compases": 0.4444444444444444,
+    "crom_por_pulso": 0.4166666666666667,
+    "crom_paso": 0.3333333333333333,
+    "crom_bordadura": 0.26666666666666666
+   },
+   "pastiche": {
+    "id": "AC13",
+    "estructura": 0.9305555555555556,
+    "superficie": 16.444444444444443,
+    "reparto": 0.05658783783783784,
+    "imperfectas": 0.4,
+    "cima_pos": 0.5586419751851852,
+    "cima_compases": 0.4444444444444444,
+    "crom_por_pulso": 0.3611111111111111,
+    "crom_paso": 0.46153846153846156,
+    "crom_bordadura": 0.3076923076923077
+   }
+  },
+  {
+   "par": "AC14",
+   "maestro": {
+    "id": "beethoven-op18-4-1",
+    "estructura": 0.5147058823529411,
+    "superficie": 5.147058823529412,
+    "reparto": 0.09999999999999998,
+    "imperfectas": 0.39622641509433965,
+    "cima_pos": 0.9485294117647058,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.058823529411764705,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC14",
+    "estructura": 0.5367647058823529,
+    "superficie": 3.764705882352941,
+    "reparto": 0.142578125,
+    "imperfectas": 0.42592592592592593,
+    "cima_pos": 0.9485294117647058,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.014705882352941176,
+    "crom_paso": 1.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC15",
+   "maestro": {
+    "id": "chopin-op28-24",
+    "estructura": 2.6029411764705883,
+    "superficie": 8.441176470588236,
+    "reparto": 0.3083623693379791,
+    "imperfectas": 0.1,
+    "cima_pos": 0.7058823529411765,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.35294117647058826,
+    "crom_paso": 0.6666666666666666,
+    "crom_bordadura": 0.08333333333333333
+   },
+   "pastiche": {
+    "id": "AC15",
+    "estructura": 1.4705882352941178,
+    "superficie": 8.647058823529411,
+    "reparto": 0.17006802721088438,
+    "imperfectas": 0.3,
+    "cima_pos": 0.7058823529411765,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.29411764705882354,
+    "crom_paso": 0.8,
+    "crom_bordadura": 0.1
+   }
+  },
+  {
+   "par": "AC16",
+   "maestro": {
+    "id": "haydn-op76-2-4",
+    "estructura": 0.4107142857142857,
+    "superficie": 4.553571428571429,
+    "reparto": 0.09019607843137253,
+    "imperfectas": 0.2894736842105263,
+    "cima_pos": 0.26785714285714285,
+    "cima_compases": 0.5714285714285714,
+    "crom_por_pulso": 0.35714285714285715,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC16",
+    "estructura": 0.75,
+    "superficie": 6.696428571428571,
+    "reparto": 0.112,
+    "imperfectas": 0.34545454545454546,
+    "cima_pos": 0.26785714285714285,
+    "cima_compases": 0.5714285714285714,
+    "crom_por_pulso": 0.35714285714285715,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC17",
+   "maestro": {
+    "id": "beethoven-op129",
+    "estructura": 0.20833333333333334,
+    "superficie": 8.875,
+    "reparto": 0.02347417840375587,
+    "imperfectas": 0.21739130434782608,
+    "cima_pos": 0.3958333333333333,
+    "cima_compases": 1.3333333333333333,
+    "crom_por_pulso": 0.10416666666666667,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.4
+   },
+   "pastiche": {
+    "id": "AC17",
+    "estructura": 1.3333333333333333,
+    "superficie": 5.770833333333333,
+    "reparto": 0.23104693140794225,
+    "imperfectas": 0.43478260869565216,
+    "cima_pos": 0.3958333333333333,
+    "cima_compases": 1.3333333333333333,
+    "crom_por_pulso": 0.16666666666666666,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.25
+   }
+  },
+  {
+   "par": "AC18",
+   "maestro": {
+    "id": "chopin-op28-15",
+    "estructura": 1.03125,
+    "superficie": 4.03125,
+    "reparto": 0.2558139534883721,
+    "imperfectas": 0.4375,
+    "cima_pos": 0.140625,
+    "cima_compases": 3.0,
+    "crom_por_pulso": 0.1875,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.08333333333333333
+   },
+   "pastiche": {
+    "id": "AC18",
+    "estructura": 1.2265625,
+    "superficie": 4.65625,
+    "reparto": 0.2634228187919463,
+    "imperfectas": 0.390625,
+    "cima_pos": 0.140625,
+    "cima_compases": 3.0,
+    "crom_por_pulso": 0.140625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.1111111111111111
+   }
+  },
+  {
+   "par": "AC19",
+   "maestro": {
+    "id": "schumann-op15-4",
+    "estructura": 1.2058823529411764,
+    "superficie": 7.235294117647059,
+    "reparto": 0.16666666666666666,
+    "imperfectas": 0.36363636363636365,
+    "cima_pos": 0.014705882352941176,
+    "cima_compases": 2.3529411764705883,
+    "crom_por_pulso": 0.23529411764705882,
+    "crom_paso": 0.25,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC19",
+    "estructura": 1.3088235294117647,
+    "superficie": 5.5588235294117645,
+    "reparto": 0.23544973544973546,
+    "imperfectas": 0.36363636363636365,
+    "cima_pos": 0.014705882352941176,
+    "cima_compases": 2.3529411764705883,
+    "crom_por_pulso": 0.23529411764705882,
+    "crom_paso": 0.25,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC20",
+   "maestro": {
+    "id": "beethoven-op13-2",
+    "estructura": 0.9351851851851852,
+    "superficie": 8.87037037037037,
+    "reparto": 0.10542797494780794,
+    "imperfectas": 0.6326530612244898,
+    "cima_pos": 0.6296296296296297,
+    "cima_compases": 0.2962962962962963,
+    "crom_por_pulso": 0.35185185185185186,
+    "crom_paso": 0.15789473684210525,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC20",
+    "estructura": 0.9537037037037037,
+    "superficie": 6.722222222222222,
+    "reparto": 0.1418732782369146,
+    "imperfectas": 0.3018867924528302,
+    "cima_pos": 0.6296296296296297,
+    "cima_compases": 0.2962962962962963,
+    "crom_por_pulso": 0.2777777777777778,
+    "crom_paso": 0.2,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC21",
+   "maestro": {
+    "id": "schumann-op68-16",
+    "estructura": 0.7083333333333334,
+    "superficie": 2.9375,
+    "reparto": 0.24113475177304966,
+    "imperfectas": 0.52,
+    "cima_pos": -0.010416666666666666,
+    "cima_compases": 1.3333333333333333,
+    "crom_por_pulso": 0.10416666666666667,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC21",
+    "estructura": 2.21875,
+    "superficie": 6.958333333333333,
+    "reparto": 0.3188622754491018,
+    "imperfectas": 0.4222222222222222,
+    "cima_pos": -0.010416666666666666,
+    "cima_compases": 1.3333333333333333,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "AC22",
+   "maestro": {
+    "id": "schumann-op15-2",
+    "estructura": 0.8645833333333334,
+    "superficie": 5.125,
+    "reparto": 0.16869918699186992,
+    "imperfectas": 0.8125,
+    "cima_pos": 0.4583333333333333,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.6666666666666666
+   },
+   "pastiche": {
+    "id": "AC22",
+    "estructura": 1.1770833333333333,
+    "superficie": 4.666666666666667,
+    "reparto": 0.25223214285714285,
+    "imperfectas": 0.3958333333333333,
+    "cima_pos": 0.4583333333333333,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.14583333333333334,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC23",
+   "maestro": {
+    "id": "grieg-op46-2-pf",
+    "estructura": 0.75,
+    "superficie": 3.78125,
+    "reparto": 0.19834710743801653,
+    "imperfectas": 0.25396825396825395,
+    "cima_pos": 0.6875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.015625,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC23",
+    "estructura": 1.203125,
+    "superficie": 3.640625,
+    "reparto": 0.33047210300429186,
+    "imperfectas": 0.4126984126984127,
+    "cima_pos": 0.6875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.109375,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC24",
+   "maestro": {
+    "id": "beethoven-op18-4-4",
+    "estructura": 0.3897058823529412,
+    "superficie": 3.5588235294117645,
+    "reparto": 0.10950413223140497,
+    "imperfectas": 0.1875,
+    "cima_pos": 0.35294117647058826,
+    "cima_compases": 1.411764705882353,
+    "crom_por_pulso": 0.19117647058823528,
+    "crom_paso": 0.7692307692307693,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC24",
+    "estructura": 0.5367647058823529,
+    "superficie": 5.235294117647059,
+    "reparto": 0.10252808988764045,
+    "imperfectas": 0.1875,
+    "cima_pos": 0.35294117647058826,
+    "cima_compases": 1.411764705882353,
+    "crom_por_pulso": 0.22058823529411764,
+    "crom_paso": 0.5333333333333333,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC25",
+   "maestro": {
+    "id": "beethoven-op2-1-4",
+    "estructura": 1.2039473684210527,
+    "superficie": 4.4868421052631575,
+    "reparto": 0.2683284457478006,
+    "imperfectas": 0.39344262295081966,
+    "cima_pos": 0.868421052631579,
+    "cima_compases": 1.263157894736842,
+    "crom_por_pulso": 0.4342105263157895,
+    "crom_paso": 0.030303030303030304,
+    "crom_bordadura": 0.06060606060606061
+   },
+   "pastiche": {
+    "id": "AC25",
+    "estructura": 0.40789473684210525,
+    "superficie": 4.4605263157894735,
+    "reparto": 0.09144542772861357,
+    "imperfectas": 0.2786885245901639,
+    "cima_pos": 0.868421052631579,
+    "cima_compases": 1.263157894736842,
+    "crom_por_pulso": 0.09210526315789473,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.2857142857142857
+   }
+  },
+  {
+   "par": "AC26",
+   "maestro": {
+    "id": "chaikovski-op59",
+    "estructura": 0.5390625,
+    "superficie": 3.203125,
+    "reparto": 0.16829268292682928,
+    "imperfectas": 0.33962264150943394,
+    "cima_pos": 0.125,
+    "cima_compases": 1.5,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   },
+   "pastiche": {
+    "id": "AC26",
+    "estructura": 1.140625,
+    "superficie": 4.0625,
+    "reparto": 0.28076923076923077,
+    "imperfectas": 0.3125,
+    "cima_pos": 0.125,
+    "cima_compases": 1.5,
+    "crom_por_pulso": 0.0,
+    "crom_paso": NaN,
+    "crom_bordadura": NaN
+   }
+  },
+  {
+   "par": "AC27",
+   "maestro": {
+    "id": "haydn-op76-3-2",
+    "estructura": 1.0625,
+    "superficie": 7.5625,
+    "reparto": 0.14049586776859505,
+    "imperfectas": 0.375,
+    "cima_pos": 0.71875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.125,
+    "crom_paso": 0.5,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC27",
+    "estructura": 1.078125,
+    "superficie": 7.0,
+    "reparto": 0.15401785714285715,
+    "imperfectas": 0.5,
+    "cima_pos": 0.71875,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.09375,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.3333333333333333
+   }
+  },
+  {
+   "par": "AC28",
+   "maestro": {
+    "id": "schubert-d935-3",
+    "estructura": 1.90625,
+    "superficie": 9.4375,
+    "reparto": 0.20198675496688742,
+    "imperfectas": 0.625,
+    "cima_pos": 0.40625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.5,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.25
+   },
+   "pastiche": {
+    "id": "AC28",
+    "estructura": 2.5625,
+    "superficie": 10.3125,
+    "reparto": 0.24848484848484848,
+    "imperfectas": 0.5625,
+    "cima_pos": 0.40625,
+    "cima_compases": 1.0,
+    "crom_por_pulso": 0.25,
+    "crom_paso": 0.0,
+    "crom_bordadura": 0.5
+   }
+  },
+  {
+   "par": "AC29",
+   "maestro": {
+    "id": "schubert-d899-3",
+    "estructura": 0.4411764705882353,
+    "superficie": 7.352941176470588,
+    "reparto": 0.06,
+    "imperfectas": 0.4411764705882353,
+    "cima_pos": 0.6470588235294118,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.058823529411764705,
+    "crom_paso": 0.5,
+    "crom_bordadura": 0.0
+   },
+   "pastiche": {
+    "id": "AC29",
+    "estructura": 0.5073529411764706,
+    "superficie": 5.426470588235294,
+    "reparto": 0.09349593495934959,
+    "imperfectas": 0.4117647058823529,
+    "cima_pos": 0.6470588235294118,
+    "cima_compases": 0.47058823529411764,
+    "crom_por_pulso": 0.058823529411764705,
+    "crom_paso": 0.75,
+    "crom_bordadura": 0.0
+   }
+  },
+  {
+   "par": "AC30",
+   "maestro": {
+    "id": "handel-hwv370-3",
+    "estructura": 1.0208333333333333,
+    "superficie": 5.916666666666667,
+    "reparto": 0.17253521126760563,
+    "imperfectas": 0.6666666666666666,
+    "cima_pos": 0.052083333333333336,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.6041666666666666,
+    "crom_paso": 0.13793103448275862,
+    "crom_bordadura": 0.3103448275862069
+   },
+   "pastiche": {
+    "id": "AC30",
+    "estructura": 0.8854166666666666,
+    "superficie": 5.979166666666667,
+    "reparto": 0.14808362369337977,
+    "imperfectas": 0.4166666666666667,
+    "cima_pos": 0.052083333333333336,
+    "cima_compases": 2.0,
+    "crom_por_pulso": 0.3541666666666667,
+    "crom_paso": 0.29411764705882354,
+    "crom_bordadura": 0.23529411764705882
+   }
+  }
+ ],
+ "resumen": {
+  "maestro_frente_a_menor": {
+   "reparto": {
+    "maestro_mayor": 21,
+    "n": 32,
+    "p": 0.11018416518345475,
+    "mediana_maestro": 0.21430802874101845,
+    "mediana_menor": 0.17006802721088435
+   },
+   "estructura": {
+    "maestro_mayor": 21,
+    "n": 32,
+    "p": 0.11018416518345475,
+    "mediana_maestro": 0.7994791666666667,
+    "mediana_menor": 0.6222916666666667
+   },
+   "superficie": {
+    "maestro_mayor": 20,
+    "n": 32,
+    "p": 0.21532714972272515,
+    "mediana_maestro": 4.1121875,
+    "mediana_menor": 3.9519675925925926
+   },
+   "imperfectas": {
+    "maestro_mayor": 22,
+    "n": 31,
+    "p": 0.029449373483657837,
+    "mediana_maestro": 0.48148148148148145,
+    "mediana_menor": 0.38461538461538464
+   },
+   "cima_pos": {
+    "maestro_mayor": 15,
+    "n": 32,
+    "p": 0.860050065908581,
+    "mediana_maestro": 0.4467147435897436,
+    "mediana_menor": 0.32291666666666663
+   },
+   "cima_compases": {
+    "maestro_mayor": 18,
+    "n": 27,
+    "p": 0.12207812070846558,
+    "mediana_maestro": 0.6666666666666666,
+    "mediana_menor": 0.7905882352941176
+   },
+   "crom_por_pulso": {
+    "maestro_mayor": 19,
+    "n": 32,
+    "p": 0.37708558747544885,
+    "mediana_maestro": 0.125,
+    "mediana_menor": 0.11024305555555555
+   },
+   "crom_paso": {
+    "maestro_mayor": 11,
+    "n": 26,
+    "p": 0.557197093963623,
+    "mediana_maestro": 0.17142857142857143,
+    "mediana_menor": 0.19090909090909092
+   },
+   "crom_bordadura": {
+    "maestro_mayor": 9,
+    "n": 22,
+    "p": 0.5234670639038086,
+    "mediana_maestro": 0.03125,
+    "mediana_menor": 0.13392857142857142
+   }
+  },
+  "maestro_frente_a_menor_8c": {
+   "reparto": {
+    "maestro_mayor": 19,
+    "n": 31,
+    "p": 0.28104151505976915,
+    "mediana_maestro": 0.2097327483047467,
+    "mediana_menor": 0.12397540983606557
+   },
+   "estructura": {
+    "maestro_mayor": 21,
+    "n": 29,
+    "p": 0.0241195447742939,
+    "mediana_maestro": 0.71875,
+    "mediana_menor": 0.5052083333333333
+   },
+   "superficie": {
+    "maestro_mayor": 17,
+    "n": 32,
+    "p": 0.860050065908581,
+    "mediana_maestro": 4.138888888888889,
+    "mediana_menor": 4.03125
+   },
+   "imperfectas": {
+    "maestro_mayor": 23,
+    "n": 31,
+    "p": 0.010673840530216694,
+    "mediana_maestro": 0.5,
+    "mediana_menor": 0.4166666666666667
+   },
+   "cima_pos": {
+    "maestro_mayor": 14,
+    "n": 31,
+    "p": 0.720100131817162,
+    "mediana_maestro": 0.328125,
+    "mediana_menor": 0.36979166666666663
+   },
+   "cima_compases": {
+    "maestro_mayor": 8,
+    "n": 15,
+    "p": 1.0,
+    "mediana_maestro": 1.0,
+    "mediana_menor": 1.0
+   },
+   "crom_por_pulso": {
+    "maestro_mayor": 17,
+    "n": 26,
+    "p": 0.16863754391670227,
+    "mediana_maestro": 0.08854166666666666,
+    "mediana_menor": 0.03645833333333333
+   },
+   "crom_paso": {
+    "maestro_mayor": 5,
+    "n": 9,
+    "p": 1.0,
+    "mediana_maestro": 0.0,
+    "mediana_menor": 0.1
+   },
+   "crom_bordadura": {
+    "maestro_mayor": 2,
+    "n": 9,
+    "p": 0.1796875,
+    "mediana_maestro": 0.045454545454545456,
+    "mediana_menor": 0.16964285714285715
+   }
+  },
+  "maestro_frente_a_pastiche": {
+   "reparto": {
+    "maestro_mayor": 12,
+    "n": 30,
+    "p": 0.361594608053565,
+    "mediana_maestro": 0.17061719912973777,
+    "mediana_pastiche": 0.20617141342220874
+   },
+   "estructura": {
+    "maestro_mayor": 8,
+    "n": 29,
+    "p": 0.0241195447742939,
+    "mediana_maestro": 0.8998842592592593,
+    "mediana_pastiche": 1.1588541666666665
+   },
+   "superficie": {
+    "maestro_mayor": 12,
+    "n": 30,
+    "p": 0.361594608053565,
+    "mediana_maestro": 5.316584967320262,
+    "mediana_pastiche": 5.492647058823529
+   },
+   "imperfectas": {
+    "maestro_mayor": 14,
+    "n": 27,
+    "p": 1.0,
+    "mediana_maestro": 0.39184326269492203,
+    "mediana_pastiche": 0.40588235294117647
+   },
+   "cima_pos": {
+    "maestro_mayor": 0,
+    "n": 0,
+    "p": 1.0,
+    "mediana_maestro": 0.39644607843137253,
+    "mediana_pastiche": 0.39644607843137253
+   },
+   "cima_compases": {
+    "maestro_mayor": 0,
+    "n": 0,
+    "p": 1.0,
+    "mediana_maestro": 0.9444444444444444,
+    "mediana_pastiche": 0.9444444444444444
+   },
+   "crom_por_pulso": {
+    "maestro_mayor": 19,
+    "n": 26,
+    "p": 0.028959274291992188,
+    "mediana_maestro": 0.2426470588235294,
+    "mediana_pastiche": 0.17708333333333331
+   },
+   "crom_paso": {
+    "maestro_mayor": 8,
+    "n": 18,
+    "p": 0.8145294189453125,
+    "mediana_maestro": 0.18609022556390975,
+    "mediana_pastiche": 0.20714285714285713
+   },
+   "crom_bordadura": {
+    "maestro_mayor": 5,
+    "n": 16,
+    "p": 0.210113525390625,
+    "mediana_maestro": 0.07196969696969696,
+    "mediana_pastiche": 0.10555555555555556
+   }
+  }
+ }
+}

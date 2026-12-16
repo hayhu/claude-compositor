@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 2
+Por qué: B guarda la llegada fuerte en mayor hasta el final. El tema vuelve en Do♯ mayor (c. 55, mi→mi♯) y queda cortado en dos compases. Sigue un bajo cromático si♯–la♯–la–sol♯ (c. 56–59) y una cadencia rota al ♭VI (c. 60), y la tónica solo se gana en c. 64. Además, el color de la mayor vuelve en sitios formales (c. 7, el ff de c. 44, c. 60 y el iv menor del final, c. 69), y el do♯1, la nota más grave, se guarda para el último compás (c. 70). A está muy bien construida: el tema en la cuerda grave bajo los arpegios del piano (c. 11, c. 35), la célula sobre la pedal de dominante hasta el sol6 ff, ♭9 sobre fa♯ (c. 27–32), y la napolitana en el sitio conocido (c. 37). Pero sus seis frases son todas de 8 compases y el giro fa♯–sol–fa♯–mi♯–fa♯ satura casi un tercio de los compases (c. 3, 5, 7, 11, 13, 16, 27, 28, 35, 37, 43–48). Suena más a estudio que a obra con un arco.
+Qué la decide: el arco de B (de menor a mayor, la llegada aplazada por la cadencia rota y el suelo guardado) frente a la cuadratura y la saturación del motivo en A, a pesar de su mejor gancho melódico.
+¿Reconoces alguna?: ninguna

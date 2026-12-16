@@ -1,0 +1,50 @@
+{
+  "descripcion": {
+    "A": "Pieza breve en modo menor para cuerda solista y piano con forma Intro–A1–A2–B–A'–Coda. Intro (00:00–00:05): piano solo en textura desnuda y pulso lento. A1 (00:05–00:21): la cuerda entra con una melodía lírica y melancólica de giro conjunto (semitono ascendente y descenso suave), con una segunda frase que alcanza su cima local en 00:15 y queda abierta en semicadencia sobre la dominante (00:20–00:21); el bajo del piano se mueve con dirección armónica clara (descenso tipo lamento y cadencias) bajo acordes pausados. A2 (00:21–00:38): repite el tema y cierra de forma conclusiva en la tónica. B (00:38–01:03): contraste de registro, dirección y armonía (la cuerda baja a un registro más grave en 00:38 y asciende en secuencias hacia nuevas armonías, con un acompañamiento pianístico algo más lleno, aunque el pulso rítmico y la textura de dúo casi no cambian); esta subida prepara el clímax en 00:54–00:58 (nota más aguda de la pieza seguida de una inflexión cromática expresiva) que desemboca en la dominante (00:59–01:03). Retransición (01:03–01:08): la cuerda continúa sin pausas con un enlace descendente sobre el piano hasta el regreso. A' (01:08–01:24): vuelve el tema principal condensado a una sola exposición que resuelve en tónica, sin cambios de textura. Coda (01:24–01:35): la cuerda desciende a registro grave de violonchelo evocando el motivo inicial sobre acordes sobrios de piano. Producción claramente sintética/MIDI (cuerda algo nasal con vibrato uniforme y piano digital seco), limpia pero poco orgánica.",
+    "B": "Es la misma pieza y la misma producción sintética que A, con forma Intro–A1–A2–B–Retransición–A'–Coda, idéntica hasta después del clímax. Intro de piano solo (00:00–00:05), A1 en semicadencia (00:05–00:21) con cima local en 00:15 y bajo direccional, A2 resolviendo a tónica (00:21–00:38), y sección B (00:38–01:03) que parte del registro grave y sube secuencialmente hasta el clímax agudo de 00:54–00:58 y la llegada a la dominante en 00:59–01:03. La diferencia decisiva está en la retransición (01:03–01:13): tras sostener la tensión, la cuerda se retira hacia 01:06 y deja un puente de piano solo (01:06–01:13) en notas sueltas y textura despejada que recupera el color de la introducción, introduce contraste textural real y genera expectación antes del retorno. A' (01:13–01:29): reexposición condensada a una sola vuelta del tema, idéntica en notas a A pero mucho más respirada y con mayor peso formal gracias al silencio previo de la cuerda. Coda (01:29–01:40): misma despedida en registro grave de la cuerda sobre acordes pausados de piano. La producción (timbres, sala, mezcla) es indistinguible de A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "01:03–01:08 (A) vs 01:03–01:13 (B) — Diferencia puramente compositiva en la retransición tras el clímax: en A la cuerda sigue tocando sin parar un puente melódico continuo hasta la reentrada del tema; en B la cuerda sostiene y guarda silencio hacia 01:06, dejando un puente expuesto de piano solo (01:06–01:13) que remite a la introducción y prepara con respiro el regreso del tema.",
+    "01:08–01:35 (A) vs 01:13–01:40 (B) — Desfase de unos cinco segundos en la reexposición A' y la coda en B a causa de la retransición ampliada, manteniendo las mismas notas y la misma producción que A."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 3,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 5,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:05–00:38 — Tema principal cantable y bien equilibrado (A1 abierta en 00:21, A2 cerrada en 00:38) con bajo de dirección armónica clara.",
+      "00:38–00:58 — Sección B bien construida: arranca en registro grave y sube secuencialmente hasta un clímax agudo y cromático ganado en 00:54–00:58.",
+      "01:03–01:08 — La cuerda no descansa desde 00:05 y enlaza de corrido hacia A' (01:08), restando contraste textural y aire al regreso del tema.",
+      "01:08–01:35 — La reexposición condensada y la coda grave (01:24) cierran con coherencia, aunque el discurso resulta algo más continuo y previsible que en B."
+    ],
+    "B": [
+      "00:05–00:58 — Comparte exactamente el mismo tema memorable, bajo direccional y preparación gradual del clímax agudo (00:54–00:58) que A.",
+      "01:06–01:13 — El silencio de la cuerda y el puente de piano solo rompen la uniformidad textural, enlazan formalmente con la introducción (00:00–00:05) y dejan reposar el clímax.",
+      "01:13–01:29 — La reentrada de la cuerda con el tema principal tras el solo de piano resulta mucho más expresiva, clara y esperada que en A.",
+      "01:29–01:40 — La coda en registro grave remata la pieza manteniendo el interés hasta el final."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "B",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}

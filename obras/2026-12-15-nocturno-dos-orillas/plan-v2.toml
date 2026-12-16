@@ -1,0 +1,421 @@
+# Plan de «Nocturno de las dos orillas», v2 (método 2.3, «por carácter»; modo autónomo). La v1 sigue en plan.toml.
+# Validar:  python herramientas/validar_plan.py obras/2026-12-15-nocturno-dos-orillas/plan-v2.toml
+# La partitura la genera candidatos/gen_v2_obra.py (material en candidatos/v2-material.ly; particellas, gen_v2.py).
+#
+# Qué se queda de la v1: el tema b2 (c. 3–18), el clímax armónico con la napolitana (c. 52), el bajo como línea
+# (el lamento de A, el pedal de A′) y la forma (Intro–A1–TR–B–Recit–A′–Coda).
+# Qué cambia (evaluacion.md, critica-1.md, critica-2.md; escalas.md, «Por carácter: lo lento»; piano.md §8):
+#   1. la voz interior del piano, sección a sección: A1, el contracanto en los huecos (elegido con J2 2–0 frente al
+#      halo con la nota que canta); B, la segunda línea por grados en la m.d. (J2 2–0 frente al tema en el piano);
+#   2. B con otra textura (trío: canto, contracanto y bajo en 8.as) y una segunda línea que canta, no un coral;
+#   3. la descarga del clímax, tres compases (c. 53–55: los suspiros en secuencia, con el Mi♯ en el V7);
+#   4. [acompañamiento] (la barcarola se para en la semicadencia, c. 10) y la repetición rearmonizada a su escala.
+
+[obra]
+titulo = "Nocturno de las dos orillas"
+slug = "nocturno-dos-orillas"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "nocturno"
+tonalidad = "fa# menor"
+compas = "6/8"
+tempo = 52                           # Lento cantabile, ♩. = 52 (\tempoOculto 78 en negras); B poco più mosso ♩. = 56
+unidad_tempo = "4."
+anacrusa = false
+duracion_min = 2.7                   # 65 c. × 2 pulsos ÷ 52 ≈ 2 min 30 s; con B más deprisa y los rit. ≈ 2 min 40 s
+compases_totales = 65
+recurso_firma = "Recitativo libre del violonchelo (senza misura, solo, c. 38–41) como puente entre B y A′: la llamada Do♯5 y su eco caen de octava en octava hasta Do♯2 (la cuerda Do, un instante en pp) y suben con la promesa (Sol♮–Fa♯–Mi♯) hasta el V7 sobre el que vuelve el tema"
+modo = "autonomo"
+version_metodo = 2
+
+[concepto]
+imagen = "Dos voces que se buscan y no se encuentran"
+narrativa = """
+El piano mece la barca sola dos compases. El violonchelo canta desde el registro medio, en la cuerda La: una nota
+repetida que salta una 4.ª y se queda (La4) mientras el bajo baja por debajo, el lamento Fa♯–Mi–Re–Do♯. Cada vez que
+el violonchelo se queda en su La, la m.d. le contesta desde arriba, por grados: la otra orilla habla solo cuando la
+primera calla. La segunda vez el tema sube a una cima nueva (Mi5) y el piano sube contra él, Re–Mi–Fa♯, hacia el Sol♮
+que el violonchelo deja caer. El piano toma el tema; el violonchelo lo empuja en secuencia hacia La mayor. En La, la
+otra orilla: dos voces que cantan a la vez, el violonchelo arriba y la m.d. debajo, que se mueve cuando él se queda,
+sobre un bajo en octavas que sube por grados; el Sol♮ vuelve como séptima que abre Re mayor y, en la voz de abajo,
+como nota de paso. Todo se detiene: el violonchelo, solo y sin compás, cae de octava en octava hasta el fondo y sube con
+el Sol♮–Fa♯–Mi♯ hasta la dominante. El tema vuelve sobre ella, con el piano que lo imita arriba. La segunda vez sube
+una octava, y el suspiro La–Sol♯ se vuelve La–Sol♮ en fortissimo sobre la napolitana. Los suspiros bajan en
+secuencia, Fa♯–Mi♯, Re–Do♯, Si–La♯, y caen en Fa♯ mayor. En la coda, las dos orillas se juntan: el canto de B en el
+piano, arriba, el contracanto en el violonchelo y la barcarola de A debajo; la cadencia del tema con el ♭2̂, y la
+célula se queda en el piano y acaba, por primera vez, en La♯.
+"""
+promesa = "El Sol♮ (♭2̂): en el tema, la nota de paso Si–Sol♮ que el violonchelo deja caer (c. 16), sin su acorde; en B, la 7.ª de La7 que abre Re mayor (c. 31) y nota de paso en la voz de abajo (c. 33); en el recitativo, Sol♮2–Fa♯–Mi♯ en la cuerda grave (c. 40); en el clímax, el suspiro del tema La–Sol♮ en fortissimo con la napolitana debajo (c. 51–52): la primera vez que el Sol♮ tiene su acorde; en la coda, Sol♮–Mi♯ sobre la napolitana y el V7, sin el 6/4 (c. 61)"
+linea_de_fondo = "La4 (3̂, la nota que se queda) en A, con la cima Mi5 guardada para el consecuente (c. 15); en B, La4 → Re5 (b1), Fa♯4 (b2, en Re) y Re5 tenido (b3); Do♯ (el pedal de dominante) en A′; La5 → Sol♮5 sobre la napolitana en el clímax (c. 51–52) y la bajada Fa♯5–Re5–Si4–La♯4 de la descarga; en la coda, Do♯–Si–La–Sol♮–Mi♯–Fa♯ (5̂–1̂ con el ♭2̂) y la célula que acaba en La♯ (3̂ mayor)"
+
+[motivo]
+descripcion = "La célula del tema (candidato b2, ancla en tematico.md): una nota repetida que salta una 4.ª al segundo pulso (Do♯–Do♯–Fa♯–Sol♯) y la nota larga que se queda (La4, ligada) con el suspiro La–Sol♯ mientras el bajo cambia debajo. Derivadas: (1) la transición: la célula en secuencia ascendente, con el 3.er eslabón roto (c. 21–23); (2) el recitativo: la nota larga y su eco a la 8.ª; (3) A′: el piano imita la célula arriba mientras el vc se queda en el La; (4) el clímax: la célula una 8.ª arriba y el suspiro La–Sol♮ (c. 50–52); (5) la descarga: el suspiro en secuencia descendente (c. 53–55); (6) el final: la célula acaba en La♯ (c. 63–64). B no la usa: tiene su propia frase (negra con puntillo – negra – corchea) y su segunda voz"
+ritmo = "negra – corchea – negra – corchea (la célula) | negra con puntillo ligada – negra – corchea (la nota que se queda y el suspiro)"
+
+[climax]
+compas = 52                          # 52 / 65 = 80 %; en el regreso del tema, con una coda de 10 c. (15 %): escalas.md, «Por carácter»
+duo = "contrario y luego oblicuo: el vc sube la célula una 8.ª (Do♯5–Sol♯5, c. 50) a La5 (c. 51) mientras el bajo baja el lamento Fa♯–Mi–Re; en la cima el bajo baja a Si (napolitana en 6.ª) y el vc baja un semitono, La5 → Sol♮5; la m.d. sube La4–Si4–Do♯5–Re5 contra él"
+descripcion = """
+Tipo ARMÓNICO, el de la v1 (elegido allí entre dos candidatos con J2, 2–1). Se gana con una línea: el tema vuelve
+sobre el pedal de dominante (c. 42–45, p), el bajo deja el pedal en el Re (c. 46), y el consecuente sube la célula una
+octava (c. 50, f) a La5 (c. 51), y en el c. 52 el suspiro La–Sol♯ se vuelve La–Sol♮ en ff sobre la napolitana en 6.ª
+(Si en el bajo): manda la armonía. La barcarola sigue en la m.i.; la m.d. sube por grados (La–Si–Do♯–Re) contra el
+violonchelo mientras él se queda en el La5 y en el Sol5. Descarga alargada (las dos críticas de la v1): tres
+compases de suspiros en secuencia, Fa♯5–Mi♯5 (Cad64–V7, el Mi♯ en el violonchelo), Re5–Do♯5 (V♭9–V7) y Si4–La♯4
+(V7–I), que cae en Fa♯ mayor en el c. 55.
+"""
+
+# MATRIZ DE CONTRASTE, por MATERIAL (escalas.md; composicion-global.md §5).
+# | Material | Ritmo de la melodía | Registro | Figura del piano (dura la sección) | Voz de la m.d. (piano.md §8) | Bajo | Dinámica | Carácter |
+# | A tema | negra–corchea–negra–corchea; negra con puntillo ligada + negra–corchea | Do♯4–Mi5 (vc, cuerda La) | barcarola de la m.i. (bajo + dos notas) | contracanto en los huecos: calla mientras el vc canta, contesta por grados cuando se queda | lamento Fa♯–Mi–Re–Do♯ | p–mp | cantabile |
+# | B la otra orilla | negra con puntillo – negra – corchea; una hemiolia en b3 | Mi4–Re5 (vc) y Re3–Fa♯4 (m.d.) | trío: dos voces que cantan y el bajo en 8.as, en negras con puntillo | segunda línea por grados, que se mueve en las notas largas del vc | grados que suben (La–Mi), bajan y van por 5.as (La–Re), por 3.as (Re–Do♯) | mp–f | más abierto, dos voces |
+# | R recitativo (deriva de A) | libre | Do♯5 → Do♯2 → Si3 | el piano calla | — | — | p–pp | recitativo |
+# Regresos: TR = A con otro portador (la m.d. canta la cabeza) y la célula en secuencia; A′ = A sobre otro bajo (pedal de
+# dominante) con el piano que imita la célula; coda = B en la tónica mayor con los papeles cambiados (el canto en el
+# piano, el contracanto en el vc) y la barcarola de A debajo.
+
+# ----------------------------------------------------------------------------
+# SECCIONES
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: la barcarola del piano sola"
+inicio = 1
+fin = 2
+tonalidad = "fa# menor"
+cadencia_final = "-"
+tension = 2
+armonia = "i | i iv64"
+melodia = "piano"
+textura = "m.i. barcarola por medio compás (Fa♯2 + Do♯3 La3); en el c. 2 el iv64 de bordadura"
+dinamica = "mp"
+[secciones.bajo]
+salida = "fa#2"
+meta = "fa#2"
+grave = "fa#2"
+tipo = "pedal"
+duo = "pedal de tónica de dos compases; se mueve la voz interior (La–Si, Do♯–Re: la bordadura de iv64)"
+
+[[secciones]]
+id = "A1"
+funcion = "tema (material A): período de 16 (8 + 8). Antecedente 2 + 2 + 4 → SC; consecuente: el bloque de 4 igual (bajo, armonía y la voz de la m.d.) y un cambio hacia la meta: sube a la cima Mi5 y deja caer el Sol♮ (la promesa, nota de paso) → CAI en 3̂"
+inicio = 3
+fin = 18
+tonalidad = "fa# menor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "i | i i42 | VI iv65 | III6 | iv6 iv | iio6 | Cad64 V | SC:V | i | i i42 | VI iv65 | III6 | iv6 iv | iv6 iv64 | V7 | CAI:i"
+melodia = "cello"
+textura = "vc en la cuerda La; m.i. la barcarola (bajo en corchea, con pedal, y dos notas del acorde), que se para en la semicadencia (c. 10: la 5.ª tenida). La m.d., el CONTRACANTO EN LOS HUECOS (piano.md §8, técnica 3; Dvořák op. 75 n.º 4): calla mientras el vc canta la célula y contesta, por grados, cuando se queda en su La: Mi–Re–Do♯ (c. 4, 12), Mi–Fa♯–Mi (c. 6, 14), Sol♯–La–Si–Do♯ en la semicadencia (c. 10); en el consecuente sube Re–Mi–Fa♯ contra la caída del vc al Sol♮ (c. 16) y se queda en el Mi♯ (c. 17). Elegido con J2 (2–0, confianza 4) frente al halo a contratiempo con la nota que canta"
+dinamica = "vc p dolce, oleada a mp en los c. 7–8 y 15–16; piano mp–p; la m.d. pp"
+[secciones.bajo]
+salida = "fa#2"
+meta = "fa#2"
+grave = "sol#1"
+tipo = "grados"
+duo = "oblicuo y contrario: el bajo baja el lamento Fa♯–Mi–Re–Do♯ (c. 3–6) mientras la melodía repite la célula y se queda en el La; sigue Re–La–Sol♯ (c. 7–8) contra la subida a Re5 y cierra Do♯ (SC); en el consecuente, Re–Si contra la subida a Mi5, Re–Fa♯ (iv64 de paso) – Do♯ – Fa♯"
+
+[[secciones]]
+id = "TR"
+funcion = "transición (material A con otro portador): la m.d. canta la cabeza del tema dos compases y el vc lleva una línea de tenor por grados (Do♯–Re–Do♯–Si); c. 21–23 liquida la célula: solo el suspiro, en secuencia ascendente (Si–La, Do♯–Si, Re–Do♯) sobre el bajo que sube Re–Mi–Fa♯, y la m.d. contesta cada suspiro en el tiempo débil; SC en La (V/III) en el c. 24 (crítica v2-1, mejora 1)"
+inicio = 19
+fin = 24
+tonalidad = "fa# menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "i | i i42 | VI | V/III | i | SC:V/III"
+melodia = "cello"
+textura = "c. 19–20 la m.d. canta la cabeza del tema una 8.ª arriba (Do♯5–La5) y el vc, notas largas abajo; c. 21–24 el vc en la cuerda La, la barcarola en la m.i. (el 2.º eslabón, transporte exacto del 1.º) y la m.d. contesta Re–Do♯–Si en el Si tenido (c. 24)"
+dinamica = "piano mp; vc pp → p → mp"
+cambia = "portador (la m.d. canta la cabeza; el vc contesta abajo) y forma (dos compases de tema y la célula en secuencia)"
+[secciones.bajo]
+salida = "fa#2"
+meta = "mi2"
+grave = "re2"
+tipo = "mixto"
+duo = "el mismo bajo que c. 3–4; luego Re–Mi (la secuencia, en 10.as con el vc) – Fa♯–Re – Mi–Sol♯ bajo la subida: contrario"
+repite_de = "A1"
+
+[[secciones]]
+id = "B"
+funcion = "B, la otra orilla (material B), en La mayor, cantabile y algo más fluido: un TRÍO de dos voces que cantan y el bajo en 8.as. El vc canta su propia frase (negra con puntillo – negra – corchea), la m.d. le lleva una segunda línea por grados que se mueve en sus notas largas. b1 (4) → SC; b2 (4) va a Re mayor por el Sol♮ (V7/IV) → CAI en Re; b3 (5, la unidad que no es múltiplo de 4) sube con una hemiolia al Re5 en f (V♭9 de fa♯) → SC con calderón"
+inicio = 25
+fin = 37
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 6
+armonia = "I V43 | I6 IV | V6/V Cad64 | SC:V7 | I V42/IV | IV6 ii | v V7/IV | CAI:IV | IV | ii iio/vi | V7/vi | V65/vi | SC:V/vi"
+melodia = "cello"
+textura = "contraste por textura y segunda voz (escalas.md, «Por carácter»): la barcarola se para; la m.i., el bajo en 8.as en negras con puntillo (Schumann op. 28 n.º 2, B); la m.d., una SEGUNDA LÍNEA QUE CANTA en el registro de tenor (Re3–Fa♯4), por grados, que se mueve cuando el vc se queda (sus corcheas, en las negras con puntillo del vc) y va por movimiento contrario cuando el vc se mueve; en b3 baja La–Sol♮–Fa♯–Mi–Re mientras el vc sube al Re5. Elegido con J2 (2–0, confianza 3) frente al canto en el piano y el vc en contrapunto"
+dinamica = "mp; crescendo en b3 a f (c. 35); diminuendo a p en el calderón"
+[secciones.bajo]
+salida = "la1"
+meta = "do#2"
+grave = "fa#1"
+tipo = "grados"
+duo = "b1: el bajo sube por grados La–Si–Do♯–Re–Re♯–Mi bajo el vc que sube a Re5 y baja (contrario al final); b2: La–Sol–Fa♯ por grados y luego Si–Mi–La–Re por 5.as (la cadencia en Re); b3: Re (largo) – Si – Sol♯ – Do♯ – Mi♯ – Do♯ bajo la subida del vc: contrario"
+
+[[secciones]]
+id = "Recit"
+funcion = "recitativo del vc solo, senza misura (recurso firma; deriva de A): la nota larga Do♯5 y su eco a la 8.ª, de octava en octava hasta Do♯2 (pp); sube con la promesa (Sol♮2–Fa♯–Mi♯) hasta Si3; el piano calla y da el V7 pp al final"
+inicio = 38
+fin = 41
+tonalidad = "fa# menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "V7 | V7 | V7 | V7"
+melodia = "cello"
+textura = "vc solo, libre (calderones, tempo oculto más lento); el piano calla (la única decisión de callar de la obra, piano.md §8); en el último medio compás, el V7 pp que se queda"
+dinamica = "p, diminuendo a pp en el Do♯2; crescendo en la subida; p"
+[secciones.bajo]
+salida = "do#2"
+meta = "do#2"
+grave = "do#2"
+tipo = "saltos"
+duo = "el bajo es el propio vc: Do♯ de octava en octava; el piano da la dominante al final"
+
+[[secciones]]
+id = "Aprima"
+funcion = "A′ (material A) sobre otro bajo: pedal de dominante (c. 42–45) con el piano que imita la célula arriba cada vez que el vc se queda en el La; Re (c. 46), Si–Sol♯, Cad64–V con la m.d. que contesta (c. 48–49); el consecuente sube la célula una 8.ª (c. 50) a La5 y la napolitana en ff con el Sol♮ en la melodía (c. 52, el clímax); la descarga, tres compases de suspiros en secuencia (Fa♯–Mi♯, Re–Do♯, Si–La♯) que caen en Fa♯ mayor (c. 55). 8 + 6"
+inicio = 42
+fin = 55
+tonalidad = "fa# menor"
+cadencia_final = "CAI"
+tension = 9
+sorpresa = "La napolitana del c. 52: el Sol♮, que fue nota de paso (c. 16, 33), séptima de La7 (c. 31) y lamento del recitativo (c. 40), tiene por fin su acorde, en fortissimo, con el suspiro del tema La–Sol♮ donde el oído espera La–Sol♯"
+armonia = "i64 | i64 V7 | V7 i64 | i64 V7 | VI iv6 | iv iio6 | Cad64 V | V7 V43 | i i42 | VI | bII6 | Cad64 V7 | V7 | V7 CAI:I"
+melodia = "cello"
+textura = "la barcarola sigue en la m.i. (el arco sobre el pedal, c. 42–45); la m.d. IMITA la célula arriba cuando el vc se queda en el La (c. 43–46: la capa que cambia en el regreso) y contesta Fa♯–Mi–Mi♯ y Si–La–Sol♯ en las notas largas (c. 48–49); en el clímax (c. 50–52) la m.d. sube por grados La4–Si4–Do♯5–Re5–Mi5 contra el vc, que se queda; en la descarga (c. 53–55), acordes que se mueven por grados bajo los suspiros"
+dinamica = "p sotto voce sobre el pedal; crescendo desde el c. 46; mf en el c. 48; f en el c. 50; ff en el c. 52 (el único); diminuendo a p en el c. 55"
+cambia = "bajo (pedal de dominante, Re y Si–Sol♯ en lugar del lamento), armonía (porque cambia el bajo), textura (la m.d. imita la célula en lugar de contestar por grados) y forma (el consecuente sube al clímax: 8 + 6)"
+[secciones.bajo]
+salida = "do#2"
+meta = "fa#2"
+grave = "sol#1"
+tipo = "pedal"
+duo = "oblicuo: el pedal de Do♯ se queda cuatro compases mientras el vc canta la célula y el piano contesta; luego Re, Si–Sol♯, Do♯; en el consecuente baja Fa♯–Mi–Re (el lamento) contra el vc que sube una 8.ª a La5, Si (N6) bajo el Sol♮5, y Do♯ tres compases bajo los suspiros, hasta el Fa♯ (c. 55)"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: las dos orillas juntas. El canto de B en Fa♯ mayor, por primera vez en el piano, arriba, con el contracanto de B en el vc y la barcarola de A debajo (c. 56–59); la cadencia del tema con la promesa en 6.as, vc y m.d.: Do♯–Si–La–Sol♮–Mi♯–Fa♯ sobre i–iio64–N6–V7, sin el 6/4 (c. 60–61) → CAP en Fa♯ mayor (c. 62); la célula se queda en el piano, arriba, y acaba en La♯ (c. 63–65)"
+inicio = 56
+fin = 65
+tonalidad = "fa# menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I V43 | I6 IV | V65/V Cad64 | V7 | i iio64 | bII6 V7 | CAP:I | I | I | I"
+melodia = "piano, con el vc en contracanto (c. 56–59); el vc canta la cadencia (c. 60–62)"
+textura = "la barcarola de A en la m.i. por los grados del bajo de B (Fa♯–Sol♯–La♯–Si–Si♯–Do♯); el canto de B en la m.d. una 8.ª arriba (Do♯5–Si5) y el contracanto en el vc (Fa♯3–Re♯4); en la cadencia, vc y m.d. en 6.as dos compases; c. 63–65 la célula en la m.d. sobre el Fa♯3 tenido del vc"
+dinamica = "pp dolce → ppp; rit. en c. 61–65"
+cambia = "material B en la tónica mayor: modo, portador (el canto en el piano y el contracanto en el vc: los papeles cambiados) y textura (la barcarola de A vuelve debajo del canto de B)"
+[secciones.bajo]
+salida = "fa#2"
+meta = "fa#2"
+grave = "si1"
+tipo = "grados"
+duo = "el bajo de b1 en Fa♯: sube Fa♯–Sol♯–La♯–Si–Si♯–Do♯ bajo el canto; después Fa♯–Re (iio6) – Si (N6) – Do♯ – Fa♯ bajo la bajada 5̂–1̂"
+
+# ----------------------------------------------------------------------------
+# LICENCIAS (avisos de analizar.py que se dejan a propósito; ver evaluacion-v2.md)
+# ----------------------------------------------------------------------------
+
+[[licencias]]
+compas = 50
+regla = "[registro] violonchelo por encima de Mi5 (La5, Sol5, Fa♯5, Mi♯5, Sol♯5; c. 50–53)"
+justificacion = "la cima de la obra, la célula una octava arriba en la cuerda La (posición de pulgar), como en la v1 y en el repertorio romántico (Fauré, Élégie); cuatro compases y baja"
+
+[[licencias]]
+compas = 4
+regla = "[armonía] notas ajenas en el 1.er tiempo (Mi5, Re5)"
+justificacion = "es el contracanto de la m.d. en el hueco del vc (piano.md §8, técnica 3): Mi–Re–Do♯ de paso en corcheas sobre el i, 7–6–5, mientras el vc se queda en el La"
+
+[[licencias]]
+compas = 12
+regla = "[armonía] notas ajenas en el 1.er tiempo (Mi5, Re5)"
+justificacion = "el mismo contracanto que en el c. 4: el bloque de la repetición dentro del tema vuelve con su voz de la m.d."
+
+[[licencias]]
+compas = 22
+regla = "[repetición rearmonizada] el suspiro del vc (c. 21–23) sobre otro grado"
+justificacion = "no es una repetición dentro del tema: es la secuencia de la transición (crítica 1, mejora 1), el suspiro de la célula en tres eslabones sobre el bajo que sube Re–Mi–Fa♯; la capa que cambia es el bajo (regla 9)"
+
+[[licencias]]
+compas = 24
+regla = "[armonía] notas ajenas en el 1.er tiempo (Do♯5, Re5)"
+justificacion = "es la respuesta de la m.d. en el Si tenido del vc (Re–Do♯–Si, de paso sobre el V/III)"
+
+[[licencias]]
+compas = 26
+regla = "[séptima] la 7.ª Re4 del contracanto sube a Mi4 (V43 → I6)"
+justificacion = "la excepción clásica: en V43–I6 la 7.ª puede subir, con el bajo que sube Si–Do♯, para no duplicar la 3.ª"
+
+[[licencias]]
+compas = 27
+regla = "[sensible] Re♯4 duplicado con el bajo en 8.as y que baja a Do♯4; [armonía] el V6/V sin la 7.ª"
+justificacion = "el Re♯4 es una nota de paso en corchea del contracanto (Fa♯–Mi–Re♯–Do♯), no una voz real del acorde; el bajo en 8.as (Re♯) lleva la sensible y sube a Mi"
+
+[[licencias]]
+compas = 29
+regla = "[sensible] Sol♯4 del vc baja a Mi4 (SC → I)"
+justificacion = "es el fin de la frase b1 en la semicadencia: la sensible queda en el Sol♯ tenido y la frase b2 empieza de nuevo en el Mi; la resuelve el contracanto (Si–Do♯)"
+
+[[licencias]]
+compas = 30
+regla = "[armonía] notas ajenas en el 1.er tiempo (Do♯4, Si3)"
+justificacion = "el contracanto sube por grados La–Si–Do♯ en corcheas mientras el vc se queda en el Re5: notas de paso sobre el IV6"
+
+[[licencias]]
+compas = 31
+regla = "[armonía] el v sin la 3.ª"
+justificacion = "la textura de B es un trío (dos voces y el bajo en 8.as): el Mi–Si–Re del primer medio compás es de paso hacia el V7/IV, donde el Sol♮ (la promesa) llega en el vc"
+
+[[licencias]]
+compas = 34
+regla = "[armonía] el iio/vi sin la 3.ª"
+justificacion = "trío: el vc tiene el Re5 tenido y el contracanto baja Fa♯–Mi–Re contra él; el Si sobra en una textura a tres voces"
+
+[[licencias]]
+compas = 37
+regla = "[armonía] el V/vi con calderón sin la 7.ª"
+justificacion = "trío: Do♯ (bajo), Mi♯ (contracanto) y Sol♯ (vc); el recitativo que sigue arranca de la dominante"
+
+[[licencias]]
+compas = 38
+regla = "[armonía] el V7 del recitativo no suena completo (c. 38–40) y la 7.ª Si3 sube a Do♯4 (c. 41→42)"
+justificacion = "el recitativo del vc solo (recurso firma, como en la v1): una línea sobre una dominante sobreentendida; el piano da el V7 al final"
+
+[[licencias]]
+compas = 39
+regla = "[armonía] V7 incompleto en el recitativo"
+justificacion = "ver c. 38"
+
+[[licencias]]
+compas = 40
+regla = "[armonía] V7 incompleto en el recitativo"
+justificacion = "ver c. 38"
+
+[[licencias]]
+compas = 42
+regla = "[séptima] Si3 del vc a Do♯4 (c. 41→42)"
+justificacion = "ver c. 38: el tema entra sobre el i64 del pedal y el Si resuelve en el La del c. 43"
+
+[[licencias]]
+compas = 43
+regla = "[armonía] notas ajenas, bajo leído en la figura y V7 incompleto sobre el pedal de dominante (c. 43–45)"
+justificacion = "pedal de dominante con 6/4 y retardos encima (la capa que cambia, regla 9), como en la v1; el arco de la m.i. sube desde el Do♯2, que suena todo el compás con el pedal"
+
+[[licencias]]
+compas = 44
+regla = "[armonía] sobre el pedal (ver c. 43)"
+justificacion = "ver c. 43"
+
+[[licencias]]
+compas = 45
+regla = "[armonía] sobre el pedal (ver c. 43)"
+justificacion = "ver c. 43"
+
+[[licencias]]
+compas = 46
+regla = "[sensible] Mi♯3 a Re2 (cadencia rota de lejos) y [apoyatura] La4 del vc con el Si2"
+justificacion = "como en la v1: la sensible del arco cae al Re de la cadencia rota; el La4 es la nota del tema que se queda sobre el iv6"
+
+[[licencias]]
+compas = 57
+regla = "[séptima] la 7.ª Si3 del contracanto sube a Do♯4 (V43 → I6)"
+justificacion = "la misma excepción que en el c. 26: es el contracanto de B transportado a Fa♯"
+
+[[licencias]]
+compas = 58
+regla = "[sensible] Si♯3 duplicado con el bajo y que baja a La♯3; [armonía] notas ajenas sobre el Cad64"
+justificacion = "como en el c. 27: el Si♯3 es una nota de paso en corchea del contracanto (Re♯–Do♯–Si♯–La♯); el La♯3 y el Mi♯5 son del canto y del contracanto sobre el 6/4"
+
+[[licencias]]
+compas = 60
+regla = "[armonía] notas ajenas sobre el iio64 (Fa♯4, La3)"
+justificacion = "la bajada 5̂–1̂ en 6.as (vc y m.d.): Si–La y Sol♯–Fa♯ son de paso"
+
+[[licencias]]
+compas = 3
+regla = "[ritmo] tres ritmos de compás en el 78 % (umbral 65 %) y [plantilla de bajo] la bajada por grados en c. 1–16"
+justificacion = "se quedan visibles (no se cubren con licencias compás a compás): el [ritmo] salta en el 40 % de los maestros (calibracion-caracter.md, «Pendiente»), y aquí son la célula del tema y la frase de B, cada una en su sección; la plantilla es el lamento, que vuelve con el bloque en la repetición dentro del tema"
+
+[[licencias]]
+compas = 25
+regla = "[séptima] V43 → I6 (c. 25–26)"
+justificacion = "ver c. 26"
+
+[[licencias]]
+compas = 28
+regla = "[sensible] Sol♯4 del vc a Mi4 (c. 28–29)"
+justificacion = "ver c. 29"
+
+[[licencias]]
+compas = 36
+regla = "[séptima] Si4 del vc baja a Sol♯4 por salto (c. 36→37)"
+justificacion = "la frase de B cae a la 5.ª de la dominante con calderón; el Si es la 7.ª del V65/vi y el Mi♯ del contracanto hace la resolución del acorde"
+
+[[licencias]]
+compas = 41
+regla = "[séptima] Si3 del vc a Do♯4 (c. 41→42)"
+justificacion = "ver c. 38"
+
+[[licencias]]
+compas = 51
+regla = "[registro] la cima (ver c. 50); [repetición rearmonizada] el tema en el clímax"
+justificacion = "ver c. 50; regreso, regla 9: el tema vuelve con otro bajo y la napolitana (ver c. 54)"
+
+[[licencias]]
+compas = 52
+regla = "[registro] la cima (ver c. 50)"
+justificacion = "ver c. 50"
+
+[[licencias]]
+compas = 53
+regla = "[registro] la cima (ver c. 50); [repetición rearmonizada] el tema en el clímax"
+justificacion = "ver c. 50; regreso, regla 9: el tema vuelve con otro bajo y la napolitana (ver c. 54)"
+
+[[licencias]]
+compas = 56
+regla = "[séptima] V43 → I6 (c. 56–57)"
+justificacion = "ver c. 57"
+
+[[licencias]]
+compas = 59
+regla = "[sensible] Mi♯3 del vc a Do♯4 (c. 59→60)"
+justificacion = "es el fin del contracanto de la coda (Sol♯–Fa♯–Mi♯); la frase de la cadencia empieza en el 5̂ (Do♯) y la m.d. sube Mi♯–Fa♯ en el mismo compás"
+
+[[licencias]]
+compas = 20
+regla = "[armonía] notas ajenas en el 1.er tiempo (Si3, Sol♯5)"
+justificacion = "el Si3 es la nota de paso del vc (Do♯–Si) hacia el Si4 del c. 21, a la 8.ª; el Sol♯5 es la resolución del tema en la m.d."
+
+[[licencias]]
+compas = 23
+regla = "[repetición rearmonizada] el suspiro del vc en la secuencia"
+justificacion = "ver c. 22: el tercer eslabón de la secuencia de la transición, sobre el i; el bajo cambia (regla 9)"
+
+[[licencias]]
+compas = 28
+regla = "[repetición rearmonizada] el suspiro La–Sol♯ de B sobre la SC"
+justificacion = "es la célula del suspiro en otra sección (B, regreso del gesto): la cadencia de b1 sobre el V; la capa que cambia es el bajo y la tonalidad (regla 9)"
+
+[[licencias]]
+compas = 54
+regla = "[repetición rearmonizada] la descarga del clímax (c. 51–55)"
+justificacion = "regreso, regla 9: el tema del c. 11–15 vuelve una 8.ª arriba en el clímax con otro bajo (Fa♯–Mi–Re–Si) y la napolitana; la descarga en suspiros es la célula sobre el pedal de dominante"
+
+[[licencias]]
+compas = 55
+regla = "[repetición rearmonizada] la llegada a Fa♯ mayor"
+justificacion = "regreso, regla 9: ver c. 54"
+
+[[licencias]]
+compas = 63
+regla = "[repetición rearmonizada] la célula en la m.d. sobre el I de Fa♯ mayor"
+justificacion = "regreso, regla 9: la célula vuelve en la coda en el modo mayor (cambian el modo y el portador)"
+
+[[licencias]]
+compas = 17
+regla = "[armonía] Fa♯5 y La4 en el 1.er tiempo del V7"
+justificacion = "el Fa♯5 es el retardo 4–3 de la m.d. (ligado del c. 16, resuelve en Mi♯5); el La4 del vc es de paso (Sol♯–La–Si). La v2 r1 tenía el retardo doblado a la 8.ª con el vc (crítica 1): ahora solo lo lleva la m.d."

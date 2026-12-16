@@ -1,0 +1,9 @@
+# Plan de repeticion-norma.ly (analisis_repeticion.py): solo lo que usa el analizador.
+[obra]
+titulo = "Repetición de maestro"
+tonalidad = "re mayor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 32
+estilo = "romantico"

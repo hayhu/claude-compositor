@@ -1,0 +1,55 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve en compás ternario (aire de vals moderado, aprox. 02:44) para violín solo y piano, con timbre claramente muestreado/sintético. 1) Forma: introducción de piano solo (00:00–00:05); sección A en modo menor (Do menor) en dos semifrases, A1 (00:05–00:18) y A2 (00:18–00:31); regreso inmediato del tema A en variación textural de pizzicato (00:32–00:44), seguido de un puente con arco en registro agudo que cadencia en dominante mayor (00:44–00:50); sección B contrastante en tonalidad nueva (en torno a Mi menor) con dos frases amplias (00:51–01:03 y 01:03–01:15) y retransición tensa sobre nota tenida del violín (01:15–01:21); reexposición del tema A con arco en modo menor (01:22–01:47), enlazada por un giro ascendente rápido (01:47–01:49) hacia una sección de apoteosis en modo mayor homónimo (01:50–02:13); y coda (02:14–02:44) con breve episodio rítmico de acordes staccato del piano (02:14–02:21), última frase cantabile del violín (02:21–02:32) y nota final larga con vibrato que se apaga lentamente (02:32–02:44). 2) Melodía principal: motivo lírico y melancólico en 3/4 con notas largas expresivas e inflexiones cromáticas; alcanza una primera cima local en A2 (00:25–00:28), se expande con arcos más largos y adornos breves en B (00:51–01:15) y llega a su cima absoluta en la sección en modo mayor (02:04–02:08). 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara (por ejemplo, descenso progresivo marcando el pulso ternario en 00:05–00:31), no queda estático; el acompañamiento cambia según la sección: vals de bajo-acorde-acorde en la intro, A, pizzicato y reexposición (00:00–00:44 y 01:22–01:48), arpegios amplios y fluidos en B (00:51–01:15), acordes pulsados de tensión en la retransición (01:15–01:21), acordes llenos y abiertos en el modo mayor (01:50–02:13) y acordes cortos staccato al iniciar la coda (02:14–02:21). 4) Contraste: cambio real de tonalidad/modo (menor inicial, desvío a tonalidad contrastante en 00:51 y apertura luminosa al mayor en 01:50), de textura (arco legato, pizzicato en 00:32, arpegios en 00:51, acordes plenos en 01:50, staccato en 02:14) y de registro (reserva el registro más agudo para 02:02–02:08), aunque mantiene el pulso de 3/4 bastante estable en toda la obra. 5) Clímax: situado en 02:04–02:08, preparado a escala formal tras la tensión de B y su retransición (01:15–01:21), el retorno en menor (01:22–01:47), el impulso ornamental (01:47–01:49) y un ascenso en dos oleadas dentro del modo mayor (01:50–02:01 y 02:02–02:08). Separación composición/producción: la escritura es bien articulada y expresiva, pero la producción suena claramente a instrumentos virtuales/MIDI (violín algo nasal en el agudo, vibrato mecánico y pulso muy cuantizado, aunque mezcla limpia y equilibrada).",
+    "B": "A oído se trata exactamente de la misma pieza que A, con idéntica estructura, notas, tempi y realización sonora (aprox. 02:44). 1) Forma: introducción de piano solo en 3/4 (00:00–00:05); sección A en modo menor en dos semifrases (00:05–00:18 y 00:18–00:31); variación de A con violín en pizzicato (00:32–00:44) y puente con arco hasta la cadencia en dominante mayor (00:44–00:50); sección B contrastante con arpegios (00:51–01:15) y retransición tensa (01:15–01:21); reexposición de A con arco (01:22–01:47) y enlace rápido ascendente (01:47–01:49); sección culminante en modo mayor homónimo (01:50–02:13); y coda (02:14–02:44) con acordes rítmicos staccato del piano (02:14–02:21), cierre cantabile del violín (02:21–02:32) y nota sostenida final en decrescendo (02:32–02:44). 2) Melodía principal: mismo tema lírico-melancólico con inflexiones cromáticas en 00:05–00:31, cima local en 00:25–00:28, expansión cantabile con adornos en 00:51–01:15 y cima principal de toda la obra en 02:04–02:08. 3) Bajo y acompañamiento: el bajo conduce la armonía con dirección en los pasajes de vals y el acompañamiento muta exactamente igual en cada sección (bajo-acorde-acorde en A y reexposición, arpegios fluidos en B, acordes pulsados en 01:15–01:21, acordes amplios en 01:50–02:13 y patrón staccato en 02:14–02:21). 4) Contraste: mismos contrastes de modo/tonalidad (menor, sección B en otra tonalidad menor, paso al modo mayor), articulación (arco, pizzicato, staccato), textura y registro, sobre un pulso ternario uniforme. 5) Clímax: mismo punto culminante en 02:04–02:08, preparado por la retransición (01:15–01:21), la reexposición en menor (01:22–01:47), el giro ascendente (01:47–01:49) y el ascenso en dos fases en modo mayor. Separación composición/producción: idéntica calidad compositiva e idéntica producción virtual/muestreada que en A (violín con vibrato uniforme, ataques cuantizados, piano limpio y reverberación moderada), sin diferencias audibles relevantes entre ambas grabaciones."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–02:44 — No se perciben diferencias audibles entre A y B ni en la composición (mismas notas, armonía, forma y duraciones) ni en la producción (mismos timbres muestreados de violín y piano, mismo vibrato, balance y reverberación)."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:05–00:31 — Tema principal melancólico en 3/4 con motivo reconocible, bajo con movimiento direccional y primera cima local en 00:25–00:28.",
+      "00:32–00:50 — El tema vuelve inmediatamente en pizzicato cambiando por completo la textura, y el arco retoma en 00:44 para preparar la cadencia en 00:49–00:50.",
+      "00:51–01:21 — Contraste real de tonalidad y acompañamiento: el piano pasa a arpegios amplios y el violín despliega frases más largas con adornos, cerrando con una retransición tensa en 01:15–01:21.",
+      "01:22–01:49 — Reexposición coherente del tema en menor que desemboca en un giro ascendente rápido (01:47–01:49) hacia el modo mayor.",
+      "01:50–02:13 — Transformación al modo mayor que prepara y culmina en el clímax principal en registro agudo (02:04–02:08).",
+      "02:14–02:44 — Coda con contraste rítmico breve (acordes staccato del piano en 02:14–02:21) y nota final sostenida donde se hace más evidente el vibrato sintético de la producción (02:32–02:44)."
+    ],
+    "B": [
+      "00:05–00:31 — Mismo tema principal en 3/4 con bajo direccional y cima local en 00:25–00:28, idéntico a A.",
+      "00:32–00:50 — Misma variación en pizzicato y puente con arco hasta la cadencia de 00:49–00:50.",
+      "00:51–01:21 — Misma sección B con arpegios amplios en el piano, melodía ornamentada y retransición en 01:15–01:21.",
+      "01:22–01:49 — Misma reexposición en menor y enlace ascendente en 01:47–01:49.",
+      "01:50–02:13 — Misma apoteosis en modo mayor con cima principal en 02:04–02:08.",
+      "02:14–02:44 — Misma coda con acordes staccato (02:14–02:21) y nota larga final (02:32–02:44) con timbre y vibrato muestreados indistinguibles de A."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

@@ -1,0 +1,22 @@
+== banco-tarantela-S5-sin-sala.ly
+   partitura:    salida\banco-tarantela-S5-sin-sala\banco-tarantela-S5-sin-sala.pdf
+   midi:         salida\banco-tarantela-S5-sin-sala\banco-tarantela-S5-sin-sala.mid
+   eventos:      salida\banco-tarantela-S5-sin-sala\banco-tarantela-S5-sin-sala.eventos.tsv
+   audio:        salida\banco-tarantela-S5-sin-sala\banco-tarantela-S5-sin-sala.mp3
+   interpretado: salida\banco-tarantela-S5-sin-sala\banco-tarantela-S5-sin-sala.interpretado.mp3
+   sonido:
+   banco-tarantela-S5-sin-sala.mp3: GeneralUser-GS, SalamanderGrandPiano, SonatinaSymphonicOrchestra; cambios de arco: 1; notas cortas con inicio adelantado: 591; CC1 quitados: 0; render -21.3 LUFS, pico -4.2 dBTP → ganancia +2.7 dB (-18.6 LUFS, pico -1.5 dBTP)
+   banco-tarantela-S5-sin-sala.interpretado.mp3: GeneralUser-GS, SalamanderGrandPiano, SonatinaSymphonicOrchestra; cambios de arco: 1; notas cortas con inicio adelantado: 590; CC1 quitados: 794; render -24.1 LUFS, pico -5.9 dBTP → ganancia +4.4 dB (-19.7 LUFS, pico -1.5 dBTP)
+   interpretación:
+      notas: 2155; frases: 25 (SC1, fin1, SC1, CR1, CAP3, SC2, SC1, CR1, CAP3, SC2, CAP3, fin1, fin1, fin1, fin1, SC2, SC2, SC1, CAP2, fin1, SC2, fin1, CAP2, CAP2, CAP4)
+      fronteras por nivel: 6 de frase, 8 de período, 3 de sección, 1 final; elididas: 7
+      perfiles (desde la sección): Intro danza, T2 normal, Codetta danza, T2r cantabile, Stretta stretta, Coda danza
+      duración: 157.4 s → 159.6 s (×1.014; sin el rit. final ×1.001)
+      melodía sobre el acompañamiento: media +12.9, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −23 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 34
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 125 notas; final de arco en 193
+      notas colgadas: 0
+      techo de la stretta: ♩ = 238 (la partitura llega a ♩ = 252)
+

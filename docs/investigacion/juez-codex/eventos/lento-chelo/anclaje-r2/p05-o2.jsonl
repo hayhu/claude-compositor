@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b43-a5f9-7d93-b7e5-7989fa27e6ec"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: B\nConfianza: 5\nPor qué: B desarrolla una melodía cantable y coherente, con secuencias y clímax bien preparados (c. 3–16 y c. 27–44). A repite mecánicamente bloques casi idénticos (c. 1–16 y c. 21–26), carece de parte de cuerda y presenta una escritura armónica más torpe.\n¿Reconoces alguna?: «Romance» de *The Gadfly*, de Dmitri Shostakóvich (B)"}}
+{"type":"turn.completed","usage":{"input_tokens":20273,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":3542,"reasoning_output_tokens":3416}}

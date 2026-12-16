@@ -1,0 +1,5 @@
+Original: A
+Confianza: 4
+Por qué: En A la llamada inicial de los c. 3-5 está en el registro de tenor (D4 a F4 con sfz, luego Eb4 y D4), larga y quejumbrosa como el canto de un gondolero, mientras que B la sube a D5-Bb4-A4-C5-Eb5 y la llena de notas, de modo que pierde ese carácter de voz lejana. La melodía en terceras de A (c. 7-13) varía cada vez que vuelve: en el c. 10 hay un mordente en semicorcheas, en los c. 11-12 un D4 pedal sostenido por dentro y en el c. 13 una anacrusa G4-A4 que lleva al c. 14; en B, los c. 8 y 12 son idénticos y los c. 9 y 13 casi. El clímax de A (c. 14-16) sube cromáticamente (C#5, D5, C#5/F5) hasta [D5 A5] y baja en arpegio y en sextas hacia re menor, mientras que B se limita a subir y bajar una escala (D5-C#5-D5-E5-F5-G5-F5-E5).
+Qué la delata: la repetición literal de B en los c. 8-9 y 12-13 y su escala sin rumbo del c. 14-15, frente al pedal interior y la ornamentación variada de A.
+¿Reconoces alguna?: A (Mendelssohn, Lieder ohne Worte op. 19 n.º 6, «Venezianisches Gondellied» en sol menor)

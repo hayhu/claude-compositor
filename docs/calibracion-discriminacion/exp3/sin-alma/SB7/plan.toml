@@ -1,0 +1,121 @@
+# ============================================================================
+# PLAN DE LA PIEZA SB7 (calibración de discriminación, exp. 3, «sin alma»).
+# Plan armónico, formal y de textura sacado del primer período (16 compases y una anacrusa)
+# de una obra real para piano. No contiene ninguna nota de la melodía: el compositor inventa
+# el tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB7/plan.toml
+#
+# Notas del análisis:
+# - Empieza con una anacrusa de un tiempo (c. 0) sobre la dominante sola. Cada una de las
+#   cuatro frases de 4 compases arranca igual, con una anacrusa de un tiempo en el 3.er tiempo
+#   del compás anterior (c. 4, 8 y 12, t. 3); por eso esos compases contienen el arranque de la
+#   frase siguiente.
+# - Forma: un período de 16 compases. Antecedente (c. 0–8) en dos frases de 4 que cierran las
+#   dos con una cadencia imperfecta suave (V65 – I, la voz superior no en la tónica); consecuente
+#   (c. 8, t. 3 – c. 16): su 1.ª frase repite la armonía de la 1.ª frase del antecedente una
+#   octava más aguda, y la 2.ª frase se desvía hacia el vi y cierra con la única cadencia
+#   perfecta (V7 en estado fundamental – I, voz superior en la tónica).
+# - Ritmo armónico: un acorde por compás; en los compases de cadencia (c. 3, 7, 11, 15),
+#   tres posiciones, una por tiempo («%» mantiene el acorde anterior), con el V en el 3.er tiempo.
+# - La pieza termina en el c. 16: tónica en el 1.er y el 2.º tiempo y silencio en el 3.º.
+#
+# Bajo implícito (piano, m.i., notas largas en el registro grave; una nota por compás salvo
+# en los compases cadenciales):
+#   c. 0–4:   Mi♭ (anacrusa) | La♭ | Si♭ | Do (t. 1–2), Sol (t. 3) | La♭
+#   c. 5–8:   La♭ | Re♭ | Do (t. 1–2), Sol (t. 3) | La♭
+#   c. 9–12:  La♭ | Si♭ | Do (t. 1–2), Sol (t. 3) | La♭
+#   c. 13–16: La♭ | Sol | Fa (t. 1–2), Mi♭ (t. 3, una octava más grave, en octavas) | La♭
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB7"
+slug = "pieza-sb7"
+plantilla = "piano-solo"
+estilo = "romantico"
+caracter = "pieza lírica de tempo moderado, coral cantable, íntimo y recogido"
+tonalidad = "la bemol mayor"
+compas = "3/4"
+tempo = 92                           # negra = 92 (Allegretto tranquilo); la fuente no lo da
+unidad_tempo = "4"
+anacrusa = true                      # anacrusa de un tiempo (c. 0)
+duracion_min = 0.55                  # 16 compases y una anacrusa × 3 negras ÷ 92
+compases_totales = 16
+recurso_firma = "Coral íntimo en pp, siempre ligado: m.i. con el bajo en notas largas y una nota pedal interior repetida (la dominante) que, con la díada interior tenida de la m.d., carga el 2.º tiempo de cada compás; cada frase de 4 compases arranca con una anacrusa de un tiempo"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un himno sereno cantado a media voz, como un recuerdo tranquilo y algo melancólico"
+narrativa = """
+Pieza romántica temprana para piano, en 3/4 de tempo moderado: un coral cantable, grave y muy
+ligado, siempre en pianissimo, con un acompañamiento de voces interiores tenidas que da al
+compás un balanceo tranquilo, apoyado en el 2.º tiempo. La primera mitad expone una idea
+sencilla en el registro medio y la cierra dos veces sin llegar a la tónica en la voz
+superior, como una pregunta suave. La segunda mitad la repite una octava más aguda, con más
+luz; luego se tiñe de un leve color menor (la región del relativo), sube a su punto más alto y
+más intenso con un pequeño crescendo, y se recoge en la única cadencia plena del fragmento.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 14
+descripcion = "Llegada del único acorde cromático del fragmento: V43/vi (dominante secundaria del relativo menor, con el bajo en su 5.ª), tras el crescendo del c. 13, y comienzo del diminuendo; la voz superior está en la región más aguda de toda la pieza (c. 13–14); la dinámica no pasa de un p contenido: el clímax es de color y registro, no de fuerza. Desde aquí, el vi (c. 15) hace de predominante del V7 en estado fundamental, con el bajo una octava más grave, y la cadencia perfecta del c. 16"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local (la bemol mayor en todas).
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "período, antecedente, frase 1 (anacrusa del c. 0 – c. 4, t. 2): presentación del tema sobre la tónica; el bajo sube por grados (tónica, 2.º grado, 3.er grado) y cae a la dominante para cerrar con una cadencia imperfecta suave (V65 – I, la voz superior en la 3.ª del acorde). En el 3.er tiempo del c. 4, anacrusa de un tiempo de la frase 2"
+inicio = 0
+fin = 4
+tonalidad = "la bemol mayor"
+cadencia_final = "CAI"
+tension = 2
+armonia = "V (anacrusa: la dominante sola, en octava, sin 3.ª) | I | V43 (apoyatura en el 1.er tiempo que resuelve dentro del compás) | I6 (nota de paso o apoyatura en el 1.er tiempo) % V65 | CAI:I (en el 3.er tiempo, la anacrusa sobre la dominante sola)"
+melodia = "piano"
+textura = "coral a cuatro voces en el registro medio: melodía en la voz superior de la m.d. (en torno a la octava central y la de encima); por debajo, en la m.d., una díada interior (3.ª o 4.ª) tenida en negra + blanca; m.i.: el bajo en blanca con puntillo en la octava grave y encima una nota pedal interior repetida (la dominante, en la octava pequeña) también en negra + blanca; la anacrusa, a una sola voz (melodía y bajo en la dominante); siempre ligado, pedal discreto"
+dinamica = "pp sempre ligato, sin reguladores"
+
+[[secciones]]
+id = "A2"
+funcion = "período, antecedente, frase 2 (c. 4, t. 3 – c. 8, t. 2): variante de la frase 1 con otro camino del bajo (tónica, 4.º grado como bajo del V42, 3.er grado del I6, dominante) y la misma cadencia imperfecta suave en el c. 8, que cierra el antecedente sin la tónica en la voz superior. En el 3.er tiempo del c. 8, anacrusa del consecuente"
+inicio = 5
+fin = 8
+tonalidad = "la bemol mayor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "I (bordadura breve al final del compás) | V42 (apoyatura en el 1.er tiempo) | I6 (nota de paso en el 1.er tiempo) % V65 | CAI:I (en el 3.er tiempo, anacrusa del consecuente sobre la dominante)"
+melodia = "piano"
+textura = "la melodía de la m.d. se dobla a la octava, con una nota interior entre las dos (acordes de tres notas en la m.d., registro medio); la m.i. sigue con el bajo en blancas con puntillo y la nota pedal interior repetida de la dominante en negra + blanca; en el 3.er tiempo del c. 7, la m.d. vuelve a una voz con díada interior para el V65; la anacrusa del c. 8 pasa al registro agudo"
+dinamica = "pp; un pequeño regulador < > en el c. 7 (crece en el 1.er y el 2.º tiempo, se recoge en el 3.º), vuelve a pp en la cadencia"
+
+[[secciones]]
+id = "A3"
+funcion = "período, consecuente, frase 1 (c. 8, t. 3 – c. 12, t. 2): la 1.ª frase vuelve con la misma armonía, una octava más aguda (más luz, mismo pp), y la misma cadencia imperfecta suave en el c. 12. En el 3.er tiempo del c. 12, anacrusa de la última frase"
+inicio = 9
+fin = 12
+tonalidad = "la bemol mayor"
+cadencia_final = "CAI"
+tension = 4
+armonia = "I | V43 (apoyatura en el 1.er tiempo) | I6 (nota de paso o apoyatura en el 1.er tiempo) % V65 | CAI:I (en el 3.er tiempo, anacrusa sobre la dominante)"
+melodia = "piano"
+textura = "como en la frase 1 (coral: melodía arriba y díada interior tenida en negra + blanca en la m.d.), pero la m.d. entera una octava más aguda (en torno a la octava de encima del do central y la siguiente), lo que abre un hueco de registro con la m.i., que no cambia: bajo grave en blancas con puntillo y pedal interior de la dominante en negra + blanca"
+dinamica = "pp, sin reguladores"
+
+[[secciones]]
+id = "A4"
+funcion = "período, consecuente, frase 2 (c. 12, t. 3 – c. 16): la frase empieza como la anterior pero en el c. 14 el bajo baja un semitono y entra una dominante secundaria del relativo menor (clímax de color y de registro); el vi que sigue hace de predominante y cierra la única cadencia perfecta del fragmento (V7 en estado fundamental – I, voz superior en la tónica), final del período"
+inicio = 13
+fin = 16
+tonalidad = "la bemol mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I (bordadura breve al final del compás) | V43/vi (clímax) | vi (apoyatura en el 1.er tiempo) % V7 (apoyatura breve al principio del 3.er tiempo) | CAP:I"
+melodia = "piano"
+textura = "la m.d. en el registro agudo (como en la frase anterior), melodía arriba y díada interior tenida en negra + blanca, que en el c. 14 se colorea con la nota cromática de la dominante secundaria y en el c. 15 se mueve por tiempos con el cambio de acorde; m.i.: bajo en blancas con puntillo y pedal interior repetida, que en los c. 14–15 deja la dominante y toma otra nota del acorde de cada compás (la fundamental de la dominante secundaria; la 5.ª del vi); en el 3.er tiempo del c. 15, el bajo del V7 cae a la octava más grave (en octavas), el punto más hondo del fragmento; en el c. 16, tónica en blanca en las dos manos y silencio en el 3.er tiempo"
+dinamica = "pp; crescendo en el 2.º y el 3.er tiempo del c. 13 hasta el c. 14 (sin pasar de p) y diminuendo en el c. 14; pp en la cadencia"
+sorpresa = "En el c. 14, donde el oído espera de nuevo el V43 de la frase anterior, el bajo baja un semitono y suena el V43/vi: primera y única nota cromática, que tiñe de menor el final del período"

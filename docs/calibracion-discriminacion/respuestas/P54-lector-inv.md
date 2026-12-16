@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: Las dos son iguales salvo el arranque de la sección central (c. 33–36, más los matices de c. 27, 30, 34 y 38). En A, c. 33 empieza con la cabeza del tema en su octava (re5–fa5, como c. 1) y se desvía hacia arriba (si♭5–la♭5). Es el regreso que repite hasta donde cerraba y ahí se tuerce, con el salto de octava la♭5 → la♭4 en *fz* (c. 34) y el violín siempre por encima de la mano derecha del piano. En B la misma frase va una octava abajo (re4–fa4, c. 33; do4–si♭3, c. 36) y el violín queda enterrado dentro de los acordes del piano (re4–fa4–si♭4–re5, c. 33; si♭3–re4–sol4, c. 36), en *mf* plano. Además, el la♭4–la♭4 repetido de c. 34 delata un transporte que no pudo bajar a la♭3, que está fuera del violín: pierde el gesto y no gana ningún color de cuerda grave que lo compense.
+Qué la decide: en c. 33–36 el violín canta por encima del piano con la cabeza del tema torcida hacia arriba, en lugar de quedar enterrado una octava abajo dentro del acompañamiento.
+¿Reconoces alguna?: ninguna

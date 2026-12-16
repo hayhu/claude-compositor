@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: A expone el tema dos veces (c. 1–16 y 17–32) y solo entonces abre el episodio oscuro (c. 33–44: la♭5 *fz*, el re7, el sol♭5 sobre el mi♭1 grave), que nace sin costura del si♭ tenido de c. 32 y lleva el suelo del piano a fa1 y mi♭1 en el centro de la obra. El regreso de c. 45–48 conserva la melodía y cambia una capa: re♭5, do♭5, la♭ y sol♯ en el piano son la sombra del episodio, y la coda (c. 53–57, sol♭ y do♭ sobre el si♭ sin bajo) recoge ese color ya en la tónica. B pone el episodio delante (c. 1–12), como una introducción sobre la dominante, y luego encadena 36 compases del mismo tema sin respiro (c. 13–28, 29–44 y 45–48), así que el regreso coloreado de c. 45 ya no es un regreso sino una tercera vuelta de lo mismo, y la coda remite a un color que se oyó hace cincuenta compases.
+Qué la decide: en A el contraste está en el centro y el tema vuelve teñido por él (A A′ B A″ + coda); en B el tema se oye tres veces seguidas y el contraste se gasta al principio.
+¿Reconoces alguna?: ninguna

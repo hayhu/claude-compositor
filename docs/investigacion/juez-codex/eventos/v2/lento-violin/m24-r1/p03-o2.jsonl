@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b62-34f9-7780-a954-0a98fbba2f94"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: A\nConfianza: 4\nPor qué: A desarrolla con más riqueza el material inicial y lo transforma en el retorno de c. 23–36, mientras que el episodio cromático de c. 13–22 tiene mayor profundidad armónica. B es eficaz y cantable, pero resulta más dependiente de células escalares y acompañamientos formularios (c. 1–16, c. 25–32).\n¿Reconoces alguna?: ninguna"}}
+{"type":"turn.completed","usage":{"input_tokens":22043,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":3577,"reasoning_output_tokens":3474}}

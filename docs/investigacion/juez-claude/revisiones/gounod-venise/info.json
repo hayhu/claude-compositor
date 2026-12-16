@@ -1,0 +1,12 @@
+{
+ "encargo": "danza-compuesta",
+ "id": "real:gounod-venise",
+ "compases_cambiados": [
+  "18",
+  "19",
+  "20",
+  "21"
+ ],
+ "cambios": "Cambios: c. 18-21. El problema era que estos cuatro compases repetían el mismo acorde y el mismo pedal de Mi♭, y el solista insistía en Sol4. El pasaje quedaba estancado justo antes del clímax de los c. 22-26.",
+ "intento": 1
+}

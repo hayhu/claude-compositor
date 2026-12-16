@@ -1,0 +1,292 @@
+{
+ "eco_literal": {
+  "tramos": [
+   0.25,
+   0.375,
+   0.312,
+   0.312,
+   0.467
+  ],
+  "mediana": 0.312
+ },
+ "eco_variado": {
+  "tramos": [
+   0.125,
+   0.188,
+   0.0,
+   0.125,
+   0.0
+  ],
+  "mediana": 0.125
+ },
+ "eco_transportado": {
+  "tramos": [
+   0.25,
+   0.125,
+   0.312,
+   0.25,
+   0.133
+  ],
+  "mediana": 0.25
+ },
+ "motivo_literal": {
+  "tramos": [
+   0.417,
+   0.571,
+   0.387,
+   0.543,
+   0.677
+  ],
+  "mediana": 0.543
+ },
+ "motivo_variado": {
+  "tramos": [
+   0.139,
+   0.086,
+   0.032,
+   0.114,
+   0.0
+  ],
+  "mediana": 0.086
+ },
+ "textura_compas_literal": {
+  "tramos": [
+   0.25,
+   0.375,
+   0.0,
+   0.312,
+   0.0
+  ],
+  "mediana": 0.25
+ },
+ "ritmo_compas_repetido": {
+  "tramos": [
+   0.938,
+   1.0,
+   1.0,
+   1.0,
+   0.933
+  ],
+  "mediana": 1.0
+ },
+ "mov_directo": {
+  "tramos": [
+   1.0,
+   0.6,
+   0.25,
+   0.6,
+   0.0
+  ],
+  "mediana": 0.6
+ },
+ "mov_oblicuo": {
+  "tramos": [
+   0.0,
+   0.0,
+   0.5,
+   0.0,
+   0.667
+  ],
+  "mediana": 0.0
+ },
+ "mov_contrario": {
+  "tramos": [
+   0.0,
+   0.4,
+   0.25,
+   0.4,
+   0.333
+  ],
+  "mediana": 0.333
+ },
+ "estructura": {
+  "tramos": [
+   0.918,
+   0.906,
+   0.656,
+   0.938,
+   0.906
+  ],
+  "mediana": 0.906
+ },
+ "imperfectas": {
+  "tramos": [
+   0.5,
+   0.75,
+   0.25,
+   0.812,
+   0.133
+  ],
+  "mediana": 0.5
+ },
+ "bl_b_cambia_pc": {
+  "tramos": [
+   0.875,
+   1.0,
+   0.533,
+   1.0,
+   0.462
+  ],
+  "mediana": 0.875
+ },
+ "bajo_por_grados": {
+  "tramos": [
+   0.381,
+   0.333,
+   0.294,
+   0.381,
+   0.0
+  ],
+  "mediana": 0.333
+ },
+ "h_vocabulario": {
+  "tramos": [
+   0.312,
+   0.312,
+   0.688,
+   0.312,
+   0.562
+  ],
+  "mediana": 0.312
+ },
+ "h_acordes_por_compas": {
+  "tramos": [
+   0.875,
+   0.875,
+   0.812,
+   0.875,
+   0.688
+  ],
+  "mediana": 0.875
+ },
+ "ac_hr_cambios_compas": {
+  "tramos": [
+   0.812,
+   0.812,
+   0.75,
+   0.812,
+   0.625
+  ],
+  "mediana": 0.812
+ },
+ "ac_voc_entropia": {
+  "tramos": [
+   2.175,
+   2.108,
+   3.25,
+   2.149,
+   2.953
+  ],
+  "mediana": 2.175
+ },
+ "ac_voc_primarios": {
+  "tramos": [
+   0.816,
+   0.75,
+   0.625,
+   0.75,
+   0.688
+  ],
+  "mediana": 0.75
+ },
+ "ac_inversiones": {
+  "tramos": [
+   0.061,
+   0.0,
+   0.438,
+   0.062,
+   0.25
+  ],
+  "mediana": 0.062
+ },
+ "entropia_prediccion": {
+  "tramos": [
+   2.918,
+   2.838,
+   2.083,
+   2.873,
+   1.046
+  ],
+  "mediana": 2.838
+ },
+ "ic_medio": {
+  "tramos": [
+   3.047,
+   2.881,
+   2.099,
+   2.925,
+   1.775
+  ],
+  "mediana": 2.881
+ },
+ "repeticion_nota": {
+  "tramos": [
+   0.342,
+   0.351,
+   0.636,
+   0.324,
+   0.844
+  ],
+  "mediana": 0.351
+ },
+ "entropia_intervalos": {
+  "tramos": [
+   2.943,
+   2.811,
+   1.635,
+   2.98,
+   0.926
+  ],
+  "mediana": 2.811
+ },
+ "ambito": {
+  "tramos": [
+   13.0,
+   12.0,
+   15.0,
+   13.0,
+   18.0
+  ],
+  "mediana": 13.0
+ },
+ "frase_pulsos": {
+  "tramos": [
+   16.0,
+   15.667,
+   15.0,
+   15.667,
+   14.0
+  ],
+  "mediana": 15.667
+ },
+ "frases_por_compas": {
+  "tramos": [
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.125
+  ],
+  "mediana": 0.062
+ },
+ "ritmo_compases_distintos": {
+  "tramos": [
+   0.25,
+   0.188,
+   0.25,
+   0.188,
+   0.267
+  ],
+  "mediana": 0.25
+ },
+ "ac_fig_dominante": {
+  "tramos": [
+   0.312,
+   0.375,
+   0.188,
+   0.5,
+   0.25
+  ],
+  "mediana": 0.312
+ }
+}

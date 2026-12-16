@@ -1,0 +1,1 @@
+{"respuesta": "menor", "como_lo_sabes": "Al escuchar el arpegio ascendente y el acorde final, se percibe claramente una tercera menor desde la tónica y la sonoridad característica de un acorde menor.", "pude_oir_el_audio": true}

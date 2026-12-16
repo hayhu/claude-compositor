@@ -1,0 +1,928 @@
+{
+ "obras": {
+  "arioso-en-re": {
+   "z": -0.4412510196502582,
+   "pct": 32,
+   "lado": "repetitivo",
+   "lado_suma": 0.04929437241359866,
+   "serie": "obras",
+   "lenta": true,
+   "porque": [
+    "cima_ganada banda (-4.29; banda -2.77–8.47) -0.39",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "eco_variado bajo (0.10; banda 0.12–0.46) -0.05",
+    "cima_ganada bajo (-4.29; banda -2.77–8.47) -0.01"
+   ]
+  },
+  "arioso-en-re-v1": {
+   "z": -0.3319332636031572,
+   "pct": 33,
+   "lado": "repetitivo",
+   "lado_suma": 0.0578960749824145,
+   "serie": "arioso-en-re",
+   "lenta": true,
+   "porque": [
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_variado bajo (0.09; banda 0.12–0.46) -0.06",
+    "cima_climax bajo (0.00; banda 0.03–0.72) -0.00"
+   ]
+  },
+  "arioso-en-re-v2": {
+   "z": -0.07366380219030377,
+   "pct": 46,
+   "lado": "repetitivo",
+   "lado_suma": 0.04929437241359866,
+   "serie": "arioso-en-re",
+   "lenta": true,
+   "porque": [
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "eco_variado bajo (0.10; banda 0.12–0.46) -0.05"
+   ]
+  },
+  "arioso-en-re-v3": {
+   "z": -0.38660445766519624,
+   "pct": 33,
+   "lado": "en banda",
+   "lado_suma": 0.0,
+   "serie": "arioso-en-re",
+   "lenta": true,
+   "porque": [
+    "cima_ganada banda (-4.21; banda -2.77–8.47) -0.39",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ganada bajo (-4.21; banda -2.77–8.47) -0.01"
+   ]
+  },
+  "arioso-en-re-v3-1": {
+   "z": -0.3873211601956753,
+   "pct": 33,
+   "lado": "en banda",
+   "lado_suma": 0.0,
+   "serie": "arioso-en-re",
+   "lenta": true,
+   "porque": [
+    "cima_ganada banda (-4.29; banda -2.77–8.47) -0.39",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ganada bajo (-4.29; banda -2.77–8.47) -0.01"
+   ]
+  },
+  "intermezzo-primera-luz": {
+   "z": -1.1487261246057698,
+   "pct": 3,
+   "lado": "sin identidad",
+   "lado_suma": -1.1190776304355712,
+   "serie": "obras",
+   "lenta": false,
+   "porque": [
+    "eco_variado alto (0.64; banda 0.12–0.46) -1.12",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25",
+    "arco_reg_final alto (27.48; banda 0.00–12.53) -0.23"
+   ]
+  },
+  "lamento-camino-alto": {
+   "z": -0.8385137747311991,
+   "pct": 16,
+   "lado": "sin identidad",
+   "lado_suma": -0.5106253867486364,
+   "serie": "obras",
+   "lenta": true,
+   "porque": [
+    "eco_variado alto (0.54; banda 0.12–0.46) -0.51",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "cima_pos banda (0.60; banda 0.04–0.75) -0.19"
+   ]
+  },
+  "largo-en-do": {
+   "z": -0.5874281216747059,
+   "pct": 26,
+   "lado": "sin identidad",
+   "lado_suma": -0.07616979791544207,
+   "serie": "obras",
+   "lenta": true,
+   "porque": [
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "cima_pos banda (0.69; banda 0.04–0.75) -0.26",
+    "eco_nuevo alto (0.94; banda 0.13–0.51) -0.20"
+   ]
+  },
+  "largo-en-do-v1": {
+   "z": 1.1592410420596932,
+   "pct": 88,
+   "lado": "en banda",
+   "lado_suma": 0.0,
+   "serie": "largo-en-do",
+   "lenta": true,
+   "porque": [
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_pos bajo (0.00; banda 0.04–0.75) -0.00"
+   ]
+  },
+  "largo-en-do-v3-1": {
+   "z": 1.1473425603840266,
+   "pct": 87,
+   "lado": "en banda",
+   "lado_suma": 0.0,
+   "serie": "largo-en-do",
+   "lenta": true,
+   "porque": [
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_pos bajo (0.00; banda 0.04–0.75) -0.00"
+   ]
+  },
+  "largo-en-do-v4": {
+   "z": -0.8381863611084429,
+   "pct": 16,
+   "lado": "repetitivo",
+   "lado_suma": 0.038896437397624994,
+   "serie": "largo-en-do",
+   "lenta": true,
+   "porque": [
+    "eco_nuevo alto (1.00; banda 0.13–0.51) -0.35",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_pos banda (0.69; banda 0.04–0.75) -0.26",
+    "eco_variado bajo (0.00; banda 0.12–0.46) -0.24"
+   ]
+  },
+  "largo-en-do-v5": {
+   "z": -0.5804659030380926,
+   "pct": 29,
+   "lado": "sin identidad",
+   "lado_suma": -0.07616979791544207,
+   "serie": "largo-en-do",
+   "lenta": true,
+   "porque": [
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "cima_pos banda (0.69; banda 0.04–0.75) -0.26",
+    "eco_nuevo alto (0.94; banda 0.13–0.51) -0.20"
+   ]
+  },
+  "romanza-en-sol": {
+   "z": -2.2507840884230808,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -4.387845547295617,
+   "serie": "obras",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (4.21; banda 0.00–2.18) -2.49",
+    "reg_capas_todos alto (4.21; banda 0.00–2.18) -0.75",
+    "reg_capas alto (4.21; banda 0.00–2.31) -0.61",
+    "ident_cambio alto (0.30; banda 0.00–0.07) -0.57"
+   ]
+  },
+  "romanza-en-sol-v1": {
+   "z": -0.2963210418933345,
+   "pct": 35,
+   "lado": "sin identidad",
+   "lado_suma": -0.5334016739454734,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "eco_variado alto (0.55; banda 0.12–0.46) -0.53",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "cima_pos banda (0.56; banda 0.04–0.75) -0.16"
+   ]
+  },
+  "romanza-en-sol-v2-1": {
+   "z": -1.5838501044335418,
+   "pct": 1,
+   "lado": "sin identidad",
+   "lado_suma": -3.1654251646612077,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (3.75; banda 0.00–2.18) -1.92",
+    "reg_capas_todos alto (3.75; banda 0.00–2.18) -0.43",
+    "reg_capas alto (3.75; banda 0.00–2.31) -0.42",
+    "reg_capas alto (3.75; banda 0.00–2.31) -0.40"
+   ]
+  },
+  "romanza-en-sol-v3": {
+   "z": -0.9771319852947326,
+   "pct": 10,
+   "lado": "sin identidad",
+   "lado_suma": -0.9433748434885417,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "eco_variado alto (0.61; banda 0.12–0.46) -0.94",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "cima_pos banda (0.58; banda 0.04–0.75) -0.18",
+    "cima_climax bajo (0.02; banda 0.03–0.72) -0.00"
+   ]
+  },
+  "romanza-en-sol-v4": {
+   "z": -1.5996413854732061,
+   "pct": 1,
+   "lado": "sin identidad",
+   "lado_suma": -3.8236515245412748,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (4.00; banda 0.00–2.18) -2.22",
+    "reg_capas_todos alto (4.00; banda 0.00–2.18) -0.60",
+    "reg_capas alto (4.00; banda 0.00–2.31) -0.52",
+    "reg_capas alto (4.00; banda 0.00–2.31) -0.47"
+   ]
+  },
+  "romanza-en-sol-v5": {
+   "z": -0.8078959276677361,
+   "pct": 19,
+   "lado": "sin identidad",
+   "lado_suma": -3.1654251646612077,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (3.75; banda 0.00–2.18) -1.92",
+    "reg_capas_todos alto (3.75; banda 0.00–2.18) -0.43",
+    "reg_capas alto (3.75; banda 0.00–2.31) -0.42",
+    "reg_capas alto (3.75; banda 0.00–2.31) -0.40"
+   ]
+  },
+  "romanza-en-sol-v6": {
+   "z": 0.2678545602802531,
+   "pct": 65,
+   "lado": "sin identidad",
+   "lado_suma": -1.5719422456990226,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (3.14; banda 0.00–2.18) -1.17",
+    "cima_ganada banda (-2.01; banda -2.77–8.47) -0.33",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "reg_capas alto (3.14; banda 0.00–2.31) -0.23"
+   ]
+  },
+  "romanza-en-sol-v7": {
+   "z": 0.1467518796780622,
+   "pct": 55,
+   "lado": "sin identidad",
+   "lado_suma": -2.068381231527764,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (3.33; banda 0.00–2.18) -1.41",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "reg_capas alto (3.33; banda 0.00–2.31) -0.29",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27"
+   ]
+  },
+  "romanza-en-sol-v8": {
+   "z": -2.2507840884230808,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -4.387845547295617,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (4.21; banda 0.00–2.18) -2.49",
+    "reg_capas_todos alto (4.21; banda 0.00–2.18) -0.75",
+    "reg_capas alto (4.21; banda 0.00–2.31) -0.61",
+    "ident_cambio alto (0.30; banda 0.00–0.07) -0.57"
+   ]
+  },
+  "romanza-en-sol-v9": {
+   "z": -2.764990592735129,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -4.95203957004996,
+   "serie": "romanza-en-sol",
+   "lenta": true,
+   "porque": [
+    "reg_capas_todos alto (4.43; banda 0.00–2.18) -2.75",
+    "reg_capas_todos alto (4.43; banda 0.00–2.18) -0.91",
+    "reg_capas alto (4.43; banda 0.00–2.31) -0.70",
+    "reg_capas alto (4.43; banda 0.00–2.31) -0.59"
+   ]
+  },
+  "romanza-en-vela": {
+   "z": -0.2343471028132039,
+   "pct": 36,
+   "lado": "sin identidad",
+   "lado_suma": -0.26008622758342836,
+   "serie": "obras",
+   "lenta": true,
+   "porque": [
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_variado alto (0.50; banda 0.12–0.46) -0.26",
+    "cima_pos banda (0.63; banda 0.04–0.75) -0.22"
+   ]
+  },
+  "humoresque-en-fa": {
+   "z": -1.8498264058361917,
+   "pct": 1,
+   "lado": "sin identidad",
+   "lado_suma": -4.277376887854643,
+   "serie": "obras",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (4.75; banda 0.00–2.18) -3.14",
+    "reg_capas_todos alto (4.75; banda 0.00–2.18) -1.13",
+    "bl_no_mult4 banda (0.00; banda 0.00–1.00) -0.36",
+    "cima_pos banda (0.57; banda 0.04–0.75) -0.18"
+   ]
+  },
+  "rondo-brillante": {
+   "z": -4.003244794391126,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -6.047837116836927,
+   "serie": "obras",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (5.33; banda 0.00–2.18) -3.86",
+    "reg_capas_todos alto (5.33; banda 0.00–2.18) -1.55",
+    "eco_variado alto (0.56; banda 0.12–0.46) -0.64",
+    "cima_pos banda (0.59; banda 0.04–0.75) -0.19"
+   ]
+  },
+  "rondo-brillante-v1": {
+   "z": -4.003244794391126,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -6.047837116836927,
+   "serie": "rondo-brillante",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (5.33; banda 0.00–2.18) -3.86",
+    "reg_capas_todos alto (5.33; banda 0.00–2.18) -1.55",
+    "eco_variado alto (0.56; banda 0.12–0.46) -0.64",
+    "cima_pos banda (0.59; banda 0.04–0.75) -0.19"
+   ]
+  },
+  "tarantela-en-mi": {
+   "z": -3.7833733618932266,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -4.957170443684043,
+   "serie": "obras",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (4.38; banda 0.00–2.18) -2.68",
+    "eco_variado alto (0.61; banda 0.12–0.46) -0.93",
+    "reg_capas_todos alto (4.38; banda 0.00–2.18) -0.87",
+    "cima_ganada banda (-4.97; banda -2.77–8.47) -0.39"
+   ]
+  },
+  "csardas": {
+   "z": 0.2142174393779169,
+   "pct": 59,
+   "lado": "en banda",
+   "lado_suma": 0.0,
+   "serie": "obras",
+   "lenta": false,
+   "porque": [
+    "cima_ganada alto (21.60; banda -2.77–8.47) -0.65",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (2.00; banda 1.00–12.00) -0.18",
+    "cima_climax alto (0.83; banda 0.03–0.72) -0.04"
+   ]
+  },
+  "intermezzo-primera-luz@8ca8064": {
+   "z": -2.4877097973427578,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -1.7759804098930152,
+   "serie": "intermezzo-primera-luz",
+   "lenta": false,
+   "porque": [
+    "eco_ideas_32 alto (8.00; banda 0.29–2.06) -1.81",
+    "eco_nuevo alto (1.00; banda 0.13–0.51) -0.35",
+    "eco_tema_lit banda (0.00; banda 0.00–1.00) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27"
+   ]
+  },
+  "intermezzo-primera-luz@c1c8911": {
+   "z": -0.9841788487517329,
+   "pct": 10,
+   "lado": "sin identidad",
+   "lado_suma": -0.8613802095799279,
+   "serie": "intermezzo-primera-luz",
+   "lenta": false,
+   "porque": [
+    "eco_variado alto (0.60; banda 0.12–0.46) -0.86",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25",
+    "cima_pos banda (0.62; banda 0.04–0.75) -0.21"
+   ]
+  },
+  "intermezzo-primera-luz@63e3d23": {
+   "z": -0.8844496324005381,
+   "pct": 14,
+   "lado": "sin identidad",
+   "lado_suma": -1.1190776304355712,
+   "serie": "intermezzo-primera-luz",
+   "lenta": false,
+   "porque": [
+    "eco_variado alto (0.64; banda 0.12–0.46) -1.12",
+    "arco_reg_final alto (28.32; banda 0.00–12.53) -0.30",
+    "eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25",
+    "cima_pos banda (0.62; banda 0.04–0.75) -0.21"
+   ]
+  },
+  "intermezzo-primera-luz@06a23c9": {
+   "z": -1.1487261246057698,
+   "pct": 3,
+   "lado": "sin identidad",
+   "lado_suma": -1.1190776304355712,
+   "serie": "intermezzo-primera-luz",
+   "lenta": false,
+   "porque": [
+    "eco_variado alto (0.64; banda 0.12–0.46) -1.12",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_tema_lit banda (0.12; banda 0.00–1.00) -0.25",
+    "arco_reg_final alto (27.48; banda 0.00–12.53) -0.23"
+   ]
+  },
+  "scherzo-v1": {
+   "z": -1.5932858005314612,
+   "pct": 1,
+   "lado": "repetitivo",
+   "lado_suma": 1.9799000044698905,
+   "serie": "scherzo",
+   "lenta": false,
+   "porque": [
+    "dens_u4 alto (4.00; banda 1.00–2.20) -1.46",
+    "dens_u4 alto (4.00; banda 1.00–2.20) -0.50",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "cima_pos banda (0.66; banda 0.04–0.75) -0.23"
+   ]
+  },
+  "scherzo-v2": {
+   "z": -0.7061685020597628,
+   "pct": 22,
+   "lado": "repetitivo",
+   "lado_suma": 1.9799000044698905,
+   "serie": "scherzo",
+   "lenta": false,
+   "porque": [
+    "dens_u4 alto (4.00; banda 1.00–2.20) -1.46",
+    "dens_u4 alto (4.00; banda 1.00–2.20) -0.50",
+    "eco_nuevo banda (0.11; banda 0.13–0.51) -0.21",
+    "eco_ideas_32 bajo (0.00; banda 0.29–2.06) -0.02"
+   ]
+  },
+  "scherzo-v3": {
+   "z": 0.5525859253317023,
+   "pct": 77,
+   "lado": "sin identidad",
+   "lado_suma": -1.6890860983598044,
+   "serie": "scherzo",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (2.97; banda 0.00–2.18) -0.96",
+    "eco_variado alto (0.53; banda 0.12–0.46) -0.44",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_nuevo banda (0.12; banda 0.13–0.51) -0.21"
+   ]
+  },
+  "rondo-ref-scherzo": {
+   "z": -2.8279694475963306,
+   "pct": 0,
+   "lado": "sin identidad",
+   "lado_suma": -4.758309815661898,
+   "serie": "scherzo",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (4.67; banda 0.00–2.18) -3.04",
+    "reg_capas_todos alto (4.67; banda 0.00–2.18) -1.08",
+    "eco_variado alto (0.56; banda 0.12–0.46) -0.64",
+    "cima_pos banda (0.59; banda 0.04–0.75) -0.19"
+   ]
+  },
+  "variante-a": {
+   "z": -0.7061685020597628,
+   "pct": 22,
+   "lado": "repetitivo",
+   "lado_suma": 1.9799000044698905,
+   "serie": "particellas (obra)",
+   "lenta": false,
+   "porque": [
+    "dens_u4 alto (4.00; banda 1.00–2.20) -1.46",
+    "dens_u4 alto (4.00; banda 1.00–2.20) -0.50",
+    "eco_nuevo banda (0.11; banda 0.13–0.51) -0.21",
+    "eco_ideas_32 bajo (0.00; banda 0.29–2.06) -0.02"
+   ]
+  },
+  "particella-a": {
+   "z": -0.7041147431839189,
+   "pct": 22,
+   "lado": "repetitivo",
+   "lado_suma": 1.9804675975247907,
+   "serie": "particellas",
+   "lenta": false,
+   "porque": [
+    "dens_u4 alto (4.00; banda 1.00–2.20) -1.46",
+    "dens_u4 alto (4.00; banda 1.00–2.20) -0.50",
+    "eco_nuevo banda (0.08; banda 0.13–0.51) -0.21",
+    "eco_nuevo bajo (0.08; banda 0.13–0.51) -0.02"
+   ]
+  },
+  "variante-b": {
+   "z": 1.6088879386096318,
+   "pct": 90,
+   "lado": "sin identidad",
+   "lado_suma": -0.29802478969842683,
+   "serie": "particellas (obra)",
+   "lenta": false,
+   "porque": [
+    "eco_variado alto (0.51; banda 0.12–0.46) -0.30",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_nuevo banda (0.12; banda 0.13–0.51) -0.21",
+    "eco_nuevo bajo (0.12; banda 0.13–0.51) -0.00"
+   ]
+  },
+  "particella-b": {
+   "z": 0.7778391441230539,
+   "pct": 84,
+   "lado": "sin identidad",
+   "lado_suma": -1.378350968227373,
+   "serie": "particellas",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (2.75; banda 0.00–2.18) -0.69",
+    "reg_capas alto (3.59; banda 0.00–2.31) -0.36",
+    "reg_capas alto (3.59; banda 0.00–2.31) -0.35",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27"
+   ]
+  },
+  "variante-c": {
+   "z": 0.5525859253317023,
+   "pct": 77,
+   "lado": "sin identidad",
+   "lado_suma": -1.6890860983598044,
+   "serie": "particellas (obra)",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (2.97; banda 0.00–2.18) -0.96",
+    "eco_variado alto (0.53; banda 0.12–0.46) -0.44",
+    "cima_ataques banda (1.00; banda 1.00–12.00) -0.27",
+    "eco_nuevo banda (0.12; banda 0.13–0.51) -0.21"
+   ]
+  },
+  "particella-c": {
+   "z": -0.3182111277739974,
+   "pct": 33,
+   "lado": "sin identidad",
+   "lado_suma": -2.659326603098114,
+   "serie": "particellas",
+   "lenta": false,
+   "porque": [
+    "reg_capas_todos alto (3.54; banda 0.00–2.18) -1.66",
+    "reg_capas alto (3.59; banda 0.00–2.31) -0.36",
+    "reg_capas alto (3.59; banda 0.00–2.31) -0.35",
+    "reg_capas_todos alto (3.54; banda 0.00–2.18) -0.28"
+   ]
+  }
+ },
+ "pares": [
+  {
+   "par": "Scherzo v2 > v1 (crítica 1; el crítico se queda en 3,0)",
+   "mejor": "scherzo-v2",
+   "peor": "scherzo-v1",
+   "dz": 0.8871172984716984,
+   "acierta": true,
+   "fuente": "crítica, sin mejora clara"
+  },
+  {
+   "par": "Scherzo v3 > v2 (método 2.1; J2 prefiere la v3)",
+   "mejor": "scherzo-v3",
+   "peor": "scherzo-v2",
+   "dz": 1.258754427391465,
+   "acierta": true,
+   "fuente": "J2"
+  },
+  {
+   "par": "Rondó > Scherzo v2 (J2, dos órdenes)",
+   "mejor": "rondo-brillante",
+   "peor": "scherzo-v2",
+   "dz": -3.2970762923313632,
+   "acierta": false,
+   "fuente": "J2"
+  },
+  {
+   "par": "Rondó > Scherzo v3 (J2 3–1, con un empate en el kit limpio)",
+   "mejor": "rondo-brillante",
+   "peor": "scherzo-v3",
+   "dz": -4.555830719722828,
+   "acierta": false,
+   "fuente": "J2"
+  },
+  {
+   "par": "variante b > a (J2, dos órdenes)",
+   "mejor": "variante-b",
+   "peor": "variante-a",
+   "dz": 2.3150564406693945,
+   "acierta": true,
+   "fuente": "J2"
+  },
+  {
+   "par": "variante c > a (J2, dos órdenes)",
+   "mejor": "variante-c",
+   "peor": "variante-a",
+   "dz": 1.258754427391465,
+   "acierta": true,
+   "fuente": "J2"
+  },
+  {
+   "par": "variante c > b (J2, dos órdenes)",
+   "mejor": "variante-c",
+   "peor": "variante-b",
+   "dz": -1.0563020132779295,
+   "acierta": false,
+   "fuente": "J2"
+  },
+  {
+   "par": "particella b > a (J2)",
+   "mejor": "particella-b",
+   "peor": "particella-a",
+   "dz": 1.4819538873069726,
+   "acierta": true,
+   "fuente": "J2"
+  },
+  {
+   "par": "particella c > a (J2)",
+   "mejor": "particella-c",
+   "peor": "particella-a",
+   "dz": 0.38590361540992146,
+   "acierta": true,
+   "fuente": "J2"
+  },
+  {
+   "par": "particella c > b (J2)",
+   "mejor": "particella-c",
+   "peor": "particella-b",
+   "dz": -1.0960502718970513,
+   "acierta": false,
+   "fuente": "J2"
+  },
+  {
+   "par": "Rondó > Tarantela (gusto del usuario)",
+   "mejor": "rondo-brillante",
+   "peor": "tarantela-en-mi",
+   "dz": -0.2198714324978992,
+   "acierta": false,
+   "fuente": "usuario"
+  },
+  {
+   "par": "Tarantela > Humoresque (gusto del usuario)",
+   "mejor": "tarantela-en-mi",
+   "peor": "humoresque-en-fa",
+   "dz": -1.9335469560570349,
+   "acierta": false,
+   "fuente": "usuario"
+  },
+  {
+   "par": "Rondó > Humoresque (gusto del usuario)",
+   "mejor": "rondo-brillante",
+   "peor": "humoresque-en-fa",
+   "dz": -2.1534183885549343,
+   "acierta": false,
+   "fuente": "usuario"
+  },
+  {
+   "par": "Rondó > Csárdás (gusto del usuario)",
+   "mejor": "rondo-brillante",
+   "peor": "csardas",
+   "dz": -4.217462233769043,
+   "acierta": false,
+   "fuente": "usuario"
+  },
+  {
+   "par": "Primera luz, crítica 1 aplicada (3,4 → 3,5)",
+   "mejor": "intermezzo-primera-luz@63e3d23",
+   "peor": "intermezzo-primera-luz@c1c8911",
+   "dz": 0.0997292163511948,
+   "acierta": true,
+   "fuente": "revisión"
+  },
+  {
+   "par": "Primera luz, crítica 2 aplicada",
+   "mejor": "intermezzo-primera-luz@06a23c9",
+   "peor": "intermezzo-primera-luz@63e3d23",
+   "dz": -0.26427649220523175,
+   "acierta": false,
+   "fuente": "revisión"
+  },
+  {
+   "par": "Largo, crítica 3 aplicada (v5 → v6) [lento]",
+   "mejor": "largo-en-do",
+   "peor": "largo-en-do-v5",
+   "dz": -0.006962218636613282,
+   "acierta": false,
+   "fuente": "revisión"
+  },
+  {
+   "par": "Romanza, crítica 3 aplicada (v7 → v8) [lento]",
+   "mejor": "romanza-en-sol-v8",
+   "peor": "romanza-en-sol-v7",
+   "dz": -2.397535968101143,
+   "acierta": false,
+   "fuente": "revisión"
+  },
+  {
+   "par": "Largo, escucha h8 → h8b (v3.1 → v6) [lento]",
+   "mejor": "largo-en-do",
+   "peor": "largo-en-do-v3-1",
+   "dz": -1.7347706820587325,
+   "acierta": false,
+   "fuente": "escucha"
+  },
+  {
+   "par": "Romanza, escucha h8 → h8b (v2.1 → v10) [lento]",
+   "mejor": "romanza-en-sol",
+   "peor": "romanza-en-sol-v2-1",
+   "dz": -0.666933983989539,
+   "acierta": false,
+   "fuente": "escucha"
+  }
+ ],
+ "sondas": {
+  "rondo-brillante": {
+   "bucle8": {
+    "dz": -0.412437425256015,
+    "lado": "repetitivo"
+   },
+   "todo": {
+    "dz": 3.0166237977620622,
+    "lado": "sin identidad"
+   },
+   "sin": {
+    "dz": 3.039218415037186,
+    "lado": "sin identidad"
+   },
+   "bmel": {
+    "dz": -4.606577899084968,
+    "lado": "repetitivo"
+   },
+   "doble": {
+    "dz": 3.1285307647736267,
+    "lado": "sin identidad"
+   },
+   "secuencia": {
+    "dz": 1.557115418570719,
+    "lado": "sin identidad"
+   },
+   "baraja": {
+    "dz": 3.918820567955814,
+    "lado": "sin identidad"
+   }
+  },
+  "tarantela-en-mi": {
+   "bucle8": {
+    "dz": -0.5955516585184712,
+    "lado": "repetitivo"
+   },
+   "todo": {
+    "dz": -1.5678594558982049,
+    "lado": "sin identidad"
+   },
+   "sin": {
+    "dz": 2.636040173250359,
+    "lado": "sin identidad"
+   },
+   "bmel": {
+    "dz": 1.0746386173400095,
+    "lado": "sin identidad"
+   },
+   "doble": {
+    "dz": 3.318140336232039,
+    "lado": "sin identidad"
+   },
+   "secuencia": {
+    "dz": 0.6342491234206467,
+    "lado": "sin identidad"
+   },
+   "baraja": {
+    "dz": 0.3186167395780566,
+    "lado": "sin identidad"
+   }
+  },
+  "humoresque-en-fa": {
+   "bucle8": {
+    "dz": -1.360994338001362,
+    "lado": "repetitivo"
+   },
+   "todo": {
+    "dz": 2.8225517485320837,
+    "lado": "en banda"
+   },
+   "sin": {
+    "dz": -0.19785897617919468,
+    "lado": "en banda"
+   },
+   "bmel": {
+    "dz": -2.3778625671980045,
+    "lado": "sin identidad"
+   },
+   "doble": {
+    "dz": 0.08174528580478135,
+    "lado": "sin identidad"
+   },
+   "secuencia": {
+    "dz": -9.323520407915304,
+    "lado": "sin identidad"
+   },
+   "baraja": {
+    "dz": 2.0093948610866197,
+    "lado": "en banda"
+   }
+  },
+  "csardas": {
+   "bucle8": {
+    "dz": -5.087178080984519,
+    "lado": "repetitivo"
+   },
+   "todo": {
+    "dz": 0.0,
+    "lado": "en banda"
+   },
+   "sin": {
+    "dz": 0.15481274772088358,
+    "lado": "en banda"
+   },
+   "bmel": {
+    "dz": -0.7392714973407689,
+    "lado": "repetitivo"
+   },
+   "doble": {
+    "dz": 0.05352509459872709,
+    "lado": "en banda"
+   },
+   "secuencia": {
+    "dz": -5.925816180370658,
+    "lado": "sin identidad"
+   },
+   "baraja": {
+    "dz": -0.6729149249867886,
+    "lado": "en banda"
+   }
+  },
+  "scherzo-v3": {
+   "bucle8": {
+    "dz": -4.0055505161421046,
+    "lado": "repetitivo"
+   },
+   "todo": {
+    "dz": -3.5973570522303167,
+    "lado": "sin identidad"
+   },
+   "sin": {
+    "dz": -2.3715724522128108,
+    "lado": "sin identidad"
+   },
+   "bmel": {
+    "dz": -7.345780168658451,
+    "lado": "sin identidad"
+   },
+   "doble": {
+    "dz": 1.0500553694546704,
+    "lado": "sin identidad"
+   },
+   "secuencia": {
+    "dz": -5.295542696312666,
+    "lado": "sin identidad"
+   },
+   "baraja": {
+    "dz": 0.48478319889411114,
+    "lado": "sin identidad"
+   }
+  },
+  "intermezzo-primera-luz": {
+   "bucle8": {
+    "dz": -2.206453531650067,
+    "lado": "repetitivo"
+   },
+   "todo": {
+    "dz": 0.2694100280185099,
+    "lado": "sin identidad"
+   },
+   "sin": {
+    "dz": -0.3188332633638655,
+    "lado": "sin identidad"
+   },
+   "bmel": {
+    "dz": 0.5885836105453421,
+    "lado": "sin identidad"
+   },
+   "doble": {
+    "dz": -1.2563247073757886,
+    "lado": "sin identidad"
+   },
+   "secuencia": {
+    "dz": -14.616149440917246,
+    "lado": "sin identidad"
+   },
+   "baraja": {
+    "dz": -0.12742024313018785,
+    "lado": "sin identidad"
+   }
+  }
+ }
+}

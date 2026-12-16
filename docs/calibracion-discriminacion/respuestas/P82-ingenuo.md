@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B trabaja su motivo de notas repetidas como un compositor de verdad. En los c. 47-48 y 61-68 el tema pasa al piano mientras el violín canta una contralínea larga, y en los c. 73-84 llega un episodio en sol# menor con arpegios en tresillos que contrasta de verdad. A tiene un color húngaro con carácter (las segundas aumentadas fa-sol#, do-re# de los c. 1-16 y la aceleración por tramos de tempo), pero su textura es pobre: un «oom-pah» casi mecánico en los c. 17-24 y 25-38, octavas en secuencia en los c. 73-82 y largos tramos de pedal estático en los c. 93-102. Además, A repite un gesto raro, un salto la2→do#5 (c. 6, 70, 109), sin desarrollarlo. B, en cambio, construye su clímax: sol6 tenido sobre el pedal de fa# en los c. 111-115, una cadencia a solo en los c. 138-149, el episodio en sol mayor de los c. 150-157 y una reexposición que acelera hasta los c. 160-183.
+Qué la decide: el diálogo real entre violín y piano y la variedad de secciones de B, frente a las secuencias y el acompañamiento de fórmula de A.
+¿Reconoces alguna?: ninguna (A suena a una csárdás o rapsodia húngara al estilo de Monti o Popper, pero no la identifico)

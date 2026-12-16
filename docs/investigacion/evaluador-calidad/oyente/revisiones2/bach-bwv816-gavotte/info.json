@@ -1,0 +1,14 @@
+{
+ "id": "bach-bwv816-gavotte",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "25",
+  "26",
+  "27",
+  "41",
+  "42",
+  "43"
+ ],
+ "cambios": "Cambios: cc. 25–27, repetidos de forma idéntica en cc. 41–43 (6 compases en total). Era el pasaje más débil. El bajo corría en corcheas por escalas durante seis compases seguidos (25–30) y se apagaba el sentido armónico. Además, había un fa natural que chocaba con el sol de la melodía, las voces de la m.d. estaban cruzadas (voz 1 en D5 bajo la voz 2 en G5) y el c. 27 tenía una notación defectuosa («×2»).",
+ "intento": 1
+}

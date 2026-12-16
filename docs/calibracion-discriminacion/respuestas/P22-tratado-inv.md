@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B construye toda la obra con una sola célula, el suspiro con anacrusa (c. 1), y la hace volver literal con una capa distinta: c. 9–12 = c. 15–18, c. 21–23 = c. 27–29, y la cadencia de c. 8 regresa en c. 14 y c. 31. La armonía tiene color y dirección (Db y Ab en c. 21–22, el C6 de c. 22, el disminuido de c. 35), y el clímax llega preparado desde c. 33–34, con el Bb5 fz de c. 35, antes de una coda que se apaga sobre pedal de sol (c. 36–40). A tiene una melodía bonita al estilo barroco y un buen clímax en Fa5 (c. 11–12) con su cadencia (c. 13–14), pero no repite nada, los arpegios del violonchelo en c. 8–9 son relleno de estudio, el piano se limita a acordes en corcheas repetidas y la pieza se acaba en 17 compases sin llegar a ser forma.
+Qué la decide: la economía de B (una idea que vuelve y crece hasta un clímax) frente a la sucesión de ocurrencias de A, que nunca vuelve sobre sí misma.
+¿Reconoces alguna?: ninguna (B suena a una pieza romántica real para violín y piano en sol menor, en 9/8, pero no sé identificarla)

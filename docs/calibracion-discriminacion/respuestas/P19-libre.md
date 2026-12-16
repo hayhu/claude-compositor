@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B construye un discurso real a partir de muy poco material. Las entradas en imitación del ritmo de tarantela (violín en c. 1-6, piano m.i. en c. 2-9) dan paso a un tema con notas repetidas que sube por el arpegio (c. 62-77) y que pasa del violín al piano (c. 78-93) mientras el violín toma la figuración; los compases de 2 tiempos con valores largos (c. 127-147) cortan el impulso de golpe. A tiene un plan formal correcto, con trío en c. 121-140, retorno en c. 141 y coda en c. 157, y un buen clímax por sexta aumentada (c. 102-105). Pero satura el bordado C#-D-C# en casi cada frase (c. 1, 5, 13, 23, 29, 61, 79, 86, 117…) sobre un piano de «silencio-acorde-acorde» casi constante (c. 3-10, 17-22, 72-76, 106-108, 143-154), y el trío reduce el violín a 20 compases de dobles cuerdas a contratiempo (c. 121-130).
+Rasgo global decisivo: textura y diálogo entre los instrumentos (imitación, intercambio de papeles, interrupciones), frente a melodía con acompañamiento fijo y un motivo repetido de forma mecánica en A.
+¿Reconoces alguna?: B, con reservas: el final (Presto) de la Sonata op. 47 «Kreutzer» de Beethoven. A: ninguna.

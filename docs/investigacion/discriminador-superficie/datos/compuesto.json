@@ -1,0 +1,474 @@
+{
+ "reglas": {
+  "A": {
+   "total": 34,
+   "n": 36,
+   "MN": 11,
+   "MI": 7,
+   "LX": 16
+  },
+  "B": {
+   "total": 24,
+   "n": 36,
+   "MN": 9,
+   "MI": 4,
+   "LX": 11
+  },
+  "J": {
+   "total": 36,
+   "n": 36,
+   "MN": 11,
+   "MI": 7,
+   "LX": 18
+  },
+  "mayoría A+B+J": {
+   "total": 34,
+   "n": 36,
+   "MN": 11,
+   "MI": 7,
+   "LX": 16
+  },
+  "J salvo que A y B digan lo contrario": {
+   "total": 34,
+   "n": 36,
+   "MN": 11,
+   "MI": 7,
+   "LX": 16
+  },
+  "A y J a la vez": {
+   "total": 34,
+   "n": 36,
+   "MN": 11,
+   "MI": 7,
+   "LX": 16
+  }
+ },
+ "NI": {
+  "A": 7,
+  "B": 4,
+  "J": 7,
+  "n": 7,
+  "los_tres": 4
+ },
+ "comparaciones": [
+  {
+   "clase": "MN",
+   "par": "beethoven-op18-4-3/PV06",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "mozart-k478-2/PV08",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "NI",
+   "par": "PV05/PI07",
+   "votos": {
+    "A": false,
+    "B": true,
+    "J": false
+   }
+  },
+  {
+   "clase": "MI",
+   "par": "mozart-k387-3/PI03",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "NI",
+   "par": "PV07/PI03",
+   "votos": {
+    "A": false,
+    "B": true,
+    "J": false
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "handel-hwv361-4/PV09",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MI",
+   "par": "beethoven-op18-4-3/PI01",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "NI",
+   "par": "PV04/PI04",
+   "votos": {
+    "A": false,
+    "B": false,
+    "J": false
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "haydn-op76-2-2/PV01",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MI",
+   "par": "beethoven-op59-3-2/PI04",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "NI",
+   "par": "PV06/PI01",
+   "votos": {
+    "A": false,
+    "B": false,
+    "J": false
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "schumann-op68-18/PV11",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "handel-hwv370-1/PV05",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "beethoven-op59-3-2/PV04",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "MI",
+   "par": "handel-hwv361-4/PI05",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MI",
+   "par": "handel-hwv370-1/PI07",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "beethoven-op49-1-1/PV02",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "schumann-op68-26/PV03",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "mozart-k379-allegro/PV10",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "MI",
+   "par": "mozart-k478-2/PI08",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "NI",
+   "par": "PV08/PI08",
+   "votos": {
+    "A": false,
+    "B": true,
+    "J": false
+   }
+  },
+  {
+   "clase": "NI",
+   "par": "PV01/PI02",
+   "votos": {
+    "A": false,
+    "B": false,
+    "J": false
+   }
+  },
+  {
+   "clase": "MI",
+   "par": "haydn-op76-2-2/PI02",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "MN",
+   "par": "mozart-k387-3/PV07",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "NI",
+   "par": "PV09/PI05",
+   "votos": {
+    "A": false,
+    "B": false,
+    "J": false
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "haydn-op76-2-2~variar_celula",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "schumann-op68-26~variar_celula",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "mozart-k379-allegro~variar_celula",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "mozart-k387-3~sin_nota_repetida",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "schumann-op68-18~sin_nota_repetida",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "haydn-op76-2-2~sin_nota_repetida",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "mozart-k379-allegro~pasos_a_arpegio",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "handel-hwv370-1~pasos_a_arpegio",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "schumann-op68-26~pasos_a_arpegio",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LR",
+   "par": "beethoven-op59-3-2~sin_respirar",
+   "votos": {
+    "A": false,
+    "B": false,
+    "J": false
+   }
+  },
+  {
+   "clase": "LR",
+   "par": "schumann-op68-18~sin_respirar",
+   "votos": {
+    "A": false,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LR",
+   "par": "mozart-k379-allegro~sin_respirar",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": false
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "schumann-op68-18~ritmo_igual",
+   "votos": {
+    "A": false,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "beethoven-op18-4-3~ritmo_igual",
+   "votos": {
+    "A": false,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "beethoven-op49-1-1~ritmo_igual",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "mozart-k379-allegro~cima_adelantada",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "schumann-op68-26~cima_adelantada",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "beethoven-op59-3-2~cima_adelantada",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "haydn-op76-2-2~variar_celula_acorde",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "schumann-op68-26~variar_celula_acorde",
+   "votos": {
+    "A": true,
+    "B": true,
+    "J": true
+   }
+  },
+  {
+   "clase": "LX",
+   "par": "schumann-op68-18~variar_celula_acorde",
+   "votos": {
+    "A": true,
+    "B": false,
+    "J": true
+   }
+  }
+ ],
+ "acuerdo": {
+  "A-B": 0.6956521739130435,
+  "A-J": 0.9130434782608695,
+  "B-J": 0.6521739130434783
+ }
+}

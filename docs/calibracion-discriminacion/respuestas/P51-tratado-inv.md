@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B tiene una línea de verdad: la escala que baja en c. 2 contra el bajo en décimas, el bajo que sube por grados en c. 4 y la subida al La5 en f de c. 10–11 tras modular a do# menor con el Si# de c. 8. Además, el tema vuelve literal en c. 15–17, más corto, y se cierra con un color nuevo (el Sol5 de c. 19) antes de la cadencia de c. 20–21. A está bien conducida armónicamente (círculo de quintas en c. 5–7, cima en Sol#5 en c. 10, regreso en c. 17), pero repite en todos los medios compases la misma célula, nota larga más cuatro semicorcheas, y el piano toca la misma figura de silencio, acorde, acorde de c. 1 a c. 21, con lo que suena a organillo. B, en cambio, cambia de textura por frases (bajo en corcheas en c. 1, líneas en c. 2–4, coral en c. 9–11, pedal en c. 13–14) y su piano hace de socio.
+Qué la decide: la variedad rítmica y textural de B, con un regreso literal más breve, frente al molde mecánico de A, igual en la melodía y en el piano en cada compás.
+¿Reconoces alguna?: ninguna

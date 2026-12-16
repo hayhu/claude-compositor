@@ -1,0 +1,12 @@
+{
+ "id": "bach-bwv1007-5",
+ "caracter": "pieza breve para violonchelo solo, movimiento moderado",
+ "compases_cambiados": [
+  "22",
+  "26",
+  "38",
+  "42"
+ ],
+ "cambios": "Cambios: c. 22 y c. 38: el original E3–G2–A3 contenía un salto descendente brusco al G2 y luego una novena ascendente que rompían la línea. Lo sustituyo por un arpegio descendente de mi menor (B3–G3–E3) que desemboca en la subdominante (A3–C4–B3) y prepara con continuidad el descenso por grados del compás 23. c. 26 y c. 42: el final C2–B2 obligaba a una séptima mayor ascendente incómoda y dejaba suelto el bajo. Lo sustituyo por A2–B2, que forma una escala ascendente A2–B2–C#3 hacia el A7 del compás siguiente y refuerza la secuencia hacia re. Como es el mismo pasaje de la sección B en sus dos exposiciones, aplico el cambio en ambas.",
+ "intento": 1
+}

@@ -1,0 +1,51 @@
+# Plan armónico de la Elegía de la línea base (lb01), deducido de sus notas el 13-12-2026
+# para validar H5: la pieza se escribió sin plan. No es un plan de composición: solo trae lo que
+# usa el analizador (tonalidad, compás, secciones con armonía, tensión, melodía y clímax).
+# Dos acordes por compás (medio compás cada uno, en 4/4); «%» mantiene el anterior.
+
+[obra]
+titulo = "Elegía (línea base lb01)"
+tonalidad = "re menor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 32
+
+[climax]
+compas = 17
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 8
+tonalidad = "re menor"
+tension = 3
+melodia = "cello"
+armonia = "i % | iv iv7 | V i64 | V % | i % | viio7 % | i V7 | CAP:i %"
+
+[[secciones]]
+id = "B"
+inicio = 9
+fin = 16
+tonalidad = "fa mayor"
+tension = 4
+melodia = "cello"
+armonia = "I % | ii % | V % | I % | IV % | I % | V7/vi % | SC:V/vi %"
+
+[[secciones]]
+id = "A'"
+inicio = 17
+fin = 24
+tonalidad = "re menor"
+tension = 6
+melodia = "cello"
+armonia = "i % | iv iv7 | V i | V % | iv iv7 | i % | V7 V | CAP:i %"
+
+[[secciones]]
+id = "Coda"
+inicio = 25
+fin = 32
+tonalidad = "re menor"
+tension = 2
+melodia = "cello"
+armonia = "i % | V7 i64 | V i | V % | iv V42 | V % | i % | i %"

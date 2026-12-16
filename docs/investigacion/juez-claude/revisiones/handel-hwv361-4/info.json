@@ -1,0 +1,11 @@
+{
+ "encargo": "danza-compuesta",
+ "id": "real:handel-hwv361-4",
+ "compases_cambiados": [
+  "3",
+  "4",
+  "5"
+ ],
+ "cambios": "Cambios: c. 3–5, solo en la línea del solista; el piano no cambia. **c. 3:** se suprime la caída de octava D5→D4 y el hundimiento posterior al registro grave (E4–F#4–G4–D4). Ahora el solista arpegia G/B (D5–B4) y C (C5–E5–G5) y vuelve por B4–D5–G4 a la anacrusa hacia A4. Así se mantiene el registro alcanzado al inicio del compás y se evita duplicar al unísono la voz superior del piano en el t. 4. **c. 4:** desaparecen los saltos erráticos E4 / D4 / A5 alrededor del pedal C5. La línea ahora sube por grados y arpegios hasta A5: A4–B4–C5, E5–C5, A4–D5–F#5. Conserva el final A5 1 · C5 ½, y la séptima C5 de D7 resuelve correctamente en B4 al comienzo del c. 5. **c. 5:** se eliminan los saltos de novena (A4–G5, G4–B4–E5). La negra con puntillo E5 1 · F#5 ½ sigue el cambio Am/C → D del bajo con el ritmo trocaico de la giga. Después G5–E5–B4 contorna Em y A4–D5–C5 prepara la séptima de D/F#, que resuelve en B4 en la cadencia del c. 6. La frase culmina así de forma más clara y cantable.",
+ "intento": 1
+}

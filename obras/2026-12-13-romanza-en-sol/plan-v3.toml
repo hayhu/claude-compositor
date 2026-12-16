@@ -1,0 +1,162 @@
+# Plan de «Romanza en sol» v2 (H8: composición desde modelo, Dvořák). Validar:
+#   python herramientas/validar_plan.py obras/2026-12-13-romanza-en-sol/plan.toml
+# v1 (plan-v1.toml): 80 % detectada por los jueces; calcaba el esqueleto de la op. 75 n.º 1.
+# v2: el idioma común a varias obras (references/adn/dvorak.md): bajo que conduce por semitonos,
+# dominantes secundarias, 7.ª disminuida, sexta aumentada, iv prestado, floreo irregular y frases
+# reelaboradas. Del modelo (references/modelos/romanza-dvorak.md) solo queda el procedimiento:
+# «la misma melodía, otra armonía», y los acordes a contratiempo del comienzo.
+
+[obra]
+titulo = "Romanza en sol"
+slug = "romanza-en-sol"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "sol mayor"
+compas = "4/4"
+tempo = 88
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.0
+compases_totales = 44
+recurso_firma = "Una sola célula obstinada (nota larga y un paso; la nota que cae o sube una octava) sobre un bajo que baja por grados, un compás por nota; el tema vuelve igual con otro acompañamiento y otra armonía"
+modo = "autonomo"
+
+[modelo]
+id = "romanza-dvorak"
+perfil = "dvorak-lirico"
+obra_modelo = "dvorak-op75-1"
+pulso_estructural = "4"
+
+[estilo]
+melodia = ["violin"]
+bajo = ["piano-izq"]
+
+[concepto]
+imagen = "Un camino de tierra entre campos al atardecer; una canción que alguien silba y que el viento cambia de color"
+narrativa = """
+El piano abre con acordes a contratiempo sobre un sol grave; una voz interior sube un semitono
+(re–re♯) y vuelve. El violín canta una frase de suspiros que se alarga a nueve compases: la primera
+cadencia se engaña hacia mi menor y solo la segunda cierra. El tema vuelve con otra armonía (sol
+con séptima sobre fa, el do menor prestado, una séptima disminuida) y la dominante, común a sol
+mayor y a sol menor, abre la puerta a la sección central: un lamento con el bajo bajando por
+semitonos, una sexta aumentada y un floreo que lleva a la cima en mi bemol. El tema regresa grave,
+en la cuerda de sol, recordando el do menor; el piano canta la cabeza en la coda.
+"""
+
+[motivo]
+descripcion = "Célula de dos compases: nota larga (blanca con puntillo) que se mueve un grado; después la misma nota en dos octavas (cae o sube). Casi todo el tema y la sección B están hechos con ella."
+ritmo = "blanca con puntillo + negra | blanca + blanca (salto de octava)"
+
+[climax]
+compas = 26
+descripcion = "Mi♭6 del violín que cae una octava sobre mi bemol (VI6), ff: la célula del tema en la cima, tras el pedal de dominante con la bordadura ♭6̂ y el V42/VI"
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: acordes a contratiempo sobre sol grave, con una voz interior cromática"
+inicio = 1
+fin = 2
+tonalidad = "sol mayor"
+cadencia_final = "-"
+tension = 1
+armonia = "I | IV64 I"
+melodia = "piano"
+textura = "m.i. sol grave corto + octava tenida; m.d. acordes a contratiempo"
+dinamica = "p"
+
+[[secciones]]
+id = "A1"
+funcion = "tema: oración de 9 compases; la primera cadencia se engaña (V–vi) y la segunda cierra"
+inicio = 3
+fin = 11
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | V6 | vi7 | V | IV | iii7 | ii7 | V7 | CAP:I"
+melodia = "violin"
+textura = "m.i. nota grave corta + octava tenida, con cambios a mitad de compás y bajo cromático (do–do♯–re); m.d. acordes a contratiempo"
+dinamica = "mp dolce"
+
+[[secciones]]
+id = "A2"
+funcion = "el tema reelaborado: otra armonía (V42/IV, iv prestado, 7.ª disminuida) y la dominante común que abre a sol menor"
+inicio = 12
+fin = 19
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "I | V6 | vi7 | V | iv | iii7 | ii7 | SC:V7"
+melodia = "violin"
+textura = "m.i. arpegios de corcheas que cambian de dibujo; m.d. acordes tenidos bajo el violín"
+dinamica = "mp → mf"
+
+[[secciones]]
+id = "B"
+funcion = "lamento: el bajo baja por semitonos (sol–fa♯–fa–mi–mi♭–re), sexta aumentada, floreo y cima en ♭VI"
+inicio = 20
+fin = 29
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 8
+armonia = "i | v6 | VI | V | iv | V42/VI | VI6 | iio65 | Cad64 V | SC:V7"
+melodia = "violin"
+textura = "m.i. bajo cromático en notas graves con su octava; arpegio en la cima; m.d. acordes a contratiempo"
+dinamica = "mf, cresc., f en el c. 26, dim."
+sorpresa = "Cadencia rota a mi bemol mayor (VI) en la cima, tras un quintillo que sube por la dominante"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso del tema una octava más grave, en la cuerda de sol, con el do menor del lamento (iv6) antes de cerrar"
+inicio = 30
+fin = 37
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | V6 | vi | V | iv | I6 | ii7 | SC:V7"
+melodia = "piano"
+textura = "m.i. arpegios graves; m.d. acordes en el agudo, por encima del violín"
+dinamica = "p dolce"
+
+[[secciones]]
+id = "Coda"
+funcion = "el piano canta la cabeza del tema; iv prestado sobre el pedal; el violín responde y se apaga"
+inicio = 38
+fin = 44
+tonalidad = "sol mayor"
+cadencia_final = "PL"
+tension = 1
+armonia = "I | iv64 I | I | iv64 | I | IV64 I | PL:I"
+melodia = "violin"
+textura = "m.i. pedal de sol; m.d. la cabeza del tema en terceras (c. 38–39); el violín la responde"
+dinamica = "pp"
+
+[[licencias]]
+compas = 12
+regla = "Repetición literal de compases de la melodía"
+justificacion = "Procedimiento del modelo (Dvořák, op. 75 n.º 1): el período se repite enseguida con las mismas notas y otro acompañamiento (acordes a contratiempo → arpegios de arpa); cambia solo el c. 16 (el do menor prestado). Es lo que hace que la célula se oiga obstinada."
+
+[[licencias]]
+compas = 13
+regla = "Repetición literal de compases de la melodía"
+justificacion = "Procedimiento del modelo (Dvořák, op. 75 n.º 1): el período se repite enseguida con las mismas notas y otro acompañamiento (acordes a contratiempo → arpegios de arpa); cambia solo el c. 16 (el do menor prestado). Es lo que hace que la célula se oiga obstinada."
+
+[[licencias]]
+compas = 14
+regla = "Repetición literal de compases de la melodía"
+justificacion = "Procedimiento del modelo (Dvořák, op. 75 n.º 1): el período se repite enseguida con las mismas notas y otro acompañamiento (acordes a contratiempo → arpegios de arpa); cambia solo el c. 16 (el do menor prestado). Es lo que hace que la célula se oiga obstinada."
+
+[[licencias]]
+compas = 15
+regla = "Repetición literal de compases de la melodía"
+justificacion = "Procedimiento del modelo (Dvořák, op. 75 n.º 1): el período se repite enseguida con las mismas notas y otro acompañamiento (acordes a contratiempo → arpegios de arpa); cambia solo el c. 16 (el do menor prestado). Es lo que hace que la célula se oiga obstinada."
+
+[[licencias]]
+compas = 17
+regla = "Repetición literal de compases de la melodía"
+justificacion = "Procedimiento del modelo (Dvořák, op. 75 n.º 1): el período se repite enseguida con las mismas notas y otro acompañamiento (acordes a contratiempo → arpegios de arpa); cambia solo el c. 16 (el do menor prestado). Es lo que hace que la célula se oiga obstinada."
+
+[[licencias]]
+compas = 18
+regla = "Repetición literal de compases de la melodía"
+justificacion = "Procedimiento del modelo (Dvořák, op. 75 n.º 1): el período se repite enseguida con las mismas notas y otro acompañamiento (acordes a contratiempo → arpegios de arpa); cambia solo el c. 16 (el do menor prestado). Es lo que hace que la célula se oiga obstinada."

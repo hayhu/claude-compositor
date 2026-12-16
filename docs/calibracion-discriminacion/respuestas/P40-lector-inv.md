@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B construye toda la melodía con un mismo suspiro con puntillo (A3–B♭3–A3, F4 ¾–E4 ¼ en c. 3–10) en el registro cálido del violonchelo, mientras que A canta casi siempre arriba (A4–F5) y en c. 8–9 rellena con arpegios de semicorcheas sobre acordes quietos, que son figuración de acompañamiento y no melodía. El clímax de B está ganado: el mi♭ de c. 10 siembra el color, las notas ligadas suben por grados (F4–G4–A4–B♭4) sobre el pedal de la en c. 11–12, y la cima (C5, c. 13, al ~75 %) cae sobre la sexta napolitana antes de la cascada a V–i (c. 13–14). A también sube hasta F5 en c. 12 por un camino lógico (V/V en c. 11), pero sin ese color preparado, y en c. 15 trae una figura grave que no ha sonado antes, mientras que la c. 15 de B repite literalmente la entrada de c. 3 y cierra la forma rimando con el comienzo.
+Qué la decide: la napolitana preparada por el mi♭ de c. 10 y la subida ligada sobre el pedal de dominante (c. 10–13), más un final que rima con el comienzo (c. 15 = c. 3).
+¿Reconoces alguna?: ninguna

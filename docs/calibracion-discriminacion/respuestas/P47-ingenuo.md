@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B construye un arco de verdad. Las subidas cromáticas del bajo (G#-A-A#-B en c. 20-23 y C-C#-D-D# en c. 24-27) llevan a una cesura en c. 27 y a un clímax ff en c. 30, con el F6 sobre el acorde napolitano de fa. Después, en c. 32-35, el tema vuelve transfigurado en mi mayor en el piano, con el violín en contracanto, y la coda en mi mayor sobre pedal (c. 42-48) cierra la obra como una transformación de menor a mayor, no como una simple repetición. A está bien hecha: el intercambio de papeles en c. 11-18, el pedal de dominante en c. 27-34 que sube hasta G6 y el napolitano C5 en la reexposición de c. 37. Pero satura el giro F#-G-F#-E#-F# (c. 3, 7, 11, 27, 35, 43-46) y alterna siempre los mismos dos ritmos, así que su final en pp suena más a apagarse que a llegar.
+Qué la decide: el giro a mayor con el tema en el piano (c. 32) y el clímax napolitano preparado por bajos cromáticos (c. 20-30) le dan a B una narrativa que A, más uniforme, no tiene.
+¿Reconoces alguna?: ninguna

@@ -1,0 +1,4 @@
+Mejor: A
+Confianza: 3
+Por qué: Las dos partituras solo difieren en el bajo del c. 8: A mantiene el bajo en octavas A1–A2 que late en negras desde el c. 7 y cierra con una cadencia perfecta en fundamental (V7–I), idéntica a la del c. 16, de modo que la reexposición de los c. 13–16 repite fielmente la primera frase de los c. 5–8. B pone C#2 como blanca bajo [G3 C#4 E4], lo que duplica la sensible (C#2 y C#4), corta el pulso del bajo justo en la cadencia y forma con el G3 un tritono desnudo en el registro grave, sonoridad turbia para una pieza tan diatónica y sencilla. La cadencia invertida de B podría verse como una forma de debilitar a propósito el final de la primera mitad frente al c. 16, pero ese aporte no compensa la peor conducción de voces ni la pérdida de coherencia con el c. 16.
+¿Reconoces alguna?: ninguna (parece una pieza coral sencilla para piano, de estilo de álbum para la juventud, pero no la identifico)

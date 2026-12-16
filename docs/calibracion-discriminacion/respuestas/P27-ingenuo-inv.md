@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: Hasta el c. 42 las dos son idénticas (introducción lenta y csárdás). Donde se separan, B da al piano una voz propia: en el episodio lírico (c. 59-68) la contramelodía descendente del piano (C6-B5, B5-G#5, A5-G#5…) dialoga con la del violonchelo, mientras que en A el piano solo sostiene acordes; y bajo las notas largas del clímax (c. 91-102) B escribe una línea en octavas que se mueve, donde A repite la fórmula C-D#-E de compás en compás. En la coda (c. 110-117), B cambia los papeles: la melodía pasa a la mano izquierda en octavas y el violonchelo hace la figuración aguda; después llega una reafirmación ff (c. 126-130) antes de los acordes finales. A, en cambio, cierra con un pedal de dominante bastante estático (c. 87-90) y una coda más cuadrada (c. 108-125).
+Qué la decide: el piano de B es socio contrapuntístico y en A es acompañamiento en bloque, sobre todo en c. 59-68 y c. 91-102.
+¿Reconoces alguna?: ninguna (las dos suenan a rapsodia o csárdás húngara para violonchelo al estilo de Popper, pero no identifico la obra)

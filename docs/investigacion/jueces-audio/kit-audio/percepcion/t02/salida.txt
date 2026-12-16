@@ -1,0 +1,1 @@
+{"respuesta": "s2", "como_lo_sabes": "Al escuchar ambos audios, en s2 las notas de la melodía se suceden a un tempo claramente más rápido y con menor duración que en s1.", "pude_oir_el_audio": true}

@@ -1,0 +1,16 @@
+{"fragmento": "F02", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 5, "tiempo": 1, "nivel": "inciso", "razones": ["cambio_material"],
+   "confianza": 1, "explicacion": "La oscilación si-do de los cc. 1-4 baja a la-si: segunda semifrase, aunque la línea sigue sin corte."},
+  {"compas": 9, "tiempo": 2, "nivel": "inciso", "razones": ["nota_larga", "cambio_material"],
+   "confianza": 2, "explicacion": "Tras el sol sostenido ligado, el primer giro melódico activo (la-si-re-do-mi-la) abre la parte final de la primera frase."},
+  {"compas": 12, "tiempo": 2, "nivel": "frase", "razones": ["cadencia", "respiracion"],
+   "confianza": 2, "explicacion": "La primera frase cierra en semicadencia (si 7) en el t. 1 del c. 12 y el bajo calla; el adorno que sigue hace de anacrusa a la repetición del c. 13 (podría situarse también en el tresillo del t. 4)."},
+  {"compas": 16, "tiempo": 3, "nivel": "inciso", "razones": ["cambio_material"],
+   "confianza": 1, "explicacion": "La segunda frase se aparta de la primera: salto a la5 que lleva al clímax en f del c. 17."},
+  {"compas": 19, "tiempo": 1, "nivel": "inciso", "razones": ["nota_larga", "cambio_material"],
+   "confianza": 2, "explicacion": "Tras el clímax, se vuelve a p y a la nota tenida fa sostenido-la, como en los cc. 10-11: descenso hacia la cadencia."},
+  {"compas": 24, "tiempo": 1, "nivel": "inciso", "razones": ["respiracion", "cadencia"],
+   "confianza": 3, "explicacion": "Silencio de dos tiempos en el c. 23; luego, el gesto cadencial final mi-re sostenido-mi."}
+ ],
+ "comentario": "Melodía casi inmóvil, de notas tenidas que oscilan por semitono sobre un acompañamiento cromático de acordes repetidos. Dos frases de unos 12 compases, la segunda empieza igual que la primera pero se desvía hacia un clímax en f y acaba, tras un silencio, en cadencia perfecta. Parece el Preludio op. 28 n.º 4 en mi menor de Chopin."}

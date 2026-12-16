@@ -1,0 +1,154 @@
+# ============================================================================
+# PLAN SA3 (calibración del discriminador, «sin alma»).
+# Plan armónico, forma, textura y carácter de un fragmento real (c. 1–32 del original:
+# un período de 16 compases y su repetición escrita), sin ninguna nota de la melodía.
+# La melodía, su ritmo y su motivo son del compositor: no se dan aquí.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/sin-alma/SA3/plan.toml
+# ============================================================================
+
+[obra]
+titulo = "Pieza SA3"
+slug = "pieza-sa3"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "lírico cantabile, moderato"
+tonalidad = "si bemol mayor"
+compas = "4/4"
+tempo = 92
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 1.4                   # 32 c. × 4 negras ÷ 92 ≈ 1,4 min
+compases_totales = 32
+recurso_firma = "a inventar por el compositor"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una tarde tranquila al aire libre, con una sombra pasajera"
+narrativa = """
+Pieza lírica centroeuropea de finales del XIX para violín y piano: un canto cálido y sencillo del
+violín sobre un murmullo continuo del piano, sin dramatismo. La primera frase se abre serena en la
+tónica mayor y se desvía hacia la relativa menor, donde cierra con una cadencia melancólica, a media
+voz. La segunda frase empieza como la primera, más íntima, crece hacia un acorde disminuido tenso
+(el punto culminante, breve) y lo resuelve en una cadencia perfecta en la tónica que se apaga en pp.
+El período entero se repite; en la repetición el piano subraya más (acentos y contrastes f–p).
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 14
+descripcion = """
+Acorde disminuido con séptima sobre la sensible de la dominante (viio7/V), en f en los dos
+instrumentos, en la penúltima fase del consecuente: el bajo del piano baja al registro grave en
+octavas; el violín, en registro medio-agudo (no el más agudo del fragmento). Se resuelve enseguida
+en la dominante con retardo 4–3 y la tónica, con diminuendo a pp. En la repetición (c. 30) vuelve
+con el violín en f pero el piano en pp, más contenido.
+"""
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Forma: período de 16 (antecedente modulante 1–8 + consecuente paralelo 9–16)
+# y su repetición escrita (17–32), armónicamente idéntica.
+# Tonalidades locales: las frases que cadencian en la relativa se cifran en sol menor.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A-a"
+funcion = "antecedente, primera semifrase (4 c.): presentación en la tónica, bajo descendente por grados"
+inicio = 1
+fin = 4
+tonalidad = "si bemol mayor"
+cadencia_final = "-"
+tension = 2
+armonia = "I | V6 | vi | iii6"
+melodia = "violin"
+textura = """
+violín cantabile en registro medio; piano m.d.: figuración continua de semicorcheas en el registro
+medio (nota del acorde en corchea seguida de dos semicorcheas repetidas, alternando con una díada del
+acorde algo más aguda), siempre por debajo del violín; m.i.: bajo en redonda en registro grave con su
+octava superior tenida (un acorde por compás, el bajo baja un grado cada compás)
+"""
+dinamica = "p, con una ligera onda de crescendo hacia el c. 4"
+
+[[secciones]]
+id = "A-b"
+funcion = "antecedente, segunda semifrase (4 c.): desvío a la relativa menor y cadencia en ella con extensión plagal"
+inicio = 5
+fin = 8
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "VI iv6 | Cad64 V7 | CAP:i ii/o65 | i"
+melodia = "violin"
+textura = """
+la misma figuración de semicorcheas en la m.d.; m.i.: el bajo deja las redondas y se mueve en
+blancas y negras en la cadencia (pedal de dominante bajo el seis-cuatro y el V7 del c. 6; tónica y
+subdominante en el c. 7); el c. 8 vuelve al bajo tenido sobre la tónica menor
+"""
+dinamica = "f súbito en el c. 5 (con acento en el c. 6), p en el c. 7; la cadencia se apaga"
+sorpresa = "El antecedente no cierra en la dominante, sino con cadencia perfecta en la relativa menor"
+
+[[secciones]]
+id = "A-cons"
+funcion = "consecuente paralelo (8 c.): empieza con el material del antecedente y cierra en la tónica (CAP)"
+inicio = 9
+fin = 16
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "I | V6 | vi | iii6 | ii6 | viio7/V (clímax) | V (retardo 4-3) | CAP:I"
+melodia = "violin"
+textura = """
+más transparente: el bajo de la m.i. sube una octava (registro tenor, con su octava tenida) y la m.d.
+toca la figuración con notas sueltas en lugar de díadas; en el c. 14 el bajo vuelve al grave en
+octavas; en el c. 15 la m.i. alterna en negras el bajo grave y su doble octava sobre la dominante;
+c. 16: tónica con la tercera en el bajo grave tenida
+"""
+dinamica = "pp en el piano al empezar; crescendo desde el c. 11, mf en el c. 13, f en el c. 14 (clímax), p en el c. 15, pp en el c. 16"
+
+[[secciones]]
+id = "A2-a"
+funcion = "repetición del período: primera semifrase del antecedente"
+inicio = 17
+fin = 20
+tonalidad = "si bemol mayor"
+cadencia_final = "-"
+tension = 2
+armonia = "I | V6 | vi | iii6"
+melodia = "violin"
+textura = """
+como en los c. 1–4 (figuración de semicorcheas con díadas; bajo grave en redondas con octava tenida),
+pero el piano más presente: acentos fz en su figuración en el c. 18
+"""
+dinamica = "violín p con crescendo; piano pp con crescendo, fz en el c. 18, p en el c. 19"
+
+[[secciones]]
+id = "A2-b"
+funcion = "repetición: segunda semifrase del antecedente, cadencia en la relativa menor"
+inicio = 21
+fin = 24
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "VI iv6 | Cad64 V7 | CAP:i ii/o65 | i"
+melodia = "violin"
+textura = "como en los c. 5–8; el piano con acentos a contratiempo en la cadencia (c. 22)"
+dinamica = "violín f en el c. 21 y p en el c. 23; piano pp con crescendo, p en la cadencia y pp en el c. 24"
+
+[[secciones]]
+id = "A2-cons"
+funcion = "repetición del consecuente y cierre de la sección en la tónica (CAP)"
+inicio = 25
+fin = 32
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I | V6 | vi | iii6 | ii6 | viio7/V | V (retardo 4-3) | CAP:I"
+melodia = "violin"
+textura = """
+como en los c. 9–16 (bajo en registro tenor, figuración de notas sueltas; vuelta al grave en el
+c. 30, bajo alternado en negras en el c. 31, tónica tenida en el c. 32); el piano marca contrastes
+f–p de compás en compás (c. 25–28) y se recoge en pp desde el c. 29
+"""
+dinamica = "piano f / p / f / p en los c. 25–28, pp en el c. 29; violín mf con crescendo en el c. 29, f en el c. 30, p en el c. 31, pp en el c. 32"

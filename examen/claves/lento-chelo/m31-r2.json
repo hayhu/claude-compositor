@@ -1,0 +1,21 @@
+{
+ "encargo": "lento-chelo",
+ "ronda": "m31-r2",
+ "version": "m31",
+ "kit": "examen/lento-chelo/m31-r2",
+ "carpeta": "tools/kit-examen/b7b4333a",
+ "creado": "2026-12-16",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "examen-lento-chelo@m29",
+   "B": "examen-lento-chelo@m31",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-lento-chelo@m31",
+   "B": "examen-lento-chelo@m29",
+   "orden": 2
+  }
+ }
+}

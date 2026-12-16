@@ -1,0 +1,1 @@
+{"respuesta": "arco", "como_lo_sabes": "Se escuchan notas sintetizadas que suben progresivamente hasta un punto agudo en el centro y después bajan hasta volver a la altura inicial.", "pude_oir_el_audio": true}

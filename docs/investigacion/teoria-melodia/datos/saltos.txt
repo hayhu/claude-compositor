@@ -1,0 +1,55 @@
+categoría de salto ≥ 5 st                                 M      P  M>P  M<P      p | por nota: M  P  M>P M<P p
+sube                                                   0.53   0.66   13   22  0.093 | 0.103 0.087  23  15 0.141
+hacia el centro                                        0.52   0.46   21   12  0.018 | 0.092 0.068  27  11 0.001
+baja hacia el centro                                   0.19   0.15   23   13  0.300 | 0.036 0.020  26  12 0.028
+sube hacia el centro                                   0.32   0.26   19   16  0.253 | 0.061 0.037  25  12 0.004
+sube y vuelve por grado                                0.17   0.23   13   20  0.058 | 0.027 0.032  19  17 0.550
+después: vuelve por grado                              0.25   0.29   14   23  0.385 | 0.039 0.042  19  18 0.695
+después: sigue por grado                               0.10   0.08   18   14  0.162 | 0.019 0.012  20  12 0.045
+después: repite la nota                                0.00   0.00   14    5  0.038 | 0.000 0.000  14   6 0.007
+después: respira                                       0.00   0.00   11    8  0.362 | 0.000 0.000  11   8 0.098
+después: otro salto o 3.ª                              0.47   0.56   14   23  0.067 | 0.071 0.069  19  19 0.256
+antes: grado en el mismo sentido (escala que salta)    0.10   0.11   16   20  0.801 | 0.022 0.017  14  22 0.390
+antes: nota repetida                                   0.05   0.00   22    6  0.001 | 0.011 0.000  22   6 0.001
+antes: inicio de frase                                 0.01   0.00   16   10  0.196 | 0.003 0.000  17   9 0.105
+llega a parte fuerte                                   0.24   0.33   12   25  0.055 | 0.040 0.041  18  20 0.850
+sale de parte fuerte                                   0.26   0.22   21   14  0.174 | 0.045 0.032  22  13 0.034
+llega fuera del pulso                                  0.52   0.33   21   12  0.021 | 0.072 0.048  24  11 0.003
+llega a nota más larga                                 0.15   0.31   11   27  0.031 | 0.023 0.042  14  24 0.180
+llega a la tríada de tónica                            0.58   0.64   16   22  0.123 | 0.094 0.079  21  17 0.111
+sale de la tríada de tónica                            0.63   0.65   16   19  0.811 | 0.111 0.090  23  15 0.042
+octava                                                 0.07   0.00   20    2  0.000 | 0.012 0.000  21   1 0.000
+
+control por residuo (regresión en 129 maestros sin par; base: arpegio_frac, saltos_grandes, repeticion_nota, saltos, grados_conjuntos, notas_por_pulso, ambito )
+medida                            R2 | ent M>P M<P p      | val (sin rasgos del disc.)
+saltos_hacia_la_media           0.03 |  19  10 0.0029
+inversion_tras_salto_hacia      0.15 |  22   7 0.0019
+fuertes_por_grado               0.11 |  19  10 0.0132
+cimas_por_compas                0.63 |  17  12 0.1074
+corrientes_por_grado            0.64 |   8  21 0.0149
+salto_anclado                   0.23 |  16  13 0.5860
+salto_anclado_delante           0.22 |  12  17 0.1309
+hueco_rellenado                 0.16 |   8  21 0.0012
+inercia                         0.30 |  20   9 0.0462
+magnetismo                      0.35 |  16  13 0.3095
+valles_por_grado                0.10 |   3  26 0.0001
+cambios_corriente_por_nota      0.81 |  10  19 0.0358
+ganancia_dos_corrientes         0.90 |  12  17 0.4267
+fuerzas_ganancia                0.46 |  23   6 0.0001
+bits_larson+proximidad          0.74 |   7  22 0.0014
+largas_por_grado                0.07 |  16   7 0.0739
+dur_triada_tonica               0.29 |  23   6 0.0000
+entropia_clases_dur             0.37 |   5  24 0.0001
+saltos10_por_nota               0.53 |  16  13 0.0424
+fuertes_por_grado_octava        0.08 |  24   5 0.0002
+
+por grupo (saltos ≥ 5 por nota y fracción):
+  hacia el centro                          maestro=0.50  pastiche=0.50  pastiche-val=0.42  nuestra=0.52
+  sube y vuelve por grado                  maestro=0.12  pastiche=0.22  pastiche-val=0.25  nuestra=0.12
+  después: repite la nota                  maestro=0.00  pastiche=0.00  pastiche-val=0.00  nuestra=0.05
+  antes: nota repetida                     maestro=0.02  pastiche=0.00  pastiche-val=0.00  nuestra=0.00
+  después: respira                         maestro=0.00  pastiche=0.00  pastiche-val=0.00  nuestra=0.00
+  llega a parte fuerte                     maestro=0.25  pastiche=0.33  pastiche-val=0.29  nuestra=0.32
+  sale de parte fuerte                     maestro=0.25  pastiche=0.22  pastiche-val=0.07  nuestra=0.17
+  llega a nota más larga                   maestro=0.20  pastiche=0.33  pastiche-val=0.27  nuestra=0.16
+  octava                                   maestro=0.04  pastiche=0.00  pastiche-val=0.00  nuestra=0.00

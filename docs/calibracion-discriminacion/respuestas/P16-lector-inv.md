@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A deja que una sola nota extraña, el fa natural, recorra la obra. Aparece en la cima del tema repetido sobre el iv (c. 13), en el tema en menor (c. 20–22), en el clímax *ff* sobre Mi7 con la novena menor fa6 (c. 26) y en el regreso (c. 34). En la coda vuelve como suspiro fa5–mi5 sobre el iv, antes del IV–I mayor (c. 39–43), de modo que el final rima con el color del medio sin traer nada nuevo. B tiene un tema pentatónico más cantable (c. 3–10), pero lo acompaña con una rejilla de acordes repetidos y un bajo en octavas que cambia cada dos tiempos, gasta el suelo del piano (do1, mi1, re1, c. 20–25) antes del clímax y repite literal la cabeza del tema dos veces en la coda (c. 38–41). En A, en cambio, el clímax es la cabeza del tema secuenciada más arriba (c. 23–26 frente a c. 3–4), el pedal de tónica de c. 1–5 guarda la dominante para c. 7 y el regreso cambia de portador (el piano canta y el violín hace de contracanto, c. 30–37).
+Qué la decide: el color del fa natural, sembrado, llevado al clímax y devuelto en la coda sobre la tónica, frente al bajo en rejilla y la coda repetitiva de B.
+¿Reconoces alguna?: ninguna

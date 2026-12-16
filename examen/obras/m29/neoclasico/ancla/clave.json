@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "tema-c",
+  "B": "dvorak-op75-1",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p01/o2": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "dvorak-op75-1",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p02/o1": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "tema-c",
+  "B": "bach-bwv1006-gavota",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p02/o2": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "bach-bwv1006-gavota",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p03/o1": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "tema-b",
+  "B": "bach-bwv1006-gavota",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p03/o2": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "bach-bwv1006-gavota",
+  "B": "tema-b",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p04/o1": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "tema-a",
+  "B": "dvorak-op75-1",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p04/o2": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "dvorak-op75-1",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p05/o1": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "tema-b",
+  "B": "dvorak-op75-1",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p05/o2": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "dvorak-op75-1",
+  "B": "tema-b",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p06/o1": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "tema-a",
+  "B": "bach-bwv1006-gavota",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p06/o2": {
+  "grupo": "gavota-4-4-mayor",
+  "A": "bach-bwv1006-gavota",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ }
+}

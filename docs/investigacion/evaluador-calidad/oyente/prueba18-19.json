@@ -1,0 +1,1118 @@
+{
+ "bach-bwv1004-alemanda": {
+  "distintividad": 6.391751919686036,
+  "distintividad_hermanas": 2.462233857896551,
+  "placer_cheung": -0.36790376199707736,
+  "u_invertida": -0.058785385745773855
+ },
+ "bach-bwv1004-chacona": {
+  "distintividad": 6.069894771449173,
+  "distintividad_hermanas": 2.499996643338244,
+  "placer_cheung": -0.5800170104296444,
+  "u_invertida": -1.2360971144362982
+ },
+ "bach-bwv1004-giga": {
+  "distintividad": 5.641895515374791,
+  "distintividad_hermanas": 2.2243519608339914,
+  "placer_cheung": -0.312998309930242,
+  "u_invertida": -0.0013885926282973223
+ },
+ "bach-bwv1004-zarabanda": {
+  "distintividad": 6.876821974118236,
+  "distintividad_hermanas": 2.6681034292476875,
+  "placer_cheung": -0.6333925155987563,
+  "u_invertida": -0.36746248010403765
+ },
+ "bach-bwv1006-gavota": {
+  "distintividad": 6.368158250236102,
+  "distintividad_hermanas": 2.502818198702724,
+  "placer_cheung": -0.7276262530528157,
+  "u_invertida": -0.49026781575487965
+ },
+ "bach-bwv1006-giga": {
+  "distintividad": 5.638607866753221,
+  "distintividad_hermanas": 2.1962275502422095,
+  "placer_cheung": -0.3968168039719473,
+  "u_invertida": -0.02673548006393598
+ },
+ "bach-bwv1006-loure": {
+  "distintividad": 7.531130067018173,
+  "distintividad_hermanas": 2.9163021695066704,
+  "placer_cheung": -0.5718756167612501,
+  "u_invertida": -0.07623813269342404
+ },
+ "bach-bwv1006-preludio": {
+  "distintividad": 6.025601597959427,
+  "distintividad_hermanas": 2.5564092726575285,
+  "placer_cheung": -0.46069518243160373,
+  "u_invertida": -0.30330804155874147
+ },
+ "bach-bwv1007-1": {
+  "distintividad": 5.805951717071095,
+  "distintividad_hermanas": 2.4605452807113064,
+  "placer_cheung": -0.478206220118721,
+  "u_invertida": -0.9016415221307283
+ },
+ "bach-bwv1007-2": {
+  "distintividad": 5.81154899974665,
+  "distintividad_hermanas": 2.4140210481722844,
+  "placer_cheung": -0.35916490544168694,
+  "u_invertida": -0.10035131671663791
+ },
+ "bach-bwv1007-3": {
+  "distintividad": 6.081940451080395,
+  "distintividad_hermanas": 2.390751694994613,
+  "placer_cheung": -0.4123368598256378,
+  "u_invertida": -0.02105317490528174
+ },
+ "bach-bwv1007-4": {
+  "distintividad": 6.578940057716066,
+  "distintividad_hermanas": 2.5553292403729513,
+  "placer_cheung": -0.4219163272188898,
+  "u_invertida": -0.006521301595347828
+ },
+ "bach-bwv1007-5": {
+  "distintividad": 6.7161184262995945,
+  "distintividad_hermanas": 2.53418845786478,
+  "placer_cheung": -0.6032243390482035,
+  "u_invertida": -0.19364245738243652
+ },
+ "bach-bwv1007-6": {
+  "distintividad": 6.105220779791459,
+  "distintividad_hermanas": 2.2638329312930305,
+  "placer_cheung": -0.5220571270859519,
+  "u_invertida": -0.028494548350982175
+ },
+ "bach-bwv1007-7": {
+  "distintividad": 6.806748138695881,
+  "distintividad_hermanas": 2.625575294443615,
+  "placer_cheung": -0.4709113714335049,
+  "u_invertida": -0.10171274606317482
+ },
+ "bach-bwv1017-1": {
+  "distintividad": 7.719403768439308,
+  "distintividad_hermanas": 1.9904180512001648,
+  "placer_cheung": -0.6958261690508905,
+  "u_invertida": -0.009575205474857032
+ },
+ "bach-bwv1017-2": {
+  "distintividad": 6.442367975865557,
+  "distintividad_hermanas": 1.880312807129545,
+  "placer_cheung": -0.5274449006630605,
+  "u_invertida": -0.6603324705266538
+ },
+ "bach-bwv1017-3": {
+  "distintividad": 7.685730443414372,
+  "distintividad_hermanas": 1.9650005828903447,
+  "placer_cheung": -1.164457162614666,
+  "u_invertida": -3.4042575050965147
+ },
+ "bach-bwv1017-4": {
+  "distintividad": 5.987222456585212,
+  "distintividad_hermanas": 1.77446179095205,
+  "placer_cheung": -0.459758440799695,
+  "u_invertida": -0.03042423424630878
+ },
+ "bach-bwv816-bourree": {
+  "distintividad": 7.431591233302836,
+  "distintividad_hermanas": 2.5462700235072795,
+  "placer_cheung": -0.5713092985174409,
+  "u_invertida": -0.08156293607646063
+ },
+ "bach-bwv816-gavotte": {
+  "distintividad": 6.1121863146048945,
+  "distintividad_hermanas": 2.422819886319447,
+  "placer_cheung": -0.4351638123279881,
+  "u_invertida": -0.0018728725812102833
+ },
+ "bach-bwv816-loure": {
+  "distintividad": 7.3536726563139,
+  "distintividad_hermanas": 2.535159257872508,
+  "placer_cheung": -0.6319984134700758,
+  "u_invertida": -0.12024722423158994
+ },
+ "bach-bwv817-gavotte": {
+  "distintividad": 7.502818372051818,
+  "distintividad_hermanas": 2.556210817627023,
+  "placer_cheung": -0.5583736747324545,
+  "u_invertida": -0.06855145303000634
+ },
+ "bach-bwv817-menuet": {
+  "distintividad": 5.816259568332704,
+  "distintividad_hermanas": 2.3649192979007907,
+  "placer_cheung": -0.44849221585813487,
+  "u_invertida": -0.0022076934989333817
+ },
+ "bach-bwv817-polonaise": {
+  "distintividad": 6.83164897138922,
+  "distintividad_hermanas": 2.5105345524573637,
+  "placer_cheung": -0.5722518948046902,
+  "u_invertida": -0.005755195391412997
+ },
+ "beethoven-op10-2-1": {
+  "distintividad": 7.275021137894654,
+  "distintividad_hermanas": 3.0195345527697057,
+  "placer_cheung": -0.6656315742976872,
+  "u_invertida": -0.17839554948438255
+ },
+ "beethoven-op10-2-2": {
+  "distintividad": 7.298053386820075,
+  "distintividad_hermanas": 3.0753176337826016,
+  "placer_cheung": -0.6559128336458995,
+  "u_invertida": -0.04301529088965295
+ },
+ "beethoven-op10-2-presto": {
+  "distintividad": 5.603734435433862,
+  "distintividad_hermanas": 2.664862111040939,
+  "placer_cheung": -0.4952179254826705,
+  "u_invertida": -0.22330447316157243
+ },
+ "beethoven-op18-4-1": {
+  "distintividad": 6.683568869075308,
+  "distintividad_hermanas": 1.8888558661228545,
+  "placer_cheung": -0.506277963983198,
+  "u_invertida": -0.04507017420046003
+ },
+ "beethoven-op18-4-2": {
+  "distintividad": 5.974200885832947,
+  "distintividad_hermanas": 1.7008087050179914,
+  "placer_cheung": -0.3941861729874809,
+  "u_invertida": -0.004804893603663653
+ },
+ "beethoven-op18-4-3": {
+  "distintividad": 6.497675384723159,
+  "distintividad_hermanas": 1.7240028785461037,
+  "placer_cheung": -0.708202176487378,
+  "u_invertida": -0.14260363449129684
+ },
+ "beethoven-op18-4-4": {
+  "distintividad": 6.009781683189008,
+  "distintividad_hermanas": 1.812336345261199,
+  "placer_cheung": -0.5142774382718566,
+  "u_invertida": -0.0006881442326637569
+ },
+ "beethoven-op2-1-1": {
+  "distintividad": 6.345461191708094,
+  "distintividad_hermanas": 2.7385489198313477,
+  "placer_cheung": -0.5718714496652194,
+  "u_invertida": -7.475076006460529e-06
+ },
+ "beethoven-op2-1-3": {
+  "distintividad": 5.809272472312754,
+  "distintividad_hermanas": 2.7993645779282144,
+  "placer_cheung": -0.4459602394480935,
+  "u_invertida": -0.006259238289983944
+ },
+ "beethoven-op2-1-4": {
+  "distintividad": 6.523544089284593,
+  "distintividad_hermanas": 2.9113020269684484,
+  "placer_cheung": -0.544802214687996,
+  "u_invertida": -0.18095328124384485
+ },
+ "beethoven-op49-1-1": {
+  "distintividad": 6.295005007721451,
+  "distintividad_hermanas": 1.8033523168940606,
+  "placer_cheung": -0.45216957391851575,
+  "u_invertida": -0.254997852121612
+ },
+ "beethoven-op49-1-2": {
+  "distintividad": 6.354371354759391,
+  "distintividad_hermanas": 1.842986213526342,
+  "placer_cheung": -0.45835814118671364,
+  "u_invertida": -0.011553961176782254
+ },
+ "beethoven-op49-2-1": {
+  "distintividad": 6.019480184776227,
+  "distintividad_hermanas": 1.6704253728641258,
+  "placer_cheung": -0.4759120178317905,
+  "u_invertida": -0.33351810441144536
+ },
+ "beethoven-op49-2-2": {
+  "distintividad": 6.816927213015916,
+  "distintividad_hermanas": 1.8529590743944577,
+  "placer_cheung": -0.5149739682520812,
+  "u_invertida": -0.00011339345227527248
+ },
+ "beethoven-op69-1": {
+  "distintividad": 6.21555264575621,
+  "distintividad_hermanas": 1.3918257847875644,
+  "placer_cheung": -0.5178187424459638,
+  "u_invertida": -0.01614118253788493
+ },
+ "beethoven-op69-3": {
+  "distintividad": 5.604964691907681,
+  "distintividad_hermanas": 1.308908876898675,
+  "placer_cheung": -0.38175311800082284,
+  "u_invertida": -0.01269204608047788
+ },
+ "beethoven-op69-scherzo": {
+  "distintividad": 5.927852088392526,
+  "distintividad_hermanas": 1.240177534822502,
+  "placer_cheung": -0.6127920688931653,
+  "u_invertida": -0.14316747529852336
+ },
+ "beethoven-op79-1": {
+  "distintividad": 5.749868587260694,
+  "distintividad_hermanas": 2.735245154458887,
+  "placer_cheung": -0.5092176286698471,
+  "u_invertida": -0.28319541549992594
+ },
+ "beethoven-op79-2": {
+  "distintividad": 7.1106188439723175,
+  "distintividad_hermanas": 3.002413327626092,
+  "placer_cheung": -0.6083337051329917,
+  "u_invertida": -0.5321371667656772
+ },
+ "beethoven-op79-vivace": {
+  "distintividad": 7.2125963956632,
+  "distintividad_hermanas": 2.9867840556388265,
+  "placer_cheung": -0.5409265982844853,
+  "u_invertida": -0.029511278173090603
+ },
+ "brahms-op118-2": {
+  "distintividad": 7.36910464687686,
+  "distintividad_hermanas": 0.0,
+  "placer_cheung": -0.7893860339264754,
+  "u_invertida": -0.5086095364250108
+ },
+ "brahms-op39-10": {
+  "distintividad": 5.713948380022955,
+  "distintividad_hermanas": 0.9904761904761905,
+  "placer_cheung": -0.41378430015720846,
+  "u_invertida": -0.011692130887202449
+ },
+ "brahms-op39-15": {
+  "distintividad": 7.587731203531466,
+  "distintividad_hermanas": 0.9945054945054945,
+  "placer_cheung": -0.4849122379996364,
+  "u_invertida": -0.04261335750547231
+ },
+ "burgmuller-op100-1": {
+  "distintividad": 5.331350121464437,
+  "distintividad_hermanas": 3.6637799986803405,
+  "placer_cheung": -0.40988851303784357,
+  "u_invertida": -0.023316506622667932
+ },
+ "burgmuller-op100-10": {
+  "distintividad": 5.493580234589702,
+  "distintividad_hermanas": 3.6887925263521932,
+  "placer_cheung": -0.47003668602952003,
+  "u_invertida": -0.2063520966095912
+ },
+ "burgmuller-op100-11": {
+  "distintividad": 7.276123903749384,
+  "distintividad_hermanas": 4.060011900529008,
+  "placer_cheung": -0.43015402895029436,
+  "u_invertida": -0.37722930563983276
+ },
+ "burgmuller-op100-12": {
+  "distintividad": 5.61773225584609,
+  "distintividad_hermanas": 3.8028549040859483,
+  "placer_cheung": -0.5078532375401404,
+  "u_invertida": -0.014244684960006821
+ },
+ "burgmuller-op100-13": {
+  "distintividad": 5.958132188602775,
+  "distintividad_hermanas": 3.9242859365992855,
+  "placer_cheung": -0.4203282140676747,
+  "u_invertida": -0.4017641219778134
+ },
+ "burgmuller-op100-14": {
+  "distintividad": 6.800573063037106,
+  "distintividad_hermanas": 4.012455368218281,
+  "placer_cheung": -0.6452646209780715,
+  "u_invertida": -0.0941678564984432
+ },
+ "burgmuller-op100-15": {
+  "distintividad": 5.228037806365423,
+  "distintividad_hermanas": 4.020569113212169,
+  "placer_cheung": -0.4124236570714236,
+  "u_invertida": -0.033639701189808364
+ },
+ "burgmuller-op100-16": {
+  "distintividad": 6.246631269594074,
+  "distintividad_hermanas": 3.8348846667402525,
+  "placer_cheung": -0.5266700922883089,
+  "u_invertida": -0.09555133266782667
+ },
+ "burgmuller-op100-17": {
+  "distintividad": 7.424699789507149,
+  "distintividad_hermanas": 4.121110303424566,
+  "placer_cheung": -0.5756124738803284,
+  "u_invertida": -0.01732052297243421
+ },
+ "burgmuller-op100-18": {
+  "distintividad": 7.347154625674729,
+  "distintividad_hermanas": 4.101010466554864,
+  "placer_cheung": -0.5122377285466411,
+  "u_invertida": -0.013223709881637714
+ },
+ "burgmuller-op100-2": {
+  "distintividad": 7.119188355262378,
+  "distintividad_hermanas": 3.951730838886783,
+  "placer_cheung": -0.44699386912235634,
+  "u_invertida": -0.0007957143924936103
+ },
+ "burgmuller-op100-3": {
+  "distintividad": 7.291307060439258,
+  "distintividad_hermanas": 4.111661286161196,
+  "placer_cheung": -0.6928362786392476,
+  "u_invertida": -0.445581994776282
+ },
+ "burgmuller-op100-4": {
+  "distintividad": 6.416906992387321,
+  "distintividad_hermanas": 3.9086415942479413,
+  "placer_cheung": -0.5818684777330076,
+  "u_invertida": -0.5457150634120994
+ },
+ "burgmuller-op100-5": {
+  "distintividad": 5.1666971329759095,
+  "distintividad_hermanas": 3.5124953161982315,
+  "placer_cheung": -0.38269840808055433,
+  "u_invertida": -0.11390260710331575
+ },
+ "burgmuller-op100-6": {
+  "distintividad": 6.182282139116,
+  "distintividad_hermanas": 3.823173727981044,
+  "placer_cheung": -0.7201234881579811,
+  "u_invertida": -0.2195183472566384
+ },
+ "burgmuller-op100-7": {
+  "distintividad": 6.951913025691505,
+  "distintividad_hermanas": 4.088385554315456,
+  "placer_cheung": -0.5070474561738527,
+  "u_invertida": -0.11443411955494648
+ },
+ "burgmuller-op100-8": {
+  "distintividad": 6.9563871404045825,
+  "distintividad_hermanas": 4.033750582255286,
+  "placer_cheung": -0.7197918433384078,
+  "u_invertida": -0.3054203531794431
+ },
+ "burgmuller-op100-9": {
+  "distintividad": 6.953591911744109,
+  "distintividad_hermanas": 4.045839664638509,
+  "placer_cheung": -0.43860429458829575,
+  "u_invertida": -0.02483391153427593
+ },
+ "chaikovski-op37-1": {
+  "distintividad": 7.538081334736911,
+  "distintividad_hermanas": 1.5740882468908757,
+  "placer_cheung": -0.8259605318807576,
+  "u_invertida": -0.07848442738114245
+ },
+ "chaikovski-op37-2": {
+  "distintividad": 7.334501169822814,
+  "distintividad_hermanas": 1.5763170198543675,
+  "placer_cheung": -0.8215916249512832,
+  "u_invertida": -0.12438938085165646
+ },
+ "chaikovski-op37-8": {
+  "distintividad": 6.925122708633716,
+  "distintividad_hermanas": 1.55781898372317,
+  "placer_cheung": -0.7271533512454115,
+  "u_invertida": -0.6905230256235902
+ },
+ "chaikovski-op39-1": {
+  "distintividad": 7.7234994560037045,
+  "distintividad_hermanas": 1.5799873763430468,
+  "placer_cheung": -1.1620784463827263,
+  "u_invertida": -3.1007384279860437
+ },
+ "chaikovski-op39-16": {
+  "distintividad": 6.741343663738738,
+  "distintividad_hermanas": 1.5739734897321451,
+  "placer_cheung": -0.5608932712595418,
+  "u_invertida": -0.015569775353425068
+ },
+ "chaikovski-op39-5": {
+  "distintividad": 7.681983778345216,
+  "distintividad_hermanas": 1.584962500721156,
+  "placer_cheung": -0.4770895605449328,
+  "u_invertida": -0.014822543137775403
+ },
+ "chopin-op10-12": {
+  "distintividad": 7.491071668956302,
+  "distintividad_hermanas": 0.0,
+  "placer_cheung": -0.8155865539056317,
+  "u_invertida": -0.4337864782002177
+ },
+ "chopin-op28-15": {
+  "distintividad": 4.849937850760994,
+  "distintividad_hermanas": 2.499374410341093,
+  "placer_cheung": -0.5241292217707026,
+  "u_invertida": -0.0252638305654649
+ },
+ "chopin-op28-16": {
+  "distintividad": 5.1411416591917,
+  "distintividad_hermanas": 3.0231968170700543,
+  "placer_cheung": -0.27780439413087366,
+  "u_invertida": -0.23445037088391119
+ },
+ "chopin-op28-17": {
+  "distintividad": 6.49645095596499,
+  "distintividad_hermanas": 3.037144559913985,
+  "placer_cheung": -0.5224449067304477,
+  "u_invertida": -0.5790458063944917
+ },
+ "chopin-op28-20": {
+  "distintividad": 7.741029358653942,
+  "distintividad_hermanas": 3.321928094887362,
+  "placer_cheung": -0.8577891918457191,
+  "u_invertida": -0.9620621004837587
+ },
+ "chopin-op28-23": {
+  "distintividad": 6.431274436775405,
+  "distintividad_hermanas": 3.125140946292985,
+  "placer_cheung": -0.5107323319294742,
+  "u_invertida": -0.15249016766623605
+ },
+ "chopin-op28-24": {
+  "distintividad": 5.960963662024165,
+  "distintividad_hermanas": 2.9963275152944977,
+  "placer_cheung": -0.6671199663802285,
+  "u_invertida": -0.027392125949185452
+ },
+ "chopin-op28-3": {
+  "distintividad": 6.472608546562716,
+  "distintividad_hermanas": 3.216626745676434,
+  "placer_cheung": -0.6455531468634327,
+  "u_invertida": -0.48678710277342124
+ },
+ "chopin-op28-4": {
+  "distintividad": 7.564181523408897,
+  "distintividad_hermanas": 3.3126688356281027,
+  "placer_cheung": -0.9395541318156639,
+  "u_invertida": -2.1858579325269103
+ },
+ "chopin-op28-6": {
+  "distintividad": 3.6232324411402144,
+  "distintividad_hermanas": 2.210314560267004,
+  "placer_cheung": -0.2936166884464147,
+  "u_invertida": -0.08265803513863286
+ },
+ "chopin-op28-9": {
+  "distintividad": 7.771770881864112,
+  "distintividad_hermanas": 3.321928094887362,
+  "placer_cheung": -0.7040201056863693,
+  "u_invertida": -0.8951735528888105
+ },
+ "chopin-op33-1": {
+  "distintividad": 7.734180157852254,
+  "distintividad_hermanas": 1.0,
+  "placer_cheung": -0.6583951309578392,
+  "u_invertida": -0.021971635444315813
+ },
+ "chopin-op6-1": {
+  "distintividad": 7.7280207024175445,
+  "distintividad_hermanas": 1.0,
+  "placer_cheung": -0.8420399187647807,
+  "u_invertida": -0.7028134334789189
+ },
+ "chopin-op64-1": {
+  "distintividad": 5.27304851966259,
+  "distintividad_hermanas": 0.9435364041604755,
+  "placer_cheung": -0.6439398221102822,
+  "u_invertida": -0.29741744468222
+ },
+ "chopin-op66": {
+  "distintividad": 6.71269921560141,
+  "distintividad_hermanas": 0.0,
+  "placer_cheung": -0.5214898904122724,
+  "u_invertida": -0.07572566718507008
+ },
+ "chopin-op69-2": {
+  "distintividad": 7.081398444977838,
+  "distintividad_hermanas": 0.976551724137931,
+  "placer_cheung": -0.6005691384984463,
+  "u_invertida": -0.12060113362511726
+ },
+ "chopin-op72-1": {
+  "distintividad": 7.008696782265326,
+  "distintividad_hermanas": 1.5014902203763703,
+  "placer_cheung": -0.7175488044609802,
+  "u_invertida": -1.7352059231412669
+ },
+ "chopin-op9-1": {
+  "distintividad": 7.029518453879579,
+  "distintividad_hermanas": 1.525532279199126,
+  "placer_cheung": -0.5462470948542554,
+  "u_invertida": -0.1793382019806726
+ },
+ "chopin-op9-2": {
+  "distintividad": 7.131786105047187,
+  "distintividad_hermanas": 1.5401372201695303,
+  "placer_cheung": -0.4968505134721483,
+  "u_invertida": -0.1925689199398947
+ },
+ "clementi-op36": {
+  "distintividad": 5.48375977040801,
+  "distintividad_hermanas": 1.3976536737794616,
+  "placer_cheung": -0.35773567056357425,
+  "u_invertida": -0.0937791203634733
+ },
+ "clementi-op36-2": {
+  "distintividad": 6.237947673682731,
+  "distintividad_hermanas": 1.4745420781453165,
+  "placer_cheung": -0.5384843047500507,
+  "u_invertida": -1.6551855460132474
+ },
+ "clementi-op36-3": {
+  "distintividad": 5.919846392159265,
+  "distintividad_hermanas": 1.3715872565101057,
+  "placer_cheung": -0.5145709317259128,
+  "u_invertida": -0.06811692544508952
+ },
+ "dvorak-op75-1": {
+  "distintividad": 7.712844118078909,
+  "distintividad_hermanas": 1.993939393939394,
+  "placer_cheung": -0.7655542672664247,
+  "u_invertida": -0.14386234620978125
+ },
+ "dvorak-op75-2": {
+  "distintividad": 7.02926691403962,
+  "distintividad_hermanas": 1.9977703455964326,
+  "placer_cheung": -0.6641314030209726,
+  "u_invertida": -0.4299547173833073
+ },
+ "dvorak-op75-3": {
+  "distintividad": 7.695942992265768,
+  "distintividad_hermanas": 1.9973118279569892,
+  "placer_cheung": -0.6886285719821557,
+  "u_invertida": -0.34853891397198467
+ },
+ "dvorak-op75-4": {
+  "distintividad": 7.792984831076849,
+  "distintividad_hermanas": 1.9990366088631986,
+  "placer_cheung": -0.41079209934273164,
+  "u_invertida": -0.4115786541168697
+ },
+ "grieg-op12-7": {
+  "distintividad": 7.465959890810449,
+  "distintividad_hermanas": 1.564445967736616,
+  "placer_cheung": -0.6834673685965885,
+  "u_invertida": -0.1321317423616806
+ },
+ "grieg-op54-3": {
+  "distintividad": 6.700229089990059,
+  "distintividad_hermanas": 1.5419196249717428,
+  "placer_cheung": -0.7590410921086442,
+  "u_invertida": -0.49175247887185974
+ },
+ "grieg-op65-6": {
+  "distintividad": 7.0334841500644165,
+  "distintividad_hermanas": 1.5776904141316754,
+  "placer_cheung": -0.6336360233795675,
+  "u_invertida": -0.23388377309186645
+ },
+ "grieg-op73-7": {
+  "distintividad": 7.204431054082266,
+  "distintividad_hermanas": 0.0,
+  "placer_cheung": -0.7048981021693694,
+  "u_invertida": -0.1597423877413354
+ },
+ "handel-hwv361-1": {
+  "distintividad": 7.621428480791131,
+  "distintividad_hermanas": 2.7769635070671765,
+  "placer_cheung": -0.9959378188783079,
+  "u_invertida": -1.7311736150413377
+ },
+ "handel-hwv361-2": {
+  "distintividad": 6.546131040250106,
+  "distintividad_hermanas": 2.678776008044773,
+  "placer_cheung": -0.41080541982795016,
+  "u_invertida": -0.476946232422141
+ },
+ "handel-hwv361-4": {
+  "distintividad": 5.930211989175179,
+  "distintividad_hermanas": 2.485233494793911,
+  "placer_cheung": -0.478361921507056,
+  "u_invertida": -0.09278558004807946
+ },
+ "handel-hwv370-1": {
+  "distintividad": 6.033423535898162,
+  "distintividad_hermanas": 2.4739024443977122,
+  "placer_cheung": -0.5131418719410198,
+  "u_invertida": -0.752678869884485
+ },
+ "handel-hwv370-2": {
+  "distintividad": 6.3810196432186235,
+  "distintividad_hermanas": 2.606453813520946,
+  "placer_cheung": -0.5146487352621929,
+  "u_invertida": -0.12859271180782741
+ },
+ "handel-hwv370-3": {
+  "distintividad": 6.369006653730743,
+  "distintividad_hermanas": 2.5110288637388614,
+  "placer_cheung": -0.3729486900445876,
+  "u_invertida": -0.011042407351873467
+ },
+ "handel-hwv370-4": {
+  "distintividad": 6.387989426543635,
+  "distintividad_hermanas": 2.542010385304755,
+  "placer_cheung": -0.4818399030889382,
+  "u_invertida": -0.10989014775052394
+ },
+ "haydn-hobxvi27-1": {
+  "distintividad": 6.3683183131543855,
+  "distintividad_hermanas": 1.4384147699825278,
+  "placer_cheung": -0.46376593234922564,
+  "u_invertida": -0.002358980880930329
+ },
+ "haydn-hobxvi27-2": {
+  "distintividad": 6.931596674184351,
+  "distintividad_hermanas": 1.5140918290940413,
+  "placer_cheung": -0.6092177977096559,
+  "u_invertida": -0.13831173622290402
+ },
+ "haydn-hobxvi27-3": {
+  "distintividad": 6.543031994452959,
+  "distintividad_hermanas": 1.4434134180055624,
+  "placer_cheung": -0.43366148730731247,
+  "u_invertida": -0.03775344500456695
+ },
+ "haydn-hobxvi28-1": {
+  "distintividad": 6.290939609410396,
+  "distintividad_hermanas": 1.420854888953852,
+  "placer_cheung": -0.46525240710741816,
+  "u_invertida": -2.2572549038095305e-05
+ },
+ "haydn-hobxvi28-2": {
+  "distintividad": 6.091697163435776,
+  "distintividad_hermanas": 1.3482126815291313,
+  "placer_cheung": -0.5632747896259878,
+  "u_invertida": -0.17861965373069844
+ },
+ "haydn-hobxvi28-3": {
+  "distintividad": 6.807112109126352,
+  "distintividad_hermanas": 1.4760639177132047,
+  "placer_cheung": -0.5250845548976752,
+  "u_invertida": -0.0255133918494473
+ },
+ "haydn-op76-2-1": {
+  "distintividad": 6.061085119208457,
+  "distintividad_hermanas": 2.5845786239234125,
+  "placer_cheung": -0.41339856426265953,
+  "u_invertida": -0.016032019325038425
+ },
+ "haydn-op76-2-2": {
+  "distintividad": 5.919447490857607,
+  "distintividad_hermanas": 2.486792532816071,
+  "placer_cheung": -0.38709728118884534,
+  "u_invertida": -0.012949037969405575
+ },
+ "haydn-op76-2-3": {
+  "distintividad": 5.572652215736718,
+  "distintividad_hermanas": 2.3305490736718033,
+  "placer_cheung": -0.5229453561717332,
+  "u_invertida": -0.48375122951842797
+ },
+ "haydn-op76-2-4": {
+  "distintividad": 6.771839610216696,
+  "distintividad_hermanas": 2.72973437755892,
+  "placer_cheung": -0.48731317495081444,
+  "u_invertida": -0.1260896139719624
+ },
+ "haydn-op76-3-1": {
+  "distintividad": 7.072772652026777,
+  "distintividad_hermanas": 2.857221073806038,
+  "placer_cheung": -0.5072203189124415,
+  "u_invertida": -0.08647226035211587
+ },
+ "haydn-op76-3-2": {
+  "distintividad": 6.885979586951352,
+  "distintividad_hermanas": 2.8034121475074407,
+  "placer_cheung": -0.5059654340333551,
+  "u_invertida": -0.21553512835631827
+ },
+ "haydn-op76-3-3": {
+  "distintividad": 7.266141578509385,
+  "distintividad_hermanas": 2.8801417971012597,
+  "placer_cheung": -0.6908068421332353,
+  "u_invertida": -0.13405888021815082
+ },
+ "haydn-op76-3-4": {
+  "distintividad": 5.542266875212032,
+  "distintividad_hermanas": 2.393048835907331,
+  "placer_cheung": -0.37573115501175175,
+  "u_invertida": -0.012481632043473951
+ },
+ "kuhlau-op20-1-1": {
+  "distintividad": 5.3143187441878865,
+  "distintividad_hermanas": 1.3202990709673872,
+  "placer_cheung": -0.4450802678055439,
+  "u_invertida": -0.17672647892044951
+ },
+ "kuhlau-op20-1-2": {
+  "distintividad": 7.207000766970405,
+  "distintividad_hermanas": 1.567941823634818,
+  "placer_cheung": -0.7323545397798357,
+  "u_invertida": -0.08311238846188987
+ },
+ "kuhlau-op20-1-3": {
+  "distintividad": 5.208744062500996,
+  "distintividad_hermanas": 1.336455393146534,
+  "placer_cheung": -0.40507836028818944,
+  "u_invertida": -0.30279649733654634
+ },
+ "mendelssohn-op102-3": {
+  "distintividad": 6.267092432731252,
+  "distintividad_hermanas": 2.470513631484407,
+  "placer_cheung": -0.4806713182915102,
+  "u_invertida": -0.0013018090597177114
+ },
+ "mendelssohn-op19-5": {
+  "distintividad": 6.401981757723625,
+  "distintividad_hermanas": 2.488570446424978,
+  "placer_cheung": -0.5219958629252254,
+  "u_invertida": -0.15683412446259942
+ },
+ "mendelssohn-op19-6": {
+  "distintividad": 6.965955800668429,
+  "distintividad_hermanas": 2.523521812325839,
+  "placer_cheung": -0.8490313942966794,
+  "u_invertida": -1.5666784322744858
+ },
+ "mendelssohn-op30-6": {
+  "distintividad": 6.581752808925936,
+  "distintividad_hermanas": 2.4486378154549753,
+  "placer_cheung": -0.5052130548821084,
+  "u_invertida": -0.03145798787535846
+ },
+ "mendelssohn-op53-5": {
+  "distintividad": 6.807658566337891,
+  "distintividad_hermanas": 2.484557752490207,
+  "placer_cheung": -0.5766544001460754,
+  "u_invertida": -0.27833507902834626
+ },
+ "mendelssohn-op85-1": {
+  "distintividad": 7.726251331373355,
+  "distintividad_hermanas": 2.5674998494156034,
+  "placer_cheung": -1.1034339758510148,
+  "u_invertida": -2.458799943167373
+ },
+ "mozart-k331-menuetto": {
+  "distintividad": 5.918804006138653,
+  "distintividad_hermanas": 1.9423780758900573,
+  "placer_cheung": -0.49101086362882307,
+  "u_invertida": -0.051328893338630936
+ },
+ "mozart-k331-tema": {
+  "distintividad": 7.604945725150184,
+  "distintividad_hermanas": 2.3059600310151067,
+  "placer_cheung": -0.5426919735043062,
+  "u_invertida": -0.02765196267458966
+ },
+ "mozart-k379-adagio": {
+  "distintividad": 7.439186658578111,
+  "distintividad_hermanas": 1.5336209875518745,
+  "placer_cheung": -0.6230432431177282,
+  "u_invertida": -0.15338611597987417
+ },
+ "mozart-k379-allegro": {
+  "distintividad": 7.0350861336782815,
+  "distintividad_hermanas": 1.5349533566983304,
+  "placer_cheung": -0.5216866274274687,
+  "u_invertida": -0.006291474097588228
+ },
+ "mozart-k379-tema": {
+  "distintividad": 6.771023170340499,
+  "distintividad_hermanas": 1.5311355463976497,
+  "placer_cheung": -0.4961155433180247,
+  "u_invertida": -0.03454926669265697
+ },
+ "mozart-k387-1": {
+  "distintividad": 6.243869526601708,
+  "distintividad_hermanas": 2.569767389207152,
+  "placer_cheung": -0.4889700520898573,
+  "u_invertida": -0.1730967611003545
+ },
+ "mozart-k387-2": {
+  "distintividad": 6.8474271447898545,
+  "distintividad_hermanas": 2.7200689726184977,
+  "placer_cheung": -0.6378232427342649,
+  "u_invertida": -0.1925989860037261
+ },
+ "mozart-k387-3": {
+  "distintividad": 6.073548339414094,
+  "distintividad_hermanas": 2.607357459719535,
+  "placer_cheung": -0.38758648421134706,
+  "u_invertida": -0.2745998197877377
+ },
+ "mozart-k387-4": {
+  "distintividad": 6.543190033434992,
+  "distintividad_hermanas": 2.657859757475535,
+  "placer_cheung": -0.5219615024962212,
+  "u_invertida": -0.058343443807345616
+ },
+ "mozart-k421-1": {
+  "distintividad": 6.859073626361481,
+  "distintividad_hermanas": 2.7237876795123466,
+  "placer_cheung": -0.5380092696512679,
+  "u_invertida": -0.006947503709057855
+ },
+ "mozart-k421-2": {
+  "distintividad": 7.301853933530235,
+  "distintividad_hermanas": 2.879868041447461,
+  "placer_cheung": -0.7255153926046576,
+  "u_invertida": -0.004515385232292489
+ },
+ "mozart-k421-3": {
+  "distintividad": 7.438884727622755,
+  "distintividad_hermanas": 2.8972132151285055,
+  "placer_cheung": -0.6772895539997307,
+  "u_invertida": -0.4363398333920829
+ },
+ "mozart-k421-4": {
+  "distintividad": 6.688064270469669,
+  "distintividad_hermanas": 2.7173298952035627,
+  "placer_cheung": -0.47873441860525945,
+  "u_invertida": -0.0010631548080132947
+ },
+ "mozart-k478-1": {
+  "distintividad": 6.697605792315771,
+  "distintividad_hermanas": 1.4353184015980591,
+  "placer_cheung": -0.4814882043590587,
+  "u_invertida": -0.0193491627774373
+ },
+ "mozart-k478-2": {
+  "distintividad": 5.309428213028086,
+  "distintividad_hermanas": 1.1773926642665427,
+  "placer_cheung": -0.34507101923845696,
+  "u_invertida": -0.0764633817435
+ },
+ "mozart-k478-3": {
+  "distintividad": 6.383197218165017,
+  "distintividad_hermanas": 1.4452867854267122,
+  "placer_cheung": -0.49202767560131355,
+  "u_invertida": -0.49224636282405937
+ },
+ "mozart-k545-1": {
+  "distintividad": 5.503167610755324,
+  "distintividad_hermanas": 1.8866870725169038,
+  "placer_cheung": -0.5617403676989926,
+  "u_invertida": -0.42788247552948755
+ },
+ "mozart-k545-2": {
+  "distintividad": 5.94330084380624,
+  "distintividad_hermanas": 2.037574348035358,
+  "placer_cheung": -0.4527102685241489,
+  "u_invertida": -0.006126613053815484
+ },
+ "mozart-k545-3": {
+  "distintividad": 6.043271118363242,
+  "distintividad_hermanas": 2.1120429391848754,
+  "placer_cheung": -0.47118516116845816,
+  "u_invertida": -0.18441287507198306
+ },
+ "schubert-d899-1": {
+  "distintividad": 6.3733835982485605,
+  "distintividad_hermanas": 2.4720378840262156,
+  "placer_cheung": -0.5759517747215077,
+  "u_invertida": -0.15592139769850102
+ },
+ "schubert-d899-2": {
+  "distintividad": 4.705716600899461,
+  "distintividad_hermanas": 2.2278310777418513,
+  "placer_cheung": -0.4630717337609514,
+  "u_invertida": -0.08843938206073225
+ },
+ "schubert-d899-3": {
+  "distintividad": 6.549242900770246,
+  "distintividad_hermanas": 2.455579762054397,
+  "placer_cheung": -0.43575945912507785,
+  "u_invertida": -0.004421607608364838
+ },
+ "schubert-d899-4": {
+  "distintividad": 6.609048266747656,
+  "distintividad_hermanas": 2.6052049776882735,
+  "placer_cheung": -0.5533399375382294,
+  "u_invertida": -0.40373487679963366
+ },
+ "schubert-d935-1": {
+  "distintividad": 6.682335709626577,
+  "distintividad_hermanas": 2.610802127663331,
+  "placer_cheung": -0.43882462394431665,
+  "u_invertida": -0.0001235941996612361
+ },
+ "schubert-d935-2": {
+  "distintividad": 6.819925445036339,
+  "distintividad_hermanas": 2.616518167481237,
+  "placer_cheung": -0.5415391322364158,
+  "u_invertida": -0.19541219822544562
+ },
+ "schubert-d935-3": {
+  "distintividad": 6.53882252429192,
+  "distintividad_hermanas": 2.6810342167904233,
+  "placer_cheung": -0.5392978200070528,
+  "u_invertida": -0.03712656635581137
+ },
+ "schubert-d935-4": {
+  "distintividad": 5.78125068996493,
+  "distintividad_hermanas": 2.456521532818928,
+  "placer_cheung": -0.4631667087613885,
+  "u_invertida": -0.01822543048857945
+ },
+ "schumann-op15-1": {
+  "distintividad": 7.872873959315454,
+  "distintividad_hermanas": 2.807354922057604,
+  "placer_cheung": -0.7943460011168575,
+  "u_invertida": -0.15062340850913924
+ },
+ "schumann-op15-2": {
+  "distintividad": 7.1653663780419,
+  "distintividad_hermanas": 2.7787250652068884,
+  "placer_cheung": -0.6019813292560985,
+  "u_invertida": -0.037920096305153424
+ },
+ "schumann-op15-3": {
+  "distintividad": 5.613861313050597,
+  "distintividad_hermanas": 2.7726326998353823,
+  "placer_cheung": -0.597534977136586,
+  "u_invertida": -0.08158097662608027
+ },
+ "schumann-op15-4": {
+  "distintividad": 7.54809623611304,
+  "distintividad_hermanas": 2.6897078632340747,
+  "placer_cheung": -0.7897759542849228,
+  "u_invertida": -0.12668999588158472
+ },
+ "schumann-op15-5": {
+  "distintividad": 6.795390650655245,
+  "distintividad_hermanas": 2.761058625761308,
+  "placer_cheung": -0.450139787090989,
+  "u_invertida": -0.5667311110038041
+ },
+ "schumann-op15-6": {
+  "distintividad": 7.444708032010515,
+  "distintividad_hermanas": 2.7968286062681305,
+  "placer_cheung": -0.6694291670454072,
+  "u_invertida": -0.008424350373966093
+ },
+ "schumann-op15-7": {
+  "distintividad": 7.40119334496837,
+  "distintividad_hermanas": 2.78500855334252,
+  "placer_cheung": -0.7784405753670389,
+  "u_invertida": -0.20880169221200764
+ },
+ "schumann-op68-1": {
+  "distintividad": 6.676760963856557,
+  "distintividad_hermanas": 4.133946212172492,
+  "placer_cheung": -0.3729694844804212,
+  "u_invertida": -0.015012208500984288
+ },
+ "schumann-op68-10": {
+  "distintividad": 7.06947964514151,
+  "distintividad_hermanas": 4.255219283905047,
+  "placer_cheung": -0.6012794623808001,
+  "u_invertida": -0.5852019476008498
+ },
+ "schumann-op68-11": {
+  "distintividad": 7.0049424596738445,
+  "distintividad_hermanas": 4.219042599245123,
+  "placer_cheung": -0.6730377240224017,
+  "u_invertida": -0.20970677219916536
+ },
+ "schumann-op68-12": {
+  "distintividad": 6.1012480005825696,
+  "distintividad_hermanas": 4.115413480072808,
+  "placer_cheung": -0.5985058782743702,
+  "u_invertida": -0.2683418354781597
+ },
+ "schumann-op68-13": {
+  "distintividad": 6.7114487065323996,
+  "distintividad_hermanas": 4.164030181193142,
+  "placer_cheung": -0.5730361478130174,
+  "u_invertida": -0.002309542535005531
+ },
+ "schumann-op68-14": {
+  "distintividad": 7.6276032219261065,
+  "distintividad_hermanas": 4.314015137419509,
+  "placer_cheung": -0.6657160365327338,
+  "u_invertida": -0.054410455946160285
+ },
+ "schumann-op68-16": {
+  "distintividad": 5.875677543297463,
+  "distintividad_hermanas": 4.030847620957775,
+  "placer_cheung": -0.4900833217101704,
+  "u_invertida": -0.001890304803974162
+ },
+ "schumann-op68-18": {
+  "distintividad": 5.858870329852041,
+  "distintividad_hermanas": 4.001783752733752,
+  "placer_cheung": -0.514082081694528,
+  "u_invertida": -0.006299516359421336
+ },
+ "schumann-op68-2": {
+  "distintividad": 6.568435279146015,
+  "distintividad_hermanas": 3.970869768585638,
+  "placer_cheung": -0.47794742222456454,
+  "u_invertida": -0.005518379735227583
+ },
+ "schumann-op68-25": {
+  "distintividad": 7.326795156431424,
+  "distintividad_hermanas": 4.2397251116220716,
+  "placer_cheung": -0.568945611485331,
+  "u_invertida": -0.032416006304210924
+ },
+ "schumann-op68-26": {
+  "distintividad": 6.704495270021962,
+  "distintividad_hermanas": 4.133465073870996,
+  "placer_cheung": -0.5979614507927924,
+  "u_invertida": -0.06772725654517878
+ },
+ "schumann-op68-3": {
+  "distintividad": 5.883083171218021,
+  "distintividad_hermanas": 3.9090551965955824,
+  "placer_cheung": -0.36526687143113706,
+  "u_invertida": -0.21787962944178968
+ },
+ "schumann-op68-32": {
+  "distintividad": 6.666231921520806,
+  "distintividad_hermanas": 4.151544741044022,
+  "placer_cheung": -0.6048228764401952,
+  "u_invertida": -0.5193262693825125
+ },
+ "schumann-op68-36": {
+  "distintividad": 4.4255633709038635,
+  "distintividad_hermanas": 3.6847876714081016,
+  "placer_cheung": -0.49735277699304176,
+  "u_invertida": -0.1700274726261197
+ },
+ "schumann-op68-4": {
+  "distintividad": 5.7003496854348805,
+  "distintividad_hermanas": 3.8412081578149504,
+  "placer_cheung": -0.49575343756968593,
+  "u_invertida": -0.6015427346241784
+ },
+ "schumann-op68-5": {
+  "distintividad": 5.566902508037029,
+  "distintividad_hermanas": 3.9374610359959594,
+  "placer_cheung": -0.5764636395211424,
+  "u_invertida": -0.051755845131550605
+ },
+ "schumann-op68-6": {
+  "distintividad": 7.229080467206994,
+  "distintividad_hermanas": 4.166996048812993,
+  "placer_cheung": -0.6656936486720548,
+  "u_invertida": -0.36231318757215375
+ },
+ "schumann-op68-7": {
+  "distintividad": 7.32666753423176,
+  "distintividad_hermanas": 4.274622067377252,
+  "placer_cheung": -0.5237408948332746,
+  "u_invertida": -0.008462884324874355
+ },
+ "schumann-op68-8": {
+  "distintividad": 6.770944373323073,
+  "distintividad_hermanas": 4.165903415381692,
+  "placer_cheung": -0.6332506509203712,
+  "u_invertida": -0.12663907055704016
+ },
+ "schumann-op68-9": {
+  "distintividad": 7.55192084268865,
+  "distintividad_hermanas": 4.289342319017004,
+  "placer_cheung": -0.7637373579990037,
+  "u_invertida": -0.3514855962863117
+ }
+}

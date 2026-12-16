@@ -1,0 +1,184 @@
+# Plan de la Romanza «El eco que responde distinto» (examen, encargo lento-chelo, versión m28).
+# Método 2.4 «canon» (version_metodo = 2). Plan modelo: artefactos/plan-lento.toml.
+# Validar: python herramientas/validar_plan.py examen/obras/m28/lento-chelo/plan.toml
+
+[obra]
+titulo = "Romanza «El eco que responde distinto»"
+slug = "lento-chelo"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "re menor"
+compas = "6/8"
+tempo = 50
+unidad_tempo = "4."
+anacrusa = false
+duracion_min = 1.72
+compases_totales = 43                # 1,72 min × 50 ÷ 2 pulsos por compás (forma.compases)
+recurso_firma = "Apoyatura cromática en el culminante de cada frase (Fa♯→Sol, Sol♯→La, Do♯→Re)"
+modo = "autonomo"
+version_metodo = 2                   # m28: método 2.4 «canon» (proc.version)
+
+[concepto]
+imagen = "Un eco que responde distinto"
+narrativa = """
+El violonchelo canta y, en cada nota larga, el piano le devuelve el eco de la frase, pero nunca igual: el eco
+cambia un intervalo, el registro o la dirección. En B, en Fa mayor, se invierten los papeles: el piano canta y el
+violonchelo es el eco, y en la segunda frase el eco ya no tiene sitio y se solapa. En el regreso el eco se acerca
+cada vez más hasta alcanzar a la voz: en el clímax los dos cantan a la vez su apoyatura cromática (el violonchelo
+Do♯→Re, el piano Sol♯→La) sobre la sexta aumentada. En la coda, el último eco responde con Sol♮: lo que era
+extraño se ha vuelto propio, y la romanza se cierra en paz.
+"""
+promesa = "El Sol♯ (♯4̂), apoyatura cromática del culminante del antecedente (c. 7, Sol♯–La sobre i6), sembrado como nota sin su acorde. Se reinterpreta: en B es la sensible de La en la vuelta a re (c. 27, viio7/V sobre el pedal de La); en el clímax es la nota de la sexta aumentada (c. 35, Si♭–Sol♯, color firma, una vez); en la coda el eco del piano lo cambia por Sol♮ (c. 40, iv): el eco responde distinto (tema.promesa)"
+linea_fondo = "A: La3 (5̂) repetido, del que salta una 6.ª a contratiempo a Fa4, Sol4 y La4 (las notas del salto suben frase a frase); cima del tema Si♭4 con su Sol♯–La (c. 7 y 15). B (piano): La5 repetido que cae a Do5; cima de B Re6 con su Do♯ (c. 20 y 23). A′: la línea sube desde la cima del tema por cromatismo (Sol♯–La–Si♭–Do–Do♯) hasta Re5 (clímax, c. 35); el descenso 2̂–1̂ (Mi4–Re4) se guarda para la CAP del c. 38 y la coda (mel.linea-fondo, mel.cima)"
+
+[motivo]
+descripcion = "Célula de 4 notas en un compás: el La3 (5̂) repetido tres veces (negra, corchea, negra) y un salto de 6.ª ascendente a contratiempo, a una corchea (Fa4), que vuelve por grados en el compás siguiente (Mi4–Re4, negras con puntillo). La nota del salto sube de frase en frase (Fa4, Sol4, La4) y en el consecuente cae en la cima Si♭4 con la apoyatura cromática Sol♯–La. Derivadas: el eco (la misma nota repetida con el salto hacia abajo o cerrado a 3.ª), el tema de B (la célula invertida en Fa mayor: La5 repetido que cae una 6.ª a Do5), la retransición (la cabeza sola en dos eslabones, el segundo con el salto a Sol♯), el ascenso cromático al clímax (Sol♯–La–Si♭ del tema, continuado Do–Do♯–Re) y la coda (cabeza y cola, con el eco en Sol♮)"
+ritmo = "negra – corchea – negra – corchea (salto) | negra con puntillo – negra con puntillo"
+
+[climax]
+compas = 35                          # clim.sitio: en el regreso del tema (81 %), con coda de 5 c. (12 %) que lo descarga
+descripcion = "Clímax textural (clim.tipo; el último del catálogo fue armónico con napolitana): el eco alcanza a la voz. El violonchelo sube por la línea cromática Sol♯–La–Si♭–Do–Do♯ desde la cima del tema (c. 34) hasta Re5 (c. 35, cima nueva, una 4.ª sobre la del tema) y el piano, en estrecho, canta a la vez su Sol♯–La en 8.as agudas: dos apoyaturas cromáticas simultáneas sobre la sexta aumentada alemana (Si♭ en 8.as en el bajo), el color firma, una sola vez (arm.color-lento). ff solo aquí. Se gana con la subida del tema desde el c. 33 (frase de 3 c. + el regreso entero desde el c. 29, ~17 s), la textura que se abre a dos octavas y el bajo que baja Fa–Re–Si♭ en contrario con el vc (clim.ganar). La figura de corcheas sigue meciendo en la m.i. (clim.caracter). Descarga: Cad64–V–V7–i en tres compases, con el eco del piano bajando por encima"
+
+# ----------------------------------------------------------------------------
+# SECCIONES
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción de un compás: la figura del piano sola"
+inicio = 1
+fin = 1
+tonalidad = "re menor"
+cadencia_final = "-"
+tension = 1
+armonia = "i"
+melodia = "piano"
+textura = "piano solo: el arpegio de corcheas de la m.i. (bajo, 5.ª, 10.ª y vuelta); la m.d., un La4 tenido que baja a Sol4, el halo en el que entrará el eco"
+dinamica = "pp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "arpegio"
+duo = "un compás de figura sobre re2; la m.d. tiene La4–Sol4 encima: oblicuo"
+
+[[secciones]]
+id = "A"
+funcion = "exposición del tema: período 8 + 8 (antecedente con semicadencia frigia; consecuente que repite el primer miembro y cierra con CAI en 3̂, puerta a Fa mayor)"
+inicio = 2
+fin = 17
+tonalidad = "re menor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "i | v6 VI | iv | V7 | i | i6 | iv6 V | SC:V | i | v6 VI | iv | V7 | i6 | i | iv6 V | CAI:i"
+melodia = "cello"
+textura = "vc cantabile en la cuerda La (La3–La4). Piano: la m.i., el arpegio mecido de corcheas con el bajo en las dos negras con puntillo (bajo, 5.ª, 10.ª; una figura toda la sección); la m.d. (Fa4–La5), el eco: en las notas largas del vc (c. 3, 5, 9) contesta con la célula (la nota repetida y el salto, hacia abajo), y donde el vc repite su La3 lleva una línea por grados propia (c. 2, 4, 6–8; piano.voz-interior). En el consecuente (c. 10–17), el cambio de rep.inmediata: el mismo bajo y la misma armonía, y la m.d. a dos voces (3.as y 6.as) con una voz superior que se mueve por grados contra el vc"
+dinamica = "p dolce; oleada a mf hacia la cima del c. 7, vuelve a p; mp en el consecuente con su oleada al c. 15"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "sol1"
+tipo = "grados"
+duo = "c. 2–5: bajada de lamento re–do–si♭–sol–la (i–v6–VI–iv–V7) bajo la nota repetida del vc (oblicuo: el vc se queda en La3 o Si♭3 mientras el bajo baja) y en 10.as con la vuelta por grados (Mi4–Re4 sobre do–si♭, c. 3). c. 6–9: re–fa (i–i6) bajo la nota repetida y el salto a la cima; si♭–la a la semicadencia (el 5 desde VI, frigio). c. 10–13: repite el bloque con su bajo. c. 14–17: el cambio colocado: fa–re en lugar de re–fa bajo la misma melodía (i6–i), y si♭–la–re a la CAI"
+
+[[secciones]]
+id = "B"
+funcion = "contraste (forma.b-lento): oración de 4 + 4 en la relativa con el piano cantando; primera frase a la semicadencia, segunda comprimida (sin la nota larga) a la CAP en Fa"
+inicio = 18
+fin = 25
+tonalidad = "fa mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I | I6 | vi | IV V7 | I6 | IV | IV V7 | CAP:I"
+melodia = "piano"
+textura = "contraste por textura y portador: el piano canta el tema de B en la m.d. (Do5–Re6), la célula en mayor con la 4.ª abierta a 6.ª; la m.i. deja el arpegio: bajo en corchea y acorde de negra en el registro medio, Do3–La3, en cada pulso (una figura de pulso, quieta); el vc es la segunda línea que canta (mel.contracanto): notas largas en el tenor (La3–Fa4) mientras el piano se mueve y, cuando el piano se queda (c. 19, 21), el eco, ahora del vc, que contesta la célula invertida. En la segunda frase (c. 22–25) el eco ya no cabe: el vc contesta en el mismo compás, solapado"
+dinamica = "mp con calore; crescendo a mf en el c. 20 y en el c. 23; p subito en la cadencia del c. 25"
+sorpresa = "La segunda frase de B se comprime (4 c. sin la nota larga) y el eco del vc se solapa con el piano: el primer estrecho, que anuncia el clímax"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "fa2"
+grave = "la1"
+tipo = "mixto"
+duo = "pedal de fa2 dos compases (bajo.quietud: se mueve el eco del vc en c. 19) y luego 3.as y grados: fa–re–si♭–do (vi, ii6, V) a la semicadencia; en la segunda frase la1–si♭1–re2–do2–fa2 (I6, IV, vi, V7, I): el bajo cambia bajo la cabeza que repite (c. 22 frente a c. 18)"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición sobre el pedal de La: el vc liquida la cabeza del tema en dos eslabones (el tercero, roto); la m.d. sube cromáticamente La–Si♭–Si–Do♯ hacia el Re del regreso"
+inicio = 26
+fin = 28
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "i64 | viio7/V | SC:V7"
+melodia = "cello"
+textura = "pedal de La en 8.as en la m.i., con la figura de corcheas de A que vuelve encima (anticipa el regreso); la m.d., la cumbre del arpegio canta la línea cromática La4–Si♭4–Si4–Do♯5 (la técnica de Mozart K. 379; investigación, rasgo 4); el vc, la cabeza del tema dos veces y rota"
+dinamica = "p, crescendo a mf, diminuendo y poco rit. al final del c. 28"
+
+[secciones.bajo]
+salida = "la1"
+meta = "la1"
+grave = "la1"
+tipo = "pedal"
+duo = "pedal de dominante de 3 c.; el vc sube en secuencia encima (La3–Re4–Mi4, Si3–Mi4–Fa4, Do♯4–Mi4): oblicuo; la capa que se mueve, la línea cromática de la m.d."
+
+[[secciones]]
+id = "Ap"
+funcion = "regreso del tema (rep.regreso) con el clímax: el primer miembro de A, literal en el vc (c. 29–33 = c. 2–6), con otro bajo y otra textura; desde el c. 34, otra continuación: la línea sube por cromatismo al clímax y cierra con la CAP; 8 + 2 (extensión cadencial)"
+inicio = 29
+fin = 38
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "i | ii/o6 i6 | ii/o7 | V7 V42 | i6 | i iv6 | Al6 (clímax; color firma) | Cad64 V | V7 | CAP:i"
+melodia = "cello"
+textura = "vc en la cuerda La, como en A, más intenso (mf → ff; clave de tenor en c. 34–37). Piano: la figura cambia (rep.regreso, la textura primero): la m.i., el bajo en 8.as en cada negra con puntillo y, entre medias, una voz de tenor por grados (Mi–Re–Mi, Si♭–La–Si♭, Si♭–Do–Re–Do…, en 10.as y en contrario con el vc); la m.d. hace el eco en estrecho, a medio compás del vc y no en su nota larga (c. 29, 33). Clímax (c. 35): el vc en Re5 sobre la Al6; el piano toma el Sol♯ en la voz superior y lo resuelve a La en el 6/4"
+dinamica = "mf, crescendo por oleadas desde el c. 33; ff solo en el c. 35; diminuendo a p en la CAP del c. 38"
+sorpresa = "El eco alcanza a la voz: en el c. 35 el piano y el vc cantan a la vez sus apoyaturas cromáticas sobre la sexta aumentada"
+cambia = "debajo del primer miembro literal (c. 29–33): el bajo (re–sol–fa–mi–la en lugar de re–do–si♭–sol–la: el lamento deja paso a ii°6–i6–ii°7–V7, la armonía que sale de él) y la textura (el arpegio de A pasa a bajo en 8.as en el tiempo con una voz de tenor por grados; el eco del piano se adelanta al medio compás, en estrecho). Desde el c. 33, el bajo fa–re–si♭–la en contrario con la línea cromática del vc lleva al clímax (Al6) en vez de a la semicadencia. Elegido entre dos particellas: J2 2–0 frente a la que calcaba el bajo de A (tematico.md)"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "la1"
+tipo = "mixto"
+duo = "c. 29–32: re–sol–fa–mi–la en 8.as y en el tiempo (sube una 4.ª y baja por grados a la dominante), en 10.as y oblicuo con la nota repetida del vc; c. 33–38: fa–re–si♭–la en contrario con la línea cromática del vc hasta el clímax (Re5 sobre si♭), y la–la–re a la CAP (5–1 desde el 6/4)"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda sobre pedal de tónica: la cabeza y la cola del tema, el último eco (con Sol♮) y el cierre plagal"
+inicio = 39
+fin = 43
+tonalidad = "re menor"
+cadencia_final = "PL"
+tension = 2
+armonia = "i | iv64 | V7/iv | iv64 | PL:i"
+melodia = "cello"
+textura = "pedal de Re en la m.i. con la figura de A, más clara (la textura más clara de la obra, tex.curva); la m.d.: el último eco, en el agudo, cambia el Sol♯ por Sol♮ (c. 40) y luego toma la cabeza del tema (c. 41) mientras el vc se queda en Re4; el vc cierra con 3̂–2̂–1̂ (c. 42–43)"
+dinamica = "p, morendo hasta pp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de tónica de 5 c.; encima el vc y el eco del piano se alternan: oblicuo"
+
+# ----------------------------------------------------------------------------
+# REGISTRO DE LICENCIAS (proc.licencia)
+# ----------------------------------------------------------------------------
+
+[[licencias]]
+compas = 27
+regla = "armonía frente al plan (el bajo no es la fundamental de viio7/V)"
+justificacion = "pedal de dominante (La1) en la retransición (tipo = pedal): la 7.ª disminuida de V (Sol♯–Si–Re–Fa) suena sobre el La tenido; el analizador busca la fundamental en el bajo"
+
+
+
+[[licencias]]
+compas = 32
+regla = "armonía frente al plan (V7 sin la sensible en el primer pulso)"
+justificacion = "el Fa4 del vc es la apoyatura del tema sobre V7 (Fa → Mi); el Do♯ entra con la resolución (Re5 → Do♯5 en la m.d., la 7.ª del ii°7 que resuelve) para no hacer la tríada aumentada La–Do♯–Fa en el tiempo, como pidió G1 en la ronda 2"

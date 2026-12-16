@@ -1,0 +1,4942 @@
+[
+ {
+  "id": "bach-air",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.8238104242134864,
+   "tramos": 1,
+   "motivo_literal": 0.13445378151260504,
+   "compas_transportado": 0.13333333333333333,
+   "motivo_variado": 0.3445378151260504,
+   "lz_complejidad": 4.00264815379522,
+   "zlib_razon": 0.31046312178387653,
+   "ritmo_compas_repetido": 0.25,
+   "repeticion_nota": 0.08771929824561403
+  },
+  "despues": {
+   "posicion": 1.214819783829758,
+   "tramos": 2,
+   "motivo_literal": 0.5310497080188008,
+   "compas_transportado": 0.6071428571428572,
+   "motivo_variado": 0.10561173621991168,
+   "lz_complejidad": 3.328535377857639,
+   "zlib_razon": 0.2689003436426117,
+   "ritmo_compas_repetido": 0.625,
+   "repeticion_nota": 0.07843582179865366
+  }
+ },
+ {
+  "id": "dvorak-op75-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9049401663704071,
+   "tramos": 5,
+   "motivo_literal": 0.05376955903271693,
+   "compas_transportado": 0.21826923076923077,
+   "motivo_variado": 0.11335720148051351,
+   "lz_complejidad": 4.0199564284212395,
+   "zlib_razon": 0.4605593383583199,
+   "ritmo_compas_repetido": 0.7875,
+   "repeticion_nota": 0.2062275769268471
+  },
+  "despues": {
+   "posicion": 0.9052229399386513,
+   "tramos": 5,
+   "motivo_literal": 0.05376955903271693,
+   "compas_transportado": 0.21826923076923077,
+   "motivo_variado": 0.11335720148051351,
+   "lz_complejidad": 4.0199564284212395,
+   "zlib_razon": 0.4605593383583199,
+   "ritmo_compas_repetido": 0.7875,
+   "repeticion_nota": 0.2062275769268471
+  }
+ },
+ {
+  "id": "schubert-ungarische",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.8319122726102237,
+   "tramos": 4,
+   "motivo_literal": 0.5326767357428408,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.2637752916700661,
+   "lz_complejidad": 2.763992380007423,
+   "zlib_razon": 0.24751489249780936,
+   "ritmo_compas_repetido": 0.9479166666666666,
+   "repeticion_nota": 0.21933037423273782
+  },
+  "despues": {
+   "posicion": 1.8678782283890454,
+   "tramos": 5,
+   "motivo_literal": 0.5337044138043567,
+   "compas_transportado": 0.48333333333333334,
+   "motivo_variado": 0.2782471240923554,
+   "lz_complejidad": 2.760128507954997,
+   "zlib_razon": 0.24532023373723608,
+   "ritmo_compas_repetido": 0.9416666666666667,
+   "repeticion_nota": 0.18372876219610762
+  }
+ },
+ {
+  "id": "beethoven-op69-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1281072126029907,
+   "tramos": 21,
+   "motivo_literal": 0.3177904178534362,
+   "compas_transportado": 0.21522300450871878,
+   "motivo_variado": 0.23316796054417718,
+   "lz_complejidad": 3.113154765171788,
+   "zlib_razon": 0.34718855163446316,
+   "ritmo_compas_repetido": 0.615249433106576,
+   "repeticion_nota": 0.06241391257345114
+  },
+  "despues": {
+   "posicion": 1.1281072126029907,
+   "tramos": 21,
+   "motivo_literal": 0.3177904178534362,
+   "compas_transportado": 0.21522300450871878,
+   "motivo_variado": 0.23316796054417718,
+   "lz_complejidad": 3.113154765171788,
+   "zlib_razon": 0.34718855163446316,
+   "ritmo_compas_repetido": 0.615249433106576,
+   "repeticion_nota": 0.06241391257345114
+  }
+ },
+ {
+  "id": "mozart-k379-adagio",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.009950737342125,
+   "tramos": 1,
+   "motivo_literal": 0.0,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.09090909090909091,
+   "lz_complejidad": 3.9909247465337705,
+   "zlib_razon": 0.41697416974169743,
+   "ritmo_compas_repetido": 0.46153846153846156,
+   "repeticion_nota": 0.25925925925925924
+  },
+  "despues": {
+   "posicion": 1.009950737342125,
+   "tramos": 1,
+   "motivo_literal": 0.0,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.09090909090909091,
+   "lz_complejidad": 3.9909247465337705,
+   "zlib_razon": 0.41697416974169743,
+   "ritmo_compas_repetido": 0.46153846153846156,
+   "repeticion_nota": 0.25925925925925924
+  }
+ },
+ {
+  "id": "mozart-k379-allegro",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1835496225854243,
+   "tramos": 10,
+   "motivo_literal": 0.26607920331916,
+   "compas_transportado": 0.3654945054945055,
+   "motivo_variado": 0.27689955780748027,
+   "lz_complejidad": 3.171379476313029,
+   "zlib_razon": 0.3796431608244854,
+   "ritmo_compas_repetido": 0.7999267399267399,
+   "repeticion_nota": 0.24189862429152514
+  },
+  "despues": {
+   "posicion": 1.1835496225854243,
+   "tramos": 10,
+   "motivo_literal": 0.26607920331916,
+   "compas_transportado": 0.3654945054945055,
+   "motivo_variado": 0.27689955780748027,
+   "lz_complejidad": 3.171379476313029,
+   "zlib_razon": 0.3796431608244854,
+   "ritmo_compas_repetido": 0.7999267399267399,
+   "repeticion_nota": 0.24189862429152514
+  }
+ },
+ {
+  "id": "mozart-k379-tema",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2823526164235919,
+   "tramos": 8,
+   "motivo_literal": 0.6661869175266518,
+   "compas_transportado": 0.7378168432444748,
+   "motivo_variado": 0.14659515519290967,
+   "lz_complejidad": 2.714280361419538,
+   "zlib_razon": 0.24984345185240645,
+   "ritmo_compas_repetido": 0.962594696969697,
+   "repeticion_nota": 0.1250658476450819
+  },
+  "despues": {
+   "posicion": 1.2823526164235919,
+   "tramos": 8,
+   "motivo_literal": 0.6661869175266518,
+   "compas_transportado": 0.7378168432444748,
+   "motivo_variado": 0.14659515519290967,
+   "lz_complejidad": 2.714280361419538,
+   "zlib_razon": 0.24984345185240645,
+   "ritmo_compas_repetido": 0.962594696969697,
+   "repeticion_nota": 0.1250658476450819
+  }
+ },
+ {
+  "id": "mozart-k478-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1136963571882235,
+   "tramos": 25,
+   "motivo_literal": 0.3491490221691395,
+   "compas_transportado": 0.3600765900765901,
+   "motivo_variado": 0.23556913813095015,
+   "lz_complejidad": 3.0467523361970987,
+   "zlib_razon": 0.35395780392198495,
+   "ritmo_compas_repetido": 0.6600714285714285,
+   "repeticion_nota": 0.21855387326213147
+  },
+  "despues": {
+   "posicion": 1.1136963571882235,
+   "tramos": 25,
+   "motivo_literal": 0.3491490221691395,
+   "compas_transportado": 0.3600765900765901,
+   "motivo_variado": 0.23556913813095015,
+   "lz_complejidad": 3.0467523361970987,
+   "zlib_razon": 0.35395780392198495,
+   "ritmo_compas_repetido": 0.6600714285714285,
+   "repeticion_nota": 0.21855387326213147
+  }
+ },
+ {
+  "id": "mozart-k478-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7082718849740359,
+   "tramos": 2,
+   "motivo_literal": 0.5013978494623657,
+   "compas_transportado": 0.13523809523809524,
+   "motivo_variado": 0.2958064516129032,
+   "lz_complejidad": 3.0729628317782103,
+   "zlib_razon": 0.23853607366501295,
+   "ritmo_compas_repetido": 0.7370689655172413,
+   "repeticion_nota": 0.02533909409639834
+  },
+  "despues": {
+   "posicion": 0.7082718849740359,
+   "tramos": 2,
+   "motivo_literal": 0.5013978494623657,
+   "compas_transportado": 0.13523809523809524,
+   "motivo_variado": 0.2958064516129032,
+   "lz_complejidad": 3.0729628317782103,
+   "zlib_razon": 0.23853607366501295,
+   "ritmo_compas_repetido": 0.7370689655172413,
+   "repeticion_nota": 0.02533909409639834
+  }
+ },
+ {
+  "id": "mozart-k478-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9573776734376815,
+   "tramos": 12,
+   "motivo_literal": 0.33850300766268127,
+   "compas_transportado": 0.26412985162985164,
+   "motivo_variado": 0.31505722290603133,
+   "lz_complejidad": 3.0169498858645167,
+   "zlib_razon": 0.34884638728702577,
+   "ritmo_compas_repetido": 0.7818795787545787,
+   "repeticion_nota": 0.17293635227797405
+  },
+  "despues": {
+   "posicion": 0.9573776734376815,
+   "tramos": 12,
+   "motivo_literal": 0.33850300766268127,
+   "compas_transportado": 0.26412985162985164,
+   "motivo_variado": 0.31505722290603133,
+   "lz_complejidad": 3.0169498858645167,
+   "zlib_razon": 0.34884638728702577,
+   "ritmo_compas_repetido": 0.7818795787545787,
+   "repeticion_nota": 0.17293635227797405
+  }
+ },
+ {
+  "id": "bach-bwv1017-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.6219288302127308,
+   "tramos": 3,
+   "motivo_literal": 0.11671126969967291,
+   "compas_transportado": 0.1111111111111111,
+   "motivo_variado": 0.3619536128456735,
+   "lz_complejidad": 3.870889920783415,
+   "zlib_razon": 0.3825970642694844,
+   "ritmo_compas_repetido": 0.7291666666666666,
+   "repeticion_nota": 0.054748941318814276
+  },
+  "despues": {
+   "posicion": 0.59681697572357,
+   "tramos": 4,
+   "motivo_literal": 0.11802125715280345,
+   "compas_transportado": 0.08333333333333333,
+   "motivo_variado": 0.3324408193903527,
+   "lz_complejidad": 3.8924546607795123,
+   "zlib_razon": 0.37539988665420176,
+   "ritmo_compas_repetido": 0.65625,
+   "repeticion_nota": 0.047234545495283546
+  }
+ },
+ {
+  "id": "bach-bwv1017-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7007457335257247,
+   "tramos": 6,
+   "motivo_literal": 0.21897063240510908,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.5005070888442408,
+   "lz_complejidad": 3.5941532051858958,
+   "zlib_razon": 0.2877070070841553,
+   "ritmo_compas_repetido": 0.20833333333333334,
+   "repeticion_nota": 0.05723559183191629
+  },
+  "despues": {
+   "posicion": 0.7007457335257247,
+   "tramos": 6,
+   "motivo_literal": 0.21897063240510908,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.5005070888442408,
+   "lz_complejidad": 3.5941532051858958,
+   "zlib_razon": 0.2877070070841553,
+   "ritmo_compas_repetido": 0.20833333333333334,
+   "repeticion_nota": 0.05723559183191629
+  }
+ },
+ {
+  "id": "bach-bwv1017-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.877253910606227,
+   "tramos": 3,
+   "motivo_literal": 0.2389248382279741,
+   "compas_transportado": 0.3238095238095238,
+   "motivo_variado": 0.49146570927281136,
+   "lz_complejidad": 3.2439030420652046,
+   "zlib_razon": 0.3696289459755512,
+   "ritmo_compas_repetido": 0.8958333333333334,
+   "repeticion_nota": 0.030857487922705314
+  },
+  "despues": {
+   "posicion": 0.877253910606227,
+   "tramos": 3,
+   "motivo_literal": 0.2389248382279741,
+   "compas_transportado": 0.3238095238095238,
+   "motivo_variado": 0.49146570927281136,
+   "lz_complejidad": 3.2439030420652046,
+   "zlib_razon": 0.3696289459755512,
+   "ritmo_compas_repetido": 0.8958333333333334,
+   "repeticion_nota": 0.030857487922705314
+  }
+ },
+ {
+  "id": "bach-bwv1017-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.8162192811582414,
+   "tramos": 7,
+   "motivo_literal": 0.38370632731427146,
+   "compas_transportado": 0.17342009267475106,
+   "motivo_variado": 0.4410233177400197,
+   "lz_complejidad": 3.0672325679976145,
+   "zlib_razon": 0.25595806931769804,
+   "ritmo_compas_repetido": 0.8301759834368531,
+   "repeticion_nota": 0.012482747463825989
+  },
+  "despues": {
+   "posicion": 0.7959697725945422,
+   "tramos": 9,
+   "motivo_literal": 0.36964956250405046,
+   "compas_transportado": 0.13488229430258414,
+   "motivo_variado": 0.4485826377197827,
+   "lz_complejidad": 3.0987074109890598,
+   "zlib_razon": 0.25856146360388665,
+   "ritmo_compas_repetido": 0.8302737520128824,
+   "repeticion_nota": 0.01068346245237148
+  }
+ },
+ {
+  "id": "handel-hwv361-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.8808057444560713,
+   "tramos": 1,
+   "motivo_literal": 0.2543859649122807,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.23684210526315788,
+   "lz_complejidad": 3.7245931266641126,
+   "zlib_razon": 0.29965156794425085,
+   "ritmo_compas_repetido": 0.3125,
+   "repeticion_nota": 0.09565217391304348
+  },
+  "despues": {
+   "posicion": 0.8808057444560713,
+   "tramos": 1,
+   "motivo_literal": 0.2543859649122807,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.23684210526315788,
+   "lz_complejidad": 3.7245931266641126,
+   "zlib_razon": 0.29965156794425085,
+   "ritmo_compas_repetido": 0.3125,
+   "repeticion_nota": 0.09565217391304348
+  }
+ },
+ {
+  "id": "handel-hwv361-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0341961598769813,
+   "tramos": 3,
+   "motivo_literal": 0.4124860619092825,
+   "compas_transportado": 0.08333333333333333,
+   "motivo_variado": 0.38492323692276564,
+   "lz_complejidad": 2.917071440606678,
+   "zlib_razon": 0.2418851608847979,
+   "ritmo_compas_repetido": 0.5416666666666666,
+   "repeticion_nota": 0.03539883294989626
+  },
+  "despues": {
+   "posicion": 1.0341961598769813,
+   "tramos": 3,
+   "motivo_literal": 0.4124860619092825,
+   "compas_transportado": 0.08333333333333333,
+   "motivo_variado": 0.38492323692276564,
+   "lz_complejidad": 2.917071440606678,
+   "zlib_razon": 0.2418851608847979,
+   "ritmo_compas_repetido": 0.5416666666666666,
+   "repeticion_nota": 0.03539883294989626
+  }
+ },
+ {
+  "id": "handel-hwv361-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9978557525430339,
+   "tramos": 4,
+   "motivo_literal": 0.3753526687019686,
+   "compas_transportado": 0.08333333333333333,
+   "motivo_variado": 0.4455299805994616,
+   "lz_complejidad": 2.9819440511025728,
+   "zlib_razon": 0.2693085833539361,
+   "ritmo_compas_repetido": 0.7916666666666667,
+   "repeticion_nota": 0.09747326381412326
+  },
+  "despues": {
+   "posicion": 1.0010319334662798,
+   "tramos": 4,
+   "motivo_literal": 0.3753526687019686,
+   "compas_transportado": 0.08333333333333333,
+   "motivo_variado": 0.4455299805994616,
+   "lz_complejidad": 2.9819440511025728,
+   "zlib_razon": 0.2693085833539361,
+   "ritmo_compas_repetido": 0.7916666666666667,
+   "repeticion_nota": 0.09747326381412326
+  }
+ },
+ {
+  "id": "handel-hwv370-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7174780132553116,
+   "tramos": 3,
+   "motivo_literal": 0.3007535989819454,
+   "compas_transportado": 0.041666666666666664,
+   "motivo_variado": 0.3860185090500051,
+   "lz_complejidad": 3.3124037181195125,
+   "zlib_razon": 0.2884172799919117,
+   "ritmo_compas_repetido": 0.5208333333333334,
+   "repeticion_nota": 0.05641340287009578
+  },
+  "despues": {
+   "posicion": 0.7174780132553116,
+   "tramos": 3,
+   "motivo_literal": 0.3007535989819454,
+   "compas_transportado": 0.041666666666666664,
+   "motivo_variado": 0.3860185090500051,
+   "lz_complejidad": 3.3124037181195125,
+   "zlib_razon": 0.2884172799919117,
+   "ritmo_compas_repetido": 0.5208333333333334,
+   "repeticion_nota": 0.05641340287009578
+  }
+ },
+ {
+  "id": "handel-hwv370-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1554153259808757,
+   "tramos": 2,
+   "motivo_literal": 0.5747106923577512,
+   "compas_transportado": 0.25,
+   "motivo_variado": 0.27873977873977873,
+   "lz_complejidad": 2.6885802180470737,
+   "zlib_razon": 0.2168253968253968,
+   "ritmo_compas_repetido": 0.71875,
+   "repeticion_nota": 0.0540602714515758
+  },
+  "despues": {
+   "posicion": 1.3487857242985548,
+   "tramos": 5,
+   "motivo_literal": 0.7219910195990291,
+   "compas_transportado": 0.45,
+   "motivo_variado": 0.15990033911715099,
+   "lz_complejidad": 2.341580980230099,
+   "zlib_razon": 0.19719053805987943,
+   "ritmo_compas_repetido": 0.7375,
+   "repeticion_nota": 0.04463168741121549
+  }
+ },
+ {
+  "id": "handel-hwv370-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.49359437818362273,
+   "tramos": 1,
+   "motivo_literal": 0.0641025641025641,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.48717948717948717,
+   "lz_complejidad": 3.6351086545602334,
+   "zlib_razon": 0.3415977961432507,
+   "ritmo_compas_repetido": 0.4166666666666667,
+   "repeticion_nota": 0.10256410256410256
+  },
+  "despues": {
+   "posicion": 0.8292656232519786,
+   "tramos": 3,
+   "motivo_literal": 0.35880697569804054,
+   "compas_transportado": 0.30303030303030304,
+   "motivo_variado": 0.36195587358378056,
+   "lz_complejidad": 3.2203677409099574,
+   "zlib_razon": 0.30964411516119733,
+   "ritmo_compas_repetido": 0.5555555555555556,
+   "repeticion_nota": 0.07107104781523386
+  }
+ },
+ {
+  "id": "handel-hwv370-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0196491880459246,
+   "tramos": 3,
+   "motivo_literal": 0.6331834317062761,
+   "compas_transportado": 0.16666666666666666,
+   "motivo_variado": 0.2528935871945147,
+   "lz_complejidad": 2.6491094202417598,
+   "zlib_razon": 0.22827365227603824,
+   "ritmo_compas_repetido": 0.7291666666666666,
+   "repeticion_nota": 0.11811133422579206
+  },
+  "despues": {
+   "posicion": 1.1013648014341773,
+   "tramos": 6,
+   "motivo_literal": 0.6352990721417909,
+   "compas_transportado": 0.14583333333333334,
+   "motivo_variado": 0.23905735421786353,
+   "lz_complejidad": 2.651356422366217,
+   "zlib_razon": 0.22734570599302872,
+   "ritmo_compas_repetido": 0.7083333333333334,
+   "repeticion_nota": 0.12936520762561768
+  }
+ },
+ {
+  "id": "mendelssohn-op19-5",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9776258646063467,
+   "tramos": 7,
+   "motivo_literal": 0.47449138052441525,
+   "compas_transportado": 0.2619047619047619,
+   "motivo_variado": 0.4218926704439023,
+   "lz_complejidad": 2.694767660109579,
+   "zlib_razon": 0.24077777572316236,
+   "ritmo_compas_repetido": 0.8333333333333334,
+   "repeticion_nota": 0.012967687074829932
+  },
+  "despues": {
+   "posicion": 1.044247253431388,
+   "tramos": 9,
+   "motivo_literal": 0.48101957652485017,
+   "compas_transportado": 0.2777777777777778,
+   "motivo_variado": 0.4248213822146842,
+   "lz_complejidad": 2.7360552087131587,
+   "zlib_razon": 0.24318633007669146,
+   "ritmo_compas_repetido": 0.8148148148148148,
+   "repeticion_nota": 0.011470985155195682
+  }
+ },
+ {
+  "id": "mendelssohn-op19-6",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9864980997688897,
+   "tramos": 2,
+   "motivo_literal": 0.4316976127320955,
+   "compas_transportado": 0.32291666666666663,
+   "motivo_variado": 0.2954244031830239,
+   "lz_complejidad": 3.087611798429526,
+   "zlib_razon": 0.3216262239250745,
+   "ritmo_compas_repetido": 0.7020833333333334,
+   "repeticion_nota": 0.09178321678321678
+  },
+  "despues": {
+   "posicion": 0.9864980997688897,
+   "tramos": 2,
+   "motivo_literal": 0.4316976127320955,
+   "compas_transportado": 0.32291666666666663,
+   "motivo_variado": 0.2954244031830239,
+   "lz_complejidad": 3.087611798429526,
+   "zlib_razon": 0.3216262239250745,
+   "ritmo_compas_repetido": 0.7020833333333334,
+   "repeticion_nota": 0.09178321678321678
+  }
+ },
+ {
+  "id": "mendelssohn-op30-6",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2546520043559775,
+   "tramos": 2,
+   "motivo_literal": 0.4782282282282282,
+   "compas_transportado": 0.5576923076923077,
+   "motivo_variado": 0.1288788788788789,
+   "lz_complejidad": 2.8430112682410327,
+   "zlib_razon": 0.3679363707453595,
+   "ritmo_compas_repetido": 0.8928571428571428,
+   "repeticion_nota": 0.21296296296296297
+  },
+  "despues": {
+   "posicion": 1.0080769883856524,
+   "tramos": 3,
+   "motivo_literal": 0.35880500299438606,
+   "compas_transportado": 0.43846153846153846,
+   "motivo_variado": 0.23163191886290882,
+   "lz_complejidad": 3.002733407734661,
+   "zlib_razon": 0.39415010728873623,
+   "ritmo_compas_repetido": 0.7676282051282052,
+   "repeticion_nota": 0.1745014245014245
+  }
+ },
+ {
+  "id": "mendelssohn-op53-5",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9094514331819935,
+   "tramos": 5,
+   "motivo_literal": 0.43443832655351744,
+   "compas_transportado": 0.15,
+   "motivo_variado": 0.20173943593862168,
+   "lz_complejidad": 3.100432976443296,
+   "zlib_razon": 0.28546146997271504,
+   "ritmo_compas_repetido": 0.6,
+   "repeticion_nota": 0.0331837658662786
+  },
+  "despues": {
+   "posicion": 0.9094514331819935,
+   "tramos": 5,
+   "motivo_literal": 0.43443832655351744,
+   "compas_transportado": 0.15,
+   "motivo_variado": 0.20173943593862168,
+   "lz_complejidad": 3.100432976443296,
+   "zlib_razon": 0.28546146997271504,
+   "ritmo_compas_repetido": 0.6,
+   "repeticion_nota": 0.0331837658662786
+  }
+ },
+ {
+  "id": "mendelssohn-op85-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.8096951964007366,
+   "tramos": 2,
+   "motivo_literal": 0.34522629138013755,
+   "compas_transportado": 0.20833333333333331,
+   "motivo_variado": 0.4505677274908044,
+   "lz_complejidad": 3.665758972579566,
+   "zlib_razon": 0.2796487287803481,
+   "ritmo_compas_repetido": 0.6041666666666666,
+   "repeticion_nota": 0.019804701393604296
+  },
+  "despues": {
+   "posicion": 0.8096951964007366,
+   "tramos": 2,
+   "motivo_literal": 0.34522629138013755,
+   "compas_transportado": 0.20833333333333331,
+   "motivo_variado": 0.4505677274908044,
+   "lz_complejidad": 3.665758972579566,
+   "zlib_razon": 0.2796487287803481,
+   "ritmo_compas_repetido": 0.6041666666666666,
+   "repeticion_nota": 0.019804701393604296
+  }
+ },
+ {
+  "id": "mendelssohn-op102-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2822751691160899,
+   "tramos": 5,
+   "motivo_literal": 0.6332660515495657,
+   "compas_transportado": 0.6053571428571428,
+   "motivo_variado": 0.26472438266041387,
+   "lz_complejidad": 2.5360647118442947,
+   "zlib_razon": 0.2646839839207417,
+   "ritmo_compas_repetido": 0.975,
+   "repeticion_nota": 0.09706732110024069
+  },
+  "despues": {
+   "posicion": 1.2822751691160899,
+   "tramos": 5,
+   "motivo_literal": 0.6332660515495657,
+   "compas_transportado": 0.6053571428571428,
+   "motivo_variado": 0.26472438266041387,
+   "lz_complejidad": 2.5360647118442947,
+   "zlib_razon": 0.2646839839207417,
+   "ritmo_compas_repetido": 0.975,
+   "repeticion_nota": 0.09706732110024069
+  }
+ },
+ {
+  "id": "schumann-op15-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.7479388970606207,
+   "tramos": 1,
+   "motivo_literal": 0.7582417582417582,
+   "compas_transportado": 0.8636363636363636,
+   "motivo_variado": 0.15384615384615385,
+   "lz_complejidad": 2.179719603702677,
+   "zlib_razon": 0.21443298969072164,
+   "ritmo_compas_repetido": 0.9545454545454546,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.8310724292740692,
+   "tramos": 1,
+   "motivo_literal": 0.77,
+   "compas_transportado": 0.875,
+   "motivo_variado": 0.18,
+   "lz_complejidad": 2.0933099112067435,
+   "zlib_razon": 0.205607476635514,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schumann-op15-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1336895600309302,
+   "tramos": 2,
+   "motivo_literal": 0.6970637383623777,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.0310336595846264,
+   "lz_complejidad": 2.680527452460126,
+   "zlib_razon": 0.30158452925023527,
+   "ritmo_compas_repetido": 0.84375,
+   "repeticion_nota": 0.07406015037593985
+  },
+  "despues": {
+   "posicion": 1.1336895600309302,
+   "tramos": 2,
+   "motivo_literal": 0.6970637383623777,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.0310336595846264,
+   "lz_complejidad": 2.680527452460126,
+   "zlib_razon": 0.30158452925023527,
+   "ritmo_compas_repetido": 0.84375,
+   "repeticion_nota": 0.07406015037593985
+  }
+ },
+ {
+  "id": "schumann-op15-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1621582540866844,
+   "tramos": 1,
+   "motivo_literal": 0.7230769230769231,
+   "compas_transportado": 0.6,
+   "motivo_variado": 0.2230769230769231,
+   "lz_complejidad": 1.921198396188669,
+   "zlib_razon": 0.19286871961102106,
+   "ritmo_compas_repetido": 0.9,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.5565286324347254,
+   "tramos": 1,
+   "motivo_literal": 0.8627450980392157,
+   "compas_transportado": 0.8695652173913043,
+   "motivo_variado": 0.1111111111111111,
+   "lz_complejidad": 1.6429958334490213,
+   "zlib_razon": 0.16275862068965516,
+   "ritmo_compas_repetido": 0.9565217391304348,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schumann-op15-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 2.0491317191000147,
+   "tramos": 1,
+   "motivo_literal": 0.8269230769230769,
+   "compas_transportado": 0.9375,
+   "motivo_variado": 0.14423076923076922,
+   "lz_complejidad": 2.09454127359043,
+   "zlib_razon": 0.2,
+   "ritmo_compas_repetido": 0.8823529411764706,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 2.0491317191000147,
+   "tramos": 1,
+   "motivo_literal": 0.8269230769230769,
+   "compas_transportado": 0.9375,
+   "motivo_variado": 0.14423076923076922,
+   "lz_complejidad": 2.09454127359043,
+   "zlib_razon": 0.2,
+   "ritmo_compas_repetido": 0.8823529411764706,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schumann-op15-5",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.540813809455649,
+   "tramos": 1,
+   "motivo_literal": 0.8626373626373627,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.12087912087912088,
+   "lz_complejidad": 2.1262240310595906,
+   "zlib_razon": 0.17365269461077845,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.059782608695652176
+  },
+  "despues": {
+   "posicion": 1.540813809455649,
+   "tramos": 1,
+   "motivo_literal": 0.8626373626373627,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.12087912087912088,
+   "lz_complejidad": 2.1262240310595906,
+   "zlib_razon": 0.17365269461077845,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.059782608695652176
+  }
+ },
+ {
+  "id": "schumann-op15-6",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.4185683375349012,
+   "tramos": 1,
+   "motivo_literal": 0.5416666666666666,
+   "compas_transportado": 0.6666666666666666,
+   "motivo_variado": 0.0,
+   "lz_complejidad": 2.7090509710918678,
+   "zlib_razon": 0.3541666666666667,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.15217391304347827
+  },
+  "despues": {
+   "posicion": 1.3182581881957198,
+   "tramos": 2,
+   "motivo_literal": 0.5317028985507246,
+   "compas_transportado": 0.6666666666666666,
+   "motivo_variado": 0.0,
+   "lz_complejidad": 2.8671194961579136,
+   "zlib_razon": 0.35885875054104743,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.1442687747035573
+  }
+ },
+ {
+  "id": "schumann-op15-7",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9696658294816297,
+   "tramos": 1,
+   "motivo_literal": 0.4444444444444444,
+   "compas_transportado": 0.375,
+   "motivo_variado": 0.36666666666666664,
+   "lz_complejidad": 3.1908726958974523,
+   "zlib_razon": 0.32075471698113206,
+   "ritmo_compas_repetido": 0.6875,
+   "repeticion_nota": 0.04597701149425287
+  },
+  "despues": {
+   "posicion": 1.2982524291685944,
+   "tramos": 2,
+   "motivo_literal": 0.7382575757575758,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.1388888888888889,
+   "lz_complejidad": 2.607115291342255,
+   "zlib_razon": 0.2704568143481703,
+   "ritmo_compas_repetido": 0.84375,
+   "repeticion_nota": 0.046536796536796536
+  }
+ },
+ {
+  "id": "schumann-op68-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.5021987853886374,
+   "tramos": 1,
+   "motivo_literal": 0.6911764705882353,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.23529411764705882,
+   "lz_complejidad": 1.83878490508349,
+   "zlib_razon": 0.21929824561403508,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.5021987853886374,
+   "tramos": 1,
+   "motivo_literal": 0.6911764705882353,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.23529411764705882,
+   "lz_complejidad": 1.83878490508349,
+   "zlib_razon": 0.21929824561403508,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schumann-op68-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.5550060518919406,
+   "tramos": 2,
+   "motivo_literal": 0.6296518607442978,
+   "compas_transportado": 0.8920454545454546,
+   "motivo_variado": 0.18867547018807523,
+   "lz_complejidad": 1.9752570021220106,
+   "zlib_razon": 0.2884694458502024,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.5550060518919406,
+   "tramos": 2,
+   "motivo_literal": 0.6296518607442978,
+   "compas_transportado": 0.8920454545454546,
+   "motivo_variado": 0.18867547018807523,
+   "lz_complejidad": 1.9752570021220106,
+   "zlib_razon": 0.2884694458502024,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schumann-op68-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2505832806536952,
+   "tramos": 1,
+   "motivo_literal": 0.5813953488372093,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.313953488372093,
+   "lz_complejidad": 2.4956894890189556,
+   "zlib_razon": 0.2581453634085213,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.2505832806536952,
+   "tramos": 1,
+   "motivo_literal": 0.5813953488372093,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.313953488372093,
+   "lz_complejidad": 2.4956894890189556,
+   "zlib_razon": 0.2581453634085213,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schumann-op68-7",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.4598247858262459,
+   "tramos": 3,
+   "motivo_literal": 0.7254079254079254,
+   "compas_transportado": 0.625,
+   "motivo_variado": 0.11196581196581197,
+   "lz_complejidad": 2.54661417314467,
+   "zlib_razon": 0.28979430379746834,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.0949109177818572
+  },
+  "despues": {
+   "posicion": 1.4598247858262459,
+   "tramos": 3,
+   "motivo_literal": 0.7254079254079254,
+   "compas_transportado": 0.625,
+   "motivo_variado": 0.11196581196581197,
+   "lz_complejidad": 2.54661417314467,
+   "zlib_razon": 0.28979430379746834,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.0949109177818572
+  }
+ },
+ {
+  "id": "schumann-op68-8",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.496253109855274,
+   "tramos": 2,
+   "motivo_literal": 0.826012938372489,
+   "compas_transportado": 0.8125,
+   "motivo_variado": 0.05669050051072523,
+   "lz_complejidad": 2.0579649537236304,
+   "zlib_razon": 0.2260148875757808,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.06779661016949153
+  },
+  "despues": {
+   "posicion": 1.496253109855274,
+   "tramos": 2,
+   "motivo_literal": 0.826012938372489,
+   "compas_transportado": 0.8125,
+   "motivo_variado": 0.05669050051072523,
+   "lz_complejidad": 2.0579649537236304,
+   "zlib_razon": 0.2260148875757808,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.06779661016949153
+  }
+ },
+ {
+  "id": "schumann-op68-10",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.4748633934571387,
+   "tramos": 1,
+   "motivo_literal": 0.5287356321839081,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.28735632183908044,
+   "lz_complejidad": 2.7649198918732933,
+   "zlib_razon": 0.2780487804878049,
+   "ritmo_compas_repetido": 0.8125,
+   "repeticion_nota": 0.4626865671641791
+  },
+  "despues": {
+   "posicion": 1.4748633934571387,
+   "tramos": 1,
+   "motivo_literal": 0.5287356321839081,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.28735632183908044,
+   "lz_complejidad": 2.7649198918732933,
+   "zlib_razon": 0.2780487804878049,
+   "ritmo_compas_repetido": 0.8125,
+   "repeticion_nota": 0.4626865671641791
+  }
+ },
+ {
+  "id": "schumann-op68-18",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2691952034644034,
+   "tramos": 2,
+   "motivo_literal": 0.8794480755265068,
+   "compas_transportado": 0.875,
+   "motivo_variado": 0.012345679012345678,
+   "lz_complejidad": 1.5456736687306454,
+   "zlib_razon": 0.1972568578553616,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.017795319207865947
+  },
+  "despues": {
+   "posicion": 1.2691952034644034,
+   "tramos": 2,
+   "motivo_literal": 0.8794480755265068,
+   "compas_transportado": 0.875,
+   "motivo_variado": 0.012345679012345678,
+   "lz_complejidad": 1.5456736687306454,
+   "zlib_razon": 0.1972568578553616,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.017795319207865947
+  }
+ },
+ {
+  "id": "schumann-op68-26",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2272639932656526,
+   "tramos": 2,
+   "motivo_literal": 0.6397759103641456,
+   "compas_transportado": 0.42857142857142855,
+   "motivo_variado": 0.14985994397759106,
+   "lz_complejidad": 2.743439571485353,
+   "zlib_razon": 0.2812417320751389,
+   "ritmo_compas_repetido": 0.8080357142857143,
+   "repeticion_nota": 0.18522012578616354
+  },
+  "despues": {
+   "posicion": 1.2272639932656526,
+   "tramos": 2,
+   "motivo_literal": 0.6397759103641456,
+   "compas_transportado": 0.42857142857142855,
+   "motivo_variado": 0.14985994397759106,
+   "lz_complejidad": 2.743439571485353,
+   "zlib_razon": 0.2812417320751389,
+   "ritmo_compas_repetido": 0.8080357142857143,
+   "repeticion_nota": 0.18522012578616354
+  }
+ },
+ {
+  "id": "grieg-op46-2-pf",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.291220112175305,
+   "tramos": 2,
+   "motivo_literal": 0.6451271186440678,
+   "compas_transportado": 0.8125,
+   "motivo_variado": 0.16071428571428573,
+   "lz_complejidad": 2.533972473588315,
+   "zlib_razon": 0.3154168526508952,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.291220112175305,
+   "tramos": 2,
+   "motivo_literal": 0.6451271186440678,
+   "compas_transportado": 0.8125,
+   "motivo_variado": 0.16071428571428573,
+   "lz_complejidad": 2.533972473588315,
+   "zlib_razon": 0.3154168526508952,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "grieg-op54-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.6283807637773975,
+   "tramos": 8,
+   "motivo_literal": 0.7428886515466714,
+   "compas_transportado": 0.7734105520718793,
+   "motivo_variado": 0.13112231450286996,
+   "lz_complejidad": 2.0089205092381186,
+   "zlib_razon": 0.20553181693613956,
+   "ritmo_compas_repetido": 0.9090644409937888,
+   "repeticion_nota": 0.07754852732739159
+  },
+  "despues": {
+   "posicion": 1.6283807637773975,
+   "tramos": 8,
+   "motivo_literal": 0.7428886515466714,
+   "compas_transportado": 0.7734105520718793,
+   "motivo_variado": 0.13112231450286996,
+   "lz_complejidad": 2.0089205092381186,
+   "zlib_razon": 0.20553181693613956,
+   "ritmo_compas_repetido": 0.9090644409937888,
+   "repeticion_nota": 0.07754852732739159
+  }
+ },
+ {
+  "id": "grieg-op73-7",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.3424513118883166,
+   "tramos": 7,
+   "motivo_literal": 0.5981164887203368,
+   "compas_transportado": 0.6109010037581466,
+   "motivo_variado": 0.20747655361194425,
+   "lz_complejidad": 2.5068987872285695,
+   "zlib_razon": 0.2955086225388579,
+   "ritmo_compas_repetido": 0.7759026687598116,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.3424513118883166,
+   "tramos": 7,
+   "motivo_literal": 0.5981164887203368,
+   "compas_transportado": 0.6109010037581466,
+   "motivo_variado": 0.20747655361194425,
+   "lz_complejidad": 2.5068987872285695,
+   "zlib_razon": 0.2955086225388579,
+   "ritmo_compas_repetido": 0.7759026687598116,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "chaikovski-op37-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0188813035146433,
+   "tramos": 6,
+   "motivo_literal": 0.5290563168055012,
+   "compas_transportado": 0.5465277777777777,
+   "motivo_variado": 0.2116036956058676,
+   "lz_complejidad": 2.9552838496778486,
+   "zlib_razon": 0.2810603988930723,
+   "ritmo_compas_repetido": 0.7555555555555555,
+   "repeticion_nota": 0.028016051729535554
+  },
+  "despues": {
+   "posicion": 1.0188813035146433,
+   "tramos": 6,
+   "motivo_literal": 0.5290563168055012,
+   "compas_transportado": 0.5465277777777777,
+   "motivo_variado": 0.2116036956058676,
+   "lz_complejidad": 2.9552838496778486,
+   "zlib_razon": 0.2810603988930723,
+   "ritmo_compas_repetido": 0.7555555555555555,
+   "repeticion_nota": 0.028016051729535554
+  }
+ },
+ {
+  "id": "chaikovski-op37-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.4825701788501693,
+   "tramos": 6,
+   "motivo_literal": 0.5744610718493974,
+   "compas_transportado": 0.784356243595374,
+   "motivo_variado": 0.19999695733252873,
+   "lz_complejidad": 2.8174707460904793,
+   "zlib_razon": 0.25919114284076267,
+   "ritmo_compas_repetido": 0.9490740740740741,
+   "repeticion_nota": 0.04588467362073521
+  },
+  "despues": {
+   "posicion": 1.447274942731392,
+   "tramos": 7,
+   "motivo_literal": 0.5494292982192907,
+   "compas_transportado": 0.8113667733232951,
+   "motivo_variado": 0.2051649050287405,
+   "lz_complejidad": 2.845653901579382,
+   "zlib_razon": 0.26700385994179904,
+   "ritmo_compas_repetido": 0.9521221532091098,
+   "repeticion_nota": 0.03773162991119851
+  }
+ },
+ {
+  "id": "chaikovski-op37-8",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1908584025252704,
+   "tramos": 4,
+   "motivo_literal": 0.5578253802391733,
+   "compas_transportado": 0.453125,
+   "motivo_variado": 0.22494811621966795,
+   "lz_complejidad": 2.852609525536348,
+   "zlib_razon": 0.3126489145566609,
+   "ritmo_compas_repetido": 0.828125,
+   "repeticion_nota": 0.18694444444444444
+  },
+  "despues": {
+   "posicion": 1.1908584025252704,
+   "tramos": 4,
+   "motivo_literal": 0.5578253802391733,
+   "compas_transportado": 0.453125,
+   "motivo_variado": 0.22494811621966795,
+   "lz_complejidad": 2.852609525536348,
+   "zlib_razon": 0.3126489145566609,
+   "ritmo_compas_repetido": 0.828125,
+   "repeticion_nota": 0.18694444444444444
+  }
+ },
+ {
+  "id": "chaikovski-op39-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.5462555597087214,
+   "tramos": 1,
+   "motivo_literal": 0.08695652173913043,
+   "compas_transportado": 0.13333333333333333,
+   "motivo_variado": 0.17391304347826086,
+   "lz_complejidad": 3.839661719245795,
+   "zlib_razon": 0.45132743362831856,
+   "ritmo_compas_repetido": 0.6875,
+   "repeticion_nota": 0.1590909090909091
+  },
+  "despues": {
+   "posicion": 0.5462555597087214,
+   "tramos": 1,
+   "motivo_literal": 0.08695652173913043,
+   "compas_transportado": 0.13333333333333333,
+   "motivo_variado": 0.17391304347826086,
+   "lz_complejidad": 3.839661719245795,
+   "zlib_razon": 0.45132743362831856,
+   "ritmo_compas_repetido": 0.6875,
+   "repeticion_nota": 0.1590909090909091
+  }
+ },
+ {
+  "id": "chaikovski-op39-16",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9827055216714228,
+   "tramos": 1,
+   "motivo_literal": 0.6176470588235294,
+   "compas_transportado": 0.782608695652174,
+   "motivo_variado": 0.058823529411764705,
+   "lz_complejidad": 2.6268355786907,
+   "zlib_razon": 0.2919254658385093,
+   "ritmo_compas_repetido": 0.9166666666666666,
+   "repeticion_nota": 0.15942028985507245
+  },
+  "despues": {
+   "posicion": 0.9827055216714228,
+   "tramos": 1,
+   "motivo_literal": 0.6176470588235294,
+   "compas_transportado": 0.782608695652174,
+   "motivo_variado": 0.058823529411764705,
+   "lz_complejidad": 2.6268355786907,
+   "zlib_razon": 0.2919254658385093,
+   "ritmo_compas_repetido": 0.9166666666666666,
+   "repeticion_nota": 0.15942028985507245
+  }
+ },
+ {
+  "id": "chaikovski-op59",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.4564125822778682,
+   "tramos": 8,
+   "motivo_literal": 0.5932566151367766,
+   "compas_transportado": 0.32503434065934067,
+   "motivo_variado": 0.14781693877616897,
+   "lz_complejidad": 2.662397496596053,
+   "zlib_razon": 0.22952932335386522,
+   "ritmo_compas_repetido": 0.5715144230769231,
+   "repeticion_nota": 0.07522416833770608
+  },
+  "despues": {
+   "posicion": 1.4564125822778682,
+   "tramos": 8,
+   "motivo_literal": 0.5932566151367766,
+   "compas_transportado": 0.32503434065934067,
+   "motivo_variado": 0.14781693877616897,
+   "lz_complejidad": 2.662397496596053,
+   "zlib_razon": 0.22952932335386522,
+   "ritmo_compas_repetido": 0.5715144230769231,
+   "repeticion_nota": 0.07522416833770608
+  }
+ },
+ {
+  "id": "chopin-op6-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0816487841841387,
+   "tramos": 4,
+   "motivo_literal": 0.43828278360691536,
+   "compas_transportado": 0.578125,
+   "motivo_variado": 0.24638225204007436,
+   "lz_complejidad": 2.9595171800518023,
+   "zlib_razon": 0.31566525443528914,
+   "ritmo_compas_repetido": 0.796875,
+   "repeticion_nota": 0.045411227388786994
+  },
+  "despues": {
+   "posicion": 1.3415424706460433,
+   "tramos": 7,
+   "motivo_literal": 0.6925501073402472,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.0812157490372014,
+   "lz_complejidad": 2.3938242456750505,
+   "zlib_razon": 0.27757842843251024,
+   "ritmo_compas_repetido": 0.8214285714285714,
+   "repeticion_nota": 0.04500770937745728
+  }
+ },
+ {
+  "id": "chopin-op33-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1166643613085883,
+   "tramos": 3,
+   "motivo_literal": 0.5908538869501784,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.07224423808678851,
+   "lz_complejidad": 2.8192507638245696,
+   "zlib_razon": 0.3276532019608041,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.1166643613085883,
+   "tramos": 3,
+   "motivo_literal": 0.5908538869501784,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.07224423808678851,
+   "lz_complejidad": 2.8192507638245696,
+   "zlib_razon": 0.3276532019608041,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "chopin-op9-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7246733130996041,
+   "tramos": 7,
+   "motivo_literal": 0.3009662365093769,
+   "compas_transportado": 0.3648629148629149,
+   "motivo_variado": 0.19364520013141268,
+   "lz_complejidad": 3.1880595915058394,
+   "zlib_razon": 0.3602211940539156,
+   "ritmo_compas_repetido": 0.48095238095238096,
+   "repeticion_nota": 0.04694974712570749
+  },
+  "despues": {
+   "posicion": 0.7246733130996041,
+   "tramos": 7,
+   "motivo_literal": 0.3009662365093769,
+   "compas_transportado": 0.3648629148629149,
+   "motivo_variado": 0.19364520013141268,
+   "lz_complejidad": 3.1880595915058394,
+   "zlib_razon": 0.3602211940539156,
+   "ritmo_compas_repetido": 0.48095238095238096,
+   "repeticion_nota": 0.04694974712570749
+  }
+ },
+ {
+  "id": "chopin-op72-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9241336073517141,
+   "tramos": 3,
+   "motivo_literal": 0.1602436323366556,
+   "compas_transportado": 0.08611111111111111,
+   "motivo_variado": 0.1629014396456257,
+   "lz_complejidad": 3.55151183486356,
+   "zlib_razon": 0.3664860318248256,
+   "ritmo_compas_repetido": 0.4375,
+   "repeticion_nota": 0.1754794661771406
+  },
+  "despues": {
+   "posicion": 0.9241336073517141,
+   "tramos": 3,
+   "motivo_literal": 0.1602436323366556,
+   "compas_transportado": 0.08611111111111111,
+   "motivo_variado": 0.1629014396456257,
+   "lz_complejidad": 3.55151183486356,
+   "zlib_razon": 0.3664860318248256,
+   "ritmo_compas_repetido": 0.4375,
+   "repeticion_nota": 0.1754794661771406
+  }
+ },
+ {
+  "id": "chopin-op28-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.3515314064294022,
+   "tramos": 1,
+   "motivo_literal": 0.7792207792207793,
+   "compas_transportado": 0.2222222222222222,
+   "motivo_variado": 0.012987012987012988,
+   "lz_complejidad": 1.9948673253725009,
+   "zlib_razon": 0.23380281690140844,
+   "ritmo_compas_repetido": 0.8571428571428571,
+   "repeticion_nota": 0.08108108108108109
+  },
+  "despues": {
+   "posicion": 1.3515314064294022,
+   "tramos": 1,
+   "motivo_literal": 0.7792207792207793,
+   "compas_transportado": 0.2222222222222222,
+   "motivo_variado": 0.012987012987012988,
+   "lz_complejidad": 1.9948673253725009,
+   "zlib_razon": 0.23380281690140844,
+   "ritmo_compas_repetido": 0.8571428571428571,
+   "repeticion_nota": 0.08108108108108109
+  }
+ },
+ {
+  "id": "chopin-op28-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.944293497030578,
+   "tramos": 1,
+   "motivo_literal": 0.2553191489361702,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.10638297872340426,
+   "lz_complejidad": 3.20840562520869,
+   "zlib_razon": 0.3868312757201646,
+   "ritmo_compas_repetido": 0.75,
+   "repeticion_nota": 0.08163265306122448
+  },
+  "despues": {
+   "posicion": 0.944293497030578,
+   "tramos": 1,
+   "motivo_literal": 0.2553191489361702,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.10638297872340426,
+   "lz_complejidad": 3.20840562520869,
+   "zlib_razon": 0.3868312757201646,
+   "ritmo_compas_repetido": 0.75,
+   "repeticion_nota": 0.08163265306122448
+  }
+ },
+ {
+  "id": "chopin-op28-6",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 2.512149903134232,
+   "tramos": 1,
+   "motivo_literal": 0.7741935483870968,
+   "compas_transportado": 0.5625,
+   "motivo_variado": 0.03225806451612903,
+   "lz_complejidad": 1.3139711216661896,
+   "zlib_razon": 0.17766497461928935,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.776595744680851
+  },
+  "despues": {
+   "posicion": 2.512149903134232,
+   "tramos": 1,
+   "motivo_literal": 0.7741935483870968,
+   "compas_transportado": 0.5625,
+   "motivo_variado": 0.03225806451612903,
+   "lz_complejidad": 1.3139711216661896,
+   "zlib_razon": 0.17766497461928935,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.776595744680851
+  }
+ },
+ {
+  "id": "chopin-op28-7",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1175459932689256,
+   "tramos": 1,
+   "motivo_literal": 0.37209302325581395,
+   "compas_transportado": 0.4,
+   "motivo_variado": 0.32558139534883723,
+   "lz_complejidad": 2.684905958205619,
+   "zlib_razon": 0.37037037037037035,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.3888888888888889
+  },
+  "despues": {
+   "posicion": 1.1175459932689256,
+   "tramos": 1,
+   "motivo_literal": 0.37209302325581395,
+   "compas_transportado": 0.4,
+   "motivo_variado": 0.32558139534883723,
+   "lz_complejidad": 2.684905958205619,
+   "zlib_razon": 0.37037037037037035,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.3888888888888889
+  }
+ },
+ {
+  "id": "chopin-op28-15",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.9945043426208662,
+   "tramos": 5,
+   "motivo_literal": 0.5942169704271737,
+   "compas_transportado": 0.6075,
+   "motivo_variado": 0.1635904367390644,
+   "lz_complejidad": 2.1293556811406282,
+   "zlib_razon": 0.21506960061269226,
+   "ritmo_compas_repetido": 0.8375,
+   "repeticion_nota": 0.5218341307814992
+  },
+  "despues": {
+   "posicion": 1.9945043426208662,
+   "tramos": 5,
+   "motivo_literal": 0.5942169704271737,
+   "compas_transportado": 0.6075,
+   "motivo_variado": 0.1635904367390644,
+   "lz_complejidad": 2.1293556811406282,
+   "zlib_razon": 0.21506960061269226,
+   "ritmo_compas_repetido": 0.8375,
+   "repeticion_nota": 0.5218341307814992
+  }
+ },
+ {
+  "id": "chopin-op64-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0293618481287412,
+   "tramos": 8,
+   "motivo_literal": 0.6014926182544401,
+   "compas_transportado": 0.4858173076923077,
+   "motivo_variado": 0.19244108462169024,
+   "lz_complejidad": 2.331364217946939,
+   "zlib_razon": 0.2717535496310973,
+   "ritmo_compas_repetido": 0.9122596153846154,
+   "repeticion_nota": 0.020016382523801717
+  },
+  "despues": {
+   "posicion": 1.0293618481287412,
+   "tramos": 8,
+   "motivo_literal": 0.6014926182544401,
+   "compas_transportado": 0.4858173076923077,
+   "motivo_variado": 0.19244108462169024,
+   "lz_complejidad": 2.331364217946939,
+   "zlib_razon": 0.2717535496310973,
+   "ritmo_compas_repetido": 0.9122596153846154,
+   "repeticion_nota": 0.020016382523801717
+  }
+ },
+ {
+  "id": "chopin-op69-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0726954153688797,
+   "tramos": 9,
+   "motivo_literal": 0.47238142783729387,
+   "compas_transportado": 0.4583333333333333,
+   "motivo_variado": 0.313061829461929,
+   "lz_complejidad": 2.8609122430765392,
+   "zlib_razon": 0.3032675162472955,
+   "ritmo_compas_repetido": 0.9097222222222222,
+   "repeticion_nota": 0.07594868977976126
+  },
+  "despues": {
+   "posicion": 1.0344515611164744,
+   "tramos": 11,
+   "motivo_literal": 0.4670191659081875,
+   "compas_transportado": 0.42613636363636365,
+   "motivo_variado": 0.3107184752097051,
+   "lz_complejidad": 2.8137270086978554,
+   "zlib_razon": 0.3007969127050133,
+   "ritmo_compas_repetido": 0.8806818181818182,
+   "repeticion_nota": 0.06635614841030324
+  }
+ },
+ {
+  "id": "schubert-d899-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1541207753269425,
+   "tramos": 12,
+   "motivo_literal": 0.4149850007198231,
+   "compas_transportado": 0.29305555555555557,
+   "motivo_variado": 0.3056756980117324,
+   "lz_complejidad": 2.787403656015943,
+   "zlib_razon": 0.270245184664881,
+   "ritmo_compas_repetido": 0.8229166666666666,
+   "repeticion_nota": 0.2500088082692
+  },
+  "despues": {
+   "posicion": 1.1541207753269425,
+   "tramos": 12,
+   "motivo_literal": 0.4149850007198231,
+   "compas_transportado": 0.29305555555555557,
+   "motivo_variado": 0.3056756980117324,
+   "lz_complejidad": 2.787403656015943,
+   "zlib_razon": 0.270245184664881,
+   "ritmo_compas_repetido": 0.8229166666666666,
+   "repeticion_nota": 0.2500088082692
+  }
+ },
+ {
+  "id": "schubert-d899-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.235893681706797,
+   "tramos": 17,
+   "motivo_literal": 0.6626464789733462,
+   "compas_transportado": 0.5283287790640732,
+   "motivo_variado": 0.28344000372814304,
+   "lz_complejidad": 2.1004436136189626,
+   "zlib_razon": 0.2112923373744679,
+   "ritmo_compas_repetido": 0.955316742081448,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.235893681706797,
+   "tramos": 17,
+   "motivo_literal": 0.6626464789733462,
+   "compas_transportado": 0.5283287790640732,
+   "motivo_variado": 0.28344000372814304,
+   "lz_complejidad": 2.1004436136189626,
+   "zlib_razon": 0.2112923373744679,
+   "ritmo_compas_repetido": 0.955316742081448,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schubert-d899-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.194407723935671,
+   "tramos": 7,
+   "motivo_literal": 0.7149419819776123,
+   "compas_transportado": 0.19047619047619047,
+   "motivo_variado": 0.25260268735623875,
+   "lz_complejidad": 2.1818242602865316,
+   "zlib_razon": 0.16542061539912728,
+   "ritmo_compas_repetido": 0.8333333333333334,
+   "repeticion_nota": 0.0013937282229965157
+  },
+  "despues": {
+   "posicion": 1.2032102522962955,
+   "tramos": 7,
+   "motivo_literal": 0.7149419819776123,
+   "compas_transportado": 0.16666666666666666,
+   "motivo_variado": 0.25260268735623875,
+   "lz_complejidad": 2.1818242602865316,
+   "zlib_razon": 0.16542061539912728,
+   "ritmo_compas_repetido": 0.8214285714285714,
+   "repeticion_nota": 0.0013937282229965157
+  }
+ },
+ {
+  "id": "schubert-d899-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.8339074385051504,
+   "tramos": 17,
+   "motivo_literal": 0.7966807325757406,
+   "compas_transportado": 0.7095588235294118,
+   "motivo_variado": 0.1781794128856317,
+   "lz_complejidad": 1.665418397634165,
+   "zlib_razon": 0.17265269897112606,
+   "ritmo_compas_repetido": 0.9889705882352942,
+   "repeticion_nota": 0.20866969505792843
+  },
+  "despues": {
+   "posicion": 1.8235776689374277,
+   "tramos": 19,
+   "motivo_literal": 0.7981742608845241,
+   "compas_transportado": 0.7105263157894737,
+   "motivo_variado": 0.17714985944530212,
+   "lz_complejidad": 1.6631763617297002,
+   "zlib_razon": 0.17502217399037354,
+   "ritmo_compas_repetido": 0.9868421052631579,
+   "repeticion_nota": 0.22866143004549536
+  }
+ },
+ {
+  "id": "schubert-d935-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.3923726365219364,
+   "tramos": 15,
+   "motivo_literal": 0.6966229159259996,
+   "compas_transportado": 0.29394327894327893,
+   "motivo_variado": 0.21304547685306663,
+   "lz_complejidad": 2.167615990724897,
+   "zlib_razon": 0.18758476957321105,
+   "ritmo_compas_repetido": 0.8451190476190477,
+   "repeticion_nota": 0.08984941237107612
+  },
+  "despues": {
+   "posicion": 1.3923726365219364,
+   "tramos": 15,
+   "motivo_literal": 0.6966229159259996,
+   "compas_transportado": 0.29394327894327893,
+   "motivo_variado": 0.21304547685306663,
+   "lz_complejidad": 2.167615990724897,
+   "zlib_razon": 0.18758476957321105,
+   "ritmo_compas_repetido": 0.8451190476190477,
+   "repeticion_nota": 0.08984941237107612
+  }
+ },
+ {
+  "id": "schubert-d935-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1996513728220177,
+   "tramos": 7,
+   "motivo_literal": 0.49032477405137415,
+   "compas_transportado": 0.5586734693877551,
+   "motivo_variado": 0.21294312398893542,
+   "lz_complejidad": 2.802885677290519,
+   "zlib_razon": 0.3603754936286183,
+   "ritmo_compas_repetido": 0.9017857142857143,
+   "repeticion_nota": 0.23430099690603892
+  },
+  "despues": {
+   "posicion": 1.0452394417940534,
+   "tramos": 11,
+   "motivo_literal": 0.3825992884695246,
+   "compas_transportado": 0.4050324675324675,
+   "motivo_variado": 0.2654244984667181,
+   "lz_complejidad": 2.9471355462706876,
+   "zlib_razon": 0.3507701007381307,
+   "ritmo_compas_repetido": 0.9034090909090909,
+   "repeticion_nota": 0.18578429188185286
+  }
+ },
+ {
+  "id": "schubert-d935-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.4501928522094503,
+   "tramos": 15,
+   "motivo_literal": 0.6336331623850743,
+   "compas_transportado": 0.6613197371127478,
+   "motivo_variado": 0.24520831968207232,
+   "lz_complejidad": 2.345784943965736,
+   "zlib_razon": 0.2075082492693418,
+   "ritmo_compas_repetido": 0.9560149080310371,
+   "repeticion_nota": 0.04751335004082397
+  },
+  "despues": {
+   "posicion": 1.4372298515847894,
+   "tramos": 16,
+   "motivo_literal": 0.6516892611736529,
+   "compas_transportado": 0.6969540234483053,
+   "motivo_variado": 0.2443774817532252,
+   "lz_complejidad": 2.2842548608026654,
+   "zlib_razon": 0.20358374309026703,
+   "ritmo_compas_repetido": 0.9600523399014779,
+   "repeticion_nota": 0.039538469433839055
+  }
+ },
+ {
+  "id": "beethoven-op2-1-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.644645440541446,
+   "tramos": 9,
+   "motivo_literal": 0.31889717461363803,
+   "compas_transportado": 0.43524762274762274,
+   "motivo_variado": 0.4103151387450168,
+   "lz_complejidad": 3.0111326863930583,
+   "zlib_razon": 0.3637130781966555,
+   "ritmo_compas_repetido": 0.8666666666666667,
+   "repeticion_nota": 0.06509916952922441
+  },
+  "despues": {
+   "posicion": 0.6578084997487588,
+   "tramos": 11,
+   "motivo_literal": 0.30119627516791814,
+   "compas_transportado": 0.45351428874156147,
+   "motivo_variado": 0.4252862151098374,
+   "lz_complejidad": 3.076686570414397,
+   "zlib_razon": 0.3739282714021496,
+   "ritmo_compas_repetido": 0.8681818181818182,
+   "repeticion_nota": 0.06930573763621035
+  }
+ },
+ {
+  "id": "beethoven-op49-2-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.072034781845959,
+   "tramos": 7,
+   "motivo_literal": 0.4739808695853845,
+   "compas_transportado": 0.4845238095238095,
+   "motivo_variado": 0.1573686942430686,
+   "lz_complejidad": 2.963998214584149,
+   "zlib_razon": 0.31428074537923767,
+   "ritmo_compas_repetido": 0.8303571428571429,
+   "repeticion_nota": 0.1677268244147825
+  },
+  "despues": {
+   "posicion": 1.072034781845959,
+   "tramos": 7,
+   "motivo_literal": 0.4739808695853845,
+   "compas_transportado": 0.4845238095238095,
+   "motivo_variado": 0.1573686942430686,
+   "lz_complejidad": 2.963998214584149,
+   "zlib_razon": 0.31428074537923767,
+   "ritmo_compas_repetido": 0.8303571428571429,
+   "repeticion_nota": 0.1677268244147825
+  }
+ },
+ {
+  "id": "beethoven-op129",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.3626674440623288,
+   "tramos": 17,
+   "motivo_literal": 0.6227223499483717,
+   "compas_transportado": 0.6922421579407715,
+   "motivo_variado": 0.20583239906784104,
+   "lz_complejidad": 2.4993805232165913,
+   "zlib_razon": 0.24328308645644559,
+   "ritmo_compas_repetido": 0.9171219871347749,
+   "repeticion_nota": 0.09536284509951302
+  },
+  "despues": {
+   "posicion": 1.247844242226648,
+   "tramos": 19,
+   "motivo_literal": 0.580568666514529,
+   "compas_transportado": 0.6928873567317503,
+   "motivo_variado": 0.22083975266924946,
+   "lz_complejidad": 2.5821844297518983,
+   "zlib_razon": 0.25660853277118784,
+   "ritmo_compas_repetido": 0.9128131156768927,
+   "repeticion_nota": 0.10300295923521496
+  }
+ },
+ {
+  "id": "mozart-k331-tema",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.549622108882195,
+   "tramos": 2,
+   "motivo_literal": 0.824527609612915,
+   "compas_transportado": 0.875,
+   "motivo_variado": 0.012658227848101266,
+   "lz_complejidad": 2.3574600771913903,
+   "zlib_razon": 0.2514696426931202,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.17092679533994087
+  },
+  "despues": {
+   "posicion": 1.549622108882195,
+   "tramos": 2,
+   "motivo_literal": 0.824527609612915,
+   "compas_transportado": 0.875,
+   "motivo_variado": 0.012658227848101266,
+   "lz_complejidad": 2.3574600771913903,
+   "zlib_razon": 0.2514696426931202,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.17092679533994087
+  }
+ },
+ {
+  "id": "mozart-k331-menuetto",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0283976413179179,
+   "tramos": 12,
+   "motivo_literal": 0.4139219948432042,
+   "compas_transportado": 0.20496031746031745,
+   "motivo_variado": 0.3299152142649001,
+   "lz_complejidad": 2.9223629140333816,
+   "zlib_razon": 0.28135051525616356,
+   "ritmo_compas_repetido": 0.7864583333333334,
+   "repeticion_nota": 0.04001395640155551
+  },
+  "despues": {
+   "posicion": 0.9841379874661189,
+   "tramos": 15,
+   "motivo_literal": 0.39826288673293303,
+   "compas_transportado": 0.19611111111111112,
+   "motivo_variado": 0.3211792049779401,
+   "lz_complejidad": 2.9905963940177784,
+   "zlib_razon": 0.2889118742968169,
+   "ritmo_compas_repetido": 0.7708333333333334,
+   "repeticion_nota": 0.03792270388738046
+  }
+ },
+ {
+  "id": "mozart-k545-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9827205183260642,
+   "tramos": 9,
+   "motivo_literal": 0.530070241408326,
+   "compas_transportado": 0.21474867724867724,
+   "motivo_variado": 0.27052827411325286,
+   "lz_complejidad": 2.7709334247688613,
+   "zlib_razon": 0.2459955667153059,
+   "ritmo_compas_repetido": 0.7143518518518519,
+   "repeticion_nota": 0.05288997199932004
+  },
+  "despues": {
+   "posicion": 0.9827205183260642,
+   "tramos": 9,
+   "motivo_literal": 0.530070241408326,
+   "compas_transportado": 0.21474867724867724,
+   "motivo_variado": 0.27052827411325286,
+   "lz_complejidad": 2.7709334247688613,
+   "zlib_razon": 0.2459955667153059,
+   "ritmo_compas_repetido": 0.7143518518518519,
+   "repeticion_nota": 0.05288997199932004
+  }
+ },
+ {
+  "id": "mozart-k545-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.5942145031103404,
+   "tramos": 6,
+   "motivo_literal": 0.30128953469117403,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.43343475741016724,
+   "lz_complejidad": 3.316557851973648,
+   "zlib_razon": 0.279797296848405,
+   "ritmo_compas_repetido": 0.5416666666666666,
+   "repeticion_nota": 0.04657904374698484
+  },
+  "despues": {
+   "posicion": 0.5942145031103404,
+   "tramos": 6,
+   "motivo_literal": 0.30128953469117403,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.43343475741016724,
+   "lz_complejidad": 3.316557851973648,
+   "zlib_razon": 0.279797296848405,
+   "ritmo_compas_repetido": 0.5416666666666666,
+   "repeticion_nota": 0.04657904374698484
+  }
+ },
+ {
+  "id": "mozart-k545-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.8946329834005534,
+   "tramos": 3,
+   "motivo_literal": 0.47042661258169083,
+   "compas_transportado": 0.3810386473429952,
+   "motivo_variado": 0.33407995172982813,
+   "lz_complejidad": 2.8062680863150313,
+   "zlib_razon": 0.24636895872334755,
+   "ritmo_compas_repetido": 0.888888888888889,
+   "repeticion_nota": 0.11728126209833527
+  },
+  "despues": {
+   "posicion": 0.8946329834005534,
+   "tramos": 3,
+   "motivo_literal": 0.47042661258169083,
+   "compas_transportado": 0.3810386473429952,
+   "motivo_variado": 0.33407995172982813,
+   "lz_complejidad": 2.8062680863150313,
+   "zlib_razon": 0.24636895872334755,
+   "ritmo_compas_repetido": 0.888888888888889,
+   "repeticion_nota": 0.11728126209833527
+  }
+ },
+ {
+  "id": "mozart-k457-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9931907452159519,
+   "tramos": 11,
+   "motivo_literal": 0.28946864313212745,
+   "compas_transportado": 0.2076839826839827,
+   "motivo_variado": 0.33154181174192837,
+   "lz_complejidad": 3.336027477528385,
+   "zlib_razon": 0.3312662682765827,
+   "ritmo_compas_repetido": 0.6704545454545454,
+   "repeticion_nota": 0.10618137352195883
+  },
+  "despues": {
+   "posicion": 1.0682802892016403,
+   "tramos": 22,
+   "motivo_literal": 0.3428651483473858,
+   "compas_transportado": 0.29042699724517906,
+   "motivo_variado": 0.25221211447536257,
+   "lz_complejidad": 3.173649721161891,
+   "zlib_razon": 0.32362066406300666,
+   "ritmo_compas_repetido": 0.6600378787878788,
+   "repeticion_nota": 0.10159869934611107
+  }
+ },
+ {
+  "id": "haydn-hobxvi27-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.816690178723536,
+   "tramos": 8,
+   "motivo_literal": 0.38787820880518165,
+   "compas_transportado": 0.3802083333333333,
+   "motivo_variado": 0.3271008732254373,
+   "lz_complejidad": 3.0068700804674777,
+   "zlib_razon": 0.2802116287617456,
+   "ritmo_compas_repetido": 0.8489583333333334,
+   "repeticion_nota": 0.11446101746499768
+  },
+  "despues": {
+   "posicion": 0.8159561479998428,
+   "tramos": 8,
+   "motivo_literal": 0.38787820880518165,
+   "compas_transportado": 0.3802083333333333,
+   "motivo_variado": 0.3271008732254373,
+   "lz_complejidad": 3.0068700804674777,
+   "zlib_razon": 0.2802116287617456,
+   "ritmo_compas_repetido": 0.8489583333333334,
+   "repeticion_nota": 0.11446101746499768
+  }
+ },
+ {
+  "id": "haydn-hobxvi27-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.8430933734817754,
+   "tramos": 8,
+   "motivo_literal": 0.31609901086792214,
+   "compas_transportado": 0.40625,
+   "motivo_variado": 0.3404922325141734,
+   "lz_complejidad": 3.22049702453632,
+   "zlib_razon": 0.3256475257818253,
+   "ritmo_compas_repetido": 0.8828125,
+   "repeticion_nota": 0.09718945079353809
+  },
+  "despues": {
+   "posicion": 0.8297713191707293,
+   "tramos": 10,
+   "motivo_literal": 0.30609620950218236,
+   "compas_transportado": 0.3745833333333333,
+   "motivo_variado": 0.3610000574980284,
+   "lz_complejidad": 3.263221524922805,
+   "zlib_razon": 0.32481366809874473,
+   "ritmo_compas_repetido": 0.8608333333333333,
+   "repeticion_nota": 0.09042744942858283
+  }
+ },
+ {
+  "id": "haydn-hobxvi27-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0039812896425508,
+   "tramos": 9,
+   "motivo_literal": 0.5786353726789876,
+   "compas_transportado": 0.535024154589372,
+   "motivo_variado": 0.24906109696538448,
+   "lz_complejidad": 2.87876095703446,
+   "zlib_razon": 0.26805467301655406,
+   "ritmo_compas_repetido": 0.9398148148148148,
+   "repeticion_nota": 0.058624079093439564
+  },
+  "despues": {
+   "posicion": 1.0209798985867815,
+   "tramos": 9,
+   "motivo_literal": 0.5843574936977538,
+   "compas_transportado": 0.5694444444444444,
+   "motivo_variado": 0.2516206247595556,
+   "lz_complejidad": 2.855327544894886,
+   "zlib_razon": 0.26497731667289776,
+   "ritmo_compas_repetido": 0.9537037037037037,
+   "repeticion_nota": 0.05782761000704246
+  }
+ },
+ {
+  "id": "brahms-op39-15",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2236265637820467,
+   "tramos": 2,
+   "motivo_literal": 0.6543778801843317,
+   "compas_transportado": 0.78125,
+   "motivo_variado": 0.20058883768561186,
+   "lz_complejidad": 2.3316699375894308,
+   "zlib_razon": 0.29563903878972375,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.2661782661782662
+  },
+  "despues": {
+   "posicion": 1.2236265637820467,
+   "tramos": 2,
+   "motivo_literal": 0.6543778801843317,
+   "compas_transportado": 0.78125,
+   "motivo_variado": 0.20058883768561186,
+   "lz_complejidad": 2.3316699375894308,
+   "zlib_razon": 0.29563903878972375,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.2661782661782662
+  }
+ },
+ {
+  "id": "brahms-op118-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9066269134641076,
+   "tramos": 7,
+   "motivo_literal": 0.3780535483760715,
+   "compas_transportado": 0.4642857142857143,
+   "motivo_variado": 0.2787988220498912,
+   "lz_complejidad": 3.241776813917289,
+   "zlib_razon": 0.3388484730366919,
+   "ritmo_compas_repetido": 0.7321428571428571,
+   "repeticion_nota": 0.08134748596964297
+  },
+  "despues": {
+   "posicion": 0.9064043337745017,
+   "tramos": 7,
+   "motivo_literal": 0.3780535483760715,
+   "compas_transportado": 0.45535714285714285,
+   "motivo_variado": 0.2787988220498912,
+   "lz_complejidad": 3.241776813917289,
+   "zlib_razon": 0.3388484730366919,
+   "ritmo_compas_repetido": 0.7232142857142857,
+   "repeticion_nota": 0.08134748596964297
+  }
+ },
+ {
+  "id": "field-nocturno-h37",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9712567803292519,
+   "tramos": 3,
+   "motivo_literal": 0.3555506993006993,
+   "compas_transportado": 0.3333333333333333,
+   "motivo_variado": 0.09659090909090909,
+   "lz_complejidad": 3.297712440306692,
+   "zlib_razon": 0.35951293213420077,
+   "ritmo_compas_repetido": 0.5555555555555556,
+   "repeticion_nota": 0.009816207184628237
+  },
+  "despues": {
+   "posicion": 0.9712567803292519,
+   "tramos": 3,
+   "motivo_literal": 0.3555506993006993,
+   "compas_transportado": 0.3333333333333333,
+   "motivo_variado": 0.09659090909090909,
+   "lz_complejidad": 3.297712440306692,
+   "zlib_razon": 0.35951293213420077,
+   "ritmo_compas_repetido": 0.5555555555555556,
+   "repeticion_nota": 0.009816207184628237
+  }
+ },
+ {
+  "id": "beethoven-op18-4-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9540008643881196,
+   "tramos": 18,
+   "motivo_literal": 0.2795193170646101,
+   "compas_transportado": 0.18431861348528014,
+   "motivo_variado": 0.30309061015736005,
+   "lz_complejidad": 3.261293632178017,
+   "zlib_razon": 0.3447535044556886,
+   "ritmo_compas_repetido": 0.687962962962963,
+   "repeticion_nota": 0.21245724863617213
+  },
+  "despues": {
+   "posicion": 0.9540008643881196,
+   "tramos": 18,
+   "motivo_literal": 0.2795193170646101,
+   "compas_transportado": 0.18431861348528014,
+   "motivo_variado": 0.30309061015736005,
+   "lz_complejidad": 3.261293632178017,
+   "zlib_razon": 0.3447535044556886,
+   "ritmo_compas_repetido": 0.687962962962963,
+   "repeticion_nota": 0.21245724863617213
+  }
+ },
+ {
+  "id": "beethoven-op18-4-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2921641335590817,
+   "tramos": 9,
+   "motivo_literal": 0.4552883421504291,
+   "compas_transportado": 0.5082813277257722,
+   "motivo_variado": 0.2532919205136939,
+   "lz_complejidad": 2.8288855313472148,
+   "zlib_razon": 0.26785601938984516,
+   "ritmo_compas_repetido": 0.9113241510325226,
+   "repeticion_nota": 0.2026749949838005
+  },
+  "despues": {
+   "posicion": 1.2921641335590817,
+   "tramos": 9,
+   "motivo_literal": 0.4552883421504291,
+   "compas_transportado": 0.5082813277257722,
+   "motivo_variado": 0.2532919205136939,
+   "lz_complejidad": 2.8288855313472148,
+   "zlib_razon": 0.26785601938984516,
+   "ritmo_compas_repetido": 0.9113241510325226,
+   "repeticion_nota": 0.2026749949838005
+  }
+ },
+ {
+  "id": "beethoven-op18-4-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.5423739214630467,
+   "tramos": 7,
+   "motivo_literal": 0.5927866379448096,
+   "compas_transportado": 0.536734693877551,
+   "motivo_variado": 0.09873476143890832,
+   "lz_complejidad": 2.3039166238246516,
+   "zlib_razon": 0.3066388235198402,
+   "ritmo_compas_repetido": 0.8510204081632653,
+   "repeticion_nota": 0.35047676945348416
+  },
+  "despues": {
+   "posicion": 1.4505135478078226,
+   "tramos": 8,
+   "motivo_literal": 0.5481000729075907,
+   "compas_transportado": 0.49464285714285716,
+   "motivo_variado": 0.11580468096492713,
+   "lz_complejidad": 2.4826563862545568,
+   "zlib_razon": 0.32644850546358106,
+   "ritmo_compas_repetido": 0.8462053571428572,
+   "repeticion_nota": 0.30666717327179865
+  }
+ },
+ {
+  "id": "mozart-k387-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0963884638136123,
+   "tramos": 19,
+   "motivo_literal": 0.3869704602800743,
+   "compas_transportado": 0.23666552745500113,
+   "motivo_variado": 0.17376856775017474,
+   "lz_complejidad": 3.012223913420433,
+   "zlib_razon": 0.2916266138124493,
+   "ritmo_compas_repetido": 0.49929390784653943,
+   "repeticion_nota": 0.10618822989653544
+  },
+  "despues": {
+   "posicion": 1.0963884638136123,
+   "tramos": 19,
+   "motivo_literal": 0.3869704602800743,
+   "compas_transportado": 0.23666552745500113,
+   "motivo_variado": 0.17376856775017474,
+   "lz_complejidad": 3.012223913420433,
+   "zlib_razon": 0.2916266138124493,
+   "ritmo_compas_repetido": 0.49929390784653943,
+   "repeticion_nota": 0.10618822989653544
+  }
+ },
+ {
+  "id": "mozart-k387-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.904007124211773,
+   "tramos": 17,
+   "motivo_literal": 0.19690860421799286,
+   "compas_transportado": 0.3506122962005315,
+   "motivo_variado": 0.22584332412602004,
+   "lz_complejidad": 3.2403711063346217,
+   "zlib_razon": 0.42155574580184896,
+   "ritmo_compas_repetido": 0.880184766214178,
+   "repeticion_nota": 0.08572796059867321
+  },
+  "despues": {
+   "posicion": 0.8847745971102313,
+   "tramos": 23,
+   "motivo_literal": 0.18999645465081572,
+   "compas_transportado": 0.3419765017591105,
+   "motivo_variado": 0.2347297981723166,
+   "lz_complejidad": 3.232809092008307,
+   "zlib_razon": 0.42366425993636336,
+   "ritmo_compas_repetido": 0.885218585762064,
+   "repeticion_nota": 0.08585976511203096
+  }
+ },
+ {
+  "id": "mozart-k387-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.1056903827583169,
+   "tramos": 6,
+   "motivo_literal": 0.3238635451737335,
+   "compas_transportado": 0.1862026862026862,
+   "motivo_variado": 0.2942878743729796,
+   "lz_complejidad": 3.2089430689528555,
+   "zlib_razon": 0.2834125347927323,
+   "ritmo_compas_repetido": 0.4354166666666667,
+   "repeticion_nota": 0.2116477782314689
+  },
+  "despues": {
+   "posicion": 1.1056903827583169,
+   "tramos": 6,
+   "motivo_literal": 0.3238635451737335,
+   "compas_transportado": 0.1862026862026862,
+   "motivo_variado": 0.2942878743729796,
+   "lz_complejidad": 3.2089430689528555,
+   "zlib_razon": 0.2834125347927323,
+   "ritmo_compas_repetido": 0.4354166666666667,
+   "repeticion_nota": 0.2116477782314689
+  }
+ },
+ {
+  "id": "mozart-k387-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.3973713167892527,
+   "tramos": 20,
+   "motivo_literal": 0.3876964676757712,
+   "compas_transportado": 0.49005577755577756,
+   "motivo_variado": 0.21668933374040708,
+   "lz_complejidad": 2.752036669342144,
+   "zlib_razon": 0.36314000830734666,
+   "ritmo_compas_repetido": 0.8034615384615384,
+   "repeticion_nota": 0.20961542673057132
+  },
+  "despues": {
+   "posicion": 1.3973713167892527,
+   "tramos": 20,
+   "motivo_literal": 0.3876964676757712,
+   "compas_transportado": 0.49005577755577756,
+   "motivo_variado": 0.21668933374040708,
+   "lz_complejidad": 2.752036669342144,
+   "zlib_razon": 0.36314000830734666,
+   "ritmo_compas_repetido": 0.8034615384615384,
+   "repeticion_nota": 0.20961542673057132
+  }
+ },
+ {
+  "id": "mozart-k421-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0593065676546936,
+   "tramos": 14,
+   "motivo_literal": 0.28009927442248617,
+   "compas_transportado": 0.16185540649826363,
+   "motivo_variado": 0.26588817317118085,
+   "lz_complejidad": 3.3474711410522895,
+   "zlib_razon": 0.3079448710810087,
+   "ritmo_compas_repetido": 0.3507162480376766,
+   "repeticion_nota": 0.19884639138592655
+  },
+  "despues": {
+   "posicion": 1.0593065676546936,
+   "tramos": 14,
+   "motivo_literal": 0.28009927442248617,
+   "compas_transportado": 0.16185540649826363,
+   "motivo_variado": 0.26588817317118085,
+   "lz_complejidad": 3.3474711410522895,
+   "zlib_razon": 0.3079448710810087,
+   "ritmo_compas_repetido": 0.3507162480376766,
+   "repeticion_nota": 0.19884639138592655
+  }
+ },
+ {
+  "id": "mozart-k421-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0644246296469038,
+   "tramos": 7,
+   "motivo_literal": 0.2856406886978082,
+   "compas_transportado": 0.21428571428571427,
+   "motivo_variado": 0.2928006071080332,
+   "lz_complejidad": 3.5904139813607885,
+   "zlib_razon": 0.3230469454405742,
+   "ritmo_compas_repetido": 0.6964285714285714,
+   "repeticion_nota": 0.21000150130853815
+  },
+  "despues": {
+   "posicion": 1.0644246296469038,
+   "tramos": 7,
+   "motivo_literal": 0.2856406886978082,
+   "compas_transportado": 0.21428571428571427,
+   "motivo_variado": 0.2928006071080332,
+   "lz_complejidad": 3.5904139813607885,
+   "zlib_razon": 0.3230469454405742,
+   "ritmo_compas_repetido": 0.6964285714285714,
+   "repeticion_nota": 0.21000150130853815
+  }
+ },
+ {
+  "id": "mozart-k421-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.3243697574338964,
+   "tramos": 7,
+   "motivo_literal": 0.46882820696189437,
+   "compas_transportado": 0.40093537414965985,
+   "motivo_variado": 0.1309325140465714,
+   "lz_complejidad": 2.7289578184082006,
+   "zlib_razon": 0.32872175465712944,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.41909055482386676
+  },
+  "despues": {
+   "posicion": 1.3394263871968282,
+   "tramos": 10,
+   "motivo_literal": 0.43273288496994444,
+   "compas_transportado": 0.37351190476190477,
+   "motivo_variado": 0.13754044099202029,
+   "lz_complejidad": 2.867238522683298,
+   "zlib_razon": 0.337383550757146,
+   "ritmo_compas_repetido": 0.86875,
+   "repeticion_nota": 0.42242321743653577
+  }
+ },
+ {
+  "id": "mozart-k421-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.571778409816248,
+   "tramos": 15,
+   "motivo_literal": 0.6056550270293474,
+   "compas_transportado": 0.45884615384615385,
+   "motivo_variado": 0.1772787897331608,
+   "lz_complejidad": 2.7225499587511455,
+   "zlib_razon": 0.27704916404805685,
+   "ritmo_compas_repetido": 0.8986111111111111,
+   "repeticion_nota": 0.2608596005654577
+  },
+  "despues": {
+   "posicion": 1.571778409816248,
+   "tramos": 15,
+   "motivo_literal": 0.6056550270293474,
+   "compas_transportado": 0.45884615384615385,
+   "motivo_variado": 0.1772787897331608,
+   "lz_complejidad": 2.7225499587511455,
+   "zlib_razon": 0.27704916404805685,
+   "ritmo_compas_repetido": 0.8986111111111111,
+   "repeticion_nota": 0.2608596005654577
+  }
+ },
+ {
+  "id": "haydn-op76-2-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2342226340835276,
+   "tramos": 18,
+   "motivo_literal": 0.40655509451663746,
+   "compas_transportado": 0.3159366096866097,
+   "motivo_variado": 0.2616028395603983,
+   "lz_complejidad": 2.939683189712767,
+   "zlib_razon": 0.2864854887306154,
+   "ritmo_compas_repetido": 0.6923611111111111,
+   "repeticion_nota": 0.1313463066729301
+  },
+  "despues": {
+   "posicion": 1.2342226340835276,
+   "tramos": 18,
+   "motivo_literal": 0.40655509451663746,
+   "compas_transportado": 0.3159366096866097,
+   "motivo_variado": 0.2616028395603983,
+   "lz_complejidad": 2.939683189712767,
+   "zlib_razon": 0.2864854887306154,
+   "ritmo_compas_repetido": 0.6923611111111111,
+   "repeticion_nota": 0.1313463066729301
+  }
+ },
+ {
+  "id": "haydn-op76-2-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2577206065377353,
+   "tramos": 4,
+   "motivo_literal": 0.5613343312085777,
+   "compas_transportado": 0.296875,
+   "motivo_variado": 0.20963889463226765,
+   "lz_complejidad": 2.8340515449517496,
+   "zlib_razon": 0.23601658572056552,
+   "ritmo_compas_repetido": 0.515625,
+   "repeticion_nota": 0.13345999383973842
+  },
+  "despues": {
+   "posicion": 1.0114164726141046,
+   "tramos": 5,
+   "motivo_literal": 0.5560535760779732,
+   "compas_transportado": 0.2625,
+   "motivo_variado": 0.20321111570581413,
+   "lz_complejidad": 2.7943795633641266,
+   "zlib_razon": 0.23590491724110904,
+   "ritmo_compas_repetido": 0.475,
+   "repeticion_nota": 0.11867555936916596
+  }
+ },
+ {
+  "id": "haydn-op76-2-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.3158365855347962,
+   "tramos": 9,
+   "motivo_literal": 0.43816064264785065,
+   "compas_transportado": 0.49494810744810747,
+   "motivo_variado": 0.12689846232980195,
+   "lz_complejidad": 2.5760791733523805,
+   "zlib_razon": 0.3290173697948136,
+   "ritmo_compas_repetido": 0.8064814814814815,
+   "repeticion_nota": 0.30969808346911115
+  },
+  "despues": {
+   "posicion": 1.2386211877986433,
+   "tramos": 12,
+   "motivo_literal": 0.3821412519960197,
+   "compas_transportado": 0.45975274725274723,
+   "motivo_variado": 0.140426344909737,
+   "lz_complejidad": 2.679193553208009,
+   "zlib_razon": 0.33917801513465545,
+   "ritmo_compas_repetido": 0.7923611111111111,
+   "repeticion_nota": 0.29862226085194005
+  }
+ },
+ {
+  "id": "haydn-op76-2-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.5336063924886985,
+   "tramos": 11,
+   "motivo_literal": 0.521317224788096,
+   "compas_transportado": 0.6860028860028861,
+   "motivo_variado": 0.25159987189223965,
+   "lz_complejidad": 2.7060146738838493,
+   "zlib_razon": 0.2899608288252816,
+   "ritmo_compas_repetido": 0.9569724707024478,
+   "repeticion_nota": 0.22041688740318666
+  },
+  "despues": {
+   "posicion": 1.5336063924886985,
+   "tramos": 11,
+   "motivo_literal": 0.521317224788096,
+   "compas_transportado": 0.6860028860028861,
+   "motivo_variado": 0.25159987189223965,
+   "lz_complejidad": 2.7060146738838493,
+   "zlib_razon": 0.2899608288252816,
+   "ritmo_compas_repetido": 0.9569724707024478,
+   "repeticion_nota": 0.22041688740318666
+  }
+ },
+ {
+  "id": "haydn-op76-3-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.5128653992546068,
+   "tramos": 15,
+   "motivo_literal": 0.4154328320609784,
+   "compas_transportado": 0.10388888888888889,
+   "motivo_variado": 0.3188041677114619,
+   "lz_complejidad": 3.028256964338301,
+   "zlib_razon": 0.25665945102915155,
+   "ritmo_compas_repetido": 0.4502777777777778,
+   "repeticion_nota": 0.031330818286541516
+  },
+  "despues": {
+   "posicion": 1.5128653992546068,
+   "tramos": 15,
+   "motivo_literal": 0.4154328320609784,
+   "compas_transportado": 0.10388888888888889,
+   "motivo_variado": 0.3188041677114619,
+   "lz_complejidad": 3.028256964338301,
+   "zlib_razon": 0.25665945102915155,
+   "ritmo_compas_repetido": 0.4502777777777778,
+   "repeticion_nota": 0.031330818286541516
+  }
+ },
+ {
+  "id": "haydn-op76-3-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.0986481137490944,
+   "tramos": 6,
+   "motivo_literal": 0.5771728920552577,
+   "compas_transportado": 0.4625,
+   "motivo_variado": 0.1519750518779226,
+   "lz_complejidad": 2.800391323494912,
+   "zlib_razon": 0.2642305464293704,
+   "ritmo_compas_repetido": 0.6185897435897436,
+   "repeticion_nota": 0.029069981423113192
+  },
+  "despues": {
+   "posicion": 1.0986481137490944,
+   "tramos": 6,
+   "motivo_literal": 0.5771728920552577,
+   "compas_transportado": 0.4625,
+   "motivo_variado": 0.1519750518779226,
+   "lz_complejidad": 2.800391323494912,
+   "zlib_razon": 0.2642305464293704,
+   "ritmo_compas_repetido": 0.6185897435897436,
+   "repeticion_nota": 0.029069981423113192
+  }
+ },
+ {
+  "id": "haydn-op76-3-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7029183837909312,
+   "tramos": 12,
+   "motivo_literal": 0.1683465698941075,
+   "compas_transportado": 0.35753968253968255,
+   "motivo_variado": 0.2737771576204051,
+   "lz_complejidad": 3.5358397559698687,
+   "zlib_razon": 0.43318427675563714,
+   "ritmo_compas_repetido": 0.8385416666666666,
+   "repeticion_nota": 0.04349113885413129
+  },
+  "despues": {
+   "posicion": 0.6878109514620705,
+   "tramos": 16,
+   "motivo_literal": 0.13797867742058065,
+   "compas_transportado": 0.2981026785714286,
+   "motivo_variado": 0.27976420324931744,
+   "lz_complejidad": 3.596391095048565,
+   "zlib_razon": 0.43595268453244623,
+   "ritmo_compas_repetido": 0.82421875,
+   "repeticion_nota": 0.04381203089278586
+  }
+ },
+ {
+  "id": "haydn-op76-3-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.785162786116528,
+   "tramos": 16,
+   "motivo_literal": 0.409377702663513,
+   "compas_transportado": 0.32070169413919414,
+   "motivo_variado": 0.24402295925934384,
+   "lz_complejidad": 2.8356506716914347,
+   "zlib_razon": 0.32244561368080704,
+   "ritmo_compas_repetido": 0.82421875,
+   "repeticion_nota": 0.05149812323073064
+  },
+  "despues": {
+   "posicion": 0.785162786116528,
+   "tramos": 16,
+   "motivo_literal": 0.409377702663513,
+   "compas_transportado": 0.32070169413919414,
+   "motivo_variado": 0.24402295925934384,
+   "lz_complejidad": 2.8356506716914347,
+   "zlib_razon": 0.32244561368080704,
+   "ritmo_compas_repetido": 0.82421875,
+   "repeticion_nota": 0.05149812323073064
+  }
+ },
+ {
+  "id": "schubert-d703",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9831951930241833,
+   "tramos": 26,
+   "motivo_literal": 0.4574219042877969,
+   "compas_transportado": 0.4822821409359871,
+   "motivo_variado": 0.2334222856690531,
+   "lz_complejidad": 2.6589052062226277,
+   "zlib_razon": 0.3334108156226356,
+   "ritmo_compas_repetido": 0.8674168779938011,
+   "repeticion_nota": 0.10356635017967207
+  },
+  "despues": {
+   "posicion": 0.9831951930241833,
+   "tramos": 26,
+   "motivo_literal": 0.4574219042877969,
+   "compas_transportado": 0.4822821409359871,
+   "motivo_variado": 0.2334222856690531,
+   "lz_complejidad": 2.6589052062226277,
+   "zlib_razon": 0.3334108156226356,
+   "ritmo_compas_repetido": 0.8674168779938011,
+   "repeticion_nota": 0.10356635017967207
+  }
+ },
+ {
+  "id": "mozart-k525-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.368678997989535,
+   "tramos": 12,
+   "motivo_literal": 0.4079331994754577,
+   "compas_transportado": 0.29756944444444444,
+   "motivo_variado": 0.2712485361032222,
+   "lz_complejidad": 2.896147615959014,
+   "zlib_razon": 0.28878284493271433,
+   "ritmo_compas_repetido": 0.6822916666666666,
+   "repeticion_nota": 0.2731543993755102
+  },
+  "despues": {
+   "posicion": 1.368678997989535,
+   "tramos": 12,
+   "motivo_literal": 0.4079331994754577,
+   "compas_transportado": 0.29756944444444444,
+   "motivo_variado": 0.2712485361032222,
+   "lz_complejidad": 2.896147615959014,
+   "zlib_razon": 0.28878284493271433,
+   "ritmo_compas_repetido": 0.6822916666666666,
+   "repeticion_nota": 0.2731543993755102
+  }
+ },
+ {
+  "id": "bach-bwv1007-1",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.8812717531425999,
+   "tramos": 2,
+   "motivo_literal": 0.6104189723320158,
+   "compas_transportado": 0.0625,
+   "motivo_variado": 0.3735810276679842,
+   "lz_complejidad": 2.5360790702378253,
+   "zlib_razon": 0.1787739869921537,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.00992063492063492
+  },
+  "despues": {
+   "posicion": 0.8812717531425999,
+   "tramos": 2,
+   "motivo_literal": 0.6104189723320158,
+   "compas_transportado": 0.0625,
+   "motivo_variado": 0.3735810276679842,
+   "lz_complejidad": 2.5360790702378253,
+   "zlib_razon": 0.1787739869921537,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.00992063492063492
+  }
+ },
+ {
+  "id": "bach-bwv1007-2",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.5366821382129268,
+   "tramos": 2,
+   "motivo_literal": 0.3825903825903826,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.4975429975429976,
+   "lz_complejidad": 3.1063567892582027,
+   "zlib_razon": 0.23389482906056852,
+   "ritmo_compas_repetido": 0.625,
+   "repeticion_nota": 0.02815565603923973
+  },
+  "despues": {
+   "posicion": 0.5363154937171717,
+   "tramos": 4,
+   "motivo_literal": 0.38274576645604136,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.49967323400253794,
+   "lz_complejidad": 3.0975024965150193,
+   "zlib_razon": 0.23359006464736493,
+   "ritmo_compas_repetido": 0.65625,
+   "repeticion_nota": 0.027109437215022163
+  }
+ },
+ {
+  "id": "bach-bwv1007-3",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7235854650803168,
+   "tramos": 2,
+   "motivo_literal": 0.3665983241219469,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.506730254947406,
+   "lz_complejidad": 3.1054788841828507,
+   "zlib_razon": 0.23977242333678322,
+   "ritmo_compas_repetido": 0.6875,
+   "repeticion_nota": 0.006621503496503497
+  },
+  "despues": {
+   "posicion": 0.7646072730064472,
+   "tramos": 5,
+   "motivo_literal": 0.3567329879169246,
+   "compas_transportado": 0.1,
+   "motivo_variado": 0.5113610966239852,
+   "lz_complejidad": 3.1249876977730167,
+   "zlib_razon": 0.24505478586177676,
+   "ritmo_compas_repetido": 0.6625,
+   "repeticion_nota": 0.005269791067663408
+  }
+ },
+ {
+  "id": "bach-bwv1007-4",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.3911804030281376,
+   "tramos": 1,
+   "motivo_literal": 0.2727272727272727,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.4696969696969697,
+   "lz_complejidad": 3.3748485685768466,
+   "zlib_razon": 0.28888888888888886,
+   "ritmo_compas_repetido": 0.625,
+   "repeticion_nota": 0.007462686567164179
+  },
+  "despues": {
+   "posicion": 1.1737816237343643,
+   "tramos": 2,
+   "motivo_literal": 0.9699408011954711,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.0036496350364963502,
+   "lz_complejidad": 2.0569694467235213,
+   "zlib_razon": 0.1988474115405415,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.007751937984496124
+  }
+ },
+ {
+  "id": "bach-bwv1007-5",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.5234610559848489,
+   "tramos": 3,
+   "motivo_literal": 0.4853062212539337,
+   "compas_transportado": 0.4222222222222222,
+   "motivo_variado": 0.4160735899297991,
+   "lz_complejidad": 2.9404104791346803,
+   "zlib_razon": 0.29143284698840255,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.01532567049808429
+  },
+  "despues": {
+   "posicion": 0.5234610559848489,
+   "tramos": 3,
+   "motivo_literal": 0.4853062212539337,
+   "compas_transportado": 0.4222222222222222,
+   "motivo_variado": 0.4160735899297991,
+   "lz_complejidad": 2.9404104791346803,
+   "zlib_razon": 0.29143284698840255,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.01532567049808429
+  }
+ },
+ {
+  "id": "bach-bwv1007-6",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.6472272665911319,
+   "tramos": 1,
+   "motivo_literal": 0.36585365853658536,
+   "compas_transportado": 0.375,
+   "motivo_variado": 0.5365853658536586,
+   "lz_complejidad": 2.8156636267001685,
+   "zlib_razon": 0.29015544041450775,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 0.8096863121080244,
+   "tramos": 3,
+   "motivo_literal": 0.5695238095238095,
+   "compas_transportado": 0.4222222222222222,
+   "motivo_variado": 0.373015873015873,
+   "lz_complejidad": 2.3586421916736144,
+   "zlib_razon": 0.2493201312587216,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "bach-bwv1007-7",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.5032853865874762,
+   "tramos": 2,
+   "motivo_literal": 0.267188009123493,
+   "compas_transportado": 0.1875,
+   "motivo_variado": 0.6050830889540567,
+   "lz_complejidad": 3.278097190857637,
+   "zlib_razon": 0.2957036562925034,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.09906201146430432
+  },
+  "despues": {
+   "posicion": 0.7011502419062743,
+   "tramos": 4,
+   "motivo_literal": 0.33027073807124957,
+   "compas_transportado": 0.3125,
+   "motivo_variado": 0.5638278565708233,
+   "lz_complejidad": 3.076705798098204,
+   "zlib_razon": 0.2897138718181839,
+   "ritmo_compas_repetido": 0.890625,
+   "repeticion_nota": 0.09681550326099286
+  }
+ },
+ {
+  "id": "bach-bwv1004-alemanda",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.34596330594222685,
+   "tramos": 4,
+   "motivo_literal": 0.32581732763210025,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.5370334251692552,
+   "lz_complejidad": 3.3231971134121583,
+   "zlib_razon": 0.23531233447067945,
+   "ritmo_compas_repetido": 0.328125,
+   "repeticion_nota": 0.003885713992939742
+  },
+  "despues": {
+   "posicion": 0.34596330594222685,
+   "tramos": 4,
+   "motivo_literal": 0.32581732763210025,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.5370334251692552,
+   "lz_complejidad": 3.3231971134121583,
+   "zlib_razon": 0.23531233447067945,
+   "ritmo_compas_repetido": 0.328125,
+   "repeticion_nota": 0.003885713992939742
+  }
+ },
+ {
+  "id": "bach-bwv1004-zarabanda",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.4131420938854139,
+   "tramos": 2,
+   "motivo_literal": 0.07757757757757758,
+   "compas_transportado": 0.0625,
+   "motivo_variado": 0.40210210210210207,
+   "lz_complejidad": 3.9821635695213917,
+   "zlib_razon": 0.3197155665038741,
+   "ritmo_compas_repetido": 0.28125,
+   "repeticion_nota": 0.06923477355543987
+  },
+  "despues": {
+   "posicion": 0.6169339921689596,
+   "tramos": 3,
+   "motivo_literal": 0.3726335051805834,
+   "compas_transportado": 0.3333333333333333,
+   "motivo_variado": 0.3493282498184459,
+   "lz_complejidad": 3.3531096461653926,
+   "zlib_razon": 0.28400903301723157,
+   "ritmo_compas_repetido": 0.5625,
+   "repeticion_nota": 0.08438000669759789
+  }
+ },
+ {
+  "id": "bach-bwv1004-giga",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.9465009424152938,
+   "tramos": 3,
+   "motivo_literal": 0.6106167974288846,
+   "compas_transportado": 0.1111111111111111,
+   "motivo_variado": 0.3550456769788369,
+   "lz_complejidad": 2.5621782057761995,
+   "zlib_razon": 0.18245581499658836,
+   "ritmo_compas_repetido": 0.75,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 0.90485810977055,
+   "tramos": 6,
+   "motivo_literal": 0.6250584956851474,
+   "compas_transportado": 0.1111111111111111,
+   "motivo_variado": 0.3330056906452541,
+   "lz_complejidad": 2.5164020065693298,
+   "zlib_razon": 0.183581182232916,
+   "ritmo_compas_repetido": 0.7361111111111112,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "bach-bwv1004-chacona",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7690481285322572,
+   "tramos": 16,
+   "motivo_literal": 0.3813457469656637,
+   "compas_transportado": 0.13671875,
+   "motivo_variado": 0.41196100565465094,
+   "lz_complejidad": 3.0282927958049566,
+   "zlib_razon": 0.26108340058975693,
+   "ritmo_compas_repetido": 0.8359375,
+   "repeticion_nota": 0.11004944814707698
+  },
+  "despues": {
+   "posicion": 0.7690481285322572,
+   "tramos": 16,
+   "motivo_literal": 0.3813457469656637,
+   "compas_transportado": 0.13671875,
+   "motivo_variado": 0.41196100565465094,
+   "lz_complejidad": 3.0282927958049566,
+   "zlib_razon": 0.26108340058975693,
+   "ritmo_compas_repetido": 0.8359375,
+   "repeticion_nota": 0.11004944814707698
+  }
+ },
+ {
+  "id": "bach-bwv1006-preludio",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 1.2914615500255993,
+   "tramos": 8,
+   "motivo_literal": 0.6830495699210783,
+   "compas_transportado": 0.203125,
+   "motivo_variado": 0.311585528065975,
+   "lz_complejidad": 2.2473313400058896,
+   "zlib_razon": 0.17668315800018247,
+   "ritmo_compas_repetido": 0.984375,
+   "repeticion_nota": 0.03708310433600417
+  },
+  "despues": {
+   "posicion": 1.2914615500255993,
+   "tramos": 8,
+   "motivo_literal": 0.6830495699210783,
+   "compas_transportado": 0.203125,
+   "motivo_variado": 0.311585528065975,
+   "lz_complejidad": 2.2473313400058896,
+   "zlib_razon": 0.17668315800018247,
+   "ritmo_compas_repetido": 0.984375,
+   "repeticion_nota": 0.03708310433600417
+  }
+ },
+ {
+  "id": "bach-bwv1006-loure",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.28999340741043445,
+   "tramos": 4,
+   "motivo_literal": 0.02299154334038055,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.23594601688455508,
+   "lz_complejidad": 4.323531853648732,
+   "zlib_razon": 0.3646527136051351,
+   "ritmo_compas_repetido": 0.3333333333333333,
+   "repeticion_nota": 0.08806590012990861
+  },
+  "despues": {
+   "posicion": 0.28999340741043445,
+   "tramos": 4,
+   "motivo_literal": 0.02299154334038055,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.23594601688455508,
+   "lz_complejidad": 4.323531853648732,
+   "zlib_razon": 0.3646527136051351,
+   "ritmo_compas_repetido": 0.3333333333333333,
+   "repeticion_nota": 0.08806590012990861
+  }
+ },
+ {
+  "id": "bach-bwv1006-gavota",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.6250889096777101,
+   "tramos": 6,
+   "motivo_literal": 0.37863084095632615,
+   "compas_transportado": 0.28055555555555556,
+   "motivo_variado": 0.4056015907686581,
+   "lz_complejidad": 3.206486240500159,
+   "zlib_razon": 0.29913092820793125,
+   "ritmo_compas_repetido": 0.7395833333333334,
+   "repeticion_nota": 0.042016906025772856
+  },
+  "despues": {
+   "posicion": 0.6250889096777101,
+   "tramos": 6,
+   "motivo_literal": 0.37863084095632615,
+   "compas_transportado": 0.28055555555555556,
+   "motivo_variado": 0.4056015907686581,
+   "lz_complejidad": 3.206486240500159,
+   "zlib_razon": 0.29913092820793125,
+   "ritmo_compas_repetido": 0.7395833333333334,
+   "repeticion_nota": 0.042016906025772856
+  }
+ },
+ {
+  "id": "bach-bwv1006-giga",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.6448545348168125,
+   "tramos": 4,
+   "motivo_literal": 0.41950129519371376,
+   "compas_transportado": 0.0625,
+   "motivo_variado": 0.4599499591005433,
+   "lz_complejidad": 2.9478572077355385,
+   "zlib_razon": 0.24505133190706846,
+   "ritmo_compas_repetido": 0.640625,
+   "repeticion_nota": 0.0173015086108994
+  },
+  "despues": {
+   "posicion": 0.6448545348168125,
+   "tramos": 4,
+   "motivo_literal": 0.41950129519371376,
+   "compas_transportado": 0.0625,
+   "motivo_variado": 0.4599499591005433,
+   "lz_complejidad": 2.9478572077355385,
+   "zlib_razon": 0.24505133190706846,
+   "ritmo_compas_repetido": 0.640625,
+   "repeticion_nota": 0.0173015086108994
+  }
+ },
+ {
+  "id": "bach-bwv1001-siciliano",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.6739263878202209,
+   "tramos": 1,
+   "motivo_literal": 0.3004484304932735,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.48878923766816146,
+   "lz_complejidad": 3.4033358077300875,
+   "zlib_razon": 0.23471223021582735,
+   "ritmo_compas_repetido": 0.0,
+   "repeticion_nota": 0.057777777777777775
+  },
+  "despues": {
+   "posicion": 0.6739263878202209,
+   "tramos": 1,
+   "motivo_literal": 0.3004484304932735,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.48878923766816146,
+   "lz_complejidad": 3.4033358077300875,
+   "zlib_razon": 0.23471223021582735,
+   "ritmo_compas_repetido": 0.0,
+   "repeticion_nota": 0.057777777777777775
+  }
+ },
+ {
+  "id": "bach-bwv1001-presto",
+  "grupo": "maestro (corpus)",
+  "antes": {
+   "posicion": 0.7612523360912589,
+   "tramos": 8,
+   "motivo_literal": 0.4763939763939764,
+   "compas_transportado": 0.2092993951612903,
+   "motivo_variado": 0.5112433862433863,
+   "lz_complejidad": 2.7400313361088444,
+   "zlib_razon": 0.20685286317350443,
+   "ritmo_compas_repetido": 0.9765625,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 0.7612523360912589,
+   "tramos": 8,
+   "motivo_literal": 0.4763939763939764,
+   "compas_transportado": 0.2092993951612903,
+   "motivo_variado": 0.5112433862433863,
+   "lz_complejidad": 2.7400313361088444,
+   "zlib_razon": 0.20685286317350443,
+   "ritmo_compas_repetido": 0.9765625,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "burgmuller-op100-1",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.374754483706684,
+   "tramos": 2,
+   "motivo_literal": 0.9126804567981038,
+   "compas_transportado": 0.9545454545454546,
+   "motivo_variado": 0.07051282051282051,
+   "lz_complejidad": 1.5663550746207016,
+   "zlib_razon": 0.1823206400183518,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.3838207283624766,
+   "tramos": 2,
+   "motivo_literal": 0.9220821661998133,
+   "compas_transportado": 0.9545454545454546,
+   "motivo_variado": 0.06111111111111111,
+   "lz_complejidad": 1.508477296553297,
+   "zlib_razon": 0.1701691663760028,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "burgmuller-op100-2",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.3451390688984226,
+   "tramos": 2,
+   "motivo_literal": 0.6645021645021645,
+   "compas_transportado": 0.8306159420289855,
+   "motivo_variado": 0.15826839826839828,
+   "lz_complejidad": 2.418519040674115,
+   "zlib_razon": 0.27376037044182905,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.04395604395604395
+  },
+  "despues": {
+   "posicion": 1.3446214144201858,
+   "tramos": 2,
+   "motivo_literal": 0.6645021645021645,
+   "compas_transportado": 0.8306159420289855,
+   "motivo_variado": 0.15826839826839828,
+   "lz_complejidad": 2.418519040674115,
+   "zlib_razon": 0.27376037044182905,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.04395604395604395
+  }
+ },
+ {
+  "id": "burgmuller-op100-3",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.5495804349357682,
+   "tramos": 2,
+   "motivo_literal": 0.40793650793650793,
+   "compas_transportado": 0.5083333333333333,
+   "motivo_variado": 0.25595238095238093,
+   "lz_complejidad": 3.1217984379743147,
+   "zlib_razon": 0.3235779526134925,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.07175283732660781
+  },
+  "despues": {
+   "posicion": 0.5729111184421328,
+   "tramos": 2,
+   "motivo_literal": 0.40793650793650793,
+   "compas_transportado": 0.5083333333333333,
+   "motivo_variado": 0.25595238095238093,
+   "lz_complejidad": 3.1217984379743147,
+   "zlib_razon": 0.3235779526134925,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.07175283732660781
+  }
+ },
+ {
+  "id": "burgmuller-op100-4",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.8873055445096144,
+   "tramos": 3,
+   "motivo_literal": 0.6338383838383839,
+   "compas_transportado": 0.5079365079365079,
+   "motivo_variado": 0.1847041847041847,
+   "lz_complejidad": 2.3929499539044627,
+   "zlib_razon": 0.24576661970026897,
+   "ritmo_compas_repetido": 0.736111111111111,
+   "repeticion_nota": 0.12222222222222222
+  },
+  "despues": {
+   "posicion": 0.8985436810624672,
+   "tramos": 3,
+   "motivo_literal": 0.6338383838383839,
+   "compas_transportado": 0.5079365079365079,
+   "motivo_variado": 0.1847041847041847,
+   "lz_complejidad": 2.3929499539044627,
+   "zlib_razon": 0.24576661970026897,
+   "ritmo_compas_repetido": 0.736111111111111,
+   "repeticion_nota": 0.12222222222222222
+  }
+ },
+ {
+  "id": "burgmuller-op100-5",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.4380869654046247,
+   "tramos": 2,
+   "motivo_literal": 0.950013779798815,
+   "compas_transportado": 0.9666666666666667,
+   "motivo_variado": 0.00847457627118644,
+   "lz_complejidad": 1.5014667576108154,
+   "zlib_razon": 0.16137432795698925,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.12829650748396293
+  },
+  "despues": {
+   "posicion": 1.4590386545063811,
+   "tramos": 2,
+   "motivo_literal": 0.950013779798815,
+   "compas_transportado": 0.9666666666666667,
+   "motivo_variado": 0.00847457627118644,
+   "lz_complejidad": 1.5014667576108154,
+   "zlib_razon": 0.16137432795698925,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.12829650748396293
+  }
+ },
+ {
+  "id": "burgmuller-op100-6",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.3461288876331126,
+   "tramos": 1,
+   "motivo_literal": 0.9777777777777777,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.014814814814814815,
+   "lz_complejidad": 1.139829969526508,
+   "zlib_razon": 0.13071895424836602,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.2719383750848436,
+   "tramos": 2,
+   "motivo_literal": 0.7549439347604485,
+   "compas_transportado": 0.7307692307692308,
+   "motivo_variado": 0.17713217804960926,
+   "lz_complejidad": 1.9777669210339965,
+   "zlib_razon": 0.1931260767217685,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.014018691588785047
+  }
+ },
+ {
+  "id": "burgmuller-op100-7",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.7177856183380749,
+   "tramos": 1,
+   "motivo_literal": 0.8407643312101911,
+   "compas_transportado": 0.875,
+   "motivo_variado": 0.07643312101910828,
+   "lz_complejidad": 1.4717751859691786,
+   "zlib_razon": 0.15650969529085873,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.10759493670886076
+  },
+  "despues": {
+   "posicion": 1.6987562914025716,
+   "tramos": 2,
+   "motivo_literal": 0.892672969488612,
+   "compas_transportado": 0.75,
+   "motivo_variado": 0.0673076923076923,
+   "lz_complejidad": 1.5580405176565,
+   "zlib_razon": 0.1372039510607251,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.061040787623066105
+  }
+ },
+ {
+  "id": "burgmuller-op100-8",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.5274198518787618,
+   "tramos": 1,
+   "motivo_literal": 0.9779005524861878,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.016574585635359115,
+   "lz_complejidad": 1.3552901347725324,
+   "zlib_razon": 0.13109048723897912,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.3714595628060873,
+   "tramos": 2,
+   "motivo_literal": 0.8109199732127909,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.09540850493889169,
+   "lz_complejidad": 1.8641152672765637,
+   "zlib_razon": 0.17148424843489887,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.047244094488188976
+  }
+ },
+ {
+  "id": "burgmuller-op100-9",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.6425922934280262,
+   "tramos": 3,
+   "motivo_literal": 0.5420798372743453,
+   "compas_transportado": 0.6190476190476191,
+   "motivo_variado": 0.32519705059750825,
+   "lz_complejidad": 1.9464949014532575,
+   "zlib_razon": 0.2208150452523789,
+   "ritmo_compas_repetido": 0.9791666666666666,
+   "repeticion_nota": 0.1931358264529707
+  },
+  "despues": {
+   "posicion": 1.6586642525199033,
+   "tramos": 3,
+   "motivo_literal": 0.5420798372743453,
+   "compas_transportado": 0.6190476190476191,
+   "motivo_variado": 0.32519705059750825,
+   "lz_complejidad": 1.9464949014532575,
+   "zlib_razon": 0.2208150452523789,
+   "ritmo_compas_repetido": 0.9791666666666666,
+   "repeticion_nota": 0.1931358264529707
+  }
+ },
+ {
+  "id": "burgmuller-op100-10",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.8698962265937018,
+   "tramos": 3,
+   "motivo_literal": 0.6474266474266475,
+   "compas_transportado": 0.5833333333333334,
+   "motivo_variado": 0.23886483886483886,
+   "lz_complejidad": 2.4319358600431733,
+   "zlib_razon": 0.23604413614470604,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.10189198486412109
+  },
+  "despues": {
+   "posicion": 0.8953496340390869,
+   "tramos": 3,
+   "motivo_literal": 0.6474266474266475,
+   "compas_transportado": 0.5833333333333334,
+   "motivo_variado": 0.23886483886483886,
+   "lz_complejidad": 2.4319358600431733,
+   "zlib_razon": 0.23604413614470604,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.10189198486412109
+  }
+ },
+ {
+  "id": "burgmuller-op100-11",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.351650675556828,
+   "tramos": 1,
+   "motivo_literal": 0.7422680412371134,
+   "compas_transportado": 0.8,
+   "motivo_variado": 0.09278350515463918,
+   "lz_complejidad": 2.6115647291222706,
+   "zlib_razon": 0.2462526766595289,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.1978021978021978
+  },
+  "despues": {
+   "posicion": 1.3952651846901052,
+   "tramos": 1,
+   "motivo_literal": 0.7422680412371134,
+   "compas_transportado": 0.8,
+   "motivo_variado": 0.09278350515463918,
+   "lz_complejidad": 2.6115647291222706,
+   "zlib_razon": 0.2462526766595289,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.1978021978021978
+  }
+ },
+ {
+  "id": "burgmuller-op100-12",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.7115420455743191,
+   "tramos": 2,
+   "motivo_literal": 0.43523178807947016,
+   "compas_transportado": 0.3125,
+   "motivo_variado": 0.4639205298013245,
+   "lz_complejidad": 2.570099760864358,
+   "zlib_razon": 0.2265917877225867,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.032081293892317515
+  },
+  "despues": {
+   "posicion": 0.7115420455743191,
+   "tramos": 2,
+   "motivo_literal": 0.43523178807947016,
+   "compas_transportado": 0.3125,
+   "motivo_variado": 0.4639205298013245,
+   "lz_complejidad": 2.570099760864358,
+   "zlib_razon": 0.2265917877225867,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.032081293892317515
+  }
+ },
+ {
+  "id": "burgmuller-op100-13",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.9816052185178239,
+   "tramos": 2,
+   "motivo_literal": 0.3553340517241379,
+   "compas_transportado": 0.17857142857142858,
+   "motivo_variado": 0.4722521551724138,
+   "lz_complejidad": 2.973376120446254,
+   "zlib_razon": 0.2910468032419252,
+   "ritmo_compas_repetido": 0.8348214285714286,
+   "repeticion_nota": 0.004310344827586207
+  },
+  "despues": {
+   "posicion": 0.7489588670700125,
+   "tramos": 2,
+   "motivo_literal": 0.3034090909090909,
+   "compas_transportado": 0.15625,
+   "motivo_variado": 0.6011363636363636,
+   "lz_complejidad": 2.884206897561671,
+   "zlib_razon": 0.25670329496083466,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.004166666666666667
+  }
+ },
+ {
+  "id": "burgmuller-op100-14",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.4120766747507407,
+   "tramos": 4,
+   "motivo_literal": 0.5445584328787122,
+   "compas_transportado": 0.59375,
+   "motivo_variado": 0.22548518671637116,
+   "lz_complejidad": 2.669232449917265,
+   "zlib_razon": 0.2982657189518519,
+   "ritmo_compas_repetido": 0.890625,
+   "repeticion_nota": 0.11990214646464646
+  },
+  "despues": {
+   "posicion": 1.0712865052095397,
+   "tramos": 6,
+   "motivo_literal": 0.524398968648618,
+   "compas_transportado": 0.5840277777777778,
+   "motivo_variado": 0.23932447091633627,
+   "lz_complejidad": 2.780103276695883,
+   "zlib_razon": 0.3081163704287455,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.12212525073173972
+  }
+ },
+ {
+  "id": "burgmuller-op100-15",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 2.392131294302979,
+   "tramos": 2,
+   "motivo_literal": 0.7142094017094017,
+   "compas_transportado": 0.9464285714285714,
+   "motivo_variado": 0.09401709401709402,
+   "lz_complejidad": 1.5849568501655953,
+   "zlib_razon": 0.22044055717525105,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.6874143835616437
+  },
+  "despues": {
+   "posicion": 2.387267341378166,
+   "tramos": 2,
+   "motivo_literal": 0.7142094017094017,
+   "compas_transportado": 0.9464285714285714,
+   "motivo_variado": 0.09401709401709402,
+   "lz_complejidad": 1.5849568501655953,
+   "zlib_razon": 0.22044055717525105,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.6874143835616437
+  }
+ },
+ {
+  "id": "burgmuller-op100-16",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.1952159360564105,
+   "tramos": 2,
+   "motivo_literal": 0.8787139449143353,
+   "compas_transportado": 0.8660714285714286,
+   "motivo_variado": 0.07368249837345478,
+   "lz_complejidad": 2.279150343220264,
+   "zlib_razon": 0.21540300627293169,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.04387668406359995
+  },
+  "despues": {
+   "posicion": 1.2105062719505115,
+   "tramos": 2,
+   "motivo_literal": 0.8787139449143353,
+   "compas_transportado": 0.8660714285714286,
+   "motivo_variado": 0.07368249837345478,
+   "lz_complejidad": 2.279150343220264,
+   "zlib_razon": 0.21540300627293169,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.04387668406359995
+  }
+ },
+ {
+  "id": "burgmuller-op100-17",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.5205397784958838,
+   "tramos": 1,
+   "motivo_literal": 0.7068965517241379,
+   "compas_transportado": 0.7586206896551724,
+   "motivo_variado": 0.1206896551724138,
+   "lz_complejidad": 2.449754305705062,
+   "zlib_razon": 0.22851919561243145,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.3135593220338983
+  },
+  "despues": {
+   "posicion": 1.5292759625239012,
+   "tramos": 1,
+   "motivo_literal": 0.7068965517241379,
+   "compas_transportado": 0.7586206896551724,
+   "motivo_variado": 0.1206896551724138,
+   "lz_complejidad": 2.449754305705062,
+   "zlib_razon": 0.22851919561243145,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.3135593220338983
+  }
+ },
+ {
+  "id": "burgmuller-op100-18",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.430482906753408,
+   "tramos": 1,
+   "motivo_literal": 0.7518248175182481,
+   "compas_transportado": 0.8333333333333334,
+   "motivo_variado": 0.2116788321167883,
+   "lz_complejidad": 1.9974007326346532,
+   "zlib_razon": 0.1736613603473227,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.10144927536231885
+  },
+  "despues": {
+   "posicion": 1.430482906753408,
+   "tramos": 1,
+   "motivo_literal": 0.7518248175182481,
+   "compas_transportado": 0.8333333333333334,
+   "motivo_variado": 0.2116788321167883,
+   "lz_complejidad": 1.9974007326346532,
+   "zlib_razon": 0.1736613603473227,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.10144927536231885
+  }
+ },
+ {
+  "id": "czerny-op840-1",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.8491700159371561,
+   "tramos": 2,
+   "motivo_literal": 0.2135388002201431,
+   "compas_transportado": 0.29375,
+   "motivo_variado": 0.4135938359933957,
+   "lz_complejidad": 3.5455051032821063,
+   "zlib_razon": 0.3762434436606982,
+   "ritmo_compas_repetido": 0.84375,
+   "repeticion_nota": 0.06756756756756757
+  },
+  "despues": {
+   "posicion": 1.5610212190933623,
+   "tramos": 5,
+   "motivo_literal": 0.7866221657250181,
+   "compas_transportado": 0.7375,
+   "motivo_variado": 0.08897018474483263,
+   "lz_complejidad": 2.4804442771548265,
+   "zlib_razon": 0.2917119937918959,
+   "ritmo_compas_repetido": 0.8875,
+   "repeticion_nota": 0.05434173669467787
+  }
+ },
+ {
+  "id": "czerny-op840-2",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.8321578344864783,
+   "tramos": 2,
+   "motivo_literal": 0.47568710359408034,
+   "compas_transportado": 0.3125,
+   "motivo_variado": 0.2693798449612403,
+   "lz_complejidad": 2.7646267885346374,
+   "zlib_razon": 0.269692807424594,
+   "ritmo_compas_repetido": 0.8125,
+   "repeticion_nota": 0.060210312075983714
+  },
+  "despues": {
+   "posicion": 1.2753712173227303,
+   "tramos": 5,
+   "motivo_literal": 0.8325885452188981,
+   "compas_transportado": 0.775,
+   "motivo_variado": 0.08231320971653579,
+   "lz_complejidad": 2.0860268401399753,
+   "zlib_razon": 0.21890090404754273,
+   "ritmo_compas_repetido": 0.925,
+   "repeticion_nota": 0.062148971050334324
+  }
+ },
+ {
+  "id": "czerny-op840-3",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.6541193205981978,
+   "tramos": 1,
+   "motivo_literal": 0.08333333333333333,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.4444444444444444,
+   "lz_complejidad": 3.8599304705261046,
+   "zlib_razon": 0.3804034582132565,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.2191780821917808
+  },
+  "despues": {
+   "posicion": 1.3659317671124325,
+   "tramos": 4,
+   "motivo_literal": 0.7192336614711512,
+   "compas_transportado": 0.875,
+   "motivo_variado": 0.11916142557651992,
+   "lz_complejidad": 2.63010117490605,
+   "zlib_razon": 0.2705790995666376,
+   "ritmo_compas_repetido": 0.9921875,
+   "repeticion_nota": 0.2071911370892986
+  }
+ },
+ {
+  "id": "czerny-op840-4",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.8618881417786866,
+   "tramos": 4,
+   "motivo_literal": 0.23252259436469963,
+   "compas_transportado": 0.2676282051282051,
+   "motivo_variado": 0.28810473152578414,
+   "lz_complejidad": 3.228568032356164,
+   "zlib_razon": 0.4223476981491315,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.2531968031968032
+  },
+  "despues": {
+   "posicion": 0.9294540351271214,
+   "tramos": 10,
+   "motivo_literal": 0.2312103969998707,
+   "compas_transportado": 0.3829166666666667,
+   "motivo_variado": 0.28137922611606825,
+   "lz_complejidad": 3.185008193818472,
+   "zlib_razon": 0.42322661556789093,
+   "ritmo_compas_repetido": 0.8875,
+   "repeticion_nota": 0.2637974987974988
+  }
+ },
+ {
+  "id": "czerny-op840-5",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.6474174487158222,
+   "tramos": 1,
+   "motivo_literal": 0.7777777777777778,
+   "compas_transportado": 0.625,
+   "motivo_variado": 0.08796296296296297,
+   "lz_complejidad": 1.8173275255212074,
+   "zlib_razon": 0.15422885572139303,
+   "ritmo_compas_repetido": 0.9166666666666666,
+   "repeticion_nota": 0.1388888888888889
+  },
+  "despues": {
+   "posicion": 1.6150551952045378,
+   "tramos": 4,
+   "motivo_literal": 0.7959721822618206,
+   "compas_transportado": 0.7423007246376812,
+   "motivo_variado": 0.09541475176896685,
+   "lz_complejidad": 1.926898177923781,
+   "zlib_razon": 0.17545909695376802,
+   "ritmo_compas_repetido": 0.8333333333333333,
+   "repeticion_nota": 0.10798542656883822
+  }
+ },
+ {
+  "id": "czerny-op840-6",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.669396341056883,
+   "tramos": 2,
+   "motivo_literal": 0.17614983404457088,
+   "compas_transportado": 0.1875,
+   "motivo_variado": 0.3730440967283073,
+   "lz_complejidad": 3.286623741498459,
+   "zlib_razon": 0.31485513089286676,
+   "ritmo_compas_repetido": 0.6875,
+   "repeticion_nota": 0.1641425908667288
+  },
+  "despues": {
+   "posicion": 1.3706879951123232,
+   "tramos": 5,
+   "motivo_literal": 0.7807171812286712,
+   "compas_transportado": 0.7766666666666666,
+   "motivo_variado": 0.0704225352112676,
+   "lz_complejidad": 2.332131021212783,
+   "zlib_razon": 0.2456696065993061,
+   "ritmo_compas_repetido": 0.8625,
+   "repeticion_nota": 0.17624547764741127
+  }
+ },
+ {
+  "id": "czerny-op840-7",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.6606079330267675,
+   "tramos": 2,
+   "motivo_literal": 0.29525518341307816,
+   "compas_transportado": 0.20833333333333334,
+   "motivo_variado": 0.3164872408293461,
+   "lz_complejidad": 3.196162795939281,
+   "zlib_razon": 0.3020204417024792,
+   "ritmo_compas_repetido": 0.7291666666666667,
+   "repeticion_nota": 0.11572732152442297
+  },
+  "despues": {
+   "posicion": 0.9822911170980639,
+   "tramos": 5,
+   "motivo_literal": 0.5022787825419405,
+   "compas_transportado": 0.4916666666666667,
+   "motivo_variado": 0.19192434916119128,
+   "lz_complejidad": 2.801842610504793,
+   "zlib_razon": 0.27374713499829273,
+   "ritmo_compas_repetido": 0.7916666666666667,
+   "repeticion_nota": 0.12167469847232945
+  }
+ },
+ {
+  "id": "czerny-op840-8",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.132688270491296,
+   "tramos": 1,
+   "motivo_literal": 0.5102040816326531,
+   "compas_transportado": 0.1111111111111111,
+   "motivo_variado": 0.12244897959183673,
+   "lz_complejidad": 2.458226790216648,
+   "zlib_razon": 0.2595936794582393,
+   "ritmo_compas_repetido": 0.875,
+   "repeticion_nota": 0.12631578947368421
+  },
+  "despues": {
+   "posicion": 1.2854606743366763,
+   "tramos": 3,
+   "motivo_literal": 0.7105120992462765,
+   "compas_transportado": 0.537037037037037,
+   "motivo_variado": 0.07171517184175412,
+   "lz_complejidad": 2.096621843206581,
+   "zlib_razon": 0.24187711924920063,
+   "ritmo_compas_repetido": 0.9722222222222222,
+   "repeticion_nota": 0.12157110990534756
+  }
+ },
+ {
+  "id": "czerny-op840-9",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.0618482234220203,
+   "tramos": 2,
+   "motivo_literal": 0.5201099537037037,
+   "compas_transportado": 0.6215415019762847,
+   "motivo_variado": 0.3258101851851852,
+   "lz_complejidad": 2.767178255586326,
+   "zlib_razon": 0.26999189680471297,
+   "ritmo_compas_repetido": 0.9583333333333333,
+   "repeticion_nota": 0.05387878787878788
+  },
+  "despues": {
+   "posicion": 1.2349504020506035,
+   "tramos": 5,
+   "motivo_literal": 0.6359567901234568,
+   "compas_transportado": 0.7403162055335969,
+   "motivo_variado": 0.22193287037037035,
+   "lz_complejidad": 2.560306655748982,
+   "zlib_razon": 0.25750732696362877,
+   "ritmo_compas_repetido": 0.9666666666666667,
+   "repeticion_nota": 0.05848764568764569
+  }
+ },
+ {
+  "id": "czerny-op840-10",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.7902104121756792,
+   "tramos": 2,
+   "motivo_literal": 0.3668831168831169,
+   "compas_transportado": 0.26785714285714285,
+   "motivo_variado": 0.36183261183261184,
+   "lz_complejidad": 3.250118013228149,
+   "zlib_razon": 0.285108024691358,
+   "ritmo_compas_repetido": 0.8125,
+   "repeticion_nota": 0.15049031933618306
+  },
+  "despues": {
+   "posicion": 1.3582429447769169,
+   "tramos": 5,
+   "motivo_literal": 0.8281922132926205,
+   "compas_transportado": 0.85,
+   "motivo_variado": 0.09157036183131873,
+   "lz_complejidad": 2.2288518573920366,
+   "zlib_razon": 0.2142844220809866,
+   "ritmo_compas_repetido": 0.975,
+   "repeticion_nota": 0.148688736447706
+  }
+ },
+ {
+  "id": "kuhlau-op20-1-1",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.3293697552085852,
+   "tramos": 6,
+   "motivo_literal": 0.5896325479538839,
+   "compas_transportado": 0.3958333333333333,
+   "motivo_variado": 0.18472208932615003,
+   "lz_complejidad": 2.54846322709872,
+   "zlib_razon": 0.24090299322536177,
+   "ritmo_compas_repetido": 0.7291666666666666,
+   "repeticion_nota": 0.10837490755158365
+  },
+  "despues": {
+   "posicion": 1.327806067742484,
+   "tramos": 6,
+   "motivo_literal": 0.5896325479538839,
+   "compas_transportado": 0.3958333333333333,
+   "motivo_variado": 0.18472208932615003,
+   "lz_complejidad": 2.54846322709872,
+   "zlib_razon": 0.24090299322536177,
+   "ritmo_compas_repetido": 0.7291666666666666,
+   "repeticion_nota": 0.10837490755158365
+  }
+ },
+ {
+  "id": "kuhlau-op20-1-2",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.8060336718471324,
+   "tramos": 1,
+   "motivo_literal": 0.27884615384615385,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.3076923076923077,
+   "lz_complejidad": 3.4274311749661575,
+   "zlib_razon": 0.3058823529411765,
+   "ritmo_compas_repetido": 0.5,
+   "repeticion_nota": 0.18095238095238095
+  },
+  "despues": {
+   "posicion": 0.8060336718471324,
+   "tramos": 1,
+   "motivo_literal": 0.27884615384615385,
+   "compas_transportado": 0.125,
+   "motivo_variado": 0.3076923076923077,
+   "lz_complejidad": 3.4274311749661575,
+   "zlib_razon": 0.3058823529411765,
+   "ritmo_compas_repetido": 0.5,
+   "repeticion_nota": 0.18095238095238095
+  }
+ },
+ {
+  "id": "kuhlau-op20-1-3",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.2251569895967718,
+   "tramos": 6,
+   "motivo_literal": 0.7569939168511874,
+   "compas_transportado": 0.625,
+   "motivo_variado": 0.12793488970324643,
+   "lz_complejidad": 2.075237368907917,
+   "zlib_razon": 0.19498687374853765,
+   "ritmo_compas_repetido": 0.9305555555555556,
+   "repeticion_nota": 0.14418047682985846
+  },
+  "despues": {
+   "posicion": 1.2251569895967718,
+   "tramos": 6,
+   "motivo_literal": 0.7569939168511874,
+   "compas_transportado": 0.625,
+   "motivo_variado": 0.12793488970324643,
+   "lz_complejidad": 2.075237368907917,
+   "zlib_razon": 0.19498687374853765,
+   "ritmo_compas_repetido": 0.9305555555555556,
+   "repeticion_nota": 0.14418047682985846
+  }
+ },
+ {
+  "id": "clementi-op36",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.9322695963048564,
+   "tramos": 4,
+   "motivo_literal": 0.3397366195481455,
+   "compas_transportado": 0.18571428571428572,
+   "motivo_variado": 0.4225564818170835,
+   "lz_complejidad": 3.059585585667968,
+   "zlib_razon": 0.2828483138164304,
+   "ritmo_compas_repetido": 0.84375,
+   "repeticion_nota": 0.07122145704965567
+  },
+  "despues": {
+   "posicion": 0.9322695963048564,
+   "tramos": 4,
+   "motivo_literal": 0.3397366195481455,
+   "compas_transportado": 0.18571428571428572,
+   "motivo_variado": 0.4225564818170835,
+   "lz_complejidad": 3.059585585667968,
+   "zlib_razon": 0.2828483138164304,
+   "ritmo_compas_repetido": 0.84375,
+   "repeticion_nota": 0.07122145704965567
+  }
+ },
+ {
+  "id": "dussek-op46-1",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.0765312567290082,
+   "tramos": 3,
+   "motivo_literal": 0.4058646616541353,
+   "compas_transportado": 0.25,
+   "motivo_variado": 0.333734335839599,
+   "lz_complejidad": 3.2174216794499766,
+   "zlib_razon": 0.28462152476853825,
+   "ritmo_compas_repetido": 0.7916666666666666,
+   "repeticion_nota": 0.1313987488100095
+  },
+  "despues": {
+   "posicion": 1.1059768043974503,
+   "tramos": 7,
+   "motivo_literal": 0.4146537529950555,
+   "compas_transportado": 0.23214285714285715,
+   "motivo_variado": 0.2989699718133364,
+   "lz_complejidad": 3.2287573160915772,
+   "zlib_razon": 0.28134330028428906,
+   "ritmo_compas_repetido": 0.75,
+   "repeticion_nota": 0.13099117125600762
+  }
+ },
+ {
+  "id": "dussek-op46-2",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.5915702827537115,
+   "tramos": 5,
+   "motivo_literal": 0.5520021235006708,
+   "compas_transportado": 0.3875,
+   "motivo_variado": 0.18214983061541665,
+   "lz_complejidad": 2.6476594288495607,
+   "zlib_razon": 0.22898486688467556,
+   "ritmo_compas_repetido": 0.6875,
+   "repeticion_nota": 0.1166982873846747
+  },
+  "despues": {
+   "posicion": 1.664805496775443,
+   "tramos": 10,
+   "motivo_literal": 0.5338261505068628,
+   "compas_transportado": 0.36875,
+   "motivo_variado": 0.20807647279417285,
+   "lz_complejidad": 2.647895559598536,
+   "zlib_razon": 0.23007434577652466,
+   "ritmo_compas_repetido": 0.6375,
+   "repeticion_nota": 0.110595890839261
+  }
+ },
+ {
+  "id": "dussek-op46-3",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.1018674020445454,
+   "tramos": 4,
+   "motivo_literal": 0.3787949988607883,
+   "compas_transportado": 0.28125,
+   "motivo_variado": 0.1120603354978355,
+   "lz_complejidad": 3.198568734940853,
+   "zlib_razon": 0.3164193556843371,
+   "ritmo_compas_repetido": 0.53125,
+   "repeticion_nota": 0.24305555555555555
+  },
+  "despues": {
+   "posicion": 1.0658978229294656,
+   "tramos": 9,
+   "motivo_literal": 0.39496617935197065,
+   "compas_transportado": 0.3055555555555556,
+   "motivo_variado": 0.13462659826025453,
+   "lz_complejidad": 3.169268122185082,
+   "zlib_razon": 0.30826931974160127,
+   "ritmo_compas_repetido": 0.5416666666666666,
+   "repeticion_nota": 0.21346347869581525
+  }
+ },
+ {
+  "id": "dussek-op46-4",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.794808773494083,
+   "tramos": 6,
+   "motivo_literal": 0.15559029822675494,
+   "compas_transportado": 0.34375,
+   "motivo_variado": 0.20437975251041615,
+   "lz_complejidad": 3.475639197794756,
+   "zlib_razon": 0.3899358408887148,
+   "ritmo_compas_repetido": 0.7708333333333334,
+   "repeticion_nota": 0.18396641312374795
+  },
+  "despues": {
+   "posicion": 0.8601220928552898,
+   "tramos": 13,
+   "motivo_literal": 0.21388955432857285,
+   "compas_transportado": 0.3076923076923077,
+   "motivo_variado": 0.20154463873521444,
+   "lz_complejidad": 3.3753227077955237,
+   "zlib_razon": 0.37589220635064047,
+   "ritmo_compas_repetido": 0.7884615384615384,
+   "repeticion_nota": 0.16081754069626517
+  }
+ },
+ {
+  "id": "dussek-op46-5",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.332393856744214,
+   "tramos": 5,
+   "motivo_literal": 0.42115826950048546,
+   "compas_transportado": 0.3833333333333333,
+   "motivo_variado": 0.22154052336941538,
+   "lz_complejidad": 3.0996592238326506,
+   "zlib_razon": 0.3160061116910746,
+   "ritmo_compas_repetido": 0.8125,
+   "repeticion_nota": 0.18681401108492623
+  },
+  "despues": {
+   "posicion": 1.3282127311282306,
+   "tramos": 11,
+   "motivo_literal": 0.39293841394254353,
+   "compas_transportado": 0.3503787878787879,
+   "motivo_variado": 0.20096064683386383,
+   "lz_complejidad": 3.2070572599420313,
+   "zlib_razon": 0.321481713078641,
+   "ritmo_compas_repetido": 0.7840909090909091,
+   "repeticion_nota": 0.1808445758175513
+  }
+ },
+ {
+  "id": "dussek-op46-6",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.2835216853719,
+   "tramos": 5,
+   "motivo_literal": 0.4553812338891249,
+   "compas_transportado": 0.275,
+   "motivo_variado": 0.23981970126159508,
+   "lz_complejidad": 2.693434165241644,
+   "zlib_razon": 0.2587041834514551,
+   "ritmo_compas_repetido": 0.65,
+   "repeticion_nota": 0.06088846054488008
+  },
+  "despues": {
+   "posicion": 1.4993731594912487,
+   "tramos": 11,
+   "motivo_literal": 0.5004321044859428,
+   "compas_transportado": 0.3068181818181818,
+   "motivo_variado": 0.20570396827643178,
+   "lz_complejidad": 2.5443749508874935,
+   "zlib_razon": 0.24500411993824142,
+   "ritmo_compas_repetido": 0.6534090909090909,
+   "repeticion_nota": 0.05666167135490891
+  }
+ },
+ {
+  "id": "vanhal-op42-1",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.0058207229336604,
+   "tramos": 2,
+   "motivo_literal": 0.5998785670916819,
+   "compas_transportado": 0.8428030303030303,
+   "motivo_variado": 0.1909532483302975,
+   "lz_complejidad": 2.6882246606437885,
+   "zlib_razon": 0.29616685558014433,
+   "ritmo_compas_repetido": 0.9583333333333333,
+   "repeticion_nota": 0.11455417832866854
+  },
+  "despues": {
+   "posicion": 0.9891281840443558,
+   "tramos": 3,
+   "motivo_literal": 0.5249190447277878,
+   "compas_transportado": 0.7647672375933245,
+   "motivo_variado": 0.235635498886865,
+   "lz_complejidad": 2.8000543598605145,
+   "zlib_razon": 0.30233345927565175,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.10553611888577902
+  }
+ },
+ {
+  "id": "pleyel-rondo",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.574164687847997,
+   "tramos": 4,
+   "motivo_literal": 0.9182262443132008,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.021104955887564582,
+   "lz_complejidad": 1.833444100046822,
+   "zlib_razon": 0.28477033240731875,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.30371820719602977
+  },
+  "despues": {
+   "posicion": 1.5249526278483598,
+   "tramos": 5,
+   "motivo_literal": 0.7688667097362749,
+   "compas_transportado": 0.9733333333333334,
+   "motivo_variado": 0.09688396471005167,
+   "lz_complejidad": 1.9454618055276853,
+   "zlib_razon": 0.30660414471373376,
+   "ritmo_compas_repetido": 0.9875,
+   "repeticion_nota": 0.3671124967913066
+  }
+ },
+ {
+  "id": "streabbog-etoiles-1",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.1379473693640394,
+   "tramos": 1,
+   "motivo_literal": 0.5714285714285714,
+   "compas_transportado": 0.7777777777777778,
+   "motivo_variado": 0.21428571428571427,
+   "lz_complejidad": 2.1263192580970247,
+   "zlib_razon": 0.36619718309859156,
+   "ritmo_compas_repetido": 0.9285714285714286,
+   "repeticion_nota": 0.04
+  },
+  "despues": {
+   "posicion": 1.8859471909002163,
+   "tramos": 1,
+   "motivo_literal": 0.5,
+   "compas_transportado": 0.9,
+   "motivo_variado": 0.0,
+   "lz_complejidad": 2.350219859070546,
+   "zlib_razon": 0.4,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.8333333333333334
+  }
+ },
+ {
+  "id": "behr-in-may",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.0918223028302951,
+   "tramos": 2,
+   "motivo_literal": 0.5027573529411764,
+   "compas_transportado": 0.6636363636363636,
+   "motivo_variado": 0.22886029411764708,
+   "lz_complejidad": 2.6361514745820838,
+   "zlib_razon": 0.4004128564262839,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.0967741935483871
+  },
+  "despues": {
+   "posicion": 1.0918223028302951,
+   "tramos": 2,
+   "motivo_literal": 0.5027573529411764,
+   "compas_transportado": 0.6636363636363636,
+   "motivo_variado": 0.22886029411764708,
+   "lz_complejidad": 2.6361514745820838,
+   "zlib_razon": 0.4004128564262839,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.0967741935483871
+  }
+ },
+ {
+  "id": "muller-siciliano",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.3098747036527478,
+   "tramos": 1,
+   "motivo_literal": 0.9402985074626866,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.0,
+   "lz_complejidad": 1.8591161390194428,
+   "zlib_razon": 0.21893491124260356,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.13043478260869565
+  },
+  "despues": {
+   "posicion": 1.3197756333661441,
+   "tramos": 1,
+   "motivo_literal": 0.9402985074626866,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.0,
+   "lz_complejidad": 1.8591161390194428,
+   "zlib_razon": 0.21893491124260356,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.13043478260869565
+  }
+ },
+ {
+  "id": "smallwood-harebell",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.2715082892765293,
+   "tramos": 2,
+   "motivo_literal": 0.7283653846153846,
+   "compas_transportado": 0.9555335968379447,
+   "motivo_variado": 0.10132211538461539,
+   "lz_complejidad": 2.5054589941390564,
+   "zlib_razon": 0.2873699911311779,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.08276797829036635
+  },
+  "despues": {
+   "posicion": 1.2715082892765293,
+   "tramos": 2,
+   "motivo_literal": 0.7283653846153846,
+   "compas_transportado": 0.9555335968379447,
+   "motivo_variado": 0.10132211538461539,
+   "lz_complejidad": 2.5054589941390564,
+   "zlib_razon": 0.2873699911311779,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.08276797829036635
+  }
+ },
+ {
+  "id": "laub-op7",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.4112739699832424,
+   "tramos": 4,
+   "motivo_literal": 0.20465808908276323,
+   "compas_transportado": 0.6121031746031746,
+   "motivo_variado": 0.3890740691997419,
+   "lz_complejidad": 3.5801509804598766,
+   "zlib_razon": 0.3615182605161201,
+   "ritmo_compas_repetido": 0.7774621212121212,
+   "repeticion_nota": 0.001984126984126984
+  },
+  "despues": {
+   "posicion": 0.4112739699832424,
+   "tramos": 4,
+   "motivo_literal": 0.20465808908276323,
+   "compas_transportado": 0.6121031746031746,
+   "motivo_variado": 0.3890740691997419,
+   "lz_complejidad": 3.5801509804598766,
+   "zlib_razon": 0.3615182605161201,
+   "ritmo_compas_repetido": 0.7774621212121212,
+   "repeticion_nota": 0.001984126984126984
+  }
+ },
+ {
+  "id": "petzold-anh114",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.6979512244618039,
+   "tramos": 4,
+   "motivo_literal": 0.5301472631286468,
+   "compas_transportado": 0.5714285714285714,
+   "motivo_variado": 0.18449569324812448,
+   "lz_complejidad": 2.741571474871735,
+   "zlib_razon": 0.32563025210084034,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.04059139784946236
+  },
+  "despues": {
+   "posicion": 0.6979512244618039,
+   "tramos": 4,
+   "motivo_literal": 0.5301472631286468,
+   "compas_transportado": 0.5714285714285714,
+   "motivo_variado": 0.18449569324812448,
+   "lz_complejidad": 2.741571474871735,
+   "zlib_razon": 0.32563025210084034,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.04059139784946236
+  }
+ },
+ {
+  "id": "petzold-anh115",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.45638659219359556,
+   "tramos": 4,
+   "motivo_literal": 0.24974200206398348,
+   "compas_transportado": 0.3333333333333333,
+   "motivo_variado": 0.42724458204334365,
+   "lz_complejidad": 3.303556172676327,
+   "zlib_razon": 0.3750111557340473,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.02
+  },
+  "despues": {
+   "posicion": 0.45638659219359556,
+   "tramos": 4,
+   "motivo_literal": 0.24974200206398348,
+   "compas_transportado": 0.3333333333333333,
+   "motivo_variado": 0.42724458204334365,
+   "lz_complejidad": 3.303556172676327,
+   "zlib_razon": 0.3750111557340473,
+   "ritmo_compas_repetido": 0.96875,
+   "repeticion_nota": 0.02
+  }
+ },
+ {
+  "id": "schumann-op68-5",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.0076974968104893,
+   "tramos": 1,
+   "motivo_literal": 0.7457627118644068,
+   "compas_transportado": 0.625,
+   "motivo_variado": 0.23728813559322035,
+   "lz_complejidad": 2.041729247357715,
+   "zlib_razon": 0.2574626865671642,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.05263157894736842
+  },
+  "despues": {
+   "posicion": 1.0076974968104893,
+   "tramos": 1,
+   "motivo_literal": 0.7457627118644068,
+   "compas_transportado": 0.625,
+   "motivo_variado": 0.23728813559322035,
+   "lz_complejidad": 2.041729247357715,
+   "zlib_razon": 0.2574626865671642,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.05263157894736842
+  }
+ },
+ {
+  "id": "schumann-op68-14",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.42671797932809624,
+   "tramos": 6,
+   "motivo_literal": 0.06944444444444445,
+   "compas_transportado": 0.4756944444444444,
+   "motivo_variado": 0.8932098765432099,
+   "lz_complejidad": 3.3350054509432696,
+   "zlib_razon": 0.3618896293945485,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 0.42671797932809624,
+   "tramos": 6,
+   "motivo_literal": 0.06944444444444445,
+   "compas_transportado": 0.4756944444444444,
+   "motivo_variado": 0.8932098765432099,
+   "lz_complejidad": 3.3350054509432696,
+   "zlib_razon": 0.3618896293945485,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "schumann-op68-25",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.9898463472593473,
+   "tramos": 2,
+   "motivo_literal": 0.5912942989214176,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.19645608628659478,
+   "lz_complejidad": 2.740520583902214,
+   "zlib_razon": 0.2539849731663685,
+   "ritmo_compas_repetido": 0.8333333333333334,
+   "repeticion_nota": 0.2083955223880597
+  },
+  "despues": {
+   "posicion": 0.9898463472593473,
+   "tramos": 2,
+   "motivo_literal": 0.5912942989214176,
+   "compas_transportado": 0.5,
+   "motivo_variado": 0.19645608628659478,
+   "lz_complejidad": 2.740520583902214,
+   "zlib_razon": 0.2539849731663685,
+   "ritmo_compas_repetido": 0.8333333333333334,
+   "repeticion_nota": 0.2083955223880597
+  }
+ },
+ {
+  "id": "mozart-k2",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.6169443291349956,
+   "tramos": 2,
+   "motivo_literal": 0.8885077186963979,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.06569468267581476,
+   "lz_complejidad": 2.0702940080261234,
+   "zlib_razon": 0.2822374623642833,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.2504624491305957
+  },
+  "despues": {
+   "posicion": 1.6169443291349956,
+   "tramos": 2,
+   "motivo_literal": 0.8885077186963979,
+   "compas_transportado": 1.0,
+   "motivo_variado": 0.06569468267581476,
+   "lz_complejidad": 2.0702940080261234,
+   "zlib_razon": 0.2822374623642833,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.2504624491305957
+  }
+ },
+ {
+  "id": "haydn-hobxvi28-1",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.8887125667640371,
+   "tramos": 12,
+   "motivo_literal": 0.30596773370950386,
+   "compas_transportado": 0.18353174603174605,
+   "motivo_variado": 0.3835903436667834,
+   "lz_complejidad": 3.2188738310286595,
+   "zlib_razon": 0.3002016175532155,
+   "ritmo_compas_repetido": 0.53125,
+   "repeticion_nota": 0.11467127575340405
+  },
+  "despues": {
+   "posicion": 0.8877184476966488,
+   "tramos": 12,
+   "motivo_literal": 0.3076831935581886,
+   "compas_transportado": 0.18194444444444444,
+   "motivo_variado": 0.3794019690210349,
+   "lz_complejidad": 3.1924782517835513,
+   "zlib_razon": 0.29969160315583415,
+   "ritmo_compas_repetido": 0.5208333333333334,
+   "repeticion_nota": 0.11710120518645857
+  }
+ },
+ {
+  "id": "haydn-hobxvi28-2",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.892612615010362,
+   "tramos": 5,
+   "motivo_literal": 0.5121678425053612,
+   "compas_transportado": 0.3871428571428571,
+   "motivo_variado": 0.2418069267091433,
+   "lz_complejidad": 2.835422821886509,
+   "zlib_razon": 0.2813018585547482,
+   "ritmo_compas_repetido": 0.825,
+   "repeticion_nota": 0.07388540041310596
+  },
+  "despues": {
+   "posicion": 0.9069573920713576,
+   "tramos": 7,
+   "motivo_literal": 0.5049999170350218,
+   "compas_transportado": 0.37857142857142856,
+   "motivo_variado": 0.23837999379187608,
+   "lz_complejidad": 2.8762906487825477,
+   "zlib_razon": 0.2853244624708759,
+   "ritmo_compas_repetido": 0.8392857142857143,
+   "repeticion_nota": 0.07518424959479557
+  }
+ },
+ {
+  "id": "haydn-hobxvi28-3",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.2834427022975592,
+   "tramos": 10,
+   "motivo_literal": 0.5574780384161622,
+   "compas_transportado": 0.6291666666666667,
+   "motivo_variado": 0.19618898619004632,
+   "lz_complejidad": 2.998322757276459,
+   "zlib_razon": 0.28530975618688165,
+   "ritmo_compas_repetido": 0.9166666666666666,
+   "repeticion_nota": 0.030634199628317857
+  },
+  "despues": {
+   "posicion": 1.28884738584073,
+   "tramos": 10,
+   "motivo_literal": 0.5574780384161622,
+   "compas_transportado": 0.6291666666666667,
+   "motivo_variado": 0.19618898619004632,
+   "lz_complejidad": 2.998322757276459,
+   "zlib_razon": 0.28530975618688165,
+   "ritmo_compas_repetido": 0.9166666666666666,
+   "repeticion_nota": 0.030634199628317857
+  }
+ },
+ {
+  "id": "beethoven-op49-2-1",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.1900501295718848,
+   "tramos": 7,
+   "motivo_literal": 0.6048020995877424,
+   "compas_transportado": 0.5818877551020408,
+   "motivo_variado": 0.19206246087361387,
+   "lz_complejidad": 2.5640528680642025,
+   "zlib_razon": 0.2598610836337336,
+   "ritmo_compas_repetido": 0.8660714285714286,
+   "repeticion_nota": 0.1382922671820184
+  },
+  "despues": {
+   "posicion": 1.1513601288522322,
+   "tramos": 10,
+   "motivo_literal": 0.5680631380085467,
+   "compas_transportado": 0.5035714285714286,
+   "motivo_variado": 0.2264261803665499,
+   "lz_complejidad": 2.662109564004638,
+   "zlib_razon": 0.2625135751458936,
+   "ritmo_compas_repetido": 0.83125,
+   "repeticion_nota": 0.14204934029669958
+  }
+ },
+ {
+  "id": "beethoven-woo82",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.758219128334929,
+   "tramos": 7,
+   "motivo_literal": 0.17210761105236927,
+   "compas_transportado": 0.19005102040816327,
+   "motivo_variado": 0.22289587966334073,
+   "lz_complejidad": 3.3157596738648913,
+   "zlib_razon": 0.3957967465562334,
+   "ritmo_compas_repetido": 0.6922619047619047,
+   "repeticion_nota": 0.1664560832841361
+  },
+  "despues": {
+   "posicion": 0.7381625267160422,
+   "tramos": 9,
+   "motivo_literal": 0.15653721222440514,
+   "compas_transportado": 0.18485449735449735,
+   "motivo_variado": 0.243658246540875,
+   "lz_complejidad": 3.3574923749759704,
+   "zlib_razon": 0.3964120414927353,
+   "ritmo_compas_repetido": 0.6773148148148148,
+   "repeticion_nota": 0.1617380950146063
+  }
+ },
+ {
+  "id": "brahms-op39-10",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.9016729772763489,
+   "tramos": 2,
+   "motivo_literal": 0.8783755274261603,
+   "compas_transportado": 0.9041666666666667,
+   "motivo_variado": 0.0379746835443038,
+   "lz_complejidad": 1.890708445455652,
+   "zlib_razon": 0.2372934236825428,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.02459016393442623
+  },
+  "despues": {
+   "posicion": 0.9016729772763489,
+   "tramos": 2,
+   "motivo_literal": 0.8783755274261603,
+   "compas_transportado": 0.9041666666666667,
+   "motivo_variado": 0.0379746835443038,
+   "lz_complejidad": 1.890708445455652,
+   "zlib_razon": 0.2372934236825428,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.02459016393442623
+  }
+ },
+ {
+  "id": "bach-bwv772",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.0404757778089324,
+   "tramos": 1,
+   "motivo_literal": 0.5459770114942529,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.27586206896551724,
+   "lz_complejidad": 2.5429880518081696,
+   "zlib_razon": 0.21948212083847102,
+   "ritmo_compas_repetido": 0.375,
+   "repeticion_nota": 0.011695906432748537
+  },
+  "despues": {
+   "posicion": 1.0404757778089324,
+   "tramos": 1,
+   "motivo_literal": 0.5459770114942529,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.27586206896551724,
+   "lz_complejidad": 2.5429880518081696,
+   "zlib_razon": 0.21948212083847102,
+   "ritmo_compas_repetido": 0.375,
+   "repeticion_nota": 0.011695906432748537
+  }
+ },
+ {
+  "id": "bach-bwv775",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.2139367074341918,
+   "tramos": 1,
+   "motivo_literal": 0.6258503401360545,
+   "compas_transportado": 0.2857142857142857,
+   "motivo_variado": 0.20408163265306123,
+   "lz_complejidad": 2.4709905674065116,
+   "zlib_razon": 0.22385861561119294,
+   "ritmo_compas_repetido": 0.8666666666666667,
+   "repeticion_nota": 0.027210884353741496
+  },
+  "despues": {
+   "posicion": 1.2139367074341918,
+   "tramos": 1,
+   "motivo_literal": 0.6258503401360545,
+   "compas_transportado": 0.2857142857142857,
+   "motivo_variado": 0.20408163265306123,
+   "lz_complejidad": 2.4709905674065116,
+   "zlib_razon": 0.22385861561119294,
+   "ritmo_compas_repetido": 0.8666666666666667,
+   "repeticion_nota": 0.027210884353741496
+  }
+ },
+ {
+  "id": "bach-bwv779",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.1026067317857233,
+   "tramos": 2,
+   "motivo_literal": 0.5467426381605486,
+   "compas_transportado": 0.19583333333333333,
+   "motivo_variado": 0.34056070996369503,
+   "lz_complejidad": 2.8808512019372987,
+   "zlib_razon": 0.2407209342660577,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 1.1026067317857233,
+   "tramos": 2,
+   "motivo_literal": 0.5467426381605486,
+   "compas_transportado": 0.19583333333333333,
+   "motivo_variado": 0.34056070996369503,
+   "lz_complejidad": 2.8808512019372987,
+   "zlib_razon": 0.2407209342660577,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "bach-bwv784",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.9551513600319645,
+   "tramos": 1,
+   "motivo_literal": 0.47953216374269003,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.43859649122807015,
+   "lz_complejidad": 2.9222816154872673,
+   "zlib_razon": 0.24748743718592964,
+   "ritmo_compas_repetido": 0.625,
+   "repeticion_nota": 0.0
+  },
+  "despues": {
+   "posicion": 0.9551513600319645,
+   "tramos": 1,
+   "motivo_literal": 0.47953216374269003,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.43859649122807015,
+   "lz_complejidad": 2.9222816154872673,
+   "zlib_razon": 0.24748743718592964,
+   "ritmo_compas_repetido": 0.625,
+   "repeticion_nota": 0.0
+  }
+ },
+ {
+  "id": "chopin-op28-9",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.0389497805412173,
+   "tramos": 1,
+   "motivo_literal": 0.6451612903225806,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.3032258064516129,
+   "lz_complejidad": 2.462515284657683,
+   "zlib_razon": 0.20430107526881722,
+   "ritmo_compas_repetido": 0.5,
+   "repeticion_nota": 0.11464968152866242
+  },
+  "despues": {
+   "posicion": 1.0389497805412173,
+   "tramos": 1,
+   "motivo_literal": 0.6451612903225806,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.3032258064516129,
+   "lz_complejidad": 2.462515284657683,
+   "zlib_razon": 0.20430107526881722,
+   "ritmo_compas_repetido": 0.5,
+   "repeticion_nota": 0.11464968152866242
+  }
+ },
+ {
+  "id": "bach-bwv816-loure",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.7170060619760076,
+   "tramos": 2,
+   "motivo_literal": 0.3127294981640147,
+   "compas_transportado": 0.3333333333333333,
+   "motivo_variado": 0.3317013463892289,
+   "lz_complejidad": 3.516520303509748,
+   "zlib_razon": 0.3487509758001561,
+   "ritmo_compas_repetido": 0.625,
+   "repeticion_nota": 0.03773310023310023
+  },
+  "despues": {
+   "posicion": 0.7170060619760076,
+   "tramos": 2,
+   "motivo_literal": 0.3127294981640147,
+   "compas_transportado": 0.3333333333333333,
+   "motivo_variado": 0.3317013463892289,
+   "lz_complejidad": 3.516520303509748,
+   "zlib_razon": 0.3487509758001561,
+   "ritmo_compas_repetido": 0.625,
+   "repeticion_nota": 0.03773310023310023
+  }
+ },
+ {
+  "id": "bach-bwv817-menuet",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 0.7323810454942642,
+   "tramos": 3,
+   "motivo_literal": 0.5185033735432427,
+   "compas_transportado": 0.6666666666666666,
+   "motivo_variado": 0.3428746677571049,
+   "lz_complejidad": 2.4431732461652538,
+   "zlib_razon": 0.27541855677615634,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.009009009009009009
+  },
+  "despues": {
+   "posicion": 0.7323810454942642,
+   "tramos": 3,
+   "motivo_literal": 0.5185033735432427,
+   "compas_transportado": 0.6666666666666666,
+   "motivo_variado": 0.3428746677571049,
+   "lz_complejidad": 2.4431732461652538,
+   "zlib_razon": 0.27541855677615634,
+   "ritmo_compas_repetido": 0.9583333333333334,
+   "repeticion_nota": 0.009009009009009009
+  }
+ },
+ {
+  "id": "bach-bwv817-gavotte",
+  "grupo": "pedagógico-maestro",
+  "antes": {
+   "posicion": 1.1481357940293253,
+   "tramos": 2,
+   "motivo_literal": 0.700029855202269,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.07142857142857142,
+   "lz_complejidad": 2.465509636117292,
+   "zlib_razon": 0.2791838569766212,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.1813703537841469
+  },
+  "despues": {
+   "posicion": 1.1481357940293253,
+   "tramos": 2,
+   "motivo_literal": 0.700029855202269,
+   "compas_transportado": 0.6875,
+   "motivo_variado": 0.07142857142857142,
+   "lz_complejidad": 2.465509636117292,
+   "zlib_razon": 0.2791838569766212,
+   "ritmo_compas_repetido": 0.90625,
+   "repeticion_nota": 0.1813703537841469
+  }
+ },
+ {
+  "id": "clementi-op36-2",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.6605077803940805,
+   "tramos": 1,
+   "motivo_literal": 0.25252525252525254,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.45454545454545453,
+   "lz_complejidad": 3.5598358422633356,
+   "zlib_razon": 0.3202614379084967,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.21875
+  },
+  "despues": {
+   "posicion": 0.6605077803940805,
+   "tramos": 1,
+   "motivo_literal": 0.25252525252525254,
+   "compas_transportado": 0.0,
+   "motivo_variado": 0.45454545454545453,
+   "lz_complejidad": 3.5598358422633356,
+   "zlib_razon": 0.3202614379084967,
+   "ritmo_compas_repetido": 0.9375,
+   "repeticion_nota": 0.21875
+  }
+ },
+ {
+  "id": "clementi-op36-3",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 1.47331208682357,
+   "tramos": 2,
+   "motivo_literal": 0.7533427400389707,
+   "compas_transportado": 0.9125615763546798,
+   "motivo_variado": 0.16448296714372102,
+   "lz_complejidad": 2.216243428700103,
+   "zlib_razon": 0.2123606677481815,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.09057038341688117
+  },
+  "despues": {
+   "posicion": 1.47331208682357,
+   "tramos": 2,
+   "motivo_literal": 0.7533427400389707,
+   "compas_transportado": 0.9125615763546798,
+   "motivo_variado": 0.16448296714372102,
+   "lz_complejidad": 2.216243428700103,
+   "zlib_razon": 0.2123606677481815,
+   "ritmo_compas_repetido": 1.0,
+   "repeticion_nota": 0.09057038341688117
+  }
+ },
+ {
+  "id": "dussek-op46-6-2",
+  "grupo": "pedagógico-menor",
+  "antes": {
+   "posicion": 0.757773028665848,
+   "tramos": 1,
+   "motivo_literal": 0.19230769230769232,
+   "compas_transportado": 0.26666666666666666,
+   "motivo_variado": 0.17307692307692307,
+   "lz_complejidad": 3.197159723424149,
+   "zlib_razon": 0.3870967741935484,
+   "ritmo_compas_repetido": 0.8125,
+   "repeticion_nota": 0.18
+  },
+  "despues": {
+   "posicion": 1.0387516980661518,
+   "tramos": 3,
+   "motivo_literal": 0.4226948641091657,
+   "compas_transportado": 0.47579365079365077,
+   "motivo_variado": 0.14672535680939042,
+   "lz_complejidad": 2.9627779148523206,
+   "zlib_razon": 0.3517879758286293,
+   "ritmo_compas_repetido": 0.8958333333333334,
+   "repeticion_nota": 0.20796244029526703
+  }
+ }
+]

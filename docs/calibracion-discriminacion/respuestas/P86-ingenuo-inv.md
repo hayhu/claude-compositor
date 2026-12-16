@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B arranca con una célula de verdad (el puntillo con la bordadura cromática D4–B4–A#4–B4, c. 3) que se desarrolla y se transporta (c. 7–9, 13–16). Luego la lleva a un centro agitado con tresillos y trémolo hasta el clímax de los c. 49–53. En la vuelta del c. 61 los papeles se cambian: la melodía pasa al piano y el violonchelo acompaña. Y la coda colorea el sol mayor con mi bemol y si bemol prestados (c. 72, 75, 80, 87) hasta apagarse en ppp. A tiene empuje, pero repite la bordadura C#–D–C# casi en cada frase (c. 1, 5, 13, 23, 61, 79, 86, 117…), con un acompañamiento de «oom-pah» de silencio y acorde que casi no cambia en 170 compases. Su respiro lírico (c. 121–140) es corto, y el c. 4 trae una mano izquierda de 6 tiempos en un compás de 3.
+Qué la decide: la célula de B crece y cambia de papel entre los instrumentos; la de A solo se repite.
+¿Reconoces alguna?: ninguna (B suena a una pieza romántica de salón para violonchelo, al estilo de Popper o Squire, pero no la identifico)

@@ -1,0 +1,1 @@
+{"respuesta": "igual", "como_lo_sabes": "Al escuchar ambos audios, reproducen exactamente la misma secuencia de ocho notas con las mismas alturas e intervalos y el mismo ritmo.", "pude_oir_el_audio": true}

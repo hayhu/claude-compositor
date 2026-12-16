@@ -1,0 +1,4 @@
+Mejor: B
+Confianza: 4
+Por qué: En B el bajo es una línea con dirección. Baja de Bb2 (c. 3) a A2 (c. 4) y luego sube por grados, casi sin interrupción, de F#2-G2-F2 (c. 5) por E2-F2-G2 (c. 6) y A2-Bb2-B2 (c. 7) hasta C3 (c. 8). En A, en cambio, el bajo salta de registro (F2-D3 en c. 1, Bb2-D2 en c. 2) y esa subida solo aparece en c. 7. La armonía de B también es más rica y con más rumbo: la semicadencia en la mayor (A2 con E3-C#4, c. 4), el D7/F# que lleva a sol mayor y el G7/F que se resuelve en C7/E (c. 5-6) preparan la llegada a do del c. 8. A cierra la primera semifrase en la tónica (c. 4) y tiene un choque mi-fa entre el acompañamiento y la melodía (E4 contra F4, c. 3, tiempo 2). Lo más flojo de B es el arranque estático y algo agudo (F3 con un único acorde en c. 1), pero a partir del c. 3 la mano izquierda conduce mejor la frase que en A.
+¿Reconoces alguna?: ninguna

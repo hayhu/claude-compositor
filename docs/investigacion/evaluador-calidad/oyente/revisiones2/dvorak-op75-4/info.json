@@ -1,0 +1,11 @@
+{
+ "id": "dvorak-op75-4",
+ "caracter": "pieza breve para piano, movimiento lento",
+ "compases_cambiados": [
+  "35",
+  "36",
+  "37"
+ ],
+ "cambios": "Cambios: c. 35–37, la preparación de la cadencia final, que era el pasaje más enredado. **c. 35:** quito la ligadura falsa C#3~→C3, que unía alturas distintas, para que la línea cromática del tenor (C#–C–Bb) se articule en paralelo con el bajo (E–Eb–D). También elimino las indicaciones duplicadas. **c. 36:** el compás se mantiene entero sobre C#°7, sin la ligadura errónea E3~→Eb3 ni el cambio armónico confuso del último tiempo. La melodía conserva el gesto de suspiro de la pieza (A5→G5, G5→E5) y cierra con F5–E5–C#5–E5, que lleva por grado conjunto al D5 del c. 37 en lugar del salto G5→Bb4. El acorde estático pasa a ser un arpegio en negras, como el resto de la obra. **c. 37:** sustituyo las voces superpuestas y contradictorias (ligadura C5~→Bb4, un D4 en el pentagrama grave por encima de la voz superior, F#4 contra el G4 de la melodía) por una cadencia clara: seis-cuatro cadencial de sol menor durante tres tiempos, después D7 en arpegio sobre el pedal [D1 D2], que resuelve en el G1 del c. 38. Ordeno además las dinámicas, que eran contradictorias (p y pp a la vez).",
+ "intento": 1
+}

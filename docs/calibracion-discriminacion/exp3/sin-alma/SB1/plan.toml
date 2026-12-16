@@ -1,0 +1,137 @@
+# ============================================================================
+# PLAN SB1 (calibración del discriminador, experimento 3, «sin alma»).
+# Plan armónico, forma, textura y carácter de una pieza real para piano, entera sin repeticiones
+# (c. 1–20 de la partitura en texto de la fuente; los c. 21–32 son la repetición desplegada de
+# los c. 9–20 y no se toman). No contiene ninguna nota de la melodía: el compositor inventa el
+# tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB1/plan.toml
+#
+# Notas del análisis:
+# - Empieza en anacrusa de una corchea (solo la melodía, la m.i. calla): c. 0. Desde el c. 1 la
+#   numeración coincide con la de la fuente. Como compensación, el último compás (c. 20) cierra
+#   en la 3.ª corchea; la 4.ª es silencio (o el acorde final tenido).
+# - Todas las frases empiezan en anacrusa, en la última corchea del compás anterior; por eso
+#   las secciones de abajo, que van por compases enteros, contienen en su último compás el
+#   arranque de la frase siguiente.
+# - Forma ternaria breve, a – a' | b – a – a' (en el original, b + a + a' van con repetición; aquí
+#   sin repetir): período de 8 en la tónica, frase central de 4 sobre la dominante y vuelta
+#   literal del período de 8.
+# - Ritmo armónico: un acorde por corchea (cuatro por compás); «%» mantiene el anterior. En los
+#   compases de «respiración» (la 4.ª corchea de los c. 1, 2, 5, 6…, donde la m.i. calla) el
+#   acorde se sobrentiende.
+# - Registro de todo el piano: medio y estrecho. El bajo nunca baja del Mi3 ni sube del Mi4; la
+#   m.d. se mueve dentro de unas dos octavas por encima del do central. Nada de graves
+#   profundos ni de agudos brillantes.
+# - Bajo implícito (por corcheas; entre corchetes, semicorcheas de paso):
+#     c. 1–4:   La Mi La – | La Sol Do – | Do Do Re Re | Mi (tenor en el registro del bajo) – – –
+#     c. 5–8:   igual que c. 1–3 | Mi Mi La [Mi Fa#]
+#     c. 9–12:  Sol# La Si Re | Do La Sol# [Mi Fa#] | Sol# La Si [Do Re] | Mi Mi [Mi Re] [Do Si]
+#     c. 13–20: como c. 1–8
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB1"
+slug = "pieza-sb1"
+plantilla = "piano-solo"
+estilo = "romantico"
+caracter = "pieza de carácter breve, lenta y triste"
+tonalidad = "la menor"
+compas = "2/4"
+tempo = 40                           # negra = 40, lento
+unidad_tempo = "4"
+anacrusa = true                      # anacrusa de una corchea (c. 0)
+duracion_min = 1.0                   # 20 c. × 2 negras ÷ 40 = 1,0 min
+compases_totales = 20
+recurso_firma = "Coral íntimo a dos y tres voces en el registro medio: la melodía, en la voz superior de la m.d., casi siempre doblada a la 3.ª o la 6.ª inferior, sobre díadas de la m.i. en corcheas picadas bajo ligadura (portato); al final de cada inciso la m.i. calla una corchea, como una respiración"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una pena callada y sencilla, dicha a media voz, sin queja"
+narrativa = """
+Pieza de carácter romántica breve, para piano, lenta y triste: una canción sin palabras en
+modo menor, tocada casi siempre piano y con un acompañamiento de coral en el registro medio.
+Un período de ocho compases expone la pena: la primera frase se ilumina un instante en el
+relativo mayor y se queda suspendida en la dominante; la segunda repite el camino y cierra en
+la tónica. La frase central, sobre la dominante, sube por grados con el bajo, se retiene y,
+en su segundo intento, se desvía un momento hacia la subdominante con el único crescendo
+largo de la pieza, antes de caer otra vez en la dominante. Vuelve el período entero, igual,
+y la pieza se cierra en la tónica sin añadir nada, como quien no tiene más que decir.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 11
+descripcion = "Segundo intento de la frase central: la misma subida del bajo por grados sobre la dominante (V6 – i – V43) que en el c. 9, pero en la última corchea, donde se espera de nuevo el V42, la armonía se desvía a VI64 y iv de paso (región de la subdominante) antes de llegar al V del c. 12; el único crescendo de la frase central, con la pieza más lenta (meno mosso); la voz superior en el punto más agudo de la sección central, sin superar la cima de la sección a (que cae en el III del c. 3). Clímax íntimo y breve, al 55 %: no pasa de mp"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local; un acorde por corchea.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "a"
+funcion = "período, antecedente (c. 0–4): anacrusa y frase de 4 compases en dos incisos de un compás (c. 1, c. 2, cada uno con su respiración final) y uno de dos (c. 3–4); se ilumina en el relativo mayor (III, preparado por su dominante) y desciende por la subdominante a una semicadencia en el c. 4. En la última corchea del c. 4 arranca el consecuente"
+inicio = 0
+fin = 4
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "i (implícito: anacrusa de la melodía sola) | i V7 i % | i V/III (= VII) III % | III % iio6 % (iv en la última semicorchea) | SC:V % % %"
+melodia = "piano"
+textura = "m.d.: la melodía en la voz superior, en el registro medio, doblada casi siempre a la 3.ª (o 6.ª) inferior, a dos voces; en los c. 1–2, corcheas picadas bajo ligadura (portato); en el c. 3, díadas más largas; en el c. 4, la melodía sola sobre la dominante tenida. m.i.: en los c. 1–2, bajo con una nota encima (díada) en las tres primeras corcheas, en portato, y silencio en la 4.ª; en el c. 3 se divide en dos voces: bajo en negras (fundamental del III y luego del iio6) y una voz de tenor con movimiento propio, muy cerca de la m.d.; en el c. 4, díada tenida de la dominante (fundamental y 3.ª) en el registro medio, sin bajo grave"
+dinamica = "p; pequeño crescendo al final del c. 2 hacia el III, diminuendo en la 2.ª mitad del c. 3"
+
+[[secciones]]
+id = "a'"
+funcion = "período, consecuente (c. 5–8): repite la armonía y la textura de los c. 1–3 y cambia el final: cadencia perfecta en la tónica en la 3.ª corchea del c. 8 (V – V7 – i). En la última corchea del c. 8 arranca la frase central, con el bajo que sube por semicorcheas hacia la sensible"
+inicio = 5
+fin = 8
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "i V7 i % | i V/III (= VII) III % | III % iio6 % (iv en la última semicorchea) | V V7 (7.ª en la última semicorchea) CAP:i V (anacrusa de b)"
+melodia = "piano"
+textura = "como en los c. 1–3 (m.d. a dos voces en portato, m.i. en díadas portato con respiración en la 4.ª corchea; c. 7, m.i. a dos voces con tenor activo); en el c. 8, las dos manos a dos voces en ritmo cadencial, la m.d. con la sensible en la voz interior que resuelve en la tónica; en la anacrusa, la m.i. sube por semicorcheas y la m.d. fija una nota interior repetida (la 5.ª de la tónica) bajo la melodía"
+dinamica = "p; crescendo al final del c. 6 hacia el III, diminuendo en los c. 7–8 hasta la cadencia"
+
+[[secciones]]
+id = "b"
+funcion = "frase central (c. 9–12): prolongación de la dominante en dos semifrases de 2 compases. La 1.ª (c. 9–10) sube con el bajo por grados (V6 – i – V43 – V42) y resuelve en i6, con un pequeño ritardando y semicadencia interna en V6; la 2.ª (c. 11–12) repite la subida, se desvía a la subdominante (clímax) y llega a la semicadencia en el c. 12; el bajo baja por semicorcheas a la tónica para la vuelta (anacrusa del c. 12, a tempo)"
+inicio = 9
+fin = 12
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "V6 i V43 V42 (con 9.ª menor) | i6 i V6 V (anacrusa: el bajo sube por semicorcheas) | V6 i V43 VI64 (2.ª semicorchea: iv de paso; clímax) | SC:V % V42 (en la 2.ª semicorchea) i6 (2.ª semicorchea: V64 de paso a la vuelta)"
+melodia = "piano"
+textura = "m.d.: la melodía arriba y, debajo, una nota interior repetida en cada corchea (la 5.ª de la tónica, pedal interior de dominante), a dos voces, en portato; m.i.: el bajo, en el registro medio, sube por grados en corcheas picadas bajo ligadura, con alguna díada; sin respiraciones de la m.i. dentro de la frase; en el c. 12, la m.d. tiene una díada larga de la dominante mientras la m.i. sostiene la fundamental y baja por grados en semicorcheas hacia la tónica"
+dinamica = "p, sin reguladores en los c. 9–10, un poco retenido al final del c. 10; c. 11, meno mosso (más lento) con crescendo hasta la última corchea; c. 12, diminuendo y a tempo en la anacrusa de la vuelta"
+sorpresa = "En el c. 11, donde el oído espera repetir el V42 del c. 9, la armonía se desvía a VI64 y iv de paso: la única luz de la subdominante en toda la pieza, subrayada por el crescendo y el meno mosso"
+
+[[secciones]]
+id = "a2"
+funcion = "vuelta del período, antecedente (c. 13–16): igual que los c. 1–4 (misma armonía, textura y dinámica), con semicadencia en el c. 4 de la frase (c. 16)"
+inicio = 13
+fin = 16
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "i V7 i % | i V/III (= VII) III % | III % iio6 % (iv en la última semicorchea) | SC:V % % %"
+melodia = "piano"
+textura = "vuelta literal de la textura de los c. 1–4: m.d. a dos voces en portato, la melodía arriba doblada a la 3.ª o 6.ª inferior; m.i. en díadas portato con respiración en la 4.ª corchea (en el c. 13, el bajo solo en la 1.ª corchea), tenor activo en el c. 15 y díada tenida de la dominante en el c. 16"
+dinamica = "p, a tempo; crescendo al final del c. 14 y diminuendo en el c. 15, como al principio"
+
+[[secciones]]
+id = "a2'"
+funcion = "vuelta del período, consecuente (c. 17–20): igual que los c. 5–8, con la cadencia perfecta final en la tónica en la 3.ª corchea del c. 20; la última corchea es silencio (o el acorde final tenido), y la pieza acaba sin coda"
+inicio = 17
+fin = 20
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "i V7 i % | i V/III (= VII) III % | III % iio6 % (iv en la última semicorchea) | V V7 (7.ª en la última semicorchea) CAP:i (final; 4.ª corchea, silencio o acorde tenido)"
+melodia = "piano"
+textura = "como en los c. 5–8; en el c. 20, las dos manos a dos voces en ritmo cadencial, la sensible en la voz interior de la m.d. resuelve en la tónica; acorde final de la tónica a tres o cuatro voces en el registro medio, sin bajo grave"
+dinamica = "p; crescendo al final del c. 18, diminuendo en los c. 19–20 hasta el final, que se apaga sin ritardando escrito"

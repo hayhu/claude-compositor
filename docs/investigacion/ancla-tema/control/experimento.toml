@@ -1,0 +1,177 @@
+# Control del ancla del tema (docs/investigacion/ancla-tema.md, «Control y temas de cámara»).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar docs/investigacion/ancla-tema/control/experimento.toml docs/investigacion/ancla-tema/control
+semilla = 20261217
+
+# ---------------------------------------------------------------- temas propios (pruebas)
+[[tema]]
+id = "arioso"
+ly = "obras/2026-12-13-arioso-en-re/arioso-en-re.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "rondo"
+ly = "obras/2026-12-14-rondo-brillante/rondo-brillante.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tarantela"
+ly = "obras/2026-12-14-tarantela-en-mi/tarantela-en-mi.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "mi menor"
+tramos = [[5, 12]]
+
+[[tema]]
+id = "h0-lb02"
+ly = "linea-base/lb02-cancion-violin-piano.ly"
+melodia = ["#1"]                  # pentagramas anónimos: violín, m.d., m.i.
+bajo = ["#3"]
+tonalidad = "la menor"
+tramos = [[3, 18]]
+
+[[tema]]
+id = "vals-a"
+ly = "obras/2026-12-15-vals-del-ultimo-baile/candidatos/vals-tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "do menor"
+tramos = [[1, 16]]
+
+# ---------------------------------------------------------------- temas reales (anclas y control de verdad)
+# Cuartetos: melodía = violín 1; bajo = la voz más grave de las otras tres (cuando calla el violonchelo).
+# Tramos que saltan la repetición literal que la tubería despliega.
+
+[[tema]]
+id = "gondellied"
+corpus = "ancla-pejacevic-gondellied"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "chopin-op33-1"
+corpus = "chopin-op33-1"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "haydn-op76-2-3"
+corpus = "haydn-op76-2-3"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 10], [23, 28]]
+
+[[tema]]
+id = "mozart-k458-4"
+corpus = "ancla-mozart-k458-4"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 16]]
+
+[[tema]]
+id = "mozart-k428-4"
+corpus = "ancla-mozart-k428-4"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 16]]
+
+[[tema]]
+id = "haydn-hobxvi27-3"
+corpus = "haydn-hobxvi27-3"
+tramos = [[1, 8], [17, 24]]
+
+[[tema]]
+id = "haydn-op76-5-3"
+corpus = "ancla-haydn-op76-5-3"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 8], [17, 24]]
+
+[[tema]]
+id = "mozart-k464-2"
+corpus = "ancla-mozart-k464-2"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 16]]
+
+[[tema]]
+id = "mozart-k458-2"
+corpus = "ancla-mozart-k458-2"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 8], [17, 24]]
+
+[[tema]]
+id = "handel-hwv361-1"
+corpus = "handel-hwv361-1"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "vivaldi-rv519"
+corpus = "vivaldi-rv519-largo"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "schumann-op68-26"
+corpus = "schumann-op68-26"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "chaikovski-op37-8"
+corpus = "chaikovski-op37-8"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "schumann-op68-36"
+corpus = "schumann-op68-36"
+tramos = [[3, 10]]
+
+[[tema]]
+id = "schumann-op68-8"
+corpus = "schumann-op68-8"
+tramos = [[1, 8]]
+
+# ---------------------------------------------------------------- grupos
+# pruebas: nuestros temas (controles positivo y negativo) y un real (control de verdad); anclas: dos reales.
+
+[[grupo]]
+id = "danza-3-4-menor"
+compas = "3/4"
+pulso = "4"
+compases = 16
+pruebas = ["h0-lb02", "vals-a", "haydn-op76-2-3"]
+anclas = ["gondellied", "chopin-op33-1"]
+encargo = "Danza o canción en 3/4, modo menor (vals, mazurca, minueto o barcarola); los primeros 16 compases del tema."
+
+[[grupo]]
+id = "rondo-2-4"
+compas = "2/4"
+pulso = "4"
+compases = 16
+pruebas = ["rondo", "haydn-hobxvi27-3"]
+anclas = ["mozart-k458-4", "mozart-k428-4"]
+encargo = "Rondó o final rápido en 2/4, modo mayor; los primeros 16 compases del estribillo."
+
+[[grupo]]
+id = "minueto-3-4-mayor"
+compas = "3/4"
+pulso = "4"
+compases = 16
+pruebas = ["mozart-k458-2"]
+anclas = ["haydn-op76-5-3", "mozart-k464-2"]
+encargo = "Minueto en 3/4, modo mayor; los primeros 16 compases del tema."
+
+[[grupo]]
+id = "lento-4-4-mayor"
+compas = "4/4"
+pulso = "4"
+compases = 8
+pruebas = ["arioso", "schumann-op68-26"]
+anclas = ["handel-hwv361-1", "vivaldi-rv519"]
+encargo = "Movimiento lento y cantable en 4/4, modo mayor (arioso, largo o canción); los primeros 8 compases."
+
+[[grupo]]
+id = "seis-octavos-menor"
+compas = "6/8"
+pulso = "4."
+compases = 8
+pruebas = ["tarantela", "schumann-op68-8"]
+anclas = ["chaikovski-op37-8", "schumann-op68-36"]
+encargo = "Pieza rápida en 6/8, modo menor (tarantela, scherzo o canción de cazador); los primeros 8 compases del tema."

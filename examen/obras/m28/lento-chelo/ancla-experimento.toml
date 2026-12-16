@@ -1,0 +1,38 @@
+# Ancla del tema (F5, eleg.ancla; elegir-versiones.md §8). Kits fuera del repositorio (carpetas anónimas);
+# la clave se copia aquí (ancla-clave.json).
+semilla = 20261216
+
+[[tema]]
+id = "tema-a"
+ly = "examen/obras/m28/lento-chelo/candidatos/tema-a.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-c"
+ly = "examen/obras/m28/lento-chelo/candidatos/tema-c.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "schubert-d774"
+corpus = "ancla-schubert-d774"
+tramos = [[9, 24]]
+
+[[tema]]
+id = "bach-bwv1031-2"
+corpus = "ancla-bach-bwv1031-2"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "lento-6-8-menor"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["tema-a", "tema-c"]
+anclas = ["schubert-d774", "bach-bwv1031-2"]
+encargo = "Movimiento lento y cantable en 6/8, modo menor (romanza, barcarola o siciliana); los primeros 16 compases del tema."

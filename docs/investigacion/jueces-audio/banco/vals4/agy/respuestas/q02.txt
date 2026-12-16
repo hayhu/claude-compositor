@@ -1,0 +1,52 @@
+{
+  "descripcion": {
+    "A": "Pieza breve de cámara para violín y piano (~02:04) en compás ternario (vals melancólico en modo menor). Forma: introducción acordal de piano (00:00–00:05); sección A con el tema principal en el violín con arco en dos frases (00:05–00:15 en semicadencia y 00:15–00:23 resolviendo en tónica); variación ligera de A con violín en pizzicato y piano staccato (00:23–00:31) seguida de una breve transición con arco sostenido que modula (00:31–00:36); sección B contrastante en tonalidad mayor luminosa con piano en arpegios fluidos (00:36–00:54); retransición tensa con nota larga del violín que asciende cromáticamente sobre acordes insistentes del piano (00:54–01:02); regreso de A (01:02–01:18) que, en lugar de cerrar en menor o pasar al pizzicato, enlaza mediante un giro ascendente (01:18–01:20) con un clímax expansivo en modo mayor y registro agudo (01:18–01:41); coda breve con acordes staccato del piano (01:41–01:45), eco melancólico del violín en menor (01:45–01:50), recuerdo de la introducción en el piano (01:50–01:55) y nota final larga del violín en tercera mayor que se apaga (01:55–02:04). Melodía: motivo principal cantabile y suspirante en menor que alcanza un pico local hacia 00:11–00:13 y su cima absoluta en la nota aguda sostenida de 01:32–01:34. Bajo y acompañamiento: el bajo del piano desciende con dirección lineal marcada (bajo de lamento) en A, en el pizzicato y en el regreso A'; el acompañamiento cambia claramente entre secciones (acordes de vals, staccato ligero, arpegios fluidos en B, acordes pulsantes en 00:54–01:02 y textura plena en el clímax). Contraste y clímax: buen contraste de tonalidad, textura y articulación, aunque en la sección B (00:36–00:54) la línea del violín se construye con notas repetidas y bordaduras rígidas/cuadradas que restan fluidez lírica; el clímax (01:18–01:41, cima en 01:32–01:34) está bien preparado por la retransición tensa y el impulso del regreso. Composición vs. producción: la arquitectura compositiva es sólida pero flojea melódicamente en la sección B; la producción es claramente sintética/MIDI (violín muestreado con vibrato mecánico uniforme y piano digital seco, aunque limpio y equilibrado).",
+    "B": "Es la misma pieza, con idéntica duración (~02:04), misma forma, mismas armonías, mismo acompañamiento y exactamente la misma producción sintética de violín y piano que A. Comparte nota por nota la introducción de piano (00:00–00:05), la exposición del tema A en dos frases sobre el bajo descendente (00:05–00:23), la variación en pizzicato y piano staccato (00:23–00:31), la transición modulante con arco (00:31–00:36), la retransición dramática (00:54–01:02), el regreso de A (01:02–01:18), el clímax luminoso en modo mayor con cima en la nota aguda sostenida hacia 01:32–01:34 (01:18–01:41) y la coda completa hasta la nota final tenida (01:41–02:04). La diferencia compositiva está concentrada en la sección B en modo mayor (00:36–00:54): sobre los mismos arpegios y pilares armónicos del piano, el violín sustituye las notas repetidas y secas de A por una línea melódica mucho más cantabile y fluida, enlazando las frases mediante giros melódicos y notas de paso por grado conjunto que hacen respirar la melodía y dan un contraste lírico genuino respecto a la sección A. Composición vs. producción: la mejora respecto a A es puramente compositiva (escritura melódica en 00:36–00:54), ya que la producción (timbre MIDI de violín y piano, sala y mezcla) es idéntica en ambas grabaciones."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:36–00:45 — Primera frase de la sección B (modo mayor): en A el violín repite notas de forma rígida con bordaduras simples y un salto brusco hacia 00:42; en B la línea fluye con giros melódicos y notas de paso por grado conjunto mucho más cantabiles sobre los mismos arpegios del piano.",
+    "00:45–00:54 — Segunda frase de la sección B: en A reaparece el patrón cuadrado de notas repetidas antes de caer a la tónica; en B el violín mantiene el fraseo ornamentado y continuo que conduce con mayor naturalidad hacia la retransición de 00:54.",
+    "00:00–00:36 y 00:54–02:04 — Resto de la pieza y producción (timbre sintético, mezcla, tempo y sala) idénticos entre A y B."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 3,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:05–00:23 — Tema principal en menor claro y memorable apoyado en un bajo descendente con buena dirección armónica.",
+      "00:23–00:31 — Variación en pizzicato y piano staccato que aporta cambio textural efectivo.",
+      "00:36–00:54 — En la sección B en modo mayor, la melodía del violín resulta mecánica y estática (notas tenidas seguidas de repeticiones del mismo tono y salto poco fluido en 00:42), debilitando la expresividad y el contraste real.",
+      "00:54–01:02 — Retransición con crescendo cromático del violín y acordes pulsantes que prepara eficazmente el retorno.",
+      "01:18–01:41 — Expansión luminosa en modo mayor con cima aguda bien ganada hacia 01:32–01:34 y coda coherente que recuerda la introducción en 01:50–01:55."
+    ],
+    "B": [
+      "00:05–00:23 — Mismo tema principal memorable sobre bajo descendente direccional y misma variación pizzicato en 00:23–00:31.",
+      "00:36–00:54 — La melodía del violín en la sección B reemplaza las repeticiones rígidas de A por giros y pasos ligados cantabiles, haciendo que la línea respire y consolidando un contraste lírico auténtico con la sección A.",
+      "00:54–01:18 — Retransición tensa y regreso del tema A que enlaza sin fisuras con el impulso hacia el clímax.",
+      "01:18–01:41 — Gran sección en modo mayor con cima en 01:32–01:34, manteniendo el interés sostenido hasta la coda (01:41–02:04) que cierra retomando el motivo inicial del piano y una nota tenida luminosa."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "B",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

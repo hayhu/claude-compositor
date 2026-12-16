@@ -1,0 +1,287 @@
+# Plan de «Vals del último baile», v3 (método 2.2). Modelo completo: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-15-vals-del-ultimo-baile/plan-v3.toml
+# La partitura (vals-del-ultimo-baile-v3.ly) la genera candidatos-v3/gen_v3.py; la armonía de cada sección es la de
+# candidatos-v3/armonias-v3.tsv. La v2 (plan.toml, vals-del-ultimo-baile.ly) se conserva.
+
+[obra]
+titulo = "Vals del último baile"
+slug = "vals-del-ultimo-baile"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "vals"
+tonalidad = "do menor"
+compas = "3/4"
+tempo = 144                          # Tempo di valse, con fuoco: ♩ = 144 estable
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.2                   # 100 c. × 3 ♩ / 144 ≈ 2 min 05 s, más los respiros (c. 33–34, 99–100)
+compases_totales = 100
+recurso_firma = "Mediante cromática con nota común: la dominante de do menor (Sol) se queda en un Si tenido (c. 33–34) que pasa a ser la 5.ª de Mi mayor (B, c. 35). La promesa es el Mi♮: ajeno en do menor, tónica de B, 3.ª de Do7 (V7/iv) en la retransición (c. 58) y, en la coda, la cima de la obra (Mi6, c. 84) en do MAYOR. Y el lamento del tema: el bajo que baja cromático bajo el suspiro (A1), pasa a la m.d. sobre un pedal (A′) y vuelve en mayor bajo el suspiro del piano (liquidación, c. 87–92)"
+modo = "autonomo"
+version_metodo = 2
+
+[concepto]
+imagen = "El último baile en un salón que van a cerrar"
+narrativa = """
+El piano arranca sin preámbulo sobre la dominante, con el suspiro en octavas (c. 1–4). El violín canta el tema:
+un suspiro que insiste en el Fa5 mientras el bajo baja en lamento hasta la dominante; la segunda vez el bajo sube y
+el suspiro llega a la cima, Do6, que se queda tres compases (A1). El piano toma el suspiro en Mi♭ sobre el lamento
+en mayor (A2); la napolitana devuelve la dominante y el violín se queda solo en un Si (c. 33–34). Esa nota abre
+otra sala: Mi mayor, un recuerdo (B), con apoyaturas en el tiempo 1. El violín lo canta en la cuerda Sol bajo el
+contracanto del piano (B2); la cabeza sube en secuencia, el iv prestado la oscurece y deja un Mi en el aire (B3).
+Ese Mi es la 3.ª de Do7; los suspiros suben sobre el pedal de dominante (RT). El tema vuelve p, sobre un pedal: el
+lamento ya no está en el bajo, sino en la m.d. (A′); la cadencia se rompe en La♭ y la 6.ª francesa con la carrera
+del violín abre el recuerdo en presente: el canto de B en do MAYOR, ff, con el Mi6 en lo alto y el vals debajo,
+con el suspiro del tema en la m.d. (clímax). El piano deshace el suspiro sobre el lamento en mayor y el vals se
+apaga en una cascada de suspiros, con el La♭ prestado como último recuerdo del menor.
+"""
+
+[motivo]
+# Idea germinal, F5 v3: candidato D (tematico-v3.md), el que ganó el ancla 4 de 4.
+descripcion = "El suspiro que insiste: una apoyatura larga (blanca) que resuelve por grado (negra), Fa5 → Mi♭5 sobre i, Fa5 → Re5 sobre V65, Fa5 → Mi♭5 sobre i42, Fa♯5 → Mi♭5 sobre viio7/V, mientras el bajo baja en lamento cromático Do–Si–Si♭–La–La♭–Sol. En el consecuente, el mismo suspiro sobre un bajo que sube Do–Re–Mi♭–Mi–Fa–Fa♯–Sol hasta la cima (Do6, tres veces). Variantes: en octavas en la intro, en la m.d. y en Mi♭ (A2, c. 21–24), en el violín sobre la dominante subiendo (RT, c. 60–62), contra el canto de B en la coda (c. 79–86), sobre el lamento en mayor (c. 87–92) y en cascada en el final (c. 94–97)"
+ritmo = "blanca – negra (la apoyatura y su resolución)"
+
+[climax]
+compas = 84                          # 84 / 100 = 84 %: en la coda, como en el Rondó (licencia abajo)
+descripcion = """
+Tipo TEMÁTICO y modal: el canto de B (el recuerdo, en Mi mayor y p) vuelve en do mayor, f → ff: Sol5 tenido,
+Sol–La–Sol, Fa♯–Sol–La, la apoyatura Do6–Si5 sobre V7 y Re6–Do6 sobre vi, y la cima Mi6 (c. 84) sobre IV7; la escalera se rompe con una hemiolia
+(c. 84–85: Mi6–Re6–Si5 en blancas sobre Fa–Re–Sol, IV7–ii7–V7) y cierra en Do6 (CAP, c. 86). Se gana con una línea que sube: la cima Do6 del consecuente de A′
+(c. 75–77), la cadencia rota (c. 77), la carrera de la 6.ª francesa (c. 78) y la línea Sol–La–Do–Re–Mi del canto.
+Textura (candidato d, elegido con J2: 6 de 6 juicios frente a a, b y c): el vals sigue (el bajo en el 1, el acorde
+en el 2–3; el bajo se dobla en octavas desde el c. 83 y camina con notas de paso, Re, Fa♯→Sol, La–Sol–Fa) y la m.d.
+lleva el suspiro del tema A en mayor como voz interior, una 8.ª por debajo del violín (Fa4–Mi4): los dos temas a la
+vez. En la cima (c. 84) un solo cambio de figura: el piano sube en corcheas Do5–Mi5–Fa5–La5 bajo el Mi6 tenido. El
+suspiro en el registro 5 queda para la descarga (c. 87), donde el piano toma el canto.
+"""
+
+# MATRIZ DE CONTRASTE, por sección (una fila por sección; dentro de la sección no cambia).
+# | Sección | Ritmo del violín | Registro | Figura del piano (dura la sección) | Bajo | Dinámica | Carácter |
+# | Intro | — | — | m.d. el suspiro en octavas; m.i. vals sobre Sol | pedal V | mf | arranque |
+# | A1 ant. | blanca–negra | Re5–La♭5 | m.i. bajo tenido; m.d. acordes en 2–3 | lamento que baja | f / mp | con fuoco, nostálgico |
+# | A1 cons. | blanca–negra → negras | Mi♭5–Do6 | vals en la m.i.; voz interior tenida en la m.d. | cromático que sube | f | la cima |
+# | A2 | acordes en 2–3, luego negras | Do5–La♭5 | la m.d. canta el suspiro; luego acordes | lamento en mayor | mf → f | empuje |
+# | TR | notas tenidas | Si4–Do6 | m.d. acordes tenidos en 2–3 | pedal F → V | mf → p | se para |
+# | B1 | blancas, apoyaturas | Si4–La5 | corcheas arpegiadas en la m.i., con pedal | arpegio | p | recuerdo, cantabile |
+# | B2 | ídem, una 8.ª abajo (sul G) | Si3–La4 | m.d. contracanto en negras; m.i. bajo + acorde tenido | grados | mf / p | dolce |
+# | B3 | blancas, secuencia | La4–Mi5 | bajo tenido; acorde de la m.d. en 2–3 | mixto | mp < > | se aleja |
+# | RT | suspiros que suben | La♭4–Fa5 | corcheas repetidas en la m.d.; bajo en 1 y 3 | pedal V | mp → f | acumulación |
+# | A′ | blanca–negra | Re5–Do6 | pedal de Do en la m.i.; el lamento en la m.d. (blancas con puntillo) | pedal, luego sube | p → f | inquieto |
+# | Coda | blancas (B en mayor), suspiros | Sol5–Mi6 | vals; la m.d. con el suspiro; luego el violín en acordes | grados, lamento en mayor | f → ff → pp | luminoso, se apaga |
+
+# ----------------------------------------------------------------------------
+# SECCIONES
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: el suspiro del tema en octavas en la m.d., sobre el vals de la dominante"
+inicio = 1
+fin = 4
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V7 | V7 | V7 | V7"
+melodia = "piano"
+textura = "m.d. el suspiro en octavas (La♭4/5 → Sol, Fa → Re); m.i. vals sobre Sol (bajo + acorde)"
+dinamica = "mf → diminuendo; el violín entra f"
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "sol2"
+tipo = "pedal"
+duo = "la m.d. sola sobre la dominante: el suspiro se mueve mientras el bajo se queda"
+
+[[secciones]]
+id = "A1"
+funcion = "tema (candidato D): período 8 + 8. Antecedente: el suspiro insiste en Fa5 sobre el lamento Do–Si–Si♭–La–La♭ (6.ª alemana)–Sol → SC. Consecuente: el suspiro igual tres compases y el bajo se desvía hacia arriba, Re–Mi♭–Mi–Fa–Fa♯–Sol; la cima Do6, ganada por grados (Sol–La–Si♭), se insiste en los c. 17–19 → CAP"
+inicio = 5
+fin = 20
+tonalidad = "do menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "i | V65 | i42 | viio65/V | VI | Al6 | Cad64 V | SC:V | i | ii/o7 | i6 | V6/iv | iv | viio7/V | Cad64 V7 | CAP:i"
+melodia = "violin"
+textura = "antecedente: bajo tenido en la m.i. (blancas con puntillo, el lamento) y acordes en 2–3 en la m.d.; eco del suspiro en la m.d. en la SC (c. 12). Consecuente: vals en la m.i. (bajo + acorde) y una voz interior tenida en la m.d."
+dinamica = "violín f; piano mp"
+[secciones.bajo]
+salida = "do3"
+meta = "do3"
+grave = "sol2"
+tipo = "cromatico"
+duo = "oblicuo: el suspiro se queda en Fa5 y el bajo baja por semitonos (antecedente) o sube (consecuente); contrario en la subida a la cima"
+
+[[secciones]]
+id = "A2"
+funcion = "continuación en Mi♭ mayor: el piano canta el suspiro sobre el lamento en mayor (Mi♭–Re–Re♭–Do), el violín en acordes; el violín sube y cierra la CAP en Mi♭ por ii6–I6–V7–I, sin 6/4"
+inicio = 21
+fin = 28
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I | V65 | V42/IV | IV6 | ii6 | I6 | V7 | CAP:I"
+melodia = "piano"
+textura = "c. 21–24: la m.d. canta el suspiro (La♭5 → Sol), el violín toca los acordes en 2–3, vals en la m.i.; c. 25–28: el violín canta, la m.d. acordes en 2–3, vals en la m.i."
+dinamica = "mf → crescendo → f en la CAP"
+[secciones.bajo]
+salida = "mib3"
+meta = "mib3"
+grave = "sol2"
+tipo = "cromatico"
+duo = "el bajo baja por semitonos bajo el suspiro que insiste: oblicuo; luego contrario en la subida del violín"
+
+[[secciones]]
+id = "TR"
+funcion = "vuelta a la dominante de do menor por la napolitana (iv → N6 → V); el violín se queda en el Si tenido (la nota común de la mediante)"
+inicio = 29
+fin = 34
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 4
+armonia = "iv | N6 | V | V7 | V | V"
+melodia = "violin"
+textura = "vals en la m.i.; acordes tenidos en 2–3 en la m.d.; luego solo el Sol del bajo y Re–Sol en la m.d., con el Si del violín"
+dinamica = "mf → diminuendo → p; un respiro de tempo (♩ = 138, 132) en los dos compases del Si"
+[secciones.bajo]
+salida = "fa2"
+meta = "sol2"
+grave = "fa2"
+tipo = "pedal"
+duo = "La♭–Re♭–Do–Si en el violín sobre Fa y Sol: oblicuo"
+
+[[secciones]]
+id = "B1"
+funcion = "B en Mi mayor (mediante cromática): el canto del violín (Si tenido, Si–Do♯–Si, La♯–Si–Do♯) con apoyaturas en el tiempo 1 (4–3 sobre V7, c. 38; Fa♯–Mi sobre IV6, c. 39); antecedente de 8 → SC"
+inicio = 35
+fin = 42
+tonalidad = "mi mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | I6 | V7/V | V7 | IV6 | ii | V7 | SC:V"
+melodia = "violin"
+textura = "la m.i. sola, en corcheas arpegiadas con pedal (la capa más rápida que el pulso); la m.d. calla"
+dinamica = "p, cantabile; tempo de nuevo ♩ = 144"
+[secciones.bajo]
+salida = "mi2"
+meta = "si2"
+grave = "mi2"
+tipo = "arpegio"
+duo = "el bajo sube Mi–Sol♯–Fa♯–Si mientras el violín se queda en el Si: oblicuo; contrario en la caída"
+
+[[secciones]]
+id = "B2"
+funcion = "b′: la melodía de B en el violín una 8.ª abajo (cuerda Sol, mf espressivo); la m.d., contracanto en negras encima, p; el bajo en la 3.ª (Sol♯) → CAP en Mi por V7–I"
+inicio = 43
+fin = 50
+tonalidad = "mi mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I6 | I6 | V/V | V7 | I6 | ii6 | V7 | CAP:I"
+melodia = "violin"
+textura = "el violín canta el tema de B una 8.ª abajo, sul G; la m.d., contracanto en negras encima, p; la m.i., bajo + acorde tenido"
+dinamica = "violín mf espressivo; piano p"
+cambia = "registro (una 8.ª abajo, sul G), textura (contracanto de la m.d. en lugar de las corcheas arpegiadas), bajo (en la 3.ª, Sol♯, en lugar de Mi–Sol♯–Fa♯–Si) y cadencia (CAP en lugar de SC)"
+[secciones.bajo]
+salida = "sol#2"
+meta = "mi2"
+grave = "mi2"
+tipo = "grados"
+duo = "contracanto entre el tema y el bajo: 10.as con el tema, contrario con el bajo"
+
+[[secciones]]
+id = "B3"
+funcion = "b2: la cabeza de B en secuencia (do♯ menor), 4 + 3 compases; el iv prestado (La menor, c. 56) la oscurece y el Mi del final se queda (la promesa)"
+inicio = 51
+fin = 57
+tonalidad = "mi mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "vi6 | vi | V7/vi | V7/vi | IV | iv | I"
+melodia = "violin"
+textura = "bajo tenido (blancas con puntillo) y acorde de la m.d. en 2–3, debajo del violín; frase de 7 compases"
+dinamica = "mp, crescendo → diminuendo"
+[secciones.bajo]
+salida = "mi3"
+meta = "mi2"
+grave = "mi2"
+tipo = "mixto"
+duo = "notas tenidas contra el canto: oblicuo; el bajo baja Mi–Do♯–Sol♯–La–Mi mientras el violín sube y baja"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición: el Mi5 que viene de B es la 3.ª de Do7 (V7/iv) y resuelve en Fa; sobre el pedal de dominante, los suspiros suben (La♭–Sol, La♭–Si–Do, Mi♭–Re) hasta la bajada en corcheas (c. 63)"
+inicio = 58
+fin = 64
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V7/iv | iv | V7 | V7 | V7 | V7 | SC:V7"
+melodia = "violin"
+textura = "c. 58–59 bajo y acorde tenido; c. 60–63 bajo Sol en 1 y 3 y la m.d. en corcheas repetidas, debajo del violín"
+dinamica = "mp → crescendo → f en el c. 63 → diminuendo: el tema vuelve p"
+[secciones.bajo]
+salida = "do3"
+meta = "sol2"
+grave = "fa2"
+tipo = "pedal"
+duo = "el bajo se queda en Sol mientras los suspiros suben una 7.ª: oblicuo"
+
+[[secciones]]
+id = "Aprima"
+funcion = "A′: el antecedente del tema literal sobre un pedal de Do (c. 65–68), con el lamento en la m.d. (Do–Si–Si♭–La); el consecuente se acorta (6 c.): sube a la cima Do6 y la cadencia se rompe en La♭ (c. 77); 6.ª francesa con la carrera del violín (c. 78)"
+inicio = 65
+fin = 78
+tonalidad = "do menor"
+cadencia_final = "CR"
+tension = 4
+sorpresa = "La cadencia rota del c. 77: el V7 con la apoyatura Do6–Si5 cae en La♭ con el Do6 tenido; la 6.ª francesa y la carrera del violín no llevan al final, sino al canto de B en do mayor"
+armonia = "i | V65 | i42 | viio7/V | VI | Al6 | Cad64 V7 | SC:V7 | i | V6/iv | viio7/V | V7 | CR:VI | Fr6"
+melodia = "violin"
+textura = "c. 65–72: pedal de Do (luego La♭ y Sol) en la m.i. con el acorde en 2–3; la m.d. lleva el lamento en blancas con puntillo. c. 73–78: vals en la m.i. y voz interior tenida en la m.d."
+dinamica = "p sotto voce (piano pp) → crescendo desde el c. 73 → f en la cadencia rota (c. 77) → crescendo"
+cambia = "bajo (pedal de Do en lugar del lamento), textura (el lamento pasa a la m.d., en blancas con puntillo; el bajo da el vals), dinámica (p) y la forma (consecuente de 6 con cadencia rota en lugar de 8 con CAP)"
+[secciones.bajo]
+salida = "do2"
+meta = "lab2"
+grave = "do2"
+tipo = "pedal"
+duo = "el pedal se queda mientras el lamento baja en la voz interior; luego el bajo sube Do–Mi–Fa♯–Sol–La♭ contra la melodía que sube a la cima"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: el canto de B en do mayor (clímax en el Mi6, c. 84) → CAP (c. 86); liquidación: el suspiro en la m.d. sobre el lamento en mayor (Do–Si–Si♭–La–La♭–Sol), el violín en acordes y luego en el Do6; final en cascada de suspiros (vi, IV6, iv6 prestado, V7) → CAI pp con el violín en el Mi5"
+inicio = 79
+fin = 100
+tonalidad = "do mayor"
+cadencia_final = "CAI"
+tension = 6
+armonia = "I | I6 | V7/V | V7 | vi | IV7 ii7 | V7 | CAP:I | I | V65 | V42/IV | IV6 | iv6 | V7 | I | vi | IV6 | iv6 | V7 | CAI:I | I | I"
+melodia = "violin"
+textura = "c. 79–86: vals en la m.i. (el bajo en el 1, el acorde en el 2–3; en octavas desde el c. 83) y la m.d. lleva el suspiro del tema A en mayor como voz interior, una 8.ª bajo el violín; en la cima (c. 84), corcheas que suben; c. 87–92: la m.d. canta el suspiro, el violín en acordes en 2–3 y luego en el Do6, vals en la m.i.; c. 93–100: el violín baja en suspiros, la m.i. bajo + acorde, y se apaga"
+dinamica = "f → ff (c. 84, el único ff) → diminuendo → f (c. 87) → mp (c. 90) → p (c. 96) → pp"
+cambia = "modo y tonalidad (B en do mayor), registro (una 8.ª más arriba que B2, Sol5–Mi6), dinámica (ff), bajo (Do–Mi–Re–Sol–La–Fa–Sol–Do en lugar del arpegio) y textura (vals con el suspiro del tema A en la m.d.)"
+[secciones.bajo]
+salida = "do2"
+meta = "do2"
+grave = "do2"
+tipo = "grados"
+duo = "contrario: el bajo baja Mi–Re mientras el violín sube; el lamento en mayor bajo el suspiro; contrario en el final"
+
+# ----------------------------------------------------------------------------
+# LICENCIAS
+# ----------------------------------------------------------------------------
+
+[[licencias]]
+compas = 84
+regla = "clímax al 84 % (validar_plan)"
+justificacion = "vals de concierto con coda brillante: el clímax es el canto de B transformado en do mayor y va en la coda, como en el Rondó brillante y en los valses de Chopin (op. 64/1, op. 18), donde la cima llega en la última página"
+
+[[licencias]]
+compas = 21
+regla = "[registro relativo] la m.d. al unísono o por encima del violín (c. 12, 21–24, 43–50, 87–90)"
+justificacion = "a propósito: en A2 (c. 21–24) y en la liquidación (c. 87–90) el piano canta el suspiro y el violín toca los acordes en 2–3; en B2 el violín canta en la cuerda Sol y la m.d. hace el contracanto encima (crítica 1 de la v2); en el c. 12, el eco del suspiro en la SC, con el violín en silencio"
+
+[[licencias]]
+compas = 99
+regla = "la última sección no termina en CAP (validar_plan)"
+justificacion = "a propósito: el vals se apaga (la imagen del salón que cierran) y el violín termina en el Mi5, la 3.ª: la promesa; el bajo hace V–I"

@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "gavota-4-4",
+  "A": "neo-b",
+  "B": "bourree",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p01/o2": {
+  "grupo": "gavota-4-4",
+  "A": "bourree",
+  "B": "neo-b",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p02/o1": {
+  "grupo": "gavota-4-4",
+  "A": "neo-c",
+  "B": "bourree",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    4,
+    7
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p02/o2": {
+  "grupo": "gavota-4-4",
+  "A": "bourree",
+  "B": "neo-c",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    4,
+    7
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p03/o1": {
+  "grupo": "gavota-4-4",
+  "A": "neo-b",
+  "B": "rondeau",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p03/o2": {
+  "grupo": "gavota-4-4",
+  "A": "rondeau",
+  "B": "neo-b",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p04/o1": {
+  "grupo": "gavota-4-4",
+  "A": "neo-a",
+  "B": "bourree",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p04/o2": {
+  "grupo": "gavota-4-4",
+  "A": "bourree",
+  "B": "neo-a",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p05/o1": {
+  "grupo": "gavota-4-4",
+  "A": "neo-c",
+  "B": "rondeau",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -8,
+    -14
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p05/o2": {
+  "grupo": "gavota-4-4",
+  "A": "rondeau",
+  "B": "neo-c",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -8,
+    -14
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p06/o1": {
+  "grupo": "gavota-4-4",
+  "A": "neo-a",
+  "B": "rondeau",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p06/o2": {
+  "grupo": "gavota-4-4",
+  "A": "rondeau",
+  "B": "neo-a",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -15,
+    -26
+   ]
+  },
+  "tonalidad": "re mayor"
+ }
+}

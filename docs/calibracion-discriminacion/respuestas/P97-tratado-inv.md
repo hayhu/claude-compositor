@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B tiene una forma lírica con dirección. Introducción de 2 c., tema con su giro F#–G–F#–E#–F# (c. 3–10), el piano toma el tema con la cuerda de contracanto grave (c. 11–18), contraste en Re (c. 19–22), subida sobre el pedal de dominante (c. 27–31) hasta el ff de c. 32, regreso con los registros cambiados (c. 35–42) y coda sobre el pedal de tónica que liquida la cabeza (c. 43–50). En A, la mano derecha del piano repite la misma figura de arpegio en semicorcheas los 60 compases, y la melodía, casi solo blancas con caídas de octava (c. 2, 4, 10, 12), vuelve 16 compases literales con todas sus capas iguales (c. 17–32 = c. 1–16). Lo mejor de A es la mezcla modal (Ab y Gb, c. 33–44) y la reharmonización cromática de la cabeza (c. 45–49), pero el final pierde el bajo durante 8 compases (c. 53–60) y los matices saltan sin lógica (c. 21: f en el violín, pp en el piano).
+Qué la decide: B construye un clímax y un regreso con el tema y hace del piano un socio; A es una figura de organillo bajo una melodía esquelética repetida.
+¿Reconoces alguna?: ninguna

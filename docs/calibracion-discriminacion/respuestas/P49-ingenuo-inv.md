@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: La línea del violonchelo en B canta y tiene dirección. Sube desde la anacrusa (D4 → Bb4, c. 1–2), se abre con la sexta de c. 3 y empuja por Ab4–B4 (c. 7) hasta la cima en C5–D5 (c. 8). La segunda mitad la supera con Eb5 en c. 19, y c. 22–25 la repiten una octava más grave en pp, a modo de coda en eco. A, en cambio, se construye con arpegios de tónica (c. 2, 6, 14) y células de medio compás repetidas dentro del mismo compás (c. 4, 8, 12). Su sección final (c. 18–25) es la misma pareja de compases tocada cuatro veces casi sin cambios, sin cima ni cierre. Además, el piano de B alterna con sentido acompañamiento roto en contratiempo, acordes plenos y bajo en octavas, y en c. 10–11 toma la melodía en el agudo. El de A duplica a menudo al violonchelo y choca con él (Db4 del piano contra C#4 del violonchelo en c. 18, 22 y 24).
+Qué la decide: el arco melódico de B, con una cima preparada (c. 8, y Eb5 en c. 19) y una coda en eco, frente a la repetición estática de A en c. 18–25.
+¿Reconoces alguna?: ninguna

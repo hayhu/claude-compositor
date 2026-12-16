@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "lento-4-4",
+  "A": "lv-c",
+  "B": "k458",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p01/o2": {
+  "grupo": "lento-4-4",
+  "A": "k458",
+  "B": "lv-c",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p02/o1": {
+  "grupo": "lento-4-4",
+  "A": "lv-b",
+  "B": "k458",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p02/o2": {
+  "grupo": "lento-4-4",
+  "A": "k458",
+  "B": "lv-b",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p03/o1": {
+  "grupo": "lento-4-4",
+  "A": "lv-c",
+  "B": "op76-5",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    9
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p03/o2": {
+  "grupo": "lento-4-4",
+  "A": "op76-5",
+  "B": "lv-c",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    9
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p04/o1": {
+  "grupo": "lento-4-4",
+  "A": "lv-b",
+  "B": "op76-5",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    9
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p04/o2": {
+  "grupo": "lento-4-4",
+  "A": "op76-5",
+  "B": "lv-b",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    9
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p05/o1": {
+  "grupo": "lento-4-4",
+  "A": "lv-a",
+  "B": "k458",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p05/o2": {
+  "grupo": "lento-4-4",
+  "A": "k458",
+  "B": "lv-a",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p06/o1": {
+  "grupo": "lento-4-4",
+  "A": "lv-a",
+  "B": "op76-5",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    9
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p06/o2": {
+  "grupo": "lento-4-4",
+  "A": "op76-5",
+  "B": "lv-a",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    9
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ }
+}

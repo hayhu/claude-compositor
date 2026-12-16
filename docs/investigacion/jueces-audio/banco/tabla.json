@@ -1,0 +1,1344 @@
+{
+ "vals4": {
+  "F1-regresos-literales": {
+   "evaluador-v2": {
+    "dz": -0.61,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": -0.22,
+     "bajo": 0.24,
+     "capas": -0.67,
+     "forma": 0.05
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.26,
+    "dz_local": 0.51,
+    "familias": {
+     "superficie": 0.11,
+     "bajo": 0.22,
+     "capas": -0.32,
+     "forma": 0.02
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 4,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "F2-climax-plano": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": -1.41,
+    "familias": {
+     "superficie": -0.08,
+     "bajo": 0.0,
+     "capas": -0.17,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 3,
+    "variante": 1,
+    "iguales": 0,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "F3-bajo-clavado": {
+   "evaluador-v2": {
+    "dz": 0.5,
+    "dz_local": 0.51,
+    "familias": {
+     "superficie": 0.1,
+     "bajo": 0.37,
+     "capas": -0.03,
+     "forma": 0.06
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.5,
+    "dz_local": 0.03,
+    "familias": {
+     "superficie": -0.01,
+     "bajo": 0.3,
+     "capas": -0.23,
+     "forma": -0.03
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "F4-b-ritmo-de-a": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.13,
+    "dz_local": -0.01,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": -0.01,
+     "capas": -0.1,
+     "forma": 0.19
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 4,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "F5-acomp-arpegiado": {
+   "evaluador-v2": {
+    "dz": -0.05,
+    "dz_local": -0.05,
+    "familias": {
+     "superficie": -0.05,
+     "bajo": 0.09,
+     "capas": -0.09,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": -0.01,
+    "dz_local": 0.32,
+    "familias": {
+     "superficie": 0.06,
+     "bajo": 0.12,
+     "capas": 0.21,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 1,
+    "variante": 1,
+    "iguales": 2,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     3,
+     4
+    ]
+   }
+  },
+  "S1-transporte": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     5,
+     5,
+     5,
+     5
+    ]
+   }
+  },
+  "S2-ligaduras-partidas": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 0
+   }
+  },
+  "S3-enarmonia": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   }
+  },
+  "S4-sin-expresion": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   }
+  },
+  "S6-sin-sfz": {
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     -1,
+     -1,
+     1,
+     -1
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     5,
+     4,
+     5
+    ]
+   }
+  },
+  "S5-sin-sala": {
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     -2,
+     -1,
+     -1,
+     -2
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     5,
+     5,
+     4,
+     5
+    ]
+   }
+  }
+ },
+ "rondo": {
+  "F1-regresos-literales": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": -1.88,
+    "familias": {
+     "superficie": 0.03,
+     "bajo": -0.27,
+     "capas": 0.0,
+     "forma": -0.2
+    }
+   },
+   "evaluador-v3": {
+    "dz": -0.38,
+    "dz_local": -0.85,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": -0.05,
+     "capas": -0.28,
+     "forma": 0.13
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 2,
+    "variante": 2,
+    "iguales": 0,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     false,
+     false,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     5,
+     4,
+     4
+    ]
+   }
+  },
+  "F2-climax-plano": {
+   "evaluador-v2": {
+    "dz": -0.41,
+    "dz_local": -1.97,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": -0.2
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": -1.97,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": -0.29
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "F3-bajo-clavado": {
+   "evaluador-v2": {
+    "dz": -0.71,
+    "dz_local": -0.53,
+    "familias": {
+     "superficie": -0.09,
+     "bajo": 0.32,
+     "capas": -0.39,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": -0.73,
+    "dz_local": -0.76,
+    "familias": {
+     "superficie": -0.15,
+     "bajo": 0.14,
+     "capas": -0.87,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     -1,
+     0,
+     -1
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     5,
+     4
+    ]
+   }
+  },
+  "F4-b-ritmo-de-a": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": -0.17,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.35
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": -0.17,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.02
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 3,
+    "iguales": 1,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     false,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "F5-acomp-arpegiado": {
+   "evaluador-v2": {
+    "dz": 0.19,
+    "dz_local": 0.29,
+    "familias": {
+     "superficie": 0.05,
+     "bajo": 0.24,
+     "capas": 0.3,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.03,
+    "dz_local": 0.03,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.03,
+     "capas": -0.1,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 1,
+    "iguales": 0,
+    "sin": 0,
+    "confianza_baja": 2
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     -1,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     5,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "S1-transporte": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     4
+    ]
+   }
+  },
+  "S2-ligaduras-partidas": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   }
+  },
+  "S3-enarmonia": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 0
+   }
+  },
+  "S4-sin-expresion": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   }
+  },
+  "F4-b-ritmo-de-a+S3-enarmonia": {
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   }
+  },
+  "F2-climax-plano+S1-transporte": {
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   }
+  },
+  "S6-sin-sfz": {
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     -1,
+     1,
+     1,
+     1
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     5,
+     4,
+     4
+    ]
+   }
+  },
+  "S5-sin-sala": {
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     -1,
+     -2,
+     -2,
+     -1
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     4,
+     5,
+     4
+    ]
+   }
+  }
+ },
+ "tarantela": {
+  "F1-regresos-literales": {
+   "evaluador-v2": {
+    "dz": -0.01,
+    "dz_local": -1.2,
+    "familias": {
+     "superficie": -0.21,
+     "bajo": -0.1,
+     "capas": 0.31,
+     "forma": -0.22
+    }
+   },
+   "evaluador-v3": {
+    "dz": -0.38,
+    "dz_local": -2.02,
+    "familias": {
+     "superficie": -0.12,
+     "bajo": 0.0,
+     "capas": 0.06,
+     "forma": -0.22
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 1,
+    "iguales": 2,
+    "sin": 1,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     null
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     null
+    ]
+   }
+  },
+  "F2-climax-plano": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.09,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": -0.41,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.04,
+     "capas": 0.01,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 3,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0,
+    "confianza_baja": 1
+   },
+   "agy": {
+    "original": 1,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 1,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     null
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     null
+    ]
+   }
+  },
+  "F3-bajo-clavado": {
+   "evaluador-v2": {
+    "dz": -1.49,
+    "dz_local": -1.47,
+    "familias": {
+     "superficie": -0.17,
+     "bajo": -0.48,
+     "capas": -0.92,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": -1.55,
+    "dz_local": -1.58,
+    "familias": {
+     "superficie": -0.24,
+     "bajo": -0.19,
+     "capas": -1.1,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 2,
+    "produccion_orig_menos_var": [
+     -1,
+     -1
+    ],
+    "misma_musica": [
+     true,
+     true,
+     null,
+     null
+    ],
+    "confianza": [
+     4,
+     4,
+     null,
+     null
+    ]
+   }
+  },
+  "F4-b-ritmo-de-a": {
+   "evaluador-v2": {
+    "dz": 0.17,
+    "dz_local": 1.46,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.17
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.42,
+    "dz_local": 1.67,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.23
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 4,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "confianza": [
+     4,
+     5,
+     5,
+     4
+    ]
+   }
+  },
+  "F5-acomp-arpegiado": {
+   "evaluador-v2": {
+    "dz": -0.14,
+    "dz_local": -0.36,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": -0.24,
+     "capas": -0.23,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.03,
+    "dz_local": -0.13,
+    "familias": {
+     "superficie": -0.02,
+     "bajo": 0.06,
+     "capas": -0.1,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     1,
+     -1,
+     0,
+     -1
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     4,
+     5,
+     4,
+     5
+    ]
+   }
+  },
+  "S1-transporte": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 0
+   },
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 3,
+    "sin": 1,
+    "produccion_orig_menos_var": [
+     0,
+     0,
+     0
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     null
+    ],
+    "confianza": [
+     4,
+     4,
+     4,
+     null
+    ]
+   }
+  },
+  "S2-ligaduras-partidas": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "j2": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 2,
+    "sin": 0
+   }
+  },
+  "S3-enarmonia": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   }
+  },
+  "S4-sin-expresion": {
+   "evaluador-v2": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   },
+   "evaluador-v3": {
+    "dz": 0.0,
+    "dz_local": 0.0,
+    "familias": {
+     "superficie": 0.0,
+     "bajo": 0.0,
+     "capas": 0.0,
+     "forma": 0.0
+    }
+   }
+  },
+  "F3-bajo-clavado+S2-ligaduras-partidas": {
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   }
+  },
+  "F1-regresos-literales+S1-transporte": {
+   "j2": {
+    "original": 2,
+    "variante": 0,
+    "iguales": 0,
+    "sin": 0
+   }
+  },
+  "S6-sin-sfz": {
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 4,
+    "sin": 0,
+    "produccion_orig_menos_var": [
+     -1,
+     -2,
+     -1,
+     -2
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "confianza": [
+     5,
+     4,
+     4,
+     5
+    ]
+   }
+  },
+  "S5-sin-sala": {
+   "agy": {
+    "original": 0,
+    "variante": 0,
+    "iguales": 3,
+    "sin": 1,
+    "produccion_orig_menos_var": [
+     -2,
+     -2,
+     -2
+    ],
+    "misma_musica": [
+     true,
+     true,
+     true,
+     null
+    ],
+    "confianza": [
+     5,
+     4,
+     5,
+     null
+    ]
+   }
+  }
+ }
+}

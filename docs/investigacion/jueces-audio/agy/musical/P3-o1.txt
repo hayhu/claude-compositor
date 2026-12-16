@@ -1,0 +1,63 @@
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano (~01:36) en tonalidad menor (en torno a re menor) con forma ternaria condensada (Intro–A–B–A'). 1) Forma: introducción de piano solo (00:00–00:05); sección A (00:05–00:42) formada por el tema principal en dos frases (00:05–00:15 y 00:15–00:24), un interludio de piano solo con acordes marcados (00:24–00:30) y una segunda idea lírica ascendente que desemboca en una nota larga de enlace (00:30–00:42); sección B contrastante (00:43–01:16) en otra tonalidad, desplegada en tres arcos melódicos (00:43–00:53, 00:53–01:02 y 01:03–01:13) más una breve retransición del violín (01:13–01:16); reexposición de A (01:17–01:36) en la tonalidad original, donde el tema vuelve sin introducción y de manera prácticamente literal en melodía y acompañamiento, pero abreviada (omite el interludio y la extensión de 00:24–00:42) para cerrar directamente. 2) Melodía principal: línea cantabile y melancólica basada en un motivo de suspiro descendente por grados conjuntos con un giro cromático expresivo hacia 00:11–00:12; en la segunda frase asciende hasta una cima local hacia 00:21–00:22 antes de cadenciar en 00:24, y la extensión siguiente alcanza un punto agudo sostenido en 00:36–00:38. 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara, trazando un descenso gradual tipo bajo de lamento bajo el tema principal (00:05–00:24 y 01:17–01:36); el acompañamiento cambia netamente entre secciones, pasando de un patrón rítmico pulsado de bajo y acordes (00:00–00:24) a bloques acordales más pesados en 00:24–00:30, y a arpegios ligados y continuos en toda la sección B (00:43–01:15). 4) Contraste: real entre A y B a partir de 00:43, con cambio simultáneo de textura pianística, tonalidad, carácter rítmico más fluido y uso del registro medio-grave cálido del violín en 00:53–01:02. 5) Clímax: la cima principal llega hacia 01:09–01:12 en la sección B, preparada desde el descenso al registro grave en 00:53 y los ascensos encadenados desde 01:03 sobre arpegios más tensos. Separando composición y producción: la escritura musical está bien estructurada y equilibrada, mientras que la producción suena claramente a instrumentos virtuales/MIDI (violín con vibrato uniforme y timbre algo sintético/brillante en el agudo, piano limpio pero mecánico, mezcla seca con ligera reverberación digital).",
+    "B": "Es exactamente la misma composición que A (~01:36), pero transpuesta aproximadamente un tono más grave (en torno a do menor), conservando intactas las notas relativas, las armonías, el tempo y la arquitectura formal. 1) Forma: introducción de piano solo (00:00–00:05); sección A (00:05–00:42) con las dos frases del tema principal (00:05–00:15 y 00:15–00:24), el interludio de acordes de piano solo (00:24–00:30) y la frase lírica ascendente que reposa en una nota tenida (00:30–00:42); sección B contrastante (00:43–01:16) en la misma relación tonal modulada (un tono abajo respecto a A), con tres frases (00:43–00:53, 00:53–01:02 y 01:03–01:13) y la breve retransición (01:13–01:16); regreso de A (01:17–01:36) sin introducción, literal en el tema y acompañamiento pero condensado al omitir el bloque de 00:24–00:42 hasta la cadencia final (~01:36). 2) Melodía principal: idéntica idea melancólica de suspiro descendente con inflexión cromática hacia 00:11–00:12, cima local en 00:21–00:22 y agudo sostenido en la extensión hacia 00:36–00:38. 3) Bajo y acompañamiento: mismo bajo descendente direccional bajo el tema principal y exacto cambio de acompañamiento (patrón pulsado en A, bloques acordales en 00:24–00:30, arpegios fluidos ligados en B desde 00:43 y regreso al patrón rítmico en 01:17). 4) Contraste: idéntico contraste real de tonalidad, textura, ritmo y registro entre A y B (00:43), incluido el descenso al registro cálido del violín en 00:53–01:02. 5) Clímax: mismo punto culminante hacia 01:09–01:12, preparado progresivamente desde 00:53 y 01:03. Separando composición y producción: compositivamente es idéntica a A; en producción comparte el mismo sonido de librería virtual/MIDI (vibrato sintético uniforme y articulación cuantizada), con la única diferencia audible de un color ligeramente más cálido y menos punzante en los agudos del violín por estar transpuesta un tono más abajo."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00 — B suena aproximadamente un tono (segunda mayor) más grave que A desde el primer compás del piano, manteniendo el mismo tempo, ritmo y armonía relativa.",
+    "00:05 — Al entrar el violín en el tema principal, la transposición descendente hace que B tenga un timbre ligeramente más cálido y oscuro frente al registro algo más brillante de A.",
+    "00:36 — En el pico agudo previo a la sección B, el violín de A suena ligeramente más incisivo/brillante, mientras que en B resulta algo menos estridente por la altura tonal inferior.",
+    "01:09 — En el clímax de la sección B persiste solo la diferencia de tonalidad (un tono abajo en B) y el ligero matiz tímbrico asociado, sin cambios en melodía, acompañamiento, dinámica ni mezcla.",
+    "01:17 — La reexposición y el cierre (~01:36) son estructural y rítmicamente idénticos en ambas grabaciones, salvo la transposición constante."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00 — Introducción de piano solo con patrón rítmico pulsado de bajo y acordes.",
+      "00:05 — Entrada del violín con motivo melancólico de suspiro descendente sobre bajo que desciende con dirección.",
+      "00:21 — Ascenso de la segunda frase del tema hasta su cima local antes de cadenciar en 00:24.",
+      "00:24 — Interludio de piano solo con acordes marcados que separa las dos mitades de la sección A.",
+      "00:36 — Punto agudo sostenido en la segunda idea lírica, que enlaza mediante nota larga (00:41–00:42) con la sección B.",
+      "00:43 — Contraste real de sección B: modulación y cambio a arpegios ligados continuos en el piano.",
+      "00:53 — Descenso del violín al registro medio-grave cálido para preparar el ascenso progresivo desde 01:03.",
+      "01:09 — Clímax principal de la pieza, bien preparado aunque breve antes de la retransición de 01:13–01:16.",
+      "01:17 — Reexposición condensada y literal del tema principal en la tonalidad original hasta el cierre en ~01:36."
+    ],
+    "B": [
+      "00:00 — Misma introducción de piano solo que en A, transpuesta aproximadamente un tono más grave.",
+      "00:05 — Entrada del violín con idéntico motivo de suspiro descendente y bajo direccional descendente.",
+      "00:21 — Mismo ascenso de la segunda frase hacia la cima local y cadencia en 00:24.",
+      "00:24 — Mismo interludio de piano solo en bloques acordales hasta 00:30.",
+      "00:36 — Mismo agudo sostenido y nota de enlace (00:41–00:42), con timbre ligeramente menos punzante por la transposición.",
+      "00:43 — Mismo contraste de sección B con cambio de tonalidad y acompañamiento en arpegios continuos.",
+      "00:53 — Mismo descenso al registro cálido del violín seguido de la subida desde 01:03.",
+      "01:09 — Mismo clímax principal, preparado desde 00:53–01:03, seguido de la retransición en 01:13–01:16.",
+      "01:17 — Misma reexposición condensada del tema principal en la tonalidad inicial de B hasta ~01:36."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

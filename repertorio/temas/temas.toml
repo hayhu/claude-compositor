@@ -1,0 +1,981 @@
+# Conjunto de prueba «temas»: ¿distingue herramientas/expectativa.py un tema célebre de una frase
+# olvidable de los mismos compositores?
+#
+# Dos grupos de melodías sueltas (un solo pentagrama, monofónico, 4–20 compases según el compás):
+#   celebre — el período inicial de temas muy conocidos, de dominio público;
+#   control — frases poco conocidas de los mismos compositores (o de su época y carácter):
+#             movimientos secundarios, episodios, comienzos de piezas menores.
+#
+# Cada [[pieza]] sigue el formato de repertorio/corpus.toml (id, titulo, compositor, ly, grupos,
+# tonalidad, pulso, melodia, bajo) y añade: grupo, compas, compases_tema (sin contar la anacrusa),
+# anacrusa, octavas (transporte de octava respecto de la fuente, para igualar el registro),
+# origen (compases de la fuente), fuente (de dónde salen las notas) y verificado (las notas se han
+# copiado de una partitura fuente, no de memoria). en_corpus = true marca las piezas que también
+# están en el corpus de entrenamiento del modelo (sesgo: conviene excluirlas o tratarlas aparte).
+#
+# Criterios de transcripción, iguales en los dos grupos:
+#   - solo la melodía: la nota más aguda de la voz o mano que la lleva;
+#   - sin notas de adorno (apoyaturas, acciaccaturas, grupetos, trinos): el analizador las ignora;
+#   - tonalidad y compás originales; algunas piezas se mueven una o dos octavas para que los dos
+#     grupos tengan un registro parecido (campo octavas);
+#   - si la frase acaba con la anacrusa de la siguiente, esa anacrusa se cambia por un silencio.
+#
+# Uso: python -m herramientas.expectativa medir repertorio/temas/temas.toml   (melodia = bajo = "violin")
+
+# --------------------------------------------------------------------------- célebres
+
+[[pieza]]
+id = "beethoven-para-elisa"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Para Elisa WoO 59, tema (c. 1–8)"
+compositor = "L. van Beethoven"
+ly = "repertorio/temas/beethoven-para-elisa.ly"
+tonalidad = "la menor"
+compas = "3/8"
+pulso = "8"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa (1.ª casilla)"
+fuente = "Mutopia, Für Elise WoO 59: https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/fur_Elise_WoO59.ly"
+verificado = true
+notas = "Mano derecha completa (la melodía incluye el arpegio)."
+
+[[pieza]]
+id = "beethoven-oda-alegria"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Sinfonía n.º 9 op. 125, IV, «Oda a la alegría» (tema)"
+compositor = "L. van Beethoven"
+ly = "repertorio/temas/beethoven-oda-alegria.ly"
+tonalidad = "re mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 16
+anacrusa = false
+octavas = 1  # transporte de octava respecto de la fuente
+origen = "los 16 primeros compases del tema (sin la repetición de la segunda mitad)"
+fuente = "Wikipedia (en), «Ode to Joy», partitura LilyPond del artículo (en sol; aquí en re, la tonalidad de la sinfonía); contrastada con Mutopia, «Ode to Joy» (himno SATB): https://www.mutopiaproject.org/ftp/BeethovenLv/ode/ode.ly (igual salvo el c. 12, que el himno simplifica sin la síncopa)"
+verificado = true
+notas = "Transportado de sol a re y una 8.ª arriba (como lo tocan los violines)."
+
+[[pieza]]
+id = "mozart-pequena-serenata-i"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Pequeña serenata nocturna K. 525, I. Allegro (primer tema)"
+compositor = "W. A. Mozart"
+ly = "repertorio/temas/mozart-pequena-serenata-i.ly"
+tonalidad = "sol mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 10
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–10, violín 1 (nota más aguda de los acordes)"
+fuente = "Mutopia, Eine kleine Nachtmusik, 1.er mov., violín 1: https://www.mutopiaproject.org/ftp/MozartWA/KV525/eine-kleine-nachtmusik-mvt1/eine-kleine-nachtmusik-mvt1-lys.zip"
+verificado = true
+notas = "Sin trinos ni apoyaturas."
+
+[[pieza]]
+id = "mozart-alla-turca"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Sonata K. 331, III. Rondo alla turca (tema)"
+compositor = "W. A. Mozart"
+ly = "repertorio/temas/mozart-alla-turca.ly"
+tonalidad = "la menor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, mano derecha (nota más aguda)"
+fuente = "Mutopia, Sonate KV 331 – Rondo alla Turca: https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/KV331_3_RondoAllaTurca-lys.zip"
+verificado = true
+notas = "Sin las notas de adorno."
+
+[[pieza]]
+id = "mozart-k545-i"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Sonata K. 545, I. Allegro (primer tema)"
+compositor = "W. A. Mozart"
+ly = "repertorio/temas/mozart-k545-i.ly"
+tonalidad = "do mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 12
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–12, mano derecha"
+fuente = "Mutopia, Sonata Facile K 545, 1.er mov.: https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-1/K545-1.ly"
+verificado = true
+notas = "Sin el trino del c. 4."
+
+[[pieza]]
+id = "dvorak-largo-9"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Sinfonía n.º 9 op. 95, II. Largo (tema del corno inglés)"
+compositor = "A. Dvořák"
+ly = "repertorio/temas/dvorak-largo-9.ly"
+tonalidad = "re bemol mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 12
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 7–18, corno inglés"
+fuente = "Mutopia, Symphony No. 9, copia del repositorio (repertorio/fuentes/dvorak-sinf9/), corno inglés en sonido real: https://www.mutopiaproject.org/ftp/DvorakA/O95/Sym9/Sym9-lys.zip"
+verificado = true
+en_corpus = true  # también en repertorio/corpus.toml: el modelo se entrena con ella
+notas = "Sacado de los eventos del envoltorio del corpus (repertorio/corpus/dvorak-sinf9-largo.ly)."
+
+[[pieza]]
+id = "brahms-cancion-de-cuna"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Wiegenlied op. 49 n.º 4 («Canción de cuna»)"
+compositor = "J. Brahms"
+ly = "repertorio/temas/brahms-cancion-de-cuna.ly"
+tonalidad = "mi bemol mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 16
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 2 (anacrusa)–18, la voz"
+fuente = "Mutopia, Wiegenlied op. 49 n.º 4, voz y piano: https://www.mutopiaproject.org/ftp/BrahmsJ/O49/Wiegenlied/Wiegenlied-lys.zip"
+verificado = true
+notas = "Sin la acciaccatura de los c. 12 y 15."
+
+[[pieza]]
+id = "brahms-vals-15"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Vals op. 39 n.º 15"
+compositor = "J. Brahms"
+ly = "repertorio/temas/brahms-vals-15.ly"
+tonalidad = "la bemol mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8, mano derecha (nota más aguda)"
+fuente = "Mutopia, Waltz No. 15 op. 39: https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-15/waltz-op39-15.ly"
+verificado = true
+notas = "Los c. 9–16 repiten la frase."
+
+[[pieza]]
+id = "schubert-ave-maria"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Ellens dritter Gesang D 839 («Ave Maria»)"
+compositor = "F. Schubert"
+ly = "repertorio/temas/schubert-ave-maria.ly"
+tonalidad = "si bemol mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 3–10, la voz"
+fuente = "Mutopia, Ave Maria D 839: https://www.mutopiaproject.org/ftp/SchubertF/D839/SchubertF-D839_AveMaria/SchubertF-D839_AveMaria.ly"
+verificado = true
+notas = "Sin adornos; la anacrusa final del c. 10 (r8 si♭) se cambia por un silencio."
+
+[[pieza]]
+id = "schubert-marcha-militar-1"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Marcha militar D 733 n.º 1 (tema)"
+compositor = "F. Schubert"
+ly = "repertorio/temas/schubert-marcha-militar-1.ly"
+tonalidad = "re mayor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 16
+anacrusa = false
+octavas = -1  # transporte de octava respecto de la fuente
+origen = "c. 7–22, primo, mano derecha (nota más aguda; 1.ª casilla)"
+fuente = "Mutopia, Trois Marches militaires D 733 n.º 1, piano a 4 manos: https://www.mutopiaproject.org/ftp/SchubertF/D733/SchubertF-D733-1-TroisMarches/SchubertF-D733-1-TroisMarches.ly"
+verificado = true
+notas = "Una 8.ª abajo."
+
+[[pieza]]
+id = "bach-air"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Suite orquestal n.º 3 BWV 1068, Air (1.ª parte)"
+compositor = "J. S. Bach"
+ly = "repertorio/temas/tema-bach-air.ly"
+tonalidad = "re mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 6
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–6, violín 1 (1.ª casilla)"
+fuente = "Mutopia, Air BWV 1068, violín 1, copia del repositorio (repertorio/fuentes/air-bach/)"
+verificado = true
+en_corpus = true  # también en repertorio/corpus.toml: el modelo se entrena con ella
+notas = "Sacado de los eventos del envoltorio del corpus (repertorio/corpus/bach-air.ly); sin acciaccaturas."
+
+[[pieza]]
+id = "petzold-minueto-sol"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Minueto en sol BWV Anh. 114 (Cuaderno de Anna Magdalena Bach)"
+compositor = "C. Petzold (atrib. tradicional a J. S. Bach)"
+ly = "repertorio/temas/petzold-minueto-sol.ly"
+tonalidad = "sol mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8, mano derecha"
+fuente = "Mutopia, Menuet BWV Anh. 114: https://www.mutopiaproject.org/ftp/BachJS/BWVAnh114/anna-magdalena-04/anna-magdalena-04.ly"
+verificado = true
+notas = "Sin mordentes ni la apoyatura del c. 8."
+
+[[pieza]]
+id = "schumann-traumerei"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Escenas de niños op. 15 n.º 7, «Träumerei»"
+compositor = "R. Schumann"
+ly = "repertorio/temas/schumann-traumerei.ly"
+tonalidad = "fa mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, voz superior (nota más aguda)"
+fuente = "Mutopia, Kinderscenen – Träumerei: https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No07/SchumannOp15No07.ly"
+verificado = true
+notas = "La anacrusa final del c. 8 se cambia por un silencio."
+
+[[pieza]]
+id = "chopin-nocturno-9-2"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Nocturno op. 9 n.º 2 (tema)"
+compositor = "F. Chopin"
+ly = "repertorio/temas/chopin-nocturno-9-2.ly"
+tonalidad = "mi bemol mayor"
+compas = "12/8"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 4
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–4 con la anacrusa, mano derecha"
+fuente = "Mutopia, Nocturne op. 9 n.º 2: https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.ly"
+verificado = true
+notas = "4 compases de 12/8 (= 8 de 6/8). Sin el grupeto del c. 2; la anacrusa final se cambia por un silencio."
+
+[[pieza]]
+id = "vivaldi-primavera-i"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "La primavera RV 269, I. Allegro (ritornello)"
+compositor = "A. Vivaldi"
+ly = "repertorio/temas/vivaldi-primavera-i.ly"
+tonalidad = "mi mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 13
+anacrusa = true
+octavas = -1  # transporte de octava respecto de la fuente
+origen = "c. 1–13 con la anacrusa, violín 1"
+fuente = "Mutopia, Le quattro stagioni, La primavera, violín 1, copia del repositorio (repertorio/fuentes/vivaldi-primavera/spring-lys/spring1a.ly)"
+verificado = true
+notas = "Una 8.ª abajo. Sin trinos."
+
+[[pieza]]
+id = "grieg-rey-montana"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Peer Gynt op. 46 n.º 4, «En la gruta del rey de la montaña» (tema)"
+compositor = "E. Grieg"
+ly = "repertorio/temas/grieg-rey-montana.ly"
+tonalidad = "si menor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 2  # transporte de octava respecto de la fuente
+origen = "c. 2–9, mano derecha (nota más aguda)"
+fuente = "Mutopia, In the Hall of the Mountain King, versión para piano de Grieg: https://www.mutopiaproject.org/ftp/GriegE/O46/Dans_l_antre_du_roi_de_la_montagne/Dans_l_antre_du_roi_de_la_montagne.ly"
+verificado = true
+notas = "Dos 8.as arriba (la fuente lo escribe en el registro grave)."
+
+[[pieza]]
+id = "bizet-toreador"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Carmen, preludio: estribillo del Toreador"
+compositor = "G. Bizet"
+ly = "repertorio/temas/bizet-toreador.ly"
+tonalidad = "fa mayor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "primeros 8 compases de la sección del Toreador (sistemas 5-1b a 6-2b de la fuente), voz superior"
+fuente = "Mutopia, Carmen – Prelude, reducción para piano: https://www.mutopiaproject.org/ftp/BizetG/prelude/prelude.ly"
+verificado = true
+notas = "Sin la acciaccatura del c. 3."
+
+[[pieza]]
+id = "strauss-danubio-azul"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "El Danubio azul op. 314, vals n.º 1 (tema)"
+compositor = "J. Strauss (hijo)"
+ly = "repertorio/temas/strauss-danubio-azul.ly"
+tonalidad = "re mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 16
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "anacrusa + c. 1–16 del arreglo (vals n.º 1)"
+fuente = "Mutopia, The Blue Danube Waltz (main theme), arreglo de N. Kouremenos sobre la reducción a 4 manos de Ch. Mondrup, transportado a do: https://www.mutopiaproject.org/ftp/StraussJJ/O314/blue_danube/blue_danube.ly"
+verificado = true
+notas = "Devuelto a re mayor (la tonalidad original); la fuente es un arreglo simplificado, pero la línea de la melodía coincide con el tema."
+
+[[pieza]]
+id = "verdi-brindisi"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "La traviata, «Libiamo ne' lieti calici» (Brindisi)"
+compositor = "G. Verdi"
+ly = "repertorio/temas/verdi-brindisi.ly"
+tonalidad = "si bemol mayor"
+compas = "3/8"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 9
+anacrusa = true
+octavas = 1  # transporte de octava respecto de la fuente
+origen = "c. 23 (anacrusa)–32, entrada de Alfredo (voz superior)"
+fuente = "Mutopia, La Traviata – N2 Brindisi, transcripción para piano: https://www.mutopiaproject.org/ftp/VerdiG/Traviata_02/Traviata_02.ly"
+verificado = true
+notas = "Una 8.ª arriba (la fuente da la altura del tenor). Sin apoyaturas."
+
+[[pieza]]
+id = "pachelbel-canon"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Canon en re (entrada del violín 1)"
+compositor = "J. Pachelbel"
+ly = "repertorio/temas/pachelbel-canon.ly"
+tonalidad = "re mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 3–10, violín 1"
+fuente = "Mutopia, Canon per 3 Violini e Basso: https://www.mutopiaproject.org/ftp/PachelbelJ/Canon_per_3_Violini_e_Basso/Canon_per_3_Violini_e_Basso-lys.zip"
+verificado = true
+
+[[pieza]]
+id = "haydn-himno-emperador"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Cuarteto op. 76 n.º 3 «Emperador», II (himno «Gott erhalte»)"
+compositor = "F. J. Haydn"
+ly = "repertorio/temas/haydn-himno-emperador.ly"
+tonalidad = "sol mayor"
+compas = "2/2"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 12
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–12 con la anacrusa, violín 1"
+fuente = "Mutopia, String Quartet op. 76 n.º 3, II, violín 1: https://www.mutopiaproject.org/ftp/HaydnFJ/O76/op76-n3/op76-n3-lys.zip"
+verificado = true
+notas = "Sin el grupeto del c. 3; la anacrusa del c. 12 se cambia por un silencio."
+
+[[pieza]]
+id = "gounod-ave-maria"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Ave Maria (Meditación sobre el Preludio I de Bach)"
+compositor = "Ch. Gounod"
+ly = "repertorio/temas/gounod-ave-maria.ly"
+tonalidad = "do mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 5–12, violín"
+fuente = "Mutopia, Ave Maria, violín y piano: https://www.mutopiaproject.org/ftp/GounodC/AveMaria-PianoViolin/AveMaria-PianoViolin.ly"
+verificado = true
+
+[[pieza]]
+id = "satie-gimnopedia-1"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "Gymnopédie n.º 1"
+compositor = "E. Satie"
+ly = "repertorio/temas/satie-gimnopedia-1.ly"
+tonalidad = "re mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 5–12, voz superior"
+fuente = "Mutopia, Gymnopédie No. 1: https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_1/gymnopedie_1.ly"
+verificado = true
+notas = "La armadura de la fuente es la de si menor; la frase está en re mayor."
+
+[[pieza]]
+id = "handel-aleluya"
+grupo = "celebre"
+grupos = ["celebre"]
+titulo = "El Mesías HWV 56, coro «Hallelujah» (comienzo)"
+compositor = "G. F. Händel"
+ly = "repertorio/temas/handel-aleluya.ly"
+tonalidad = "re mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 4–11, soprano"
+fuente = "Mutopia, Hallelujah Chorus, soprano: https://www.mutopiaproject.org/ftp/HandelGF/hallelujah/hallelujah-lys.zip"
+verificado = true
+
+# --------------------------------------------------------------------------- control
+
+[[pieza]]
+id = "beethoven-op10-2-ii"
+grupo = "control"
+grupos = ["control"]
+titulo = "Sonata op. 10 n.º 2, II. Allegretto (comienzo)"
+compositor = "L. van Beethoven"
+ly = "repertorio/temas/beethoven-op10-2-ii.ly"
+tonalidad = "fa menor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 1  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, voz superior"
+fuente = "Mutopia, Sonata n.º 6 op. 10 n.º 2, 2.º mov.: https://www.mutopiaproject.org/ftp/BeethovenLv/O10/lvb_sonate_10no2_2/lvb_sonate_10no2_2.ly"
+verificado = true
+notas = "Una 8.ª arriba (empieza en el registro grave). Sin la acciaccatura del c. 6."
+
+[[pieza]]
+id = "beethoven-op90-ii"
+grupo = "control"
+grupos = ["control"]
+titulo = "Sonata op. 90, II (comienzo)"
+compositor = "L. van Beethoven"
+ly = "repertorio/temas/beethoven-op90-ii.ly"
+tonalidad = "mi mayor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 16
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–16 con la anacrusa, voz superior (nota más aguda)"
+fuente = "Mutopia, Sonata n.º 27 op. 90, 2.º mov.: https://www.mutopiaproject.org/ftp/BeethovenLv/O90/LVB_Sonate_90_2/LVB_Sonate_90_2.ly"
+verificado = true
+notas = "La anacrusa final del c. 16 se cambia por un silencio."
+
+[[pieza]]
+id = "mozart-k183-ii"
+grupo = "control"
+grupos = ["control"]
+titulo = "Sinfonía n.º 25 K. 183, II. Andante (comienzo)"
+compositor = "W. A. Mozart"
+ly = "repertorio/temas/mozart-k183-ii.ly"
+tonalidad = "mi bemol mayor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, violín 1"
+fuente = "Mutopia, Symphony No. 25 KV 183, 2.º mov., violín 1: https://www.mutopiaproject.org/ftp/MozartWA/KV183/Symphony25_2/Symphony25_2-lys.zip"
+verificado = true
+notas = "La anacrusa final del c. 8 se cambia por un silencio."
+
+[[pieza]]
+id = "mozart-k545-iii"
+grupo = "control"
+grupos = ["control"]
+titulo = "Sonata K. 545, III. Rondo (tema)"
+compositor = "W. A. Mozart"
+ly = "repertorio/temas/mozart-k545-iii.ly"
+tonalidad = "do mayor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, mano derecha (nota más aguda)"
+fuente = "Mutopia, Sonata Facile K 545, 3.er mov.: https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-3/K545-3.ly"
+verificado = true
+
+[[pieza]]
+id = "mozart-k545-ii"
+grupo = "control"
+grupos = ["control"]
+titulo = "Sonata K. 545, II. Andante (comienzo)"
+compositor = "W. A. Mozart"
+ly = "repertorio/temas/mozart-k545-ii.ly"
+tonalidad = "sol mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8, mano derecha"
+fuente = "Mutopia, Sonata Facile K 545, 2.º mov.: https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-2/K545-2.ly"
+verificado = true
+
+[[pieza]]
+id = "dvorak-sinf9-scherzo"
+grupo = "control"
+grupos = ["control"]
+titulo = "Sinfonía n.º 9 op. 95, III. Scherzo: frase en mi mayor de la flauta"
+compositor = "A. Dvořák"
+ly = "repertorio/temas/dvorak-sinf9-scherzo.ly"
+tonalidad = "mi mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = -1  # transporte de octava respecto de la fuente
+origen = "primera frase de la sección en mi mayor, flauta 1 (c. 68–75 según la cuenta de la fuente)"
+fuente = "Mutopia, Symphony No. 9, maderas del Scherzo, copia del repositorio (repertorio/fuentes/dvorak-sinf9/Sym9-lys/woods.notesS.ily)"
+verificado = true
+notas = "Una 8.ª abajo. Episodio, no el tema del Scherzo."
+
+[[pieza]]
+id = "ries-cancion-de-cuna"
+grupo = "control"
+grupos = ["control"]
+titulo = "Wiegenlied (canción de cuna) para voz y piano"
+compositor = "F. Ries"
+ly = "repertorio/temas/ries-cancion-de-cuna.ly"
+tonalidad = "fa mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 12
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–12 con la anacrusa, la voz"
+fuente = "Mutopia, Wiegenlied de F. Ries: https://www.mutopiaproject.org/ftp/RiesF/ries-wiegenlied/ries-wiegenlied.ly"
+verificado = true
+notas = "Sin las acciaccaturas."
+
+[[pieza]]
+id = "brahms-vals-10"
+grupo = "control"
+grupos = ["control"]
+titulo = "Vals op. 39 n.º 10"
+compositor = "J. Brahms"
+ly = "repertorio/temas/brahms-vals-10.ly"
+tonalidad = "sol mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8, mano derecha (nota más aguda)"
+fuente = "Mutopia, Waltz No. 10 op. 39: https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-10/waltz-op39-10.ly"
+verificado = true
+
+[[pieza]]
+id = "schubert-im-fruhling"
+grupo = "control"
+grupos = ["control"]
+titulo = "Im Frühling D 882 (primera estrofa)"
+compositor = "F. Schubert"
+ly = "repertorio/temas/schubert-im-fruhling.ly"
+tonalidad = "sol mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 6
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 4 (anacrusa)–10, la voz"
+fuente = "Mutopia, Im Frühling D 882: https://www.mutopiaproject.org/ftp/SchubertF/D882/SchubertF-D882_ImFruehling/SchubertF-D882_ImFruehling.ly"
+verificado = true
+notas = "La anacrusa final del c. 10 se cambia por un silencio."
+
+[[pieza]]
+id = "schubert-marcha-militar-2"
+grupo = "control"
+grupos = ["control"]
+titulo = "Marcha militar D 733 n.º 2 (comienzo)"
+compositor = "F. Schubert"
+ly = "repertorio/temas/schubert-marcha-militar-2.ly"
+tonalidad = "sol mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = -1  # transporte de octava respecto de la fuente
+origen = "c. 1–8, primo, mano derecha (nota más aguda)"
+fuente = "Mutopia, Trois Marches militaires D 733 n.º 2: https://www.mutopiaproject.org/ftp/SchubertF/D733/SchubertF-D733-2-TroisMarches/SchubertF-D733-2-TroisMarches.ly"
+verificado = true
+notas = "Una 8.ª abajo. Sin trinos."
+
+[[pieza]]
+id = "bach-loure-bwv1006"
+grupo = "control"
+grupos = ["control"]
+titulo = "Partita para violín n.º 3 BWV 1006, Loure (comienzo)"
+compositor = "J. S. Bach"
+ly = "repertorio/temas/bach-loure-bwv1006.ly"
+tonalidad = "mi mayor"
+compas = "6/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 4
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "anacrusa + c. 1–4 (la fuente numera la anacrusa como c. 1), voz superior"
+fuente = "Mutopia, BWV 1006 – Loure: https://www.mutopiaproject.org/ftp/BachJS/BWV1006/bwv-1006_2/bwv-1006_2.ly"
+verificado = true
+notas = "Sin trinos; la anacrusa final del c. 5 se cambia por un silencio."
+
+[[pieza]]
+id = "bach-minueto-anh118"
+grupo = "control"
+grupos = ["control"]
+titulo = "Minueto en si bemol BWV Anh. 118 (Cuaderno de Anna Magdalena Bach)"
+compositor = "Anónimo (atrib. J. S. Bach)"
+ly = "repertorio/temas/bach-minueto-anh118.ly"
+tonalidad = "si bemol mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 (1.ª casilla), mano derecha"
+fuente = "Mutopia, Minuet in B-flat major BWV Anh. 118: https://www.mutopiaproject.org/ftp/BachJS/BWVAnh118/BWV-118/BWV-118.ly"
+verificado = true
+notas = "Sin las apoyaturas."
+
+[[pieza]]
+id = "schumann-gluckes-genug"
+grupo = "control"
+grupos = ["control"]
+titulo = "Escenas de niños op. 15 n.º 5, «Glückes genug»"
+compositor = "R. Schumann"
+ly = "repertorio/temas/schumann-gluckes-genug.ly"
+tonalidad = "re mayor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, voz superior"
+fuente = "Mutopia, Kinderscenen – Glückes genug: https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No05/SchumannOp15No05.ly"
+verificado = true
+notas = "La anacrusa final del c. 8 se cambia por un silencio."
+
+[[pieza]]
+id = "chopin-nocturno-9-3"
+grupo = "control"
+grupos = ["control"]
+titulo = "Nocturno op. 9 n.º 3 (comienzo)"
+compositor = "F. Chopin"
+ly = "repertorio/temas/chopin-nocturno-9-3.ly"
+tonalidad = "si mayor"
+compas = "6/8"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, mano derecha"
+fuente = "Mutopia, Nocturne No. 3 op. 9: https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n3/chopin_nocturne_op9_n3.ly"
+verificado = true
+notas = "8 compases de 6/8 (= 4 de 12/8, como el op. 9 n.º 2)."
+
+[[pieza]]
+id = "vivaldi-verano-i"
+grupo = "control"
+grupos = ["control"]
+titulo = "El verano RV 315, I. Allegro non molto (comienzo)"
+compositor = "A. Vivaldi"
+ly = "repertorio/temas/vivaldi-verano-i.ly"
+tonalidad = "sol menor"
+compas = "3/8"
+pulso = "8"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 20
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–20, violín 1"
+fuente = "Mutopia, Le quattro stagioni, L'estate, violín 1, copia del repositorio (repertorio/fuentes/vivaldi-verano/summer-lys/summer1a.ly)"
+verificado = true
+
+[[pieza]]
+id = "grieg-troldtog"
+grupo = "control"
+grupos = ["control"]
+titulo = "Piezas líricas op. 54 n.º 3, «Troldtog»: sección central"
+compositor = "E. Grieg"
+ly = "repertorio/temas/grieg-troldtog.ly"
+tonalidad = "re mayor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 16
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 71–86, voz superior"
+fuente = "Mutopia, Troldtog op. 54 n.º 3: https://www.mutopiaproject.org/ftp/GriegE/O54/Troldtog/Troldtog.ly"
+verificado = true
+notas = "Episodio central (la frase se repite una 8.ª abajo). Sin las notas de adorno."
+
+[[pieza]]
+id = "bizet-entreacto-ii"
+grupo = "control"
+grupos = ["control"]
+titulo = "Carmen, entreacto del acto II («Les dragons d'Alcala»)"
+compositor = "G. Bizet"
+ly = "repertorio/temas/bizet-entreacto-ii.ly"
+tonalidad = "sol menor"
+compas = "2/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 1  # transporte de octava respecto de la fuente
+origen = "c. 1–8, voz superior"
+fuente = "Mutopia, Carmen – Entr'acte, reducción para piano: https://www.mutopiaproject.org/ftp/BizetG/actii/actii.ly"
+verificado = true
+notas = "Una 8.ª arriba (la fuente lo escribe en clave de fa, como el fagot)."
+
+[[pieza]]
+id = "verdi-traviata-valzer"
+grupo = "control"
+grupos = ["control"]
+titulo = "La traviata, n.º 3: vals de la banda (comienzo)"
+compositor = "G. Verdi"
+ly = "repertorio/temas/verdi-traviata-valzer.ly"
+tonalidad = "mi bemol mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 16
+anacrusa = false
+octavas = -1  # transporte de octava respecto de la fuente
+origen = "c. 17–32, voz superior"
+fuente = "Mutopia, La Traviata – N3 Valzer e duetto, transcripción para piano: https://www.mutopiaproject.org/ftp/VerdiG/Traviata_03/Traviata_03.ly"
+verificado = true
+notas = "Una 8.ª abajo. Sin acciaccaturas ni trinos."
+
+[[pieza]]
+id = "verdi-traviata-stretta"
+grupo = "control"
+grupos = ["control"]
+titulo = "La traviata, n.º 4: Stretta dell'introduzione (comienzo)"
+compositor = "G. Verdi"
+ly = "repertorio/temas/verdi-traviata-stretta.ly"
+tonalidad = "la bemol mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = -1  # transporte de octava respecto de la fuente
+origen = "c. 3–10, voz superior"
+fuente = "Mutopia, La Traviata – N4 Stretta dell'introduzione, transcripción para piano: https://www.mutopiaproject.org/ftp/VerdiG/Traviata_04/Traviata_04.ly"
+verificado = true
+notas = "Una 8.ª abajo. Sin trinos ni apoyaturas; las dos corcheas finales del c. 10 (paso al acompañamiento) se cambian por un silencio."
+
+[[pieza]]
+id = "pachelbel-giga"
+grupo = "control"
+grupos = ["control"]
+titulo = "Giga para 3 violines y bajo (entrada del violín 1)"
+compositor = "J. Pachelbel"
+ly = "repertorio/temas/pachelbel-giga.ly"
+tonalidad = "re mayor"
+compas = "12/8"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 4
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 3–6, violín 1"
+fuente = "Mutopia, Gigue, violín 1: https://www.mutopiaproject.org/ftp/PachelbelJ/PachelbelGigue/PachelbelGigue-lys.zip"
+verificado = true
+notas = "4 compases de 12/8 (= 8 de 6/8). Los dos mi de los c. 5–6 van sin ligadura, como en la fuente."
+
+[[pieza]]
+id = "haydn-op76-3-minueto"
+grupo = "control"
+grupos = ["control"]
+titulo = "Cuarteto op. 76 n.º 3, III. Menuetto (comienzo)"
+compositor = "F. J. Haydn"
+ly = "repertorio/temas/haydn-op76-3-minueto.ly"
+tonalidad = "do mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 12
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–12 con la anacrusa, violín 1"
+fuente = "Mutopia, String Quartet op. 76 n.º 3, III, violín 1: https://www.mutopiaproject.org/ftp/HaydnFJ/O76/op76-n3/op76-n3-lys.zip"
+verificado = true
+notas = "Sin los adornos; la anacrusa final del c. 12 se cambia por un silencio."
+
+[[pieza]]
+id = "saint-saens-romance-op36"
+grupo = "control"
+grupos = ["control"]
+titulo = "Romance op. 36 para trompa y piano (comienzo)"
+compositor = "C. Saint-Saëns"
+ly = "repertorio/temas/saint-saens-romance-op36.ly"
+tonalidad = "fa mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 1  # transporte de octava respecto de la fuente
+origen = "c. 3–10, trompa"
+fuente = "Mutopia, Romance op. 36, parte de trompa en fa: https://www.mutopiaproject.org/ftp/Saint-SaensC/O36/SaintSaensRomance/SaintSaensRomance-lys.zip"
+verificado = true
+notas = "En sonido real (la trompa en fa suena una 5.ª abajo) y una 8.ª arriba."
+
+[[pieza]]
+id = "satie-gimnopedia-2"
+grupo = "control"
+grupos = ["control"]
+titulo = "Gymnopédie n.º 2"
+compositor = "E. Satie"
+ly = "repertorio/temas/satie-gimnopedia-2.ly"
+tonalidad = "do mayor"
+compas = "3/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = false
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 5–12, voz superior"
+fuente = "Mutopia, Gymnopédie No. 2: https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_2/gymnopedie_2.ly"
+verificado = true
+notas = "Armadura sin alteraciones (la fuente la escribe como la menor); armonía modal, la frase cierra en do."
+
+[[pieza]]
+id = "handel-gavota-aylesford"
+grupo = "control"
+grupos = ["control"]
+titulo = "Gavota en sol (piezas Aylesford)"
+compositor = "G. F. Händel"
+ly = "repertorio/temas/handel-gavota-aylesford.ly"
+tonalidad = "sol mayor"
+compas = "4/4"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+compases_tema = 8
+anacrusa = true
+octavas = 0  # transporte de octava respecto de la fuente
+origen = "c. 1–8 con la anacrusa, voz superior"
+fuente = "Mutopia, Gavotte (Aylesford Pieces): https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/03-gavotte/03-gavotte.ly"
+verificado = true

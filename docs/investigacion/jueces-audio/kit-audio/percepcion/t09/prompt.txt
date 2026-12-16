@@ -1,0 +1,3 @@
+Escucha el audio @s1.mp3 . Es una sola línea de notas. ¿Cómo es su contorno de altura: «sube» (cada nota más aguda), «baja» (cada nota más grave) o «arco» (sube y luego baja)?
+
+Responde solo con una línea JSON: {"respuesta": "<una de las opciones>", "como_lo_sabes": "<una frase>", "pude_oir_el_audio": true|false}. Si no puedes oír el audio de verdad, dilo con pude_oir_el_audio = false y no adivines.

@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve en compás ternario (aire de vals lento/romanza) para violín solo y piano, de algo más de tres minutos. Forma: introducción de piano en modo menor (00:00–00:07); sección A en menor (00:07–00:36) en dos frases balanceadas (00:07–00:21 y 00:21–00:36); episodio variado con violín en pizzicato (00:36–00:51); transición modulante de notas largas con arco (00:51–01:01); sección B contrastante en tonalidad mayor luminosa (01:01–01:34); retransición sobre nota tenida (01:34–01:42) y regreso de A (01:42–02:04), que al volver omite el episodio de pizzicato y enlaza directamente hacia una sección culminante en el modo mayor paralelo (02:04–02:38); coda (02:38–03:08) con acordes rítmicos staccato del piano (02:38–02:46), cierre melódico del violín (02:46–02:54), cita literal del motivo introductorio del piano (02:54–03:00) y nota larga sostenida del violín que se apaga (03:00–03:08). Melodía principal: motivo lírico y quejumbroso de notas vecinas descendentes/oscilantes que asciende en arco expresivo, con una primera cima moderada hacia 00:29 y la cima absoluta de la obra en el registro agudo durante la sección en mayor paralelo hacia 02:24–02:30. Bajo y acompañamiento: el bajo no se queda fijo, sino que camina con clara dirección armónica (especialmente audible en el episodio en pizzicato de 00:36–00:51 y en la progresión de 02:04–02:35); el acompañamiento del piano cambia de acordes de vals en A (00:07) a figuración más continua con bajo caminante en 00:36, arpegios fluidos y ligados en B (01:01), acordes más llenos y resonantes en el clímax (02:04) y bloque rítmico picado en la coda (02:38). Contraste: hay cambio real de tonalidad/modo (menor nostálgico en A, mayor cálido lejano en B, mayor paralelo brillante en el clímax), textura (arco, pizzicato, arpegios, acordes plenos y staccato) y registro, manteniendo el pulso ternario general. Clímax: se prepara mediante la reentrada de A (01:42) y un impulso ascendente rápido del violín en 02:04–02:06, construyéndose en oleadas secuenciales en registro alto hasta culminar en 02:24–02:30 y resolver en 02:35–02:38. Composición vs. producción: la escritura es melódica, bien estructurada y expresiva, pero la producción suena claramente a instrumentos virtuales/MIDI (violín con timbre algo nasal y vibrato uniforme, transiciones rígidas de arco, piano digital limpio) con mezcla equilibrada y reverberación artificial moderada.",
+    "B": "Escuchada de principio a fin, B es exactamente la misma música y suena idéntica a A también en interpretación y producción: misma introducción de piano en 3/4 menor (00:00–00:07), misma sección A con el motivo lírico oscilante del violín en dos frases (00:07–00:21 y 00:21–00:36), mismo episodio en pizzicato con bajo caminante (00:36–00:51), transición con arco (00:51–01:01), sección B cantabile en mayor con arpegios fluidos del piano (01:01–01:34), retransición (01:34–01:42) y retorno de A (01:42–02:04) que enlaza sin pizzicato con el ascenso al clímax en mayor paralelo (02:04–02:38, cima aguda en 02:24–02:30), y misma coda (02:38–03:08) con acordes staccato, frase descendente del violín, recuerdo del motivo inicial del piano (02:54–03:00) y nota final sostenida en fade-out. En producción presenta el mismo sonido de librería/MIDI para violín y piano, el mismo balance, sala y dinámicas que A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–03:08 — No se perciben diferencias audibles entre A y B ni en composición (notas, armonía, forma, articulación) ni en producción (timbre de violín y piano, vibrato, reverberación, tempo o mezcla); suenan como la misma grabación."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:07 — Introducción de piano en 3/4 menor que establece el pulso y regresará como marco formal en 02:54.",
+      "00:07–00:36 — Exposición de la melodía principal en el violín sobre acompañamiento de vals; motivo reconocible dividido en dos frases.",
+      "00:36–00:51 — Cambio de textura a pizzicato en el violín con bajo del piano en movimiento direccional.",
+      "00:51–01:01 — Transición de notas largas con arco que modula suavemente hacia una tonalidad mayor contrastante.",
+      "01:01–01:34 — Sección B en modo mayor luminoso; el piano cambia a arpegios continuos y la línea del violín se ensancha en estilo cantabile.",
+      "01:34–02:04 — Nota tenida de preparación y regreso del tema A en menor, que omite el pizzicato para impulsar la forma hacia adelante.",
+      "02:04–02:38 — Impulso ascendente hacia el modo mayor paralelo, acompañamiento más denso y clímax en el registro más agudo del violín (02:24–02:30).",
+      "02:38–03:08 — Coda con contraste rítmico staccato en el piano, reaparición del motivo de la intro (02:54) y nota larga final desvanecida."
+    ],
+    "B": [
+      "00:00–00:07 — Misma introducción de piano en 3/4 menor con idéntico timbre digital y reverberación.",
+      "00:07–00:36 — Misma exposición del tema principal del violín, fraseo y acompañamiento de vals.",
+      "00:36–00:51 — Mismo episodio en pizzicato con bajo direccional en el piano.",
+      "00:51–01:01 — Misma transición con arco y vibrato uniforme hacia el cambio tonal.",
+      "01:01–01:34 — Misma sección B en mayor con arpegios fluidos en el piano y melodía cantabile.",
+      "01:34–02:04 — Misma retransición y retorno del tema A en menor.",
+      "02:04–02:38 — Mismo paso al mayor paralelo y clímax agudo en 02:24–02:30.",
+      "02:38–03:08 — Misma coda rítmica, recuerdo de la introducción (02:54) y nota final sostenida en fade-out."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

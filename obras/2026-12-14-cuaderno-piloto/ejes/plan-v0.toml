@@ -1,0 +1,62 @@
+# Experimento de los ejes de riqueza: v0, la referencia (el candidato c10 tal cual).
+# Validar:  python herramientas/validar_plan.py obras/2026-12-14-cuaderno-piloto/ejes/plan-v0.toml
+# Informe:  docs/investigacion/ejes-de-riqueza.md
+
+[obra]
+titulo = "Ejes de riqueza: v0 (referencia)"
+slug = "ejes-v0"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "mi bemol mayor"
+compas = "4/4"
+tempo = 66
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 0.48
+compases_totales = 8                 # 0,48 × 66 ÷ 4 = 7,9
+recurso_firma = "La célula de notas repetidas (negra, dos corcheas, negra) del candidato c10"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una romanza tranquila de violín, a media voz"
+narrativa = """
+El candidato c10 del cuaderno piloto, sin cambios: período de 8 compases (antecedente con
+semicadencia y consecuente con cadencia perfecta). Es la referencia del experimento.
+"""
+
+[motivo]
+descripcion = "Notas repetidas: negra y dos corcheas en la misma altura, y una negra o una blanca que salta o cae una 3.ª"
+ritmo = "negra, corchea, corchea, negra (negra)"
+
+[climax]
+compas = 6
+descripcion = "Do6 sobre el IV del c. 6, en mf"
+
+[[secciones]]
+id = "Antecedente"
+funcion = "antecedente: idea básica (2) + idea contrastante (2) → SC"
+inicio = 1
+fin = 4
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | V6 | vi | SC:V"
+# bajo: Mi♭ Si♭ | Re Si♭ | Do Sol | Si♭ Re
+melodia = "violin"
+textura = "piano: acordes en negras repetidas (m.d.), bajo en blancas (m.i.)"
+dinamica = "p (violín), pp (piano)"
+
+[[secciones]]
+id = "Consecuente"
+funcion = "consecuente: vuelve la idea básica → CAP"
+inicio = 5
+fin = 8
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I | V43/IV IV | ii65 V7 | CAP:I"
+# bajo: Mi♭ Si♭ | Si♭ La♭ | La♭ Si♭ | Mi♭
+melodia = "violin"
+textura = "la misma fórmula del antecedente"
+dinamica = "regulador hacia la cima (c. 6, mf); p en la cadencia"

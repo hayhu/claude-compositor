@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano con forma ternaria (Intro–A–B–A') y producción sintética/MIDI (vibrato uniforme, dinámica mecánica y reverberación ligera). 1) Forma: introducción de piano solo (00:00–00:06); sección A en dos frases (00:06–00:17 y 00:17–00:27), interludio de piano (00:27–00:33) y continuación/puente (00:33–00:46); sección central B lírica (00:46–01:24); regreso literal de A' en 01:24–01:42 sin cambios en la melodía ni en la textura, terminando con un corte abrupto alrededor de 01:42 antes de un cierre conclusivo pleno. 2) Melodía principal: entra en 00:06 en do menor con un motivo oscilante y melancólico de inflexión cromática; en la segunda frase asciende hasta su cima local en 00:22–00:24 y vuelve a alcanzar un pico agudo en la continuación (00:39–00:40). 3) Bajo y acompañamiento: en A el piano mantiene un patrón rítmico picado y sincopado con un bajo que camina con dirección armónica clara (y asciende con empuje en el interludio de 00:27–00:33); en B (00:46) el acompañamiento cambia por completo a arpegios ligados y fluidos con bajo direccional. 4) Contraste: cambio real de tonalidad (de do menor a mi menor en 00:46, mediante una nota pivote tenida en 00:43–00:46), de textura (de acordes picados a arpegios continuos), de ritmo/carácter (de rítmico-danzable a cantabile) y de registro interno en B (exposición media en 00:46–00:57 y repetición una octava más grave en 00:57–01:08). 5) Clímax: se prepara bajando al registro grave (00:57–01:08) y ascendiendo luego en secuencia desde 01:08, alcanzando la cima expresiva principal entre 01:15 y 01:19, seguida de una retransición cromática (01:19–01:24) que desemboca en A'.",
+    "B": "Es la misma composición que A (idénticas notas, armonía, forma ABA, cambios de textura y registro), pero transportada un tono entero más agudo (re menor en A y fa sostenido menor en B) y con un tempo muy levemente más pausado (aproximadamente un segundo de desfase acumulado hacia el final). Presenta la misma producción sintética/MIDI de violín y piano, aunque la tesitura más alta hace que el violín suene ligeramente más brillante e incisivo en los agudos y algo menos oscuro en el pasaje grave. 1) Forma: intro de piano (00:00–00:06), sección A (00:06–00:27), interludio de piano (00:27–00:34), puente de A (00:34–00:47), sección B (00:47–01:25) y reexposición literal de A' (01:25–01:43), con el mismo corte abrupto al final. 2) Melodía principal: mismo motivo oscilante cromático desde 00:06 (un tono más alto), cima de A en 00:22–00:24 y pico del puente en 00:40. 3) Bajo y acompañamiento: idéntico acompañamiento rítmico picado con bajo en movimiento en A, interludio impulsivo en 00:27–00:34 y cambio a arpegios fluidos y ligados en B (00:47). 4) Contraste: mismo salto tonal de tercera mayor ascendente en 00:47 tras la nota sostenida (00:44–00:47), mismo giro hacia el carácter cantabile y misma repetición a la octava grave en 00:58–01:09. 5) Clímax: preparado igualmente tras la bajada de registro (00:58–01:09) mediante el ascenso secuencial (01:09–01:16) hasta la cima en 01:16–01:20 y la retransición en 01:20–01:25 hacia el retorno literal de A'."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–01:43 — B está transportada un tono entero (dos semitonos) más arriba que A en toda la pieza (re menor / fa sostenido menor frente a do menor / mi menor en A).",
+    "00:22–00:24, 00:40 y 01:16–01:20 — Por la transposición al agudo, el violín en B suena ligeramente más brillante e incisivo en los picos, mientras en A suena algo más oscuro en el pasaje a la octava grave (00:57 vs 00:58).",
+    "00:28–01:43 — B avanza con un tempo mínimamente más pausado que A (acumula en torno a 1 segundo de diferencia hacia el final), sin cambios en las notas, la forma ni el arreglo."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 3,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 3,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:06 — Introducción rítmica de piano que fija pulso y tonalidad menor.",
+      "00:06–00:27 — Tema principal de perfil melancólico y cromático con cima local en 00:22–00:24.",
+      "00:27–00:33 — Interludio de piano con bajo ascendente que rompe la simetría y empuja al puente.",
+      "00:43–00:46 — Nota sostenida de enlace que prepara la modulación a la sección B.",
+      "00:46–01:08 — Contraste real en B (nueva tonalidad, arpegios ligados y repetición una octava más grave en 00:57).",
+      "01:08–01:24 — Ascenso secuencial hacia el clímax (01:15–01:19) y retransición cromática.",
+      "01:24–01:42 — Reexposición literal de A sin desarrollo adicional y corte abrupto al final."
+    ],
+    "B": [
+      "00:00–00:06 — Misma introducción rítmica de piano, un tono más agudo que A.",
+      "00:06–00:27 — Mismo tema principal con cima local en 00:22–00:24.",
+      "00:27–00:34 — Mismo interludio rítmico de piano con bajo en ascenso.",
+      "00:44–00:47 — Misma nota pivote tenida hacia la sección central.",
+      "00:47–01:09 — Mismo contraste de tonalidad, textura arpegiada y repetición a la octava grave en 00:58.",
+      "01:09–01:25 — Misma preparación secuencial, clímax principal (01:16–01:20) y retransición.",
+      "01:25–01:43 — Mismo regreso literal de A sin variación y mismo final cortado abruptamente."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

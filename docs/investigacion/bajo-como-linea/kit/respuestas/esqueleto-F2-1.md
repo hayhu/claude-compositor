@@ -1,0 +1,4 @@
+Mejor: B
+Confianza: 4
+Por qué: En B el bajo es una línea con dirección. Va B1–F#2 | D#2–E2 | D2–F#2 | B1–E2 en los c. 1–4, con el cromatismo D#–E (V7/V → V) en el c. 2 y el D natural del c. 3 que lo colorea. Luego baja E2–F#2 | B1–F#1 | G2–F#2 | E2 y tonicaliza la menor sobre F# en los c. 5–7: cada pulso cambia de armonía y la melodía queda bien sostenida. En A, el bajo oscila sin rumbo (E3–G#3, A3–E3) en un registro de tenor que se empasta con la mano derecha (c. 1–4). Además, el acorde [B#3 D#4] de los c. 2 y 4 no resuelve adonde apunta. Y en los c. 5–8 un pedal de A2 bajo un mismo [C#3 E3] ignora la armonía que pide la melodía (G4–E4, D4–B3): cuatro compases inmóviles y graves. A B le resta algo que el final del c. 8 quede en A/E (6/4) y no en un acorde en estado fundamental.
+¿Reconoces alguna?: ninguna

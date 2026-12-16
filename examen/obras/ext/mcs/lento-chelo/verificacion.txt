@@ -1,0 +1,19 @@
+1. sintaxis: music21 lee 3 partes (se esperan 3)
+2. suma de form[].bars = 42 (Intro 2, A 16, B 12, A2 8, Outro 4)
+   start_bar encadenados: sí
+   cello: 42 compases; compases que no duran 3.0 negras: ninguno
+   piano-der: 42 compases; compases que no duran 3.0 negras: ninguno
+   piano-izq: 42 compases; compases que no duran 3.0 negras: ninguno
+   cifrados en el ABC: 71; en la spec: 71
+   cifrado del ABC == harmony_letters (letra y sitio): sí
+   letras -> grados (tabla propia): todo coincide
+   matices de cello: 17
+   matices de piano-der: 11
+   matices de piano-izq: 9
+   notas por parte: cello=115, piano-der=199, piano-izq=196
+   ámbito de cello: D3–D5
+   ámbito de piano-der: E3–G5
+   ámbito de piano-izq: B-1–C#4
+3. render mínimo: mcs-lento-chelo.mid escrito
+3. render mínimo: mcs-lento-chelo.musicxml escrito
+RESULTADO: 0 fallos

@@ -1,0 +1,272 @@
+[
+ {
+  "obra": "rondo",
+  "variante": "original",
+  "n": 449,
+  "pir": 31.653466213748686,
+  "pir_media": 0.07049769758073204,
+  "ic_media": 3.0208339782694407,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "rondo",
+  "variante": "F1-regresos-literales",
+  "n": 425,
+  "pir": 63.445696396832815,
+  "pir_media": 0.14928399152195956,
+  "ic_media": 2.9653851679285768,
+  "d_pir": 31.79223018308413,
+  "d_ic_media": -0.05544881034086391
+ },
+ {
+  "obra": "rondo",
+  "variante": "F2-climax-plano",
+  "n": 449,
+  "pir": 31.653466213748686,
+  "pir_media": 0.07049769758073204,
+  "ic_media": 3.0208339782694407,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "rondo",
+  "variante": "F4-b-ritmo-de-a",
+  "n": 449,
+  "pir": 31.653466213748686,
+  "pir_media": 0.07049769758073204,
+  "ic_media": 3.0208339782694407,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "rondo",
+  "variante": "F3-bajo-clavado",
+  "n": 448,
+  "pir": 23.489226034692724,
+  "pir_media": 0.0524313081131534,
+  "ic_media": 2.561101355928489,
+  "d_pir": -8.164240179055962,
+  "d_ic_media": -0.45973262234095147
+ },
+ {
+  "obra": "rondo",
+  "variante": "F5-acomp-arpegiado",
+  "n": 543,
+  "pir": 30.2761156576778,
+  "pir_media": 0.05575711907491308,
+  "ic_media": 2.737638659357317,
+  "d_pir": -1.377350556070887,
+  "d_ic_media": -0.28319531891212346
+ },
+ {
+  "obra": "rondo",
+  "variante": "S1-transporte",
+  "n": 449,
+  "pir": 31.653466213748686,
+  "pir_media": 0.07049769758073204,
+  "ic_media": 3.0208339782694407,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "rondo",
+  "variante": "S2-ligaduras-partidas",
+  "n": 449,
+  "pir": 31.653466213748686,
+  "pir_media": 0.07049769758073204,
+  "ic_media": 3.0208339782694407,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "rondo",
+  "variante": "S3-enarmonia",
+  "n": 449,
+  "pir": 31.653466213748686,
+  "pir_media": 0.07049769758073204,
+  "ic_media": 3.0208339782694407,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "tarantela",
+  "variante": "original",
+  "n": 579,
+  "pir": 94.95637643825637,
+  "pir_media": 0.16400065015242896,
+  "ic_media": 2.603368011735943,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "tarantela",
+  "variante": "F1-regresos-literales",
+  "n": 586,
+  "pir": 107.2312285980385,
+  "pir_media": 0.18298844470655035,
+  "ic_media": 2.6145848044431146,
+  "d_pir": 12.274852159782128,
+  "d_ic_media": 0.011216792707171575
+ },
+ {
+  "obra": "tarantela",
+  "variante": "F2-climax-plano",
+  "n": 579,
+  "pir": 94.95637643825637,
+  "pir_media": 0.16400065015242896,
+  "ic_media": 2.603368011735943,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "tarantela",
+  "variante": "F4-b-ritmo-de-a",
+  "n": 579,
+  "pir": 94.95637643825637,
+  "pir_media": 0.16400065015242896,
+  "ic_media": 2.603368011735943,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "tarantela",
+  "variante": "F3-bajo-clavado",
+  "n": 560,
+  "pir": 76.81428266751864,
+  "pir_media": 0.1371683619062833,
+  "ic_media": 2.5586964089295687,
+  "d_pir": -18.14209377073773,
+  "d_ic_media": -0.04467160280637428
+ },
+ {
+  "obra": "tarantela",
+  "variante": "F5-acomp-arpegiado",
+  "n": 735,
+  "pir": 118.22502122050517,
+  "pir_media": 0.16085036900749003,
+  "ic_media": 2.3657963574454834,
+  "d_pir": 23.2686447822488,
+  "d_ic_media": -0.23757165429045957
+ },
+ {
+  "obra": "tarantela",
+  "variante": "S1-transporte",
+  "n": 579,
+  "pir": 94.95637643825637,
+  "pir_media": 0.16400065015242896,
+  "ic_media": 2.603368011735943,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "tarantela",
+  "variante": "S2-ligaduras-partidas",
+  "n": 579,
+  "pir": 94.95637643825637,
+  "pir_media": 0.16400065015242896,
+  "ic_media": 2.603368011735943,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "tarantela",
+  "variante": "S3-enarmonia",
+  "n": 579,
+  "pir": 94.95637643825637,
+  "pir_media": 0.16400065015242896,
+  "ic_media": 2.603368011735943,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "vals4",
+  "variante": "original",
+  "n": 222,
+  "pir": 86.26784229707305,
+  "pir_media": 0.38859388422104973,
+  "ic_media": 3.1953373824824527,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "vals4",
+  "variante": "F1-regresos-literales",
+  "n": 217,
+  "pir": 77.91703284803452,
+  "pir_media": 0.35906466750246324,
+  "ic_media": 3.2195300664865383,
+  "d_pir": -8.350809449038522,
+  "d_ic_media": 0.024192684004085585
+ },
+ {
+  "obra": "vals4",
+  "variante": "F2-climax-plano",
+  "n": 222,
+  "pir": 86.26784229707305,
+  "pir_media": 0.38859388422104973,
+  "ic_media": 3.1953373824824527,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "vals4",
+  "variante": "F4-b-ritmo-de-a",
+  "n": 222,
+  "pir": 86.26784229707305,
+  "pir_media": 0.38859388422104973,
+  "ic_media": 3.1953373824824527,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "vals4",
+  "variante": "F3-bajo-clavado",
+  "n": 235,
+  "pir": 57.39450734433775,
+  "pir_media": 0.24423194614611807,
+  "ic_media": 3.300874656205331,
+  "d_pir": -28.8733349527353,
+  "d_ic_media": 0.10553727372287813
+ },
+ {
+  "obra": "vals4",
+  "variante": "F5-acomp-arpegiado",
+  "n": 361,
+  "pir": 92.94529055844049,
+  "pir_media": 0.25746617883224515,
+  "ic_media": 2.9257263135713365,
+  "d_pir": 6.677448261367445,
+  "d_ic_media": -0.2696110689111162
+ },
+ {
+  "obra": "vals4",
+  "variante": "S1-transporte",
+  "n": 222,
+  "pir": 86.26784229707305,
+  "pir_media": 0.38859388422104973,
+  "ic_media": 3.1953373824824527,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "vals4",
+  "variante": "S2-ligaduras-partidas",
+  "n": 222,
+  "pir": 86.26784229707305,
+  "pir_media": 0.38859388422104973,
+  "ic_media": 3.1953373824824527,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ },
+ {
+  "obra": "vals4",
+  "variante": "S3-enarmonia",
+  "n": 222,
+  "pir": 86.26784229707305,
+  "pir_media": 0.38859388422104973,
+  "ic_media": 3.1953373824824527,
+  "d_pir": 0.0,
+  "d_ic_media": 0.0
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "encargo": "revision",
+  "ronda": "R-romanza-v4-v7",
+  "par": "P16/o1",
+  "orden": 1,
+  "A": "ok:Romanza en sol v7",
+  "B": "no:Romanza en sol v4",
+  "q": "g01",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P16-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-romanza-v4-v7",
+  "par": "P16/o2",
+  "orden": 2,
+  "A": "no:Romanza en sol v4",
+  "B": "ok:Romanza en sol v7",
+  "q": "g02",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P16-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-largo6-dvorak4",
+  "par": "P22/o1",
+  "orden": 1,
+  "A": "no:Dvořák, op. 75 n.º 4, Larghetto (entera)",
+  "B": "ok:Largo en do v6 (final)",
+  "q": "g03",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P22-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-largo6-dvorak4",
+  "par": "P22/o2",
+  "orden": 2,
+  "A": "ok:Largo en do v6 (final)",
+  "B": "no:Dvořák, op. 75 n.º 4, Larghetto (entera)",
+  "q": "g04",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P22-o2"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-romanza-v1-v10",
+  "par": "P25/o1",
+  "orden": 1,
+  "A": "no:Romanza en sol v1",
+  "B": "ok:Romanza en sol v10 (final)",
+  "q": "g05",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P25-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-romanza-v1-v10",
+  "par": "P25/o2",
+  "orden": 2,
+  "A": "ok:Romanza en sol v10 (final)",
+  "B": "no:Romanza en sol v1",
+  "q": "g06",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P25-o2"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-csardas-v2-v1",
+  "par": "P27/o1",
+  "orden": 1,
+  "A": "ok:Csárdás v1 (final, e7684ac)",
+  "B": "no:Csárdás, versión anterior a la ronda 2",
+  "q": "g07",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P27-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-csardas-v2-v1",
+  "par": "P27/o2",
+  "orden": 2,
+  "A": "no:Csárdás, versión anterior a la ronda 2",
+  "B": "ok:Csárdás v1 (final, e7684ac)",
+  "q": "g08",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P27-o2"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-largo-v31-v6",
+  "par": "P40/o1",
+  "orden": 1,
+  "A": "no:Largo en do v3.1",
+  "B": "ok:Largo en do v6 (final)",
+  "q": "g09",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P40-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-largo-v31-v6",
+  "par": "P40/o2",
+  "orden": 2,
+  "A": "ok:Largo en do v6 (final)",
+  "B": "no:Largo en do v3.1",
+  "q": "g10",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P40-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-envela-primeraluz",
+  "par": "P41/o1",
+  "orden": 1,
+  "A": "ok:Romanza «En vela»",
+  "B": "no:Intermezzo «Primera luz»",
+  "q": "g11",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P41-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-envela-primeraluz",
+  "par": "P41/o2",
+  "orden": 2,
+  "A": "no:Intermezzo «Primera luz»",
+  "B": "ok:Romanza «En vela»",
+  "q": "g12",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P41-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-envela-caminoalto",
+  "par": "P47/o1",
+  "orden": 1,
+  "A": "ok:Romanza «En vela»",
+  "B": "no:Lamento «El camino alto»",
+  "q": "g13",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P47-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-envela-caminoalto",
+  "par": "P47/o2",
+  "orden": 2,
+  "A": "no:Lamento «El camino alto»",
+  "B": "ok:Romanza «En vela»",
+  "q": "g14",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P47-o2"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-largo-v4-v5",
+  "par": "P48/o1",
+  "orden": 1,
+  "A": "no:Largo en do v4",
+  "B": "ok:Largo en do v5",
+  "q": "g15",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P48-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-largo-v4-v5",
+  "par": "P48/o2",
+  "orden": 2,
+  "A": "ok:Largo en do v5",
+  "B": "no:Largo en do v4",
+  "q": "g16",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P48-o2"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-arioso-v1-fin",
+  "par": "P51/o1",
+  "orden": 1,
+  "A": "ok:Arioso en re v3.2 (final)",
+  "B": "no:Arioso en re v1",
+  "q": "g17",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P51-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-arioso-v1-fin",
+  "par": "P51/o2",
+  "orden": 2,
+  "A": "no:Arioso en re v1",
+  "B": "ok:Arioso en re v3.2 (final)",
+  "q": "g18",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P51-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-vivaldi-largo31",
+  "par": "P56/o1",
+  "orden": 1,
+  "A": "no:Largo en do v3.1",
+  "B": "ok:Vivaldi, RV 356, Largo, arr. Nachéz",
+  "q": "g19",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P56-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-vivaldi-largo31",
+  "par": "P56/o2",
+  "orden": 2,
+  "A": "ok:Vivaldi, RV 356, Largo, arr. Nachéz",
+  "B": "no:Largo en do v3.1",
+  "q": "g20",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P56-o2"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-largo-v1-v6",
+  "par": "P66/o1",
+  "orden": 1,
+  "A": "no:Largo en do v1",
+  "B": "ok:Largo en do v6 (final)",
+  "q": "g21",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P66-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-largo-v1-v6",
+  "par": "P66/o2",
+  "orden": 2,
+  "A": "ok:Largo en do v6 (final)",
+  "B": "no:Largo en do v1",
+  "q": "g22",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P66-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-lb02-lb01",
+  "par": "P70/o1",
+  "orden": 1,
+  "A": "ok:lb02, Canción (línea base)",
+  "B": "no:lb01, Elegía (línea base)",
+  "q": "g23",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P70-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-lb02-lb01",
+  "par": "P70/o2",
+  "orden": 2,
+  "A": "no:lb01, Elegía (línea base)",
+  "B": "ok:lb02, Canción (línea base)",
+  "q": "g24",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P70-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-rondo-tarantela",
+  "par": "P78/o1",
+  "orden": 1,
+  "A": "ok:Rondó brillante (final)",
+  "B": "no:Tarantela en mi menor",
+  "q": "g25",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P78-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-rondo-tarantela",
+  "par": "P78/o2",
+  "orden": 2,
+  "A": "no:Tarantela en mi menor",
+  "B": "ok:Rondó brillante (final)",
+  "q": "g26",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P78-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-rondo-csardas",
+  "par": "P82/o1",
+  "orden": 1,
+  "A": "no:Csárdás v1 (final, e7684ac)",
+  "B": "ok:Rondó brillante (final)",
+  "q": "g27",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P82-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-rondo-csardas",
+  "par": "P82/o2",
+  "orden": 2,
+  "A": "ok:Rondó brillante (final)",
+  "B": "no:Csárdás v1 (final, e7684ac)",
+  "q": "g28",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P82-o2"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-tarantela-humoresque",
+  "par": "P86/o1",
+  "orden": 1,
+  "A": "no:Humoresque en fa",
+  "B": "ok:Tarantela en mi menor",
+  "q": "g29",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P86-o1"
+ },
+ {
+  "encargo": "veredicto",
+  "ronda": "V-tarantela-humoresque",
+  "par": "P86/o2",
+  "orden": 2,
+  "A": "ok:Tarantela en mi menor",
+  "B": "no:Humoresque en fa",
+  "q": "g30",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P86-o2"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-romanza-v9-v10",
+  "par": "P89/o1",
+  "orden": 1,
+  "A": "no:Romanza en sol v9",
+  "B": "ok:Romanza en sol v10 (final)",
+  "q": "g31",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P89-o1"
+ },
+ {
+  "encargo": "revision",
+  "ronda": "R-romanza-v9-v10",
+  "par": "P89/o2",
+  "orden": 2,
+  "A": "ok:Romanza en sol v10 (final)",
+  "B": "no:Romanza en sol v9",
+  "q": "g32",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\gusto\\P89-o2"
+ }
+]

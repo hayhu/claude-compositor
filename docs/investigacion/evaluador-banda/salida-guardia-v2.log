@@ -1,0 +1,31 @@
+todas            w=0.0  λ=0.0  AUC M–m 0.690  M–Lmel 0.954  M–Lac 0.910  pares m 8/18  sondas bajan [63, 220]  3cl mel 0.755 tex 0.652
+todas            w=0.0  λ=0.05 AUC M–m 0.682  M–Lmel 0.952  M–Lac 0.904  pares m 8/18  sondas bajan [86, 220]  3cl mel 0.751 tex 0.654
+todas            w=0.0  λ=0.1  AUC M–m 0.677  M–Lmel 0.949  M–Lac 0.897  pares m 8/18  sondas bajan [123, 220]  3cl mel 0.751 tex 0.655
+todas            w=0.25 λ=0.0  AUC M–m 0.739  M–Lmel 0.929  M–Lac 0.875  pares m 11/18  sondas bajan [210, 220]  3cl mel 0.721 tex 0.661
+todas            w=0.25 λ=0.05 AUC M–m 0.728  M–Lmel 0.925  M–Lac 0.868  pares m 11/18  sondas bajan [218, 220]  3cl mel 0.719 tex 0.659
+todas            w=0.25 λ=0.1  AUC M–m 0.716  M–Lmel 0.918  M–Lac 0.860  pares m 11/18  sondas bajan [220, 220]  3cl mel 0.736 tex 0.664
+todas            w=0.5  λ=0.0  AUC M–m 0.736  M–Lmel 0.917  M–Lac 0.867  pares m 11/18  sondas bajan [218, 220]  3cl mel 0.732 tex 0.664
+todas            w=0.5  λ=0.05 AUC M–m 0.725  M–Lmel 0.912  M–Lac 0.856  pares m 11/18  sondas bajan [220, 220]  3cl mel 0.741 tex 0.648
+todas            w=0.5  λ=0.1  AUC M–m 0.712  M–Lmel 0.904  M–Lac 0.842  pares m 11/18  sondas bajan [220, 220]  3cl mel 0.760 tex 0.662
+todas            w=1.0  λ=0.0  AUC M–m 0.733  M–Lmel 0.907  M–Lac 0.853  pares m 11/18  sondas bajan [220, 220]  3cl mel 0.741 tex 0.648
+todas            w=1.0  λ=0.05 AUC M–m 0.721  M–Lmel 0.897  M–Lac 0.843  pares m 11/18  sondas bajan [220, 220]  3cl mel 0.760 tex 0.662
+todas            w=1.0  λ=0.1  AUC M–m 0.710  M–Lmel 0.886  M–Lac 0.830  pares m 11/18  sondas bajan [220, 220]  3cl mel 0.749 tex 0.660
+sin capas        w=0.25 λ=0.0  AUC M–m 0.720  M–Lmel 0.929  M–Lac 0.881  pares m 10/18  sondas bajan [210, 220]  3cl mel 0.721 tex 0.650
+sin capas        w=0.25 λ=0.05 AUC M–m 0.710  M–Lmel 0.925  M–Lac 0.872  pares m 10/18  sondas bajan [218, 220]  3cl mel 0.719 tex 0.657
+sin capas        w=0.25 λ=0.1  AUC M–m 0.696  M–Lmel 0.918  M–Lac 0.862  pares m 9/18  sondas bajan [220, 220]  3cl mel 0.736 tex 0.675
+sin capas        w=0.5  λ=0.0  AUC M–m 0.721  M–Lmel 0.917  M–Lac 0.877  pares m 10/18  sondas bajan [218, 220]  3cl mel 0.732 tex 0.659
+sin capas        w=0.5  λ=0.05 AUC M–m 0.711  M–Lmel 0.912  M–Lac 0.866  pares m 10/18  sondas bajan [220, 220]  3cl mel 0.741 tex 0.666
+sin capas        w=0.5  λ=0.1  AUC M–m 0.696  M–Lmel 0.904  M–Lac 0.858  pares m 9/18  sondas bajan [220, 220]  3cl mel 0.760 tex 0.682
+sin capas        w=1.0  λ=0.0  AUC M–m 0.724  M–Lmel 0.907  M–Lac 0.871  pares m 10/18  sondas bajan [220, 220]  3cl mel 0.741 tex 0.661
+sin capas        w=1.0  λ=0.05 AUC M–m 0.710  M–Lmel 0.897  M–Lac 0.862  pares m 9/18  sondas bajan [220, 220]  3cl mel 0.760 tex 0.666
+sin capas        w=1.0  λ=0.1  AUC M–m 0.696  M–Lmel 0.886  M–Lac 0.855  pares m 9/18  sondas bajan [220, 220]  3cl mel 0.749 tex 0.675
+melodia y forma  w=0.25 λ=0.0  AUC M–m 0.713  M–Lmel 0.950  M–Lac 0.910  pares m 10/18  sondas bajan [203, 220]  3cl mel 0.744 tex 0.652
+melodia y forma  w=0.25 λ=0.05 AUC M–m 0.701  M–Lmel 0.949  M–Lac 0.904  pares m 9/18  sondas bajan [215, 220]  3cl mel 0.742 tex 0.654
+melodia y forma  w=0.25 λ=0.1  AUC M–m 0.693  M–Lmel 0.944  M–Lac 0.897  pares m 9/18  sondas bajan [219, 220]  3cl mel 0.742 tex 0.655
+melodia y forma  w=0.5  λ=0.0  AUC M–m 0.716  M–Lmel 0.948  M–Lac 0.910  pares m 10/18  sondas bajan [212, 220]  3cl mel 0.755 tex 0.652
+melodia y forma  w=0.5  λ=0.05 AUC M–m 0.706  M–Lmel 0.943  M–Lac 0.904  pares m 9/18  sondas bajan [219, 220]  3cl mel 0.749 tex 0.654
+melodia y forma  w=0.5  λ=0.1  AUC M–m 0.697  M–Lmel 0.938  M–Lac 0.897  pares m 9/18  sondas bajan [220, 220]  3cl mel 0.740 tex 0.655
+melodia y forma  w=1.0  λ=0.0  AUC M–m 0.721  M–Lmel 0.940  M–Lac 0.910  pares m 9/18  sondas bajan [219, 220]  3cl mel 0.749 tex 0.652
+melodia y forma  w=1.0  λ=0.05 AUC M–m 0.712  M–Lmel 0.935  M–Lac 0.904  pares m 9/18  sondas bajan [220, 220]  3cl mel 0.742 tex 0.654
+melodia y forma  w=1.0  λ=0.1  AUC M–m 0.701  M–Lmel 0.928  M–Lac 0.897  pares m 9/18  sondas bajan [220, 220]  3cl mel 0.738 tex 0.655
+elegido: ('melodia y forma', 1.0, 0.0)

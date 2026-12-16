@@ -1,0 +1,12 @@
+{
+ "encargo": "vals",
+ "id": "real:brahms-op48-1",
+ "compases_cambiados": [
+  "15",
+  "16",
+  "17",
+  "18"
+ ],
+ "cambios": "Cambios: Solo cambia la línea del solista en los cc. 15–18. En la versión original esa línea se limitaba a repetir las notas del arpegio del piano (E–B–E, E–C–E, G–D–G, G–E–G) y no avanzaba.",
+ "intento": 1
+}

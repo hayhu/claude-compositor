@@ -1,0 +1,236 @@
+# Pares de igual a igual: una pieza de un compositor menor (o pedagógico) y una de un maestro del mismo
+# carácter, dificultad y extensión (docs/investigacion/bueno-frente-a-simple.md).
+#
+# Cada [[par]]: id, menor, maestro (ids de repertorio/corpus.toml o repertorio/corpus-pedagogico.toml),
+# caracter (lo que se le dice al juez: el mismo para las dos piezas), juez (si entra en el kit de jueces
+# LLM; A, B y las medidas se calculan en todos) y, si hace falta, compases_a / compases_b (el fragmento a
+# mano, en la numeración plegada: a = maestro, b = menor).
+#
+# Ninguna de estas obras tiene ficha en references/lecturas/ ni sale en los ejemplos resueltos del juez
+# (docs/calibracion-discriminacion/exp3/ejemplos-resueltos.md: Schumann op. 68/6, Mozart K. 331
+# Menuetto, Mendelssohn op. 85/1, Händel HWV 370, Chaikovski op. 37a/1).
+
+[[par]]
+id = "P01"
+menor = "burgmuller-op100-1"
+maestro = "schumann-op68-1"
+caracter = "una melodía sencilla y cantable sobre un acompañamiento, en tempo moderado"
+juez = true
+
+[[par]]
+id = "P02"
+menor = "burgmuller-op100-13"
+maestro = "schumann-op68-26"
+caracter = "una pieza lírica y tranquila, de canto con acompañamiento"
+juez = true
+
+[[par]]
+id = "P03"
+menor = "burgmuller-op100-10"
+maestro = "schumann-op68-5"
+caracter = "una pieza breve, dulce y sencilla, en tempo moderado"
+juez = true
+
+[[par]]
+id = "P04"
+menor = "behr-in-may"
+maestro = "schumann-op68-13"
+caracter = "una pieza amable y luminosa, de canción, en tempo moderado"
+juez = true
+
+[[par]]
+id = "P05"
+menor = "laub-op7"
+maestro = "mozart-k379-tema"
+caracter = "un tema lírico para violín y piano, en 2/4 y tempo moderado"
+juez = true
+
+[[par]]
+id = "P06"
+menor = "muller-siciliano"
+maestro = "bach-bwv816-loure"
+compases_a = [1, 8]          # la primera parte (cadencia en la dominante): 8 c. de 6/4 = los 16 de 6/8 de la siciliana
+caracter = "una danza lenta en compás ternario compuesto, de ritmo con puntillo"
+juez = true
+
+[[par]]
+id = "P07"
+menor = "kuhlau-op20-1-2"
+maestro = "schumann-op124-16"
+caracter = "una pieza tranquila y mecida en 6/8"
+juez = true
+
+[[par]]
+id = "P08"
+menor = "clementi-op36-2"
+maestro = "mozart-k545-2"
+caracter = "el movimiento lento (andante) de una sonatina clásica, en 3/4"
+juez = true
+
+[[par]]
+id = "P09"
+menor = "burgmuller-op100-16"
+maestro = "schumann-op68-9"
+caracter = "una pieza en modo menor, de tono quejumbroso"
+juez = true
+
+[[par]]
+id = "P10"
+menor = "burgmuller-op100-18"
+maestro = "schumann-op68-25"
+caracter = "una pieza agitada en modo menor, en 2/4"
+juez = true
+
+[[par]]
+id = "P11"
+menor = "burgmuller-op100-2"
+maestro = "schumann-op15-3"
+caracter = "una pieza rápida y ligera en modo menor, en 2/4"
+juez = true
+
+[[par]]
+id = "P12"
+menor = "burgmuller-op100-15"
+maestro = "beethoven-op10-2-2"
+caracter = "una pieza rápida y sombría en modo menor, en compás ternario"
+juez = true
+
+[[par]]
+id = "P13"
+menor = "burgmuller-op100-12"
+maestro = "schumann-op68-16"
+caracter = "una pieza triste en modo menor"
+juez = true
+
+[[par]]
+id = "P14"
+menor = "burgmuller-op100-9"
+maestro = "schumann-op68-7"
+caracter = "una pieza de caza, rápida y en 6/8"
+juez = true
+
+[[par]]
+id = "P15"
+menor = "burgmuller-op100-3"
+maestro = "schumann-op68-18"
+caracter = "una pieza pastoral en 6/8"
+juez = true
+
+[[par]]
+id = "P16"
+menor = "burgmuller-op100-7"
+maestro = "schumann-op68-14"
+caracter = "un estudio fluido y ligero"
+juez = true
+
+[[par]]
+id = "P17"
+menor = "burgmuller-op100-6"
+maestro = "bach-bwv772"
+caracter = "un estudio vivo de semicorcheas"
+juez = true
+
+[[par]]
+id = "P18"
+menor = "burgmuller-op100-5"
+maestro = "mozart-k2"
+caracter = "una pieza graciosa en 3/4"
+juez = true
+
+[[par]]
+id = "P19"
+menor = "burgmuller-op100-14"
+maestro = "brahms-op39-10"
+caracter = "un vals o danza campesina en 3/4"
+juez = true
+
+[[par]]
+id = "P20"
+menor = "pleyel-rondo"
+maestro = "haydn-hobxvi28-2"
+caracter = "un minueto clásico"
+juez = true
+
+[[par]]
+id = "P21"
+menor = "dussek-op46-6-2"
+maestro = "beethoven-woo82"
+caracter = "un minueto clásico"
+juez = true
+
+[[par]]
+id = "P22"
+menor = "petzold-anh114"
+maestro = "bach-bwv817-menuet"
+caracter = "un minueto barroco para teclado"
+juez = true
+
+[[par]]
+id = "P23"
+menor = "petzold-anh115"
+maestro = "bach-bwv817-polonaise"
+caracter = "una danza barroca en 3/4 para teclado"
+juez = false
+
+[[par]]
+id = "P24"
+menor = "kuhlau-op20-1-1"
+maestro = "mozart-k545-1"
+caracter = "el primer movimiento (allegro) de una sonatina clásica"
+juez = true
+
+[[par]]
+id = "P25"
+menor = "clementi-op36"
+maestro = "beethoven-op49-2-1"
+caracter = "el primer movimiento (allegro) de una sonatina clásica"
+juez = true
+
+[[par]]
+id = "P26"
+menor = "kuhlau-op20-1-3"
+maestro = "haydn-hobxvi28-3"
+caracter = "el final rápido de una sonatina, en 2/4"
+juez = false
+
+[[par]]
+id = "P27"
+menor = "clementi-op36-3"
+maestro = "beethoven-op79-1"
+caracter = "un final rápido y alegre de sonatina, en compás ternario"
+juez = false
+
+[[par]]
+id = "P28"
+menor = "dussek-op46-4"
+maestro = "haydn-hobxvi28-1"
+caracter = "el primer movimiento de una sonata fácil, en 3/4"
+juez = false
+
+[[par]]
+id = "P29"
+menor = "czerny-op840-7"
+maestro = "schumann-op68-2"
+caracter = "una pieza alegre y sencilla en 2/4"
+juez = false
+
+[[par]]
+id = "P30"
+menor = "czerny-op840-10"
+maestro = "schumann-op68-10"
+caracter = "una pieza alegre y viva en 4/4"
+juez = false
+
+[[par]]
+id = "P31"
+menor = "dussek-op46-5"
+maestro = "haydn-hobxvi27-1"
+caracter = "el primer movimiento de una sonata fácil, en 3/4"
+juez = false
+
+[[par]]
+id = "P32"
+menor = "czerny-op840-6"
+maestro = "chopin-op28-17"
+caracter = "una pieza lírica en 6/8, allegretto"
+juez = false

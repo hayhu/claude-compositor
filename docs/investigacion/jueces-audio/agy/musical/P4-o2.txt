@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Composición (violín y piano, forma ABA' con introducción, interludios de piano y coda). 1) Forma: introducción de piano solo en modo menor (00:00–00:08); exposición del tema principal A en el violín en dos frases (00:08–00:21 suspensiva y 00:21–00:34 con cadencia en tónica); interludio de piano solo con acordes picados (00:34–00:41); puente melódico nuevo y ascendente en el violín que prepara el cambio de sección (00:41–00:57); sección central B contrastante y cantabile en tres oleadas (00:57–01:12, 01:13–01:24 y retransición tensa 01:25–01:38); reexposición A' donde vuelve el tema principal (01:38–02:04) pero cambia su continuación expandiéndose hacia un desarrollo agudo (02:04–02:20); regreso simétrico del interludio de piano solo (02:20–02:28) y coda conclusiva del violín con nota final sostenida (02:28–02:48). 2) Melodía principal: línea lírica y melancólica en menor que parte de una nota sostenida con giro expresivo y contorno ondulante; en la exposición sube con moderación (00:28–00:32) y alcanza su cima real al final de la expansión reexpositiva en 02:14–02:18. 3) Bajo y acompañamiento: el bajo camina con dirección armónica clara (pasos conjuntos y cadencias definidas, no estático); el acompañamiento cambia de patrón rítmico articulado/staccato en A y los interludios a arpegios ligados y fluidos en B (00:57–01:38), ganando densidad en 02:04–02:20. 4) Contraste: real entre A y B en ritmo/articulación (pulso marcado y picado frente a flujo ligado), color tonal (menor tenso frente a región más cálida y lírica), registro (B desciende al registro grave del violín en 01:13–01:16 antes de escalar) y textura (respiros de piano solo en 00:34–00:41 y 02:20–02:28). 5) Clímax: en 02:14–02:18, preparado de forma progresiva desde la retransición de B (01:25–01:38), el retorno del tema (01:38–02:04) y el ascenso continuo en registro agudo desde 02:04, seguido de distensión mediante el interludio de piano (02:20–02:28) y la coda. Producción: sonido limpio y bien mezclado pero claramente de instrumentos virtuales/muestreados (vibrato y ataque del violín algo uniformes, piano digital claro, reverberación moderada).",
+    "B": "Composición (violín y piano, misma obra base que A pero con una variante estructural importante en la primera sección). 1) Forma: introducción de piano solo idéntica a A (00:00–00:08) y exposición del tema principal A en dos frases (00:08–00:21 y 00:21–00:34); sin embargo, a partir de 00:34 no hay interludio de piano solo ni frase de puente nueva, sino que el violín repite de inmediato la primera frase del tema principal (00:34–00:47) antes de enlazar con el pico agudo y la nota sostenida de transición (00:47–00:57); a partir de ahí la pieza coincide con A: sección central B contrastante (00:57–01:38), reexposición A' del tema (01:38–02:04) que al volver se expande hacia el clímax (02:04–02:20), interludio de piano solo (02:20–02:28) —que aquí aparece por primera vez sin antecedente previo en la exposición— y coda conclusiva (02:28–02:48). 2) Melodía principal: la misma idea lírica en menor que en A, pero más reiterada en el primer minuto (tres entradas seguidas del motivo inicial en 00:08, 00:21 y 00:34); su cima llega igualmente en 02:14–02:18. 3) Bajo y acompañamiento: idénticos a A en dirección del bajo y en el paso de acordes articulados en A a arpegios ligados en B (00:57–01:38), salvo que entre 00:34 y 00:47 el piano continúa acompañando al violín en vez de pasar a primer plano solo. 4) Contraste: mantiene el contraste fuerte entre A y B en ritmo, tonalidad, registro y textura (00:57–01:38), pero pierde el respiro textural interno de la sección A al suprimir el interludio de piano de 00:34–00:41. 5) Clímax: mismo punto culminante (02:14–02:18) y misma preparación desde 02:04 tras la reexposición. Producción: idéntica a A en timbres virtuales, mezcla, balance y sala."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:34–00:41 — En A el violín calla y el piano ejecuta un interludio solo con acordes staccato; en B no existe ese descanso y el violín repite de inmediato la primera frase del tema principal (00:34–00:47).",
+    "00:41–00:49 — En A el violín entra con una frase de puente nueva y ascendente hacia la transición; en B ese espacio lo ocupa la continuación de la repetición literal de la frase inicial antes de enlazar con el pico agudo de transición (00:47–00:57).",
+    "02:20–02:28 — Aunque ambas grabaciones tienen aquí el mismo interludio de piano solo antes de la coda, en A funciona como eco simétrico de 00:34–00:41, mientras que en B aparece sin preparación formal previa.",
+    "00:00–02:48 — La producción (instrumentos muestreados, mezcla, tempo y reverberación) es igual en ambas; las diferencias son estrictamente compositivas/estructurales."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 3,
+      "contraste": 3,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:08 — Introducción de piano solo con pulso rítmico articulado y bajo direccional en menor.",
+      "00:08–00:34 — Exposición clara y memorable del tema en el violín en dos frases complementarias.",
+      "00:34–00:41 — Interludio de piano solo que aporta contraste textural y evita la saturación del violín.",
+      "00:41–00:57 — Frase nueva ascendente con pico expresivo (00:50–00:54) y nota sostenida que prepara la sección B.",
+      "00:57–01:38 — Contraste genuino en B: arpegios ligados del piano, color armónico más cálido, registro grave del violín (01:13–01:16) y retransición creciente (01:25–01:38).",
+      "01:38–02:20 — Reexposición del tema seguida de expansión ascendente (02:04) hasta el clímax agudo en 02:14–02:18.",
+      "02:20–02:48 — Regreso simétrico del interludio de piano solo (eco de 00:34–00:41) y cierre sereno en nota sostenida."
+    ],
+    "B": [
+      "00:00–00:34 — Misma introducción y exposición del tema principal que en A.",
+      "00:34–00:47 — Repetición inmediata de la primera frase del tema en el violín sin respiro textural, generando redundancia tras 00:08 y 00:21.",
+      "00:47–00:57 — Enlace directo al pico agudo y nota sostenida hacia la sección central.",
+      "00:57–01:38 — Misma sección B contrastante y bien articulada que en A.",
+      "01:38–02:20 — Misma reexposición ampliada y mismo clímax preparado en 02:14–02:18.",
+      "02:20–02:48 — Interludio de piano solo antes de la coda, eficaz como distensión pero sin correspondencia con la primera sección al haberse suprimido en 00:34–00:41."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

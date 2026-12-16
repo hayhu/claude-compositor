@@ -1,0 +1,3947 @@
+[
+ {
+  "id": "arioso-bach",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/arioso-bach-franko.ly",
+  "pulso": "4",
+  "melodia": [
+   "cello"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 32,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile"
+  ]
+ },
+ {
+  "id": "bach-air",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/bach-air.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "continuo"
+  ],
+  "tempo_negra": 36,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile"
+  ]
+ },
+ {
+  "id": "bach-brandenburgo1-adagio",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/bach-brandenburgo1-adagio.ly",
+  "pulso": "4",
+  "melodia": [
+   "oboe1",
+   "violino-piccolo"
+  ],
+  "bajo": [
+   "continuo",
+   "fagotto",
+   "violoncello"
+  ],
+  "tempo_negra": 30,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile"
+  ]
+ },
+ {
+  "id": "handel-cara-sposa",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-cara-sposa.ly",
+  "pulso": "4",
+  "melodia": [
+   "voz"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 60,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile"
+  ]
+ },
+ {
+  "id": "vivaldi-rv356-largo",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-rv356-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "viola1",
+   "viola2"
+  ],
+  "tempo_negra": 40,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile",
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-rv356-nachez",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/largo-vivaldi-nachez.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 42,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile",
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-invierno-largo",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-invierno-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "solo"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 40,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile",
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-rv519-largo",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-rv519-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "viola1",
+   "viola2"
+  ],
+  "tempo_negra": 40,
+  "fragmento": null,
+  "grupos": [
+   "barroco-cantabile",
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-rv549-largo",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-rv549-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1",
+   "violin2"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 50,
+  "fragmento": null,
+  "grupos": [
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-rv578-larghetto",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-rv578-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1",
+   "violin2"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 60,
+  "fragmento": null,
+  "grupos": [
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-rv310-largo",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-rv310-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 50,
+  "fragmento": null,
+  "grupos": [
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-primavera-largo",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-primavera-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "solo"
+  ],
+  "bajo": [
+   "viola"
+  ],
+  "tempo_negra": 45,
+  "fragmento": null,
+  "grupos": [
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "vivaldi-verano-adagio",
+  "grupo": "maestro",
+  "compositor": "A. Vivaldi",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/vivaldi-verano-lento.ly",
+  "pulso": "4",
+  "melodia": [
+   "solo"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 45,
+  "fragmento": null,
+  "grupos": [
+   "vivaldi-lento"
+  ]
+ },
+ {
+  "id": "dvorak-op75-1",
+  "grupo": "maestro",
+  "compositor": "A. Dvořák",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/dvorak-op75-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "down"
+  ],
+  "tempo_negra": 100,
+  "fragmento": null,
+  "grupos": [
+   "dvorak-lirico"
+  ]
+ },
+ {
+  "id": "dvorak-op75-2",
+  "grupo": "maestro",
+  "compositor": "A. Dvořák",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/dvorak-op75-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "down"
+  ],
+  "tempo_negra": 62,
+  "fragmento": null,
+  "grupos": [
+   "dvorak-lirico"
+  ]
+ },
+ {
+  "id": "dvorak-op75-3",
+  "grupo": "maestro",
+  "compositor": "A. Dvořák",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/dvorak-op75-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "down"
+  ],
+  "tempo_negra": 94,
+  "fragmento": null,
+  "grupos": [
+   "dvorak-lirico"
+  ]
+ },
+ {
+  "id": "dvorak-op75-4",
+  "grupo": "maestro",
+  "compositor": "A. Dvořák",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/dvorak-op75-4.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "down"
+  ],
+  "tempo_negra": 45,
+  "fragmento": null,
+  "grupos": [
+   "dvorak-lirico"
+  ]
+ },
+ {
+  "id": "dvorak-sinf9-largo",
+  "grupo": "maestro",
+  "compositor": "A. Dvořák",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/dvorak-sinf9-largo.ly",
+  "pulso": "4",
+  "melodia": [
+   "corno-ingles",
+   "flautas",
+   "oboe",
+   "clarinetes",
+   "violin1"
+  ],
+  "bajo": [
+   "contrabajo",
+   "cello",
+   "fagotes",
+   "trombones"
+  ],
+  "tempo_negra": 42,
+  "fragmento": null,
+  "grupos": [
+   "dvorak-lirico"
+  ]
+ },
+ {
+  "id": "mozart-alla-turca",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-alla-turca.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 126,
+  "fragmento": "completo, con las repeticiones (216 c. desplegados)",
+  "grupos": [
+   "rapido-brillante"
+  ]
+ },
+ {
+  "id": "mendelssohn-scherzo-op16-2",
+  "grupo": "maestro",
+  "compositor": "F. Mendelssohn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mendelssohn-scherzo-op16-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo (108 c.)",
+  "grupos": [
+   "rapido-brillante"
+  ]
+ },
+ {
+  "id": "schubert-ungarische",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-ungarische.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 76,
+  "fragmento": "completo (103 c.)",
+  "grupos": [
+   "rapido-brillante"
+  ]
+ },
+ {
+  "id": "mozart-k379-adagio",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k379-adagio.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 50,
+  "fragmento": "completo, con las repeticiones desplegadas (82 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mozart-k379-allegro",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k379-allegro.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones desplegadas (286 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k478-1",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k478-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 144,
+  "fragmento": "completo, con las repeticiones desplegadas (474 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k478-2",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k478-2.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 72,
+  "fragmento": "completo, sin repeticiones en la fuente (149 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mozart-k478-3",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k478-3.ly",
+  "pulso": "2",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, sin repeticiones en la fuente (360 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv1017-1",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/bach-bwv1017-1.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 40,
+  "fragmento": "completo, con las repeticiones desplegadas (72 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "bach-bwv1017-2",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/bach-bwv1017-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, sin repeticiones en la fuente (109 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "bach-bwv1017-3",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/bach-bwv1017-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 50,
+  "fragmento": "completo, sin repeticiones en la fuente (60 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "bach-bwv1017-4",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/bach-bwv1017-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (236 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "handel-hwv361-1",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-hwv361-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 72,
+  "fragmento": "completo, sin repeticiones en la fuente (22 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "handel-hwv361-2",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-hwv361-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 126,
+  "fragmento": "completo, sin repeticiones en la fuente (52 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "handel-hwv361-4",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-hwv361-4.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (56 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "handel-hwv370-1",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-hwv370-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 56,
+  "fragmento": "completo, sin repeticiones en la fuente (54 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "handel-hwv370-2",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-hwv370-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 126,
+  "fragmento": "completo, con las repeticiones desplegadas (88 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "handel-hwv370-3",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-hwv370-3.ly",
+  "pulso": "2",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 46,
+  "fragmento": "completo, con las repeticiones desplegadas (44 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "handel-hwv370-4",
+  "grupo": "maestro",
+  "compositor": "G. F. Händel",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/handel-hwv370-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (104 c.)",
+  "grupos": [
+   "ampliado-cuerda-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mendelssohn-op19-5",
+  "grupo": "maestro",
+  "compositor": "F. Mendelssohn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mendelssohn-op19-5.ly",
+  "pulso": "2.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 150,
+  "fragmento": "completo, con las repeticiones desplegadas (119 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mendelssohn-op19-6",
+  "grupo": "maestro",
+  "compositor": "F. Mendelssohn",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mendelssohn-op19-6.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 69,
+  "fragmento": "completo, sin repeticiones en la fuente (46 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mendelssohn-op30-6",
+  "grupo": "maestro",
+  "compositor": "F. Mendelssohn",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mendelssohn-op30-6.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 78,
+  "fragmento": "completo, con las repeticiones desplegadas (77 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mendelssohn-op53-5",
+  "grupo": "maestro",
+  "compositor": "F. Mendelssohn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mendelssohn-op53-5.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, sin repeticiones en la fuente (83 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mendelssohn-op85-1",
+  "grupo": "maestro",
+  "compositor": "F. Mendelssohn",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mendelssohn-op85-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 72,
+  "fragmento": "completo, sin repeticiones en la fuente (50 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mendelssohn-op102-3",
+  "grupo": "maestro",
+  "compositor": "F. Mendelssohn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mendelssohn-op102-3.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones desplegadas (95 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op15-1",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op15-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 108,
+  "fragmento": "completo, con las repeticiones desplegadas (44 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op15-2",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op15-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, sin repeticiones en la fuente (40 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op15-3",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op15-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 138,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op15-4",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op15-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 69,
+  "fragmento": "completo, sin repeticiones en la fuente (17 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "schumann-op15-5",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op15-5.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, sin repeticiones en la fuente (24 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op15-6",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op15-6.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 138,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op15-7",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op15-7.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "schumann-op68-2",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 126,
+  "fragmento": "completo, con las repeticiones desplegadas (48 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op68-3",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, sin repeticiones en la fuente (24 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "schumann-op68-6",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-6.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 76,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "schumann-op68-7",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-7.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 138,
+  "fragmento": "completo, con las repeticiones desplegadas (56 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op68-8",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-8.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 138,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op68-10",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-10.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, sin repeticiones en la fuente (20 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op68-11",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-11.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 92,
+  "fragmento": "completo, con las repeticiones desplegadas (78 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op68-12",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-12.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 126,
+  "fragmento": "completo, con las repeticiones desplegadas (112 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op68-16",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-16.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, con las repeticiones desplegadas (48 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op68-18",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-18.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 104,
+  "fragmento": "completo, con las repeticiones desplegadas (44 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op68-26",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op68-26.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 72,
+  "fragmento": "completo, con las repeticiones desplegadas (44 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "schumann-op28-2",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schumann-op28-2.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-med"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 72,
+  "fragmento": "completo, con las repeticiones desplegadas (42 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chaikovski-op37-1",
+  "grupo": "maestro",
+  "compositor": "P. I. Chaikovski",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chaikovski-op37-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 72,
+  "fragmento": "completo, sin repeticiones en la fuente (103 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chaikovski-op37-2",
+  "grupo": "maestro",
+  "compositor": "P. I. Chaikovski",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chaikovski-op37-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (181 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "chaikovski-op37-8",
+  "grupo": "maestro",
+  "compositor": "P. I. Chaikovski",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chaikovski-op37-8.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, sin repeticiones en la fuente (198 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "chaikovski-op39-1",
+  "grupo": "maestro",
+  "compositor": "P. I. Chaikovski",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chaikovski-op39-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 60,
+  "fragmento": "completo, sin repeticiones en la fuente (24 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chaikovski-op39-5",
+  "grupo": "maestro",
+  "compositor": "P. I. Chaikovski",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chaikovski-op39-5.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 140,
+  "fragmento": "completo, sin repeticiones en la fuente (48 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "chaikovski-op39-16",
+  "grupo": "maestro",
+  "compositor": "P. I. Chaikovski",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chaikovski-op39-16.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 88,
+  "fragmento": "completo, sin repeticiones en la fuente (32 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chaikovski-op59",
+  "grupo": "maestro",
+  "compositor": "P. I. Chaikovski",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chaikovski-op59.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, sin repeticiones en la fuente (137 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op6-1",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op6-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (112 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op33-1",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op33-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, sin repeticiones en la fuente (48 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op9-1",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op9-1.ly",
+  "pulso": "2.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 116,
+  "fragmento": "completo, sin repeticiones en la fuente (85 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op9-2",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op9-2.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 66,
+  "fragmento": "completo, sin repeticiones en la fuente (33 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op27-2",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op27-2.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 50,
+  "fragmento": "completo, sin repeticiones en la fuente (77 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op72-1",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op72-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 69,
+  "fragmento": "completo, sin repeticiones en la fuente (57 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op28-3",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-3.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, sin repeticiones en la fuente (33 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "chopin-op28-4",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-4.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 60,
+  "fragmento": "completo, sin repeticiones en la fuente (25 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op28-6",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-6.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 66,
+  "fragmento": "completo, sin repeticiones en la fuente (26 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op28-7",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-7.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, sin repeticiones en la fuente (16 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op28-15",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-15.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 66,
+  "fragmento": "completo, sin repeticiones en la fuente (89 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op28-16",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-16.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 216,
+  "fragmento": "completo, sin repeticiones en la fuente (46 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "chopin-op28-20",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-20.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 42,
+  "fragmento": "completo, sin repeticiones en la fuente (13 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "chopin-op28-24",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op28-24.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, sin repeticiones en la fuente (77 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "chopin-op64-1",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op64-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 216,
+  "fragmento": "completo, con las repeticiones desplegadas (140 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "chopin-op69-2",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op69-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 152,
+  "fragmento": "completo, con las repeticiones desplegadas (176 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op66",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op66.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, sin repeticiones en la fuente (138 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "chopin-op10-12",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/chopin-op10-12.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 160,
+  "fragmento": "completo, sin repeticiones en la fuente (84 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schubert-d780-3",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d780-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, sin repeticiones en la fuente (78 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schubert-d899-2",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d899-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 176,
+  "fragmento": "completo, sin repeticiones en la fuente (283 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schubert-d899-3",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d899-3.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, sin repeticiones en la fuente (86 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "schubert-d899-4",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d899-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 144,
+  "fragmento": "completo, con las repeticiones desplegadas (313 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schubert-d935-1",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d935-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, sin repeticiones en la fuente (249 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schubert-d935-2",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d935-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 96,
+  "fragmento": "completo, con las repeticiones desplegadas (238 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schubert-d935-3",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d935-3.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, con las repeticiones desplegadas (216 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "schubert-d935-4",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d935-4.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 95,
+  "fragmento": "completo, con las repeticiones desplegadas (545 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k331-tema",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k331-tema.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 69,
+  "fragmento": "completo, con las repeticiones desplegadas (36 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mozart-k331-menuetto",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k331-menuetto.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 126,
+  "fragmento": "completo, con las repeticiones desplegadas (248 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "mozart-k545-1",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k545-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (146 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k545-2",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k545-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, con las repeticiones desplegadas (106 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mozart-k545-3",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k545-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 116,
+  "fragmento": "completo, con las repeticiones desplegadas (81 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "mozart-k457-1",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k457-1.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones desplegadas (352 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k457-3",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k457-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 200,
+  "fragmento": "completo, sin repeticiones en la fuente (319 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k397",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k397.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 56,
+  "fragmento": "completo, con las repeticiones desplegadas (119 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "haydn-hobxvi27-1",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-hobxvi27-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 160,
+  "fragmento": "completo, con las repeticiones desplegadas (200 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "haydn-hobxvi27-2",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-hobxvi27-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, con las repeticiones y el da capo desplegados (174 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "haydn-hobxvi27-3",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-hobxvi27-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones desplegadas (224 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "field-nocturno-h37",
+  "grupo": "maestro",
+  "compositor": "J. Field",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/field-nocturno-h37.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 66,
+  "fragmento": "completo, sin repeticiones en la fuente (43 c.)",
+  "grupos": [
+   "ampliado-piano",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mozart-k387-1",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k387-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 144,
+  "fragmento": "completo, con las repeticiones desplegadas (340 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k387-2",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k387-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones y el da capo desplegados (387 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "mozart-k387-3",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k387-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 56,
+  "fragmento": "completo, sin repeticiones en la fuente (106 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mozart-k387-4",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k387-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 264,
+  "fragmento": "completo, con las repeticiones desplegadas (565 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k421-1",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k421-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 104,
+  "fragmento": "completo, con las repeticiones desplegadas (229 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "mozart-k421-2",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k421-2.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 56,
+  "fragmento": "completo, con las repeticiones desplegadas (112 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "mozart-k421-3",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k421-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones y el da capo desplegados (165 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "mozart-k421-4",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k421-4.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 92,
+  "fragmento": "completo, con las repeticiones desplegadas (254 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "haydn-op76-2-1",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-2-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 144,
+  "fragmento": "completo, con las repeticiones desplegadas (292 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "haydn-op76-2-2",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-2-2.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 88,
+  "fragmento": "completo, con las repeticiones desplegadas (81 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "haydn-op76-2-3",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "moderado",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-2-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 138,
+  "fragmento": "completo, con las repeticiones y el da capo desplegados (195 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-moderado"
+  ]
+ },
+ {
+  "id": "haydn-op76-2-4",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-2-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 152,
+  "fragmento": "completo, con las repeticiones desplegadas (287 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "haydn-op76-3-1",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-3-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (245 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "haydn-op76-3-2",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "lento",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-3-2.ly",
+  "pulso": "2",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 54,
+  "fragmento": "completo, sin repeticiones en la fuente (104 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-lento"
+  ]
+ },
+ {
+  "id": "haydn-op76-3-3",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-3-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones y el da capo desplegados (256 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "haydn-op76-3-4",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/haydn-op76-3-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 280,
+  "fragmento": "completo, con las repeticiones desplegadas (260 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "schubert-d703",
+  "grupo": "maestro",
+  "compositor": "F. Schubert",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/schubert-d703.ly",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 144,
+  "fragmento": "completo, con las repeticiones desplegadas (455 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "mozart-k525-1",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "rapido",
+  "manifiesto": "corpus.toml",
+  "ly": "repertorio/corpus/mozart-k525-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "tempo_negra": 138,
+  "fragmento": "completo, con las repeticiones desplegadas (192 c.)",
+  "grupos": [
+   "ampliado-cuarteto",
+   "ampliado-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-2",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 152,
+  "fragmento": "completo, con las repeticiones desplegadas (55 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-3",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-3.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 84,
+  "fragmento": "completo, con las repeticiones desplegadas (37 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-4",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, con las repeticiones desplegadas (54 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-5",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-5.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-6",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-6.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-7",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-7.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-8",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-8.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-9",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-9.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (64 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-10",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-10.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, con las repeticiones desplegadas (48 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-11",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-11.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (45 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-12",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-12.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, sin repeticiones en la fuente (41 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-13",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-13.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, con las repeticiones desplegadas (42 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-14",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-14.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 160,
+  "fragmento": "completo, con las repeticiones desplegadas (96 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-15",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-15.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones desplegadas (112 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-16",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-16.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-17",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-17.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (58 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "burgmuller-op100-18",
+  "grupo": "menor",
+  "compositor": "J. F. F. Burgmüller",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/burgmuller-op100-18.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (46 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "czerny-op840-1",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (81 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-2",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-2.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (80 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-3",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-3.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (128 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-4",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (161 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-5",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-5.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (104 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-6",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-6.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (80 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-7",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-7.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (129 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-8",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-8.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (72 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-9",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-9.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (120 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "czerny-op840-10",
+  "grupo": "menor",
+  "compositor": "C. Czerny",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/czerny-op840-10.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (80 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "clementi-op36",
+  "grupo": "menor",
+  "compositor": "M. Clementi",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/clementi-op36.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, con las repeticiones desplegadas (76 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "vanhal-op42-1",
+  "grupo": "menor",
+  "compositor": "J. B. Vanhal",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/vanhal-op42-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, sin repeticiones en la fuente (80 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "streabbog-etoiles-1",
+  "grupo": "menor",
+  "compositor": "J. L. Gobbaerts (Streabbog)",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/streabbog-etoiles-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones desplegadas (128 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "muller-siciliano",
+  "grupo": "menor",
+  "compositor": "A. E. Müller",
+  "caracter": "lento",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/muller-siciliano.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 60,
+  "fragmento": "completo, con las repeticiones desplegadas (30 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-lento"
+  ]
+ },
+ {
+  "id": "smallwood-harebell",
+  "grupo": "menor",
+  "compositor": "W. Smallwood",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/smallwood-harebell.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (80 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "blumenthal-deux-anges",
+  "grupo": "menor",
+  "compositor": "J. Blumenthal",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/blumenthal-deux-anges.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (64 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "petzold-anh114",
+  "grupo": "menor",
+  "compositor": "C. Petzold",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/petzold-anh114.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, con las repeticiones desplegadas (64 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "petzold-anh115",
+  "grupo": "menor",
+  "compositor": "C. Petzold",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/petzold-anh115.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 108,
+  "fragmento": "completo, con las repeticiones desplegadas (64 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op68-4",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-4.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 46,
+  "fragmento": "completo, sin repeticiones en la fuente (32 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op68-5",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-5.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, sin repeticiones en la fuente (24 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op68-9",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-9.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 60,
+  "fragmento": "completo, sin repeticiones en la fuente (24 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-lento"
+  ]
+ },
+ {
+  "id": "schumann-op68-13",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-13.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, con las repeticiones desplegadas (52 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op68-14",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-14.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 96,
+  "fragmento": "completo, con las repeticiones desplegadas (96 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "schumann-op68-25",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-25.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, con las repeticiones desplegadas (62 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "schumann-op68-32",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "lento",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-32.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 64,
+  "fragmento": "completo, con las repeticiones desplegadas (54 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-lento"
+  ]
+ },
+ {
+  "id": "schumann-op68-36",
+  "grupo": "maestro",
+  "compositor": "R. Schumann",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/schumann-op68-36.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 120,
+  "fragmento": "completo, con las repeticiones desplegadas (58 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "mozart-k2",
+  "grupo": "maestro",
+  "compositor": "W. A. Mozart",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/mozart-k2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "haydn-hobxvi28-1",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/haydn-hobxvi28-1.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 112,
+  "fragmento": "completo, con las repeticiones desplegadas (193 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "haydn-hobxvi28-2",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/haydn-hobxvi28-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 116,
+  "fragmento": "completo, con las repeticiones y el da capo desplegados (125 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "haydn-hobxvi28-3",
+  "grupo": "maestro",
+  "compositor": "J. Haydn",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/haydn-hobxvi28-3.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 168,
+  "fragmento": "completo, con las repeticiones desplegadas (248 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "bach-bwv772",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv772.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 80,
+  "fragmento": "completo, sin repeticiones en la fuente (22 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv775",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv775.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (52 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv779",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv779.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 132,
+  "fragmento": "completo, sin repeticiones en la fuente (34 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-rapido"
+  ]
+ },
+ {
+  "id": "bach-bwv784",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv784.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (25 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv924",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv924.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (18 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op28-9",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/chopin-op28-9.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (12 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op28-17",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/chopin-op28-17.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 104,
+  "fragmento": "completo, sin repeticiones en la fuente (90 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "chopin-op28-23",
+  "grupo": "maestro",
+  "compositor": "F. Chopin",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/chopin-op28-23.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, sin repeticiones en la fuente (22 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv816-gavotte",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv816-gavotte.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (48 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv816-bourree",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv816-bourree.ly",
+  "pulso": "2",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (60 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv816-loure",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "lento",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv816-loure.ly",
+  "pulso": "2.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 60,
+  "fragmento": "completo, con las repeticiones desplegadas (32 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-lento"
+  ]
+ },
+ {
+  "id": "bach-bwv817-menuet",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv817-menuet.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 116,
+  "fragmento": "completo, con las repeticiones desplegadas (48 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv817-polonaise",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv817-polonaise.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": 100,
+  "fragmento": "completo, con las repeticiones desplegadas (48 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "bach-bwv817-gavotte",
+  "grupo": "maestro",
+  "compositor": "J. S. Bach",
+  "caracter": "moderado",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/bach-bwv817-gavotte.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, con las repeticiones desplegadas (40 c.)",
+  "grupos": [
+   "pedagogico-maestro",
+   "pedagogico-moderado"
+  ]
+ },
+ {
+  "id": "clementi-op36-2",
+  "grupo": "menor",
+  "compositor": "M. Clementi",
+  "caracter": "lento",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/clementi-op36-2.ly",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (26 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-lento"
+  ]
+ },
+ {
+  "id": "clementi-op36-3",
+  "grupo": "menor",
+  "compositor": "M. Clementi",
+  "caracter": "rapido",
+  "manifiesto": "corpus-pedagogico.toml",
+  "ly": "repertorio/corpus/clementi-op36-3.ly",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "tempo_negra": null,
+  "fragmento": "completo, sin repeticiones en la fuente (70 c.)",
+  "grupos": [
+   "pedagogico-menor",
+   "pedagogico-rapido"
+  ]
+ }
+]

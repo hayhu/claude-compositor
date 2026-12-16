@@ -1,0 +1,137 @@
+# ============================================================================
+# PLAN DE LA PIEZA SB3 (calibración de discriminación, exp. 3, «sin alma»).
+# Plan armónico, formal y de textura sacado del comienzo de una obra real de repertorio
+# (c. 1–17: primera sección completa, que cierra con cadencia perfecta en la mediante menor).
+# No contiene ninguna nota de la melodía: el compositor inventa el tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB3/plan.toml
+#
+# Notas del análisis:
+# - Compás de 2/4, sin anacrusa. El c. 1 es solo acompañamiento (introducción de un compás);
+#   la melodía entra en el c. 2.
+# - Forma: introducción (1) + período de 8 + 8 compases. Antecedente c. 2–9 (dos frases de 4:
+#   la primera cierra en la tónica con cadencia imperfecta, la segunda gira hacia el vi y
+#   acaba en semicadencia sobre V7). Consecuente c. 10–17: empieza como el antecedente y
+#   cierra en la tónica con cadencia perfecta (c. 13); los c. 14–17 sustituyen la frase hacia el
+#   vi por una frase que modula a la mediante menor (la menor) y cierra ahí con cadencia
+#   perfecta: fin de la sección.
+# - Ritmo armónico: un acorde por medio compás (por negra) como norma; a menudo el mismo
+#   acorde en todo el compás. Hay notas pedal en el bajo: la tónica bajo el IV64 (c. 2 y 10),
+#   la fundamental del vi bajo su vii/o42 (c. 6–7) y la de la tónica de la menor bajo su ii/o42 (c. 14).
+# - Bajo implícito (m.i., una nota grave al principio de cada medio compás):
+#     c. 1–5:   Fa Fa | Fa Fa | Fa Fa | Sol Do | Fa Fa
+#     c. 6–9:   Re Re | Re Re | Re Sib | Do Do
+#     c. 10–13: Fa Fa | Fa La | Sol Mi | Do Fa
+#     c. 14–17: La La | La Re | Mi Mi | La La
+#   (en los c. 5 y 13 el bajo de la llegada va en octava grave).
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB3"
+slug = "pieza-sb3"
+plantilla = "piano-solo"
+estilo = "romantico"
+caracter = "pieza lírica cantable, melodía acompañada, tierna y fluida"
+tonalidad = "fa mayor"
+compas = "2/4"
+tempo = 63                           # negra = 63 (andante expresivo)
+unidad_tempo = "4"
+anacrusa = false                     # el c. 1 es completo (introducción del acompañamiento solo)
+duracion_min = 0.54                  # 17 compases × 2 negras ÷ 63
+compases_totales = 17
+recurso_firma = "Acompañamiento continuo en tresillos de semicorchea (seis notas por negra) que arranca en el bajo grave y sube en arpegio, repartido entre las dos manos, sin detenerse nunca; por encima, una sola melodía cantable en la m.d."
+modo = "autonomo"
+
+[concepto]
+imagen = "Una canción íntima al piano, como una confidencia cantada a media voz"
+narrativa = """
+Pieza lírica romántica para piano: melodía acompañada, cálida y sin dramatismo, sobre un fluir
+de arpegios que no se interrumpe. Tras un compás de acompañamiento solo, la melodía se presenta
+en la tónica y se cierra pronto con suavidad; la segunda frase se ensombrece hacia el relativo
+menor, baja a piano y crece hacia la dominante, que devuelve el principio en mezzoforte. La
+repetición cierra ya con firmeza en la tónica, pero la última frase se desvía, piano, hacia la
+mediante menor: el punto más tenso es su cadencia, con un acento sobre la dominante, y la
+sección termina, serena pero nostálgica, lejos de casa.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 16
+descripcion = "Cadencia hacia la mediante menor (la menor): Cad64 en el 1.er tiempo y V7 de la nueva tonalidad en el 2.º, con un acento (sfz) sobre la dominante dentro del piano general de la frase; es el punto de mayor tensión armónica, lo más lejos de la tónica, con el bajo en el grave y la melodía en el registro medio. La cima de registro y de dinámica de la melodía (mf, en su zona aguda) está en cambio en los c. 2 y 10, al presentar y al recuperar el tema"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# Textura común (toda la pieza): piano solo. M.i.: nota grave del bajo (registro grave,
+# octavas 1–2) en el arranque de cada medio compás, y desde ella un arpegio ascendente en
+# tresillos de semicorchea del acorde, que pasa a la m.d. en el registro medio (octavas 3–4);
+# la m.d. completa el arpegio con el pulgar y canta la melodía por encima, en el registro medio
+# a medio-agudo (octavas 4–5), con notas más largas que el arpegio y sin doblarla.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción de un compás: solo el acompañamiento, que fija el arpegio y la tónica"
+inicio = 1
+fin = 1
+tonalidad = "fa mayor"
+cadencia_final = "-"
+tension = 1
+armonia = "I"
+melodia = "piano"
+textura = "solo el arpegio continuo en tresillos de semicorchea desde el bajo grave, repartido entre las dos manos; sin melodía"
+dinamica = "mf"
+
+[[secciones]]
+id = "A1"
+funcion = "antecedente, frase 1 (c. 2–5): presentación del tema en la tónica, con el IV64 sobre pedal de tónica como único color; cierra con cadencia imperfecta (la melodía acaba en la 3.ª)"
+inicio = 2
+fin = 5
+tonalidad = "fa mayor"
+cadencia_final = "CAI"
+tension = 2
+armonia = "I IV64 (pedal de tónica) | I | V43 (con 4.ª suspendida) V7 | I (el V7 se mantiene arriba sobre el bajo de tónica: retardo de toda la armonía) CAI:I"
+melodia = "piano"
+textura = "melodía en la m.d., registro medio-agudo; arpegio en tresillos de semicorchea desde el bajo grave, repartido entre las manos"
+dinamica = "mf, cantabile"
+
+[[secciones]]
+id = "A2"
+funcion = "antecedente, frase 2 (c. 6–9): giro al relativo menor (vi) prolongado por su vii/o42 sobre pedal, dos compases con la misma armonía; luego predominante y semicadencia sobre V7 que empuja a la vuelta del tema"
+inicio = 6
+fin = 9
+tonalidad = "fa mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "vi vii/o42 (pedal de la fundamental del vi) | vi vii/o42 | vi ii65 | V7 SC:V7 (con nota de paso cromática en el arpegio hacia la vuelta)"
+melodia = "piano"
+textura = "la misma; la melodía en el registro medio, algo más baja que en la frase anterior; el arpegio de la m.i. toca la 7.ª en lo alto del arpegio en los acordes de séptima"
+dinamica = "p subito; crescendo desde el c. 8 y regulador < en la 2.ª mitad del c. 9 hacia el mf del c. 10"
+
+[[secciones]]
+id = "A3"
+funcion = "consecuente, frase 1 (c. 10–13): vuelve el principio del tema en la tónica; la armonía se enriquece (I6, V65) y cierra con cadencia perfecta en la tónica (V7 en estado fundamental – I)"
+inicio = 10
+fin = 13
+tonalidad = "fa mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I IV64 (pedal de tónica) | I I6 | V43 (con 4.ª suspendida) V65 | V7 CAP:I"
+melodia = "piano"
+textura = "la misma que en A1, melodía en la m.d. en el registro medio-agudo"
+dinamica = "mf; diminuendo al cadenciar"
+
+[[secciones]]
+id = "B"
+funcion = "consecuente, frase 2 (c. 14–17): modulación directa a la mediante menor (la menor). La tónica nueva entra en mayor y se prolonga con el ii/o42 sobre pedal (mismo gesto armónico que la frase hacia el vi, a una 5.ª), predominante ii/o65, Cad64 – V7 y cadencia perfecta en la menor: fin de la sección"
+inicio = 14
+fin = 17
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "I ii/o42 (pedal de tónica; la tónica, mayor, con la 3.ª elevada) | I ii/o65 | Cad64 V7 (sfz) | CAP:i"
+melodia = "piano"
+textura = "la misma; melodía en el registro medio, más baja que en A3; en el c. 17, tónica tenida en la melodía sobre el arpegio de i, que sigue fluyendo"
+dinamica = "p; acento sfz sobre el V7 del c. 16; final tranquilo en p"
+sorpresa = "La frase que en el antecedente iba al vi modula aquí a la mediante menor (la menor), con su tónica primero en mayor: la sección acaba lejos de la tónica"

@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B construye toda la obra con su gesto de partida, el arpegio ascendente con el suspiro en tresillo (c. 3–4). Ese gesto vuelve en menor en el contraste (c. 20–22), el piano lo toma en el regreso (c. 30–33) y el violín lo recuerda en la coda (c. 38). En A, en cambio, el contraste en Do (c. 20–25) estrena material, y el clímax sobre un Sol mayor (c. 26) queda tonalmente suelto. B tiene además un color armónico propio que vuelve como rasgo de la obra: el iv menor con fa natural (c. 13, 34, 39 y 41). Su clímax, el fa6 sobre mi7 en ff con la apoyatura ♭9–8 (c. 25–26), llega preparado por el ii ø7 (c. 25) y pesa mucho más que la cima de A. A tiene a su favor un bajo más lineal y el tema literal en el piano (c. 12–17 y 30–36), pero su melodía de grados conjuntos (c. 3–10) es más anodina, y el violín se queda en notas largas graves (c. 30–37).
+Qué la decide: el tema de B tiene un gesto reconocible y un color modal (iv menor) que la obra entera aprovecha; A es correcta, pero más neutra.
+¿Reconoces alguna?: ninguna

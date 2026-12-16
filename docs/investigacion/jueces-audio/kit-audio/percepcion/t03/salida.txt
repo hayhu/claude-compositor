@@ -1,0 +1,1 @@
+{"respuesta": "distinto", "como_lo_sabes": "Al escuchar ambos audios se percibe que comparten el mismo ritmo, timbre, inicio y final, pero en la parte central de la melodía cambia la altura de una nota entre s1.mp3 y s2.mp3.", "pude_oir_el_audio": true}

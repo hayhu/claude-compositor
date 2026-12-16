@@ -1,0 +1,18 @@
+{
+ "p01/o1": {
+  "A": "costura-x",
+  "B": "costura-y"
+ },
+ "p01/o2": {
+  "A": "costura-y",
+  "B": "costura-x"
+ },
+ "p02/o1": {
+  "A": "climax-y",
+  "B": "climax-x"
+ },
+ "p02/o2": {
+  "A": "climax-x",
+  "B": "climax-y"
+ }
+}

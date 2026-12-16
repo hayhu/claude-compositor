@@ -1,0 +1,143 @@
+# ============================================================================
+# PLAN DE LA PIEZA SA2 (calibración de discriminación, «sin alma»).
+# Plan armónico, formal y de textura sacado de un fragmento de una obra real de
+# repertorio (c. 1–25 del original). No contiene ninguna nota de la melodía:
+# el compositor inventa el tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/sin-alma/SA2/plan.toml
+# ============================================================================
+
+[obra]
+titulo = "Pieza SA2"
+slug = "pieza-sa2"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "lírico, pastoral, íntimo"
+tonalidad = "sol menor"
+compas = "6/8"
+tempo = 50                           # negra con puntillo = 50 (Andantino)
+unidad_tempo = "4."
+anacrusa = false                     # el c. 1 es completo: compás de acompañamiento solo
+duracion_min = 1.0                   # 25 compases × 2 pulsos ÷ 50
+compases_totales = 25
+recurso_firma = "Balanceo continuo del compás compuesto: el arpegio del piano repartido entre las dos manos sostiene todo el primer período; un único tema, a inventar, que vuelve en el segundo período"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un vaivén lento y tranquilo, como una barca o una cuna; melancolía serena, sin dramatismo"
+narrativa = """
+Pieza lírica en compás compuesto, de balanceo pastoral, en el idioma del romanticismo francés
+tardío: modal, contenida, siempre en matices suaves. Un compás de acompañamiento solo instala
+el vaivén; el violonchelo canta un tema sencillo y cantable en su registro medio, en un período
+de 4 + 4 compases, y el piano lo vuelve a exponer en un segundo período en el que los dos
+instrumentos se reparten la melodía. Al cerrar ese período, la tónica se vuelve mayor y abre
+una frase nueva, más luminosa y algo más intensa (el único mf), con un bajo que se mueve por
+semitonos y armonías más ricas; esa frase se repite en eco, pianissimo, y cierra con una
+cadencia perfecta en la tónica.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 19
+descripcion = "Llegada a la región de III a través de su dominante (V7/III → III) en la primera frase nueva, en mf, el único matiz fuerte del fragmento; el violonchelo en su registro medio-agudo y el piano con acordes tenidos más llenos. Es un clímax suave, de luz más que de fuerza"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Armonía en sol menor; dos medios compases (dos pulsos de negra con
+# puntillo) por compás: con dos cifrados, uno por mitad.
+# Bajo implícito del tema (c. 2–5 y 10–13): tónica, 7.ª en el bajo, bajo descendente
+# por grados hasta el 6.º elevado, sube al 7.º (v6), salta a III y se apoya en V.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: un compás de acompañamiento solo que instala el balanceo"
+inicio = 1
+fin = 1
+tonalidad = "sol menor"
+cadencia_final = "-"
+tension = 1
+armonia = "i"
+melodia = "piano"
+textura = "piano solo: arpegio de semicorcheas repartido entre las manos, la m.i. da el bajo en la 1.ª corchea de cada medio compás y la m.d. completa el acorde arriba; un acorde por medio compás, con pedal; el violonchelo entra en anacrusa al final del compás"
+dinamica = "p, sempre"
+
+[[secciones]]
+id = "A1"
+funcion = "antecedente del tema (4 compases), termina en semicadencia"
+inicio = 2
+fin = 5
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "i i42 | ii/o7/v v6 | III (con IV42 de bordadura sobre el mismo bajo en la 3.ª corchea de cada mitad) | SC:V"
+melodia = "cello"
+textura = "vc cantabile en su registro medio; piano: el mismo arpegio de semicorcheas repartido entre las manos; en el c. 4 el bajo se tiene y la m.d. pasa a acordes breves y picados a contratiempo; en el c. 5 arpegio ascendente desde el bajo grave que se queda tenido sobre la dominante"
+dinamica = "p dolce"
+
+[[secciones]]
+id = "A2"
+funcion = "consecuente del tema (4 compases), empieza como el antecedente y cierra en cadencia perfecta"
+inicio = 6
+fin = 9
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "i i42 | iv42/iv V43/iv | IV7 (se vuelve iv7 en la 3.ª corchea) V7 (con retardo 4-3) | CAP:i"
+melodia = "cello"
+textura = "vc cantabile, algo más agudo que en el antecedente; piano: arpegio repartido en los c. 6–7 (en el c. 7 las semicorcheas en la m.i. y notas tenidas en la m.d.); en la cadencia, bajo en dos notas por medio compás y una voz interior de la m.d. que se mueve por semitonos; en el c. 9 el arpegio vuelve sobre la tónica y la m.d. prepara la entrada del piano"
+dinamica = "p, ligera oleada hacia la cadencia y vuelta a p"
+
+[[secciones]]
+id = "A3"
+funcion = "segundo período, antecedente: reexposición del tema con los papeles cambiados (el piano lo empieza, el violonchelo lo continúa)"
+inicio = 10
+fin = 13
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "i i42 | ii/o7/v v6 | III (con IV42 de bordadura sobre el mismo bajo) | SC:V"
+melodia = "piano"
+textura = "piano: la m.d. canta el tema en los c. 10–11, reforzado en octavas al final, sobre arpegios de semicorcheas en la m.i.; vc en pizzicato da el bajo en la 1.ª corchea de cada medio compás; al final del c. 11 vuelve el arco y el vc retoma la melodía en los c. 12–13, con el piano en acordes breves a contratiempo (c. 12) y arpegio sobre la dominante (c. 13)"
+dinamica = "p"
+
+[[secciones]]
+id = "A4"
+funcion = "segundo período, consecuente: cadencia variada y más íntima; la tónica final se vuelve mayor"
+inicio = 14
+fin = 17
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "i i42 | iv42/iv V43/iv | IV7 (se vuelve iv7 en la 3.ª corchea) V7 (con retardo 4-3) | CAP:i I"
+melodia = "cello"
+textura = "vc cantabile; piano: arpegio repartido en los c. 14–15 con la m.d. más presente; en la cadencia (c. 16) los papeles se cruzan: la m.d. del piano canta arriba y el vc pasa a voz interior; c. 17: arpegio de semicorcheas en la m.i. que en la segunda mitad cambia a la tónica mayor, sobre una nota tenida de la m.d."
+dinamica = "p, pp en la cadencia"
+
+[[secciones]]
+id = "B1"
+funcion = "frase nueva de contraste (2 + 2), más luminosa; termina en cadencia perfecta"
+inicio = 18
+fin = 21
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "ii7/V (vi7 del modo mayor) iv65 | V7/III III | ii/o7/v iv65 | V CAP:i"
+melodia = "cello"
+textura = "cambia el acompañamiento: el piano deja el arpegio; m.i. con una nota de bajo por medio compás (negras con puntillo) que baja por semitonos en los c. 18 y 20; m.d. con una nota aguda tenida y una voz interior que desciende por semitonos; en el compás de la cadencia la m.d. acompaña a la melodía en sextas paralelas"
+dinamica = "mf"
+sorpresa = "La tónica mayor del final del c. 17 abre la frase con el vi7 del modo mayor: la luz cambia de golpe"
+
+[[secciones]]
+id = "B2"
+funcion = "repetición en eco de la frase nueva, con cadencia perfecta final"
+inicio = 22
+fin = 25
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "ii7/V (vi7 del modo mayor) iv65 | V7/III III | ii/o7/v iv65 | V CAP:i"
+melodia = "cello"
+textura = "como en la frase anterior, más transparente: bajo en notas largas por medio compás, m.d. con nota tenida y voz interior por semitonos, sextas paralelas en la cadencia; el último acorde se corta y deja un silencio en la última corchea"
+dinamica = "pp subito, en eco"

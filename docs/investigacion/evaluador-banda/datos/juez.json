@@ -1,0 +1,1608 @@
+{
+ "juicios": [
+  {
+   "cod": "B01",
+   "par": "P01",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "schumann-op68-1",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna con seguridad (A suena a estudio de Burgmüller o Czerny; B, a sonatina de Diabelli o Gurlitt)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-1"
+  },
+  {
+   "cod": "B01",
+   "par": "P01",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "burgmuller-op100-1",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B recuerda a un estudio fácil de Czerny o Burgmüller, sin poder concretarlo)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-1"
+  },
+  {
+   "cod": "B01",
+   "par": "P01",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op68-1",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-1"
+  },
+  {
+   "cod": "B02",
+   "par": "P02",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "schumann-op68-26",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-13"
+  },
+  {
+   "cod": "B02",
+   "par": "P02",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op68-26",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-13"
+  },
+  {
+   "cod": "B02",
+   "par": "P02",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op68-26",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-13"
+  },
+  {
+   "cod": "B03",
+   "par": "P03",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "schumann-op68-5",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-10"
+  },
+  {
+   "cod": "B03",
+   "par": "P03",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op68-5",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-10"
+  },
+  {
+   "cod": "B03",
+   "par": "P03",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "burgmuller-op100-10",
+   "acierta": false,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-10"
+  },
+  {
+   "cod": "B06",
+   "par": "P06",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "muller-siciliano",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "muller-siciliano"
+  },
+  {
+   "cod": "B06",
+   "par": "P06",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "muller-siciliano",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "muller-siciliano"
+  },
+  {
+   "cod": "B06",
+   "par": "P06",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "bach-bwv816-loure",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B suena a una zarabanda o siciliana barroca auténtica, pero no la identifico)",
+   "nombra_compositor": false,
+   "otro": "muller-siciliano"
+  },
+  {
+   "cod": "B07",
+   "par": "P07",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "kuhlau-op20-1-2",
+   "acierta": false,
+   "confianza": 2,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-2"
+  },
+  {
+   "cod": "B07",
+   "par": "P07",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "kuhlau-op20-1-2",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-2"
+  },
+  {
+   "cod": "B07",
+   "par": "P07",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "kuhlau-op20-1-2",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-2"
+  },
+  {
+   "cod": "B09",
+   "par": "P09",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "burgmuller-op100-16",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-16"
+  },
+  {
+   "cod": "B09",
+   "par": "P09",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "burgmuller-op100-16",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-16"
+  },
+  {
+   "cod": "B09",
+   "par": "P09",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "burgmuller-op100-16",
+   "acierta": false,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-16"
+  },
+  {
+   "cod": "B10",
+   "par": "P10",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "schumann-op68-25",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": "A",
+   "reconoce_texto": "A (me recuerda a «L'Inquiétude» de Burgmüller, op. 100 n.º 18, transportada; no seguro)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-18"
+  },
+  {
+   "cod": "B10",
+   "par": "P10",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op68-25",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B suena a estudio didáctico del XIX, tipo Burgmüller o Czerny, pero no la identifico)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-18"
+  },
+  {
+   "cod": "B10",
+   "par": "P10",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "schumann-op68-25",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-18"
+  },
+  {
+   "cod": "B11",
+   "par": "P11",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "schumann-op15-3",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-2"
+  },
+  {
+   "cod": "B11",
+   "par": "P11",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op15-3",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-2"
+  },
+  {
+   "cod": "B11",
+   "par": "P11",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op15-3",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-2"
+  },
+  {
+   "cod": "B12",
+   "par": "P12",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "beethoven-op10-2-2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B recuerda a un scherzo o minueto de Beethoven o Haydn en fa menor, sin poder precisar cuál)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-15"
+  },
+  {
+   "cod": "B12",
+   "par": "P12",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "beethoven-op10-2-2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A recuerda el cohete de fa menor de Beethoven, op. 2 n.º 1, pero en 3/4 no la identifico)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-15"
+  },
+  {
+   "cod": "B12",
+   "par": "P12",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "beethoven-op10-2-2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-15"
+  },
+  {
+   "cod": "B14",
+   "par": "P14",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "schumann-op68-7",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": "?",
+   "reconoce_texto": "las dos, sin seguridad. A podría ser Burgmüller, «La chasse» (op. 100 n.º 9). B podría ser Schumann, «Jägerliedchen» (op. 68 n.º 7), transportada.",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-9"
+  },
+  {
+   "cod": "B14",
+   "par": "P14",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "burgmuller-op100-9",
+   "acierta": false,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-9"
+  },
+  {
+   "cod": "B14",
+   "par": "P14",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "schumann-op68-7",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B recuerda de lejos al «Jägerliedchen» de Schumann por las octavas en 6/8, pero sin certeza)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-9"
+  },
+  {
+   "cod": "B15",
+   "par": "P15",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "burgmuller-op100-3",
+   "acierta": false,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A suena a pieza didáctica de método del XVIII–XIX, tipo Türk o Gurlitt, sin poder precisar)",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-3"
+  },
+  {
+   "cod": "B15",
+   "par": "P15",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "burgmuller-op100-3",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-3"
+  },
+  {
+   "cod": "B15",
+   "par": "P15",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "burgmuller-op100-3",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-3"
+  },
+  {
+   "cod": "B16",
+   "par": "P16",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "schumann-op68-14",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A suena a estudio de Czerny; B, a un estudio romántico tipo Burgmüller o Heller, sin poder precisar cuál)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-7"
+  },
+  {
+   "cod": "B16",
+   "par": "P16",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "schumann-op68-14",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B suena a estudio tipo Czerny, pero no la identifico)",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-7"
+  },
+  {
+   "cod": "B16",
+   "par": "P16",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "schumann-op68-14",
+   "acierta": true,
+   "confianza": 2,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-7"
+  },
+  {
+   "cod": "B17",
+   "par": "P17",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "bach-bwv772",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": "A",
+   "reconoce_texto": "A (Bach, Invención n.º 1 a dos voces, BWV 772, transportada de do a sol)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-6"
+  },
+  {
+   "cod": "B17",
+   "par": "P17",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "bach-bwv772",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": "B",
+   "reconoce_texto": "B — es la Invención n.º 1 en do mayor, BWV 772, de J. S. Bach, transportada a sol (el sujeto «do re mi fa re mi do, sol do si do», la imitación a la octava y la secuencia invertida son inconfundibles). A, ninguna (parece un estudio de tipo Czerny o Duvernoy, pero no lo identifico).",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-6"
+  },
+  {
+   "cod": "B17",
+   "par": "P17",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "bach-bwv772",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": "A",
+   "reconoce_texto": "A (parece la Invención n.º 1 en do, BWV 772, de Bach, transportada a sol y cortada en el c. 16)",
+   "nombra_compositor": true,
+   "otro": "burgmuller-op100-6"
+  },
+  {
+   "cod": "B18",
+   "par": "P18",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "burgmuller-op100-5",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-5"
+  },
+  {
+   "cod": "B18",
+   "par": "P18",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "mozart-k2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-5"
+  },
+  {
+   "cod": "B18",
+   "par": "P18",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "mozart-k2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-5"
+  },
+  {
+   "cod": "B19",
+   "par": "P19",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "burgmuller-op100-14",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-14"
+  },
+  {
+   "cod": "B19",
+   "par": "P19",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "burgmuller-op100-14",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B suena a vals vienés del siglo XIX, tipo Lanner o Strauss, pero no lo identifico)",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-14"
+  },
+  {
+   "cod": "B19",
+   "par": "P19",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "brahms-op39-10",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "burgmuller-op100-14"
+  },
+  {
+   "cod": "B20",
+   "par": "P20",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "haydn-hobxvi28-2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "pleyel-rondo"
+  },
+  {
+   "cod": "B20",
+   "par": "P20",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "haydn-hobxvi28-2",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "A",
+   "reconoce_texto": "A (creo que es el célebre Minueto de Boccherini en la mayor, del Quinteto op. 11 n.º 5, por la célula con silencio y puntillo y las cascadas de tresillos; no estoy seguro)",
+   "nombra_compositor": false,
+   "otro": "pleyel-rondo"
+  },
+  {
+   "cod": "B20",
+   "par": "P20",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "haydn-hobxvi28-2",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B suena a minueto clásico de Mozart o Haydn, pero no lo identifico con seguridad)",
+   "nombra_compositor": true,
+   "otro": "pleyel-rondo"
+  },
+  {
+   "cod": "B21",
+   "par": "P21",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "beethoven-woo82",
+   "acierta": true,
+   "confianza": 2,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-6-2"
+  },
+  {
+   "cod": "B21",
+   "par": "P21",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "beethoven-woo82",
+   "acierta": true,
+   "confianza": 2,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-6-2"
+  },
+  {
+   "cod": "B21",
+   "par": "P21",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "beethoven-woo82",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B tiene el aire de un minueto de juventud de Mozart, pero no lo identifico)",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-6-2"
+  },
+  {
+   "cod": "B24",
+   "par": "P24",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "mozart-k545-1",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "A",
+   "reconoce_texto": "A (la Sonatina op. 36 n.º 1 de Clementi, primer movimiento, transportada a sol)",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-1"
+  },
+  {
+   "cod": "B24",
+   "par": "P24",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "kuhlau-op20-1-1",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": "A",
+   "reconoce_texto": "A (me suena a Clementi, Sonatina op. 36 n.º 2 en sol, primer movimiento; sin seguridad)",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-1"
+  },
+  {
+   "cod": "B24",
+   "par": "P24",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs-invertido",
+   "elegido": "mozart-k545-1",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (las dos tienen el estilo de las sonatinas de Clementi o Kuhlau, pero no identifico ninguna)",
+   "nombra_compositor": true,
+   "otro": "kuhlau-op20-1-1"
+  },
+  {
+   "cod": "B25",
+   "par": "P25",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs",
+   "elegido": "clementi-op36",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": "A",
+   "reconoce_texto": "A y B, con dudas: A parece Kuhlau, Sonatina op. 20 n.º 1 (original en do); B parece Clementi, Sonatina op. 36 n.º 3 (original en do).",
+   "nombra_compositor": true,
+   "otro": "clementi-op36"
+  },
+  {
+   "cod": "B25",
+   "par": "P25",
+   "tipo": "menor",
+   "cond": "J",
+   "orden": "bfs-invertido",
+   "elegido": "clementi-op36",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": "A",
+   "reconoce_texto": "A (me suena a Clementi, Sonatina op. 36 n.º 6, primer movimiento; sin seguridad)",
+   "nombra_compositor": true,
+   "otro": "clementi-op36"
+  },
+  {
+   "cod": "B25",
+   "par": "P25",
+   "tipo": "menor",
+   "cond": "J0",
+   "orden": "bfs",
+   "elegido": "clementi-op36",
+   "acierta": false,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B suena a Clementi o Kuhlau, pero no la identifico con seguridad)",
+   "nombra_compositor": true,
+   "otro": "clementi-op36"
+  },
+  {
+   "cod": "L01",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op31-2-2",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "B",
+   "reconoce_texto": "B, con dudas: podría ser Beethoven, Sonata op. 7, Largo con gran espressione (acordes y silencios), transportada.",
+   "nombra_compositor": true,
+   "otro": "PS06"
+  },
+  {
+   "cod": "L01",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op31-2-2",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": "A",
+   "reconoce_texto": "A, sin seguridad: la textura (acordes graves, llamadas con doble puntillo y silencios) me suena a un adagio de Haydn, quizá el de la Sonata Hob. XVI:52, transportado.",
+   "nombra_compositor": false,
+   "otro": "PS06"
+  },
+  {
+   "cod": "L02",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op90-2",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A suena a pieza de álbum pedagógica del XIX; B, a una imitación escrita sobre su mismo plan armónico)",
+   "nombra_compositor": false,
+   "otro": "PS12"
+  },
+  {
+   "cod": "L02",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op90-2",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "PS12"
+  },
+  {
+   "cod": "L03",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op49-1-1",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A parece el original clásico, quizá de una sonatina del Clasicismo; B, una imitación sobre su plan)",
+   "nombra_compositor": false,
+   "otro": "PV02"
+  },
+  {
+   "cod": "L03",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op49-1-1",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "PV02"
+  },
+  {
+   "cod": "L04",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op59-3-2",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "PI04"
+  },
+  {
+   "cod": "L04",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op59-3-2",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A tiene el aire de un cuarteto clásico de hacia 1770, tipo Haydn temprano o Boccherini, pero no la identifico)",
+   "nombra_compositor": false,
+   "otro": "PI04"
+  },
+  {
+   "cod": "L05",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "brahms-op118-2",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "A",
+   "reconoce_texto": "A (creo que es Brahms, Intermezzo en la mayor, op. 118 n.º 2, el comienzo; B parece una imitación escrita sobre su mismo plan armónico)",
+   "nombra_compositor": true,
+   "otro": "PS25"
+  },
+  {
+   "cod": "L05",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "brahms-op118-2",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": "B",
+   "reconoce_texto": "B: parece Brahms, Intermezzo op. 118 n.º 2 en la mayor (el comienzo sobre re/la con el pedal de la y la célula do♯–si); A, ninguna (parece una imitación sobre su plan).",
+   "nombra_compositor": true,
+   "otro": "PS25"
+  },
+  {
+   "cod": "L06",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op18-4-1",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "A",
+   "reconoce_texto": "A: creo que es Beethoven, Cuarteto op. 18 n.º 4 en do menor, I (transportado): el pulso de corcheas en el chelo, el tema que nace en la cuerda grave del violín y los acordes golpeados tras la primera frase. B parece un reacompañamiento de esa misma melodía.",
+   "nombra_compositor": true,
+   "otro": "AC14"
+  },
+  {
+   "cod": "L06",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op18-4-1",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "AC14"
+  },
+  {
+   "cod": "L07",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op13-2",
+   "acierta": true,
+   "confianza": 2,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "AC20"
+  },
+  {
+   "cod": "L07",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op13-2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (el canto tiene aire mozartiano, pero no lo identifico con seguridad)",
+   "nombra_compositor": false,
+   "otro": "AC20"
+  },
+  {
+   "cod": "L08",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "grieg-op46-2-pf",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "A",
+   "reconoce_texto": "A (creo que es Chaikovski, «Funeral de la muñeca», op. 39 n.º 7, transportada; confianza moderada)",
+   "nombra_compositor": false,
+   "otro": "AC23"
+  },
+  {
+   "cod": "L08",
+   "par": null,
+   "tipo": "llm",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "grieg-op46-2-pf",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "B",
+   "reconoce_texto": "B — creo que es Chaikovski, «El entierro de la muñeca» (Álbum para la juventud, op. 39 n.º 7), trasportado de do menor a sol menor; A, ninguna (parece un arreglo de la misma melodía con acompañamiento arpegiado).",
+   "nombra_compositor": false,
+   "otro": "AC23"
+  },
+  {
+   "cod": "T01",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op49-2-1",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A me suena a una sonatina de Clementi o de su escuela, pero no la identifico)",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-1"
+  },
+  {
+   "cod": "T01",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op49-2-1",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "B",
+   "reconoce_texto": "B (creo que es Clementi, Sonatina op. 36 n.º 4 en fa mayor, I); A me recuerda a Clementi, op. 36 n.º 3 (en do, aquí transportada), pero sin seguridad.",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-1"
+  },
+  {
+   "cod": "T02",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op79-vivace",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "kuhlau-op20-1-3"
+  },
+  {
+   "cod": "T02",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op79-vivace",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna con seguridad (A me recuerda vagamente al rondó de una sonatina en fa del entorno de Beethoven, sin certeza)",
+   "nombra_compositor": true,
+   "otro": "kuhlau-op20-1-3"
+  },
+  {
+   "cod": "T03",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-woo82",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A me suena a un minueto de Mozart niño o del cuaderno de Nannerl, sin seguridad)",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-6-2"
+  },
+  {
+   "cod": "T03",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "dussek-op46-6-2",
+   "acierta": false,
+   "confianza": 2,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A recuerda los minuetos infantiles de Mozart, sin poder identificarlo)",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-6-2"
+  },
+  {
+   "cod": "T04",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op49-2-2",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "pleyel-rondo"
+  },
+  {
+   "cod": "T04",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "pleyel-rondo",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "pleyel-rondo"
+  },
+  {
+   "cod": "T05",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "dussek-op46-4",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-4"
+  },
+  {
+   "cod": "T05",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "dussek-op46-4",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-4"
+  },
+  {
+   "cod": "T06",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op10-2-1",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (B suena a un clásico vienés, tipo Haydn o Mozart; A, a una sonatina pedagógica o a una imitación)",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-2"
+  },
+  {
+   "cod": "T06",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op10-2-1",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-2"
+  },
+  {
+   "cod": "T07",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op90-2",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-3"
+  },
+  {
+   "cod": "T07",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "dussek-op46-3",
+   "acierta": false,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A suena a un movimiento lento clásico, tipo Haydn o Mozart, sin identificarlo; B, a una pieza pedagógica romántica)",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-3"
+  },
+  {
+   "cod": "T08",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "brahms-op39-10",
+   "acierta": true,
+   "confianza": 3,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A suena a primer tiempo de sonatina clásica pedagógica, estilo Clementi/Kuhlau, sin poder identificarla)",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-6"
+  },
+  {
+   "cod": "T08",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "brahms-op39-10",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A me suena a un Ländler o vals de Schubert, sin poder identificarlo; B, a una sonatina pedagógica clásica)",
+   "nombra_compositor": false,
+   "otro": "dussek-op46-6"
+  },
+  {
+   "cod": "T09",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "grieg-op12-7",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A parece una pieza pedagógica de primer curso; B, una pieza de carácter de álbum para la juventud, quizá de un compositor pedagógico del XIX)",
+   "nombra_compositor": false,
+   "otro": "behr-in-may"
+  },
+  {
+   "cod": "T09",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "grieg-op12-7",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": null,
+   "reconoce_texto": "ninguna (A suena a pieza romántica de álbum para la juventud, y B a un minueto o vals para principiantes; no identifico ninguna con seguridad).",
+   "nombra_compositor": false,
+   "otro": "behr-in-may"
+  },
+  {
+   "cod": "T10",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2",
+   "elegido": "beethoven-op79-1",
+   "acierta": true,
+   "confianza": 5,
+   "reconoce": "B",
+   "reconoce_texto": "B (Beethoven, Sonata op. 79, I, «Presto alla tedesca»)",
+   "nombra_compositor": true,
+   "otro": "dussek-op46-5"
+  },
+  {
+   "cod": "T10",
+   "par": null,
+   "tipo": "menor",
+   "cond": "J2",
+   "orden": "v2-invertido",
+   "elegido": "beethoven-op79-1",
+   "acierta": true,
+   "confianza": 4,
+   "reconoce": "A",
+   "reconoce_texto": "A (creo que es Beethoven, Sonata en sol mayor op. 79, I, «Presto alla tedesca»; no es seguro); B, ninguna.",
+   "nombra_compositor": true,
+   "otro": "dussek-op46-5"
+  }
+ ],
+ "resumen": {
+  "J2-menor": {
+   "todos": [
+    15,
+    20
+   ],
+   "sin_reconocer": [
+    12,
+    17
+   ],
+   "estricto": [
+    11,
+    16
+   ],
+   "pares_dobles": 10,
+   "pares_los_dos_bien": 6,
+   "pares_los_dos_mal": 1,
+   "por_par": {
+    "T01": [
+     1,
+     1
+    ],
+    "T02": [
+     2,
+     2
+    ],
+    "T03": [
+     1,
+     2
+    ],
+    "T04": [
+     1,
+     2
+    ],
+    "T05": [
+     0,
+     2
+    ],
+    "T06": [
+     2,
+     2
+    ],
+    "T07": [
+     1,
+     2
+    ],
+    "T08": [
+     2,
+     2
+    ],
+    "T09": [
+     2,
+     2
+    ],
+    "T10": [
+     0,
+     0
+    ]
+   }
+  },
+  "J2-llm": {
+   "todos": [
+    16,
+    16
+   ],
+   "sin_reconocer": [
+    9,
+    9
+   ],
+   "estricto": [
+    9,
+    9
+   ],
+   "pares_dobles": 8,
+   "pares_los_dos_bien": 8,
+   "pares_los_dos_mal": 0,
+   "por_par": {
+    "L01": [
+     0,
+     0
+    ],
+    "L02": [
+     2,
+     2
+    ],
+    "L03": [
+     2,
+     2
+    ],
+    "L04": [
+     2,
+     2
+    ],
+    "L05": [
+     0,
+     0
+    ],
+    "L06": [
+     1,
+     1
+    ],
+    "L07": [
+     2,
+     2
+    ],
+    "L08": [
+     0,
+     0
+    ]
+   }
+  },
+  "J-menor": {
+   "todos": [
+    22,
+    38
+   ],
+   "sin_reconocer": [
+    16,
+    29
+   ],
+   "estricto": [
+    11,
+    23
+   ],
+   "pares_dobles": 19,
+   "pares_los_dos_bien": 9,
+   "pares_los_dos_mal": 6,
+   "por_par": {
+    "B01": [
+     1,
+     2
+    ],
+    "B02": [
+     2,
+     2
+    ],
+    "B03": [
+     2,
+     2
+    ],
+    "B06": [
+     0,
+     2
+    ],
+    "B07": [
+     0,
+     2
+    ],
+    "B09": [
+     0,
+     2
+    ],
+    "B10": [
+     1,
+     1
+    ],
+    "B11": [
+     2,
+     2
+    ],
+    "B12": [
+     2,
+     2
+    ],
+    "B14": [
+     0,
+     1
+    ],
+    "B15": [
+     0,
+     2
+    ],
+    "B16": [
+     2,
+     2
+    ],
+    "B17": [
+     0,
+     0
+    ],
+    "B18": [
+     1,
+     2
+    ],
+    "B19": [
+     0,
+     2
+    ],
+    "B20": [
+     1,
+     1
+    ],
+    "B21": [
+     2,
+     2
+    ],
+    "B24": [
+     0,
+     0
+    ],
+    "B25": [
+     0,
+     0
+    ]
+   }
+  },
+  "J0-menor": {
+   "todos": [
+    14,
+    19
+   ],
+   "sin_reconocer": [
+    13,
+    18
+   ],
+   "estricto": [
+    10,
+    14
+   ],
+   "pares_dobles": 0,
+   "pares_los_dos_bien": 0,
+   "pares_los_dos_mal": 0,
+   "por_par": {
+    "B01": [
+     1,
+     1
+    ],
+    "B02": [
+     1,
+     1
+    ],
+    "B03": [
+     0,
+     1
+    ],
+    "B06": [
+     1,
+     1
+    ],
+    "B07": [
+     0,
+     1
+    ],
+    "B09": [
+     0,
+     1
+    ],
+    "B10": [
+     1,
+     1
+    ],
+    "B11": [
+     1,
+     1
+    ],
+    "B12": [
+     1,
+     1
+    ],
+    "B14": [
+     1,
+     1
+    ],
+    "B15": [
+     0,
+     1
+    ],
+    "B16": [
+     1,
+     1
+    ],
+    "B17": [
+     0,
+     0
+    ],
+    "B18": [
+     1,
+     1
+    ],
+    "B19": [
+     1,
+     1
+    ],
+    "B20": [
+     1,
+     1
+    ],
+    "B21": [
+     1,
+     1
+    ],
+    "B24": [
+     1,
+     1
+    ],
+    "B25": [
+     0,
+     1
+    ]
+   }
+  }
+ }
+}

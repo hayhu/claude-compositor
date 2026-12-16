@@ -1,0 +1,12 @@
+{
+ "id": "burgmuller-op100-13",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "24",
+  "25",
+  "26",
+  "27"
+ ],
+ "cambios": "Cambios: c. 24–27 (solo la mano izquierda; la melodía queda intacta). En la versión original la m.i. se quedaba entera en la octava 4, con unísonos duplicados y un G4 fijo pegado a la melodía, así que el pasaje no tenía bajo real. Ahora tiene una voz grave en el registro 2–3 y acordes a contratiempo que siguen la armonía. c. 24: el bajo G2→B2 bajo [B3 F4] define claramente el G7. c. 25: C3→A2 convierte la segunda mitad en la menor y da más color a la caída C5–A4. c. 26: el bajo G2–A2–D3 con acordes G, Am, A7 (C#4 G4) y Dm armoniza el cromatismo B–C–C#–D de la melodía como dominante secundaria hacia ii. c. 27: el bajo cromático ascendente E3–F3–F#3–G3 (C/E, Dm/F, F#°7, C/G) refuerza la subida C–D–D#–E y desemboca con tensión creciente en el G7 *mf* del c. 28. Los c. 32–35 conservan la versión ligera original, de modo que la reexposición contrasta en textura.",
+ "intento": 1
+}

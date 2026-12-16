@@ -1,0 +1,41 @@
+# Ancla del tema de m29 lento-violin (F5; elegir-versiones.md §8).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m29/lento-violin/ancla/experimento.toml <scratchpad>/anc
+# Reales lentos en 4/4 (o 2/2) y en mayor, de anclas-lento (repertorio/corpus-anclas.toml): Mozart K. 458/III
+# (Adagio, mi bemol, 4/4) y Haydn op. 76/5/II (Largo cantabile, fa sostenido mayor, 2/2). No son el andamio
+# (Mendelssohn op. 85/1) ni están en temas.toml. Los demás del grupo son 6/8 o 3/4.
+semilla = 20261216
+
+[[tema]]
+id = "m29-a"
+ly = "examen/obras/m29/lento-violin/candidatos/tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "mi bemol mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "m29-c"
+ly = "examen/obras/m29/lento-violin/candidatos/tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "mi bemol mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "k458"
+corpus = "ancla-mozart-k458-3"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "op76-5"
+corpus = "ancla-haydn-op76-5-2"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "lento-4-4"
+compas = "4/4"
+pulso = "4"
+compases = 16
+pruebas = ["m29-a", "m29-c"]
+anclas = ["k458", "op76-5"]
+encargo = "Pieza lenta y cantable en compás binario (andante, romanza, adagio); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

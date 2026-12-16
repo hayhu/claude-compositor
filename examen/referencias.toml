@@ -1,0 +1,759 @@
+# Referencias reales del examen de encargos (H2.4). Una [[referencia]] por pieza y encargo.
+#
+# REGLAS (examen/README.md, §3):
+# - Dominio público o licencia libre (CC0, CC BY, CC BY-SA), del corpus de repertorio/ o traídas con la tubería
+#   de repertorio/corpus/ (Scheme revisado, una carpeta por obra, Python con -I). Las traídas para el examen van por
+#   repertorio/corpus/examen_refs.py (Mutopia y OpenScore Lieder; lista en examen-lista.toml) a su propio manifiesto,
+#   repertorio/corpus-examen.toml, que no lee ninguna calibración.
+# - INDEPENDENCIA (H1.5): ninguna está entre lo que lee el compositor. Se comprobó con grep (compositor + opus) en
+#   .claude/skills/compositor/ entero (lecturas, adn, modelos, estilos, caracteres, ejemplos…) y en los ejemplos
+#   resueltos de J2 (docs/calibracion-discriminacion/exp3/ejemplos-resueltos.md,
+#   docs/investigacion/sencillez-justa/ejemplos-resueltos-v2.md). Script: herramientas/examen.py independencia.
+# - Y AL REVÉS: estas piezas NO pueden entrar después en references/ (lecturas, adn, modelos, caracteres…), ni en
+#   las anclas del tema (repertorio/corpus-anclas.toml), ni en los ejemplos de J2. Si entran, el examen deja de
+#   medir lo que dice y hay que cambiar la referencia (y volver a juzgar el anclaje).
+# - RECONOCIMIENTO: se cambia toda referencia que J2 nombra bien en más de 1 de cada 4 juicios (README, §3).
+# - papel: maestro (lo que hay que alcanzar) o menor (ancla por abajo: compositor menor o pedagógico).
+# - estado:
+#     listo            en el corpus, independiente, con el corte fijado: montar la usa
+#     reserva          igual que listo, pero no se monta: entra si una lista cae por reconocimiento
+#     retirada         J2 la reconoce (más de 1 de cada 4 juicios): no se usa; sus juicios quedan en el registro
+#     no-disponible    candidata que no está en Mutopia ni en OpenScore con licencia libre: no se pudo traer
+# - instrumentacion: la de la pieza real. Si no coincide con la del encargo, la pieza es una referencia
+#   PROVISIONAL de carácter (marcada con provisional = true). Los Lieder van con la voz como cuerda («violin» en el
+#   envoltorio): es la plantilla del encargo con la voz en lugar del instrumento, y no se marcan provisionales.
+# - compases: el fragmento, en la numeración de partitura_texto.py, terminado en un cierre de frase; 32–48 c.
+#   Se admiten tramos: "1-18,42-65" (para saltar una repetición o un interludio).
+#
+# Ids: real:<id> en el registro (evaluacion/juicios.jsonl). La lista completa se pasa a la bóveda (H1.2) para que
+# no las repita.
+
+# ============================================================== lento-chelo (re menor, 6/8, Lento cantabile)
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:viardot-lamento"
+buscar = "lamento"
+papel = "maestro"
+estado = "listo"
+compositor = "P. Viardot"
+obra = "Lamento VWV 1139 (la voz, como violonchelo)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-viardot-lamento.ly"
+compases = "1-40"
+tonalidad = "si menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "6/8 Andante; c. 39–40: cadencia en la tónica y el piano la cierra (la canción sigue hasta el c. 77)"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:brahms-op7-3"
+papel = "maestro"
+estado = "listo"
+compositor = "J. Brahms"
+obra = "«Anklänge» op. 7 n.º 3 (la voz, como violonchelo)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-brahms-op7-3.ly"
+compases = "1-44"
+tonalidad = "la menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "completa (3/4, Andante moderato); A–B–A′ con la vuelta en el c. 35"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:schubert-d772"
+papel = "maestro"
+estado = "listo"
+compositor = "F. Schubert"
+obra = "«Wehmut» D 772 (la voz, como violonchelo)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-schubert-d772.ly"
+compases = "1-39"
+tonalidad = "re menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "completa (4/4, Langsam), en la tonalidad del encargo"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:muller-siciliano"
+buscar = "sicilian"
+papel = "menor"
+estado = "listo"
+provisional = true
+compositor = "A. E. Müller"
+obra = "Siciliano en la menor"
+instrumentacion = "piano"
+ly = "repertorio/corpus/muller-siciliano.ly"
+compases = "1-30"
+tonalidad = "la menor"
+fuente = "Mutopia 208 (dominio público), ya en el corpus pedagógico"
+nota = "completa (30 c. de 6/8); en la prueba de humo, 0 reconocimientos en 8 juicios"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:hensel-op1-1"
+papel = "maestro"
+estado = "reserva"
+compositor = "F. Hensel"
+obra = "«Schwanenlied» op. 1 n.º 1 (la voz, como violonchelo)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-hensel-op1-1.ly"
+compases = "1-35"
+tonalidad = "sol menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "6/8 Andante; c. 35: semicadencia (la canción entera, 54 c., se pasa de 48)"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:chopin-op72-1"
+papel = "maestro"
+estado = "retirada"
+provisional = true
+compositor = "F. Chopin"
+obra = "Nocturno en mi menor op. 72 n.º 1"
+instrumentacion = "piano"
+ly = "repertorio/corpus/chopin-op72-1.ly"
+compases = "1-57"
+tonalidad = "mi menor"
+fuente = "Mutopia 509 (CC BY-SA), ya en el corpus"
+nota = "retirada: J2 la reconoce en 5 de 8 juicios (prueba de humo)"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:chopin-op9-1"
+papel = "maestro"
+estado = "retirada"
+provisional = true
+compositor = "F. Chopin"
+obra = "Nocturno en si♭ menor op. 9 n.º 1, sección A"
+instrumentacion = "piano"
+ly = "repertorio/corpus/chopin-op9-1.ly"
+compases = "1-18"
+tonalidad = "si bemol menor"
+fuente = "Mutopia 582 (CC BY-SA), ya en el corpus"
+nota = "retirada: J2 la reconoce en 7 de 8 juicios (prueba de humo)"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:field-nocturno-h37"
+papel = "maestro"
+estado = "retirada"
+provisional = true
+compositor = "J. Field"
+obra = "Nocturno H. 37 (n.º 5) en si♭ mayor"
+instrumentacion = "piano"
+ly = "repertorio/corpus/field-nocturno-h37.ly"
+compases = "1-43"
+tonalidad = "si bemol mayor"
+fuente = "Mutopia 2137 (CC BY-SA), ya en el corpus"
+nota = "retirada: J2 la reconoce en 3 de 10 juicios (prueba de humo), más de 1 de cada 4"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:schubert-d827"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "F. Schubert"
+obra = "«Nacht und Träume» D 827"
+instrumentacion = "voz y piano"
+fuente = "OpenScore Lieder"
+nota = "no se trajo: demasiado conocida (riesgo de reconocimiento); la sustituye «Wehmut» D 772"
+
+[[referencia]]
+encargo = "lento-chelo"
+id = "real:brahms-op86-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "J. Brahms"
+obra = "«Feldeinsamkeit» op. 86 n.º 2"
+instrumentacion = "voz y piano"
+fuente = "OpenScore Lieder"
+nota = "no se trajo: demasiado conocida; la sustituye «Anklänge» op. 7 n.º 3"
+
+# ============================================================== vals (la menor, 3/4, ♩ = 144)
+# El corpus solo tiene valses que el compositor ya leyó (Chopin op. 64/1 y op. 69/2, Brahms op. 39, Chaikovski
+# op. 39) o que son anclas (Spagnoletti). Mutopia no tiene más valses de Chopin: los maestros son Lieder en vals.
+
+[[referencia]]
+encargo = "vals"
+id = "real:zemlinsky-op6-1"
+papel = "maestro"
+estado = "listo"
+compositor = "A. Zemlinsky"
+obra = "Walzer-Gesänge op. 6 n.º 1, «Liebe Schwalbe» (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-zemlinsky-op6-1.ly"
+compases = "3-17,21-36,41-56"
+tonalidad = "la mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "A (3–17) B (21–36, cierra en el c. 36) A′ (41–56); sin la introducción, los enlaces del piano ni la coda (58 c. en total)"
+
+[[referencia]]
+encargo = "vals"
+id = "real:zemlinsky-op6-3"
+papel = "maestro"
+estado = "listo"
+compositor = "A. Zemlinsky"
+obra = "Walzer-Gesänge op. 6 n.º 3, «Fensterlein, nachts bist du zu» (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-zemlinsky-op6-3.ly"
+compases = "1-36"
+tonalidad = "fa mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "A (1–13) B (14–27, en re♭) A′ (28–35) y el primer compás del piano; lo que sigue es el epílogo del piano"
+
+[[referencia]]
+encargo = "vals"
+id = "real:brahms-op48-1"
+papel = "maestro"
+estado = "listo"
+compositor = "J. Brahms"
+obra = "«Der Gang zum Liebchen» op. 48 n.º 1 (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-brahms-op48-1.ly"
+compases = "1-38"
+tonalidad = "mi menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "3/4 con grazia; estrófica: la 1.ª estrofa (1–30) y la vuelta de la 2.ª hasta su primera cadencia (c. 38)"
+
+[[referencia]]
+encargo = "vals"
+id = "real:streabbog-etoiles-1"
+buscar = "etoiles"
+papel = "menor"
+estado = "listo"
+provisional = true
+compositor = "J. L. Gobbaerts (Streabbog)"
+obra = "Les étoiles d'or, n.º 1, Valse"
+instrumentacion = "piano"
+ly = "repertorio/corpus/streabbog-etoiles-1.ly"
+compases = "1-48"
+tonalidad = "do mayor"
+fuente = "Mutopia 2092 (CC BY-SA), ya en el corpus pedagógico"
+nota = "A (1–16) B (17–32, a la dominante) A′ (33–48, cadencia f en la tónica)"
+
+[[referencia]]
+encargo = "vals"
+id = "real:chopin-op34-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "F. Chopin"
+obra = "Vals en la menor op. 34 n.º 2"
+instrumentacion = "piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder (y es muy conocido)"
+
+[[referencia]]
+encargo = "vals"
+id = "real:chopin-op70-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "F. Chopin"
+obra = "Vals en fa menor op. 70 n.º 2"
+instrumentacion = "piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder"
+
+[[referencia]]
+encargo = "vals"
+id = "real:grieg-op12-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "E. Grieg"
+obra = "Piezas líricas op. 12 n.º 2, Vals"
+instrumentacion = "piano"
+fuente = "no está en Mutopia (solo otras Piezas líricas); op. 12/7 está en lecturas"
+
+[[referencia]]
+encargo = "vals"
+id = "real:schubert-d365-vals"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "F. Schubert"
+obra = "Valses (Originaltänze D 365 o Valses sentimentales D 779)"
+instrumentacion = "piano"
+fuente = "no están en Mutopia ni en OpenScore Lieder"
+
+# ============================================================== rapido-brillante (la mayor, 2/4, ♩ = 132)
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:beethoven-op69-3-allegro"
+papel = "maestro"
+estado = "listo"
+compositor = "L. van Beethoven"
+obra = "Sonata para violonchelo y piano op. 69, III. Allegro vivace (desde c. 19, tras el Adagio)"
+instrumentacion = "violonchelo y piano"
+ly = "repertorio/corpus/beethoven-op69-3.ly"
+compases = "19-61"
+tonalidad = "la mayor"
+fuente = "Mutopia 685 (dominio público), ya en el corpus"
+nota = "2/2: tema (19–25), el piano lo repite (26–33), transición y llegada del 2.º tema con su cadencia en mi (c. 61)"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:lang-op25-2"
+buscar = "winterseufzer"
+papel = "maestro"
+estado = "listo"
+compositor = "J. Lang"
+obra = "«Winterseufzer» op. 25 n.º 2 (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-lang-op25-2.ly"
+compases = "1-44"
+tonalidad = "la mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "2/4 Allegro; la 1.ª estrofa, con la cadencia f en la tónica (c. 43) y el compás del piano"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:beethoven-op52-4"
+papel = "maestro"
+estado = "listo"
+compositor = "L. van Beethoven"
+obra = "«Mailied» op. 52 n.º 4 (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-beethoven-op52-4.ly"
+compases = "1-39"
+tonalidad = "mi bemol mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "2/4 Allegro; la 1.ª estrofa hasta su cadencia en la tónica (c. 39)"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:vanhal-op42-1"
+papel = "menor"
+estado = "listo"
+provisional = true
+compositor = "J. B. Vanhal"
+obra = "Rondó op. 42 n.º 1"
+instrumentacion = "piano"
+ly = "repertorio/corpus/vanhal-op42-1.ly"
+compases = "1-48"
+tonalidad = "do mayor"
+fuente = "Mutopia, ya en el corpus pedagógico"
+nota = "2/4: estribillo, copla y vuelta del estribillo hasta su cadencia (c. 48)"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:duchambge-matelot"
+buscar = "matelot"
+papel = "menor"
+estado = "reserva"
+compositor = "P. Duchambge"
+obra = "«Le matelot», romance (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-duchambge-matelot.ly"
+compases = "1-48"
+tonalidad = "mi mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "2/4 Allegro; la 1.ª estrofa (con la repetición desplegada, 96 c.)"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:haydn-hobxvi28-3"
+papel = "maestro"
+estado = "reserva"
+provisional = true
+compositor = "J. Haydn"
+obra = "Sonata Hob. XVI:28, III. Presto"
+instrumentacion = "piano"
+ly = "repertorio/corpus/haydn-hobxvi28-3.ly"
+compases = "1-44"
+tonalidad = "mi bemol mayor"
+fuente = "Mutopia, ya en el corpus pedagógico"
+nota = "tema (1–12) con su repetición y la 2.ª parte (25–34) con la suya, hasta la cadencia en la tónica (c. 44)"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:mozart-k301-1"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "W. A. Mozart"
+obra = "Sonata para violín y piano K. 301, I"
+instrumentacion = "violín y piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:beethoven-op12-1-3"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "L. van Beethoven"
+obra = "Sonata para violín y piano op. 12 n.º 1, III. Rondo"
+instrumentacion = "violín y piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder"
+
+[[referencia]]
+encargo = "rapido-brillante"
+id = "real:seitz-op22-3"
+papel = "menor"
+estado = "no-disponible"
+compositor = "F. Seitz"
+obra = "Concierto de estudiante op. 22, III"
+instrumentacion = "violín y piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder"
+
+# ============================================================== danza-compuesta (sol menor, 6/8, ♩. = 112)
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:bach-bwv1004-giga"
+papel = "maestro"
+estado = "retirada"
+provisional = true
+compositor = "J. S. Bach"
+obra = "Partita para violín solo n.º 2 BWV 1004, Giga"
+instrumentacion = "violín solo"
+ly = "repertorio/corpus/bach-bwv1004-giga.ly"
+compases = "1-20,41-60"
+tonalidad = "re menor"
+fuente = "Mutopia 1428 (CC BY-SA), ya en el corpus"
+nota = "12/8; las dos partes sin sus repeticiones (40 c.). Retirada en el anclaje: J2 la nombra (BWV 1004) en 1 de 3 juicios"
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:handel-hwv361-4"
+papel = "maestro"
+estado = "listo"
+compositor = "G. F. Händel"
+obra = "Sonata para violín y continuo HWV 361, IV. Allegro (giga; bajo realizado)"
+instrumentacion = "violín y piano"
+ly = "repertorio/corpus/handel-hwv361-4.ly"
+compases = "1-36"
+tonalidad = "la mayor"
+fuente = "Mutopia 652 (CC BY-SA 2.5), ya en el corpus"
+nota = "12/8; 1.ª parte (1–16, a la dominante) y 2.ª (17–36), sin la repetición desplegada"
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:schumann-op127-5"
+papel = "maestro"
+estado = "listo"
+compositor = "R. Schumann"
+obra = "«Schlusslied des Narren» op. 127 n.º 5 (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-schumann-op127-5.ly"
+compases = "1-35"
+tonalidad = "la menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "completa (6/8, Lebhaft)"
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:burgmuller-op100-9"
+papel = "menor"
+estado = "listo"
+provisional = true
+compositor = "J. F. F. Burgmüller"
+obra = "op. 100 n.º 9, La chasse"
+instrumentacion = "piano"
+ly = "repertorio/corpus/burgmuller-op100-9.ly"
+compases = "1-36,45-52"
+tonalidad = "do mayor"
+fuente = "Mutopia, ya en el corpus pedagógico"
+nota = "6/8: A (1–28) B en la menor (29–36; sin su repetición) A′ (45–52); sin la coda. Otra pieza del op. 100 (n.º 1) está en los ejemplos de J2; la n.º 9, no"
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:gounod-venise"
+buscar = "venise"
+papel = "maestro"
+estado = "listo"
+compositor = "C. Gounod"
+obra = "«Venise» (6 mélodies, n.º 6; la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-gounod-venise.ly"
+compases = "1-43"
+tonalidad = "sol menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "6/8 Allegro; la 1.ª estrofa hasta su cadencia (c. 43). Entra por la Giga de Bach, retirada"
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:cschumann-lorelei"
+buscar = "lorelei"
+papel = "maestro"
+estado = "reserva"
+compositor = "C. Schumann"
+obra = "«Lorelei» (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-cschumann-lorelei.ly"
+compases = "1-40"
+tonalidad = "sol menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "12/8 Schnell (40 c. de 12/8: el doble de largo que el encargo); c. 37–40: cadencia y enlace del piano en la tónica"
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:mozart-k574"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "W. A. Mozart"
+obra = "Pequeña giga en sol K. 574"
+instrumentacion = "piano"
+fuente = "Mutopia 239; no se trajo: con tres maestros de cuerda o voz y piano no hacía falta una de piano solo"
+
+[[referencia]]
+encargo = "danza-compuesta"
+id = "real:heller-op85-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "S. Heller"
+obra = "Tarantela op. 85 n.º 2"
+instrumentacion = "piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder"
+
+# ============================================================== lento-violin (mi♭ mayor, 4/4, ♩ = 66)
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:mendelssohn-op86-3"
+papel = "maestro"
+estado = "listo"
+compositor = "F. Mendelssohn"
+obra = "«Die Liebende schreibt» op. 86 n.º 3 (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-mendelssohn-op86-3.ly"
+compases = "1-47"
+tonalidad = "mi bemol mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "completa (4/4, Andante con moto), en la tonalidad del encargo"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:beethoven-op52-3"
+papel = "maestro"
+estado = "listo"
+compositor = "L. van Beethoven"
+obra = "«Das Liedchen von der Ruhe» op. 52 n.º 3 (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-beethoven-op52-3.ly"
+compases = "1-43"
+tonalidad = "fa mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "4/4 Adagio; la 1.ª estrofa con el epílogo del piano (la repetición desplegada, desde el c. 44, fuera)"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:brahms-op6-5"
+papel = "maestro"
+estado = "listo"
+compositor = "J. Brahms"
+obra = "«Wie die Wolke nach der Sonne» op. 6 n.º 5 (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-brahms-op6-5.ly"
+compases = "1-8,21-49"
+tonalidad = "si mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "4/4 Poco Andante; a (1–8, 2.ª vuelta 21–24) b (25–34) a′ (35–49): la forma a a′ b a″ sin la repetición desplegada"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:claribel-strangers-yet"
+buscar = "strangers"
+papel = "menor"
+estado = "listo"
+compositor = "Claribel (C. A. Barnard)"
+obra = "«Strangers Yet», balada de salón (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-claribel-strangers-yet.ly"
+compases = "1-40"
+tonalidad = "fa mayor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "4/4 Andante moderato; estrófica: dos estrofas casi iguales con el ritornelo del piano (la 3.ª, fuera)"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:beethoven-op31-2-2"
+papel = "maestro"
+estado = "reserva"
+provisional = true
+compositor = "L. van Beethoven"
+obra = "Sonata op. 31 n.º 2, II. Adagio"
+instrumentacion = "piano"
+ly = "repertorio/corpus/beethoven-op31-2-2.ly"
+compases = "1-38"
+tonalidad = "si bemol mayor"
+fuente = "Mutopia 1510 (dominio público), ya en el corpus"
+nota = "3/4: tema (1–17), su eco y la transición hasta la cadencia en fa (c. 37–38)"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:schubert-d935-3"
+papel = "maestro"
+estado = "reserva"
+provisional = true
+compositor = "F. Schubert"
+obra = "Impromptu D 935 n.º 3, tema (Andante)"
+instrumentacion = "piano"
+ly = "repertorio/corpus/schubert-d935-3.ly"
+compases = "1-34"
+tonalidad = "si bemol mayor"
+fuente = "ya en el corpus"
+nota = "el tema (de Rosamunde) con sus repeticiones desplegadas; riesgo alto de reconocimiento: reserva"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:smallwood-harebell"
+buscar = "harebell"
+papel = "menor"
+estado = "reserva"
+provisional = true
+compositor = "W. Smallwood"
+obra = "The Harebell"
+instrumentacion = "piano"
+ly = "repertorio/corpus/smallwood-harebell.ly"
+compases = "1-32"
+tonalidad = "fa mayor"
+fuente = "ya en el corpus pedagógico"
+nota = "compases de 3/8 (32 = 16 de 6/8), hasta la cadencia en la tónica (c. 32); compás ternario, lejos del 4/4 del encargo"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:schubert-d384-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "F. Schubert"
+obra = "Sonatina para violín y piano D 384, II. Andante"
+instrumentacion = "violín y piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:mozart-k304-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "W. A. Mozart"
+obra = "Sonata para violín y piano K. 304, II"
+instrumentacion = "violín y piano"
+fuente = "no está en Mutopia ni en OpenScore Lieder"
+
+[[referencia]]
+encargo = "lento-violin"
+id = "real:bohm-cantilena"
+papel = "menor"
+estado = "no-disponible"
+compositor = "C. Bohm"
+obra = "una pieza lenta de salón para violín y piano"
+instrumentacion = "violín y piano"
+fuente = "Mutopia no tiene ninguna lenta de Bohm para violín y piano; la sustituye Claribel"
+
+# ============================================================== neoclasico (re mayor, 4/4, ♩ = 104)
+# Prokófiev (op. 12 y op. 32) y Ravel no están en Mutopia ni en OpenScore: no se pudieron traer. Los maestros son
+# gavotas barrocas (el modelo de la forma) y, de reserva, una musette pastiche del s. XX (Poldowski).
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:bach-bwv816-gavotte"
+papel = "maestro"
+estado = "retirada"
+provisional = true
+compositor = "J. S. Bach"
+obra = "Suite francesa n.º 5 BWV 816, Gavotte"
+instrumentacion = "piano (clave)"
+ly = "repertorio/corpus/bach-bwv816-gavotte.ly"
+compases = "1-48"
+tonalidad = "sol mayor"
+fuente = "Mutopia, ya en el corpus pedagógico"
+nota = "el modelo barroco de la gavota, no neoclásico: techo de oficio de la forma. Retirada en el anclaje: J2 la nombra (BWV 816) en 1 de 3 juicios"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:bach-bwv817-gavotte"
+papel = "maestro"
+estado = "listo"
+provisional = true
+compositor = "J. S. Bach"
+obra = "Suite francesa n.º 6 BWV 817, Gavotte"
+instrumentacion = "piano (clave)"
+ly = "repertorio/corpus/bach-bwv817-gavotte.ly"
+compases = "1-40"
+tonalidad = "mi mayor"
+fuente = "Mutopia, ya en el corpus pedagógico"
+nota = "completa con sus repeticiones (8 + 8, 12 + 12)"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:handel-gavotte-sol"
+buscar = "gavot(?:te|a) en sol"
+papel = "maestro"
+estado = "listo"
+provisional = true
+compositor = "G. F. Händel"
+obra = "Gavotte en sol mayor (clave)"
+instrumentacion = "piano (clave)"
+ly = "repertorio/corpus/examen-handel-gavotte.ly"
+compases = "1-40"
+tonalidad = "sol mayor"
+fuente = "Mutopia 151 (dominio público); repertorio/corpus-examen.toml"
+nota = "completa con sus repeticiones (8 + 8, 12 + 12)"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:czerny-op840-8"
+papel = "menor"
+estado = "listo"
+provisional = true
+compositor = "C. Czerny"
+obra = "50 piezas melódicas op. 840, n.º 8"
+instrumentacion = "piano"
+ly = "repertorio/corpus/czerny-op840-8.ly"
+compases = "1-32"
+tonalidad = "do mayor"
+fuente = "Mutopia, ya en el corpus pedagógico"
+nota = "2/4; binaria: a (1–8) y b (17–24, de re menor a la tónica), cada una con su repetición desplegada. La n.º 2 del op. 840 está en ejemplos-resueltos.md; la n.º 8, no"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:poldowski-musette"
+buscar = "musette"
+papel = "maestro"
+estado = "listo"
+compositor = "Poldowski (R. Wieniawski)"
+obra = "«Dans une musette» (la voz, como violín)"
+instrumentacion = "voz y piano"
+ly = "repertorio/corpus/examen-poldowski-musette.ly"
+compases = "1-45"
+tonalidad = "sol menor"
+fuente = "OpenScore Lieder (CC0), MusicXML → musicxml2ly; repertorio/corpus-examen.toml"
+nota = "4/4 Tranquillamente: musette pastiche del s. XX, hasta la cadencia f en la tónica (c. 45). Entra por la Gavotte BWV 816, retirada"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:prokofiev-op12-2"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "S. Prokófiev"
+obra = "Diez piezas op. 12, n.º 2, Gavota"
+instrumentacion = "piano"
+fuente = "no está en Mutopia ni en OpenScore"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:prokofiev-op32-3"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "S. Prokófiev"
+obra = "Cuatro piezas op. 32, n.º 3, Gavota"
+instrumentacion = "piano"
+fuente = "no está en Mutopia ni en OpenScore"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:ravel-menuet-haydn"
+buscar = "haydn"
+papel = "maestro"
+estado = "no-disponible"
+compositor = "M. Ravel"
+obra = "Menuet sur le nom d'Haydn (1909)"
+instrumentacion = "piano"
+fuente = "no está en Mutopia ni en OpenScore"
+
+[[referencia]]
+encargo = "neoclasico"
+id = "real:gurlitt-gavotte"
+papel = "menor"
+estado = "no-disponible"
+compositor = "C. Gurlitt"
+obra = "una gavota pedagógica"
+instrumentacion = "piano"
+fuente = "Mutopia no tiene gavotas de Gurlitt; la de Martini (Mutopia 1785) y las de Gossec y Popper están citadas en caracteres.md; la de Coste (Mutopia 1678) es para guitarra sola. La sustituye Czerny op. 840 n.º 8"

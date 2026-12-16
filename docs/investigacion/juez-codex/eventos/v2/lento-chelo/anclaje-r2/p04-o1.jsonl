@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b60-1103-7b73-8222-6224c34ef44a"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: B\nConfianza: 5\nPor qué: B desarrolla una melodía más orgánica y expresiva, con mejor diálogo entre violín y piano (c. 8-19). Su arco armónico y dinámico culmina con naturalidad (c. 20-34), mientras A resulta excesivamente repetitiva y mecánica (c. 1-16).\n¿Reconoces alguna?: ninguna"}}
+{"type":"turn.completed","usage":{"input_tokens":20773,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":517,"reasoning_output_tokens":425}}

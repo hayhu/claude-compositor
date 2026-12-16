@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B expone un tema cuadrado con giro propio (c. 3–10, la bordadura F#–G–F#–E#–F#) y lo repite enseguida en el piano con un contracanto grave del violín (c. 11–18), de modo que el tema se fija antes del contraste; A, en cambio, tiene el mismo ritmo en casi todos los compases (c. 3–9, 11–13, 17–18, 32–38) y añade una idea nueva en sol (c. 11–19). B construye el clímax con la cabeza del tema sobre un pedal de dominante (c. 27–33, hasta el G6 ff), prepara la vuelta con una sexta aumentada (c. 25), reexpone con una napolitana (c. 37) y cierra en 1̂ (c. 42), seguido de una coda que liquida la bordadura sobre pedal de tónica (c. 43–50). A tiene los dos mejores momentos aislados, el bajo cromático que sube hacia la napolitana en ff (c. 20–30) y la vuelta en mayor con el tema en el piano agudo (c. 32–35), pero su piano se queda en acordes a contratiempo de tipo «oom-pah» (c. 3–10, 20–27) y su tema es una escalera de secuencias.
+Qué la decide: la economía y la coherencia de B (un tema con carácter que vuelve, un clímax hecho con el tema y una coda que liquida) pesan más que los golpes de efecto de A.
+¿Reconoces alguna?: ninguna

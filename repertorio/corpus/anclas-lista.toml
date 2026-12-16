@@ -1,0 +1,413 @@
+# Anclas del tema: la lista de partida de repertorio/corpus/anclas.py (docs/investigacion/ancla-tema.md,
+# sección «Control y temas de cámara»).
+#
+# Temas reales de cámara y de danza para el ancla del tema (F5). Mismo formato que ampliado.toml
+# (una [[obra]] por movimiento). La tubería escribe los envoltorios en repertorio/corpus/<id>.ly y el
+# manifiesto en repertorio/corpus-anclas.toml, que las calibraciones NO leen (no está en corpus.toml).
+#
+# Exclusiones: nada de la prueba apartada (docs/investigacion/evaluador-banda/datos/particion.json),
+# ni de sus compositores enteros, ni de repertorio/temas/temas.toml.
+#
+# Los cuartetos op. 76 de Haydn ya estaban descargados (repertorio/fuentes/haydn-op76: el zip trae los
+# seis); aquí se usan los otros números, sin bajar nada.
+
+[[obra]]
+id = "ancla-haydn-op76-1-3"
+mutopia = 383
+carpeta = "haydn-op76"
+fichero = "op76-n3-lys/op76-n3-lys/1/score.ly"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 1, III. Menuet: Presto"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "minueto"
+tempo = "Presto"
+tempo_negra = 228
+
+[[obra]]
+id = "ancla-haydn-op76-4-3"
+mutopia = 386
+carpeta = "haydn-op76"
+fichero = "op76-n3-lys/op76-n3-lys/4/score.ly"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 4 «La aurora», III. Menuetto: Allegro"
+compositor = "J. Haydn"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro"
+tempo_negra = 160
+
+[[obra]]
+id = "ancla-haydn-op76-5-3"
+mutopia = 387
+carpeta = "haydn-op76"
+fichero = "op76-n3-lys/op76-n3-lys/5/score.ly"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 5, III. Menuetto: Allegro"
+compositor = "J. Haydn"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro"
+tempo_negra = 160
+
+[[obra]]
+id = "ancla-haydn-op76-5-4"
+mutopia = 387
+carpeta = "haydn-op76"
+fichero = "op76-n3-lys/op76-n3-lys/5/score.ly"
+partitura = 4
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 5, IV. Finale: Presto"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Presto"
+tempo_negra = 152
+
+[[obra]]
+id = "ancla-haydn-op76-6-3"
+mutopia = 388
+carpeta = "haydn-op76"
+fichero = "op76-n3-lys/op76-n3-lys/6/score.ly"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 6, III. Menuetto: Presto"
+compositor = "J. Haydn"
+caracter = "rapido"
+tipo = "minueto"
+tempo = "Presto"
+tempo_negra = 228
+
+[[obra]]
+id = "ancla-mozart-k428-3"
+mutopia = 274
+carpeta = "ancla-mozart-k428"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 428, III. Menuetto: Allegro"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro"
+tempo_negra = 138
+
+[[obra]]
+id = "ancla-mozart-k428-4"
+mutopia = 274
+carpeta = "ancla-mozart-k428"
+partitura = 4
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 428, IV. Allegro vivace"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro vivace"
+tempo_negra = 152
+
+[[obra]]
+id = "ancla-mozart-k458-2"
+mutopia = 277
+carpeta = "ancla-mozart-k458"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 458 «La caza», II. Menuetto: Moderato"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Moderato"
+tempo_negra = 120
+
+[[obra]]
+id = "ancla-mozart-k458-4"
+mutopia = 277
+carpeta = "ancla-mozart-k458"
+partitura = 4
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 458 «La caza», IV. Allegro assai"
+compositor = "W. A. Mozart"
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro assai"
+tempo_negra = 160
+
+[[obra]]
+id = "ancla-mozart-k464-2"
+mutopia = 278
+carpeta = "ancla-mozart-k464"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 464, II. Menuetto"
+compositor = "W. A. Mozart"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto"
+tempo_negra = 132
+
+[[obra]]
+id = "ancla-halvorsen-halling"
+mutopia = 1889
+carpeta = "ancla-halvorsen-halling"
+inst = "vn-pf"
+titulo = "Danzas noruegas, n.º 1: Halling (tradicional, arr. J. Halvorsen), violín y piano"
+compositor = "Tradicional (arr. J. Halvorsen)"
+caracter = "moderado"
+tipo = "danza"
+tempo = "Moderato"
+tempo_negra = 100
+
+[[obra]]
+id = "ancla-halvorsen-bruralaat"
+mutopia = 1890
+carpeta = "ancla-halvorsen-bruralaat"
+inst = "vn-pf"
+titulo = "Danzas noruegas, n.º 2: Bruralaat (tradicional, arr. J. Halvorsen), violín y piano"
+compositor = "Tradicional (arr. J. Halvorsen)"
+caracter = "moderado"
+tipo = "marcha"
+tempo = "Moderato"
+tempo_negra = 96
+
+[[obra]]
+id = "ancla-halvorsen-noring"
+mutopia = 1894
+carpeta = "ancla-halvorsen-noring"
+inst = "vn-pf"
+titulo = "Danzas noruegas, n.º 11: Nöring (tradicional, arr. J. Halvorsen), violín y piano"
+compositor = "Tradicional (arr. J. Halvorsen)"
+caracter = "moderado"
+tipo = "danza"
+tempo = "Moderato"
+tempo_negra = 112
+
+[[obra]]
+id = "ancla-spagnoletti-farnham"
+mutopia = 682
+carpeta = "ancla-spagnoletti-farnham"
+inst = "pf"
+titulo = "The Countess of Farnham's Waltz (Lancer's Quadrilles n.º 6)"
+compositor = "Spagnoletti"
+caracter = "moderado"
+tipo = "vals"
+tempo = "Tempo di valse"
+tempo_negra = 92
+
+[[obra]]
+id = "ancla-pejacevic-gondellied"
+mutopia = 1057
+carpeta = "ancla-pejacevic-gondellied"
+inst = "pf"
+titulo = "Gondellied op. 4"
+compositor = "D. Pejačević"
+caracter = "moderado"
+tipo = "barcarola"
+tempo = "Andante"
+tempo_negra = 112
+
+[[obra]]
+id = "ancla-donizetti-q18"
+mutopia = 342
+carpeta = "ancla-donizetti-q18"
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda n.º 18 en mi menor"
+compositor = "G. Donizetti"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "—"
+descartar = "la revisión de seguridad marca ly:parser-include-string y ly:get-option en defs.ily (inofensivo: elige entre autograph.ily y edited.ily), pero la regla de la tubería descarta la obra"
+
+# --- Lentos en compás compuesto y lentos cantabile de cámara (método 2.3, 15-12-2026). Tras el Nocturno de las dos
+# orillas: el corpus solo tenía un tema de maestro lento, menor y compuesto fuera de la prueba, y el andamio
+# (Mendelssohn op. 30/6) hizo descartar 5 de 12 juicios. En los lieder, la voz no tiene pentagrama propio en la
+# fuente: `musica` rehace la partitura con la voz en uno (sin la letra). Excluidos: la prueba apartada y sus compositores enteros,
+# temas.toml (Ries, Im Frühling D 882 y la Romance op. 36 de Saint-Saëns están ahí) y el andamio.
+
+[[obra]]
+id = "ancla-mozart-k428-2"
+mutopia = 274
+carpeta = "ancla-mozart-k428"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 428, II. Andante con moto"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "andante"
+tempo = "Andante con moto"
+tempo_negra = 66
+
+[[obra]]
+id = "ancla-mozart-k458-3"
+mutopia = 277
+carpeta = "ancla-mozart-k458"
+partitura = 3
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda K. 458 «La caza», III. Adagio"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "adagio"
+tempo = "Adagio"
+tempo_negra = 50
+
+[[obra]]
+id = "ancla-haydn-op76-4-2"
+mutopia = 386
+carpeta = "haydn-op76"
+fichero = "op76-n3-lys/op76-n3-lys/4/score.ly"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 4 «La aurora», II. Adagio"
+compositor = "J. Haydn"
+caracter = "lento"
+tipo = "adagio"
+tempo = "Adagio"
+tempo_negra = 50
+
+[[obra]]
+id = "ancla-haydn-op76-5-2"
+mutopia = 387
+carpeta = "haydn-op76"
+fichero = "op76-n3-lys/op76-n3-lys/5/score.ly"
+partitura = 2
+inst = "cuarteto"
+titulo = "Cuarteto de cuerda op. 76 n.º 5, II. Largo. Cantabile e mesto"
+compositor = "J. Haydn"
+caracter = "lento"
+tipo = "largo"
+tempo = "Largo"
+tempo_negra = 48
+
+[[obra]]
+id = "ancla-mozart-k498-1"
+mutopia = 250
+carpeta = "ancla-mozart-k498"
+fichero = "k498-lys/k498-lys/k498-piano.ly"
+inst = "cuarteto-pf"
+musica = '''<< \new Staff = "violin" << \markingsI \transpose c' bes \clarinetFirstMov >> \new Staff = "viola" \violaFirstMov \new PianoStaff << \new Staff = "upper" << \rightHandFirstMov \dynamicsFirstMov >> \new Staff = "lower" \leftHandFirstMov >> >>'''
+nombres = ["violin", "viola", "piano-der", "piano-izq"]
+titulo = "Trío K. 498 «Kegelstatt», I. Andante (clarinete o violín, viola y piano)"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "andante"
+tempo = "Andante"
+tempo_negra = 72
+
+[[obra]]
+id = "ancla-schubert-d774"
+mutopia = 1052
+carpeta = "ancla-schubert-d774"
+inst = "vn-pf"
+musica = '<< \new Staff = "voz" << \meloDynPart \meloNotePart >> \new PianoStaff << \new Staff = "up" << \pianoHautNotePart \pianoDynPart >> \new Staff = "down" \pianoBasNotePart >> >>'
+titulo = "Auf dem Wasser zu singen D 774 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Mäßig geschwind"
+tempo_negra = 84
+tonalidad = "la bemol menor"
+
+[[obra]]
+id = "ancla-schubert-d498"
+mutopia = 1040
+carpeta = "ancla-schubert-d498"
+inst = "vn-pf"
+titulo = "Wiegenlied D 498 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+caracter = "lento"
+tipo = "berceuse"
+tempo = "Langsam"
+tempo_negra = 60
+descartar = "4/4 y solo 10 compases: ni compuesto ni da los 16 del ancla"
+
+[[obra]]
+id = "ancla-bach-bwv1031-2"
+mutopia = 1535
+carpeta = "ancla-bach-bwv1031"
+inst = "vn-bc"
+titulo = "Sonata BWV 1031, II. Siciliano (flauta y guitarra; la guitarra, como bajo)"
+compositor = "J. S. Bach"
+caracter = "lento"
+tipo = "siciliana"
+tempo = "Siciliano"
+tempo_negra = 69
+tonalidad = "sol menor"
+
+[[obra]]
+id = "ancla-faure-op56-1"
+mutopia = 1536
+carpeta = "ancla-faure-op56"
+inst = "vn-bc"
+titulo = "Dolly op. 56, I. Berceuse (flauta y guitarra; la guitarra, como bajo)"
+compositor = "G. Fauré"
+caracter = "lento"
+tipo = "berceuse"
+tempo = "Allegretto moderato"
+tempo_negra = 84
+descartar = "2/4 y Allegretto moderato: ni lento ni compuesto"
+
+[[obra]]
+id = "ancla-schubert-d162"
+mutopia = 1050
+carpeta = "ancla-schubert-d162"
+inst = "vn-pf"
+musica = '<< \new Staff = "voz" \BmeloNotePart \new PianoStaff << \new Staff = "up" << \BpianoHautNotePart \BpianoDynPart >> \new Staff = "down" \BpianoBasNotePart >> >>'
+titulo = "Nähe des Geliebten D 162 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+caracter = "lento"
+tipo = "lied"
+tempo = "Langsam"
+tempo_negra = 60
+
+[[obra]]
+id = "ancla-schubert-d120"
+mutopia = 1578
+carpeta = "ancla-schubert-d120"
+inst = "vn-pf"
+musica = '<< \new Staff = "voz" \notePartChant \new PianoStaff << \new Staff = "pianoUp" << \notePartPianoHaut \dynPartPiano >> \new Staff = "pianoDown" \notePartPianoBas >> >>'
+titulo = "Trost in Thränen D 120 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+caracter = "lento"
+tipo = "lied"
+tempo = "Langsam"
+tempo_negra = 60
+tonalidad = "fa mayor"
+
+[[obra]]
+id = "ancla-schubert-d296"
+mutopia = 1581
+carpeta = "ancla-schubert-d296"
+inst = "vn-pf"
+titulo = "An den Mond D 296 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+caracter = "lento"
+tipo = "lied"
+tempo = "Langsam"
+tempo_negra = 60
+descartar = "3/4: no es compuesto, y ya hay tres lentos cantabile de cámara"
+
+[[obra]]
+id = "ancla-schumann-op48-5"
+mutopia = 1827
+carpeta = "ancla-schumann-op48-5"
+inst = "vn-pf"
+titulo = "Dichterliebe op. 48 n.º 5, «Ich will meine Seele tauchen» (voz y piano; la voz, como melodía)"
+compositor = "R. Schumann"
+caracter = "lento"
+tipo = "lied"
+tempo = "Leise"
+tempo_negra = 72
+descartar = "2/4 y 11 compases: no da los 16 del ancla"
+
+[[obra]]
+id = "ancla-mozart-k519"
+mutopia = 642
+carpeta = "ancla-mozart-k519"
+inst = "vn-pf"
+titulo = "Das Lied der Trennung K. 519 (voz y piano; la voz, como melodía)"
+compositor = "W. A. Mozart"
+caracter = "lento"
+tipo = "lied"
+tempo = "Andante"
+tempo_negra = 60
+descartar = "2/4: no es compuesto, y ya hay tres lentos cantabile de cámara"

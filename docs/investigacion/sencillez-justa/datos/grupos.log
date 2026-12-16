@@ -1,0 +1,33 @@
+
+maestro_frente_a_menor
+  reparto         maestro > otro 21/32  p = 0.110   mediana maestro 0.214 · menor 0.170
+  estructura      maestro > otro 21/32  p = 0.110   mediana maestro 0.799 · menor 0.622
+  superficie      maestro > otro 20/32  p = 0.215   mediana maestro 4.112 · menor 3.952
+  imperfectas     maestro > otro 22/31  p = 0.029   mediana maestro 0.481 · menor 0.385
+  cima_pos        maestro > otro 15/32  p = 0.860   mediana maestro 0.447 · menor 0.323
+  cima_compases   maestro > otro 18/27  p = 0.122   mediana maestro 0.667 · menor 0.791
+  crom_por_pulso  maestro > otro 19/32  p = 0.377   mediana maestro 0.125 · menor 0.110
+  crom_paso       maestro > otro 11/26  p = 0.557   mediana maestro 0.171 · menor 0.191
+  crom_bordadura  maestro > otro  9/22  p = 0.523   mediana maestro 0.031 · menor 0.134
+
+maestro_frente_a_menor_8c
+  reparto         maestro > otro 19/31  p = 0.281   mediana maestro 0.210 · menor 0.124
+  estructura      maestro > otro 21/29  p = 0.024   mediana maestro 0.719 · menor 0.505
+  superficie      maestro > otro 17/32  p = 0.860   mediana maestro 4.139 · menor 4.031
+  imperfectas     maestro > otro 23/31  p = 0.011   mediana maestro 0.500 · menor 0.417
+  cima_pos        maestro > otro 14/31  p = 0.720   mediana maestro 0.328 · menor 0.370
+  cima_compases   maestro > otro  8/15  p = 1.000   mediana maestro 1.000 · menor 1.000
+  crom_por_pulso  maestro > otro 17/26  p = 0.169   mediana maestro 0.089 · menor 0.036
+  crom_paso       maestro > otro  5/ 9  p = 1.000   mediana maestro 0.000 · menor 0.100
+  crom_bordadura  maestro > otro  2/ 9  p = 0.180   mediana maestro 0.045 · menor 0.170
+
+maestro_frente_a_pastiche
+  reparto         maestro > otro 12/30  p = 0.362   mediana maestro 0.171 · pastiche 0.206
+  estructura      maestro > otro  8/29  p = 0.024   mediana maestro 0.900 · pastiche 1.159
+  superficie      maestro > otro 12/30  p = 0.362   mediana maestro 5.317 · pastiche 5.493
+  imperfectas     maestro > otro 14/27  p = 1.000   mediana maestro 0.392 · pastiche 0.406
+  cima_pos        maestro > otro  0/ 0  p = 1.000   mediana maestro 0.396 · pastiche 0.396
+  cima_compases   maestro > otro  0/ 0  p = 1.000   mediana maestro 0.944 · pastiche 0.944
+  crom_por_pulso  maestro > otro 19/26  p = 0.029   mediana maestro 0.243 · pastiche 0.177
+  crom_paso       maestro > otro  8/18  p = 0.815   mediana maestro 0.186 · pastiche 0.207
+  crom_bordadura  maestro > otro  5/16  p = 0.210   mediana maestro 0.072 · pastiche 0.106

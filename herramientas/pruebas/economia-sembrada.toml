@@ -1,0 +1,45 @@
+# Plan de economia-sembrada.ly (prueba de los avisos de economía): solo lo que usa el analizador.
+[obra]
+titulo = "Economía sembrada"
+tonalidad = "re mayor"
+compas = "4/4"
+tempo = 120
+unidad_tempo = "4"
+compases_totales = 48
+estilo = "romantico"
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 8
+melodia = "violin"
+
+[[secciones]]
+id = "B"
+inicio = 9
+fin = 16
+melodia = "violin"
+
+[[secciones]]
+id = "C"
+inicio = 17
+fin = 24
+melodia = "violin"
+
+[[secciones]]
+id = "D"
+inicio = 25
+fin = 32
+melodia = "violin"
+
+[[secciones]]
+id = "E"
+inicio = 33
+fin = 40
+melodia = "violin"
+
+[[secciones]]
+id = "Coda"
+inicio = 41
+fin = 48
+melodia = "violin"

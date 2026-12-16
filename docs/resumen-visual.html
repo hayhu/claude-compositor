@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compositor clásico: resumen visual</title>
+<meta name="claude:search" content="Resumen visual y sencillo de un proyecto en el que una IA compone música clásica para cuerda y piano. Muestra con diagramas el flujo de composición, el equipo de agentes, los resultados de las escuchas a ciegas, el modelo de expectativa melódica y la hoja de ruta. Es una infografía explicativa, como un informe de estado ilustrado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141018);--ink:light-dark(#1a1620,#f1ecf3);--soft:light-dark(#5d5566,#b9afc2);--wine:light-dark(#7a1f3d,#e07a9b);--teal:light-dark(#0e7c7e,#4fd1c5);--pane:light-dark(#f6eef1,#22182a);--line:light-dark(#e3d6dc,#3a2c42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(26px,3.4vw,38px)}h3{font-size:19px}
+p{max-width:68ch;margin:0 0 1em}
+.band{padding-block:clamp(28px,4vw,60px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--wine);color:#fff}
+.hero p{color:#f6e3ea;font-size:18px}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center}
+.pane{background:var(--pane)}
+nav{display:flex;gap:18px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px}
+nav a{color:var(--wine);text-decoration:none;flex:none}nav a:hover{text-decoration:underline}
+svg{max-width:100%;height:auto;display:block}
+figure{margin:0}figcaption{color:var(--soft);font-size:14px;margin-top:8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{border-top:3px solid var(--teal);padding-top:12px}
+.card p{color:var(--soft);margin:0}
+.big{font-family:"Source Serif 4",Georgia,serif;font-size:44px;line-height:1;color:var(--wine)}
+.rows{display:grid;gap:10px;margin:16px 0}
+.row{display:grid;grid-template-columns:minmax(120px,14em) minmax(0,1fr) 3.5em;gap:12px;align-items:center;font-size:15px}
+.bar{height:22px;background:var(--line);border-radius:3px;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--teal);border-radius:3px}
+.bar i.w{background:var(--wine)}
+.row b{text-align:end;font-variant-numeric:tabular-nums}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
+.step{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:14px}
+.step h3{display:flex;gap:8px;align-items:baseline}
+.tag{font:600 13px Inter,sans-serif;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.hecho{background:var(--teal);color:#fff}.ahora{background:var(--wine);color:#fff}.luego{border:1px solid var(--soft);color:var(--soft)}
+.step p{color:var(--soft);margin:0;font-size:15px}
+.note{font-size:14px;color:var(--soft)}
+ul{padding-left:1.2em;max-width:68ch}li{margin-bottom:.4em}
+@media(max-width:760px){.hero .grid{grid-template-columns:1fr}.row{grid-template-columns:minmax(0,1fr) 3em}.row .bar{grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+ <div class="wrap grid">
+  <div>
+   <h1>Una IA que compone música clásica, y aprende a hacerlo mejor</h1>
+   <p>Claude escribe piezas para cuerda y piano siguiendo un método de compositor: plan, reglas, comprobaciones automáticas y crítica. Como no puede oír, mide con herramientas, y tu oído es el juez final.</p>
+   <p><b>Estado a 14-12-2026:</b> ya hay imitaciones de Bach, Vivaldi y Dvořák que no distinguiste de los originales. Ahora mejoramos el propio sistema.</p>
+  </div>
+  <figure>
+   <svg viewBox="0 0 520 300" role="img" aria-label="Un pentagrama con notas que suben hacia un punto culminante, como la curva de tensión de una obra">
+    <g stroke="#f6e3ea" stroke-width="1.4" opacity=".7">
+     <line x1="10" y1="90" x2="510" y2="90"/><line x1="10" y1="110" x2="510" y2="110"/><line x1="10" y1="130" x2="510" y2="130"/><line x1="10" y1="150" x2="510" y2="150"/><line x1="10" y1="170" x2="510" y2="170"/>
+    </g>
+    <path d="M20 250 C140 240 230 200 330 60 C370 10 420 160 500 230" fill="none" stroke="#4fd1c5" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#fff">
+     <ellipse cx="60" cy="170" rx="9" ry="6.5" transform="rotate(-20 60 170)"/><ellipse cx="120" cy="160" rx="9" ry="6.5" transform="rotate(-20 120 160)"/>
+     <ellipse cx="180" cy="140" rx="9" ry="6.5" transform="rotate(-20 180 140)"/><ellipse cx="240" cy="120" rx="9" ry="6.5" transform="rotate(-20 240 120)"/>
+     <ellipse cx="300" cy="90" rx="9" ry="6.5" transform="rotate(-20 300 90)"/><ellipse cx="350" cy="80" rx="9" ry="6.5" transform="rotate(-20 350 80)"/>
+     <ellipse cx="410" cy="120" rx="9" ry="6.5" transform="rotate(-20 410 120)"/><ellipse cx="470" cy="150" rx="9" ry="6.5" transform="rotate(-20 470 150)"/>
+    </g>
+    <g stroke="#fff" stroke-width="2"><line x1="68" y1="168" x2="68" y2="120"/><line x1="128" y1="158" x2="128" y2="110"/><line x1="188" y1="138" x2="188" y2="90"/><line x1="248" y1="118" x2="248" y2="70"/><line x1="308" y1="88" x2="308" y2="40"/><line x1="358" y1="78" x2="358" y2="30"/><line x1="418" y1="118" x2="418" y2="70"/><line x1="478" y1="148" x2="478" y2="100"/></g>
+    <text x="330" y="26" fill="#4fd1c5" font-size="14" text-anchor="middle" font-family="Inter">clímax</text>
+    <text x="20" y="280" fill="#f6e3ea" font-size="13" font-family="Inter">la curva de tensión que se planifica antes de escribir una nota</text>
+   </svg>
+  </figure>
+ </div>
+</header>
+
+<nav class="scroll"><a href="#como">Cómo compone</a><a href="#equipo">El equipo</a><a href="#logros">Lo conseguido</a><a href="#ahora">Lo que hago ahora</a><a href="#oido">El oído interno</a><a href="#plan">El plan</a></nav>
+
+<section class="band" id="como">
+ <div class="wrap">
+  <h2>Cómo compone: doce fases con control de calidad</h2>
+  <p>Cada obra recorre las mismas fases. No se pasa a la siguiente sin cumplir su compuerta, por ejemplo «el analizador no encuentra errores».</p>
+  <figure>
+   <svg viewBox="0 0 1000 230" role="img" aria-label="Flujo de composición: idea, plan, escritura, comprobación, crítica y escucha, con una vuelta atrás si la crítica o el analizador encuentran fallos">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+    <g font-family="Inter" font-size="14" text-anchor="middle" fill="currentColor">
+     <g>
+      <rect x="10" y="60" width="140" height="70" rx="8" fill="none" stroke="currentColor"/><text x="80" y="90" font-weight="600">Idea</text><text x="80" y="110">F0–F2</text>
+      <rect x="175" y="60" width="140" height="70" rx="8" fill="none" stroke="currentColor"/><text x="245" y="90" font-weight="600">Plan</text><text x="245" y="110">forma y armonía F3–F6</text>
+      <rect x="340" y="60" width="140" height="70" rx="8" fill="none" stroke="currentColor"/><text x="410" y="90" font-weight="600">Escritura</text><text x="410" y="110">LilyPond F7</text>
+      <rect x="505" y="60" width="140" height="70" rx="8" fill="none" stroke="var(--teal)" stroke-width="2.5"/><text x="575" y="90" font-weight="600">Analizador</text><text x="575" y="110">reglas F8</text>
+      <rect x="670" y="60" width="140" height="70" rx="8" fill="none" stroke="var(--teal)" stroke-width="2.5"/><text x="740" y="90" font-weight="600">Crítico</text><text x="740" y="110">agente aparte F9</text>
+      <rect x="835" y="60" width="150" height="70" rx="8" fill="var(--wine)" stroke="none"/><text x="910" y="90" font-weight="600" fill="#fff">Tu escucha</text><text x="910" y="110" fill="#fff">el juez final F10–F11</text>
+     </g>
+     <g stroke="currentColor" stroke-width="1.6" fill="none" marker-end="url(#a)"><line x1="150" y1="95" x2="173" y2="95"/><line x1="315" y1="95" x2="338" y2="95"/><line x1="480" y1="95" x2="503" y2="95"/><line x1="645" y1="95" x2="668" y2="95"/><line x1="810" y1="95" x2="833" y2="95"/></g>
+     <path d="M575 130 C575 190 410 190 410 133" fill="none" stroke="var(--wine)" stroke-width="2" marker-end="url(#a)"/>
+     <text x="492" y="200" fill="var(--wine)">si hay fallos, se corrige</text>
+     <path d="M740 60 C740 10 410 10 410 57" fill="none" stroke="var(--wine)" stroke-width="2" marker-end="url(#a)"/>
+     <text x="575" y="22" fill="var(--wine)">hasta 2 rondas de crítica</text>
+     <path d="M910 130 C910 215 245 215 245 133" fill="none" stroke="var(--soft)" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+     <text x="700" y="225" fill="var(--soft)">lo que aprendo de tu escucha pasa a la memoria y a las reglas</text>
+    </g>
+   </svg>
+   <figcaption>En verde, las comprobaciones automáticas; en granate, lo que manda.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band pane" id="equipo">
+ <div class="wrap">
+  <h2>El equipo: yo dirijo, los subagentes investigan, construyen y revisan</h2>
+  <p>Como pediste, trabajo en autónomo y no te pregunto en cada paso. Encargo tareas a varios agentes en paralelo, compruebo lo que traen con datos y decido qué entra en el sistema.</p>
+  <figure>
+   <svg viewBox="0 0 1000 300" role="img" aria-label="Claude como director en el centro, con cinco subagentes alrededor: investigador, ingeniero, documentalista, revisor y analista; todo lo que traen pasa por una validación con datos antes de entrar en la skill">
+    <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+    <g font-family="Inter" font-size="14" text-anchor="middle" fill="currentColor">
+     <circle cx="420" cy="150" r="62" fill="var(--wine)"/><text x="420" y="146" fill="#fff" font-weight="600">Director</text><text x="420" y="166" fill="#fff">decide y valida</text>
+     <g fill="none" stroke="currentColor"><rect x="20" y="20" width="200" height="56" rx="28"/><rect x="20" y="122" width="200" height="56" rx="28"/><rect x="20" y="224" width="200" height="56" rx="28"/><rect x="620" y="40" width="200" height="56" rx="28"/><rect x="620" y="204" width="200" height="56" rx="28"/></g>
+     <text x="120" y="44" font-weight="600">Investigador</text><text x="120" y="63">lee la ciencia</text>
+     <text x="120" y="146" font-weight="600">Ingeniero</text><text x="120" y="165">escribe las herramientas</text>
+     <text x="120" y="248" font-weight="600">Documentalista</text><text x="120" y="267">reúne partituras</text>
+     <text x="720" y="64" font-weight="600">Revisor</text><text x="720" y="83">busca errores</text>
+     <text x="720" y="228" font-weight="600">Analista</text><text x="720" y="247">prueba con estadística</text>
+     <g stroke="currentColor" stroke-width="1.4"><line x1="220" y1="55" x2="365" y2="120"/><line x1="220" y1="150" x2="357" y2="150"/><line x1="220" y1="245" x2="365" y2="180"/><line x1="620" y1="70" x2="476" y2="125"/><line x1="620" y1="230" x2="476" y2="175"/></g>
+     <rect x="870" y="110" width="120" height="80" rx="8" fill="var(--teal)"/><text x="930" y="145" fill="#fff" font-weight="600">La skill</text><text x="930" y="165" fill="#fff">compositor</text>
+     <line x1="482" y1="150" x2="866" y2="150" stroke="var(--teal)" stroke-width="2.5" marker-end="url(#b)"/>
+     <text x="680" y="140" fill="var(--teal)" font-weight="600">solo lo que pasa la prueba</text>
+    </g>
+   </svg>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="logros">
+ <div class="wrap">
+  <h2>Lo conseguido: tus escuchas a ciegas son la prueba</h2>
+  <div class="cols">
+   <div class="card"><div class="big">4,0 / 5</div><h3>«En vela», tu favorita</h3><p>En la escucha a ciegas de H6. Las piezas sin método sacaron 2,0 y 2,8.</p></div>
+   <div class="card"><div class="big">1 de 3</div><h3>Imitación tomada por un original</h3><p>El Arioso en re, a la manera de Bach, pasó por auténtico en la escucha de H8.</p></div>
+   <div class="card"><div class="big">2 de 4</div><h3>Aciertos en la última escucha</h3><p>En h8b no distinguiste las imitaciones de los originales de Vivaldi y Dvořák: lo mismo que el azar. Las imitaciones sacaron 3,0 y los originales, 2,5.</p></div>
+  </div>
+  <h3 style="margin-top:28px">Nota media de cada pieza en tus escuchas</h3>
+  <div class="rows" id="notas"></div>
+  <p class="note">Escala de 1 a 5. En granate, las piezas hechas sin método (línea base) y los originales de los maestros; en verde, las nuestras.</p>
+ </div>
+</section>
+
+<section class="band pane" id="ahora">
+ <div class="wrap">
+  <h2>Lo que hago ahora: H9, mejorar el propio sistema</h2>
+  <p>Revisé todas las críticas y escuchas y reuní <b>29 defectos que se repiten</b>. Los que se pueden medir ya los vigila el analizador, que avisa al escribir. Cada umbral está calibrado con 19 obras reales de los maestros, para no castigar lo que ellos también hacen.</p>
+  <div class="cols">
+   <div class="card"><h3>El bajo no conduce</h3><p>Ritmo de bajo siempre igual, o el mismo tramo copiado tal cual.</p></div>
+   <div class="card"><h3>El piano tapa la melodía</h3><p>La mano derecha suena por encima del violín.</p></div>
+   <div class="card"><h3>Melodía de arpegio</h3><p>Demasiadas terceras: suena a acorde desplegado, no a canto.</p></div>
+   <div class="card"><h3>Voces interiores</h3><p>Quintas y octavas paralelas escondidas dentro del piano.</p></div>
+   <div class="card"><h3>Frases cuadradas</h3><p>Cadencias perfectas cada 4 compases, como un metrónomo.</p></div>
+   <div class="card"><h3>Catálogo de colores</h3><p>Demasiados acordes raros seguidos, sin que lo pida el momento.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="oido">
+ <div class="wrap">
+  <h2>El oído interno: mido cuánto sorprende cada nota</h2>
+  <p>Construimos un modelo que, como un oyente, predice la siguiente nota y mide la sorpresa en bits. Lo entrenamos con las obras de los maestros y lo comprobamos con un revisor independiente. Su precisión, 2,4 bits por nota, está en el rango de los modelos publicados (2,5–2,9).</p>
+  <h3>Hallazgo: nuestras melodías sorprenden más que las de los maestros</h3>
+  <div class="rows" id="sorpresa"></div>
+  <p class="note">Distancia a la media de los maestros, en desviaciones típicas, comparando piezas de la misma longitud. El 0 es la media de los maestros.</p>
+  <div class="cols" style="margin-top:20px">
+   <div class="card"><h3>Por qué</h3><p>No usamos notas más raras: nuestras melodías <b>se repiten poco a sí mismas</b>. Las de los maestros hacen volver sus células, y el oyente las espera.</p></div>
+   <div class="card"><h3>La excepción</h3><p>La Romanza en sol, rehecha con «la línea primero», ya está casi en la media de los maestros.</p></div>
+   <div class="card"><h3>Lo que no funciona</h3><p>Probamos 22 temas célebres frente a 24 frases olvidadas. Ni el modelo ni otros 12 rasgos los separan mejor que el azar. Predecir si un tema «se te queda» sigue siendo cosa de tu oído.</p></div>
+  </div>
+  <p style="margin-top:16px"><b>Decisión:</b> el oído interno <b>diagnostica</b>: señala melodías que no se reaprovechan y cadencias que no cierran. No sirve para puntuar si un tema engancha.</p>
+ </div>
+</section>
+
+<section class="band pane" id="plan">
+ <div class="wrap">
+  <h2>El plan: seis palancas para pasar de correcto a memorable</h2>
+  <div class="steps" id="palancas"></div>
+  <p class="note" style="margin-top:16px">Detalle técnico en <code>docs/hoja-de-ruta-maestria.md</code>. Lo investigado, en <code>docs/investigacion/</code>. Todo va en la rama <code>h9</code>, sin subir a GitHub hasta que lo pidas.</p>
+ </div>
+</section>
+
+<script>
+{
+const notas=[["En vela",4.0,0],["Largo en do (h8b)",3.0,0],["Romanza en sol (h8b)",3.0,0],["Vivaldi RV 310 (original)",3.0,1],["Línea base 2",2.8,1],["Primera luz",2.6,0],["El camino alto",2.6,0],["Dvořák op. 75/4 (original)",2.0,1],["Línea base 1",2.0,1]];
+document.getElementById('notas').innerHTML=notas.map(([n,v,w])=>`<div class="row"><span>${n}</span><div class="bar"><i class="${w?'w':''}" style="width:${v/5*100}%"></i></div><b>${v.toFixed(1).replace('.',',')}</b></div>`).join('');
+const z=[["Romanza en sol",0.46],["Arioso en re",0.96],["Largo en do",1.17],["Primera luz",1.93],["En vela",2.21],["El camino alto",2.27]];
+document.getElementById('sorpresa').innerHTML=z.map(([n,v])=>`<div class="row"><span>${n}</span><div class="bar"><i class="w" style="width:${v/2.5*100}%"></i></div><b>+${v.toFixed(2).replace('.',',')}</b></div>`).join('');
+const p=[["hecho","Oído interno","Mide la sorpresa de cada nota. Hecho: queda como diagnóstico en la fase de temas."],["hecho","Esquemas de frase","Las fórmulas con que aprendían los maestros (Romanesca, Prinner, Fonte…). Catálogo y detector hechos. El detector no nos distingue de los maestros: queda para comprobar que el plan se cumple en las notas."],["hecho","Cuaderno de bocetos","Escribir muchas variantes de cada tema, filtrarlas y elegir las 3 más distintas. Piloto: 12 temas; tu escucha dirá si la elección acierta."],["luego","Variación que desarrolla","Que todo nazca de una célula que vuelve transformada: la cura de «siempre lo mismo»."],["ahora","Escucha A/B de temas","Kits cortos de temas sueltos para que elijas: «¿se te queda?». Tu respuesta calibra el sistema."],["luego","Interpretación","Que el audio respire: rubato, dinámicas y articulación más humanas."]];
+document.getElementById('palancas').innerHTML=p.map(([e,t,d],i)=>`<div class="step"><h3>${i+1}. ${t} <span class="tag ${e}">${e==='hecho'?'hecho':e==='ahora'?'en marcha':'después'}</span></h3><p>${d}</p></div>`).join('');
+}
+</script>
+</body>
+</html>

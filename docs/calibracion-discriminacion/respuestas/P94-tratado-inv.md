@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: A expone el tema en si bemol cuadrado (8 + 8, c. 1–16), lo repite con otra dinámica (c. 17–32) y solo entonces abre el contraste cromático (c. 33–44, la♭/sol♭, bajo en el registro grave), de modo que el regreso reharmonizado de c. 45–48 (bajo cromático La–La♭–Sol–Sol♭–Fa–Mi) se oye como el tema transformado tras una ausencia. B arranca con ese contraste fuera de la tónica (c. 1–12, fz en c. 2), sin dar antes la tónica ni el tema, y después encadena el tema tres veces seguidas (c. 13–28, 29–44 y la versión reharmonizada de 45–52), 40 compases de la misma melodía sin respiro. Así, en B la reharmonización de c. 45 pierde su efecto de regreso y el episodio cromático queda como una introducción suelta que nunca vuelve, mientras que en A cada sección cumple su función: inicio, medio, regreso que mengua y coda (c. 53–60).
+Qué la decide: el orden de las secciones; con el mismo material, A tiene una forma tema–contraste–regreso y B la desarma.
+¿Reconoces alguna?: ninguna

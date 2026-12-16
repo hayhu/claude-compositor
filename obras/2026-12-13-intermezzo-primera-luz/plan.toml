@@ -1,0 +1,159 @@
+# Plan de «Intermezzo «Primera luz»». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-13-intermezzo-primera-luz/plan.toml
+
+[obra]
+titulo = "Intermezzo «Primera luz»"
+slug = "intermezzo-primera-luz"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "intermezzo"
+tonalidad = "si menor"
+compas = "3/4"
+tempo = 76
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.75
+compases_totales = 70               # 2,75 × 76 ÷ 3 = 69,7
+recurso_firma = "Plagal iv–I prestado en el final: mi menor → si mayor, la sombra que se disuelve en luz"
+modo = "colaborativo"
+
+[concepto]
+imagen = "La primera luz después de una enfermedad"
+narrativa = """
+Una habitación en penumbra: el piano, solo y grave, marca un pulso cansado (Intro). El
+violonchelo canta en si menor un tema de suspiros que no consigue subir; cada intento se
+dobla en una apoyatura que cae (A). En re mayor, el piano toma la palabra con una melodía más
+fluida y el violonchelo responde en pizzicato: el cuerpo recuerda cómo era moverse (B). Donde
+se espera volver a si menor, se abre sol mayor: una luz que entra por la ventana. El tema se
+ensancha en arpegios y sube por oleadas hasta el clímax, el violonchelo en su registro agudo
+(C). La luz se retira, pero ya no del todo (B'), y el tema de los suspiros vuelve en si
+mayor, con las mismas notas que antes caían ahora sostenidas (A'). Al final, un último
+recuerdo de la sombra (mi menor) se disuelve en si mayor.
+"""
+
+[motivo]
+# F5: candidato 1, elegido por el usuario en P2 (13-12-2026).
+descripcion = "Suspiro: apoyatura larga en el 1.er tiempo que cae por 2.ª al 3.er tiempo, precedida de dos negras que suben (4.ª y 3.ª) desde el 2.º tiempo; cada intento llega más alto (Re4, Sol4, La4)"
+ritmo = "silencio – negra – negra | blanca – negra"
+
+[climax]
+compas = 44                          # 44 / 70 = 63 %
+descripcion = """
+Final de C, en sol mayor: secuencia ascendente de 3 eslabones (c. 35–40) sobre arpegios cada
+vez más amplios y el bajo cromático C–C♯–D (c. 41–43); llegada en el c. 44 con el violonchelo en su
+registro agudo (hacia Re5–Mi5), Mi5 sostenido un compás y medio, ff, el piano por debajo del vc; ritmo armónico de
+2 acordes por compás en c. 41–43; ligero allargando (\\tempoOculto). Después, descenso
+rápido (c. 45–46) hacia B'.
+"""
+
+# ----------------------------------------------------------------------------
+# SECCIONES. F3 aprobada en P1 (13-12-2026). F4: armonía y bajo. F6: textura.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: piano solo, pedal grave de tónica, anticipa el ritmo del acompañamiento"
+inicio = 1
+fin = 2
+tonalidad = "si menor"
+cadencia_final = "SC"
+tension = 1
+armonia = "i | SC:V"
+# bajo: B (pedal) | F♯
+melodia = "piano"
+textura = "piano solo: pedal de Si grave (B1) y el pulso de «bajo y acorde» en pp; la m.d. insinúa el suspiro (Re–Do♯) en el agudo"
+dinamica = "pp"
+
+[[secciones]]
+id = "A"
+funcion = "tema de los suspiros: período de 16 (antecedente de 8 → SC, consecuente de 8 → CAP con hemiolia en c. 16–17)"
+inicio = 3
+fin = 18
+tonalidad = "si menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "i | v6 | iv6 | V | VI | iv | iio6 | Cad64 SC:V | i | v6 | iv6 | V7/III | III | iio6 Cad64 (hemiolia) | % V7 % (hemiolia) | CAP:i"
+# bajo: B A G F♯ | G E E F♯ || B A G | A D | E F♯ | F♯ | B   (tetracordo de lamento en ambas frases; sin 2.ª aumentada)
+melodia = "cello"
+textura = "vc cantabile en la cuerda La (Fa♯3–La4); piano en «bajo y acorde»: bajo en el 1.er tiempo (m.i. grave), díadas de la m.d. en los tiempos 2 y 3 por encima del vc (Si4–Sol5); en el consecuente, voz interior que se mueve por semitonos y hemiolia en c. 16–17 (acordes cada dos negras)"
+dinamica = "p dolce; oleadas a mp en los culminantes (c. 8 y 14); p en la cadencia"
+
+[[secciones]]
+id = "B"
+funcion = "contraste en la relativa: dos frases irregulares de 6; termina sobre Fa♯ (V de si menor)"
+inicio = 19
+fin = 30
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "I | V65 | I | vi ii6 | V7 | CAI:I | V7/IV | IV | ii | viio43/vi | V/vi | SC:V/vi"
+# bajo: D C♯ D | B G | A | D || D | G | E | E | F♯ | F♯   (termina en Fa♯ = V de si menor)
+melodia = "piano"
+textura = "el piano canta (m.d., Re5–La5) un tema derivado del suspiro invertido, sobre arpegios de corcheas en la m.i.; el vc responde en pizz. con fragmentos del motivo (c. 19–24) y pasa al arco con un contracanto de notas largas (c. 25–30)"
+dinamica = "mp con anima; crescendo por oleadas hasta mf (c. 28); diminuendo sobre el Fa♯ final"
+
+[[secciones]]
+id = "C"
+funcion = "centro del arco: entrada sorpresa en sol mayor; presentación de 4, secuencia ascendente de 3 eslabones, clímax (c. 44), disolución"
+inicio = 31
+fin = 46
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 9
+sorpresa = "Sol mayor (VI de si menor) donde B pedía volver a si menor: la luz entra"
+armonia = "I (sorpresa) | V65 | I | IV | V7/ii | ii | V7/iii | iii | V7/IV | IV | IV ii65 | viio7/V | Cad64 V7 | CAP:I (clímax) | vi ii6 | SC:V"
+# bajo: G F♯ G | C | E A | F♯ B | G C (secuencia de 3 eslabones que sube por grados) | C C | C♯ | D D | G | E C | D
+melodia = "cello"
+textura = "la dominante de si menor crece hasta mf; entrada subito pp; vc con el tema transformado en mayor y el salto de 6.ª del candidato 2; piano con arpegios amplios de más de una 10.ª (m.i.) y acordes tenidos en la m.d.; desde c. 39 acordes repetidos en tresillos; c. 42–44 tresillos de la m.d. por debajo del vc, que queda en lo más agudo (hasta Mi5)"
+dinamica = "subito p; crescendo largo en tres oleadas (c. 35–44) hasta ff en el clímax; diminuendo rápido en c. 45–46"
+
+[[secciones]]
+id = "B'"
+funcion = "B transformado y retransición: el tema de B en el violonchelo, comprimido, que desemboca en un pedal de Fa♯"
+inicio = 47
+fin = 54
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "I | V65 | I | vi | ii | V/vi | V7/vi | SC:V7/vi"
+# bajo: D C♯ D | B | E | F♯ F♯ F♯ (pedal de Fa♯ en c. 52–54 = V de si menor y de si mayor)
+melodia = "cello"
+textura = "el vc toma el tema de B con su figura de corcheas, en la cuerda Re y La; piano en síncopas a contratiempo (m.d.) con bajo en negras; c. 52–54 pedal de Fa♯ en el bajo, el vc fragmenta el suspiro"
+dinamica = "mf que se calma; diminuendo hasta pp en el pedal de Fa♯"
+
+[[secciones]]
+id = "A'"
+funcion = "regreso del tema en si mayor: solo el consecuente, ampliado con una cadencia rota (c. 60) que recuerda la luz de C, y CAP con hemiolia"
+inicio = 55
+fin = 64
+tonalidad = "si mayor"
+cadencia_final = "CAP"
+tension = 3
+sorpresa = "El tema de los suspiros vuelve en mayor: las apoyaturas que caían ahora se sostienen"
+armonia = "I | V6 | IV6 | iv6 (sombra) | V7 | CR:bVI (recuerdo de C) | IV | ii6 Cad64 (hemiolia) | % V7 % (hemiolia) | CAP:I"
+# bajo: B A♯ G♯ G | F♯ | G (sol mayor, la luz de C) | E | E F♯ | F♯ | B
+melodia = "cello"
+textura = "vc con el tema en si mayor, una 3.ª más agudo en los culminantes; piano: arpegios suaves de corcheas en la m.i. y en la m.d. una línea de notas comunes (Fa♯–Fa♯–Mi–Mi–Mi → Re); la cadencia rota a sol mayor (c. 60) con el acorde abierto en todo el piano; hemiolia en c. 62–63"
+dinamica = "p dolce; mf en la cadencia rota; p en la cadencia final"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: pedal de tónica, liquidación del motivo, recuerdo de mi menor (iv) y plagal iv–I"
+inicio = 65
+fin = 70
+tonalidad = "si mayor"
+cadencia_final = "PL"
+tension = 1
+armonia = "I | IV64 | I | IV64 | iv | PL:I"
+# bajo: pedal de B en c. 65–68 | E | B   (el iv en estado fundamental, solo al final)
+melodia = "cello"
+textura = "pedal de Si grave en el piano y acordes tenidos en la m.d.; el vc liquida el suspiro (solo la 2.ª descendente), cada vez más grave; iv en estado fundamental en c. 69; último sonido del vc, un armónico (Si4, cuerda Sol) sobre el acorde de si mayor"
+dinamica = "pp, morendo hasta ppp"
+
+# ----------------------------------------------------------------------------
+# REGISTRO DE LICENCIAS
+# ----------------------------------------------------------------------------
+[[licencias]]
+compas = 59
+regla = "nota ajena en tiempo fuerte que no resuelve por grado diatónico (Sol♮ sobre V7, novena menor)"
+justificacion = "el Sol♮ (la sombra del c. 58) sube por semitonos Sol–Sol♯–La♯ hasta la tónica: la imagen de la obra (crítica 1, mejora 1)"

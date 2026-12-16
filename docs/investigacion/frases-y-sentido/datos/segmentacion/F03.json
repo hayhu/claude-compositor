@@ -1,0 +1,18 @@
+{"fragmento": "F03", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 2, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "respiracion", "repeticion"],
+   "confianza": 2, "explicacion": "Tras el acorde de blanca, la anacrusa re-fa sostenido (con el bajo en silencio) inicia el segundo motivo de dos compases, misma rítmica."},
+  {"compas": 4, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "respiracion", "repeticion"],
+   "confianza": 3, "explicacion": "Llegada a la tónica de la en los cc. 3-4: termina la semifrase; la anacrusa del t. 3 abre la segunda semifrase."},
+  {"compas": 6, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "respiracion", "repeticion"],
+   "confianza": 2, "explicacion": "Mismo patrón: blanca, silencio en el bajo y anacrusa del motivo siguiente."},
+  {"compas": 8, "tiempo": 3, "nivel": "frase", "razones": ["cadencia", "nota_larga", "repeticion"],
+   "confianza": 3, "explicacion": "Cadencia en la mayor (V7-I) en los cc. 7-8; la anacrusa mi4 repite el comienzo y abre la segunda frase."},
+  {"compas": 10, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "respiracion", "repeticion"],
+   "confianza": 2, "explicacion": "Igual que en el c. 2: anacrusa del segundo motivo."},
+  {"compas": 12, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "respiracion", "cambio_material"],
+   "confianza": 3, "explicacion": "El c. 12 culmina en fa sostenido 7 (punto más agudo y tenso); la anacrusa del t. 3 inicia la semifrase que baja a la cadencia."},
+  {"compas": 14, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "respiracion", "repeticion"],
+   "confianza": 2, "explicacion": "Último motivo, que lleva a la tónica final."}
+ ],
+ "comentario": "Ocho motivos idénticos en ritmo (anacrusa, figura con puntillo, dos negras y blanca), agrupados en dos frases paralelas de 8 compases; la primera cadencia en la tónica y la segunda se desvía hacia fa sostenido 7 y si menor antes de cerrar. Parece el Preludio op. 28 n.º 7 en la mayor de Chopin."}

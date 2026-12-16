@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B tiene un tema de cuartas ascendentes (G#3–C#4–E4–D#4, c. 3–10) que vuelve en La mayor (c. 31–34) para abrir la subida al clímax. Esa subida avanza sobre un bajo que sube (A–D–D#–E, c. 39–44) hasta el ff de c. 44, y la obra cierra con un descenso cromático del bajo (c. 55–59), una cadencia en Do# mayor (c. 64) y una coda sobre pedal, todo en el tema y sin novedades. El piano de B hace de socio: lleva la segunda melodía (c. 19–29), que luego pasa al violonchelo (c. 47–51), y cambia de figura por secciones, no por compás. A está más redonda en lo formal (tema c. 3–10, el piano lo retoma en c. 11–18, pedal de dominante hasta el ff de c. 32, regreso en c. 35–42), pero su célula de bordadura (F#–G–F#–E#–F#) y el arpegio del piano (c. 1–18) suenan a estudio, la secuencia de quintas de c. 19–22 es de manual y el final se queda en 5̂ (c. 50).
+Qué la decide: la calidad del material (melodía cantable, armonía con color, bajo que es línea) pesa más que la forma algo más cuadrada de A.
+¿Reconoces alguna?: ninguna

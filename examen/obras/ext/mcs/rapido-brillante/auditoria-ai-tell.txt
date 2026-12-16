@@ -1,0 +1,25 @@
+Auditoría S7 (mc-ai-tell-audit §2, catorce rasgos) de «Rondó en la mayor (mcs)», encargo rapido-brillante.
+Ruta simbólica: ABC -> music21 (verificar_abc_ext.py) -> notas.json -> notas_a_ly.py -> LilyPond.
+Fecha: 15-12-2026. Revisada leyendo la partitura (Claude no oye); los rasgos de voz no aplican.
+
+Grado de cumplimiento:
+  - Compases: 48 = suma de form[].bars; todos duran 2/4 en las 3 partes. OK
+  - Cifrado del ABC = harmony_letters (55 acordes, letra y sitio); letras = grados. OK
+  - Clave, compás, tempo: la mayor, 2/4, negra = 132. OK
+  - energy_curve -> matices (p a ff) en las 3 partes. OK
+  - Staccato: no se puede llevar (ni el ABC con música21 ni la conversión llevan articulaciones); queda escrito como corcheas.
+  - push_pull: no se lleva (exención 11).
+  Estimación del grado de cumplimiento: unos 85 (falta la articulación, que el encargo pide).
+
+Rasgos (1 = presente):
+  #1  secciones múltiplos de 8 ........ 0 (16, 12, 4, 16)
+  #2  energía solo sube ................ 0 (5, 4, 8, 7)
+  #3  misma plantilla todo el tiempo ... 0 (um-pa a contratiempo en R1; Alberti en la derecha y bajo largo en E1; acordes cediendo; silencio en c. 32; Alberti en la izquierda y acordes en la parte en R2)
+  #4  un solo bucle armónico ........... 0 (V7/V, modulación a mi con F7, vuelta por re natural, cadencias)
+  #5  fills cada 4 compases ............ n/a (sin batería)
+  #6  sin gancho no vocal .............. 0 (semicorcheas que suben en c. 4, 24 y 36, en octavas la última vez)
+  #7  dinámica plana ................... 0
+  #8  todo en la rejilla ............... 1 (cuantizado, sin articulación)
+  #9  3:30 y sin final ................. 0 (0:44, final con acorde de tres cuerdas)
+  #10-#14 voz .......................... n/a
+  Total: 1 rasgo (#8, estructural de la ruta simbólica).

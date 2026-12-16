@@ -1,0 +1,18 @@
+{"fragmento": "F19", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 3, "tiempo": 3, "nivel": "inciso", "razones": ["respiracion", "nota_larga"], "confianza": 3,
+   "explicacion": "El descenso cromático reposa en A#4 con silencio; A5 (sf) en t. 3 es la anacrusa de la siguiente célula."},
+  {"compas": 5, "tiempo": 3, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 3,
+   "explicacion": "Mismo gesto: reposo en B4, silencio y anacrusa A5 (sf)."},
+  {"compas": 7, "tiempo": 3, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1,
+   "explicacion": "Secuencia del gesto de salto descendente y vuelta (D6–E#5–D6, luego D6–E5–C#6)."},
+  {"compas": 9, "tiempo": 1, "nivel": "frase", "razones": ["repeticion", "otro"], "confianza": 2,
+   "explicacion": "Tras llegar arriba (C#6), vuelve el descenso cromático del c. 1 sobre la dominante: segunda frase, paralela a la primera."},
+  {"compas": 11, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "repeticion"], "confianza": 3,
+   "explicacion": "Reposo en la blanca A#4 y anacrusa G5 hacia el motivo del tema."},
+  {"compas": 13, "tiempo": 3, "nivel": "inciso", "razones": ["nota_larga", "repeticion"], "confianza": 3,
+   "explicacion": "Reposo en la blanca B4 y anacrusa F#5 que salta a F#6 (f), camino de la cadencia."},
+  {"compas": 16, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1,
+   "explicacion": "Dos células paralelas (paso descendente y caída a B4) antes de la cadencia del c. 17."}
+ ],
+ "comentario": "Dos frases paralelas de 8 compases: cada una arranca con un descenso cromático que reposa en A#4 y sigue con células de dos compases separadas por silencios o notas largas; la primera queda abierta en lo agudo (C#6) y la segunda cierra con cadencia perfecta en B4 (c. 17). Es la continuación del Vals en si menor op. 69 n.º 2 de Chopin."}

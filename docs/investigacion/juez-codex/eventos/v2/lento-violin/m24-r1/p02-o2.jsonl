@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b61-0a28-78e1-bc22-7db511cdd5af"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: B\nConfianza: 4\nPor qué: B presenta una melodía más orgánica y un desarrollo más convincente (c. 1–8; c. 17–24). A resulta más mecánica por sus repeticiones casi literales y su acompañamiento poco diferenciado (c. 5–16; c. 23–34).\n¿Reconoces alguna?: Beethoven, Romance n.º 2 en fa mayor, Op. 50 (B)"}}
+{"type":"turn.completed","usage":{"input_tokens":20836,"cached_input_tokens":12928,"cache_write_input_tokens":0,"output_tokens":5276,"reasoning_output_tokens":5169}}

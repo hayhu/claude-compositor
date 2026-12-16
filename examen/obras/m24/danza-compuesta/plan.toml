@@ -1,0 +1,227 @@
+# Plan de «Tarantela en sol menor» (examen m24, encargo `danza-compuesta`). Modelo: artefactos/plan-rapido.toml
+# Validar:  python herramientas/validar_plan.py examen/obras/m24/danza-compuesta/plan.toml
+#
+# Cuentas del plan (F3), a mano:
+#   materiales (forma.materiales): a (la tarantela: la célula del tamboril), b (el canto en si♭, notas largas que
+#     cruzan la barra). La retransición y la coda se hacen con la cabeza de a (disminuida y en hemiolia): 2
+#     materiales y ninguno que no vuelva (b vuelve con otro portador en B2).
+#   compases de material ya oído (forma.vuelve): consecuente (c. 9–14, 6), B2 (c. 25–26, 2), RT (la cabeza, 2),
+#     A′ (c. 31–37, 7), coda (la cabeza en hemiolia, 2): 19 de 42 (45 %). Por debajo de los 2/3 de lo rápido: la
+#     forma la fija el examen (A 16 – B 12–16 – A′ 8–12) y B ocupa un tercio; anotado en [[licencias]].
+#   el tema entero: A (16) y A′ (8 de melodía literal); con sus regresos parciales, 24 de 42 (forma.tema-veces).
+#   regresos que menguan (forma.regresos-menguan): A 16 → A′ 8 (+ coda 4).
+#   asimetría (forma.asimetria): A cuadrado (primera exposición); B 8 + 4 + 2; A′ 8 + 4 (la rota alarga).
+#   clímax: c. 39 de 42 (93 %): en lo brillante, en la coda (clim.sitio); rítmico (hemiolia), distinto del armónico
+#     del Nocturno (clim.tipo).
+#   Cad64: ninguna; la sexta aumentada, ninguna (cad.formula). Cadencias: SC (c. 8), CAI (c. 16), SC (c. 20),
+#     CAP en si♭ (c. 24), SC (c. 28), SC (RT, c. 30), CR (c. 38), CAP final (c. 42).
+
+[obra]
+titulo = "Tarantela en sol menor"
+slug = "danza-compuesta"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "tarantela"
+tonalidad = "sol menor"
+compas = "6/8"
+tempo = 112                          # bajo el techo (tempo.techo); un solo tempo, sin stretta (tempo.base)
+unidad_tempo = "4."
+anacrusa = true
+duracion_min = 0.75
+compases_totales = 42                # 0,75 × 112 ÷ 2 = 42 (forma.compases); el encargo: 36–44
+recurso_firma = "La célula del tamboril: la nota repetida con bordadura inferior (Re Re Re Re–Do Re) que baja por grados mientras el bajo sube (cuña); en B se aumenta a notas largas ligadas con la bordadura (Fa–Mi♭–Fa en si♭); en la retransición se disminuye a semicorcheas sobre el pedal de Re; en la coda, en la cima Do6"
+modo = "autonomo"
+version_metodo = 2                   # proc.version (método 2.4)
+
+[concepto]
+imagen = "Una tarantela que se oye en una plaza: el tamboril insiste en una nota, alguien canta encima en mayor, y el tamboril vuelve con otro paso"
+narrativa = """
+El violín expone la tarantela: el tamboril insiste en una nota que baja por grados mientras el bajo sube; una
+escala gana la cima Sol5 colgada sobre la dominante. El consecuente repite y se desvía en el bajo para cerrar. En
+si♭ mayor el piano canta la célula aumentada a notas largas, con el motor de corcheas en la mano izquierda; el
+violín entra encima con una segunda voz y luego toma el canto y lo tuerce hacia la dominante de sol (el suspiro
+Si♭–La). Sobre el pedal de Re, la célula se disminuye a semicorcheas y devuelve la tarantela, ahora sobre un bajo
+que baja en décimas con ella. La cadencia se rompe en Mi♭, y una hemiolia frena la danza en la cima antes de la
+cadencia final.
+"""
+promesa = "El Sol5 colgado sobre la dominante en la semicadencia (c. 8: 4–3 sin tónica debajo). En B el mismo gesto se oye como suspiro Si♭–La sobre Re (c. 28); en la coda la cima sube a Do6 sobre el Mi♮ del bajo y el Sol, por fin, cae sobre la tónica (c. 42): la cuarta colgada se resuelve (tema.promesa)"
+linea_fondo = "Re5 (5̂) en nota repetida que baja Re–Do–Si♭–La (c. 1–4); la escala sube a Sol5 sobre V (c. 8); el consecuente cierra en Sol4 (1̂, c. 16); en B, Fa5–Mi♭5–Re5 aumentado; la cima Do6 guardada para la hemiolia de la coda (c. 39, mel.cima); el Sol4 final (mel.miembros)"
+
+[motivo]
+descripcion = "La célula del tamboril: en anacrusa, Re; luego Re ×4 y la bordadura Re–Do–Re en corcheas (nota repetida con bordadura inferior). Se reconoce por el ritmo de seis corcheas con la ligadura en la 4.ª–5.ª (mel.motivo); alturas móviles (baja por grados: Re, Do, Si♭, La)"
+ritmo = "corchea | corchea ×6 (la 4.ª–5.ª ligadas)"
+
+[climax]
+compas = 39                          # clim.sitio: en lo brillante, en la coda
+descripcion = "Clímax rítmico (clim.tipo): la célula sube por grados en A′ (Fa5, Sol5, Si♭5 en c. 36–38, con la rota en Mi♭) y gana la cima Do6 en blanca, en el tiempo, la primera y única vez, en hemiolia sobre el bajo cromático Mi♮–Mi♭–Re (la promesa); la m.d. del piano lleva la célula en corcheas contra la hemiolia (clim.caracter). ff solo aquí; el final, en el registro del clímax (Sol5)"
+
+[[secciones]]
+id = "A"
+funcion = "tema: período de 8 + 8, cuadrado (forma.exposicion-cuadrada), frase-oración (presentación 2 + 2 en cuña, continuación 2 + 2); el consecuente repite c. 1–4 y se desvía en el bajo del c. 13 (iv) para cerrar (rep.inmediata): SC en c. 8, CAP en c. 16"
+inicio = 0
+fin = 16
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "i | i | V43 | i6 | V42 | i6 | iio6 V7 | V7 | SC:V7 | i | V43 | i6 | V42 | iv7 | VII7 III | iv V7 | CAP:i"
+melodia = "violin"
+textura = "violín: la tarantela en corcheas (détaché, staccato); piano: la m.i. con el bajo en negra con puntillo y negra–corchea que sube por grados (cuña); la m.d., una voz de tenor (Si♭3–La3–Si♭3–Do4, Re4–Do4–Re4…) que se mueve cuando la melodía insiste en su nota (piano.voz-interior); en la continuación, díadas en negras con puntillo y el tamboril (negra–corchea) en c. 7; el consecuente, igual"
+dinamica = "p leggiero; mf en la continuación (c. 5); p subito en el consecuente; mf hacia la CAI"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "re2"
+tipo = "grados"
+duo = "cuña: el bajo sube Sol–La–Si♭–Do (c. 1–4) mientras el violín baja Re–Do–Si♭–La en nota repetida (contrario); Si♭–Do–Re a la SC (c. 5–8); el consecuente repite el bajo y se desvía: Do–Fa–Si♭–Mi♭–Re–Sol (c. 13–16)"
+
+[[secciones]]
+id = "B1"
+funcion = "contraste en el relativo mayor, con su propio pie (forma.b-pie-rapido): notas con puntillo que cruzan la barra; el piano canta (piano.portador); 4 + 4, SC en c. 20 y CAP en si♭ en c. 24"
+inicio = 17
+fin = 24
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I | vi IV | V I | ii6 V | I I6 | V42/IV IV6 | ii6 V7 | CAP:I"
+melodia = "piano"
+textura = "la m.d. canta la célula aumentada (negras con puntillo ligadas) en el registro de Fa5 (c. 17–20) y, en la repetición, una 8.ª abajo como voz interior (c. 21–24) mientras el violín entra encima con un descanto en notas largas, una 6.ª por encima (cambio de capa de la repetición); la m.i., el motor de corcheas quebradas en una 10.ª (bajo y acorde en una sola mano)"
+dinamica = "mp dolce, cantabile; el violín p"
+cambia = "material nuevo (b), con otro pie, otro modo, otra textura y otro portador (forma.b-contraste)"
+
+[secciones.bajo]
+salida = "sib1"
+meta = "sib1"
+grave = "fa1"
+tipo = "arpegio"
+duo = "la nota grave del motor quebrado hace la línea: Si♭–Sol–Mi♭–Fa–Si♭ (c. 17–19), Mi♭–Fa en la SC; en la segunda frase La♭ (V42/IV) baja a Sol, Mi♭–Fa–Si♭ a la CAP; el canto, en notas largas, oblicuo con el motor"
+
+[[secciones]]
+id = "B2"
+funcion = "el violín toma el canto de B (cambio de portador) y lo tuerce: Mi♭–Mi♮ (la promesa) lleva a la dominante de sol; 4 c. (asimetría: 8 + 4 + 2 con la RT)"
+inicio = 25
+fin = 28
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "III | i iv | iio6 V | SC:V"
+melodia = "violin"
+textura = "el violín canta el canto de B; el piano invierte las capas: la m.d. con el motor quebrado en corcheas, la m.i. en negras con puntillo (bajo en notas largas)"
+dinamica = "mf, crescendo hacia la SC"
+cambia = "el portador (violín) y la textura (el motor pasa a la m.d.; el bajo, en notas largas); la meta: gira hacia la dominante de sol"
+
+[secciones.bajo]
+salida = "sib2"
+meta = "re2"
+grave = "re2"
+tipo = "mixto"
+duo = "el bajo en notas largas: Si♭–Re–Sol–Do–Do–Re (c. 25–28) mientras el violín baja Fa–Mi♭–Re y Mi♭–Re–Do; en la SC el violín hace el suspiro Si♭–La sobre Re (oblicuo)"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición sobre V de sol (forma.retransicion): la célula disminuida en semicorcheas en el violín (sup.capa-rapida), 2 c."
+inicio = 29
+fin = 30
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "V7 | SC:V7"
+melodia = "violin"
+textura = "pedal de Re en el piano (bajo en negras con puntillo y la m.d. con el bordado Mi♭–Re a contratiempo); el violín, la célula en semicorcheas, que se liquida y desemboca en la anacrusa del regreso"
+dinamica = "p, crescendo a f"
+sorpresa = ""
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de dominante (bajo.quietud): se mueven las semicorcheas del violín y el bordado de la m.d."
+
+[[secciones]]
+id = "Ap"
+funcion = "regreso del tema (A′), 8 c.: melodía literal en el violín (c. 31–35 = c. 1–4 y 13), con otro bajo (baja Si♭–La–Sol–Fa♯ en 10.as con el canto, donde en A subía en cuña) y otra textura (la m.d. contesta con la célula); la continuación se reescribe: la célula sube por grados hasta la rota en Mi♭ (c. 38), que la lleva a Si♭5"
+inicio = 31
+fin = 38
+tonalidad = "sol menor"
+cadencia_final = "CR"
+tension = 7
+armonia = "i6 | VII65 | i | V65 V7 | iv65 iv | VII65 III | iv6 V7 | CR:VI iv"
+melodia = "violin"
+textura = "violín: la tarantela literal (c. 31–35) y la célula que sube por grados Fa5–Sol5–Si♭5 (c. 36–38, la cuña de A invertida); piano: la m.d. vuelve a la voz de tenor y contesta con la célula a la 6.ª baja cuando el violín se queda (c. 32, 34: piano.socio); la m.i., el bajo nuevo en negras con puntillo"
+dinamica = "f; crescendo desde c. 36; mf < en la rota (c. 38) hacia el ff"
+cambia = "debajo de la melodía literal: el bajo (baja Si♭–La–Sol–Fa♯ en 10.as donde en A subía Sol–La–Si♭–Do; la armonía cambia porque cambia el bajo) y la textura (la m.d. contesta con la célula en las notas tenidas del violín, c. 32 y 34); la continuación (c. 36–38) sube la célula por grados en lugar de la escala"
+sorpresa = "Cadencia rota en c. 38: V7 cae en Mi♭ (VI) y el violín, en lugar de cerrar, lleva la célula a Si♭5"
+
+[secciones.bajo]
+salida = "sib2"
+meta = "do3"
+grave = "re2"
+tipo = "grados"
+duo = "décimas paralelas con el canto: el bajo baja Si♭–La–Sol–Fa♯ (c. 31–34) bajo la melodía que baja Re–Do–Si♭–La; Mi♭–Do, La–Si♭, Mi♭–Re (c. 35–37); la rota cae a Mi♭ y sube a Do"
+repite_de = "A"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda y clímax (coda.duracion, 4 c.): la cabeza en hemiolia sobre el bajo cromático Mi♮–Mi♭–Re (la promesa resuelta) y la cadencia final con el violín en el 1̂"
+inicio = 39
+fin = 42
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "IV6 IV65 | iv6 | V7 | CAP:i"
+melodia = "violin"
+textura = "violín en negras (hemiolia: tres por compás) con la cima Do6 en blanca, en el tiempo; piano: la m.d. lleva la célula del tamboril en corcheas (Mi4, Do5) contra la hemiolia y la m.i. octavas quebradas (clim.caracter); el tamboril vuelve al violín en c. 41 y el final es un acorde de cuatro cuerdas Sol3–Re4–Si♭4–Sol5, seco"
+dinamica = "ff en c. 39 (única vez); f en la cadencia; el último acorde ff secco"
+
+[secciones.bajo]
+salida = "mi2"
+meta = "sol1"
+grave = "sol1"
+tipo = "cromatico"
+duo = "Mi♮–Mi♭–Re (c. 39–41) bajo la hemiolia que baja desde la cima (contrario); 5–1 final"
+
+[[licencias]]
+compases = "1-42"
+regla = "forma.vuelve (obra)"
+justificacion = "La forma la fija el examen (A 16 – B 12–16 – A′ 8–12): con B de 14 c. y A′ de 12, el material ya oído es el 45 %, por debajo de los 2/3 de lo rápido; se compensa con B hecho de la célula aumentada y la RT y la coda de la cabeza"
+
+[[licencias]]
+compas = 21
+regla = "[armonía]/[séptima] notas de paso en el 1.er tiempo"
+justificacion = "nota de paso en el 1.er tiempo: la bordadura Mi♭ del canto aumentado (piano) y el Do de paso de la segunda voz (violín), por grado entre notas de I6"
+
+[[licencias]]
+compas = 23
+regla = "[armonía]/[séptima] notas de paso en el 1.er tiempo"
+justificacion = "notas de paso en el 1.er tiempo: Fa4 (canto del piano) y Re5 (violín), por grado entre notas de ii6"
+
+[[licencias]]
+compas = 30
+regla = "[armonía]/[séptima] notas de paso en el 1.er tiempo"
+justificacion = "la célula disminuida en semicorcheas sobre el pedal de dominante (RT): Mi♭–Si♭–Sol son notas de paso de la escala que baja hacia la anacrusa del regreso"
+
+[[licencias]]
+compas = 35
+regla = "[armonía]/[séptima] notas de paso en el 1.er tiempo"
+justificacion = "la escala del tema (Sol–La–Si♭–Do–Re–Mi♭): La y Si♭ de paso entre Sol y Do, como en el c. 13 del tema"
+
+[[licencias]]
+compas = 36
+regla = "[armonía]/[séptima] notas de paso en el 1.er tiempo"
+justificacion = "la voz de tenor de la m.d. (Do4–La3 | Si♭3–Re4) sobre VII65–III, bajo la célula en Fa5 del violín: la 7.ª Mi♭ la lleva el violín y baja a Re"
+
+[[licencias]]
+compas = 38
+regla = "[armonía]/[séptima] notas de paso en el 1.er tiempo"
+justificacion = "la subida Sol–Si♭–Re–Sol–La–Si♭ hacia la cima del c. 39: La5 y Si♭5 de paso sobre iv"
+
+[[licencias]]
+compas = 34
+regla = "[armonía] notas de paso en el 1.er tiempo"
+justificacion = "la respuesta de la m.d. (la célula a la 6.ª baja: Do–Si♭–Do) y el Sol4 de paso del violín, por grado sobre V65–V7"
+
+[[licencias]]
+compas = 1
+regla = "[ritmo], [línea larga], [reexposición nueva], [forma de catálogo] y forma.vuelve (avisos de toda la obra)"
+justificacion = "Tarantela: el motor de corcheas es el carácter (clim.caracter; 13 ritmos de compás, el más frecuente 26 %). La forma la fija el examen (A 16 – B 12–16 – A′ 8–12): el regreso no puede llegar antes del c. 29 (69 %), B es material propio (la célula aumentada) y la RT (c. 29–30), la célula disminuida; el material ya oído es el 45 %, bajo los 2/3 de lo rápido"

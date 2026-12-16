@@ -1,0 +1,579 @@
+{
+ "AC01": {
+  "codigo": "AC01",
+  "original": "chaikovski-op39-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC02": {
+  "codigo": "AC02",
+  "original": "mozart-k457-3",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "AC03": {
+  "codigo": "AC03",
+  "original": "mozart-k545-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC04": {
+  "codigo": "AC04",
+  "original": "schumann-op68-3",
+  "compases": [
+   1,
+   18
+  ],
+  "n_compases": 18,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "do mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC05": {
+  "codigo": "AC05",
+  "original": "mozart-k421-1",
+  "compases": [
+   1,
+   18
+  ],
+  "n_compases": 18,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "re menor",
+  "pulso": "4",
+  "textura": "cuarteto",
+  "pentagramas": [
+   "violin2",
+   "viola",
+   "cello"
+  ],
+  "caracter": "moderado"
+ },
+ "AC06": {
+  "codigo": "AC06",
+  "original": "mendelssohn-op19-5",
+  "compases": [
+   1,
+   20
+  ],
+  "n_compases": 20,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "fa sostenido menor",
+  "pulso": "2.",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "AC07": {
+  "codigo": "AC07",
+  "original": "schubert-d899-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "AC08": {
+  "codigo": "AC08",
+  "original": "mozart-k331-tema",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "la mayor",
+  "pulso": "4.",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC09": {
+  "codigo": "AC09",
+  "original": "mozart-k387-1",
+  "compases": [
+   1,
+   17
+  ],
+  "n_compases": 17,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "textura": "cuarteto",
+  "pentagramas": [
+   "violin2",
+   "viola",
+   "cello"
+  ],
+  "caracter": "rapido"
+ },
+ "AC10": {
+  "codigo": "AC10",
+  "original": "chopin-op27-2",
+  "compases": [
+   2,
+   17
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "re bemol mayor",
+  "pulso": "4.",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC11": {
+  "codigo": "AC11",
+  "original": "mozart-k387-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "textura": "cuarteto",
+  "pentagramas": [
+   "violin2",
+   "viola",
+   "cello"
+  ],
+  "caracter": "moderado"
+ },
+ "AC12": {
+  "codigo": "AC12",
+  "original": "schubert-d935-4",
+  "compases": [
+   1,
+   32
+  ],
+  "n_compases": 32,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "fa menor",
+  "pulso": "4.",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "AC13": {
+  "codigo": "AC13",
+  "original": "chopin-op9-1",
+  "compases": [
+   1,
+   18
+  ],
+  "n_compases": 18,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "si bemol menor",
+  "pulso": "2.",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC14": {
+  "codigo": "AC14",
+  "original": "beethoven-op18-4-1",
+  "compases": [
+   1,
+   17
+  ],
+  "n_compases": 17,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "textura": "cuarteto",
+  "pentagramas": [
+   "violin2",
+   "viola",
+   "cello"
+  ],
+  "caracter": "rapido"
+ },
+ "AC15": {
+  "codigo": "AC15",
+  "original": "chopin-op28-24",
+  "compases": [
+   3,
+   19
+  ],
+  "n_compases": 17,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "re menor",
+  "pulso": "4.",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "AC16": {
+  "codigo": "AC16",
+  "original": "haydn-op76-2-4",
+  "compases": [
+   1,
+   28
+  ],
+  "n_compases": 28,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "re menor",
+  "pulso": "4",
+  "textura": "cuarteto",
+  "pentagramas": [
+   "violin2",
+   "viola",
+   "cello"
+  ],
+  "caracter": "rapido"
+ },
+ "AC17": {
+  "codigo": "AC17",
+  "original": "beethoven-op129",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "AC18": {
+  "codigo": "AC18",
+  "original": "chopin-op28-15",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "re bemol mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC19": {
+  "codigo": "AC19",
+  "original": "schumann-op15-4",
+  "compases": [
+   1,
+   17
+  ],
+  "n_compases": 17,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "re mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC20": {
+  "codigo": "AC20",
+  "original": "beethoven-op13-2",
+  "compases": [
+   1,
+   27
+  ],
+  "n_compases": 27,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "la bemol mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC21": {
+  "codigo": "AC21",
+  "original": "schumann-op68-16",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "mi menor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "AC22": {
+  "codigo": "AC22",
+  "original": "schumann-op15-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "re mayor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "AC23": {
+  "codigo": "AC23",
+  "original": "grieg-op46-2-pf",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "si menor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC24": {
+  "codigo": "AC24",
+  "original": "beethoven-op18-4-4",
+  "compases": [
+   1,
+   17
+  ],
+  "n_compases": 17,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "textura": "cuarteto",
+  "pentagramas": [
+   "violin2",
+   "viola",
+   "cello"
+  ],
+  "caracter": "rapido"
+ },
+ "AC25": {
+  "codigo": "AC25",
+  "original": "beethoven-op2-1-4",
+  "compases": [
+   1,
+   19
+  ],
+  "n_compases": 19,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "fa menor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "AC26": {
+  "codigo": "AC26",
+  "original": "chaikovski-op59",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "AC27": {
+  "codigo": "AC27",
+  "original": "haydn-op76-3-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": true,
+  "recogida": true,
+  "tonalidad": "sol mayor",
+  "pulso": "2",
+  "textura": "cuarteto",
+  "pentagramas": [
+   "violin2",
+   "viola",
+   "cello"
+  ],
+  "caracter": "lento"
+ },
+ "AC28": {
+  "codigo": "AC28",
+  "original": "schubert-d935-3",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "si bemol mayor",
+  "pulso": "2",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "AC29": {
+  "codigo": "AC29",
+  "original": "schubert-d899-3",
+  "compases": [
+   1,
+   17
+  ],
+  "n_compases": 17,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "sol bemol mayor",
+  "pulso": "2",
+  "textura": "piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "AC30": {
+  "codigo": "AC30",
+  "original": "handel-hwv370-3",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": false,
+  "recogida": false,
+  "tonalidad": "fa mayor",
+  "pulso": "2",
+  "textura": "solista-piano",
+  "pentagramas": [
+   "piano-der",
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ }
+}

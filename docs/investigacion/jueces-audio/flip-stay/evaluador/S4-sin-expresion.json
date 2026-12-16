@@ -1,0 +1,2085 @@
+{
+ "A": {
+  "ly": "<repo>\\docs\\investigacion\\jueces-audio\\flip-stay\\ly\\vals3-S4-sin-expresion.ly",
+  "plegados": [],
+  "tramos": [
+   {
+    "compases": [
+     5,
+     20
+    ],
+    "familias": {
+     "superficie": {
+      "z": -0.3,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cima_repetida",
+        "valor": 0.094,
+        "banda": [
+         0.007,
+         0.019,
+         0.052
+        ],
+        "lado": "por encima",
+        "distancia": 2.23,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.016666666666666666,
+         "maestro": 0.018867924528301886,
+         "llm": 0.012063953488372093
+        }
+       },
+       {
+        "rasgo": "cambios_direccion",
+        "valor": 0.062,
+        "banda": [
+         0.367,
+         0.524,
+         0.709
+        ],
+        "lado": "por debajo",
+        "distancia": 1.59,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5161290322580645,
+         "maestro": 0.5242718446601942,
+         "llm": 0.4925
+        }
+       },
+       {
+        "rasgo": "recuperacion_salto",
+        "valor": 0.0,
+        "banda": [
+         0.333,
+         0.714,
+         1.0
+        ],
+        "lado": "por debajo",
+        "distancia": 0.96,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.7,
+         "maestro": 0.7142857142857143,
+         "llm": 0.6547619047619048
+        }
+       },
+       {
+        "rasgo": "cromatismo",
+        "valor": 0.219,
+        "banda": [
+         0.02,
+         0.066,
+         0.159
+        ],
+        "lado": "por encima",
+        "distancia": 0.87,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.06293706293706294,
+         "maestro": 0.06565656565656566,
+         "llm": 0.06168478260869566
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": -1.33,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "mov_oblicuo",
+        "valor": 0.71,
+        "banda": [
+         0.022,
+         0.31,
+         0.632
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.4444444444444444,
+         "maestro": 0.3103448275862069,
+         "llm": 0.22401433691756273
+        }
+       },
+       {
+        "rasgo": "superficie_ataques",
+        "valor": 2.438,
+        "banda": [
+         3.148,
+         5.625,
+         9.906
+        ],
+        "lado": "por debajo",
+        "distancia": 0.19,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 4.3125,
+         "maestro": 5.625,
+         "llm": 4.6025
+        }
+       },
+       {
+        "rasgo": "bl_m_oblicuo",
+        "valor": 0.676,
+        "banda": [
+         0.09,
+         0.365,
+         0.653
+        ],
+        "lado": "por encima",
+        "distancia": 0.08,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.5,
+         "maestro": 0.36518518518518517,
+         "llm": 0.24764150943396226
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -0.3,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ac_fig_cambia_en_frase",
+        "valor": -0.111,
+        "banda": [
+         -0.083,
+         0.0,
+         0.043
+        ],
+        "lado": "por debajo",
+        "distancia": 0.93,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.01774193548387097,
+         "maestro": 0.0,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "ac_hueco_de",
+        "valor": 10.163,
+        "banda": [
+         2.722,
+         5.473,
+         9.458
+        ],
+        "lado": "por encima",
+        "distancia": 0.19,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 7.17863693766639,
+         "maestro": 5.472556423657306,
+         "llm": 5.450873095677686
+        }
+       },
+       {
+        "rasgo": "ac_acomp_bajo_a_melodia",
+        "valor": 26.125,
+        "banda": [
+         12.745,
+         18.645,
+         25.583
+        ],
+        "lado": "por encima",
+        "distancia": 0.08,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 18.64717348927875,
+         "maestro": 18.64477401129944,
+         "llm": 25.14284614205176
+        }
+       }
+      ]
+     },
+     "forma": {
+      "z": 1.74,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "eco_ritmo",
+        "valor": 0.0,
+        "banda": [
+         0.05,
+         0.133,
+         0.312
+        ],
+        "lado": "por debajo",
+        "distancia": 0.42
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": 0.12,
+      "clase": "menor"
+     },
+     "textura": {
+      "z": -1.63,
+      "clase": "menor"
+     },
+     "todas": {
+      "z": -0.18,
+      "clase": "menor"
+     }
+    }
+   },
+   {
+    "compases": [
+     37,
+     52
+    ],
+    "familias": {
+     "superficie": {
+      "z": 0.02,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cromatismo",
+        "valor": 0.5,
+        "banda": [
+         0.02,
+         0.066,
+         0.159
+        ],
+        "lado": "por encima",
+        "distancia": 4.95,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.06293706293706294,
+         "maestro": 0.06565656565656566,
+         "llm": 0.06168478260869566
+        }
+       },
+       {
+        "rasgo": "entropia_grados",
+        "valor": 3.339,
+        "banda": [
+         2.761,
+         3.04,
+         3.276
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 2.9537785170547184,
+         "maestro": 3.03971528097851,
+         "llm": 3.128561597023725
+        }
+       },
+       {
+        "rasgo": "grados_conjuntos",
+        "valor": 0.8,
+        "banda": [
+         0.2,
+         0.533,
+         0.736
+        ],
+        "lado": "por encima",
+        "distancia": 0.21,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5401459854014599,
+         "maestro": 0.5333333333333333,
+         "llm": 0.5459155449013462
+        }
+       },
+       {
+        "rasgo": "compas_transportado",
+        "valor": 0.833,
+        "banda": [
+         0.0,
+         0.375,
+         0.75
+        ],
+        "lado": "por encima",
+        "distancia": 0.2,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.47368421052631576,
+         "maestro": 0.375,
+         "llm": 0.1380952380952381
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": 0.17,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "crom_por_pulso",
+        "valor": 0.938,
+        "banda": [
+         0.0,
+         0.194,
+         0.521
+        ],
+        "lado": "por encima",
+        "distancia": 1.58,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.12962962962962962,
+         "maestro": 0.19444444444444445,
+         "llm": 0.1875
+        }
+       },
+       {
+        "rasgo": "superficie_ataques",
+        "valor": 2.688,
+        "banda": [
+         3.148,
+         5.625,
+         9.906
+        ],
+        "lado": "por debajo",
+        "distancia": 0.13,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 4.3125,
+         "maestro": 5.625,
+         "llm": 4.6025
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -1.15,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cromatismo_textura",
+        "valor": 0.536,
+        "banda": [
+         0.012,
+         0.051,
+         0.116
+        ],
+        "lado": "por encima",
+        "distancia": 7.77,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.03636363607933884,
+         "maestro": 0.05070993914807302,
+         "llm": 0.04158118174357679
+        }
+       },
+       {
+        "rasgo": "ac_acomp_cromatico",
+        "valor": 0.527,
+        "banda": [
+         0.003,
+         0.047,
+         0.123
+        ],
+        "lado": "por encima",
+        "distancia": 6.85,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.032,
+         "maestro": 0.0467741935483871,
+         "llm": 0.03147865861471037
+        }
+       },
+       {
+        "rasgo": "ac_voc_cromaticos",
+        "valor": 0.875,
+        "banda": [
+         0.0,
+         0.042,
+         0.167
+        ],
+        "lado": "por encima",
+        "distancia": 6.8,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.015625,
+         "maestro": 0.041666666666666664,
+         "llm": 0.018229166666666664
+        }
+       },
+       {
+        "rasgo": "ac_fig_cambia_en_frase",
+        "valor": 0.2,
+        "banda": [
+         -0.083,
+         0.0,
+         0.043
+        ],
+        "lado": "por encima",
+        "distancia": 5.28,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.01774193548387097,
+         "maestro": 0.0,
+         "llm": 0.0
+        }
+       }
+      ]
+     },
+     "forma": {
+      "z": 0.29,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "eco_transportado",
+        "valor": 0.438,
+        "banda": [
+         0.0,
+         0.059,
+         0.208
+        ],
+        "lado": "por encima",
+        "distancia": 1.83,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.0625,
+         "maestro": 0.058823529411764705,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "eco_tirada",
+        "valor": 0.25,
+        "banda": [
+         0.0,
+         0.0,
+         0.2
+        ],
+        "lado": "por encima",
+        "distancia": 0.25
+       },
+       {
+        "rasgo": "eco_retorno4",
+        "valor": 0.25,
+        "banda": [
+         0.0,
+         0.0,
+         0.211
+        ],
+        "lado": "por encima",
+        "distancia": 0.19
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": 0.48,
+      "clase": "maestro"
+     },
+     "textura": {
+      "z": -0.98,
+      "clase": "menor"
+     },
+     "todas": {
+      "z": -0.67,
+      "clase": "maestro"
+     }
+    }
+   },
+   {
+    "compases": [
+     53,
+     68
+    ],
+    "familias": {
+     "superficie": {
+      "z": -0.56,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cromatismo",
+        "valor": 0.256,
+        "banda": [
+         0.02,
+         0.066,
+         0.159
+        ],
+        "lado": "por encima",
+        "distancia": 1.42,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.06293706293706294,
+         "maestro": 0.06565656565656566,
+         "llm": 0.06168478260869566
+        }
+       },
+       {
+        "rasgo": "cambios_direccion",
+        "valor": 0.16,
+        "banda": [
+         0.367,
+         0.524,
+         0.709
+        ],
+        "lado": "por debajo",
+        "distancia": 1.08,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5161290322580645,
+         "maestro": 0.5242718446601942,
+         "llm": 0.4925
+        }
+       },
+       {
+        "rasgo": "recuperacion_salto",
+        "valor": 0.0,
+        "banda": [
+         0.333,
+         0.714,
+         1.0
+        ],
+        "lado": "por debajo",
+        "distancia": 0.96,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.7,
+         "maestro": 0.7142857142857143,
+         "llm": 0.6547619047619048
+        }
+       },
+       {
+        "rasgo": "rho_duracion_altura",
+        "valor": 0.463,
+        "banda": [
+         -0.25,
+         0.0,
+         0.259
+        ],
+        "lado": "por encima",
+        "distancia": 0.79,
+        "hacia": "llm",
+        "medianas": {
+         "menor": -0.002320700162030507,
+         "maestro": 0.0,
+         "llm": -0.0009679340126131432
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": -1.04,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "mov_oblicuo",
+        "valor": 0.719,
+        "banda": [
+         0.022,
+         0.31,
+         0.632
+        ],
+        "lado": "por encima",
+        "distancia": 0.25,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.4444444444444444,
+         "maestro": 0.3103448275862069,
+         "llm": 0.22401433691756273
+        }
+       },
+       {
+        "rasgo": "bl_m_oblicuo",
+        "valor": 0.719,
+        "banda": [
+         0.09,
+         0.365,
+         0.653
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.5,
+         "maestro": 0.36518518518518517,
+         "llm": 0.24764150943396226
+        }
+       },
+       {
+        "rasgo": "estructura",
+        "valor": 0.302,
+        "banda": [
+         0.394,
+         0.766,
+         1.633
+        ],
+        "lado": "por debajo",
+        "distancia": 0.17,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.6354166666666666,
+         "maestro": 0.765625,
+         "llm": 1.078125
+        }
+       },
+       {
+        "rasgo": "bl_estructura",
+        "valor": 0.302,
+        "banda": [
+         0.394,
+         0.766,
+         1.633
+        ],
+        "lado": "por debajo",
+        "distancia": 0.17,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.6354166666666666,
+         "maestro": 0.765625,
+         "llm": 1.078125
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -0.69,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ac_fig_cambia_en_frase",
+        "valor": 0.2,
+        "banda": [
+         -0.083,
+         0.0,
+         0.043
+        ],
+        "lado": "por encima",
+        "distancia": 5.28,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.01774193548387097,
+         "maestro": 0.0,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "ac_mel_notas_acorde",
+        "valor": 0.375,
+        "banda": [
+         0.534,
+         0.725,
+         0.885
+        ],
+        "lado": "por debajo",
+        "distancia": 0.81,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.7142857142857143,
+         "maestro": 0.7254901960784313,
+         "llm": 0.7468247441520468
+        }
+       },
+       {
+        "rasgo": "cromatismo_textura",
+        "valor": 0.152,
+        "banda": [
+         0.012,
+         0.051,
+         0.116
+        ],
+        "lado": "por encima",
+        "distancia": 0.68,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.03636363607933884,
+         "maestro": 0.05070993914807302,
+         "llm": 0.04158118174357679
+        }
+       },
+       {
+        "rasgo": "compases_fuera_de_tono",
+        "valor": 1.0,
+        "banda": [
+         0.25,
+         0.55,
+         0.812
+        ],
+        "lado": "por encima",
+        "distancia": 0.6
+       }
+      ]
+     },
+     "forma": {
+      "z": 0.94,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "eco_transportado",
+        "valor": 0.25,
+        "banda": [
+         0.0,
+         0.059,
+         0.208
+        ],
+        "lado": "por encima",
+        "distancia": 0.33,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.0625,
+         "maestro": 0.058823529411764705,
+         "llm": 0.0
+        }
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": -0.65,
+      "clase": "maestro"
+     },
+     "textura": {
+      "z": -1.72,
+      "clase": "menor"
+     },
+     "todas": {
+      "z": -1.34,
+      "clase": "maestro"
+     }
+    }
+   },
+   {
+    "compases": [
+     69,
+     84
+    ],
+    "familias": {
+     "superficie": {
+      "z": -1.13,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ic_de",
+        "valor": 1.101,
+        "banda": [
+         1.732,
+         1.968,
+         2.366
+        ],
+        "lado": "por debajo",
+        "distancia": 1.9,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 1.9625893414089024,
+         "maestro": 1.9684956956301076,
+         "llm": 1.7027895519744884
+        }
+       },
+       {
+        "rasgo": "cambios_direccion",
+        "valor": 0.24,
+        "banda": [
+         0.367,
+         0.524,
+         0.709
+        ],
+        "lado": "por debajo",
+        "distancia": 0.66,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5161290322580645,
+         "maestro": 0.5242718446601942,
+         "llm": 0.4925
+        }
+       },
+       {
+        "rasgo": "final_duracion",
+        "valor": 2.667,
+        "banda": [
+         0.25,
+         1.0,
+         2.0
+        ],
+        "lado": "por encima",
+        "distancia": 0.56,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.75,
+         "maestro": 1.0,
+         "llm": 1.0
+        }
+       },
+       {
+        "rasgo": "zlib_razon",
+        "valor": 0.456,
+        "banda": [
+         0.21,
+         0.297,
+         0.401
+        ],
+        "lado": "por encima",
+        "distancia": 0.55,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.289532293986637,
+         "maestro": 0.2971246006389776,
+         "llm": 0.3198601887202741
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": -1.17,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "distancia_mel_bajo",
+        "valor": 2.614,
+        "banda": [
+         1.139,
+         1.758,
+         2.543
+        ],
+        "lado": "por encima",
+        "distancia": 0.1,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 1.7840909090909092,
+         "maestro": 1.7575757575757576,
+         "llm": 2.315104166666667
+        }
+       },
+       {
+        "rasgo": "superficie_ataques",
+        "valor": 2.917,
+        "banda": [
+         3.148,
+         5.625,
+         9.906
+        ],
+        "lado": "por debajo",
+        "distancia": 0.06,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 4.3125,
+         "maestro": 5.625,
+         "llm": 4.6025
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -1.23,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ac_acomp_bajo_a_melodia",
+        "valor": 30.684,
+        "banda": [
+         12.745,
+         18.645,
+         25.583
+        ],
+        "lado": "por encima",
+        "distancia": 0.72,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 18.64717348927875,
+         "maestro": 18.64477401129944,
+         "llm": 25.14284614205176
+        }
+       },
+       {
+        "rasgo": "ac_voc_cromaticos",
+        "valor": 0.229,
+        "banda": [
+         0.0,
+         0.042,
+         0.167
+        ],
+        "lado": "por encima",
+        "distancia": 0.6,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.015625,
+         "maestro": 0.041666666666666664,
+         "llm": 0.018229166666666664
+        }
+       },
+       {
+        "rasgo": "h_no_diatonico",
+        "valor": 0.375,
+        "banda": [
+         0.031,
+         0.133,
+         0.333
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.11764705882352941,
+         "maestro": 0.13333333333333333,
+         "llm": 0.11805555555555555
+        }
+       },
+       {
+        "rasgo": "ac_mel_notas_acorde",
+        "valor": 0.5,
+        "banda": [
+         0.534,
+         0.725,
+         0.885
+        ],
+        "lado": "por debajo",
+        "distancia": 0.17,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.7142857142857143,
+         "maestro": 0.7254901960784313,
+         "llm": 0.7468247441520468
+        }
+       }
+      ]
+     },
+     "forma": {
+      "z": 0.75,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "eco_transportado",
+        "valor": 0.267,
+        "banda": [
+         0.0,
+         0.059,
+         0.208
+        ],
+        "lado": "por encima",
+        "distancia": 0.47,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.0625,
+         "maestro": 0.058823529411764705,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "eco_ritmo",
+        "valor": 0.0,
+        "banda": [
+         0.05,
+         0.133,
+         0.312
+        ],
+        "lado": "por debajo",
+        "distancia": 0.42
+       },
+       {
+        "rasgo": "cima_pos",
+        "valor": 0.938,
+        "banda": [
+         0.121,
+         0.438,
+         0.896
+        ],
+        "lado": "por encima",
+        "distancia": 0.08,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.5104166666666666,
+         "maestro": 0.4375,
+         "llm": 0.44791666666666663
+        }
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": -1.56,
+      "clase": "llm"
+     },
+     "textura": {
+      "z": -2.4,
+      "clase": "llm"
+     },
+     "todas": {
+      "z": -2.78,
+      "clase": "llm"
+     }
+    }
+   }
+  ],
+  "resumen": {
+   "familias": {
+    "superficie": -0.43,
+    "bajo": -1.1,
+    "capas": -0.92,
+    "forma": 0.84
+   },
+   "ajustes": {
+    "melodia": -0.27,
+    "textura": -1.67,
+    "todas": -1.01
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "menor"
+   },
+   "clases": {
+    "maestro": 2,
+    "menor": 1,
+    "llm": 1
+   }
+  }
+ },
+ "B": {
+  "ly": "<repo>\\docs\\investigacion\\jueces-audio\\flip-stay\\ly\\vals3-original.ly",
+  "plegados": [],
+  "tramos": [
+   {
+    "compases": [
+     5,
+     20
+    ],
+    "familias": {
+     "superficie": {
+      "z": -0.3,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cima_repetida",
+        "valor": 0.094,
+        "banda": [
+         0.007,
+         0.019,
+         0.052
+        ],
+        "lado": "por encima",
+        "distancia": 2.23,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.016666666666666666,
+         "maestro": 0.018867924528301886,
+         "llm": 0.012063953488372093
+        }
+       },
+       {
+        "rasgo": "cambios_direccion",
+        "valor": 0.062,
+        "banda": [
+         0.367,
+         0.524,
+         0.709
+        ],
+        "lado": "por debajo",
+        "distancia": 1.59,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5161290322580645,
+         "maestro": 0.5242718446601942,
+         "llm": 0.4925
+        }
+       },
+       {
+        "rasgo": "recuperacion_salto",
+        "valor": 0.0,
+        "banda": [
+         0.333,
+         0.714,
+         1.0
+        ],
+        "lado": "por debajo",
+        "distancia": 0.96,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.7,
+         "maestro": 0.7142857142857143,
+         "llm": 0.6547619047619048
+        }
+       },
+       {
+        "rasgo": "cromatismo",
+        "valor": 0.219,
+        "banda": [
+         0.02,
+         0.066,
+         0.159
+        ],
+        "lado": "por encima",
+        "distancia": 0.87,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.06293706293706294,
+         "maestro": 0.06565656565656566,
+         "llm": 0.06168478260869566
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": -1.33,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "mov_oblicuo",
+        "valor": 0.71,
+        "banda": [
+         0.022,
+         0.31,
+         0.632
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.4444444444444444,
+         "maestro": 0.3103448275862069,
+         "llm": 0.22401433691756273
+        }
+       },
+       {
+        "rasgo": "superficie_ataques",
+        "valor": 2.438,
+        "banda": [
+         3.148,
+         5.625,
+         9.906
+        ],
+        "lado": "por debajo",
+        "distancia": 0.19,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 4.3125,
+         "maestro": 5.625,
+         "llm": 4.6025
+        }
+       },
+       {
+        "rasgo": "bl_m_oblicuo",
+        "valor": 0.676,
+        "banda": [
+         0.09,
+         0.365,
+         0.653
+        ],
+        "lado": "por encima",
+        "distancia": 0.08,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.5,
+         "maestro": 0.36518518518518517,
+         "llm": 0.24764150943396226
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -0.3,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ac_fig_cambia_en_frase",
+        "valor": -0.111,
+        "banda": [
+         -0.083,
+         0.0,
+         0.043
+        ],
+        "lado": "por debajo",
+        "distancia": 0.93,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.01774193548387097,
+         "maestro": 0.0,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "ac_hueco_de",
+        "valor": 10.163,
+        "banda": [
+         2.722,
+         5.473,
+         9.458
+        ],
+        "lado": "por encima",
+        "distancia": 0.19,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 7.17863693766639,
+         "maestro": 5.472556423657306,
+         "llm": 5.450873095677686
+        }
+       },
+       {
+        "rasgo": "ac_acomp_bajo_a_melodia",
+        "valor": 26.125,
+        "banda": [
+         12.745,
+         18.645,
+         25.583
+        ],
+        "lado": "por encima",
+        "distancia": 0.08,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 18.64717348927875,
+         "maestro": 18.64477401129944,
+         "llm": 25.14284614205176
+        }
+       }
+      ]
+     },
+     "forma": {
+      "z": 1.74,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "eco_ritmo",
+        "valor": 0.0,
+        "banda": [
+         0.05,
+         0.133,
+         0.312
+        ],
+        "lado": "por debajo",
+        "distancia": 0.42
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": 0.12,
+      "clase": "menor"
+     },
+     "textura": {
+      "z": -1.63,
+      "clase": "menor"
+     },
+     "todas": {
+      "z": -0.18,
+      "clase": "menor"
+     }
+    }
+   },
+   {
+    "compases": [
+     37,
+     52
+    ],
+    "familias": {
+     "superficie": {
+      "z": 0.02,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cromatismo",
+        "valor": 0.5,
+        "banda": [
+         0.02,
+         0.066,
+         0.159
+        ],
+        "lado": "por encima",
+        "distancia": 4.95,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.06293706293706294,
+         "maestro": 0.06565656565656566,
+         "llm": 0.06168478260869566
+        }
+       },
+       {
+        "rasgo": "entropia_grados",
+        "valor": 3.339,
+        "banda": [
+         2.761,
+         3.04,
+         3.276
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 2.9537785170547184,
+         "maestro": 3.03971528097851,
+         "llm": 3.128561597023725
+        }
+       },
+       {
+        "rasgo": "grados_conjuntos",
+        "valor": 0.8,
+        "banda": [
+         0.2,
+         0.533,
+         0.736
+        ],
+        "lado": "por encima",
+        "distancia": 0.21,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5401459854014599,
+         "maestro": 0.5333333333333333,
+         "llm": 0.5459155449013462
+        }
+       },
+       {
+        "rasgo": "compas_transportado",
+        "valor": 0.833,
+        "banda": [
+         0.0,
+         0.375,
+         0.75
+        ],
+        "lado": "por encima",
+        "distancia": 0.2,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.47368421052631576,
+         "maestro": 0.375,
+         "llm": 0.1380952380952381
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": 0.17,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "crom_por_pulso",
+        "valor": 0.938,
+        "banda": [
+         0.0,
+         0.194,
+         0.521
+        ],
+        "lado": "por encima",
+        "distancia": 1.58,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.12962962962962962,
+         "maestro": 0.19444444444444445,
+         "llm": 0.1875
+        }
+       },
+       {
+        "rasgo": "superficie_ataques",
+        "valor": 2.688,
+        "banda": [
+         3.148,
+         5.625,
+         9.906
+        ],
+        "lado": "por debajo",
+        "distancia": 0.13,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 4.3125,
+         "maestro": 5.625,
+         "llm": 4.6025
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -1.15,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cromatismo_textura",
+        "valor": 0.536,
+        "banda": [
+         0.012,
+         0.051,
+         0.116
+        ],
+        "lado": "por encima",
+        "distancia": 7.77,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.03636363607933884,
+         "maestro": 0.05070993914807302,
+         "llm": 0.04158118174357679
+        }
+       },
+       {
+        "rasgo": "ac_acomp_cromatico",
+        "valor": 0.527,
+        "banda": [
+         0.003,
+         0.047,
+         0.123
+        ],
+        "lado": "por encima",
+        "distancia": 6.85,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.032,
+         "maestro": 0.0467741935483871,
+         "llm": 0.03147865861471037
+        }
+       },
+       {
+        "rasgo": "ac_voc_cromaticos",
+        "valor": 0.875,
+        "banda": [
+         0.0,
+         0.042,
+         0.167
+        ],
+        "lado": "por encima",
+        "distancia": 6.8,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.015625,
+         "maestro": 0.041666666666666664,
+         "llm": 0.018229166666666664
+        }
+       },
+       {
+        "rasgo": "ac_fig_cambia_en_frase",
+        "valor": 0.2,
+        "banda": [
+         -0.083,
+         0.0,
+         0.043
+        ],
+        "lado": "por encima",
+        "distancia": 5.28,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.01774193548387097,
+         "maestro": 0.0,
+         "llm": 0.0
+        }
+       }
+      ]
+     },
+     "forma": {
+      "z": 0.29,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "eco_transportado",
+        "valor": 0.438,
+        "banda": [
+         0.0,
+         0.059,
+         0.208
+        ],
+        "lado": "por encima",
+        "distancia": 1.83,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.0625,
+         "maestro": 0.058823529411764705,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "eco_tirada",
+        "valor": 0.25,
+        "banda": [
+         0.0,
+         0.0,
+         0.2
+        ],
+        "lado": "por encima",
+        "distancia": 0.25
+       },
+       {
+        "rasgo": "eco_retorno4",
+        "valor": 0.25,
+        "banda": [
+         0.0,
+         0.0,
+         0.211
+        ],
+        "lado": "por encima",
+        "distancia": 0.19
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": 0.48,
+      "clase": "maestro"
+     },
+     "textura": {
+      "z": -0.98,
+      "clase": "menor"
+     },
+     "todas": {
+      "z": -0.67,
+      "clase": "maestro"
+     }
+    }
+   },
+   {
+    "compases": [
+     53,
+     68
+    ],
+    "familias": {
+     "superficie": {
+      "z": -0.56,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "cromatismo",
+        "valor": 0.256,
+        "banda": [
+         0.02,
+         0.066,
+         0.159
+        ],
+        "lado": "por encima",
+        "distancia": 1.42,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.06293706293706294,
+         "maestro": 0.06565656565656566,
+         "llm": 0.06168478260869566
+        }
+       },
+       {
+        "rasgo": "cambios_direccion",
+        "valor": 0.16,
+        "banda": [
+         0.367,
+         0.524,
+         0.709
+        ],
+        "lado": "por debajo",
+        "distancia": 1.08,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5161290322580645,
+         "maestro": 0.5242718446601942,
+         "llm": 0.4925
+        }
+       },
+       {
+        "rasgo": "recuperacion_salto",
+        "valor": 0.0,
+        "banda": [
+         0.333,
+         0.714,
+         1.0
+        ],
+        "lado": "por debajo",
+        "distancia": 0.96,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.7,
+         "maestro": 0.7142857142857143,
+         "llm": 0.6547619047619048
+        }
+       },
+       {
+        "rasgo": "rho_duracion_altura",
+        "valor": 0.463,
+        "banda": [
+         -0.25,
+         0.0,
+         0.259
+        ],
+        "lado": "por encima",
+        "distancia": 0.79,
+        "hacia": "llm",
+        "medianas": {
+         "menor": -0.002320700162030507,
+         "maestro": 0.0,
+         "llm": -0.0009679340126131432
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": -1.04,
+      "lado": "menor",
+      "fuera": [
+       {
+        "rasgo": "mov_oblicuo",
+        "valor": 0.719,
+        "banda": [
+         0.022,
+         0.31,
+         0.632
+        ],
+        "lado": "por encima",
+        "distancia": 0.25,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.4444444444444444,
+         "maestro": 0.3103448275862069,
+         "llm": 0.22401433691756273
+        }
+       },
+       {
+        "rasgo": "bl_m_oblicuo",
+        "valor": 0.719,
+        "banda": [
+         0.09,
+         0.365,
+         0.653
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.5,
+         "maestro": 0.36518518518518517,
+         "llm": 0.24764150943396226
+        }
+       },
+       {
+        "rasgo": "estructura",
+        "valor": 0.302,
+        "banda": [
+         0.394,
+         0.766,
+         1.633
+        ],
+        "lado": "por debajo",
+        "distancia": 0.17,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.6354166666666666,
+         "maestro": 0.765625,
+         "llm": 1.078125
+        }
+       },
+       {
+        "rasgo": "bl_estructura",
+        "valor": 0.302,
+        "banda": [
+         0.394,
+         0.766,
+         1.633
+        ],
+        "lado": "por debajo",
+        "distancia": 0.17,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.6354166666666666,
+         "maestro": 0.765625,
+         "llm": 1.078125
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -0.69,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ac_fig_cambia_en_frase",
+        "valor": 0.2,
+        "banda": [
+         -0.083,
+         0.0,
+         0.043
+        ],
+        "lado": "por encima",
+        "distancia": 5.28,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.01774193548387097,
+         "maestro": 0.0,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "ac_mel_notas_acorde",
+        "valor": 0.375,
+        "banda": [
+         0.534,
+         0.725,
+         0.885
+        ],
+        "lado": "por debajo",
+        "distancia": 0.81,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.7142857142857143,
+         "maestro": 0.7254901960784313,
+         "llm": 0.7468247441520468
+        }
+       },
+       {
+        "rasgo": "cromatismo_textura",
+        "valor": 0.152,
+        "banda": [
+         0.012,
+         0.051,
+         0.116
+        ],
+        "lado": "por encima",
+        "distancia": 0.68,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.03636363607933884,
+         "maestro": 0.05070993914807302,
+         "llm": 0.04158118174357679
+        }
+       },
+       {
+        "rasgo": "compases_fuera_de_tono",
+        "valor": 1.0,
+        "banda": [
+         0.25,
+         0.55,
+         0.812
+        ],
+        "lado": "por encima",
+        "distancia": 0.6
+       }
+      ]
+     },
+     "forma": {
+      "z": 0.94,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "eco_transportado",
+        "valor": 0.25,
+        "banda": [
+         0.0,
+         0.059,
+         0.208
+        ],
+        "lado": "por encima",
+        "distancia": 0.33,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.0625,
+         "maestro": 0.058823529411764705,
+         "llm": 0.0
+        }
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": -0.65,
+      "clase": "maestro"
+     },
+     "textura": {
+      "z": -1.72,
+      "clase": "menor"
+     },
+     "todas": {
+      "z": -1.34,
+      "clase": "maestro"
+     }
+    }
+   },
+   {
+    "compases": [
+     69,
+     84
+    ],
+    "familias": {
+     "superficie": {
+      "z": -1.13,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ic_de",
+        "valor": 1.101,
+        "banda": [
+         1.732,
+         1.968,
+         2.366
+        ],
+        "lado": "por debajo",
+        "distancia": 1.9,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 1.9625893414089024,
+         "maestro": 1.9684956956301076,
+         "llm": 1.7027895519744884
+        }
+       },
+       {
+        "rasgo": "cambios_direccion",
+        "valor": 0.24,
+        "banda": [
+         0.367,
+         0.524,
+         0.709
+        ],
+        "lado": "por debajo",
+        "distancia": 0.66,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.5161290322580645,
+         "maestro": 0.5242718446601942,
+         "llm": 0.4925
+        }
+       },
+       {
+        "rasgo": "final_duracion",
+        "valor": 2.667,
+        "banda": [
+         0.25,
+         1.0,
+         2.0
+        ],
+        "lado": "por encima",
+        "distancia": 0.56,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.75,
+         "maestro": 1.0,
+         "llm": 1.0
+        }
+       },
+       {
+        "rasgo": "zlib_razon",
+        "valor": 0.456,
+        "banda": [
+         0.21,
+         0.297,
+         0.401
+        ],
+        "lado": "por encima",
+        "distancia": 0.55,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.289532293986637,
+         "maestro": 0.2971246006389776,
+         "llm": 0.3198601887202741
+        }
+       }
+      ]
+     },
+     "bajo": {
+      "z": -1.17,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "distancia_mel_bajo",
+        "valor": 2.614,
+        "banda": [
+         1.139,
+         1.758,
+         2.543
+        ],
+        "lado": "por encima",
+        "distancia": 0.1,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 1.7840909090909092,
+         "maestro": 1.7575757575757576,
+         "llm": 2.315104166666667
+        }
+       },
+       {
+        "rasgo": "superficie_ataques",
+        "valor": 2.917,
+        "banda": [
+         3.148,
+         5.625,
+         9.906
+        ],
+        "lado": "por debajo",
+        "distancia": 0.06,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 4.3125,
+         "maestro": 5.625,
+         "llm": 4.6025
+        }
+       }
+      ]
+     },
+     "capas": {
+      "z": -1.23,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "ac_acomp_bajo_a_melodia",
+        "valor": 30.684,
+        "banda": [
+         12.745,
+         18.645,
+         25.583
+        ],
+        "lado": "por encima",
+        "distancia": 0.72,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 18.64717348927875,
+         "maestro": 18.64477401129944,
+         "llm": 25.14284614205176
+        }
+       },
+       {
+        "rasgo": "ac_voc_cromaticos",
+        "valor": 0.229,
+        "banda": [
+         0.0,
+         0.042,
+         0.167
+        ],
+        "lado": "por encima",
+        "distancia": 0.6,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.015625,
+         "maestro": 0.041666666666666664,
+         "llm": 0.018229166666666664
+        }
+       },
+       {
+        "rasgo": "h_no_diatonico",
+        "valor": 0.375,
+        "banda": [
+         0.031,
+         0.133,
+         0.333
+        ],
+        "lado": "por encima",
+        "distancia": 0.22,
+        "hacia": "llm",
+        "medianas": {
+         "menor": 0.11764705882352941,
+         "maestro": 0.13333333333333333,
+         "llm": 0.11805555555555555
+        }
+       },
+       {
+        "rasgo": "ac_mel_notas_acorde",
+        "valor": 0.5,
+        "banda": [
+         0.534,
+         0.725,
+         0.885
+        ],
+        "lado": "por debajo",
+        "distancia": 0.17,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.7142857142857143,
+         "maestro": 0.7254901960784313,
+         "llm": 0.7468247441520468
+        }
+       }
+      ]
+     },
+     "forma": {
+      "z": 0.75,
+      "lado": "llm",
+      "fuera": [
+       {
+        "rasgo": "eco_transportado",
+        "valor": 0.267,
+        "banda": [
+         0.0,
+         0.059,
+         0.208
+        ],
+        "lado": "por encima",
+        "distancia": 0.47,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.0625,
+         "maestro": 0.058823529411764705,
+         "llm": 0.0
+        }
+       },
+       {
+        "rasgo": "eco_ritmo",
+        "valor": 0.0,
+        "banda": [
+         0.05,
+         0.133,
+         0.312
+        ],
+        "lado": "por debajo",
+        "distancia": 0.42
+       },
+       {
+        "rasgo": "cima_pos",
+        "valor": 0.938,
+        "banda": [
+         0.121,
+         0.438,
+         0.896
+        ],
+        "lado": "por encima",
+        "distancia": 0.08,
+        "hacia": "menor",
+        "medianas": {
+         "menor": 0.5104166666666666,
+         "maestro": 0.4375,
+         "llm": 0.44791666666666663
+        }
+       }
+      ]
+     }
+    },
+    "ajustes": {
+     "melodia": {
+      "z": -1.56,
+      "clase": "llm"
+     },
+     "textura": {
+      "z": -2.4,
+      "clase": "llm"
+     },
+     "todas": {
+      "z": -2.78,
+      "clase": "llm"
+     }
+    }
+   }
+  ],
+  "resumen": {
+   "familias": {
+    "superficie": -0.43,
+    "bajo": -1.1,
+    "capas": -0.92,
+    "forma": 0.84
+   },
+   "ajustes": {
+    "melodia": -0.27,
+    "textura": -1.67,
+    "todas": -1.01
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "menor"
+   },
+   "clases": {
+    "maestro": 2,
+    "menor": 1,
+    "llm": 1
+   }
+  }
+ },
+ "comparacion": {
+  "familias": {
+   "superficie": 0.0,
+   "bajo": 0.0,
+   "capas": 0.0,
+   "forma": 0.0
+  },
+  "ajustes": {
+   "melodia": 0.0,
+   "textura": 0.0,
+   "todas": 0.0
+  },
+  "mejor": "B",
+  "firmeza": "empate en la práctica"
+ }
+}

@@ -1,0 +1,6 @@
+# El núcleo (compilar, analizar, validar el plan, partitura en texto, nueva obra) solo usa la biblioteca estándar de
+# Python 3.11 o posterior y LilyPond 2.24. Estos paquetes hacen falta para los evaluadores, el examen, la escala de
+# juicios y la mezcla en sala (cuerda y piano). Ver docs/INSTALACION.md.
+numpy>=2.0
+scipy>=1.13
+psutil>=5.9

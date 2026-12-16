@@ -1,0 +1,33 @@
+# Plan de forma-un-ritmo.ly (prueba de los avisos de forma, analisis_forma.py): solo lo que usa el analizador.
+[obra]
+titulo = "forma-un-ritmo"
+tonalidad = "do mayor"
+compas = "3/4"
+tempo = 132
+unidad_tempo = "4"
+compases_totales = 52
+estilo = "romantico"
+
+[[secciones]]
+id = "A1"
+inicio = 1
+fin = 16
+melodia = "violin"
+
+[[secciones]]
+id = "B"
+inicio = 17
+fin = 32
+melodia = "violin"
+
+[[secciones]]
+id = "A2"
+inicio = 33
+fin = 48
+melodia = "violin"
+
+[[secciones]]
+id = "Coda"
+inicio = 49
+fin = 52
+melodia = "violin"

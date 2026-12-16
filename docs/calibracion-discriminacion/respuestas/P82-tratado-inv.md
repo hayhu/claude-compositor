@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: El estribillo de A (c. 1–8) es una idea con perfil propio, y vuelve reconocible a la octava (c. 9), en el piano con contracanto del violín (c. 61–68) y en *f* (c. 122–129). El clímax (c. 105–113) se prepara de verdad: pedal de F# y Sol6 sostenido sobre él, con un descenso por terceras (c. 116–120) que suelda la vuelta. B tiene una idea de cabeza pobre (C–D#–E y la nota repetida, c. 19–25), un piano de «oom-pah» y arpegios mecánicos (c. 17–24, 73–88) y un clímax estático, con notas largas del violonchelo sobre octavas del piano (c. 93–102). A cambio, B es más compacta y su moto perpetuo final en La mayor (c. 110–125) tiene empuje.
+Qué la decide: A tiene un tema que vale la pena oír volver y un clímax construido; B es más un pasaje de agilidad.
+¿Reconoces alguna?: A, con dudas: por su estructura (cadenza sola del violín en c. 138–149, coda en una tonalidad nueva, Sol, en c. 150 y *stretta* a 144 en c. 160) parece el «Rondó brillante» del proyecto o una versión suya. B: ninguna.

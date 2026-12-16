@@ -1,0 +1,48 @@
+# Ancla del tema de la Gavota neoclásica (examen m24, neoclasico; F5.5, elegir-versiones.md §8).
+# Reales del mismo carácter (danza binaria de corte, mayor, compás de 4 negras), fuera de las referencias del examen
+# (README §1) y de la gavota retirada de BWV 816: Bach, Partita BWV 1006, Gavotte en rondeau (mi mayor, c. 1–8, el
+# estribillo) y Bach, Suite francesa BWV 816, Bourrée (sol mayor, c. 1–8). Ninguna es el andamio (Chaikovski op. 39/16).
+semilla = 20261241
+
+[[tema]]
+id = "neo-a"
+ly = "examen/obras/m24/neoclasico/candidatos/neo-tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "neo-b"
+ly = "examen/obras/m24/neoclasico/candidatos/neo-tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "neo-c"
+ly = "examen/obras/m24/neoclasico/candidatos/neo-tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "rondeau"
+corpus = "bach-bwv1006-gavota"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "bourree"
+corpus = "bach-bwv816-bourree"
+tramos = [[1, 8]]
+
+[[grupo]]
+id = "gavota-4-4"
+compas = "4/4"
+pulso = "4"
+compases = 8
+pruebas = ["neo-a", "neo-b", "neo-c"]
+anclas = ["rondeau", "bourree"]
+encargo = "Danza de corte en compás de cuatro negras con anacrusa (gavota o bourrée), en mayor; los primeros 8 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

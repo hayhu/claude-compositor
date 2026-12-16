@@ -1,0 +1,61 @@
+{
+ "encargo": "lento-violin",
+ "ronda": "m27-r1",
+ "version": "m27",
+ "kit": "examen/lento-violin/m27-r1",
+ "carpeta": "tools/kit-examen/7c970b90",
+ "creado": "2026-12-16",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "examen-lento-violin@m27",
+   "B": "examen-lento-violin@m26",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-lento-violin@m26",
+   "B": "examen-lento-violin@m27",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "examen-lento-violin@m27",
+   "B": "real:brahms-op6-5",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "real:brahms-op6-5",
+   "B": "examen-lento-violin@m27",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "examen-lento-violin@m27",
+   "B": "real:claribel-strangers-yet",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "real:claribel-strangers-yet",
+   "B": "examen-lento-violin@m27",
+   "orden": 2
+  },
+  "p04/o1": {
+   "A": "real:mendelssohn-op86-3",
+   "B": "examen-lento-violin@m27",
+   "orden": 1
+  },
+  "p04/o2": {
+   "A": "examen-lento-violin@m27",
+   "B": "real:mendelssohn-op86-3",
+   "orden": 2
+  },
+  "p05/o1": {
+   "A": "real:beethoven-op52-3",
+   "B": "examen-lento-violin@m27",
+   "orden": 1
+  },
+  "p05/o2": {
+   "A": "examen-lento-violin@m27",
+   "B": "real:beethoven-op52-3",
+   "orden": 2
+  }
+ }
+}

@@ -1,0 +1,42 @@
+# Ancla del tema del Minueto en re (elegir-versiones.md §8), tanda 2 (candidatos E y F, escritos con lo que los jueces de la tanda 1 nombraron de los reales: 1.ª parte abierta hacia la dominante, cima ganada por escalones con una figura que insiste, bajo que se hace línea, sin consecuente literal).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar obras/2026-12-16-minueto-en-re/ancla/experimento.toml <destino fuera del repo>
+# Reales: Bach, BWV 817, Menuet (3/4, mi mayor, ♩ 116) y Mozart, K. 2 (3/4, fa mayor, ♩ 112): minuetos en mayor, a ±25 %
+# del tempo (♩ 104). Fuera de la prueba apartada (solo Beethoven WoO 82 lo está), no son el andamio (Petzold Anh. 114),
+# no están en temas.toml ni en los ejemplos de J2, y ningún juez los ha reconocido antes. 8 c. por lado: el tema
+# de la obra es la 1.ª parte del minueto (8 c.). La tonalidad del ancla (re mayor) no es la del andamio (sol mayor).
+semilla = 20261217
+
+[[tema]]
+id = "minueto-e"
+ly = "obras/2026-12-16-minueto-en-re/candidatos/minueto-tema-e.ly"
+melodia = ["violin"]
+bajo = ["cello"]
+tonalidad = "re mayor"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "minueto-f"
+ly = "obras/2026-12-16-minueto-en-re/candidatos/minueto-tema-f.ly"
+melodia = ["violin"]
+bajo = ["cello"]
+tonalidad = "re mayor"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "bach-bwv817-menuet"
+corpus = "bach-bwv817-menuet"
+tramos = [[1, 8]]
+
+[[tema]]
+id = "mozart-k2"
+corpus = "mozart-k2"
+tramos = [[1, 8]]
+
+[[grupo]]
+id = "minueto-3-4-mayor"
+compas = "3/4"
+pulso = "4"
+compases = 8
+pruebas = ["minueto-e", "minueto-f"]
+anclas = ["bach-bwv817-menuet", "mozart-k2"]
+encargo = "Danza en 3/4, modo mayor (minueto); los primeros 8 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

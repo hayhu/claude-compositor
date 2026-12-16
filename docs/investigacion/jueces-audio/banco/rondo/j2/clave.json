@@ -1,0 +1,98 @@
+{
+ "q1/p1": {
+  "A": "original",
+  "B": "F4-b-ritmo-de-a",
+  "variante": "F4-b-ritmo-de-a"
+ },
+ "q1/p2": {
+  "A": "F4-b-ritmo-de-a",
+  "B": "original",
+  "variante": "F4-b-ritmo-de-a"
+ },
+ "q2/p1": {
+  "A": "original",
+  "B": "F1-regresos-literales",
+  "variante": "F1-regresos-literales"
+ },
+ "q2/p2": {
+  "A": "F1-regresos-literales",
+  "B": "original",
+  "variante": "F1-regresos-literales"
+ },
+ "q3/p1": {
+  "A": "F4-b-ritmo-de-a+S3-enarmonia",
+  "B": "original",
+  "variante": "F4-b-ritmo-de-a+S3-enarmonia"
+ },
+ "q3/p2": {
+  "A": "original",
+  "B": "F4-b-ritmo-de-a+S3-enarmonia",
+  "variante": "F4-b-ritmo-de-a+S3-enarmonia"
+ },
+ "q4/p1": {
+  "A": "original",
+  "B": "F2-climax-plano",
+  "variante": "F2-climax-plano"
+ },
+ "q4/p2": {
+  "A": "F2-climax-plano",
+  "B": "original",
+  "variante": "F2-climax-plano"
+ },
+ "q5/p1": {
+  "A": "S1-transporte",
+  "B": "original",
+  "variante": "S1-transporte"
+ },
+ "q5/p2": {
+  "A": "original",
+  "B": "S1-transporte",
+  "variante": "S1-transporte"
+ },
+ "q6/p1": {
+  "A": "original",
+  "B": "F3-bajo-clavado",
+  "variante": "F3-bajo-clavado"
+ },
+ "q6/p2": {
+  "A": "F3-bajo-clavado",
+  "B": "original",
+  "variante": "F3-bajo-clavado"
+ },
+ "q7/p1": {
+  "A": "original",
+  "B": "F2-climax-plano+S1-transporte",
+  "variante": "F2-climax-plano+S1-transporte"
+ },
+ "q7/p2": {
+  "A": "F2-climax-plano+S1-transporte",
+  "B": "original",
+  "variante": "F2-climax-plano+S1-transporte"
+ },
+ "q8/p1": {
+  "A": "F5-acomp-arpegiado",
+  "B": "original",
+  "variante": "F5-acomp-arpegiado"
+ },
+ "q8/p2": {
+  "A": "original",
+  "B": "F5-acomp-arpegiado",
+  "variante": "F5-acomp-arpegiado"
+ },
+ "q9/p1": {
+  "A": "original",
+  "B": "S3-enarmonia",
+  "variante": "S3-enarmonia"
+ },
+ "q9/p2": {
+  "A": "S3-enarmonia",
+  "B": "original",
+  "variante": "S3-enarmonia"
+ },
+ "q10/p1": {
+  "A": "F5-acomp-arpegiado",
+  "B": "original",
+  "variante": "F5-acomp-arpegiado",
+  "tercer_juicio": true
+ }
+}

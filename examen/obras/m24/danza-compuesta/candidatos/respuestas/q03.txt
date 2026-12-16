@@ -1,0 +1,53 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve (~00:51) para violín y piano en forma ternaria (A–B–A' con breve coda). 1) Forma: sección A en modo menor con dos exposiciones del tema principal (00:00–00:09 con cierre abierto tras ascender al agudo, y 00:09–00:18 cerrando en tónica); puente de piano solo en modo mayor con arpegios fluidos (00:18–00:22); sección B contrastante y lírica (00:22–00:34); retransición breve y rápida del violín con figuración ágil (00:34–00:36) que devuelve al modo menor; reexposición abreviada de A (00:36–00:43) que, en lugar de repetirse, enlaza con un ascenso hacia el clímax (00:43–00:48) y una cadencia final contundente (00:48–00:51). 2) Melodía principal: motivo danzable, incisivo y rítmico en el violín basado en notas repetidas y giros ágiles; en B pasa a una línea cantabile ligada de notas largas con pequeño pico hacia 00:29–00:31; la cima absoluta llega hacia 00:45 en el registro más agudo del violín, sostenida y seguida de un descenso amplio y declamatorio (00:45–00:48). 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica funcional clara hacia las cadencias; el piano cambia de acompañamiento acordal/rítmico en A (00:00–00:18) y A' (00:36–00:44) a arpegios fluidos y ligados en el puente y B (00:18–00:34), reforzando el clímax final con acordes más densos (00:45–00:51). 4) Contraste: real y bien articulado entre A y B en modo (menor a mayor), ritmo (motor y articulado frente a valores largos), textura (acordal frente a arpegiada) y carácter. 5) Clímax: en 00:45–00:48, preparado por la retransición ágil (00:34–00:36), el regreso del tema (00:36–00:43) y un impulso ascendente en el violín (00:43–00:45), que en A se ensancha rítmicamente en la cima antes de cerrar. Producción: limpia, equilibrada y con reverberación moderada, pero con timbre de instrumentos virtuales/muestreados algo rígido en la articulación.",
+    "B": "Es la misma pieza (~00:51) para violín y piano, con la misma producción/mezcla y una escritura idéntica a A en casi todo el recorrido, salvo una variante compositiva en el clímax final. 1) Forma: idéntica estructura ternaria A (00:00–00:18 en dos frases), puente arpegiado de piano solo (00:18–00:22), sección B lírica en modo mayor (00:22–00:34), retransición ágil de violín (00:34–00:36) y reexposición abreviada de A (00:36–00:43) hacia el clímax y la cadencia conclusiva (00:43–00:51). 2) Melodía principal: exactamente el mismo motivo rítmico de notas repetidas en A y la misma línea cantabile en B; al llegar a la cima aguda en 00:45, en lugar de sostener y ensanchar el fraseo como en A, el violín articula notas agudas repetidas rápidas y desciende con una figuración más veloz y virtuosística (00:45–00:48) antes de coincidir con A en el remate final (00:48–00:51). 3) Bajo y acompañamiento: misma conducción armónica funcional del bajo y mismos cambios de textura pianística (rítmico-acordal en A/A', arpegios fluidos en 00:18–00:34, apoyo acordal enfático en el final). 4) Contraste: el mismo contraste efectivo de modo, ritmo, registro y textura entre A y B. 5) Clímax: preparado igual (00:34–00:45) y ubicado en el mismo punto (00:45–00:48), pero resuelto con mayor densidad rítmica y brillantez nerviosa, lo que mantiene el pulso motor del tema A a costa de restar algo de amplitud y respiro en la cumbre. Producción: prácticamente idéntica a A (sonido muestreado limpio, balance claro y misma sala, aunque las notas rápidas repetidas del clímax dejan notar algo más la rigidez sintética)."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–00:44 — Prácticamente idénticas en notas, forma, ritmo, dinámica y producción (misma música y mismo sonido de violín y piano).",
+    "00:45–00:48 — Diferencia compositiva en el clímax: en A el violín alcanza la cima aguda y la sostiene con valores más largos y un descenso amplio/cantabile; en B ataca el mismo registro culminante con notas repetidas rápidas y una bajada escalística/ornamental más densa y apresurada.",
+    "00:48–00:51 — Ambas vuelven a coincidir en el gesto rítmico cadencial y el acorde final en tónica."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:18 — Tema principal incisivo y fácilmente recordable en modo menor, expuesto dos veces con cierre abierto (00:08) y cerrado (00:18).",
+      "00:18–00:34 — Cambio real de modo (a mayor), textura pianística (arpegios) y fraseo melódico (violín lírico ligado) que aporta contraste genuino.",
+      "00:34–00:45 — Retransición ágil y regreso abreviado de A que empuja en ascenso directo hacia la cima.",
+      "00:45–00:48 — La ampliación rítmica en el registro agudo da peso, respiro y sensación de llegada ganada al clímax antes de la cadencia final (00:48–00:51)."
+    ],
+    "B": [
+      "00:00–00:34 — Mismos aciertos de memorabilidad, coherencia formal y contraste de modo, ritmo y textura que en A.",
+      "00:34–00:45 — Misma preparación efectiva de la reexposición y del impulso ascendente hacia el registro agudo.",
+      "00:45–00:48 — La figuración rápida de notas repetidas en la cima conserva la energía rítmica de A, pero resulta más nerviosa y menos expansiva como punto culminante que la versión A.",
+      "00:48–00:51 — Cadencia conclusiva firme y bien cerrada, idéntica a A."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

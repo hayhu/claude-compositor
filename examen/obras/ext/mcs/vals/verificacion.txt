@@ -1,0 +1,19 @@
+1. sintaxis: music21 lee 3 partes (se esperan 3)
+2. suma de form[].bars = 46 (A 16, B 16, A2 10, Outro 4)
+   start_bar encadenados: sí
+   violin: 46 compases; compases que no duran 3.0 negras: ninguno
+   piano-der: 46 compases; compases que no duran 3.0 negras: ninguno
+   piano-izq: 46 compases; compases que no duran 3.0 negras: ninguno
+   cifrados en el ABC: 57; en la spec: 57
+   cifrado del ABC == harmony_letters (letra y sitio): sí
+   letras -> grados (tabla propia): todo coincide
+   matices de violin: 12
+   matices de piano-der: 11
+   matices de piano-izq: 12
+   notas por parte: violin=102, piano-der=220, piano-izq=131
+   ámbito de violin: E4–E6
+   ámbito de piano-der: G#3–E-5
+   ámbito de piano-izq: D1–D4
+3. render mínimo: mcs-vals.mid escrito
+3. render mínimo: mcs-vals.musicxml escrito
+RESULTADO: 0 fallos

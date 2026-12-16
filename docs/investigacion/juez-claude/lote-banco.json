@@ -1,0 +1,522 @@
+[
+ {
+  "encargo": "rondo",
+  "ronda": "F4-b-ritmo-de-a",
+  "par": "q1/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F4-b-ritmo-de-a",
+  "q": "q01",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q01"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F4-b-ritmo-de-a",
+  "par": "q1/o2",
+  "orden": 2,
+  "A": "variante:F4-b-ritmo-de-a",
+  "B": "real:original",
+  "q": "q02",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q02"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F1-regresos-literales",
+  "par": "q2/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F1-regresos-literales",
+  "q": "q03",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q03"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F1-regresos-literales",
+  "par": "q2/o2",
+  "orden": 2,
+  "A": "variante:F1-regresos-literales",
+  "B": "real:original",
+  "q": "q04",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q04"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F4-b-ritmo-de-a+S3-enarmonia",
+  "par": "q3/o1",
+  "orden": 1,
+  "A": "variante:F4-b-ritmo-de-a+S3-enarmonia",
+  "B": "real:original",
+  "q": "q05",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q05"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F4-b-ritmo-de-a+S3-enarmonia",
+  "par": "q3/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F4-b-ritmo-de-a+S3-enarmonia",
+  "q": "q06",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q06"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F2-climax-plano",
+  "par": "q4/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F2-climax-plano",
+  "q": "q07",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q07"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F2-climax-plano",
+  "par": "q4/o2",
+  "orden": 2,
+  "A": "variante:F2-climax-plano",
+  "B": "real:original",
+  "q": "q08",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q08"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "S1-transporte",
+  "par": "q5/o1",
+  "orden": 1,
+  "A": "variante:S1-transporte",
+  "B": "real:original",
+  "q": "q09",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q09"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "S1-transporte",
+  "par": "q5/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:S1-transporte",
+  "q": "q10",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q10"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F3-bajo-clavado",
+  "par": "q6/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F3-bajo-clavado",
+  "q": "q11",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q11"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F3-bajo-clavado",
+  "par": "q6/o2",
+  "orden": 2,
+  "A": "variante:F3-bajo-clavado",
+  "B": "real:original",
+  "q": "q12",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q12"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F2-climax-plano+S1-transporte",
+  "par": "q7/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F2-climax-plano+S1-transporte",
+  "q": "q13",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q13"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F2-climax-plano+S1-transporte",
+  "par": "q7/o2",
+  "orden": 2,
+  "A": "variante:F2-climax-plano+S1-transporte",
+  "B": "real:original",
+  "q": "q14",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q14"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F5-acomp-arpegiado",
+  "par": "q8/o1",
+  "orden": 1,
+  "A": "variante:F5-acomp-arpegiado",
+  "B": "real:original",
+  "q": "q15",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q15"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F5-acomp-arpegiado",
+  "par": "q8/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F5-acomp-arpegiado",
+  "q": "q16",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q16"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "S3-enarmonia",
+  "par": "q9/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:S3-enarmonia",
+  "q": "q17",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q17"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "S3-enarmonia",
+  "par": "q9/o2",
+  "orden": 2,
+  "A": "variante:S3-enarmonia",
+  "B": "real:original",
+  "q": "q18",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q18"
+ },
+ {
+  "encargo": "rondo",
+  "ronda": "F5-acomp-arpegiado",
+  "par": "q10/o1",
+  "orden": 1,
+  "A": "variante:F5-acomp-arpegiado",
+  "B": "real:original",
+  "q": "q19",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q19"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F3-bajo-clavado",
+  "par": "q1/o1",
+  "orden": 1,
+  "A": "variante:F3-bajo-clavado",
+  "B": "real:original",
+  "q": "q20",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q20"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F3-bajo-clavado",
+  "par": "q1/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F3-bajo-clavado",
+  "q": "q21",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q21"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F5-acomp-arpegiado",
+  "par": "q2/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F5-acomp-arpegiado",
+  "q": "q22",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q22"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F5-acomp-arpegiado",
+  "par": "q2/o2",
+  "orden": 2,
+  "A": "variante:F5-acomp-arpegiado",
+  "B": "real:original",
+  "q": "q23",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q23"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F4-b-ritmo-de-a",
+  "par": "q3/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F4-b-ritmo-de-a",
+  "q": "q24",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q24"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F4-b-ritmo-de-a",
+  "par": "q3/o2",
+  "orden": 2,
+  "A": "variante:F4-b-ritmo-de-a",
+  "B": "real:original",
+  "q": "q25",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q25"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "S1-transporte",
+  "par": "q4/o1",
+  "orden": 1,
+  "A": "variante:S1-transporte",
+  "B": "real:original",
+  "q": "q26",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q26"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "S1-transporte",
+  "par": "q4/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:S1-transporte",
+  "q": "q27",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q27"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F1-regresos-literales",
+  "par": "q5/o1",
+  "orden": 1,
+  "A": "variante:F1-regresos-literales",
+  "B": "real:original",
+  "q": "q28",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q28"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F1-regresos-literales",
+  "par": "q5/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F1-regresos-literales",
+  "q": "q29",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q29"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "S2-ligaduras-partidas",
+  "par": "q6/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:S2-ligaduras-partidas",
+  "q": "q30",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q30"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "S2-ligaduras-partidas",
+  "par": "q6/o2",
+  "orden": 2,
+  "A": "variante:S2-ligaduras-partidas",
+  "B": "real:original",
+  "q": "q31",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q31"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F3-bajo-clavado+S2-ligaduras-partidas",
+  "par": "q7/o1",
+  "orden": 1,
+  "A": "variante:F3-bajo-clavado+S2-ligaduras-partidas",
+  "B": "real:original",
+  "q": "q32",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q32"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F3-bajo-clavado+S2-ligaduras-partidas",
+  "par": "q7/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F3-bajo-clavado+S2-ligaduras-partidas",
+  "q": "q33",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q33"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F2-climax-plano",
+  "par": "q8/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F2-climax-plano",
+  "q": "q34",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q34"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F2-climax-plano",
+  "par": "q8/o2",
+  "orden": 2,
+  "A": "variante:F2-climax-plano",
+  "B": "real:original",
+  "q": "q35",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q35"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F1-regresos-literales+S1-transporte",
+  "par": "q9/o1",
+  "orden": 1,
+  "A": "variante:F1-regresos-literales+S1-transporte",
+  "B": "real:original",
+  "q": "q36",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q36"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F1-regresos-literales+S1-transporte",
+  "par": "q9/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F1-regresos-literales+S1-transporte",
+  "q": "q37",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q37"
+ },
+ {
+  "encargo": "tarantela",
+  "ronda": "F2-climax-plano",
+  "par": "q10/o1",
+  "orden": 1,
+  "A": "variante:F2-climax-plano",
+  "B": "real:original",
+  "q": "q38",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q38"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F2-climax-plano",
+  "par": "q1/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F2-climax-plano",
+  "q": "q39",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q39"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F2-climax-plano",
+  "par": "q1/o2",
+  "orden": 2,
+  "A": "variante:F2-climax-plano",
+  "B": "real:original",
+  "q": "q40",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q40"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F4-b-ritmo-de-a",
+  "par": "q2/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "variante:F4-b-ritmo-de-a",
+  "q": "q41",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q41"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F4-b-ritmo-de-a",
+  "par": "q2/o2",
+  "orden": 2,
+  "A": "variante:F4-b-ritmo-de-a",
+  "B": "real:original",
+  "q": "q42",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q42"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F5-acomp-arpegiado",
+  "par": "q3/o1",
+  "orden": 1,
+  "A": "variante:F5-acomp-arpegiado",
+  "B": "real:original",
+  "q": "q43",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q43"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F5-acomp-arpegiado",
+  "par": "q3/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F5-acomp-arpegiado",
+  "q": "q44",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q44"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F1-regresos-literales",
+  "par": "q4/o1",
+  "orden": 1,
+  "A": "variante:F1-regresos-literales",
+  "B": "real:original",
+  "q": "q45",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q45"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F1-regresos-literales",
+  "par": "q4/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F1-regresos-literales",
+  "q": "q46",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q46"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "S2-ligaduras-partidas",
+  "par": "q5/o1",
+  "orden": 1,
+  "A": "variante:S2-ligaduras-partidas",
+  "B": "real:original",
+  "q": "q47",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q47"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "S2-ligaduras-partidas",
+  "par": "q5/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:S2-ligaduras-partidas",
+  "q": "q48",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q48"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F3-bajo-clavado",
+  "par": "q6/o1",
+  "orden": 1,
+  "A": "variante:F3-bajo-clavado",
+  "B": "real:original",
+  "q": "q49",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q49"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "F3-bajo-clavado",
+  "par": "q6/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:F3-bajo-clavado",
+  "q": "q50",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q50"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "S1-transporte",
+  "par": "q7/o1",
+  "orden": 1,
+  "A": "variante:S1-transporte",
+  "B": "real:original",
+  "q": "q51",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q51"
+ },
+ {
+  "encargo": "vals4",
+  "ronda": "S1-transporte",
+  "par": "q7/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "variante:S1-transporte",
+  "q": "q52",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\lotes\\banco\\q52"
+ }
+]

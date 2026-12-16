@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: En A el tema (c. 3–11) tiene una línea flexible y cantabile, con ritmos con puntillo y frases de longitud variada; en c. 12–19 pasa al piano mientras el violín canta una contramelodía en notas largas, y en la reexposición (c. 30–37) los papeles vuelven a cruzarse con el violín en el registro grave. La sección central de A (c. 20–29) cambia de textura, recorre la menor, do y fa y sube por etapas hasta un clímax ff de verdad en el sol6 de c. 26, preparado desde c. 24; después, la coda en pp (c. 38–44) colorea la cadencia con el préstamo de sol mayor en c. 42. B tiene un buen bajo que baja por grados (c. 3–10), pero la melodía repite casi siempre la misma célula rítmica (3+1 / 2+2, con saltos de octava como en c. 4, 8, 12, 16 y 20), el piano mantiene la misma síncopa durante 28 compases, y de c. 29 a c. 44 se queda inmóvil sobre un pedal de la con acordes en bloque, así que la segunda mitad se estanca.
+Qué la decide: A intercambia el tema entre los instrumentos y construye un clímax; B es cuadrada en el ritmo y estática al final.
+¿Reconoces alguna?: ninguna

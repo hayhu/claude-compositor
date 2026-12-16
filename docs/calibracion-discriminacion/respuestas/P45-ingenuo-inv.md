@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B dibuja un solo arco largo y bien dosificado: el violonchelo empieza en pp en el registro medio (c. 3-10), sube por secuencias, pasa por la napolitana en re (c. 34, 40-41) y llega a un clímax ganado en ff sobre el F#5 (c. 44); luego baja al reposo en do sostenido mayor, en ppp (c. 64-70). El piano de B cambia de textura con la forma (acordes a contratiempo en c. 1-10, corcheas en c. 11-14, arpegios en c. 19-38, tresillos de acordes en el clímax, c. 39-44), así que la tensión crece sin trucos. A tiene ideas atractivas (la siciliana en sol menor de c. 1-9 y el episodio en mi bemol de c. 42-61), pero se atasca en repeticiones literales: el medio compás de c. 4 y c. 12, la secuencia calcada de c. 18-25 y, sobre todo, el vaivén f/p de c. 26-32, que se repite tal cual en c. 62-66; además, el piano a veces se queda casi vacío (c. 7, c. 39).
+Qué la decide: el arco dinámico y armónico de B hacia el clímax de c. 44 frente a las repeticiones mecánicas de A (c. 26-32 y c. 62-66).
+¿Reconoces alguna?: ninguna

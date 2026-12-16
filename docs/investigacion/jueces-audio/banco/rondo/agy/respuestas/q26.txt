@@ -1,0 +1,56 @@
+{
+  "descripcion": {
+    "A": "Pieza breve de concierto para violín y piano en modo mayor y carácter vivo y danzante (unos 02:35–02:40 de oído). 1) Forma: arranca con el Tema A vivo y picado (00:00–00:26), pasa a una sección B más brillante en área dominante (00:27–00:51), enlaza por un puente lírico descendente (00:51–00:59) hacia una sección C contrastante, oscura y cantabile (00:59–01:14); le sigue una acumulación en desarrollo ascendente (01:14–01:34) que desemboca en el gran clímax (01:34–01:41) y una breve pausa (01:43). El Tema A regresa en reexposición (01:44–01:57) de forma más concentrada y, en lugar de repetir la sección B, cambia bruscamente hacia un episodio expresivo tipo cadencia con cuerdas dobles y oscilación rápida (01:58–02:15), cerrando con una coda enérgica que retoma el pulso inicial (02:16–02:38). 2) Melodía principal: motivo ágil y juguetón en staccato (00:00–00:15) con impulso rítmico repetido, salto ascendente y respuesta descendente en notas rápidas; alcanza una cima local brillante en 00:48–00:51 y su cima máxima y más tensa en la nota aguda sostenida del clímax (01:34–01:38). 3) Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica y pulso danzante, sin quedarse estático; el acompañamiento muta según la sección, pasando de acordes picados y diálogo rítmico (00:00–00:51) a arpegios suaves y acordes más densos y graves en el cantabile (00:51–01:14), figuraciones arpegiadas insistentes en la subida (01:14–01:34), casi silencio/soporte mínimo durante las cuerdas dobles (01:58–02:09) y empuje rítmico decidido en la coda (02:16–02:38). 4) Contraste: contraste real de ritmo (picado rápido frente a valores largos cantabile), registro (agudo brillante frente a cuerda grave/media en 00:59–01:14), color tonal (luminosidad mayor frente a inflexiones menores y cromáticas en el episodio central y la cadencia) y textura (dúo ágil, melodía acompañada, exposición casi solista en cuerdas dobles). 5) Clímax: se sitúa en 01:34–01:38 y se prepara de forma progresiva desde el valle grave del cantabile (00:59–01:14) mediante arpegios crecientes y secuencias ascendentes cada vez más tensas (01:14–01:34). Composición frente a producción: la escritura musical está bien articulada y tiene forma clara; en producción, suena limpia y equilibrada entre violín y piano, pero con timbre claramente sintético/muestreado (vibrato muy uniforme y ataques homogéneos) y sala más bien directa.",
+    "B": "Es exactamente la misma composición y ejecución que A (unos 02:35–02:40 de oído), con las mismas notas, tempo, fraseo y arquitectura. 1) Forma: Tema A vivo en staccato (00:00–00:26), sección B brillante con diálogo ágil (00:27–00:51), transición lírica (00:51–00:59), sección C oscura y cantabile (00:59–01:14), desarrollo acumulativo (01:14–01:34), clímax sostenido y descenso con respiro (01:34–01:44), regreso condensado del Tema A (01:44–01:57) que desvía hacia el episodio íntimo de cuerdas dobles y trémolo/oscilación brillante (01:58–02:15), y coda final impulsiva con acordes conclusivos firmes (02:16–02:38). 2) Melodía principal: mismo motivo picado y saltón al inicio (00:00–00:15), cumbre parcial hacia 00:48–00:51 y cima principal en la larga nota aguda de 01:34–01:38. 3) Bajo y acompañamiento: bajo direccional y acompañamiento cambiante idénticos a A (rítmico y saltón en A y B, fluido y grave en C, motor arpegiado en 01:14–01:34, despejado en 01:58–02:09 y propulsivo en la coda). 4) Contraste: idéntico contraste orgánico de ritmo, registro, tonalidad y textura entre las secciones vivas, el episodio central oscuro y la cadencia previa a la coda. 5) Clímax: preparado igual desde 01:14 hasta estallar en 01:34–01:38. Composición frente a producción: la música es idéntica a A; en producción comparte el mismo carácter limpio pero claramente muestreado/digital en violín y piano, con un equilibrio y espacio acústico prácticamente equivalentes a A (a lo sumo un matiz muy sutil de redondez/cola ambiental en pasajes sostenidos y pausas)."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–02:38 — No se oyen diferencias compositivas ni interpretativas entre A y B: las notas, la forma, las armonías, el tempo, las pausas y el fraseo son los mismos de principio a fin.",
+    "00:59–01:14 — En el episodio cantabile grave, la mezcla y el timbre sintético de violín y piano resultan prácticamente idénticos, con apenas un matiz muy leve de presencia/espacio.",
+    "01:34–01:44 — En la nota aguda del clímax y la pausa previa a la reexposición se percibe la misma articulación y caída sonora, con diferencia de producción casi imperceptible.",
+    "02:36–02:38 — En los acordes finales y su extinción acústica, ambas grabaciones cierran con el mismo balance y reverberación moderada."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:15 — Motivo principal en staccato con gancho rítmico claro e inmediatamente reconocible sobre bajo móvil del piano.",
+      "00:27–00:51 — Cambio armónico luminoso con diálogo virtuoso entre violín y piano hasta una cima local en 00:48–00:51.",
+      "00:59–01:14 — Contraste real al pasar al registro medio-grave del violín con fraseo largo y sombrío y acompañamiento armónico más denso.",
+      "01:14–01:38 — Acumulación secuencial ascendente con arpegios motores que prepara y gana la cima aguda sostenida en 01:34–01:38.",
+      "01:44–01:57 — Regreso bien motivado del Tema A tras la pausa de 01:43, dando unidad formal.",
+      "01:58–02:15 — Desvío expresivo en cuerdas dobles y oscilación rápida ascendente que renueva la tensión antes de la coda final (02:16–02:38)."
+    ],
+    "B": [
+      "00:00–00:15 — Mismo motivo principal en staccato y misma conducción rítmico-armónica del piano que en A.",
+      "00:27–00:51 — Idéntica sección brillante con escalas y réplicas ágiles rematadas en el agudo de 00:48–00:51.",
+      "00:59–01:14 — Mismo episodio cantabile grave y oscuro, demostrando contraste estructural y no solo superficial.",
+      "01:14–01:38 — Misma escalada secuencial hacia la nota clímax sostenida en 01:34–01:38, seguida de descenso y respiro en 01:43.",
+      "01:44–01:57 — Reexposición condensada del tema inicial en el momento justo.",
+      "01:58–02:38 — Mismo pasaje expresivo de cuerdas dobles, frase lírica breve y coda enérgica hasta los acordes finales."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

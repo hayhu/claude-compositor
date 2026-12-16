@@ -1,0 +1,41 @@
+{
+ "encargo": "lento-chelo",
+ "ronda": "ext-msk-r1",
+ "version": "ext-msk",
+ "kit": "examen/lento-chelo/ext-msk-r1",
+ "carpeta": "tools/kit-examen/7b30452f",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "real:muller-siciliano",
+   "B": "examen-lento-chelo@ext-msk",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-lento-chelo@ext-msk",
+   "B": "real:muller-siciliano",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "examen-lento-chelo@m24",
+   "B": "examen-lento-chelo@ext-msk",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "examen-lento-chelo@ext-msk",
+   "B": "examen-lento-chelo@m24",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "real:schubert-d772",
+   "B": "examen-lento-chelo@ext-msk",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "examen-lento-chelo@ext-msk",
+   "B": "real:schubert-d772",
+   "orden": 2
+  }
+ }
+}

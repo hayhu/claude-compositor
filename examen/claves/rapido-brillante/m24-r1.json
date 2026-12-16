@@ -1,0 +1,51 @@
+{
+ "encargo": "rapido-brillante",
+ "ronda": "m24-r1",
+ "version": "m24",
+ "kit": "examen/rapido-brillante/m24-r1",
+ "carpeta": "tools/kit-examen/c1696213",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "real:lang-op25-2",
+   "B": "examen-rapido-brillante@m24",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-rapido-brillante@m24",
+   "B": "real:lang-op25-2",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "real:beethoven-op69-3-allegro",
+   "B": "examen-rapido-brillante@m24",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "examen-rapido-brillante@m24",
+   "B": "real:beethoven-op69-3-allegro",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "real:vanhal-op42-1",
+   "B": "examen-rapido-brillante@m24",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "examen-rapido-brillante@m24",
+   "B": "real:vanhal-op42-1",
+   "orden": 2
+  },
+  "p04/o1": {
+   "A": "examen-rapido-brillante@m24",
+   "B": "real:beethoven-op52-4",
+   "orden": 1
+  },
+  "p04/o2": {
+   "A": "real:beethoven-op52-4",
+   "B": "examen-rapido-brillante@m24",
+   "orden": 2
+  }
+ }
+}

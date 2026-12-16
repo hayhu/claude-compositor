@@ -1,0 +1,38 @@
+[
+ {
+  "id": "q01",
+  "A": "salida\\danza-obra-climax-x\\danza-obra-climax-x.interpretado.mp3",
+  "B": "salida\\danza-obra-climax-y\\danza-obra-climax-y.interpretado.mp3",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  }
+ },
+ {
+  "id": "q02",
+  "A": "salida\\danza-obra-climax-y\\danza-obra-climax-y.interpretado.mp3",
+  "B": "salida\\danza-obra-climax-x\\danza-obra-climax-x.interpretado.mp3",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  }
+ },
+ {
+  "id": "q03",
+  "A": "salida\\danza-obra-climax-x\\danza-obra-climax-x.interpretado.mp3",
+  "B": "salida\\danza-obra-climax-y\\danza-obra-climax-y.interpretado.mp3",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  }
+ },
+ {
+  "id": "q04",
+  "A": "salida\\danza-obra-climax-y\\danza-obra-climax-y.interpretado.mp3",
+  "B": "salida\\danza-obra-climax-x\\danza-obra-climax-x.interpretado.mp3",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  }
+ }
+]

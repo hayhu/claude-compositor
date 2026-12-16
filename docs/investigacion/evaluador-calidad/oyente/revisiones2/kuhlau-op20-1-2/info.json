@@ -1,0 +1,11 @@
+{
+ "id": "kuhlau-op20-1-2",
+ "caracter": "pieza breve para piano solo, movimiento lento",
+ "compases_cambiados": [
+  "5",
+  "7",
+  "8"
+ ],
+ "cambios": "Cambios: c. 5 (m.d.): el silencio inicial y el reposo en terceras se sustituyen por una línea melódica (C5–D5–C5–A4–G4–A4) que continúa la frase del c. 4 en lugar de cortarla. Además, el choque F#4 sobre Bb2 (cuarta disminuida) pasa a ser [E4 G4] sobre Bb2 (do7/si♭), que resuelve con naturalidad en fa/la sobre A2. c. 7 (m.d. y m.i.): se elimina el salto torpe B4→A5→G5→B4 y queda una bordadura B4–C5–D5–B4, que conduce por sensible al C5 del c. 8. En la mano izquierda, la textura sin bajo ([F4 A4] y [G3 F4]) se cambia por un bajo real, D3 y G2, con un ii⁷–V⁷ (Rem7–Sol7) bien definido que evita duplicar la sensible. c. 8 (m.i.): el tiempo fuerte pasa de la díada aguda [C4 E4] a [C3 G3 C4]. Así el bajo G2→C3 completa la cadencia perfecta en do con fundamental en el bajo, y la llegada tiene el peso que pide.",
+ "intento": 1
+}

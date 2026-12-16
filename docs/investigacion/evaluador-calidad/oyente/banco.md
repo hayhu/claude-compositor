@@ -1,0 +1,29 @@
+| Obra | Variante | notas | PIR total | Δ PIR total | Δ PIR media | Δ IC medio |
+|---|---|---|---|---|---|---|
+| rondo | original | 782 | 188.6 | +0.0 | +0.0000 | +0.000 |
+| rondo | F1-regresos-literales | 752 | 243.6 | +55.1 | +0.0829 | -0.063 |
+| rondo | F2-climax-plano | 782 | 190.0 | +1.5 | +0.0019 | +0.008 |
+| rondo | F4-b-ritmo-de-a | 786 | 154.9 | -33.7 | -0.0441 | +0.100 |
+| rondo | F3-bajo-clavado | 782 | 188.6 | +0.0 | +0.0000 | +0.000 |
+| rondo | F5-acomp-arpegiado | 782 | 188.6 | +0.0 | +0.0000 | +0.000 |
+| rondo | S1-transporte | 782 | 188.6 | +0.0 | +0.0000 | +0.000 |
+| rondo | S2-ligaduras-partidas | 782 | 188.6 | +0.0 | +0.0000 | +0.000 |
+| rondo | S3-enarmonia | 782 | 188.6 | +0.0 | +0.0000 | +0.000 |
+| tarantela | original | 576 | 113.2 | +0.0 | +0.0000 | +0.000 |
+| tarantela | F1-regresos-literales | 564 | 77.0 | -36.1 | -0.0599 | +0.139 |
+| tarantela | F2-climax-plano | 576 | 114.1 | +0.9 | +0.0016 | -0.012 |
+| tarantela | F4-b-ritmo-de-a | 609 | 107.4 | -5.8 | -0.0202 | +0.035 |
+| tarantela | F3-bajo-clavado | 576 | 113.2 | +0.0 | +0.0000 | +0.000 |
+| tarantela | F5-acomp-arpegiado | 576 | 113.2 | +0.0 | +0.0000 | +0.000 |
+| tarantela | S1-transporte | 576 | 113.2 | +0.0 | +0.0000 | +0.000 |
+| tarantela | S2-ligaduras-partidas | 576 | 113.2 | +0.0 | +0.0000 | +0.000 |
+| tarantela | S3-enarmonia | 576 | 113.2 | +0.0 | +0.0000 | +0.000 |
+| vals4 | original | 173 | 74.4 | +0.0 | +0.0000 | +0.000 |
+| vals4 | F1-regresos-literales | 169 | 89.1 | +14.7 | +0.0971 | +0.117 |
+| vals4 | F2-climax-plano | 171 | 74.2 | -0.1 | +0.0042 | -0.011 |
+| vals4 | F4-b-ritmo-de-a | 170 | 66.9 | -7.5 | -0.0364 | +0.070 |
+| vals4 | F3-bajo-clavado | 173 | 74.4 | +0.0 | +0.0000 | +0.000 |
+| vals4 | F5-acomp-arpegiado | 173 | 74.4 | +0.0 | +0.0000 | +0.000 |
+| vals4 | S1-transporte | 173 | 74.4 | +0.0 | +0.0000 | +0.000 |
+| vals4 | S2-ligaduras-partidas | 173 | 74.4 | +0.0 | +0.0000 | +0.000 |
+| vals4 | S3-enarmonia | 173 | 74.4 | +0.0 | +0.0000 | +0.000 |

@@ -1,0 +1,323 @@
+# ============================================================================
+# Plan · Vals en la menor «del mirador» · examen m29, encargo `vals` (método 2.4 + P1–P5)
+# F2 (concepto), F3 (forma), F4 (dúo y armonía), F6 (textura). Validar:
+#   python herramientas/validar_plan.py examen/obras/m29/vals/plan.toml
+#
+# Cuentas del plan (F3), a mano:
+#   materiales (forma.materiales): a (el tema de la célula: nota repetida y salto de 8.ª, A), b (el tema de B, notas
+#     largas sobre la barra). La retransición y la coda salen de a (la célula liquidada); el clímax, de b (su subida).
+#     Ninguno nuevo. (F5: el tema elegido por el ancla fue el candidato B; ver tematico.md.)
+#   ya oído (forma.vuelve): consecuente 9–16 (8), b en el violín 23–26 (4), el giro en la RT 30–32 (3), A′ 33–43
+#     (11), coda 44–48 (5): 31 de 48 = 65 % (lo rápido pide ≥ 2/3: en el límite; el clímax 27–29 sale de b).
+#   el tema entero: antecedente, consecuente y A′ (forma.tema-veces); su cabeza (la célula) ~12 veces, también en
+#     las respuestas del violín en B y en la coda.
+#   regresos que menguan (forma.regresos-menguan): A 16, A′ 11 (con la cadencia evitada) y coda.
+#   asimetría (forma.asimetria): A 8 + 8 (primera exposición, cuadrada); B 6 + 4 + RT 6; A′ 8 + 3 (cadencia evitada
+#     y hemiolia); coda 5.
+#   clímax: c. 29 de 48 (60 %), al final de B (lírico; andamio: Chopin op. 69/2, cima al final de B).
+#   Cad64 solo en las dos llegadas fuertes: c. 29 (clímax) y c. 42 (cadencia final) (cad.formula).
+# ============================================================================
+
+[obra]
+titulo = "Vals del mirador"
+slug = "vals"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "vals"
+tonalidad = "la menor"
+compas = "3/4"
+tempo = 144                          # fijo (encargo); es el techo (tempo.techo); solo rit. escritos en costuras
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 1.0
+compases_totales = 48                # 1,0 × 144 ÷ 3 (forma.compases)
+recurso_firma = "Final con armónicos naturales del violín (semilla 6): en la coda, el violín deja la melodía al piano y toca armónicos tenidos, Re6 (la fundamental del IV mayor, donde el piano canta el Fa♯ de la promesa) y La5 (la tónica), en un vaivén plagal que se queda en La; los armónicos quedan por debajo de la cima Mi6"
+modo = "autonomo"
+version_metodo = 2                   # proc.version (método 2.4 + P1–P5, examen m29)
+
+[concepto]
+imagen = "Un camino que sube hasta una cima y se abre al paisaje (semilla 20)"
+narrativa = """
+El camino: un vals en la menor cuyo tema pisa dos veces una nota y salta a su octava, como quien mira hacia arriba
+antes de subir; en su continuación asoma un Fa♯, una luz que no cabe en la menor. La cima de la primera parte (Do6)
+se guarda para el consecuente. El paisaje: en do mayor, el piano canta un tema de notas largas que
+cruzan la barra, con el violín que le contesta con la célula en mayor; el violín lo toma y sube mientras el bajo baja (cuña), hasta la cima
+sobre la sexta alemana y el 6/4 de la menor, donde se queda un compás. Desde la cima, la línea baja por grados
+sobre la dominante y el vals vuelve con su melodía de siempre sobre un bajo nuevo que desciende y vuelve a subir; la
+cadencia se evita una vez y llega en hemiolia. En la coda, sobre la tónica, el piano canta la célula con el Fa♯ y el
+violín toca armónicos (Re6, La5): el paisaje desde arriba.
+"""
+promesa = "El Fa♯ (♯6̂ dórico) del c. 6, nota extraña en la menor (dentro del vii°7/V): vuelve en la retransición (c. 31, vii°7/V sobre el pedal de Mi, la puerta del regreso) y en la coda como 3.ª del IV mayor sobre el pedal de La (c. 45 y 47): el piano lo canta dentro de la célula (Fa♯5–Re5, donde el tema tenía Mi5–Re5), con el armónico Re6 del violín por encima (tema.promesa)"
+linea_fondo = "Mi5 (5̂) prolongado en A, que se abre a La5 en la continuación (c. 6) y a Do6 en el consecuente (c. 13, cima de A); en B, Sol5 (5̂ de do) y la subida a La5; la cima Mi6 guardada para el c. 29; el descenso 2̂–1̂ (Si4–La4) guardado para la cadencia del c. 42–43 (mel.linea-fondo, mel.cima)"
+
+[motivo]
+descripcion = "La célula: una nota pisada dos veces (negras picadas) y su 8.ª en el tercer tiempo, que cae una 4.ª a una blanca y baja un grado (La4 La4 La5 | Mi5 blanca, Re5). Se reconoce por el ritmo y el salto (mel.motivo); el segundo miembro la repite sobre la sensible con 7.ª disminuida (Sol♯4 Sol♯4 Fa5 | Mi5, Do5), y el consecuente la sube a Do (Do5 Do5 Do6, c. 13) para la cima de A. Derivadas: las respuestas del violín en B (Sol4 Sol4 Sol5, Fa4 Fa4 Fa5: la célula en mayor), la retransición (Fa♯5 Fa♯5 Do5, c. 31), la coda (el piano: La4 La4 La5 | Fa♯5, Re5) y el tema de B, que alarga la blanca de la célula sobre la barra"
+ritmo = "negra – negra – negra (picadas, salto de 8.ª al tercer tiempo) | blanca – negra"
+
+[climax]
+compas = 29                          # clim.sitio: lírico, al final de B (60 %); andamio: Chopin op. 69/2
+descripcion = "Clímax registral en cuña (clim.tipo; el del Nocturno, el último del catálogo, fue armónico): el violín sube con el ritmo del tema de B (negra–blanca: La5–Do6–Re♯6–Mi6, c. 26–29) mientras el bajo baja por semitonos (Do3–Si2–Si♭2–La2–Fa2–Mi2, c. 23–29); predominante alargado (iv6/5 un compás, sexta alemana un compás) y llegada al 6/4 cadencial con la cima Mi6 tenida un compás, f; sale por grados (Re6–Do6–Si5–Sol♯5, c. 30) al pedal de Mi. La capa de corcheas del piano entra en c. 27 (sup.capa-rapida) y el vals (bajo en el 1, acorde en el 2–3) sigue en la cima (clim.caracter). F6: J2 empató 1–1 entre la subida por grados con la cima de un pulso y el salto de la célula con la cima de un compás; queda el híbrido (la subida del primero y la cima tenida y la salida por grados que valoró el juez del segundo)"
+
+# ----------------------------------------------------------------------------
+[[secciones]]
+id = "A1"
+funcion = "antecedente del tema (inicio, laxitud 1): presentación 2 + 2 (la célula sobre i y sobre la sensible) y continuación 2 + 2 que sube en corcheas a La5, asoma el Fa♯ y cae en semicadencia (P3)"
+inicio = 1
+fin = 8
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "i | V65 | viio65 | i | iv7 | viio7/V (promesa) | V7 | SC:V"
+melodia = "violin"
+textura = "vals en la m.i. (bajo en el 1 y la díada en el 2–3, o en el 2 tenida; en c. 4 el bajo camina La2–Si2–Do3 sin acorde); la m.d., una voz de contralto (Do4–Mi4) tenida, que se mueve por grados cuando el violín se queda en la blanca (c. 2, 4, 8): tres planos (P1, adaptado: el vals en la m.i., la m.d. con línea propia, nunca acordes a contratiempo)"
+dinamica = "p"
+
+[secciones.bajo]
+salida = "la2"
+meta = "mi2"
+grave = "mi2"
+tipo = "mixto"
+duo = "c. 1–4: el bajo prolonga la tónica con bordaduras (La2–Sol♯2–Si2–La2) bajo la célula, como Chopin op. 69/2 (rasgo 1); el salto del canto a la 8.ª se hace sobre el bajo quieto (oblicuo); en c. 4 el bajo camina La2–Si2–Do3 mientras el canto se tiene en Mi5. c. 5–8: sube Re3–Re♯3–Mi3 (el 5 por cromatismo, una vez en el período) con el canto, que sube a La5 y Fa♯5 (décimas: Fa♯5/Re♯3); en c. 5 el Do5 ligado sobre Re3 es la 7.ª preparada del iv7"
+
+[[secciones]]
+id = "A2"
+funcion = "consecuente (inicio, laxitud 1): repite la presentación con una sola nota del bajo cambiada (c. 11) y otra textura; la continuación cambia hacia la cadencia en i, con el 3̂ arriba (CAI): la tónica de la melodía se guarda"
+inicio = 9
+fin = 16
+tonalidad = "la menor"
+cadencia_final = "CAI"
+tension = 4
+armonia = "i | V65 | viio65 | i | VI | iv | V7 | CAI:i"
+melodia = "violin"
+textura = "el vals de la m.i. sigue; la m.d. contesta la célula en los compases en que el violín se tiene (c. 10, 12, 14: Si3 Si3 Si4, La3 La3 La4, Re4 Re4 Re5), por debajo del violín: imitación (piano socio)"
+dinamica = "p, crescendo hacia el c. 14"
+cambia = "repetición inmediata dentro del tema (rep.inmediata): melodía, bajo y armonía de c. 1–4 con un solo cambio colocado, el bajo del c. 12 (camina hacia abajo, La2–Sol2, hacia el VI, donde el c. 4 subía La2–Si2–Do3 hacia el iv), un cambio de una nota en el bajo como el c. 11 de Chopin op. 69/2; y la textura de la m.d. (respuestas a la célula)"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la2"
+grave = "mi2"
+tipo = "mixto"
+repite_de = "A1"
+duo = "c. 9–12 = c. 1–4 salvo el Sol2 de paso del c. 12, que lleva al Fa2 (el bajo baja donde antes subía); c. 13–16: Fa2–Re3–Mi2–La2 (VI–iv–V7–i) bajo la célula subida a Do6: la cadencia se prepara desde iv, no por cromatismo como en el antecedente (cadencias distintas, dos-voces.md §8)"
+
+[[secciones]]
+id = "B1"
+funcion = "B en do mayor (medio, laxitud 2): el piano canta el tema de B (notas largas que cruzan la barra, otro pie) y el violín contesta por miembros (P2); 6 c. (2 + 2 + 2) con CAI en do"
+inicio = 17
+fin = 22
+tonalidad = "do mayor"
+cadencia_final = "CAI"
+tension = 5
+armonia = "I | V43 | I6 | ii6 | V7 | CAI:I"
+melodia = "piano"
+textura = "la m.d. canta el tema de B (Do5–La5); la m.i., vals con la díada en el 2–3 (en c. 20, tenida); el violín calla un compás y contesta con la célula en mayor por debajo del canto (Sol4 Sol4 Sol5, Fa4 Fa4 Fa5) y termina sus respuestas por grados (P2: diálogo)"
+dinamica = "mp dolce"
+sorpresa = "Entrada de B sin transición: el Do (3.ª de la menor en el c. 16) se queda como nota común y el piano arranca do mayor en el c. 17 con ella; el violín, que llevaba el tema, calla un compás y contesta"
+
+[secciones.bajo]
+salida = "do3"
+meta = "do3"
+grave = "do3"
+tipo = "grados"
+duo = "el bajo sube por grados Do3–Re3–Mi3–Fa3–Sol3 (la regla de la octava ascendente: I–V43–I6–ii65–V7) y vuelve a Do; encima, el tema de B en notas largas ligadas sobre la barra forma una cadena de retardos (Fa5 sobre I6: 4–3, c. 19; La5 sobre V7: 9–8, c. 21): la melodía se queda mientras el bajo sube (oblicuo)"
+
+[[secciones]]
+id = "B2"
+funcion = "el violín toma el tema de B (piano.portador al revés) y empieza a subir (medio, laxitud 3): 4 c.; el bajo, que antes subía, ahora baja por semitonos (rep.regreso)"
+inicio = 23
+fin = 26
+tonalidad = "do mayor"
+cadencia_final = "-"
+tension = 6
+armonia = "I | V65 | V42/IV | ii43"
+melodia = "violin"
+textura = "el violín canta el tema de B; la m.d. contesta la célula en los huecos (Do4 Do4 Do5, Sol3 Sol3 Sol4) y luego lleva una voz interior por grados (c. 25–26); la m.i., vals sobre el bajo cromático"
+dinamica = "mf, crescendo"
+cambia = "regreso del tema de B a 6 c. (rep.regreso): la melodía de c. 17–20, ahora en el violín (portador), sobre otro bajo (baja por semitonos Do3–Si2–Si♭2–La2 donde antes subía por grados); la armonía cambia porque cambia el bajo; el piano contesta en los huecos"
+
+[secciones.bajo]
+salida = "do3"
+meta = "la2"
+grave = "la2"
+tipo = "cromatico"
+duo = "el bajo baja por semitonos (Do3–Si2–Si♭2–La2) bajo la melodía de B, que se queda en sus notas largas: oblicuo; el Fa5 ligado sobre V42/IV es un retardo 4–3 (c. 25); empieza la cuña que sigue en la RT"
+
+[[secciones]]
+id = "RT"
+funcion = "subida al clímax y retransición (medio → final, laxitud 4): la cuña llega a la cima sobre la sexta alemana y el 6/4 (c. 27–29); desde la cima, el giro del tema baja sobre el pedal de dominante y se liquida (c. 30–32); 6 c."
+inicio = 27
+fin = 32
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 9
+armonia = "iv65 | Al6 | Cad64 (clímax) | V7 | viio7/V (promesa) | SC:V"
+melodia = "violin"
+textura = "c. 27–29: la m.d. en corcheas ligadas por el acorde (la capa rápida, por debajo del violín) y la m.i. sigue el vals en la cima; c. 30–32: la m.d. deja una voz cromática tenida Re4–Re♯4–Mi4 (el ascenso del bajo de c. 5–7, ahora por dentro) sobre el pedal de Mi"
+dinamica = "crescendo desde c. 26 a la cima (c. 29, f), diminuendo a p en c. 31; poco rit. en c. 32"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "mi2"
+grave = "mi2"
+tipo = "mixto"
+duo = "c. 27–29: el bajo sigue bajando Fa2–Fa2–Mi2 mientras el violín sube Do6–Re♯6–Mi6 (la cuña de P4; la 6.ª aumentada Fa2–Re♯6 se abre a la 8.ª Mi2–Mi6); c. 29–32: pedal de dominante (Mi2, 4 c.) con la línea que baja de la cima por grados y la célula sobre el Fa♯ (c. 31) encima (bajo.quietud: se mueven la melodía y la voz interior cromática del piano)"
+
+[[secciones]]
+id = "A2r"
+funcion = "A′ (final, laxitud 1–2): la melodía del consecuente literal (c. 33–39 = c. 9–15) sobre un bajo nuevo que baja por grados y vuelve a subir (P5); la cadencia se evita (c. 40, rota a VI, con La4 en el canto) y vuelve en hemiolia (c. 41–42) hasta la CAP del c. 43, la llegada más fuerte de la obra; 8 + 3"
+inicio = 33
+fin = 43
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "i | v65 | viio42 | i64 | i6 | iv | V7 | CR:VI | iio6 % Cad64 | % V7 % | CAP:i"
+melodia = "violin"
+textura = "la m.d., una voz de contralto nueva por grados (dúo con el bajo nuevo: Mi4–Re4–Si3, Do4–Si3–La3, Mi4–Fa4–Sol4, Fa4–Mi4–Re4) donde en A contestaba la célula; la m.i., vals; en la hemiolia (c. 41–42), la m.d. en acordes de blanca que marcan el 2 + 2 + 2"
+dinamica = "p, crescendo desde c. 37; f en la hemiolia; rit. en c. 42"
+sorpresa = "Cadencia evitada (c. 40): el V7 resuelve a VI y la frase lo intenta otra vez, en hemiolia"
+cambia = "regreso del tema (rep.regreso, P5): la melodía del consecuente literal, en el violín y en la tónica; debajo cambia el bajo (baja por grados La2–Sol2–Fa2–Mi2 y sube Do2–Re2–Mi2–Fa2, donde en A hacía bordaduras sobre la tónica), y con él la armonía (i–v65–vii°4/2–i64–i6–iv donde había i–V65–vii°7–i–VI–iv), y la textura del piano (contralto nuevo de la m.d., dúo con el bajo nuevo); la cadencia, evitada y repetida. F6: J2 prefirió este mapa al regreso literal del bloque (2–0, particellas/juicios.md)"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la2"
+grave = "do2"
+tipo = "grados"
+duo = "c. 33–36: el bajo baja en lamento La2–Sol2–Fa2–(Re2)–Mi2 bajo la célula, que sube (contrario); c. 37–40: sube por grados Do2–Re2–Mi2–Fa2 hasta la cadencia rota, la meta de la línea; el Mi5 del canto sobre Sol2 es la 5.ª del v6/5 (la luz eólica del regreso); c. 41–43: Re2–Mi2 en hemiolia – La2"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda (final, laxitud 3): pedal de tónica, el giro liquidado entre el piano y el violín, el IV mayor con el Fa♯ de la promesa y el cierre plagal con los armónicos del violín (recurso firma); 5 c., con rit."
+inicio = 44
+fin = 48
+tonalidad = "la menor"
+cadencia_final = "PL"
+tension = 2
+armonia = "i | IV64 (promesa) | i | IV64 | PL:i"
+melodia = "piano"
+textura = "la m.d. canta la célula sola un compás (La4 La4 La5) y sigue (Fa♯5, Re5 | Mi5, Do5 | Fa♯5 Mi5 Re5 | Do5); la m.i., el pedal de La con la díada del i o del IV en el 2–3 (tenida); el violín entra en el c. 45 con armónicos naturales tenidos por encima (Re6 sobre el IV, La5 sobre el i): recurso firma"
+dinamica = "pp el violín, p el piano, diminuendo; rit. en los dos últimos compases"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la1"
+grave = "la1"
+tipo = "pedal"
+duo = "pedal de La (c. 44–48: 5 c., en 1 en la coda, bajo.quietud) con el IV mayor encima; se mueven el giro del piano (m.d.) y los armónicos del violín (Fa♯6–Mi6–La5); el bajo baja la 8.ª en el último compás"
+
+# ----------------------------------------------------------------------------
+# Licencias (F8): una por compás, con las comprobaciones que cubre (aviso = [...]).
+
+[[licencias]]
+compas = 2
+aviso = ["séptima", "salto de manual", "disonancia suelta"]
+regla = "[séptima] / [salto de manual] / [disonancia suelta]"
+justificacion = "la 7.ª del V6/5 (Re5) es la nota de la célula que cae a la blanca; el segundo miembro la responde con el salto de 7.ª disminuida (Sol♯4–Fa5): la séptima se resuelve en la voz interior del piano (Re4–Do4) y el violín salta dentro del motivo | el salto de 4.ª a la blanca es la segunda mitad de la célula (La5–Mi5) y su derivado en B (Do5–Sol5 y Re5–La5 a la nota larga que cruza la barra): es el motivo, no un relleno; el salto expresivo libre (la 8.ª) cae en el tercer tiempo, breve | disonancias del motivo: la 7.ª del V6/5 y el tritono Sol♯–Re del vii°6/5 dentro de la célula (c. 2–3, 11); la anticipación del La5 sobre el V7 (c. 30) y el Fa♯5 de la secundaria sobre el pedal de Mi (c. 31)"
+
+[[licencias]]
+compas = 3
+aviso = ["séptima", "disonancia suelta"]
+regla = "[séptima] / [disonancia suelta]"
+justificacion = "la 7.ª del V6/5 (Re5) es la nota de la célula que cae a la blanca; el segundo miembro la responde con el salto de 7.ª disminuida (Sol♯4–Fa5): la séptima se resuelve en la voz interior del piano (Re4–Do4) y el violín salta dentro del motivo | disonancias del motivo: la 7.ª del V6/5 y el tritono Sol♯–Re del vii°6/5 dentro de la célula (c. 2–3, 11); la anticipación del La5 sobre el V7 (c. 30) y el Fa♯5 de la secundaria sobre el pedal de Mi (c. 31)"
+
+[[licencias]]
+compas = 7
+aviso = ["séptima"]
+regla = "[séptima]"
+justificacion = "Re5 de paso en el V7 que sube a Mi5, la nota de la semicadencia: escapada al final de la continuación"
+
+[[licencias]]
+compas = 8
+aviso = ["séptima"]
+regla = "[séptima]"
+justificacion = "Re5 de paso en el V7 que sube a Mi5, la nota de la semicadencia: escapada al final de la continuación"
+
+[[licencias]]
+compas = 10
+aviso = ["séptima", "repetición rearmonizada", "salto de manual"]
+regla = "[séptima] / [repetición rearmonizada] / [salto de manual]"
+justificacion = "la 7.ª del V6/5 (Re5) es la nota de la célula que cae a la blanca; el segundo miembro la responde con el salto de 7.ª disminuida (Sol♯4–Fa5): la séptima se resuelve en la voz interior del piano (Re4–Do4) y el violín salta dentro del motivo | secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9) | el salto de 4.ª a la blanca es la segunda mitad de la célula (La5–Mi5) y su derivado en B (Do5–Sol5 y Re5–La5 a la nota larga que cruza la barra): es el motivo, no un relleno; el salto expresivo libre (la 8.ª) cae en el tercer tiempo, breve"
+
+[[licencias]]
+compas = 11
+aviso = ["séptima", "repetición rearmonizada", "disonancia suelta"]
+regla = "[séptima] / [repetición rearmonizada] / [disonancia suelta]"
+justificacion = "la 7.ª del V6/5 (Re5) es la nota de la célula que cae a la blanca; el segundo miembro la responde con el salto de 7.ª disminuida (Sol♯4–Fa5): la séptima se resuelve en la voz interior del piano (Re4–Do4) y el violín salta dentro del motivo | secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9) | disonancias del motivo: la 7.ª del V6/5 y el tritono Sol♯–Re del vii°6/5 dentro de la célula (c. 2–3, 11); la anticipación del La5 sobre el V7 (c. 30) y el Fa♯5 de la secundaria sobre el pedal de Mi (c. 31)"
+
+[[licencias]]
+compas = 12
+aviso = ["repetición rearmonizada"]
+regla = "[repetición rearmonizada]"
+justificacion = "secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9)"
+
+[[licencias]]
+compas = 13
+aviso = ["repetición rearmonizada"]
+regla = "[repetición rearmonizada]"
+justificacion = "secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9)"
+
+[[licencias]]
+compas = 17
+aviso = ["salto de manual"]
+regla = "[salto de manual]"
+justificacion = "el salto de 4.ª a la blanca es la segunda mitad de la célula (La5–Mi5) y su derivado en B (Do5–Sol5 y Re5–La5 a la nota larga que cruza la barra): es el motivo, no un relleno; el salto expresivo libre (la 8.ª) cae en el tercer tiempo, breve"
+
+[[licencias]]
+compas = 20
+aviso = ["repetición rearmonizada", "salto de manual"]
+regla = "[repetición rearmonizada] / [salto de manual]"
+justificacion = "secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9) | el salto de 4.ª a la blanca es la segunda mitad de la célula (La5–Mi5) y su derivado en B (Do5–Sol5 y Re5–La5 a la nota larga que cruza la barra): es el motivo, no un relleno; el salto expresivo libre (la 8.ª) cae en el tercer tiempo, breve"
+
+[[licencias]]
+compas = 23
+aviso = ["repetición rearmonizada", "salto de manual"]
+regla = "[repetición rearmonizada] / [salto de manual]"
+justificacion = "regreso, regla 9: secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9) | el salto de 4.ª a la blanca es la segunda mitad de la célula (La5–Mi5) y su derivado en B (Do5–Sol5 y Re5–La5 a la nota larga que cruza la barra): es el motivo, no un relleno; el salto expresivo libre (la 8.ª) cae en el tercer tiempo, breve"
+
+[[licencias]]
+compas = 24
+aviso = ["repetición rearmonizada"]
+regla = "[repetición rearmonizada]"
+justificacion = "regreso, regla 9: secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9)"
+
+[[licencias]]
+compas = 25
+aviso = ["repetición rearmonizada"]
+regla = "[repetición rearmonizada]"
+justificacion = "regreso, regla 9: secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9)"
+
+[[licencias]]
+compas = 28
+aviso = ["repetición rearmonizada"]
+regla = "[repetición rearmonizada]"
+justificacion = "secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9)"
+
+[[licencias]]
+compas = 30
+aviso = ["disonancia suelta"]
+regla = "[disonancia suelta]"
+justificacion = "disonancias del motivo: la 7.ª del V6/5 y el tritono Sol♯–Re del vii°6/5 dentro de la célula (c. 2–3, 11); la anticipación del La5 sobre el V7 (c. 30) y el Fa♯5 de la secundaria sobre el pedal de Mi (c. 31)"
+
+[[licencias]]
+compas = 31
+aviso = ["disonancia suelta", "armonía"]
+regla = "[disonancia suelta] / [armonía]"
+justificacion = "disonancias del motivo: la 7.ª del V6/5 y el tritono Sol♯–Re del vii°6/5 dentro de la célula (c. 2–3, 11); la anticipación del La5 sobre el V7 (c. 30) y el Fa♯5 de la secundaria sobre el pedal de Mi (c. 31) | vii°7/V sobre el pedal de dominante (Mi2, c. 29–32): el bajo se queda; el acorde suena encima"
+
+[[licencias]]
+compas = 34
+aviso = ["séptima", "salto de manual"]
+regla = "[séptima] / [salto de manual]"
+justificacion = "la 7.ª del V6/5 (Re5) es la nota de la célula que cae a la blanca; el segundo miembro la responde con el salto de 7.ª disminuida (Sol♯4–Fa5): la séptima se resuelve en la voz interior del piano (Re4–Do4) y el violín salta dentro del motivo | el salto de 4.ª a la blanca es la segunda mitad de la célula (La5–Mi5) y su derivado en B (Do5–Sol5 y Re5–La5 a la nota larga que cruza la barra): es el motivo, no un relleno; el salto expresivo libre (la 8.ª) cae en el tercer tiempo, breve"
+
+[[licencias]]
+compas = 35
+aviso = ["séptima"]
+regla = "[séptima]"
+justificacion = "la 7.ª del V6/5 (Re5) es la nota de la célula que cae a la blanca; el segundo miembro la responde con el salto de 7.ª disminuida (Sol♯4–Fa5): la séptima se resuelve en la voz interior del piano (Re4–Do4) y el violín salta dentro del motivo"
+
+[[licencias]]
+compas = 37
+aviso = ["repetición rearmonizada"]
+regla = "[repetición rearmonizada]"
+justificacion = "regreso, regla 9: secuencia o regreso, no repetición del bloque: el consecuente pone la célula sobre el VI (c. 13) y cambia una nota del bajo (c. 12); el tema de B se secuencia un grado arriba (c. 20) y vuelve en el violín sobre otro bajo (c. 23–25, regreso, regla 9); la cuña sube por terceras (c. 28); A′ es el regreso del tema con bajo nuevo (c. 37, regreso, regla 9)"

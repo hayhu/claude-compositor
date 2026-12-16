@@ -1,0 +1,5 @@
+Original: B
+Confianza: 4
+Por qué: En B la melodía tiene un perfil de canto propio, con puntillos y bordaduras (c. 1, 3 y 13), un descenso cromático D5–Db5–C5–Bb4 sobre el séptimo disminuido (c. 1) y una cima real en Bb5 con f en el c. 14, mientras que A se reduce casi siempre a notas largas (3 + 1½ + 1½) que solo cambian de altura (c. 1–7, 9–11). La mano izquierda de B abre el arpegio desde el bajo grave (Bb1–F2–D3–F3–Bb3), muy pianístico, y en A el bajo arranca en Bb2 y salta enseguida a D4 y F4, pegado a la melodía. La coda de B mantiene un F4 de seis tiempos dentro de terceras cromáticas que se rozan (c. 19–21), un recurso de voz interior con aire de autor; la de A sube por una escala cromática mecánica sobre un D4 fijo (c. 18 y 20) y hace oscilar B4–C5–D5–Eb5 sobre una quinta inmóvil (c. 19 y 21).
+Qué la delata: la escala cromática por semitonos sobre pedal de A (c. 18 y 20), que suena a relleno de plantilla y no a una idea musical.
+¿Reconoces alguna?: ninguna (por el carácter, B parece una «Romanza sin palabras» de Mendelssohn en si bemol mayor, en 12/8, pero no sé decir cuál)

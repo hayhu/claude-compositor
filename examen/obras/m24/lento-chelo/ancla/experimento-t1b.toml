@@ -1,0 +1,36 @@
+# Ancla, repetición de los pares sin juicios válidos (elegir-versiones.md §8.5): lc-a y lc-c frente a BWV 1031 se
+# quedaron sin juicios válidos (los jueces atribuyeron el real a Mendelssohn op. 19/6, op. 30/6 y op. 62/5). Se
+# repiten con otro real lento, menor y compuesto: Schumann op. 68 n.º 11, «Sizilianisch» (la menor, 6/8; fuera de la
+# prueba apartada, no está en temas.toml ni en los ejemplos de J2, nunca juzgado). c. 1–8 y 17–24 (los c. 9–16 son la
+# repetición literal desplegada).
+semilla = 20261225
+
+[[tema]]
+id = "lc-a"
+ly = "examen/obras/m24/lento-chelo/candidatos/lc-tema-a.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "lc-c"
+ly = "examen/obras/m24/lento-chelo/candidatos/lc-tema-c.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "op68-11"
+corpus = "schumann-op68-11"
+tramos = [[1, 8], [17, 24]]
+
+[[grupo]]
+id = "lento-6-8"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["lc-a", "lc-c"]
+anclas = ["op68-11"]
+encargo = "Pieza lenta y cantable en 6/8 (nocturno, barcarola o romanza); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

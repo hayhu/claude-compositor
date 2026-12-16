@@ -1,0 +1,12 @@
+{
+ "id": "beethoven-woo55",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "23",
+  "24",
+  "25",
+  "26"
+ ],
+ "cambios": "Cambios: c. 23 (m.d., voz superior): sustituyo las dos blancas repetidas en Eb5 por una línea que desciende Eb5–D5–C5 y arpegia el acorde disminuido de la segunda mitad (A4–C5–Eb5). El Eb5 final resuelve en el D5 de c. 24 como novena menor sobre sol, lo que da impulso a la dominante. c. 24 (m.i., voz grave): añado un G2 en la segunda mitad para que la dominante G7 tenga fundamento en el bajo en lugar de quedar sin apoyo. c. 25 (m.d., voz superior): repito la secuencia una tercera más arriba (G5–F5–Eb5, después C5–A4–Eb5 sobre F7), así el pasaje crece hacia un punto culminante en vez de repetirse literalmente, y el Eb5 resuelve en el D5 de c. 26. c. 26 (m.i., voz grave): añado un Bb2 en la segunda mitad que sostiene el Bb7 y prepara con claridad la llegada a Eb en c. 27.",
+ "intento": 1
+}

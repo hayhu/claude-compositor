@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A tiene un tema cantable con una célula clara (nota larga, bordadura superior y bajada: la–si♭–la, c. 3). Esa célula vuelve transportada con el mi♭ como color en c. 10, y ese mismo mi♭ estalla en la cima de c. 13 (≈76 %), tras una cadena de notas ligadas sobre el pedal de la en c. 11–12. Después, el regreso de c. 15–16 conserva la cabeza, menguado y con el bajo una octava más grave, y cierra con la tercera de picardía (c. 17). B es casi toda figuración. Sus secuencias repiten la misma media figura (c. 3–5) o el mismo molde subiendo un grado por compás (c. 8–11, una escalera), y la melodía no se recuerda. El mejor detalle de B es el mi→mi♭ de c. 7 → c. 13, la nota cambiada en el sitio conocido, y no compensa lo demás.
+Qué la decide: A canta y tiene un arco (célula, color sembrado, espera sobre la dominante, cima y regreso recortado); B es figuración en secuencia mecánica.
+¿Reconoces alguna?: ninguna (A recuerda de lejos a la textura de la *Élégie* de Fauré, con acordes repetidos bajo el lamento del violonchelo, pero no es esa obra)

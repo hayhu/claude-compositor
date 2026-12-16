@@ -1,0 +1,60 @@
+{
+  "descripcion": {
+    "A": "Pieza breve de concierto para violín y piano (~02:25) con forma episódica tipo rondó libre con introducción y coda. 1) Forma: abre con un breve gesto declamatorio del violín agudo sobre acorde del piano (00:00-00:04); sección A rápida en modo menor (00:04-00:26) con tema motor en semicorcheas que se reitera y amplía en 00:11-00:20 y enlaza mediante un descenso arpegiado (00:21-00:26); sección B lírica y cantabile en modo mayor (00:26-00:51); breve retransición rápida (00:51-00:55) que trae de vuelta el gesto declamatorio inicial (00:55-00:58); sección A' desarrollada (00:58-01:38), donde el impulso de semicorcheas se expande en secuencias virtuosísticas ascendentes hasta un gran pico agudo; sección C dramática y contrastante (01:38-02:05) que empieza con piano solo en ostinato staccato y añade una línea lenta y tenida del violín; y coda presto final (02:05-02:25) que retoma el virtuosismo de A y cierra con acordes contundentes (02:20-02:24). 2) Melodía principal: motivo incisivo de carácter danzable/virtuosístico en modo menor (oscilación inicial seguida de carreras rápidas en 00:04-00:20), contrastado con una melodía cantabile arqueada en 00:26-00:51 cuya cima lírica llega en 00:39-00:44; la cima melódica absoluta de la obra llega en el registro extremo agudo en 01:24-01:28. 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara y el acompañamiento cambia por secciones: rítmico y articulado en A (00:04), arpegiado y legato en B (00:26), más denso y secuencial en A' (00:58-01:28), ostinato percusivo/sincopado solo en C (01:38-01:47) que luego sostiene la nota larga del violín (01:54-02:05), y acordes secos y cadencia en bloque en la coda (02:05-02:24). 4) Contraste: muy marcado entre secciones en ritmo (semicorcheas motoras frente a canto reposado y luego ostinato sincopado/estatismo), registro, modo (menor dramático frente a mayor luminoso en 00:26-00:51) y textura (dúo brillante, melodía arpegiada, piano solo, nota tenida). 5) Clímax: el clímax principal está en 01:24-01:28, preparado desde 01:06-01:24 mediante secuencias ascendentes del violín y mayor empuje armónico del piano; además hay un clímax secundario de tensión contenida en 01:50-02:05 que prepara la explosión de la coda en 02:05. En producción, A suena muy seca, cercana y algo estridente en los agudos, dejando muy expuesto el timbre sintético/sampleado del violín (especialmente el vibrato mecánico en 01:54-02:05) y cortando en seco los finales de frase.",
+    "B": "Es exactamente la misma composición y la misma interpretación nota por nota, con idéntica estructura, melodía, bajo, contrastes y tiempos aproximados que A: gesto inicial declamatorio (00:00-00:04), sección A rápida en modo menor (00:04-00:26), sección B cantabile en modo mayor con cima lírica en 00:39-00:44 (00:26-00:51), retransición y regreso del gesto inicial (00:51-00:58), desarrollo virtuosístico A' con secuencias ascendentes (00:58-01:24) hacia el gran clímax agudo (01:24-01:28) y descenso (01:28-01:38), interludio dramático C con ostinato staccato de piano solo (01:38-01:47) y violín lento que culmina en una larga nota sostenida (01:47-02:05), y coda presto con acordes finales rotundos (02:05-02:25). Compositivamente no cambia nada respecto a A; la diferencia es exclusivamente de producción: B añade una reverberación de sala claramente audible y un balance ligeramente más cálido y mezclado, suavizando la aspereza de los agudos del violín (sobre todo en 01:24-01:28) y dando cola acústica a los acordes del piano y del cierre, aunque sigue percibiéndose el origen virtual/sampleado de los instrumentos y el mismo vibrato artificial en 01:54-02:05."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00-00:04 — En A el gesto inicial del violín y el acorde de piano se cortan en seco; en B se oye una cola clara de reverberación de sala.",
+    "00:26-00:51 — En la sección lírica B, A suena más cercana, seca y algo áspera en el violín; B integra mejor violín y piano en un espacio reverberante algo más cálido.",
+    "01:24-01:28 — En el clímax agudo, A resulta más hiriente y directa; en B la reverberación y un leve redondeo suavizan la estridencia del agudo.",
+    "01:38-01:47 — El ostinato staccato del piano solo suena completamente seco y cercano en A, mientras que en B cada acorde resuena con ambiente de sala.",
+    "01:54-02:05 — Ambas tienen exactamente el mismo vibrato sintético en la nota larga del violín (confirmando que es la misma base musical), pero B la envuelve en mayor reverberación.",
+    "02:20-02:25 — Los acordes finales se apagan de forma abrupta en A y se prolongan en una cola de sala naturalizada en B."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00-00:04 — Gesto declamatorio inicial del violín en registro agudo que servirá de hito formal; en A corta con mucha sequedad.",
+      "00:04-00:26 — Exposición de A en modo menor con semicorcheas ágiles y acompañamiento rítmico de piano con bajo direccional.",
+      "00:26-00:51 — Contraste real en modo mayor, tempo más cantabile y textura arpegiada, con pico expresivo en 00:39-00:44.",
+      "00:55-00:58 — Reaparición reconocible del gesto inicial que articula el regreso al material rápido.",
+      "01:06-01:28 — Preparación secuencial ascendente del violín que desemboca en el clímax principal agudo (01:24-01:28), muy expuesto y algo áspero en esta mezcla seca.",
+      "01:38-02:05 — Cambio brusco a ostinato staccato de piano solo (01:38-01:47) y nota larga tensa del violín (01:54-02:05), donde la sequedad acentúa el timbre artificial.",
+      "02:05-02:24 — Coda presto de gran impulso que remata con acordes finales contundentes y cierre seco."
+    ],
+    "B": [
+      "00:00-00:04 — Exactamente el mismo gesto declamatorio inicial, aquí con resonancia de sala audible al finalizar la frase.",
+      "00:04-00:26 — Idéntica exposición de A en notas, ritmo y bajo, con el violín y el piano mejor empastados por el ambiente.",
+      "00:26-00:51 — Misma sección B en modo mayor y misma cima lírica en 00:39-00:44, con sonido más cálido y menos seco que en A.",
+      "00:55-00:58 — Mismo retorno del gesto de apertura en el mismo punto exacto.",
+      "01:06-01:28 — Misma escalada secuencial hacia el clímax agudo de 01:24-01:28, menos estridente gracias a la reverberación.",
+      "01:38-02:05 — Mismo ostinato de piano solo (con clara cola de sala en cada acorde) y misma nota larga del violín con vibrato mecánico idéntico en 01:54-02:05.",
+      "02:05-02:25 — Misma coda presto y acordes finales en 02:20-02:24, con decaimiento reverberante al cierre."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}

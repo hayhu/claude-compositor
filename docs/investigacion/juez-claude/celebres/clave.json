@@ -1,0 +1,724 @@
+{
+  "criterio": "Célebre = mucho más escuchada que la otra en Spotify, en el mismo álbum (mismo intérprete y grabación); entra si la razón es ≥ 3 en al menos un álbum y no se invierte en otro. Cifras leídas a mano en open.spotify.com (página de cada pista, sin sesión), diciembre de 2026.",
+  "pares": {
+    "c01": {
+      "A": "schumann-op15-1",
+      "B": "schumann-op15-2",
+      "celebre": "A",
+      "celebre_id": "schumann-op15-1",
+      "olvidada_id": "schumann-op15-2",
+      "encargo": "pieza breve de carácter para piano, en movimiento moderado",
+      "evidencia": [
+        {
+          "interprete": "Martha Argerich",
+          "album": "https://open.spotify.com/intl-es/album/6sxH5yHob34qbhbYjYWjsX",
+          "celebre": {
+            "reproducciones": 34540040,
+            "pista": "https://open.spotify.com/intl-es/track/4pfkZUqRCYG5If39QHFpbQ"
+          },
+          "olvidada": {
+            "reproducciones": 1816615,
+            "pista": "https://open.spotify.com/intl-es/track/20EN2stXCWtZg5DE5sXRIA"
+          },
+          "razon": 19.0
+        },
+        {
+          "interprete": "Vladimir Horowitz",
+          "album": "https://open.spotify.com/intl-es/album/5OmHBy2Gm6zSt7sihzbEW2",
+          "celebre": {
+            "reproducciones": 37493927,
+            "pista": "https://open.spotify.com/intl-es/track/4vi9pBR7yJhBzGaNu0k1gj"
+          },
+          "olvidada": {
+            "reproducciones": 527880,
+            "pista": "https://open.spotify.com/intl-es/track/51wSekr0SvDOd3nxhQTwQk"
+          },
+          "razon": 71.0
+        }
+      ],
+      "razon_minima": 19.0,
+      "razon_maxima": 71.0,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": true,
+        "original": {
+          "schumann-op15-1": "sol mayor",
+          "schumann-op15-2": "re mayor"
+        },
+        "en_el_texto": {
+          "schumann-op15-1": "sol mayor",
+          "schumann-op15-2": "sol mayor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "schumann-op15-1": {
+          "compases": 44,
+          "minutos_estimados": 0.81
+        },
+        "schumann-op15-2": {
+          "compases": 40,
+          "minutos_estimados": 1.07
+        },
+        "razon_compases": 1.1,
+        "razon_duracion": 1.32
+      },
+      "tempo_metronomico": "conservado (parecido en las dos)",
+      "notas": "«Von fremden Ländern und Menschen» abre las Kinderszenen: muy reconocible."
+    },
+    "c02": {
+      "A": "brahms-op39-10",
+      "B": "brahms-op39-15",
+      "celebre": "B",
+      "celebre_id": "brahms-op39-15",
+      "olvidada_id": "brahms-op39-10",
+      "encargo": "vals breve para piano",
+      "evidencia": [
+        {
+          "interprete": "Gerhard Lechner",
+          "album": "https://open.spotify.com/intl-es/album/3n5gk0j5Cb9WlEZC8m4gDo",
+          "celebre": {
+            "reproducciones": 643384,
+            "pista": "https://open.spotify.com/intl-es/track/0Iu1giDTJhNBDk8vtPIvz0"
+          },
+          "olvidada": {
+            "reproducciones": 29353,
+            "pista": "https://open.spotify.com/intl-es/track/6xfsXynEIsaRwZmt3K9Fqa"
+          },
+          "razon": 21.9
+        },
+        {
+          "interprete": "Goldstein",
+          "album": "https://open.spotify.com/intl-es/album/27vLSj9FW0KWKIoGTdUOov",
+          "celebre": {
+            "reproducciones": 1965,
+            "pista": "https://open.spotify.com/intl-es/track/4Yd3ooOwznORwX72lvXX0F"
+          },
+          "olvidada": {
+            "reproducciones": 21,
+            "pista": "https://open.spotify.com/intl-es/track/0DFpUGlWqbYAEPxoX7QUp2"
+          },
+          "razon": 93.6
+        }
+      ],
+      "razon_minima": 21.9,
+      "razon_maxima": 93.6,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": true,
+        "original": {
+          "brahms-op39-15": "la bemol mayor",
+          "brahms-op39-10": "sol mayor"
+        },
+        "en_el_texto": {
+          "brahms-op39-15": "sol mayor",
+          "brahms-op39-10": "sol mayor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "brahms-op39-15": {
+          "compases": 44,
+          "minutos_estimados": 1.09
+        },
+        "brahms-op39-10": {
+          "compases": 32,
+          "minutos_estimados": 0.59
+        },
+        "razon_compases": 1.38,
+        "razon_duracion": 1.85
+      },
+      "tempo_metronomico": "quitado en las dos",
+      "notas": "El vals en la bemol de Brahms es muy conocido (también en arreglos). El n.º 10 es rápido y el 15 moderado: mismo género, distinto aire."
+    },
+    "c03": {
+      "A": "chopin-op28-17",
+      "B": "chopin-op28-15",
+      "celebre": "B",
+      "celebre_id": "chopin-op28-15",
+      "olvidada_id": "chopin-op28-17",
+      "encargo": "preludio lírico para piano",
+      "evidencia": [
+        {
+          "interprete": "Martha Argerich",
+          "album": "https://open.spotify.com/intl-es/album/33YXJqoFV5AQwbo4yfk22n",
+          "celebre": {
+            "reproducciones": 5773570,
+            "pista": "https://open.spotify.com/intl-es/track/5wDBBKEIiDYwPQj4SpbBPI"
+          },
+          "olvidada": {
+            "reproducciones": 399638,
+            "pista": "https://open.spotify.com/intl-es/track/2vRgcveY6WFFyyKdjRmJRO"
+          },
+          "razon": 14.4
+        },
+        {
+          "interprete": "Maurizio Pollini",
+          "album": "https://open.spotify.com/intl-es/album/3IMD38I0EOZnZ7xz8N0hqX",
+          "celebre": {
+            "reproducciones": 1617418,
+            "pista": "https://open.spotify.com/intl-es/track/108wTd2RBkQNnXxbK6jgmj"
+          },
+          "olvidada": {
+            "reproducciones": 596704,
+            "pista": "https://open.spotify.com/intl-es/track/28OVCYDDnWOt6MBgc56PmK"
+          },
+          "razon": 2.7
+        }
+      ],
+      "razon_minima": 2.7,
+      "razon_maxima": 14.4,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": true,
+        "original": {
+          "chopin-op28-15": "re bemol mayor",
+          "chopin-op28-17": "la bemol mayor"
+        },
+        "en_el_texto": {
+          "chopin-op28-15": "re bemol mayor",
+          "chopin-op28-17": "re bemol mayor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "chopin-op28-15": {
+          "compases": 89,
+          "minutos_estimados": 5.39
+        },
+        "chopin-op28-17": {
+          "compases": 90,
+          "minutos_estimados": 2.6
+        },
+        "razon_compases": 1.01,
+        "razon_duracion": 2.07
+      },
+      "tempo_metronomico": "quitado en las dos",
+      "notas": "«Gota de agua»: casi ultrafamoso; la nota repetida lo delata. Con Pollini la razón baja a 2,7."
+    },
+    "c04": {
+      "A": "beethoven-op13-2",
+      "B": "beethoven-op31-2-2",
+      "celebre": "A",
+      "celebre_id": "beethoven-op13-2",
+      "olvidada_id": "beethoven-op31-2-2",
+      "encargo": "movimiento lento de sonata para piano",
+      "evidencia": [
+        {
+          "interprete": "Maria João Pires",
+          "album": "https://open.spotify.com/intl-es/album/4WJQPlhh1etuMwo9v9e3Zb",
+          "celebre": {
+            "reproducciones": 133604,
+            "pista": "https://open.spotify.com/intl-es/track/4Q9ETlDbaFQKgxUDuuylE7"
+          },
+          "olvidada": {
+            "reproducciones": 22492,
+            "pista": "https://open.spotify.com/intl-es/track/7IDASDSKkeNhgwzT5prAPO"
+          },
+          "razon": 5.9
+        },
+        {
+          "interprete": "Ingrid Fliter",
+          "album": "https://open.spotify.com/intl-es/album/0HDwWqRBEyzBmLAXVwaLeW",
+          "celebre": {
+            "reproducciones": 333606,
+            "pista": "https://open.spotify.com/intl-es/track/6hz8zGuFmLP1jlCyDtlyca"
+          },
+          "olvidada": {
+            "reproducciones": 27852,
+            "pista": "https://open.spotify.com/intl-es/track/1LLrztm0J5iEFp6brpVRMo"
+          },
+          "razon": 12.0
+        }
+      ],
+      "razon_minima": 5.9,
+      "razon_maxima": 12.0,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": true,
+        "original": {
+          "beethoven-op13-2": "la bemol mayor",
+          "beethoven-op31-2-2": "si bemol mayor"
+        },
+        "en_el_texto": {
+          "beethoven-op13-2": "si bemol mayor",
+          "beethoven-op31-2-2": "si bemol mayor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "beethoven-op13-2": {
+          "compases": 73,
+          "minutos_estimados": 4.06
+        },
+        "beethoven-op31-2-2": {
+          "compases": 103,
+          "minutos_estimados": 7.83
+        },
+        "razon_compases": 1.41,
+        "razon_duracion": 1.93
+      },
+      "tempo_metronomico": "conservado (parecido en las dos)",
+      "notas": "El Adagio cantabile de la «Patética» es casi ultrafamoso: el tema del c. 1 lo delata."
+    },
+    "c05": {
+      "A": "schubert-d899-3",
+      "B": "schubert-d935-2",
+      "celebre": "A",
+      "celebre_id": "schubert-d899-3",
+      "olvidada_id": "schubert-d935-2",
+      "encargo": "impromptu lírico para piano",
+      "evidencia": [
+        {
+          "interprete": "Krystian Zimerman",
+          "album": "https://open.spotify.com/intl-es/album/0d4aPBSYgISMbfKaUzgkVB",
+          "celebre": {
+            "reproducciones": 6283530,
+            "pista": "https://open.spotify.com/intl-es/track/29MPCaJXtOFrsaG8ZnYfOQ"
+          },
+          "olvidada": {
+            "reproducciones": 721856,
+            "pista": "https://open.spotify.com/intl-es/track/3hJV2TCsH5Eu7VQ6a7Vg9W"
+          },
+          "razon": 8.7
+        },
+        {
+          "interprete": "Radu Lupu",
+          "album": "https://open.spotify.com/intl-es/album/4NZXp2MtBeEcRfHva9PDL9",
+          "celebre": {
+            "reproducciones": 2129971,
+            "pista": "https://open.spotify.com/intl-es/track/6tp0X9kioYeGaRYBJKpCTM"
+          },
+          "olvidada": {
+            "reproducciones": 406432,
+            "pista": "https://open.spotify.com/intl-es/track/5S4Ons0hbdscg7YQPL2jTA"
+          },
+          "razon": 5.2
+        },
+        {
+          "interprete": "Alfred Brendel",
+          "album": "https://open.spotify.com/intl-es/album/4nKPP3LhfnRJAaHHiIuTxx",
+          "celebre": {
+            "reproducciones": 233793,
+            "pista": "https://open.spotify.com/intl-es/track/0PsQEiNZP7D3Wg5AnKscJK"
+          },
+          "olvidada": {
+            "reproducciones": 157868,
+            "pista": "https://open.spotify.com/intl-es/track/4joXXyJ8D5ToEf02kJzEdX"
+          },
+          "razon": 1.5
+        }
+      ],
+      "razon_minima": 1.5,
+      "razon_maxima": 8.7,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": true,
+        "original": {
+          "schubert-d899-3": "sol bemol mayor",
+          "schubert-d935-2": "la bemol mayor"
+        },
+        "en_el_texto": {
+          "schubert-d899-3": "la bemol mayor",
+          "schubert-d935-2": "la bemol mayor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "schubert-d899-3": {
+          "compases": 86,
+          "minutos_estimados": 8.6
+        },
+        "schubert-d935-2": {
+          "compases": 238,
+          "minutos_estimados": 7.44
+        },
+        "razon_compases": 2.77,
+        "razon_duracion": 1.16
+      },
+      "tempo_metronomico": "quitado en las dos",
+      "notas": "Par menos claro: 8,7× y 5,2×, pero solo 1,5× con Brendel. El D 935/2 también es conocido; la distancia es menor que en los demás."
+    },
+    "c06": {
+      "A": "dvorak-op75-4",
+      "B": "dvorak-op75-1",
+      "celebre": "B",
+      "celebre_id": "dvorak-op75-1",
+      "olvidada_id": "dvorak-op75-4",
+      "encargo": "pieza lírica para violín y piano",
+      "evidencia": [
+        {
+          "interprete": "Renaud Capuçon y Khatia Buniatishvili",
+          "album": "https://open.spotify.com/intl-es/album/1PVBaGkd73VgJMZxK0A0fh",
+          "celebre": {
+            "reproducciones": 6217999,
+            "pista": "https://open.spotify.com/intl-es/track/27BdWhzFUg5v0zvL5JfitX"
+          },
+          "olvidada": {
+            "reproducciones": 161185,
+            "pista": "https://open.spotify.com/intl-es/track/1JyOT8bK8RdOYG9Xf0iJYq"
+          },
+          "razon": 38.6
+        },
+        {
+          "interprete": "Ivan Ženatý y Antonín Kubálek",
+          "album": "https://open.spotify.com/intl-es/album/5IEzLOYvmombtisWkfpJ8D",
+          "celebre": {
+            "reproducciones": 39584,
+            "pista": "https://open.spotify.com/intl-es/track/6DLItW0BInnyfQfRjQIFau"
+          },
+          "olvidada": {
+            "reproducciones": 13548,
+            "pista": "https://open.spotify.com/intl-es/track/38Ax49Yk5SmLheghV5nzfV"
+          },
+          "razon": 2.9
+        }
+      ],
+      "razon_minima": 2.9,
+      "razon_maxima": 38.6,
+      "celebre_probablemente_reconocible": false,
+      "transporte": {
+        "misma_tonalidad": false,
+        "original": {
+          "dvorak-op75-1": "si bemol mayor",
+          "dvorak-op75-4": "sol menor"
+        },
+        "en_el_texto": {
+          "dvorak-op75-1": "si bemol mayor",
+          "dvorak-op75-4": "sol menor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "dvorak-op75-1": {
+          "compases": 80,
+          "minutos_estimados": 3.2
+        },
+        "dvorak-op75-4": {
+          "compases": 40,
+          "minutos_estimados": 3.97
+        },
+        "razon_compases": 2.0,
+        "razon_duracion": 1.24
+      },
+      "tempo_metronomico": "quitado en las dos",
+      "notas": "Con Ženatý la razón es 2,9 (en el límite). Sin transportar: si bemol mayor frente a sol menor (relativas, misma armadura). El n.º 4 fue modelo de la Romanza (kit h8b)."
+    },
+    "c07": {
+      "A": "burgmuller-op100-2",
+      "B": "burgmuller-op100-18",
+      "celebre": "A",
+      "celebre_id": "burgmuller-op100-2",
+      "olvidada_id": "burgmuller-op100-18",
+      "encargo": "estudio breve y ágil para piano, en modo menor",
+      "evidencia": [
+        {
+          "interprete": "Carl Petersson",
+          "album": "https://open.spotify.com/intl-es/album/7r70kgHgvFaH6PBVthHXGN",
+          "celebre": {
+            "reproducciones": 859347,
+            "pista": "https://open.spotify.com/intl-es/track/2kIOTajGL70ZYS6An2Qx8Q"
+          },
+          "olvidada": {
+            "reproducciones": 59317,
+            "pista": "https://open.spotify.com/intl-es/track/1cfhVMLf8LOh7yQq5GPpso"
+          },
+          "razon": 14.5
+        },
+        {
+          "interprete": "Melody Studio",
+          "album": "https://open.spotify.com/intl-es/album/6qBvWpF81MFuNIBRBAS0yB",
+          "celebre": {
+            "reproducciones": 72776,
+            "pista": "https://open.spotify.com/intl-es/track/1tVywORt6XSi0hObvZA2P5"
+          },
+          "olvidada": {
+            "reproducciones": 2598,
+            "pista": "https://open.spotify.com/intl-es/track/1m2eoRyjBTakmtNJvMbg5s"
+          },
+          "razon": 28.0
+        }
+      ],
+      "razon_minima": 14.5,
+      "razon_maxima": 28.0,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": true,
+        "original": {
+          "burgmuller-op100-2": "la menor",
+          "burgmuller-op100-18": "mi menor"
+        },
+        "en_el_texto": {
+          "burgmuller-op100-2": "la menor",
+          "burgmuller-op100-18": "la menor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "burgmuller-op100-2": {
+          "compases": 55,
+          "minutos_estimados": 0.72
+        },
+        "burgmuller-op100-18": {
+          "compases": 46,
+          "minutos_estimados": 0.69
+        },
+        "razon_compases": 1.2,
+        "razon_duracion": 1.04
+      },
+      "tempo_metronomico": "quitado en las dos",
+      "notas": "«L'arabesque» es de las piezas más tocadas por estudiantes de piano: reconocible para quien estudió piano."
+    },
+    "c08": {
+      "A": "vivaldi-invierno-largo",
+      "B": "vivaldi-rv356-largo",
+      "celebre": "A",
+      "celebre_id": "vivaldi-invierno-largo",
+      "olvidada_id": "vivaldi-rv356-largo",
+      "encargo": "movimiento lento de concierto barroco para violín y cuerda",
+      "evidencia": [
+        {
+          "interprete": "Bohuslav Matoušek, Orquesta de Cámara Janáček",
+          "album": "https://open.spotify.com/intl-es/album/10YI2QmdptrUIKE8NhIuOm",
+          "celebre": {
+            "reproducciones": 1671994,
+            "pista": "https://open.spotify.com/intl-es/track/4CsRG4Ham9Qv7yEAUD5EaT"
+          },
+          "olvidada": {
+            "reproducciones": 76599,
+            "pista": "https://open.spotify.com/intl-es/track/2SrApcTCwd6YRHjk50r36C"
+          },
+          "razon": 21.8
+        },
+        {
+          "interprete": "Vivaldi String Orchestra, J. F. Rinaldi (en vivo)",
+          "album": "https://open.spotify.com/intl-es/album/4NailYWBbxkwMNNrZ9Gn9v",
+          "celebre": {
+            "reproducciones": 431744,
+            "pista": "https://open.spotify.com/intl-es/track/2veLoOxk567JF2MqQAO56p"
+          },
+          "olvidada": {
+            "reproducciones": 10499,
+            "pista": "https://open.spotify.com/intl-es/track/1CJVB25zXjtKEervYZ41H8"
+          },
+          "razon": 41.1
+        }
+      ],
+      "razon_minima": 21.8,
+      "razon_maxima": 41.1,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": false,
+        "original": {
+          "vivaldi-invierno-largo": "mi bemol mayor",
+          "vivaldi-rv356-largo": "re menor"
+        },
+        "en_el_texto": {
+          "vivaldi-invierno-largo": "fa mayor",
+          "vivaldi-rv356-largo": "re menor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "vivaldi-invierno-largo": {
+          "compases": 18,
+          "minutos_estimados": 1.8
+        },
+        "vivaldi-rv356-largo": {
+          "compases": 14,
+          "minutos_estimados": 1.4
+        },
+        "razon_compases": 1.29,
+        "razon_duracion": 1.29
+      },
+      "tempo_metronomico": "quitado en las dos",
+      "notas": "La fama viene en parte del ciclo (Las cuatro estaciones), no solo del movimiento. Modos distintos: el Largo del Invierno (mi bemol mayor) se sube a fa mayor, relativo del re menor del RV 356, para que compartan armadura; no están en la misma tonalidad."
+    },
+    "c09": {
+      "A": "vivaldi-rv549-largo",
+      "B": "vivaldi-primavera-largo",
+      "celebre": "B",
+      "celebre_id": "vivaldi-primavera-largo",
+      "olvidada_id": "vivaldi-rv549-largo",
+      "encargo": "movimiento lento de concierto barroco para violín y cuerda",
+      "evidencia": [
+        {
+          "interprete": "Renato Fasano, I Virtuosi di Roma",
+          "album": "https://open.spotify.com/intl-es/album/5zjcGFtf4dGZrN0l9CXnud",
+          "celebre": {
+            "reproducciones": 89617,
+            "pista": "https://open.spotify.com/intl-es/track/5PrQaL7Dqs7JD9Xgq2aPYh"
+          },
+          "olvidada": {
+            "reproducciones": 8449,
+            "pista": "https://open.spotify.com/intl-es/track/2UfS59DzL4tg2PrAtVPELf"
+          },
+          "razon": 10.6
+        }
+      ],
+      "razon_minima": 10.6,
+      "razon_maxima": 10.6,
+      "celebre_probablemente_reconocible": true,
+      "transporte": {
+        "misma_tonalidad": true,
+        "original": {
+          "vivaldi-primavera-largo": "do sostenido menor",
+          "vivaldi-rv549-largo": "si menor"
+        },
+        "en_el_texto": {
+          "vivaldi-primavera-largo": "do sostenido menor",
+          "vivaldi-rv549-largo": "do sostenido menor"
+        }
+      },
+      "fragmento": null,
+      "longitud": {
+        "vivaldi-primavera-largo": {
+          "compases": 39,
+          "minutos_estimados": 2.6
+        },
+        "vivaldi-rv549-largo": {
+          "compases": 43,
+          "minutos_estimados": 2.58
+        },
+        "razon_compases": 1.1,
+        "razon_duracion": 1.01
+      },
+      "tempo_metronomico": "quitado en las dos",
+      "notas": "Un solo álbum con los dos (10,6×). La fama viene del ciclo (Las cuatro estaciones). El RV 549 se sube a do sostenido menor (subir evita salir del registro de la cuerda)."
+    }
+  },
+  "descartados": [
+    {
+      "par": [
+        "schumann-op15-4",
+        "schumann-op15-5"
+      ],
+      "motivo": "se invierte: Argerich 8.301.254 frente a 1.871.640; Horowitz 312.658 frente a 537.397",
+      "albumes": [
+        "https://open.spotify.com/intl-es/album/6sxH5yHob34qbhbYjYWjsX",
+        "https://open.spotify.com/intl-es/album/5OmHBy2Gm6zSt7sihzbEW2"
+      ]
+    },
+    {
+      "par": [
+        "chopin-op28-20",
+        "chopin-op28-9"
+      ],
+      "motivo": "sin diferencia y se invierte: Pollini 727.899 frente a 643.047; Argerich 474.766 frente a 809.333"
+    },
+    {
+      "par": [
+        "chopin-op27-2",
+        "chopin-op72-1"
+      ],
+      "motivo": "se invierte: Rubinstein 19.616.489 frente a 1.513.202; Pires 1.095.707 frente a 5.020.200",
+      "albumes": [
+        "https://open.spotify.com/intl-es/album/5Q5m22P7jIwdMSKXqhrpaN",
+        "https://open.spotify.com/intl-es/album/5sJtW03dyXYGzd7WRqT4Zk"
+      ]
+    },
+    {
+      "par": [
+        "chopin-op33-1",
+        "chopin-op6-1"
+      ],
+      "motivo": "dudoso: Rubinstein 1.528.242 frente a 155.066, pero Ashkenazy da para op. 33/1 la misma cifra exacta (pista enlazada, no independiente) y 714.302 para op. 6/1 (2,1×)",
+      "albumes": [
+        "https://open.spotify.com/intl-es/album/3hNFsWZS2olVbCGd87OeNP",
+        "https://open.spotify.com/intl-es/album/1V9JapAlT99rVUJzVgv0gJ"
+      ]
+    },
+    {
+      "par": [
+        "bach-bwv816-gavotte",
+        "bach-bwv817-gavotte"
+      ],
+      "motivo": "poca diferencia: Gould 586.726 frente a 191.194 (3,07×); Schiff 214.010 frente a 146.086 (1,46×)",
+      "albumes": [
+        "https://open.spotify.com/intl-es/album/1mtWt3qH4K6QQgvDJMEUP1",
+        "https://open.spotify.com/intl-es/album/4L2s1hLPrtrpYFeJ9Kws6R"
+      ]
+    },
+    {
+      "par": [
+        "bach-bwv772",
+        "bach-bwv775"
+      ],
+      "motivo": "se contradice: Dinnerstein 6.157.150 frente a 929.115 (6,6×); Gould 1.174.458 frente a 890.615 (1,3×)",
+      "albumes": [
+        "https://open.spotify.com/intl-es/album/1O53QRsMlkSId0cbp1mXCr",
+        "https://open.spotify.com/intl-es/album/7JS7IPr2RgsnJ64AK1fS5t"
+      ]
+    },
+    {
+      "par": [
+        "mendelssohn-op19-6",
+        "mendelssohn-op30-6"
+      ],
+      "motivo": "se invierte: Barenboim 7.910.757 frente a 2.734.072; Perianes 273.311 frente a 2.843.771",
+      "albumes": [
+        "https://open.spotify.com/intl-es/album/6kTJByn4wdXsUtdswvpxUq",
+        "https://open.spotify.com/intl-es/album/50zeWF9YgUf6ql9HzvO78c"
+      ]
+    },
+    {
+      "par": [
+        "grieg-op54-3",
+        "grieg-op65-6"
+      ],
+      "motivo": "un solo álbum con cifras (Andsnes 635.872 frente a 46.416); en Martino y Feltsman Spotify no muestra la cifra de una o las dos pistas; además, «Día de bodas en Troldhaugen» es también conocida",
+      "albumes": [
+        "https://open.spotify.com/intl-es/album/4KZfokQlio8AggC3t4PlFu",
+        "https://open.spotify.com/intl-es/album/1wuKzENrSfgnPlB0ZkKVs3",
+        "https://open.spotify.com/intl-es/album/5zVrRqhUczDysTFxgbDJ0E"
+      ]
+    },
+    {
+      "par": [
+        "schubert-d899-2",
+        "schubert-d935-4"
+      ],
+      "motivo": "un solo álbum (Zimerman 2.124.145 frente a 497.654, 4,3×) y habría que fragmentar mucho (283 y 545 compases); no se montó"
+    },
+    {
+      "par": [
+        "petzold-anh114",
+        "petzold-anh115"
+      ],
+      "motivo": "sin diferencia (371.300 frente a 300.835)"
+    },
+    {
+      "par": [
+        "schumann-op68 (varias)"
+      ],
+      "motivo": "cifras planas en los álbumes completos (Weissenberg, Feltsman): solo «Melodie» destaca y no hay pareja de su carácter con diferencia clara"
+    },
+    {
+      "par": [
+        "chaikovski-op39 / op37 (varias)"
+      ],
+      "motivo": "diferencias < 3× (Osetinskaya, Kolesnikov)"
+    },
+    {
+      "par": [
+        "haydn-op76-3-2",
+        "haydn-op76-2-2"
+      ],
+      "motivo": "sin diferencia en el mismo álbum (Arod 16.087 frente a 17.251): la fama del «Emperador» no se ve en Spotify por movimiento"
+    },
+    {
+      "par": [
+        "bach-bwv1006-gavota",
+        "bach-bwv1006-loure"
+      ],
+      "motivo": "se invierte respecto a lo esperado (Hahn: Loure 4.600.065, Gavota 2.945.496)"
+    }
+  ],
+  "avisos": [
+    "Algunas pistas de álbumes distintos dan la misma cifra exacta (pistas enlazadas por Spotify): por eso cada par se juzga dentro de un álbum y se piden dos álbumes cuando los hay.",
+    "En los álbumes completos de obras pedagógicas las cifras salen planas (se escuchan de corrido); sirven poco.",
+    "En Vivaldi la fama es en parte del ciclo (Las cuatro estaciones), no solo del movimiento.",
+    "Varias célebres son reconocibles (ver celebre_probablemente_reconocible): un juez que las reconozca no está leyendo la calidad."
+  ],
+  "longitud_nota": "Minutos estimados con las negras del texto (repeticiones desplegadas) y el tempo_negra del corpus. Todas las parejas quedan dentro de 1,6 en compases o en duración; ninguna necesitó fragmento."
+}

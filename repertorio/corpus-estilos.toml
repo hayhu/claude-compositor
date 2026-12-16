@@ -1,0 +1,103 @@
+# Lecturas de estilo (docs/investigacion/estilo-neoclasico.md): obras reales leídas para las fichas de
+# .claude/skills/compositor/references/estilos/. Apartado de corpus.toml y de corpus-anclas.toml a
+# propósito: las calibraciones no lo leen. Lista de partida: repertorio/corpus/estilos-lista.toml;
+# envoltorios: repertorio/corpus/<id>.ly. Ninguna pieza de examen/referencias.toml.
+
+# >>> lecturas de estilo: sección generada por repertorio/corpus/estilos.py (no editar a mano)
+
+[[pieza]]
+id = "estilo-reger-op42-3-2"
+titulo = "Sonata para violín solo op. 42 n.º 3, II. Andante semplice (Canon)"
+compositor = "M. Reger"
+ly = "repertorio/corpus/estilo-reger-op42-3-2.ly"
+grupos = ["estilos-cuerda-sola", "estilos-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "moderado"
+tipo = "canon"
+tempo = "Andante semplice, negra = 69 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 69
+instrumentacion = "violín solo"
+fragmento = "completo, sin repeticiones en la fuente (22 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1690 (Jos. Aibl Verlag G.m.b.H Leipzig, 1900; tip. Carl M. Bolstad)"
+licencia = "CC BY 3.0 (atribución: Carl M. Bolstad, Mutopia Project)"
+
+[[pieza]]
+id = "estilo-reger-op42-3-3"
+titulo = "Sonata para violín solo op. 42 n.º 3, III. Prestissimo (Gigue)"
+compositor = "M. Reger"
+ly = "repertorio/corpus/estilo-reger-op42-3-3.ly"
+grupos = ["estilos-cuerda-sola", "estilos-rapido"]
+tonalidad = "si menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "rapido"
+tipo = "giga"
+tempo = "Prestissimo, negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (72 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1690 (Jos. Aibl Verlag G.m.b.H Leipzig, 1900; tip. Carl M. Bolstad)"
+licencia = "CC BY 3.0 (atribución: Carl M. Bolstad, Mutopia Project)"
+
+[[pieza]]
+id = "estilo-satie-gymnopedie-1"
+titulo = "Gymnopédie n.º 1"
+compositor = "E. Satie"
+ly = "repertorio/corpus/estilo-satie-gymnopedie-1.ly"
+grupos = ["estilos-piano", "estilos-lento"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "danza-antigua"
+tempo = "Lent et douloureux, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (78 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=37 (Dover Edition; tip. Evin Robertson)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "estilo-satie-tyrolienne"
+titulo = "Croquis et agaceries d'un gros bonhomme en bois, n.º 1, Tyrolienne turque"
+compositor = "E. Satie"
+ly = "repertorio/corpus/estilo-satie-tyrolienne.ly"
+grupos = ["estilos-piano", "estilos-moderado"]
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "parodia-clasica"
+tempo = "Lent / Allegretto, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (61 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2024 (Paris: Demets, 1913. Plate E. 1789 D.; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "estilo-debussy-danseuses"
+titulo = "Préludes, libro I, n.º 1, Danseuses de Delphes"
+compositor = "C. Debussy"
+ly = "repertorio/corpus/estilo-debussy-danseuses.ly"
+grupos = ["estilos-piano", "estilos-lento"]
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "danza-antigua"
+tempo = "Lent et grave, negra = 44 (metrónomo de la fuente)"
+tempo_negra = 44
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (31 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2207 (Durand, 1910; tip. Javier Ruiz-Alma)"
+licencia = "CC BY-SA 4.0 (atribución: Javier Ruiz-Alma, Mutopia Project)"
+
+# <<< fin de las lecturas de estilo

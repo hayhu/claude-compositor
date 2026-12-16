@@ -1,0 +1,47 @@
+# Ancla del tema (F5, eleg.ancla) de «La carta sin enviar» (m29, danza-compuesta).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m29/danza-compuesta/ancla/experimento.toml examen/obras/m29/danza-compuesta/ancla
+# Reales: rápidos en 6/8 menor, fuera de la prueba apartada (particion.json), ni el andamio (op. 68/8) ni temas.toml.
+semilla = 20261216
+
+[[tema]]
+id = "tema-a"
+ly = "examen/obras/m29/danza-compuesta/candidatos/tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "sol menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-b"
+ly = "examen/obras/m29/danza-compuesta/candidatos/tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "sol menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-c"
+ly = "examen/obras/m29/danza-compuesta/candidatos/tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "sol menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "chaikovski-op37-8"
+corpus = "chaikovski-op37-8"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "schumann-op68-36"
+corpus = "schumann-op68-36"
+tramos = [[3, 18]]
+
+[[grupo]]
+id = "seis-octavos-menor"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["tema-a", "tema-b", "tema-c"]
+anclas = ["chaikovski-op37-8", "schumann-op68-36"]
+encargo = "Danza rápida en 6/8, modo menor (tarantela, giga o scherzo); los primeros 16 compases del tema."

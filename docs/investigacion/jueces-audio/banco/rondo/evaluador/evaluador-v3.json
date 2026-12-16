@@ -1,0 +1,5306 @@
+{
+ "F1-regresos-literales": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.81,
+    "capas": -1.62,
+    "forma": -0.29
+   },
+   "ajustes": {
+    "melodia": -0.91,
+    "textura": -2.6,
+    "todas": -2.53
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 7,
+    "menor": 1,
+    "llm": 7
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": -0.05,
+    "capas": -0.28,
+    "forma": 0.13
+   },
+   "ajustes": {
+    "melodia": -0.13,
+    "textura": -0.07,
+    "todas": -0.38
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": -1.85
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": -1.1
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.2
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": -1.9
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 0.41
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": 0.0
+    }
+   ],
+   "solo_en_A": [
+    [
+     160,
+     183
+    ]
+   ],
+   "solo_en_B": [
+    [
+     163,
+     192
+    ]
+   ],
+   "dz_local": -0.85,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -3.12
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -2.53
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.96
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    0.09
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -1.04
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     163,
+     192
+    ],
+    -4.69
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.74,
+     "bajo": -1.05,
+     "capas": -1.71,
+     "forma": 0.39
+    },
+    "61-84": {
+     "superficie": -0.46,
+     "bajo": -0.81,
+     "capas": -0.96,
+     "forma": -0.29
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.54,
+     "bajo": -0.98,
+     "capas": -1.65,
+     "forma": 0.12
+    },
+    "121-144": {
+     "superficie": -0.16,
+     "bajo": -0.31,
+     "capas": -0.77,
+     "forma": 1.33
+    },
+    "133-156": {
+     "superficie": 0.85,
+     "bajo": -0.32,
+     "capas": -0.39,
+     "forma": -1.17
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "163-192": {
+     "superficie": -0.99,
+     "bajo": -0.98,
+     "capas": -1.62,
+     "forma": -1.1
+    }
+   }
+  }
+ },
+ "F2-climax-plano": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": 0.13
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 6,
+    "menor": 0,
+    "llm": 9
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": 0.0,
+    "capas": 0.0,
+    "forma": -0.29
+   },
+   "ajustes": {
+    "melodia": 0.0,
+    "textura": 0.0,
+    "todas": 0.0
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": -1.97
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.01
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": 0.0
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": -1.97,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -0.46
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.77
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.43,
+     "bajo": -0.35,
+     "capas": -1.63,
+     "forma": 1.1
+    },
+    "109-132": {
+     "superficie": -0.05,
+     "bajo": -0.58,
+     "capas": -0.98,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   }
+  }
+ },
+ "F3-bajo-clavado": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.04,
+    "bajo": -1.0,
+    "capas": -1.03,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.14,
+    "textura": -2.14,
+    "todas": -2.18
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 7,
+    "menor": 5,
+    "llm": 3
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": -0.15,
+    "bajo": 0.14,
+    "capas": -0.87,
+    "forma": 0.0
+   },
+   "ajustes": {
+    "melodia": 0.1,
+    "textura": -0.53,
+    "todas": -0.73
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.67
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": -0.85
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": -1.9
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": -1.07
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": -0.42
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": -0.06
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.01
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": -0.88
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": 0.57
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.12
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": -0.61
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": -0.93
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": -1.48
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": -2.04
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": -1.74
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": -0.76,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -3.08
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -2.54
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -1.07
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -3.64
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.55
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.57
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.7
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.03
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -3.0
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.88
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.2
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    0.3
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -0.52
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -2.18
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -2.77
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.05,
+     "bajo": -1.44,
+     "capas": -0.98,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": 0.17,
+     "bajo": -1.39,
+     "capas": -1.45,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.5,
+     "bajo": -0.67,
+     "capas": -1.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.54,
+     "bajo": -0.87,
+     "capas": -1.78,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.83,
+     "bajo": -1.55,
+     "capas": -2.35,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": 0.08,
+     "bajo": -1.34,
+     "capas": -1.86,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.46,
+     "bajo": -1.11,
+     "capas": -1.03,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.31,
+     "bajo": -0.92,
+     "capas": -1.62,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.3,
+     "bajo": -1.56,
+     "capas": -1.1,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.32,
+     "bajo": -1.3,
+     "capas": -0.75,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.04,
+     "bajo": -1.0,
+     "capas": -0.69,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.51,
+     "bajo": -0.07,
+     "capas": -0.4,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.67,
+     "bajo": 0.38,
+     "capas": -0.3,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.3,
+     "bajo": -0.34,
+     "capas": -0.53,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.54,
+     "bajo": -0.14,
+     "capas": -1.0,
+     "forma": -1.09
+    }
+   }
+  }
+ },
+ "F4-b-ritmo-de-a": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.18
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": 0.0,
+    "capas": 0.0,
+    "forma": 0.02
+   },
+   "ajustes": {
+    "melodia": 0.0,
+    "textura": 0.0,
+    "todas": 0.0
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": -0.24
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": 0.3
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": -0.09
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": -0.64
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": 0.0
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": -0.17,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.15
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -3.27
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.62
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.33
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": 0.31,
+     "bajo": -1.26,
+     "capas": -2.06,
+     "forma": -0.13
+    },
+    "25-48": {
+     "superficie": 0.44,
+     "bajo": -1.2,
+     "capas": -2.32,
+     "forma": -0.18
+    },
+    "37-60": {
+     "superficie": -0.61,
+     "bajo": -1.12,
+     "capas": -2.43,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.82,
+     "bajo": -1.49,
+     "capas": -2.71,
+     "forma": 0.69
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   }
+  }
+ },
+ "F5-acomp-arpegiado": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.89,
+    "capas": -1.8,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.56,
+    "textura": -2.87,
+    "todas": -2.94
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 2,
+    "llm": 8
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": 0.03,
+    "capas": -0.1,
+    "forma": 0.0
+   },
+   "ajustes": {
+    "melodia": 0.52,
+    "textura": 0.2,
+    "todas": 0.03
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": -0.66
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": -1.15
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": -0.37
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": -0.12
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": -0.1
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": -0.17
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": -0.44
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": -0.6
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": 1.64
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 2.31
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 1.65
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": -0.75
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": -0.85
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": 0.03,
+   "mejor": "A",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -1.75
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -2.24
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.6
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.59
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.87
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.74
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -1.99
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.16
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -3.45
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -2.94
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -3.65
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -3.47
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -3.66
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": 0.06,
+     "capas": -1.02,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.06,
+     "bajo": -0.64,
+     "capas": -1.68,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.39,
+     "bajo": -1.46,
+     "capas": -1.89,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.74,
+     "bajo": -1.23,
+     "capas": -2.17,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.51,
+     "capas": -2.6,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.31,
+     "bajo": -1.44,
+     "capas": -1.8,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.22,
+     "bajo": -0.34,
+     "capas": -1.23,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.17,
+     "bajo": -0.44,
+     "capas": -0.74,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.18,
+     "bajo": -2.07,
+     "capas": -1.72,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.62,
+     "bajo": -2.56,
+     "capas": -1.26,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.49,
+     "bajo": -1.03,
+     "capas": -1.84,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.39,
+     "bajo": -0.16,
+     "capas": -1.91,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.55,
+     "bajo": -0.12,
+     "capas": -1.9,
+     "forma": -1.09
+    }
+   }
+  }
+ },
+ "S1-transporte": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": 0.0,
+    "capas": 0.0,
+    "forma": 0.0
+   },
+   "ajustes": {
+    "melodia": 0.0,
+    "textura": 0.0,
+    "todas": 0.0
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": 0.0
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": 0.0,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.51,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   }
+  }
+ },
+ "S2-ligaduras-partidas": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": 0.0,
+    "capas": 0.0,
+    "forma": 0.0
+   },
+   "ajustes": {
+    "melodia": 0.0,
+    "textura": 0.0,
+    "todas": 0.0
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": 0.0
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": 0.0,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   }
+  }
+ },
+ "S3-enarmonia": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": 0.0,
+    "capas": 0.0,
+    "forma": 0.0
+   },
+   "ajustes": {
+    "melodia": 0.0,
+    "textura": 0.0,
+    "todas": 0.0
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": 0.0
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": 0.0,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   }
+  }
+ },
+ "S4-sin-expresion": {
+  "original": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "variante": {
+   "familias": {
+    "superficie": -0.19,
+    "bajo": -0.86,
+    "capas": -1.9,
+    "forma": -0.16
+   },
+   "ajustes": {
+    "melodia": -1.04,
+    "textura": -2.67,
+    "todas": -2.91
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 5,
+    "menor": 0,
+    "llm": 10
+   }
+  },
+  "comparacion": {
+   "familias": {
+    "superficie": 0.0,
+    "bajo": 0.0,
+    "capas": 0.0,
+    "forma": 0.0
+   },
+   "ajustes": {
+    "melodia": 0.0,
+    "textura": 0.0,
+    "todas": 0.0
+   },
+   "por_tramo": [
+    {
+     "compases": [
+      1,
+      24
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      13,
+      36
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      25,
+      48
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      37,
+      60
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      49,
+      72
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      61,
+      84
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      73,
+      96
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      85,
+      108
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      97,
+      120
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      109,
+      132
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      121,
+      144
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      133,
+      156
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      145,
+      168
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      157,
+      180
+     ],
+     "dz": 0.0
+    },
+    {
+     "compases": [
+      160,
+      183
+     ],
+     "dz": 0.0
+    }
+   ],
+   "solo_en_A": [],
+   "solo_en_B": [],
+   "dz_local": 0.0,
+   "mejor": "B",
+   "firmeza": "empate en la práctica"
+  },
+  "cobertura": [
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   },
+   {
+    "medidos": 183,
+    "total": 183,
+    "no_medidos": [],
+    "plegados": []
+   }
+  ],
+  "tramos_original": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "tramos_variante": [
+   [
+    [
+     1,
+     24
+    ],
+    -2.41
+   ],
+   [
+    [
+     13,
+     36
+    ],
+    -3.39
+   ],
+   [
+    [
+     25,
+     48
+    ],
+    -2.97
+   ],
+   [
+    [
+     37,
+     60
+    ],
+    -4.71
+   ],
+   [
+    [
+     49,
+     72
+    ],
+    -4.97
+   ],
+   [
+    [
+     61,
+     84
+    ],
+    -3.63
+   ],
+   [
+    [
+     73,
+     96
+    ],
+    -1.69
+   ],
+   [
+    [
+     85,
+     108
+    ],
+    -2.91
+   ],
+   [
+    [
+     97,
+     120
+    ],
+    -2.43
+   ],
+   [
+    [
+     109,
+     132
+    ],
+    -1.76
+   ],
+   [
+    [
+     121,
+     144
+    ],
+    -1.81
+   ],
+   [
+    [
+     133,
+     156
+    ],
+    -0.63
+   ],
+   [
+    [
+     145,
+     168
+    ],
+    -2.0
+   ],
+   [
+    [
+     157,
+     180
+    ],
+    -4.22
+   ],
+   [
+    [
+     160,
+     183
+    ],
+    -4.51
+   ]
+  ],
+  "familias_por_tramo": {
+   "original": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   },
+   "variante": {
+    "1-24": {
+     "superficie": -0.19,
+     "bajo": -0.52,
+     "capas": -1.11,
+     "forma": -0.59
+    },
+    "13-36": {
+     "superficie": -0.05,
+     "bajo": -1.4,
+     "capas": -2.07,
+     "forma": 0.13
+    },
+    "25-48": {
+     "superficie": 0.36,
+     "bajo": -1.43,
+     "capas": -2.27,
+     "forma": 0.37
+    },
+    "37-60": {
+     "superficie": -0.69,
+     "bajo": -1.22,
+     "capas": -2.35,
+     "forma": -0.45
+    },
+    "49-72": {
+     "superficie": -0.94,
+     "bajo": -1.5,
+     "capas": -2.71,
+     "forma": 0.17
+    },
+    "61-84": {
+     "superficie": -0.23,
+     "bajo": -0.89,
+     "capas": -2.06,
+     "forma": -0.45
+    },
+    "73-96": {
+     "superficie": -0.41,
+     "bajo": -0.79,
+     "capas": -1.39,
+     "forma": 0.9
+    },
+    "85-108": {
+     "superficie": -0.29,
+     "bajo": -1.44,
+     "capas": -2.0,
+     "forma": 0.81
+    },
+    "97-120": {
+     "superficie": 0.11,
+     "bajo": -0.39,
+     "capas": -1.52,
+     "forma": -0.64
+    },
+    "109-132": {
+     "superficie": 0.03,
+     "bajo": -0.6,
+     "capas": -1.03,
+     "forma": -0.16
+    },
+    "121-144": {
+     "superficie": -0.13,
+     "bajo": -1.45,
+     "capas": -0.77,
+     "forma": 0.53
+    },
+    "133-156": {
+     "superficie": 0.6,
+     "bajo": -0.86,
+     "capas": -0.62,
+     "forma": 0.26
+    },
+    "145-168": {
+     "superficie": 0.51,
+     "bajo": 0.19,
+     "capas": -1.42,
+     "forma": -1.28
+    },
+    "157-180": {
+     "superficie": -0.51,
+     "bajo": -0.8,
+     "capas": -1.9,
+     "forma": -1.01
+    },
+    "160-183": {
+     "superficie": -0.75,
+     "bajo": -0.71,
+     "capas": -1.96,
+     "forma": -1.09
+    }
+   }
+  }
+ }
+}

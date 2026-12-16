@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: En A, el piano no acompaña sin más: lleva el tema ornamentado con trinos y semicorcheas (c. 1-2, 5-7), mientras el violín canta notas largas por encima, y en los c. 9-12 los dos dialogan con un acorde en *f* de la mano derecha que contesta a un violín fragmentado en *p*. B es correcta pero cuadrada: el piano dobla la melodía en terceras o sextas paralelas (c. 1-8, 13-15) y los c. 9-12 repiten la misma fórmula de golpe en *f* y nota larga con regulador, una vez en mi y otra en re, sin desarrollarla. La cadencia de B (c. 15-16) es previsible, mientras que en A el bajo cromático (do sostenido en c. 3, 6 y 8) y el paso a mayor en los c. 13-14 dan a la frase un empuje armónico que B no tiene.
+Qué la decide: el reparto entre violín y piano de A, con diálogo y ornamentación propia, frente al doblado en paralelas y la fórmula repetida de B.
+¿Reconoces alguna?: ninguna (A suena a sonata clásica para violín y piano, al estilo de Haydn o Mozart, pero no la identifico)

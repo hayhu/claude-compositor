@@ -1,0 +1,155 @@
+# Plan de «Romanza «En vela»». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-13-romanza-en-vela/plan.toml
+
+[obra]
+titulo = "Romanza «En vela»"
+slug = "romanza-en-vela"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "la menor"
+compas = "3/4"
+tempo = 72
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.1
+compases_totales = 50               # 2,1 × 72 ÷ 3 = 50,4
+recurso_firma = "Pedal de dominante muy prolongado (8 compases de Mi grave) antes del regreso del tema, con la armonía y el violín subiendo encima"
+modo = "autonomo"
+
+[concepto]
+imagen = "Insomnio: pensamientos que giran"
+narrativa = """
+De noche, el piano da vueltas a un arpegio en ondas (Intro). El violín canta una romanza cuyo
+motivo es un giro: la nota, su vecina de arriba, la nota, su vecina de abajo, la nota. Una idea
+que no se va; cada frase intenta escapar con un salto y vuelve (A). El piano retoma la canción
+y la lleva a do mayor, como un rato de calma con el violín murmurando debajo (A repetida). Los
+pensamientos empiezan a dar vueltas de verdad: el giro rueda por un círculo de quintas, de re
+menor a do y a fa, sin llegar a ninguna parte (B). Entonces el bajo se queda clavado en un Mi
+grave, la noche que no acaba, y encima todo sube hasta el grito del violín (pedal, clímax). El
+tema vuelve en la cuerda grave del violín, con el piano girando por encima (A'). Al final todo
+se aquieta, pero el último giro queda sin cerrar: no hay sueño (coda).
+"""
+
+[motivo]
+# F5: candidato 1 de bocetos.ly (ver tematico.md).
+descripcion = "Giro: la nota en negra y una bordadura escrita en corcheas (superior, nota, sensible cromática, nota: Mi–Fa–Mi–Re♯–Mi); después, un salto que intenta salir (4.ª o 6.ª) y vuelve"
+ritmo = "negra – corchea corchea corchea corchea | blanca – negra"
+
+[climax]
+compas = 32                          # 32 / 50 = 64 %
+descripcion = """
+Sobre el pedal de dominante (Mi grave desde el c. 27), el violín sube por grados un giro cada
+compás (Mi5, La5, Si5, Do6, Mi6) mientras la armonía avanza encima del pedal (V, i64, V7,
+viio7/V, i64). En el c. 32, V7 con el Fa6 del violín como apoyatura (9.ª menor) que cae al Mi6;
+ff, acordes repetidos en corcheas en la m.d., la m.i. en trémolo de octavas sobre Mi;
+\\tempoOculto (allargando). Después, descenso en dos compases hacia A'.
+"""
+
+[[licencias]]
+compas = 30
+regla = "armonía frente al plan: el bajo no es el del acorde"
+justificacion = "Pedal de dominante (recurso firma): el viio7/V suena sobre el Mi del bajo, no sobre su Re♯."
+
+# ----------------------------------------------------------------------------
+# SECCIONES. F3 forma, F4 armonía y bajo, F6 textura. Modo autónomo: sin pausas.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: piano solo, el arpegio en ondas que gira; termina en la dominante"
+inicio = 1
+fin = 2
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 1
+armonia = "i | SC:V"
+# bajo: A | E
+melodia = "piano"
+textura = "m.d. en corcheas en ondas (La3–Do4–Mi4–Do4…), m.i. con el bajo en blanca con puntillo; pp"
+dinamica = "pp"
+
+[[secciones]]
+id = "A"
+funcion = "tema de la romanza: período de 8 (antecedente de 4 → SC; consecuente de 4 → CAI con la melodía en la 3.ª)"
+inicio = 3
+fin = 10
+tonalidad = "la menor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "i | iv6 | ii/o65 | SC:V | i | VI | iio6 V7 | CAI:i"
+# bajo: A F D E | A F | D E | A
+melodia = "violin"
+textura = "violín cantabile en la cuerda La (Si4–Do6); piano: la m.d. sigue con las ondas de corcheas en el registro medio (La3–Fa4), por debajo del violín; m.i. con el bajo en blanca con puntillo"
+dinamica = "p espressivo; mp en el culminante del consecuente (c. 8); p en la cadencia"
+
+[[secciones]]
+id = "A2"
+funcion = "repetición escrita y variada de A: el piano canta el tema y lo lleva a do mayor (III); el violín, debajo, con un contracanto en notas largas"
+inicio = 11
+fin = 18
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "i | iv6 | V7/III | III | VI | V65/III | V7/III | CAP:III"
+# bajo: A F G C | F B G C
+melodia = "piano"
+textura = "m.d. del piano con el tema (Do5–Re6); el violín en la cuerda Sol y Re con un contracanto de blancas y negras (Si3–Fa4), por debajo; m.i. en arpegios de corcheas en el grave (bajo y 5.ª)"
+dinamica = "mp; crescendo a mf hacia do mayor (c. 16); mp en la cadencia"
+
+[[secciones]]
+id = "B"
+funcion = "los pensamientos giran: el motivo en secuencia por un círculo de quintas (re menor, do mayor, fa mayor; dos eslabones y una ruptura que sube), y la 6.ª alemana lleva a la dominante"
+inicio = 19
+fin = 26
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 6
+sorpresa = "Ruptura de la secuencia: el tercer eslabón (c. 23) cambia de ritmo y de textura: el violín entra a tierra con un Do6 acentuado en blanca, f, y el piano deja la síncopa por un acorde lleno en el 1.er tiempo (revisado tras la crítica 2)"
+armonia = "V65/iv | iv | V65/III | III | V65/VI | VI | Al6 | Cad64 SC:V"
+# bajo: C♯ D | B C | E F | F E   (cada dominante secundaria en 1.ª inversión: el bajo gira por semitonos)
+melodia = "violin"
+textura = "violín con el giro deformado en corcheas continuas y síncopas (c. 19: silencio de corchea y negra sobre el pulso); piano: acordes sincopados en la m.d. y el bajo en negras en la m.i."
+dinamica = "mp; crescendo por eslabones; f en la ruptura (c. 23–24); diminuendo en la 6.ª alemana hasta p"
+
+[[secciones]]
+id = "Pedal"
+funcion = "retransición sobre un pedal de dominante de 8 compases (recurso firma): la armonía avanza encima, el violín sube giro a giro hasta el clímax (c. 32) y baja hacia A'"
+inicio = 27
+fin = 34
+tonalidad = "la menor"
+cadencia_final = "SC"
+tension = 9
+armonia = "V | i64 | V7 | viio7/V | i64 | V7 (clímax) | V7 | SC:V7"
+# bajo: E E E E E E E E   (pedal; en el c. 30 la armonía es viio7/V sobre Mi: ver licencias)
+melodia = "violin"
+textura = "m.i.: pedal de Mi en octavas (Mi1–Mi2) en negras que laten, trémolo de corcheas en el clímax; m.d.: acordes en corcheas que suben con el violín, siempre por debajo de él; violín: un giro por compás en c. 27–28, hemiolia en c. 29–30 (tres blancas Si5–Do6–Re♯6, con acordes de blanca en la m.d.), el c. 31 en semicorcheas (arpegio y escala que suben al Mi6; sin la oscilación Mi–Re♯, que recordaba a «Para Elisa») y el Fa6 del c. 32; descenso cantado en c. 33–34 (revisado tras la crítica 1)"
+dinamica = "p (c. 27) → crescendo de 5 compases → ff en el c. 32; f en el c. 33 (el giro, aún en la cima); diminuendo en el c. 34 hasta el mf de A'"
+
+[[secciones]]
+id = "A'"
+funcion = "regreso del tema transformado: el violín en la cuerda Sol, una 8.ª más grave; reharmonizado (N6 en el 5.º compás) y con el piano girando por encima; termina en CAP"
+inicio = 35
+fin = 42
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "i | iv6 | N6 | V7 | VI | iv6 | V7 | CAP:i"
+# bajo: A F D E | F F E | A
+melodia = "violin"
+textura = "violín en la cuerda Sol y Re (Sol♯3–Do5), sonoro; m.d. del piano con las ondas de corcheas por encima del violín (Do5–La5), como pensamientos que flotan; m.i. con el bajo en blanca con puntillo"
+dinamica = "mf (la cuerda Sol, intensa); diminuendo hacia p en la cadencia"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda sobre pedal de La: el giro se fragmenta y se aquieta; V7/iv e iv64 como sombras; tras la CAP, el último giro queda abierto en la 5.ª (Mi): no hay sueño"
+inicio = 43
+fin = 50
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 2
+armonia = "i | iv64 | i | V7/iv | iv64 | V7 | CAP:i | i"
+# bajo: A A A A A E A A   (pedal de tónica, interrumpido por la dominante del c. 48)
+melodia = "violin"
+textura = "m.i.: pedal de La en blancas con puntillo; m.d.: las ondas, ahora en negras, más lentas; violín con fragmentos del giro separados por silencios, pp; último compás: el giro solo, sin cerrar"
+dinamica = "p → pp morendo; \\tempoOculto en los dos últimos compases"

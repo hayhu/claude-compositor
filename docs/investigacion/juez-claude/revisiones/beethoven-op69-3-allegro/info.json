@@ -1,0 +1,12 @@
+{
+ "encargo": "rapido-brillante",
+ "id": "real:beethoven-op69-3-allegro",
+ "compases_cambiados": [
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "cambios": "Cambios: c. 9: el solista ya no mantiene el La2 ligado durante cinco compases. Sigue resolviendo la ligadura del c. 8 y luego sube por arpegio (Do#3–Mi3–La3–Si3–Do#4). Se mueve mientras el piano sostiene el La5 y se detiene cuando la melodía se activa, de modo que ambos se complementan rítmicamente. c. 10: el solista hace un contracanto en notas largas (Re4–La3–Sol#3) contra las corcheas del piano, y el Sol#3 aporta la tercera del acorde de E7 que el piano no tenía. En la m.i. se cambia el F3 por E3, lo que elimina el choque cromático con el La#5 de la melodía e iguala la armonía a la de los c. 6 y 14. c. 11: el solista dibuja un bajo descendente por grados (Mi3–Re3–Si2–Sol#2) que da a la dominante una conducción de voces clara y la deja en primera inversión, con mayor tensión hacia la tónica. c. 12: el solista resuelve en La2 y hace la cadencia con saltos de bajo (La2–Mi3–Si2–Mi2), lo que conduce con naturalidad al La2 del c. 13, donde el chelo retoma su propia línea.",
+ "intento": 1
+}

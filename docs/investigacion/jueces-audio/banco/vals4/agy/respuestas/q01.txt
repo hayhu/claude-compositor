@@ -1,0 +1,55 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve en compás ternario tipo vals para violín y piano (sonido de librería/MIDI limpio pero algo sintético). Forma: introducción de piano solo (00:00–00:06); sección A1 en modo menor (00:06–00:28) con dos frases de melodía melancólica y oscilante cuya cima local llega hacia 00:23–00:25, sostenida por un acompañamiento de vals en el piano con un bajo descendente con dirección clara (paso a paso/cromático); variación A1' en pizzicato (00:28–00:41) más ligera y juguetona sobre el mismo impulso armónico; puente con violín arco en notas largas y tensas (00:41–00:50); sección contrastante B (00:50–01:14) que cambia de tonalidad y pasa el piano a arpegios fluidos, pero aquí la melodía del violín resulta cuadrada y repetitiva, apoyada en notas tenidas seguidas de breves bordaduras simples y saltos algo rígidos; retransición de tensión sobre notas repetidas y acordes insistentes (01:15–01:25); regreso de A2 en menor (01:25–01:50), que en su segunda frase (01:38–01:50) cambia el cierre y asciende armónicamente para desembocar en una luminosa sección C en modo mayor (01:51–02:19), con registro agudo y acompañamiento más lleno donde llega el clímax principal hacia 02:08–02:12 tras dos arcos ascendentes; coda (02:19–02:55) con acordes staccato rítmicos en el piano (02:19–02:25), breve frase lírica final del violín (02:25–02:33), desaceleración cadencial del piano (02:33–02:40) y nota aguda sostenida del violín que se apaga lentamente (02:40–02:55). En producción, el timbre y la mezcla son nítidos pero artificiales en el vibrato del violín.",
+    "B": "Es la misma pieza, con idéntica producción, timbre, tempo, forma y acompañamiento que A, salvo por una diferencia compositiva clara en la melodía de la sección contrastante B (00:50–01:14). Introducción de piano solo (00:00–00:06); sección A1 en modo menor (00:06–00:28) con la misma melodía principal melancólica (cima local hacia 00:23–00:25) y bajo descendente direccional en el piano; variación en pizzicato (00:28–00:41); puente arco sostenido (00:41–00:50). En la sección contrastante B (00:50–01:14), sobre los mismos arpegios fluidos y la misma armonía que en A, el violín desarrolla una línea melódica mucho más elaborada, sinuosa y cantabile, enlazando los puntos estructurales con giros melódicos fluidos, notas de paso cromáticas y descensos escalares expresivos que hacen respirar la frase con naturalidad. A partir de la retransición tensa (01:15–01:25), vuelve a coincidir con A: regreso de A2 en menor (01:25–01:50) que gira hacia arriba para preparar la expansión al modo mayor (01:51–02:19), alcanzando el clímax en el registro agudo hacia 02:08–02:12, seguido de la coda con acordes staccato del piano (02:19–02:25), frase conclusiva del violín (02:25–02:33), cadencia reposada (02:33–02:40) y nota larga final desvaneciéndose (02:40–02:55)."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–00:50 — Idénticas en composición (notas, forma, acompañamiento) y en producción (timbre de violín/piano, mezcla y sala).",
+    "00:50–01:14 — Diferencia compositiva en la melodía del violín de la sección B (sobre los mismos arpegios y armonía del piano): A emplea motivos más esquemáticos, repetitivos y rígidos (notas largas con bordaduras simples de tres notas y saltos planos), mientras que B despliega una melodía más fluida, ornamentada y expresiva con giros melódicos y descensos cromáticos/escalares conectados.",
+    "01:15–02:55 — Idénticas de nuevo en composición y producción hasta el final."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:06–00:28 — Tema principal reconocible en vals menor sobre bajo descendente con dirección clara; cima local hacia 00:23–00:25.",
+      "00:28–00:41 — Contraste efectivo de textura y articulación al pasar el violín a pizzicato manteniendo el pulso armónico.",
+      "00:50–01:14 — Cambio de textura a arpegios en el piano, pero la línea del violín se siente rígida y repetitiva por insistir en celdas cortas de bordadura y saltos poco conectados.",
+      "01:25–01:50 — El regreso del tema A tiene sentido formal y en 01:47–01:50 redirige la armonía hacia el modo mayor.",
+      "01:51–02:19 — Clímax bien ganado en modo mayor y registro agudo, culminando hacia 02:08–02:12 antes del contraste rítmico staccato de la coda (02:19–02:25)."
+    ],
+    "B": [
+      "00:06–00:28 — Mismo tema principal memorable en menor con bajo descendente direccional y arco expresivo hasta 00:23–00:25.",
+      "00:28–00:41 — Misma variación en pizzicato que aporta ligereza y contraste de textura.",
+      "00:50–01:14 — La sección B gana notablemente en expresividad y flujo: el violín enlaza las notas estructurales con giros más ricos y líneas descendentes suaves sobre los arpegios del piano, evitando la rigidez de A.",
+      "01:15–01:50 — Retransición tensa y reexposición de A2 que desemboca orgánicamente en el cambio a modo mayor.",
+      "01:51–02:55 — Clímax luminoso en 02:08–02:12 bien preparado, seguido de la coda rítmica (02:19–02:25) y el cierre reposado en nota tenida (02:40–02:55)."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "B",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

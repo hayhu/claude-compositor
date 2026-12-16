@@ -1,0 +1,60 @@
+```json
+{
+  "descripcion": {
+    "A": "Dúo de violín y piano (con timbre de instrumentos virtuales/muestreados) de unos 3:20. Forma: lema introductorio breve (0:00–0:05); sección A viva y juguetona en modo menor (0:06–0:34); sección B lírica y cantabile en modo mayor (0:35–1:04); transición rápida (1:05–1:10); regreso del lema (1:11–1:15) y retorno desarrollado de A (1:15–2:16) con pasajes mucho más virtuosos, semicorcheas continuas y secuencias ascendentes; episodio contrastante C con ostinato de piano solo (2:17–2:31) y cantilena lenta del violín (2:31–2:55); y coda en presto (2:56–3:21) con acordes conclusivos (3:15–3:21). Melodía principal: en A (0:06) es una idea ágil, articulada y rítmica con giros rápidos y saltos que en su desarrollo alcanza una cima aguda brillante con trino/nota sostenida (1:57–2:01); en B (0:35) es una línea ligada y expansiva cuya cima llega hacia 0:54–0:59. Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica y cadencial (no queda fijo), y el acompañamiento cambia por sección: articulado y saltarín en A, arpegios fluidos en B, textura más densa e impulsiva en A', acordes percusivos secos en solitario en 2:17–2:31, acordes espaciados y solemnes en 2:31–2:55 y soporte motor en la coda. Contraste: real y estructural en ritmo, modo (menor/mayor), registro, articulación y textura entre A, B, el episodio C y la coda. Clímax: dos puntos culminantes bien preparados, uno virtuoso en 1:57–2:01 (preparado por secuencias ascendentes desde ~1:35) y otro dramático-expresivo en 2:43–2:55 (preparado por el corte abrupto y el pulso del piano en 2:17–2:31, con una nota aguda muy sostenida que estalla en la coda a las 2:56). Producción vs. composición: es la misma música que B, pero A suena más seca y cercana, con poca reverberación de sala, lo que deja más expuesto el timbre ligeramente sintético del violín en agudos y vibratos largos y hace que los cortes y el piano de 2:17–2:31 suenen más secos.",
+    "B": "Es exactamente la misma composición y ejecución musical que A (mismas notas, tiempos, articulaciones, forma y desarrollo de principio a fin, ~3:20): lema inicial (0:00–0:05), sección A ágil en menor (0:06–0:34), sección B lírica en mayor con cima en 0:54–0:59 (0:35–1:04), transición rápida (1:05–1:10), regreso del lema (1:11–1:15) y desarrollo virtuoso de A' con cima aguda en 1:57–2:01 y cascada descendente (2:02–2:16), episodio C con ostinato solo de piano (2:17–2:31) y cantilena lenta del violín culminando en una larga nota aguda sostenida (2:43–2:55), y coda presto final (2:56–3:21). El comportamiento de la melodía, el bajo con dirección armónica, los cambios de acompañamiento, los contrastes entre secciones y la preparación de ambos clímax son idénticos a los de A. Producción vs. composición: la única diferencia oída está en la producción y la acústica; B añade una reverberación de sala claramente mayor y más profundidad espacial, integrando mejor el violín y el piano en un mismo ambiente, suavizando la aspereza seca del violín en notas agudas y sostenidas y prolongando de forma más natural la cola sonora en pausas, acordes del piano y el final."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "0:00–0:05 — Mismas notas y fraseo, pero en B se oye una cola de reverberación de sala claramente más larga tras el corte inicial del violín (~0:04), mientras A suena seca y cercana.",
+    "0:35–1:04 — En la sección lírica B, la mayor reverberación de la grabación B redondea y suaviza el timbre del violín y lo funde más con los arpegios del piano; en A el violín suena más frontal y ligeramente sintético.",
+    "1:35–2:16 — En los pasajes virtuosos rápidos y la cima aguda (1:57–2:01), A conserva un ataque más seco y directo, mientras B envuelve la textura en mayor resonancia espacial.",
+    "2:17–2:31 — En el ostinato solo de piano, A suena muy seca y percusiva entre acordes; en B cada acorde tiene un halo reverberante evidente de sala.",
+    "2:43–2:55 — En la nota larga sostenida del violín, el ambiente de B suaviza el carácter directo del vibrato sintético, más expuesto en A.",
+    "3:15–3:21 — En los acordes finales, B mantiene una caída reverberante más amplia y natural que el corte más seco de A."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "0:00–0:05 — Lema introductorio del violín respondido por acordes de piano; caída acústica seca en la pausa.",
+      "0:06–0:34 — Tema principal A, ágil y rítmico en menor, con bajo del piano móvil y acompañamiento articulado.",
+      "0:35–1:04 — Sección B contrastante en mayor, melodía cantabile sobre arpegios fluidos, alcanzando su cima lírica en 0:54–0:59.",
+      "1:11–2:16 — Retorno del lema y desarrollo virtuoso de A' con secuencias ascendentes (desde ~1:35) hasta el clímax agudo de 1:57–2:01.",
+      "2:17–2:55 — Corte brusco hacia ostinato seco de piano solo (2:17–2:31), seguido de cantilena lenta del violín que culmina en una nota aguda tenida y vibrante (2:43–2:55).",
+      "2:56–3:21 — Coda en presto con pasajes rápidos de violín y cierre enfático en 3:15–3:21 con poca cola de sala."
+    ],
+    "B": [
+      "0:00–0:05 — Mismo lema introductorio exacto que A, pero con reverberación de sala perceptible tras el primer gesto (~0:04).",
+      "0:06–0:34 — Mismo tema principal A en menor con igual ritmo, melodía y conducción del bajo, en un plano espacial ligeramente más retrasado.",
+      "0:35–1:04 — Misma sección B lírica en mayor con cima en 0:54–0:59; el timbre del violín suena más cálido y empastado con el piano gracias a la sala.",
+      "1:11–2:16 — Mismo retorno del lema y desarrollo virtuoso hasta el pico agudo de 1:57–2:01, con mayor resonancia ambiental.",
+      "2:17–2:55 — Mismo ostinato de piano solo (2:17–2:31, ahora con clara resonancia de sala) y misma cantilena con nota larga sostenida (2:43–2:55) mejor arropada por la acústica.",
+      "2:56–3:21 — Misma coda presto y acordes finales (3:15–3:21) con decaimiento reverberante más prolongado."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 4
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}
+```

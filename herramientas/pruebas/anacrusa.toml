@@ -1,0 +1,18 @@
+# Plan de anacrusa.ly (prueba de la anacrusa como c. 0): solo lo que usa el analizador.
+[obra]
+titulo = "Anacrusa"
+tonalidad = "do mayor"
+compas = "4/4"
+tempo = 100
+unidad_tempo = "4"
+anacrusa = true
+compases_totales = 4
+
+[[secciones]]
+id = "A"
+inicio = 0
+fin = 4
+tonalidad = "do mayor"
+tension = 3
+melodia = "violin"
+armonia = "V | I | IV | V7 | CAP:I"

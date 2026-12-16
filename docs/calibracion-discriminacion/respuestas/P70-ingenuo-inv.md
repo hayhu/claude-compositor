@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B tiene una línea de violín que respira y va a algún sitio: la célula descendente con giro (c. 3–6), su secuencia (c. 7–10), el ascenso escalonado hacia B5 (c. 14–16), el paso a re mayor con cadencia (c. 19–26) y una cima en f bien guardada (c. 27) antes de bajar a B4 (c. 30–32), con introducción y coda del piano. A, en cambio, repite la misma plantilla rítmica en cada frase de cuatro compases (2·1·1 / 1½·½·2 / 1·1·1·1 / 2·2 en c. 1–4, 5–8, 9–12…), y su clímax (c. 17) no es más que el tema de c. 1 una octava más arriba. Además, el piano de A se limita a acordes en blancas sobre redondas (c. 1–32), y el violonchelo llega a bajar por debajo del bajo (c. 29, F#2 frente a A2): suena a coral armonizado, no a pieza de concierto, aunque también el arpegio del piano de B es mecánico (todos los compases iguales).
+Qué la decide: la forma melódica de B (secuencia, modulación, cima reservada en c. 27) frente a la cuadratura rítmica y el acompañamiento en bloques de A.
+¿Reconoces alguna?: ninguna

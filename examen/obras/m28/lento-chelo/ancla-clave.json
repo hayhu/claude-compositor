@@ -1,0 +1,130 @@
+{
+ "p01/o1": {
+  "grupo": "lento-6-8-menor",
+  "A": "tema-c",
+  "B": "schubert-d774",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p01/o2": {
+  "grupo": "lento-6-8-menor",
+  "A": "schubert-d774",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p02/o1": {
+  "grupo": "lento-6-8-menor",
+  "A": "tema-c",
+  "B": "bach-bwv1031-2",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -10,
+    -17
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p02/o2": {
+  "grupo": "lento-6-8-menor",
+  "A": "bach-bwv1031-2",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -10,
+    -17
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p03/o1": {
+  "grupo": "lento-6-8-menor",
+  "A": "tema-a",
+  "B": "bach-bwv1031-2",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -10,
+    -17
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p03/o2": {
+  "grupo": "lento-6-8-menor",
+  "A": "bach-bwv1031-2",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -10,
+    -17
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p04/o1": {
+  "grupo": "lento-6-8-menor",
+  "A": "tema-a",
+  "B": "schubert-d774",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p04/o2": {
+  "grupo": "lento-6-8-menor",
+  "A": "schubert-d774",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ }
+}

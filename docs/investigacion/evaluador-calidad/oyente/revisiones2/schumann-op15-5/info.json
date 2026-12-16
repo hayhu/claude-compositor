@@ -1,0 +1,11 @@
+{
+ "id": "schumann-op15-5",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "22",
+  "23",
+  "24"
+ ],
+ "cambios": "Cambios: c. 22: la melodía desciende por grados (F#5–E5–D5–B4) y resuelve la séptima G5 del c. 21 en F#5. La línea cromática del bajo (D–E–F–F#), que no tenía rumbo, se sustituye por D–G (I–IV). Así el final arranca en una tónica firme. c. 23: se elimina el choque del Bb del bajo contra A4/D4. El bajo pasa a ser E–G–G# (ii → V7/V) y conduce por semitono al A del c. 24. La melodía retoma el contorno del motivo de los c. 7 y 15 (G4–B4–E5–D5) con una armonización nueva, y la séptima D5 se mantiene como nota común en la cuarta del 6/4 cadencial. c. 24: se corrigen las voces que no sumaban el compás. La voz superior de la m.d. pasa de ¾ a 2 y queda alineada con la voz interior, con el D4 final sostenido. La voz superior de la m.i. pasa de 1½ a 2 y termina en D3, lo que da a la cadencia I6/4–V7–I una tónica final en octava.",
+ "intento": 1
+}

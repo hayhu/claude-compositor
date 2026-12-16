@@ -1,0 +1,58 @@
+```json
+{
+  "descripcion": {
+    "A": "1. Forma: pieza de piano solo en modo menor y compás ternario/compuesto rápido, con una estructura alternante muy literal A–A–B–A–B: exposición de A (00:00–00:16), repetición prácticamente idéntica de A (00:16–00:32), sección B (00:32–00:55, formada por dos semiciclos casi iguales que rematan con una escala rápida descendente en 00:53–00:55), regreso de A (00:55–01:11) casi sin cambios ni desarrollo, y regreso prácticamente literal de B (01:11–01:34) que corta de forma abrupta justo tras la misma escala de transición, sin una cadencia conclusiva real. 2. Melodía principal: flujo motorizado e ininterrumpido de figuraciones rápidas en la mano derecha a partir de un motivo anacrúsico y giros secuenciales en registro medio-agudo; no dibuja una melodía cantable con una cima única memorable, sino picos locales repetidos (hacia 00:05, 00:21, 00:59 y el arranque de los descensos en 00:53 y 01:32). 3. Bajo y acompañamiento: la mano izquierda mantiene un patrón constante de bajo y acordes/arpegios sobre el pulso; el bajo se mueve con progresiones armónicas funcionales claras pero mecánicas y previsibles, y en B (00:32 y 01:11) solo abre ligeramente el arpegio sin alterar el motor rítmico. 4. Contraste entre secciones: escaso; B introduce un giro armónico algo más luminoso (hacia el relativo mayor) y una figuración ligeramente más arpegiada, pero el tempo, la textura, la densidad rítmica, el registro y la dinámica permanecen casi constantes. 5. Clímax: inexistente; no hay una cima preparada ni ganada, sino una meseta dinámica y expresiva uniforme de principio a fin. Composición frente a producción: compositivamente resulta muy repetitiva y de tipo bucle; en producción, el sonido de piano digital/MIDI es limpio, claro y equilibrado, aunque rígido en el ritmo, plano en dinámicas y con acústica seca.",
+    "B": "1. Forma: obra para violín y piano con forma ternaria clara y bien articulada (Intro – A – interludio – puente – B – A'). Abre una introducción de piano solo en modo menor y tempo moderado-lento (00:00–00:09); entra el violín con la sección A en dos frases líricas (00:09–00:23 y 00:23–00:37); sigue un interludio de piano solo con acordes marcados (00:37–00:44) y una continuación/puente del violín (00:44–01:00) que reposa en una nota tenida pivote (00:58–01:01); modula a una extensa sección central B en modo mayor luminoso (01:01–01:46); y regresa el tema A en el tono menor original (01:46–02:14). Al volver en 01:46 se omite la introducción pianística y el violín entra directamente desde la tensa retransición, recorriendo de nuevo ambas frases hasta el cierre sobre el segundo ascenso hacia 02:13. 2. Melodía principal: línea de violín muy lírica, vocal y recordable, basada en una nota larga inicial seguida de inflexiones expresivas descendentes y saltos amplios; alcanza cimas locales en la segunda frase de A (00:31–00:35) y el puente (00:51–00:54), y despliega en B un tema cantabile de largo aliento cuya cima principal llega en 01:35–01:42. 3. Bajo y acompañamiento: el bajo del piano camina con clara dirección armónica (descensos y cadencias firmes en 00:00–00:09 y peso acórdico en 00:37–00:44), y el acompañamiento se transforma por completo entre secciones: acordes solemnes y medidos en A (00:00–00:37), acordes separados y enfáticos en el interludio (00:37–00:44), amplios arpegios fluidos en B (01:01–01:46) y regreso al soporte acórdico en 01:46. 4. Contraste entre secciones: contraste real y profundo en modo y tonalidad (menor melancólico en A frente a mayor cálido y lejano en B desde 01:01), textura (acordes contenidos frente a arpegios continuos), fraseo (motivos suspirantes frente a arcos largos) y registro (descenso al registro grave-cálido del violín en 01:16–01:26 antes de elevarse). 5. Clímax: claramente preparado y ganado en 01:33–01:42; tras abrir B con calma (01:01) y recoger tensión desde el registro grave (01:16–01:26), el violín asciende en oleadas sobre arpegios más intensos y armonías crecientemente tensas, desembocando en un giro dramático (01:42–01:46) que prepara la vuelta a A. Composición frente a producción: compositivamente destaca por su melodía, coherencia y arco dramático; en producción, en cambio, el violín suena claramente sintético/MIDI (vibrato rígido, ataque artificial y timbre nasal) junto a un piano muestreado seco, aunque la mezcla mantiene un balance claro entre ambos instrumentos."
+  },
+  "misma_musica": false,
+  "diferencias_oidas": [
+    "00:00 — Instrumentación, carácter y metro completamente distintos: A es piano solo en compás ternario/compuesto rápido y motorizado; B abre con piano solo en acordes graves y pausados para dar paso a un violín solista en 00:09.",
+    "00:16–00:32 vs 00:09–00:44 — A repite literalmente su sección inicial sin variación; B articula dos frases líricas con arco ascendente (00:09–00:37) separadas por un interludio enfático de piano solo (00:37–00:44).",
+    "00:32 vs 01:01 — El contraste central en A es mínimo (mismo pulso y textura, ligero giro armónico); en B hay una modulación preparada por nota pivote (00:58–01:01) hacia un modo mayor luminoso con cambio total a arpegios fluidos y fraseo cantabile.",
+    "00:55–01:34 vs 01:33–02:14 — A regresa literalmente a A y luego a B sin clímax y corta de manera abrupta tras la escala descendente; B construye un clímax gradual (01:33–01:42), enlaza mediante retransición dramática (01:42–01:46) y retoma A sin la introducción.",
+    "00:00–02:14 — Diferencia de producción inversa a la composición: el piano digital de A resulta más limpio y menos artificial que el violín sintético/MIDI de B, pese a que B es muy superior en escritura musical."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 2,
+      "coherencia_formal": 2,
+      "contraste": 2,
+      "climax": 1,
+      "expresividad": 2,
+      "interes_sostenido": 2
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 5,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:16 — Figuraciones rápidas constantes en modo menor sin pausas ni línea cantabile diferenciada.",
+      "00:16–00:32 — Repetición prácticamente literal de la primera sección, con idéntica textura y dinámica.",
+      "00:32–00:55 — Sección B con cambio armónico moderado pero mismo motor rítmico y densidad; cierra con escala descendente en 00:53–00:55.",
+      "00:55–01:11 — Regreso de A sin transformación ni sensación de llegada tras un desarrollo.",
+      "01:11–01:34 — Repetición literal de B que termina abruptamente tras el mismo giro descendente sin cadencia final asentada."
+    ],
+    "B": [
+      "00:00–00:09 — Introducción pianística con bajo dirigido que establece el carácter grave y la tonalidad menor.",
+      "00:09–00:37 — Tema principal de violín muy expresivo y memorable, con respiración clara y pico lírico en la segunda frase (00:31–00:35).",
+      "00:37–00:44 — Interludio de piano solo con acordes pesados que aporta puntuación estructural y espacio.",
+      "00:58–01:01 — Nota tenida pivote del violín que enlaza orgánicamente con la sección B en modo mayor luminoso y arpegios fluidos.",
+      "01:16–01:42 — Preparación del clímax desde el registro grave del violín (01:16–01:26) hasta una cima intensa y tensa (01:33–01:42).",
+      "01:42–02:14 — Retransición dramática (01:42–01:46) hacia el regreso directo de A en menor (sin repetir la intro), cerrando tras la segunda frase hacia 02:13."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 2
+  },
+  "mejor_composicion": "B",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}
+```

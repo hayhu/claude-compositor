@@ -1,0 +1,54 @@
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano en forma ternaria ABA' (~01:42). 1) Forma: introducción de piano solo en modo menor (00:00–00:07); sección A en menor (00:07–00:46) con dos frases del tema (00:07–00:15 y 00:15–00:24), un interludio de piano solo (00:24–00:31) y una continuación apasionada (00:31–00:46); sección B contrastante en modo mayor (00:46–01:25) articulada en frase aguda/media (00:46–00:59), respuesta en el registro grave (00:59–01:10) y ascenso hacia el clímax con retransición cromática (01:10–01:25); reexposición abreviada A' (01:25–01:42) donde vuelve el tema inicial pero se omiten el interludio y la continuación, cerrando de forma algo abrupta sin coda. 2) Melodía principal: motivo melancólico basado en una oscilación de dos notas que gira hacia una inflexión cromática expresiva; tiene una primera cima en 00:20 y una cima más alta en 00:38–00:41. 3) Bajo y acompañamiento: en A el piano lleva un acompañamiento cordal articulado con bajo que camina con dirección armónica clara (y cuatro gestos descendentes destacados en 00:24–00:31); en B cambia por completo a arpegios fluidos continuos que sostienen una progresión amplia. 4) Contraste: cambio real en 00:46 de menor a mayor (enlazado por una nota tenida pivote en 00:43–00:46), de textura rítmica articulada a arpegios líquidos, y de registro (bajada cálida al grave en 00:59–01:10); en B el violín despliega curvas fluidas con notas de paso y breves pasajes escalísticos ornamentados (00:49–00:58 y 01:02–01:09). 5) Clímax: la cima central llega en 01:18–01:20 sobre una nota aguda sostenida, preparada por un ascenso progresivo desde 01:10 y seguida por una retransición tensa con giro rápido del violín (01:23–01:25). Producción: realización claramente muestreada/MIDI, limpia y bien equilibrada, pero con vibrato sintético en el violín y piano algo rígido.",
+    "B": "Misma pieza, misma forma ABA' (~01:42), mismo plan tonal, mismo acompañamiento de piano y exactamente la misma producción/sonido virtual que A, pero con una diferencia compositiva clara en la línea del violín de la sección central B (00:46–01:18). 1) Forma: idéntica a A — introducción de piano (00:00–00:07), sección A con interludio de piano (00:24–00:31) y continuación hasta la nota pivote (00:43–00:46), sección B en modo mayor (00:46–01:25) y reexposición abreviada A' (01:25–01:42) con el mismo cierre algo seco. 2) Melodía principal: idéntica a A en 00:07–00:46 (cimas en 00:20 y 00:38–00:41) y en la reexposición (01:25–01:42). 3) Bajo y acompañamiento: idénticos a A en toda la obra (acordes articulados con bajo direccional en A/A'; arpegios fluidos continuos en B). 4) Contraste: mantiene el mismo contraste estructural de tonalidad, textura arpegiada y cambio al registro grave (00:59–01:10), pero en 00:46–01:18 el violín simplifica drásticamente el dibujo melódico de A: sustituye las curvas fluidas y pasos escalísticos por notas largas repetidas y saltos desnudos (00:49–00:58, 01:02–01:09 y 01:10–01:18), lo que resta impulso y flexibilidad a la frase. 5) Clímax: llega en el mismo punto (01:18–01:20) con la misma armonía y retransición (01:20–01:25, incluyendo el giro rápido en 01:23–01:25), aunque la nota tenida del clímax destaca menos al venir de una sección ya dominada por valores largos. Producción: idéntica a A, con el mismo timbre muestreado que en las notas largas de B acentúa aún más la rigidez del vibrato."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:46–00:59 — Misma armonía y arpegios de piano, pero en A el violín elabora la melodía con giros fluidos y breves ascensos escalísticos ornamentales, mientras que en B se reduce a notas largas repetidas y saltos directos más estáticos.",
+    "00:59–01:10 — En la respuesta en el registro grave, A mantiene el movimiento melódico fluido y curvas de paso (01:02–01:09), mientras que B vuelve a simplificar la línea a valores sostenidos y saltos desnudos.",
+    "01:10–01:18 — En la preparación del clímax, A conserva mayor movilidad melódica que contrasta con la llegada a la nota tenida de 01:18–01:20; B avanza con valores más llanos y sostenidos, haciendo que el giro ágil de la retransición (01:23–01:25, idéntico en ambas) aparezca más de golpe.",
+    "00:00–00:46 y 01:20–01:42 — Sin diferencias audibles ni en notas ni en mezcla/producción."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 3,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:07–00:24 — Tema principal nítido y recordable sobre acompañamiento articulado con bajo direccional; primera cima en 00:20.",
+      "00:24–00:46 — Interludio de piano en cuatro gestos descendentes que abre paso a la continuación apasionada (cima local en 00:38–00:41) y a la nota pivote de 00:43–00:46.",
+      "00:46–01:10 — Contraste real de tonalidad mayor y arpegios fluidos; el violín respira con giros escalísticos idiomáticos tanto en registro medio-agudo (00:49–00:58) como en el grave (01:02–01:09).",
+      "01:10–01:25 — Ascenso bien propulsado hasta el clímax en 01:18–01:20 y retransición orgánica con giro rápido (01:23–01:25) hacia A'.",
+      "01:25–01:42 — Reexposición clara pero abreviada y con final algo brusco sin coda."
+    ],
+    "B": [
+      "00:07–00:46 — Exposición, interludio y continuación idénticos a A, conservando el mismo tema memorable y arco inicial.",
+      "00:49–00:58 — Simplificación de la melodía en notas largas repetidas y saltos desnudos; pierde fluidez y carácter cantabile frente a A.",
+      "01:02–01:09 — En el registro grave reaparece la misma escritura rítmicamente rígida, restando impulso a la sección central.",
+      "01:10–01:25 — La llegada al clímax (01:18–01:20) tiene menos relieve rítmico por la acumulación previa de notas largas, y el adorno ágil en 01:23–01:25 encaja de forma menos natural con el resto de B.",
+      "01:25–01:42 — Misma reexposición abreviada y final algo abrupto que A."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

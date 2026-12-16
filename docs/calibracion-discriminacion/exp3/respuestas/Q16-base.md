@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B canta como un nocturno de verdad. La melodía respira con puntillos y bordaduras (D5 ¾ · Eb5 ¼ en c. 1 y c. 9, la subida a Bb5 en c. 14), y la mano izquierda abre el arpegio desde Bb1/F1 con un bajo sonoro y amplio (c. 1-8). La de A, en cambio, se apiña en el registro tenor (Bb2-F4) y deja la melodía en notas largas y rígidas (c. 1-7). La coda de B (c. 18-21) mantiene un F4 pedal en la voz interior con bordaduras cromáticas en terceras sobre Bb1-F2, que es escritura idiomática y expresiva. La coda de A, en los mismos compases, se reduce a escalas cromáticas mecánicas sobre D4 y a un ostinato de séptimas disminuidas repetido sin cambios (c. 18-21). B también construye mejor el clímax: crece de c. 13 a c. 14 con f y se resuelve en c. 15-17, mientras que A llega a esa zona con la línea plana (c. 13-15).
+Qué la decide: el oficio de la escritura pianística (bajo amplio, melodía ornamentada, coda con pedal interior) frente al relleno cromático mecánico de A.
+¿Reconoces alguna?: B, con dudas: parece un nocturno de John Field en si bemol mayor en 12/8 (quizá el n.º 5); A parece una versión simplificada o una imitación de la misma pieza.

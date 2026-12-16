@@ -1,0 +1,98 @@
+{
+ "q1/p1": {
+  "A": "F3-bajo-clavado",
+  "B": "original",
+  "variante": "F3-bajo-clavado"
+ },
+ "q1/p2": {
+  "A": "original",
+  "B": "F3-bajo-clavado",
+  "variante": "F3-bajo-clavado"
+ },
+ "q2/p1": {
+  "A": "original",
+  "B": "F5-acomp-arpegiado",
+  "variante": "F5-acomp-arpegiado"
+ },
+ "q2/p2": {
+  "A": "F5-acomp-arpegiado",
+  "B": "original",
+  "variante": "F5-acomp-arpegiado"
+ },
+ "q3/p1": {
+  "A": "original",
+  "B": "F4-b-ritmo-de-a",
+  "variante": "F4-b-ritmo-de-a"
+ },
+ "q3/p2": {
+  "A": "F4-b-ritmo-de-a",
+  "B": "original",
+  "variante": "F4-b-ritmo-de-a"
+ },
+ "q4/p1": {
+  "A": "S1-transporte",
+  "B": "original",
+  "variante": "S1-transporte"
+ },
+ "q4/p2": {
+  "A": "original",
+  "B": "S1-transporte",
+  "variante": "S1-transporte"
+ },
+ "q5/p1": {
+  "A": "F1-regresos-literales",
+  "B": "original",
+  "variante": "F1-regresos-literales"
+ },
+ "q5/p2": {
+  "A": "original",
+  "B": "F1-regresos-literales",
+  "variante": "F1-regresos-literales"
+ },
+ "q6/p1": {
+  "A": "original",
+  "B": "S2-ligaduras-partidas",
+  "variante": "S2-ligaduras-partidas"
+ },
+ "q6/p2": {
+  "A": "S2-ligaduras-partidas",
+  "B": "original",
+  "variante": "S2-ligaduras-partidas"
+ },
+ "q7/p1": {
+  "A": "F3-bajo-clavado+S2-ligaduras-partidas",
+  "B": "original",
+  "variante": "F3-bajo-clavado+S2-ligaduras-partidas"
+ },
+ "q7/p2": {
+  "A": "original",
+  "B": "F3-bajo-clavado+S2-ligaduras-partidas",
+  "variante": "F3-bajo-clavado+S2-ligaduras-partidas"
+ },
+ "q8/p1": {
+  "A": "original",
+  "B": "F2-climax-plano",
+  "variante": "F2-climax-plano"
+ },
+ "q8/p2": {
+  "A": "F2-climax-plano",
+  "B": "original",
+  "variante": "F2-climax-plano"
+ },
+ "q9/p1": {
+  "A": "F1-regresos-literales+S1-transporte",
+  "B": "original",
+  "variante": "F1-regresos-literales+S1-transporte"
+ },
+ "q9/p2": {
+  "A": "original",
+  "B": "F1-regresos-literales+S1-transporte",
+  "variante": "F1-regresos-literales+S1-transporte"
+ },
+ "q10/p1": {
+  "A": "F2-climax-plano",
+  "B": "original",
+  "variante": "F2-climax-plano",
+  "tercer_juicio": true
+ }
+}

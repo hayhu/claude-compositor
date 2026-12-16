@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A expone un tema cuadrado de 8 compases (c. 3–10) cuya célula de grupeto (fa#–sol–fa#–mi#–fa#) lo genera todo: el piano lo retoma en c. 11–18 con la violín como contracanto grave y modula a Re, y el clímax sale de esa misma célula en secuencia ascendente sobre un pedal de dominante de 8 compases (c. 27–34, sexta alemana en c. 25, cima sol6 ff en c. 32). El regreso (c. 35–42) conserva la melodía a la octava baja, añade un color napolitano en c. 37 y cierra en 1̂ (c. 42), y la coda (c. 43–50) liquida la cabeza sobre un pedal de tónica, sin novedades. B tiene una línea larga y bonita (c. 3–10 sube de sol4 a sol5) y un arco expresivo de menor a mayor con el tema en el piano (c. 32–41), pero el tema no vuelve antes del contraste, el centro es una escalera cromática de una sola fórmula (c. 20–26), la cesura de c. 27 corta en seco, y cambia tres veces de tempo con un piano de «chun-chún» en contratiempos (c. 3–10, 36–41).
+Qué la decide: la economía y la coherencia de A (una sola célula que hace tema, diálogo, clímax preparado y coda) frente a un B más episódico.
+¿Reconoces alguna?: ninguna

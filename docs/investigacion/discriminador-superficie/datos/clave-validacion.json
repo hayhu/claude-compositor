@@ -1,0 +1,402 @@
+{
+ "PV01": {
+  "codigo": "PV01",
+  "original": "haydn-op76-2-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.125,
+  "tonalidad": "re mayor",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "moderado",
+  "informado": false
+ },
+ "PV02": {
+  "codigo": "PV02",
+  "original": "beethoven-op49-1-1",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": 0.0,
+  "tonalidad": "sol menor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": false
+ },
+ "PV03": {
+  "codigo": "PV03",
+  "original": "schumann-op68-26",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.25,
+  "tonalidad": "fa mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": false
+ },
+ "PV04": {
+  "codigo": "PV04",
+  "original": "beethoven-op59-3-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "la menor",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "lento",
+  "informado": false
+ },
+ "PV05": {
+  "codigo": "PV05",
+  "original": "handel-hwv370-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "fa mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": false
+ },
+ "PV06": {
+  "codigo": "PV06",
+  "original": "beethoven-op18-4-3",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.25,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "moderado",
+  "informado": false
+ },
+ "PV07": {
+  "codigo": "PV07",
+  "original": "mozart-k387-3",
+  "compases": [
+   1,
+   18
+  ],
+  "n_compases": 18,
+  "anacrusa": 0.25,
+  "tonalidad": "do mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "lento",
+  "informado": false
+ },
+ "PV08": {
+  "codigo": "PV08",
+  "original": "mozart-k478-2",
+  "compases": [
+   9,
+   40
+  ],
+  "n_compases": 32,
+  "anacrusa": 0.0,
+  "tonalidad": "si bemol mayor",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": false
+ },
+ "PV09": {
+  "codigo": "PV09",
+  "original": "handel-hwv361-4",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "la mayor",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido",
+  "informado": false
+ },
+ "PV10": {
+  "codigo": "PV10",
+  "original": "mozart-k379-allegro",
+  "compases": [
+   62,
+   77
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "sol menor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido",
+  "informado": false
+ },
+ "PV11": {
+  "codigo": "PV11",
+  "original": "schumann-op68-18",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "do mayor",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado",
+  "informado": false
+ },
+ "PV12": {
+  "codigo": "PV12",
+  "original": "mendelssohn-op85-1",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": 0.0,
+  "tonalidad": "fa mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": false
+ },
+ "PI01": {
+  "codigo": "PI01",
+  "original": "beethoven-op18-4-3",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.25,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "moderado",
+  "informado": true
+ },
+ "PI02": {
+  "codigo": "PI02",
+  "original": "haydn-op76-2-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.125,
+  "tonalidad": "re mayor",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "moderado",
+  "informado": true
+ },
+ "PI03": {
+  "codigo": "PI03",
+  "original": "mozart-k387-3",
+  "compases": [
+   1,
+   18
+  ],
+  "n_compases": 18,
+  "anacrusa": 0.25,
+  "tonalidad": "do mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "lento",
+  "informado": true
+ },
+ "PI04": {
+  "codigo": "PI04",
+  "original": "beethoven-op59-3-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "la menor",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "lento",
+  "informado": true
+ },
+ "PI05": {
+  "codigo": "PI05",
+  "original": "handel-hwv361-4",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "la mayor",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido",
+  "informado": true
+ },
+ "PI06": {
+  "codigo": "PI06",
+  "original": "mendelssohn-op85-1",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": 0.0,
+  "tonalidad": "fa mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": true
+ },
+ "PI07": {
+  "codigo": "PI07",
+  "original": "handel-hwv370-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "fa mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": true
+ },
+ "PI08": {
+  "codigo": "PI08",
+  "original": "mozart-k478-2",
+  "compases": [
+   9,
+   40
+  ],
+  "n_compases": 32,
+  "anacrusa": 0.0,
+  "tonalidad": "si bemol mayor",
+  "pulso": "4.",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento",
+  "informado": true
+ }
+}

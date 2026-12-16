@@ -1,0 +1,100 @@
+pares: 29 de entrenamiento, 9 de validación, 10 de cuerda
+pesos: {"proximidad": {"prox": -0.122, "unisono": -1.204}, "schellenberg": {"prox": -0.273, "unisono": -1.232, "reversal": 0.25}, "larson": {"G": -0.015, "M": 1.3, "I": 1.086, "estable": 1.13}, "larson+proximidad": {"prox": -0.249, "unisono": -1.802, "G": 0.04, "M": -0.007, "I": 0.446, "estable": 1.415}, "todo": {"prox": -0.217, "unisono": -1.793, "G": 0.046, "M": 0.002, "I": 0.68, "reversal": 0.472, "estable": 1.461}}
+
+medida                               M       P   M>P   M<P       p | val M>P/M<P  p     | cuerda  | resid M>P p    R2base
+arpegio_cadenas                  0.022   0.153     7    22   0.000 |   1/8    0.033 |  5/5   |  19/29   0.541 0.844
+arpegio_compuesto                0.500   0.600     8    11   0.315 |   2/4    0.344 |  3/5   |   9/19   0.319 0.391
+bits_larson                      4.229   4.316     9    20   0.103 |   1/8    0.008 |  2/8   |  12/29   0.495 0.657
+bits_larson+proximidad           3.681   3.517    21     8   0.002 |   4/5    0.403 |  8/2   |  13/29   0.700 0.869
+bits_proximidad                  4.278   4.129    24     5   0.000 |   7/2    0.068 |  9/1   |  14/29   0.758 0.925
+bits_schellenberg                3.946   3.820    22     7   0.001 |   5/4    0.160 |  9/1   |  15/29   0.498 0.842
+bits_todo                        3.643   3.575    17    12   0.031 |   5/4    0.521 |  6/4   |  15/29   0.900 0.759
+cambios_corriente_por_nota       0.279   0.337     9    20   0.065 |   0/9    0.004 |  2/8   |  11/29   0.065 0.778
+cima_por_grado                   0.000   0.000     5     9   0.424 |   1/2    1.000 |  1/4   |   9/29   0.100 0.299
+cimas_grado_o_igual              0.500   0.529    11    17   0.407 |   3/6    0.136 |  4/5   |  13/29   0.589 0.044
+cimas_por_compas                 0.889   1.167     8    18   0.022 |   1/8    0.017 |  1/8   |  11/29   0.258 0.441
+cimas_por_grado                  0.333   0.364    15    13   0.884 |   3/6    0.091 |  3/6   |  16/29   0.783 0.278
+corrientes_por_grado             0.841   0.720    18    11   0.010 |   8/1    0.018 |  5/5   |  10/29   0.468 0.752
+dur_triada_tonica                0.583   0.547    21     8   0.017 |   8/1    0.009 |  9/1   |  18/29   0.757 0.284
+entropia_clases_dur              2.917   2.965     9    20   0.003 |   3/6    0.074 |  2/8   |  11/29   0.204 0.337
+fuertes_nota_dominante           0.312   0.278    17     8   0.044 |   4/5    0.837 |  5/4   |  18/29   0.440 0.067
+fuertes_por_grado                0.429   0.304    21     8   0.027 |   3/5    0.374 |  8/2   |  16/29   0.641 0.052
+fuertes_por_grado_octava         0.474   0.391    21     5   0.002 |   3/4    0.592 |  8/2   |  16/29   0.331 0.083
+fuertes_zug                      1.000   1.143    13    12   0.915 |   2/4    0.126 |  5/4   |  13/29   0.979 0.065
+fuerzas_ganancia                 0.554   0.623    15    14   0.354 |   5/4    0.233 |  7/3   |  14/29   0.563 0.768
+ganancia_dos_corrientes          0.234   0.245    17    12   0.232 |   3/6    0.119 |  6/4   |  12/29   0.402 0.838
+gravedad                         0.536   0.552    11    18   0.078 |   3/6    0.122 |  4/6   |  16/29   0.819 0.435
+hueco_rellenado                  0.000   0.154     6    17   0.003 |   3/4    0.748 |  0/6   |  15/29   0.247 0.378
+inercia                          0.417   0.352    20     9   0.171 |   8/1    0.066 |  6/4   |  16/29   0.355 0.549
+inercia_fuertes                  0.163   0.143    12     8   0.312 |   2/2    0.502 |  5/2   |  13/24   0.410 0.248
+inestables_frac                  0.455   0.491     9    20   0.022 |   4/5    0.082 |  1/9   |  12/29   0.527 0.290
+inversion_tras_salto_hacia       0.667   0.400    21     5   0.002 |   4/5    0.595 |  7/3   |  15/29   0.575 0.158
+inversion_tras_salto_lejos       0.800   0.800    12    14   0.424 |   2/5    0.111 |  5/3   |  15/29   0.930 0.054
+largas_por_grado                 0.369   0.387    15     8   0.306 |   6/1    0.487 |  3/4   |  12/23   0.790 0.098
+linea_por_grado                  0.646   0.500    20     9   0.003 |   8/1    0.008 |  6/4   |  13/29   0.736 0.953
+magnetismo                       0.280   0.276    17    12   0.342 |   7/2    0.055 |  7/3   |  15/29   0.714 0.287
+salto_anclado                    0.727   0.750    11    18   0.041 |   1/7    0.016 |  1/9   |  14/29   0.410 0.301
+salto_anclado_atras              0.429   0.500    12    16   0.426 |   3/5    0.230 |  3/7   |  13/29   0.739 0.321
+salto_anclado_delante            0.500   0.571    10    17   0.027 |   1/7    0.016 |  4/6   |  13/29   0.211 0.232
+salto_arriba_y_relleno           0.000   0.000     5    10   0.170 |   0/2    0.501 |  1/6   |  14/29   0.263 0.217
+saltos10_anclados_por_nota       0.018   0.000    17     1   0.000 |   3/1    0.373 |  8/0   |   9/29   0.728 0.635
+saltos10_por_nota                0.032   0.000    21     1   0.000 |   5/1    0.282 |  8/1   |  12/29   0.936 0.666
+saltos56_anclados_por_nota       0.036   0.070     9    20   0.028 |   0/9    0.004 |  2/8   |  15/29   0.538 0.433
+saltos56_por_nota                0.064   0.091     8    21   0.037 |   0/9    0.004 |  2/8   |  12/29   0.665 0.531
+saltos5_por_nota                 0.175   0.128    21     8   0.009 |   5/4    0.941 |  7/3   |  13/29   0.866 0.902
+saltos79_anclados_por_nota       0.041   0.017    22     7   0.010 |   8/1    0.017 |  6/4   |  14/29   0.886 0.538
+saltos79_por_nota                0.051   0.021    21     8   0.001 |   9/0    0.004 |  6/4   |  16/29   0.639 0.426
+saltos_hacia_la_media            0.530   0.429    18    11   0.016 |   8/1    0.017 |  7/3   |  14/29   0.234 0.037
+transferencia_registro_por_nota   0.030   0.000    21     1   0.000 |   5/1    0.282 |  8/1   |  13/29   0.984 0.684
+valles_por_grado                 0.286   0.385     8    21   0.031 |   2/7    0.050 |  4/6   |  10/29   0.301 0.039
+
+Holm (T1–T8): {'T1': ('salto_anclado', 0.2481), 'T2': ('corrientes_por_grado', 0.0832), 'T3': ('ganancia_dos_corrientes', 0.8507), 'T4': ('cimas_por_grado', 0.8842), 'T5': ('fuertes_por_grado', 0.1872), 'T6': ('magnetismo', 0.8507), 'T7': ('inercia', 0.8507), 'T8': ('salto_arriba_y_relleno', 0.8507)}
+
+medianas por grupo:
+  arpegio_cadenas                maestro=0.032  pastiche=0.153  pastiche-val=0.138  nuestra=0.087
+  arpegio_compuesto              maestro=0.500  pastiche=0.600  pastiche-val=0.600  nuestra=0.556
+  bits_larson                    maestro=4.173  pastiche=4.316  pastiche-val=4.254  nuestra=4.287
+  bits_larson+proximidad         maestro=3.674  pastiche=3.517  pastiche-val=3.559  nuestra=3.589
+  bits_proximidad                maestro=4.273  pastiche=4.129  pastiche-val=4.116  nuestra=4.172
+  bits_schellenberg              maestro=3.913  pastiche=3.820  pastiche-val=3.805  nuestra=3.850
+  bits_todo                      maestro=3.613  pastiche=3.575  pastiche-val=3.569  nuestra=3.575
+  cambios_corriente_por_nota     maestro=0.257  pastiche=0.337  pastiche-val=0.315  nuestra=0.234
+  cima_por_grado                 maestro=0.000  pastiche=0.000  pastiche-val=1.000  nuestra=0.000
+  cimas_grado_o_igual            maestro=0.500  pastiche=0.529  pastiche-val=0.562  nuestra=0.464
+  cimas_por_compas               maestro=1.046  pastiche=1.167  pastiche-val=1.333  nuestra=0.927
+  cimas_por_grado                maestro=0.308  pastiche=0.364  pastiche-val=0.400  nuestra=0.288
+  corrientes_por_grado           maestro=0.836  pastiche=0.720  pastiche-val=0.760  nuestra=0.788
+  dur_triada_tonica              maestro=0.580  pastiche=0.547  pastiche-val=0.529  nuestra=0.566
+  entropia_clases_dur            maestro=2.847  pastiche=2.965  pastiche-val=2.905  nuestra=2.982
+  fuertes_nota_dominante         maestro=0.308  pastiche=0.278  pastiche-val=0.250  nuestra=0.250
+  fuertes_por_grado              maestro=0.400  pastiche=0.304  pastiche-val=0.355  nuestra=0.350
+  fuertes_por_grado_octava       maestro=0.467  pastiche=0.391  pastiche-val=0.484  nuestra=0.443
+  fuertes_zug                    maestro=1.000  pastiche=1.143  pastiche-val=1.200  nuestra=1.000
+  fuerzas_ganancia               maestro=0.620  pastiche=0.623  pastiche-val=0.630  nuestra=0.581
+  ganancia_dos_corrientes        maestro=0.232  pastiche=0.245  pastiche-val=0.259  nuestra=0.223
+  gravedad                       maestro=0.500  pastiche=0.552  pastiche-val=0.512  nuestra=0.550
+  hueco_rellenado                maestro=0.000  pastiche=0.154  pastiche-val=0.053  nuestra=0.022
+  inercia                        maestro=0.444  pastiche=0.352  pastiche-val=0.357  nuestra=0.333
+  inercia_fuertes                maestro=0.000  pastiche=0.143  pastiche-val=0.167  nuestra=0.000
+  inestables_frac                maestro=0.460  pastiche=0.491  pastiche-val=0.493  nuestra=0.455
+  inversion_tras_salto_hacia     maestro=0.636  pastiche=0.400  pastiche-val=0.429  nuestra=0.571
+  inversion_tras_salto_lejos     maestro=0.833  pastiche=0.800  pastiche-val=0.900  nuestra=0.778
+  largas_por_grado               maestro=0.489  pastiche=0.387  pastiche-val=0.429  nuestra=0.342
+  linea_por_grado                maestro=0.687  pastiche=0.500  pastiche-val=0.536  nuestra=0.624
+  magnetismo                     maestro=0.306  pastiche=0.276  pastiche-val=0.250  nuestra=0.322
+  salto_anclado                  maestro=0.725  pastiche=0.750  pastiche-val=0.857  nuestra=0.746
+  salto_anclado_atras            maestro=0.461  pastiche=0.500  pastiche-val=0.545  nuestra=0.500
+  salto_anclado_delante          maestro=0.500  pastiche=0.571  pastiche-val=0.538  nuestra=0.408
+  salto_arriba_y_relleno         maestro=0.000  pastiche=0.000  pastiche-val=0.000  nuestra=0.000
+  saltos10_anclados_por_nota     maestro=0.000  pastiche=0.000  pastiche-val=0.000  nuestra=0.000
+  saltos10_por_nota              maestro=0.025  pastiche=0.000  pastiche-val=0.000  nuestra=0.003
+  saltos56_anclados_por_nota     maestro=0.043  pastiche=0.070  pastiche-val=0.083  nuestra=0.054
+  saltos56_por_nota              maestro=0.063  pastiche=0.091  pastiche-val=0.089  nuestra=0.074
+  saltos5_por_nota               maestro=0.160  pastiche=0.128  pastiche-val=0.153  nuestra=0.161
+  saltos79_anclados_por_nota     maestro=0.034  pastiche=0.017  pastiche-val=0.028  nuestra=0.036
+  saltos79_por_nota              maestro=0.050  pastiche=0.021  pastiche-val=0.048  nuestra=0.073
+  saltos_hacia_la_media          maestro=0.500  pastiche=0.429  pastiche-val=0.412  nuestra=0.500
+  transferencia_registro_por_nota maestro=0.022  pastiche=0.000  pastiche-val=0.000  nuestra=0.000
+  valles_por_grado               maestro=0.278  pastiche=0.385  pastiche-val=0.242  nuestra=0.268
+
+correlaciones: {"salto_anclado": {"arpegio_frac": 0.21, "saltos_grandes": 0.42, "repeticion_nota": -0.21, "saltos": 0.42, "grados_conjuntos": -0.36, "motivo_literal": 0.02, "lz_complejidad": -0.01, "ic_medio": 0.04}, "corrientes_por_grado": {"arpegio_frac": -0.62, "saltos_grandes": -0.41, "repeticion_nota": 0.28, "saltos": -0.74, "grados_conjuntos": 0.53, "motivo_literal": 0.2, "lz_complejidad": -0.27, "ic_medio": -0.41}, "ganancia_dos_corrientes": {"arpegio_frac": 0.23, "saltos_grandes": 0.84, "repeticion_nota": -0.25, "saltos": 0.73, "grados_conjuntos": -0.58, "motivo_literal": -0.03, "lz_complejidad": 0.11, "ic_medio": 0.24}, "cimas_por_grado": {"arpegio_frac": -0.02, "saltos_grandes": -0.02, "repeticion_nota": -0.01, "saltos": 0.05, "grados_conjuntos": -0.05, "motivo_literal": 0.02, "lz_complejidad": 0.04, "ic_medio": -0.01}, "fuertes_por_grado": {"arpegio_frac": -0.09, "saltos_grandes": 0.0, "repeticion_nota": 0.17, "saltos": -0.05, "grados_conjuntos": -0.1, "motivo_literal": 0.03, "lz_complejidad": -0.04, "ic_medio": -0.05}, "magnetismo": {"arpegio_frac": -0.19, "saltos_grandes": -0.36, "repeticion_nota": 0.0, "saltos": -0.49, "grados_conjuntos": 0.57, "motivo_literal": 0.05, "lz_complejidad": -0.04, "ic_medio": -0.18}, "fuerzas_ganancia": {"arpegio_frac": 0.03, "saltos_grandes": -0.44, "repeticion_nota": 0.09, "saltos": -0.39, "grados_conjuntos": 0.31, "motivo_literal": 0.12, "lz_complejidad": -0.21, "ic_medio": -0.35}, "arpegio_compuesto": {"arpegio_frac": -0.03, "saltos_grandes": 0.16, "repeticion_nota": -0.11, "saltos": 0.2, "grados_conjuntos": -0.15, "motivo_literal": -0.08, "lz_complejidad": 0.06, "ic_medio": 0.1}}

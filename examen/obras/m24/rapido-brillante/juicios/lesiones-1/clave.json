@@ -1,0 +1,18 @@
+{
+ "p01/o1": {
+  "A": "v2",
+  "B": "v2-sin-retorno"
+ },
+ "p01/o2": {
+  "A": "v2-sin-retorno",
+  "B": "v2"
+ },
+ "p02/o1": {
+  "A": "v2-sin-cima",
+  "B": "v2"
+ },
+ "p02/o2": {
+  "A": "v2",
+  "B": "v2-sin-cima"
+ }
+}

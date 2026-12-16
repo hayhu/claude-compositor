@@ -1,0 +1,5 @@
+Original: B
+Confianza: 4
+Por qué: En B, la secuencia de los cc. 5-8 está escrita con mucho oficio. Cada compás repite la misma célula: un grupeto en tresillo (C#-D#-C#, B-C#-B, A-B-A, G#-A-G), un suspiro con silencio de semicorchea y una anacrusa. Debajo, el bajo baja por semitonos en dos voces (A3-G3-F3-Eb3 / G#3-F#3-E3-D3), y eso da una cadena cromática de séptimas muy propia de la mazurca. A tiene la misma armonía en los cc. 5-8, pero la reduce a díadas en bloque sin bajo propio y a una melodía de notas ligadas y síncopas (B4~ A#4~, A4~ G#4~) sin la célula ornamental. Además, sus cc. 1-4 y 13-14 caen en un acompañamiento de «bajo, acorde, silencio, acorde» y en giros de escala genéricos (G5-F5-B4-D5-F5), mientras que B mantiene el acento de mazurca (tresillo en la parte 1, puntillo y silencio) y cierra en el c. 16 con el grupeto doblado en décimas en la mano izquierda.
+Qué la delata: la imitación (A) quita el grupeto en tresillo y el bajo cromático en dos voces de la secuencia de los cc. 5-8, que son la firma del original.
+¿Reconoces alguna?: B (Chopin, Mazurca en fa sostenido menor, op. 6 n.º 1)

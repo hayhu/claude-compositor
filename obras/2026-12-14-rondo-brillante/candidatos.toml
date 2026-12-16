@@ -1,0 +1,57 @@
+[comun]
+plan_compases = "1-8"
+
+[[candidato]]
+id = "c01"
+compases = "1-8"
+nombre = "repetidas + salto de 6.ª + suspiro (promesa en el c. 7)"
+
+[[candidato]]
+id = "c02"
+compases = "9-16"
+nombre = "puntillo saltarín"
+
+[[candidato]]
+id = "c03"
+compases = "17-24"
+nombre = "síncopas"
+
+[[candidato]]
+id = "c04"
+compases = "25-32"
+nombre = "golpeteo de semicorcheas repetidas"
+
+[[candidato]]
+id = "c05"
+compases = "33-40"
+nombre = "arpegio (control)"
+
+[[candidato]]
+id = "c06"
+compases = "41-48"
+nombre = "escala que sube y cae"
+
+[[candidato]]
+id = "c07"
+compases = "49-56"
+nombre = "trino y bordadura (galante)"
+
+[[candidato]]
+id = "c08"
+compases = "57-64"
+nombre = "salto de 4.ª y suspiro largo"
+
+[[candidato]]
+id = "c09"
+compases = "65-72"
+nombre = "entrada en la parte débil"
+
+[[candidato]]
+id = "c10"
+compases = "73-80"
+nombre = "la célula en disminución, dos veces por compás"
+
+[[candidato]]
+id = "c11"
+compases = "81-88"
+nombre = "c01 repetido (control del recorte)"

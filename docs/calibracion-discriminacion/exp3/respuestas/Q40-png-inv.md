@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: En B la frase de 4 compases (cc. 1-4) cae con naturalidad sobre la blanca del c. 4, y el bajo con acordes de negra en staccato y tenuto da un pulso de vals-mazurca claro y tocable; la arquitectura es nítida: la vuelta del tema en el c. 9 tras el descenso cromático en f de los cc. 5-8, el giro a la napolitana (sol natural) en los cc. 13-14 y la cadencia en pp del c. 16 con doble barra. En A el mismo material se enturbia con síncopas, silencios de semicorchea y ligaduras cruzadas (cc. 2, 4, 10, 12) que rompen el aliento de la frase, y los cc. 13-15 repiten casi sin cambios la misma figura sobre un bajo estático. Además A no cierra: el c. 16 queda en el aire, sin cadencia ni barra final, y apenas tiene dinámica salvo el p inicial y acentos dispersos.
+Qué la decide: B tiene frase, clímax y cadencia final claros; A es más confusa rítmicamente y no termina.
+¿Reconoces alguna?: ninguna (las dos recuerdan a una mazurca romántica en fa sostenido menor, pero no la identifico)

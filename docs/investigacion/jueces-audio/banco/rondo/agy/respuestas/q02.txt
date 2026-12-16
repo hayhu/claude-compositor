@@ -1,0 +1,55 @@
+{
+  "descripcion": {
+    "A": "Pieza breve de concierto para violín y piano (~03:48). 1) Forma: estructura en secciones bien delimitadas con arco dramático y coda: exposición del tema principal brillante en modo mayor (00:00–00:24) y su continuación desarrollada con más impulso (00:25–00:55); breve puente fluido (00:56–01:11); sección central lenta y lírica en tono más oscuro (01:12–01:34); transición agitada de acumulación (01:35–01:46) hacia un desarrollo apremiante y clímax (01:47–02:19); reexposición del tema inicial en 02:21–02:47, que vuelve más condensada y directa; interludio tipo cadencia con dobles cuerdas del violín casi a solo (02:48–03:08); breve puente lírico en registro agudo (03:09–03:21) y coda rápida y virtuosística (03:22–03:48). 2) Melodía principal: idea juguetona, danzante y muy articulada en el violín, basada en motivos rítmicos breves con giros rápidos de semicorcheas; alcanza una primera cima brillante en el agudo hacia 00:52–00:55 antes de relajarse en el puente. 3) Bajo y acompañamiento: el bajo del piano se mueve con dirección armónica clara (no permanece fijo en pedal) y el acompañamiento cambia según la sección: acordes rítmicos y picados en A (00:00), arpegios fluidos en el puente (00:56), acordes largos y contenidos en B (01:12), figuración rápida y motorizada en la subida al clímax (01:35–02:06) y retirada casi total en el pasaje solista de 02:48. 4) Contraste: real y pronunciado en tempo, ritmo, registro, color armónico y textura entre la vivacidad mayor y picada del inicio (00:00), la cantabilidad lenta, grave/media y melancólica de 01:12, el empuje tenso de 01:47 y el recogimiento solista de 02:48. 5) Clímax: se sitúa en 02:07–02:16, preparado primero por el valle tranquilo de 01:12–01:34, luego por el cambio a textura agitada en 01:35 y una subida secuencial creciente en registro e intensidad desde 01:47 hasta una nota aguda sostenida y apasionada que resuelve en una pausa (02:18–02:20). Producción aparte: grabación limpia y equilibrada entre violín y piano con reverberación moderada, pero con un timbre de violín claramente sintético/muestreado (vibrato uniforme y articulación algo mecánica).",
+    "B": "Es la misma composición que A (~03:48) y suena prácticamente idéntica tanto en interpretación como en producción. 1) Forma: exposición vivaz del tema principal (00:00–00:24) y segunda parte más impulsiva (00:25–00:55); transición fluida (00:56–01:11); episodio lento cantabile de carácter más sombrío (01:12–01:34); puente animado (01:35–01:46) y sección de empuje hacia el clímax (01:47–02:19); regreso más conciso del tema principal en 02:21–02:47; interludio solista con dobles cuerdas expresivas y arpegio ascendente hasta una nota aguda sostenida (02:48–03:08); enlace lírico agudo (03:09–03:21) y coda enérgica (03:22–03:48). 2) Melodía principal: el mismo motivo ágil, sincopado y con adornos rápidos en el violín, cuya primera cima en la exposición llega en 00:52–00:55. 3) Bajo y acompañamiento: bajo con dirección armónica definida y acompañamiento cambiante en piano (acordes rítmicos en 00:00, arpegios ondulantes en 00:56, acordes sostenidos en 01:12, impulso insistente en 01:47 y textura desnuda en 02:48). 4) Contraste: mismo contraste neto de tempo, modo/color armónico, registro y densidad textural entre la sección inicial, el episodio lento de 01:12, la escalada dramática de 01:47 y la cadencia íntima de 02:48. 5) Clímax: en 02:07–02:16, igualmente preparado desde la transición de 01:35 y la progresión ascendente de 01:47–02:06, seguido de la pausa de 02:18–02:20 antes del retorno del tema. Producción aparte: mezcla clara y balanceada, pero con la misma sonoridad de instrumentos virtuales/muestreados y el mismo ambiente de sala que A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–03:48 — No se perciben diferencias claras ni en composición (notas, forma, desarrollo) ni en interpretación o producción; ambas grabaciones suenan prácticamente idénticas en timbre, equilibrio, dinámica y sala."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00 — Inicio directo del tema principal brillante y rítmico en violín con acordes marcados y bajo activo en piano.",
+      "00:52 — Primera cima aguda y brillante de la exposición antes de relajarse en el puente arpegiado de 00:56.",
+      "01:12 — Contraste marcado: sección lenta, ligada y de armonía más oscura con el violín cantando en registro medio-grave sobre acordes largos.",
+      "01:35 — Cambio de textura a figuración rápida que reanima el discurso y prepara la subida secuencial desde 01:47.",
+      "02:07 — Clímax principal en registro muy agudo y sostenido del violín, seguido de descenso y pausa dramática en 02:18–02:20.",
+      "02:21 — Reexposición condensada del tema inicial, claramente reconocible tras la pausa.",
+      "02:48 — Interludio solista con dobles cuerdas lentas y arpegio veloz hasta una nota aguda sostenida en 03:03–03:08, antes de la coda final (03:22–03:48)."
+    ],
+    "B": [
+      "00:00 — Mismo tema principal enérgico y articulado en violín y piano, con idéntico pulso, notas y timbre muestreado que A.",
+      "00:52 — Misma cima aguda de cierre de la primera gran sección y transición arpegiada en 00:56.",
+      "01:12 — Mismo episodio lento y expresivo en tonalidad más sombría con acordes sostenidos del piano.",
+      "01:35 — Misma reactivación textural y escalada rítmico-melódica desde 01:47.",
+      "02:07 — Mismo clímax sostenido en el agudo del violín con resolución y silencio breve en 02:18–02:20.",
+      "02:21 — Mismo retorno abreviado del tema principal.",
+      "02:48 — Mismo pasaje expresivo de dobles cuerdas, ascenso solista (03:03) y coda rápida hasta el acorde final en 03:45–03:48."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

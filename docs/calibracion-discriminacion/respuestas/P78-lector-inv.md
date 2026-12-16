@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B construye con oficio de maestro. El tema pasa en canon al piano a medio compás (c. 9–12), el segundo tema cambia de portador (c. 31 violín → c. 39–42 piano) y el regreso de c. 61 lo canta el piano bajo notas largas del violín. Sostiene la dominante con la célula del tema subiendo por grados sobre el pedal de fa♯ (c. 105–110) hasta el sol♮ tenido *ff* (c. 112–114), y ese sol♮, sembrado como color en c. 7 y c. 91, vuelve como tonalidad lejana: el tema en Sol mayor, *pp*, tras la cadencia sola del violín (c. 138–157). A tiene forma clara (scherzo, trío en c. 121 con los papeles cambiados, coda en c. 157), pero casi cada compás del violín es la misma bordadura de tres notas (do♯–re–do♯, si–do♯–si: c. 1, 5, 13, 23, 61, 79, 86, 117, 141), sobre un «oom-pah» de tónica y dominante, y el clímax (c. 102–105) se gana con registro y trémolo, no con material.
+Qué la decide: en B el material crece y cambia de voz, y un color sembrado decide el final; en A la célula solo se repite.
+¿Reconoces alguna?: ninguna

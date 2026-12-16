@@ -1,0 +1,200 @@
+# Plan de «Romanza en sol» v2 (H8: composición desde modelo, Dvořák). Validar:
+#   python herramientas/validar_plan.py obras/2026-12-13-romanza-en-sol/plan.toml
+# v1 (plan-v1.toml): 80 % detectada por los jueces; calcaba el esqueleto de la op. 75 n.º 1.
+# v2: el idioma común a varias obras (references/adn/dvorak.md): bajo que conduce por semitonos,
+# dominantes secundarias, 7.ª disminuida, sexta aumentada, iv prestado, floreo irregular y frases
+# reelaboradas. Del modelo (references/modelos/romanza-dvorak.md) solo queda el procedimiento:
+# «la misma melodía, otra armonía», y los acordes a contratiempo del comienzo.
+
+[obra]
+titulo = "Romanza en sol"
+slug = "romanza-en-sol"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "sol mayor"
+compas = "4/4"
+tempo = 88
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.0
+compases_totales = 44
+recurso_firma = "Un tema pentatónico de danza (sin 4.º ni 7.º grado) armonizado con un bajo funcional que se mueve cada medio compás por inversiones; el bordón de dudy (sol grave y su quinta) solo en la introducción y en la coda, donde tiene función de pedal. En A2 el tema baja al tenor y el violín le canta un discante; la única cadencia modal (♭VII–I) es la de la coda"
+modo = "autonomo"
+
+[modelo]
+id = "romanza-dvorak"
+perfil = "dvorak-lirico"
+obra_modelo = "dvorak-op75-1"
+pulso_estructural = "4"
+
+[estilo]
+melodia = ["violin"]
+bajo = ["piano-izq"]
+
+[concepto]
+imagen = "Un camino de tierra entre campos al atardecer; una canción que alguien silba y que el viento cambia de color"
+narrativa = """
+El piano abre con el bordón de la gaita: sol grave y su quinta, acordes a contratiempo. El violín
+canta un tema pentatónico de danza en una frase de 4 + 5 compases, sobre un bajo que se mueve cada
+medio compás por inversiones, con un fa natural de paso como único color. En la segunda estrofa
+el tema baja al tenor del piano y el violín le canta un discante; un bajo do–do♯–re y la ♭9 del
+violín abren sol menor. La sección central es el tema invertido en eólico, con el piano en síncopa,
+hasta la cima en fa mayor (el VII, fa6 ff). El tema vuelve en el piano con otra armonía en el bajo
+(V42/IV, V65/V) y el violín por debajo, sul G; la coda recuerda la cabeza sobre el bordón y cierra
+con el ♭VII.
+"""
+
+[motivo]
+descripcion = "Cabeza pentatónica de dos compases: si–la–sol–mi | re–mi–sol–la (bajada y subida por la escala de cinco notas), con el puntillo de danza. B la invierte en sol menor natural (sol–fa–re–do | si♭–do–re–fa)."
+ritmo = "negra con puntillo + corchea, negra, negra | negra, dos corcheas, blanca"
+
+[climax]
+compas = 26
+descripcion = "Fa6 del violín sobre el VII (fa mayor) de sol menor natural, ff: la cima es modal, sin sensible; el fa♯ llega dos compases después, en la cadencia"
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: el bordón de la gaita (sol y su quinta) con acordes a contratiempo"
+inicio = 1
+fin = 2
+tonalidad = "sol mayor"
+cadencia_final = "-"
+tension = 1
+armonia = "I | IV64 I"
+melodia = "piano"
+textura = "m.i. sol grave y su quinta en 1 y 3; m.d. acordes a contratiempo"
+dinamica = "p"
+
+[[secciones]]
+id = "A1"
+funcion = "tema: frase de 4 + 5 compases sobre un bajo funcional por inversiones; cadencia perfecta"
+inicio = 3
+fin = 11
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I vi | IV V43 | I IV | ii7 V7 | I I6 | vi ii | IV | Cad64 V7 | CAP:I"
+melodia = "violin"
+textura = "m.i. bajo en octavas que cambia cada medio compás; m.d. acordes a contratiempo por debajo del violín"
+dinamica = "mp dolce"
+
+[[secciones]]
+id = "A2"
+funcion = "el tema en el tenor del piano y el discante del violín; bajo do–do♯–re y la dominante común que abre a sol menor"
+inicio = 12
+fin = 19
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "I vi | IV V43 | I IV | ii7 V7 | I I6 | vi ii | IV V65/V | SC:V7"
+melodia = "violin"
+textura = "m.d. el tema en el tenor; m.i. el bajo de A1; el violín, discante en notas largas"
+dinamica = "mp, cresc. a mf"
+
+[[secciones]]
+id = "B"
+funcion = "el tema invertido en sol menor eólico; el bajo baja por grados y sube hacia la cima en el VII"
+inicio = 20
+fin = 29
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 8
+armonia = "i i6 | VI v | v VII | iv6 i6 | iv VI | VI iv | VII | v | Cad64 V | SC:V7"
+melodia = "violin"
+textura = "m.i. bajo en octavas, arpegios desde c. 24 y en la cima; m.d. acordes en síncopa"
+dinamica = "p súbito, mp, cresc., ff en c. 26, dim."
+sorpresa = "Cadencia rota a mi bemol mayor (VI) en la cima, tras un quintillo que sube por la dominante"
+
+[[secciones]]
+id = "A3"
+funcion = "el regreso: el tema en el piano con otra armonía en el bajo (V42/IV, V65/V); el violín por debajo, sul G"
+inicio = 30
+fin = 37
+tonalidad = "sol mayor"
+cadencia_final = "-"
+tension = 3
+armonia = "I vi | IV V43 | I IV | ii7 V7 | I V42/IV | IV6 ii | IV V65/V | Cad64 V7"
+melodia = "piano"
+textura = "m.d. el tema; m.i. bajo en octavas con el bajo cromático do–do♯–re; el violín en notas largas en la cuerda de sol"
+dinamica = "p dolce"
+
+[[secciones]]
+id = "Coda"
+funcion = "la cabeza del tema en el violín sobre el bordón, en eco; cierre con ♭VII–IV–I"
+inicio = 38
+fin = 44
+tonalidad = "sol mayor"
+cadencia_final = "PL"
+tension = 1
+armonia = "I | I | I | I | bVII | IV I | PL:I"
+melodia = "violin"
+textura = "m.i. bordón de sol; m.d. acordes a contratiempo; el violín se apaga"
+dinamica = "pp"
+
+
+
+[[licencias]]
+compas = 16
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 30
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 31
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 32
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 33
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 34
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 35
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 36
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 37
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 38
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 39
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 40
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."
+
+[[licencias]]
+compas = 41
+regla = "Repetición literal de compases de la melodía"
+justificacion = "La vuelta del tema (A3) es literal en el piano, con el contrapunto del violín por debajo; la coda dice la cabeza dos veces, en eco, sobre el bordón. En A2 la figuración del violín es un bordado sobre el tema del tenor, no la melodía."

@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: En A, la célula del grupeto de los c. 3–4 (nota larga y cuatro semicorcheas) sostiene toda la pieza: vuelve en los c. 6, 8–9, 11–12 y 15–16, así que la obra suena hecha con una sola idea. En B, los c. 8–9 convierten el violonchelo en un arpegio de acompañamiento (C5-A4-F4-A4…) bajo los acordes del piano, y en ese momento nadie canta. El clímax de A, en los c. 12–13, está preparado por la secuencia ascendente de los c. 11–12 y llega al F5 en *f* con el color napolitano de mi bemol (ya anunciado en el c. 10); después, con el piano callado, cae dos octavas hasta el C#3 y cierra en el grave (c. 14–17) con una lógica de registro. El *f* de B en el c. 13, en cambio, arranca en A4, sin cima ni sorpresa, y el salto al grave del c. 15 llega sin preparación.
+Qué la decide: el clímax de A (napolitana, cima F5 y caída de dos octavas con el piano en silencio) y su unidad motívica, frente a los arpegios de relleno de B en los c. 8–9; a favor de B solo queda una apertura más cantable, con retardo, en los c. 3–4.
+¿Reconoces alguna?: ninguna

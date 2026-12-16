@@ -1,0 +1,134 @@
+[
+ {
+  "encargo": "lento-chelo",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-chelo/m27-r1",
+  "par": "p01/o1",
+  "orden": 1,
+  "A": "examen-lento-chelo@m27",
+  "B": "real:brahms-op7-3",
+  "src": "<repo>\\tools\\kit-examen\\9bed56dc\\p01\\o1",
+  "q": "q01"
+ },
+ {
+  "encargo": "lento-chelo",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-chelo/m27-r1",
+  "par": "p02/o2",
+  "orden": 2,
+  "A": "examen-lento-chelo@m27",
+  "B": "real:muller-siciliano",
+  "src": "<repo>\\tools\\kit-examen\\9bed56dc\\p02\\o2",
+  "q": "q02"
+ },
+ {
+  "encargo": "lento-chelo",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-chelo/m27-r1",
+  "par": "p03/o1",
+  "orden": 1,
+  "A": "examen-lento-chelo@m27",
+  "B": "real:viardot-lamento",
+  "src": "<repo>\\tools\\kit-examen\\9bed56dc\\p03\\o1",
+  "q": "q03"
+ },
+ {
+  "encargo": "lento-chelo",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-chelo/m27-r1",
+  "par": "p04/o1",
+  "orden": 1,
+  "A": "examen-lento-chelo@m27",
+  "B": "examen-lento-chelo@m26",
+  "src": "<repo>\\tools\\kit-examen\\9bed56dc\\p04\\o1",
+  "q": "q04"
+ },
+ {
+  "encargo": "lento-chelo",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-chelo/m27-r1",
+  "par": "p04/o2",
+  "orden": 2,
+  "A": "examen-lento-chelo@m26",
+  "B": "examen-lento-chelo@m27",
+  "src": "<repo>\\tools\\kit-examen\\9bed56dc\\p04\\o2",
+  "q": "q05"
+ },
+ {
+  "encargo": "lento-chelo",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-chelo/m27-r1",
+  "par": "p05/o1",
+  "orden": 1,
+  "A": "examen-lento-chelo@m27",
+  "B": "real:schubert-d772",
+  "src": "<repo>\\tools\\kit-examen\\9bed56dc\\p05\\o1",
+  "q": "q06"
+ },
+ {
+  "encargo": "lento-violin",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-violin/m27-r1",
+  "par": "p01/o1",
+  "orden": 1,
+  "A": "examen-lento-violin@m27",
+  "B": "examen-lento-violin@m26",
+  "src": "<repo>\\tools\\kit-examen\\7c970b90\\p01\\o1",
+  "q": "q07"
+ },
+ {
+  "encargo": "lento-violin",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-violin/m27-r1",
+  "par": "p01/o2",
+  "orden": 2,
+  "A": "examen-lento-violin@m26",
+  "B": "examen-lento-violin@m27",
+  "src": "<repo>\\tools\\kit-examen\\7c970b90\\p01\\o2",
+  "q": "q08"
+ },
+ {
+  "encargo": "lento-violin",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-violin/m27-r1",
+  "par": "p02/o2",
+  "orden": 2,
+  "A": "real:brahms-op6-5",
+  "B": "examen-lento-violin@m27",
+  "src": "<repo>\\tools\\kit-examen\\7c970b90\\p02\\o2",
+  "q": "q09"
+ },
+ {
+  "encargo": "lento-violin",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-violin/m27-r1",
+  "par": "p03/o1",
+  "orden": 1,
+  "A": "examen-lento-violin@m27",
+  "B": "real:claribel-strangers-yet",
+  "src": "<repo>\\tools\\kit-examen\\7c970b90\\p03\\o1",
+  "q": "q10"
+ },
+ {
+  "encargo": "lento-violin",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-violin/m27-r1",
+  "par": "p04/o2",
+  "orden": 2,
+  "A": "examen-lento-violin@m27",
+  "B": "real:mendelssohn-op86-3",
+  "src": "<repo>\\tools\\kit-examen\\7c970b90\\p04\\o2",
+  "q": "q11"
+ },
+ {
+  "encargo": "lento-violin",
+  "ronda": "m27-r1",
+  "kit": "examen/lento-violin/m27-r1",
+  "par": "p05/o1",
+  "orden": 1,
+  "A": "real:beethoven-op52-3",
+  "B": "examen-lento-violin@m27",
+  "src": "<repo>\\tools\\kit-examen\\7c970b90\\p05\\o1",
+  "q": "q12"
+ }
+]

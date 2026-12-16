@@ -1,0 +1,415 @@
+> score.clear {}  [10 ms]
+Composition cleared. Ready to start fresh.
+
+> score.set_metadata {"title": "Vals (music.build)", "tempo": 144, "time_signature": "3/4"}  [5 ms]
+Metadata updated. Title: Vals (music.build) Tempo: 144 BPM Time signature: 3/4
+
+> instrument.info {"instrument": "violin"}  [23 ms]
+Instrument: Violin
+Family: STRING
+Written range: G3-E7 (MIDI 55-100)
+Comfortable range: G3-A6
+MIDI program: 40
+Transposing: no
+Suggested clef: treble
+Articulations: TENUTO, PORTATO, ACCENT, STACCATO, NORMAL, LEGATO
+
+> harmony.set_key {"key": "A minor"}  [9 ms]
+Key set to A minor (no sharps or flats).
+
+> harmony.set_bars {"bars": "1:Am 2:E7 3:G7 4:C 5:F 6:Dm 7:E7 8:E7 9:Am 10:E7 11:G7 12:C 13:Dm 14:Am 15:E7 16:Am"}  [6 ms]
+Set 16 bar chord(s): bar 1: Am, bar 2: E7, bar 3: G7, bar 4: Cmaj, bar 5: Fmaj, bar 6: Dm, bar 7: E7, bar 8: E7, bar 9: Am, bar 10: E7, bar 11: G7, bar 12: Cmaj, bar 13: Dm, bar 14: Am, bar 15: E7, bar 16: Am.
+
+> harmony.chord_progression {"progression": "i V7 VII7 III VI iv V7 V7 i V7 VII7 III iv i V7 i"}  [11 ms]
+Chord progression set: i V7 VII7 III VI iv V7 V7 i V7 VII7 III iv i V7 i → in A minor: Am, E7, G7, Cmaj, Fmaj, Dm, E7, E7, Am, E7, G7, Cmaj, Dm, Am, E7, Am.
+
+> voice.create {"name": "tema", "notes": "E5/h A5/q G#5/h F5/q D5/h G5/q F5/h E5/q"}  [8 ms]
+Created voice 'tema' with 8 events.
+
+> motif.save {"voice": "tema", "motif_name": "tema", "start_note": 0}  [6 ms]
+Saved events [0, 8) of 'tema' as motif 'tema' (8 events).
+
+> voice.create {"name": "continuacion", "notes": "C6/dq B5/e A5/q F5/h D5/q C5/h B4/q E5/h r/q"}  [7 ms]
+Created voice 'continuacion' with 9 events.
+
+> voice.create {"name": "cadencia", "notes": "F5/q A5/q D6/q C6/q B5/q A5/q G#5/q B5/q E5/q A5/h r/q"}  [7 ms]
+Created voice 'cadencia' with 11 events.
+
+> voice.concat {"voice_names": "tema, continuacion, tema, cadencia", "target_voice": "violin"}  [10 ms]
+Concatenated 4 voices → 'violin' (36 events).
+
+> voice.delete {"name": "tema"}  [11 ms]
+Deleted voice 'tema'.
+
+> voice.delete {"name": "continuacion"}  [5 ms]
+Deleted voice 'continuacion'.
+
+> voice.delete {"name": "cadencia"}  [3 ms]
+Deleted voice 'cadencia'.
+
+> harmony.comp {"target_voice": "piano_der", "octave": 3, "style": "quarter_stabs"}  [15 ms]
+Generated comping voice 'piano_der' (quarter_stabs style): 16 bar(s), 48 events at octave 3. Assign to piano, rhodes, or guitar instrument for playback.
+
+> query.voice {"voice": "piano_der"}  [29 ms]
+Voice 'piano_der': 48 events, total duration 12/1
+  r/q <A3 C4 E4>/q <A3 C4 E4>/q | r/q <E3 G#3 B3 D4>/q <E3 G#3 B3 D4>/q | r/q <G3 B3 D4 F4>/q <G3 B3 D4 F4>/q | r/q <C3 E3 G3>/q <C3 E3 G3>/q | r/q <F3 A3 C4>/q <F3 A3 C4>/q | r/q <D3 F3 A3>/q <D3 F3 A3>/q | r/q <E3 G#3 B3 D4>/q <E3 G#3 B3 D4>/q | r/q <E3 G#3 B3 D4>/q <E3 G#3 B3 D4>/q | r/q <A3 C4 E4>/q <A3 C4 E4>/q | r/q <E3 G#3 B3 D4>/q <E3 G#3 B3 D4>/q | r/q <G3 B3 D4 F4>/q <G3 B3 D4 F4>/q | r/q <C3 E3 G3>/q <C3 E3 G3>/q | r/q <D3 F3 A3>/q <D3 F3 A3>/q | r/q <A3 C4 E4>/q <A3 C4 E4>/q | r/q <E3 G#3 B3 D4>/q <E3 G#3 B3 D4>/q | r/q <A3 C4 E4>/q <A3 C4 E4>/q |
+
+> harmony.harmonize {"voice": "violin", "target_voice": "piano_izq", "octave": 2}  [25 ms]
+Created harmony voice 'piano_izq' with 16 chord root notes.
+
+> query.voice {"voice": "piano_izq"}  [19 ms]
+Voice 'piano_izq': 16 events, total duration 12/1
+  A2/dh | E2/dh | G2/dh | C2/dh | F2/dh | D2/dh | E2/dh | E2/dh | A2/dh | E2/dh | G2/dh | C2/dh | D2/dh | A2/dh | E2/dh | A2/dh |
+
+> voice.set_bar {"voice": "piano_der", "bar": 2, "notes": "r/q <G#3 B3 D4 E4>/q <G#3 B3 D4 E4>/q"}  [6 ms]
+Replaced bar 2 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 4, "notes": "r/q <G3 C4 E4>/q <G3 C4 E4>/q"}  [3 ms]
+Replaced bar 4 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 5, "notes": "r/q <A3 C4 F4>/q <A3 C4 F4>/q"}  [4 ms]
+Replaced bar 5 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 6, "notes": "r/q <A3 D4 F4>/q <A3 D4 F4>/q"}  [4 ms]
+Replaced bar 6 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 7, "notes": "r/q <G#3 B3 D4 E4>/q <G#3 B3 D4 E4>/q"}  [5 ms]
+Replaced bar 7 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 8, "notes": "r/q <G#3 B3 D4 E4>/q <G#3 B3 D4 E4>/q"}  [4 ms]
+Replaced bar 8 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 10, "notes": "r/q <G#3 B3 D4 E4>/q <G#3 B3 D4 E4>/q"}  [4 ms]
+Replaced bar 10 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 12, "notes": "r/q <G3 C4 E4>/q <G3 C4 E4>/q"}  [4 ms]
+Replaced bar 12 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 13, "notes": "r/q <A3 D4 F4>/q <A3 D4 F4>/q"}  [3 ms]
+Replaced bar 13 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 15, "notes": "r/q <G#3 B3 D4 E4>/q <G#3 B3 D4 E4>/q"}  [4 ms]
+Replaced bar 15 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_der", "bar": 16, "notes": "r/q <A3 C4 E4>/q r/q"}  [4 ms]
+Replaced bar 16 in 'piano_der' with 3 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 2, "notes": "G#2/dh"}  [4 ms]
+Replaced bar 2 in 'piano_izq' with 1 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 4, "notes": "C3/h A2/q"}  [3 ms]
+Replaced bar 4 in 'piano_izq' with 2 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 8, "notes": "E2/h G#2/q"}  [3 ms]
+Replaced bar 8 in 'piano_izq' with 2 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 10, "notes": "G#2/dh"}  [3 ms]
+Replaced bar 10 in 'piano_izq' with 1 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 12, "notes": "C3/h C#3/q"}  [3 ms]
+Replaced bar 12 in 'piano_izq' with 2 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 13, "notes": "D3/dh"}  [3 ms]
+Replaced bar 13 in 'piano_izq' with 1 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 14, "notes": "E2/dh"}  [3 ms]
+Replaced bar 14 in 'piano_izq' with 1 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 16, "notes": "A1/q r/q r/q"}  [3 ms]
+Replaced bar 16 in 'piano_izq' with 3 event(s).
+
+> query.voice {"voice": "piano_izq"}  [5 ms]
+Voice 'piano_izq': 21 events, total duration 12/1
+  A2/dh | G#2/dh | G2/dh | C3/h A2/q | F2/dh | D2/dh | E2/dh | E2/h G#2/q | A2/dh | G#2/dh | G2/dh | C3/h C#3/q | D3/dh | E2/dh | E2/dh | A1/q r/q r/q |
+
+> harmony.suggest_harmony {"voice": "violin"}  [10 ms]
+Suggested harmony for 'violin': i iio VII iio i iio i i i iio VII iio iv i v i → Am, Bdim, Gmaj, Bdim, Am, Bdim, Am, Am, Am, Bdim, Gmaj, Bdim, Dm, Am, Em, Am. Progression saved.
+
+> harmony.set_bars {"bars": "1:Am 2:E7 3:G7 4:C 5:F 6:Dm 7:E7 8:E7 9:Am 10:E7 11:G7 12:C 13:Dm 14:Am 15:E7 16:Am"}  [3 ms]
+Set 16 bar chord(s): bar 1: Am, bar 2: E7, bar 3: G7, bar 4: Cmaj, bar 5: Fmaj, bar 6: Dm, bar 7: E7, bar 8: E7, bar 9: Am, bar 10: E7, bar 11: G7, bar 12: Cmaj, bar 13: Dm, bar 14: Am, bar 15: E7, bar 16: Am.
+
+> voice.measure_count {"voice": "violin"}  [4 ms]
+Voice 'violin' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [3 ms]
+Voice 'piano_der' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 16 complete bar(s).
+
+> rules.check {}  [12 ms]
+✓ No violations found.
+
+> form.create_section {"name": "A", "measures": 16}  [13 ms]
+Created section 'A' with 3 voice(s) over 16 measure(s).
+
+> voice.delete {"name": "violin"}  [3 ms]
+Deleted voice 'violin'.
+
+> voice.delete {"name": "piano_der"}  [3 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [3 ms]
+Deleted voice 'piano_izq'.
+
+> harmony.set_key {"key": "C major"}  [3 ms]
+Key set to C major (no sharps or flats).
+
+> harmony.set_bars {"bars": "1:C 2:Am 3:Dm7 4:G7 5:Em 6:A7 7:D7 8:G 9:C 10:Am 11:Dm7 12:G7 13:F 14:Fm 15:G7 16:C"}  [4 ms]
+Set 16 bar chord(s): bar 1: Cmaj, bar 2: Am, bar 3: Dm7, bar 4: G7, bar 5: Em, bar 6: A7, bar 7: D7, bar 8: Gmaj, bar 9: Cmaj, bar 10: Am, bar 11: Dm7, bar 12: G7, bar 13: Fmaj, bar 14: Fm, bar 15: G7, bar 16: Cmaj.
+
+> voice.create {"name": "frase_b", "notes": "G4/q E5/h D5/q C5/h A4/q F5/h E5/q D5/h"}  [3 ms]
+Created voice 'frase_b' with 8 events.
+
+> motif.save {"voice": "frase_b", "motif_name": "frase_b", "start_note": 0}  [3 ms]
+Saved events [0, 8) of 'frase_b' as motif 'frase_b' (8 events).
+
+> voice.create {"name": "b_medio", "notes": "B4/q G5/h G5/q F5/q E5/q F#5/q A5/q C6/q B5/h r/q"}  [3 ms]
+Created voice 'b_medio' with 10 events.
+
+> voice.create {"name": "b_final", "notes": "A5/h G5/q~tie G5/q F5/h E5/q D5/q B4/q C5/h E5/q"}  [21 ms]
+Created voice 'b_final' with 9 events.
+
+> voice.concat {"voice_names": "frase_b, b_medio, frase_b, b_final", "target_voice": "violin"}  [3 ms]
+Concatenated 4 voices → 'violin' (35 events).
+
+> harmony.diatonic_transpose {"voice": "frase_b", "steps": -2, "target_voice": "terceras"}  [11 ms]
+Diatonically transposed 'frase_b' down by 2 steps in C major → created 'terceras'.
+
+> query.voice {"voice": "terceras"}  [3 ms]
+Voice 'terceras': 8 events, total duration 3/1
+  E4/q C5/h | B4/q A4/h | F4/q D5/h | C5/q B4/h |
+
+> voice.create {"name": "der_b1", "notes": "r/dh r/dh r/dh r/dh r/dh r/dh r/dh r/dh"}  [3 ms]
+Created voice 'der_b1' with 8 events.
+
+> voice.create {"name": "der_b3", "notes": "r/h <C5 F5>/q r/h <Ab4 C5>/q r/h <F4 G4 B4>/q r/dh"}  [3 ms]
+Created voice 'der_b3' with 7 events.
+
+> voice.concat {"voice_names": "der_b1, terceras, der_b3", "target_voice": "piano_der"}  [3 ms]
+Concatenated 3 voices → 'piano_der' (23 events).
+
+> voice.delete {"name": "frase_b"}  [3 ms]
+Deleted voice 'frase_b'.
+
+> voice.delete {"name": "b_medio"}  [4 ms]
+Deleted voice 'b_medio'.
+
+> voice.delete {"name": "b_final"}  [3 ms]
+Deleted voice 'b_final'.
+
+> voice.delete {"name": "terceras"}  [5 ms]
+Deleted voice 'terceras'.
+
+> voice.delete {"name": "der_b1"}  [3 ms]
+Deleted voice 'der_b1'.
+
+> voice.delete {"name": "der_b3"}  [3 ms]
+Deleted voice 'der_b3'.
+
+> voice.create {"name": "piano_izq", "notes": "C3/q <G3 C4 E4>/q <G3 C4 E4>/q A2/q <A3 C4 E4>/q <A3 C4 E4>/q D3/q <A3 C4 F4>/q <A3 C4 F4>/q G2/q <G3 B3 F4>/q <G3 B3 F4>/q E2/q <G3 B3 E4>/q <G3 B3 E4>/q A2/q <G3 C#4 E4>/q <G3 C#4 E4>/q D3/q <F#3 A3 C4>/q <F#3 A3 C4>/q G2/q <G3 B3 D4>/q B2/q C3/q <G3 C4 E4>/q <G3 C4 E4>/q A2/q <A3 C4 E4>/q <A3 C4 E4>/q D3/q <A3 C4 F4>/q <A3 C4 F4>/q G2/q <G3 B3 F4>/q <G3 B3 F4>/q F2/q <A3 C4 F4>/q <A3 C4 F4>/q F2/q <Ab3 C4 F4>/q <Ab3 C4 F4>/q G2/q <G3 B3 D4 F4>/q <G3 B3 D4 F4>/q C3/q <G3 C4 E4>/q <G#3 B3 E4>/q"}  [4 ms]
+Created voice 'piano_izq' with 48 events.
+
+> harmony.suggest_harmony {"voice": "violin"}  [8 ms]
+Suggested harmony for 'violin': I I ii ii iii I IV iii I I ii ii ii ii iii I → Cmaj, Cmaj, Dm, Dm, Em, Cmaj, Fmaj, Em, Cmaj, Cmaj, Dm, Dm, Dm, Dm, Em, Cmaj. Progression saved.
+
+> harmony.set_key {"key": "C major"}  [2 ms]
+Key set to C major (no sharps or flats).
+
+> harmony.set_bars {"bars": "1:C 2:Am 3:Dm7 4:G7 5:Em 6:A7 7:D7 8:G 9:C 10:Am 11:Dm7 12:G7 13:F 14:Fm 15:G7 16:C"}  [3 ms]
+Set 16 bar chord(s): bar 1: Cmaj, bar 2: Am, bar 3: Dm7, bar 4: G7, bar 5: Em, bar 6: A7, bar 7: D7, bar 8: Gmaj, bar 9: Cmaj, bar 10: Am, bar 11: Dm7, bar 12: G7, bar 13: Fmaj, bar 14: Fm, bar 15: G7, bar 16: Cmaj.
+
+> voice.measure_count {"voice": "violin"}  [3 ms]
+Voice 'violin' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [2 ms]
+Voice 'piano_der' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 16 complete bar(s).
+
+> rules.check {}  [3 ms]
+✓ No violations found.
+
+> form.create_section {"name": "B", "measures": 16}  [3 ms]
+Created section 'B' with 3 voice(s) over 16 measure(s).
+
+> voice.delete {"name": "violin"}  [2 ms]
+Deleted voice 'violin'.
+
+> voice.delete {"name": "piano_der"}  [2 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [2 ms]
+Deleted voice 'piano_izq'.
+
+> harmony.set_key {"key": "A minor"}  [2 ms]
+Key set to A minor (no sharps or flats).
+
+> harmony.set_bars {"bars": "1:Am 2:E7 3:G7 4:C 5:F 6:Dm 7:E7 8:F 9:Dm 10:Am 11:E7 12:Am 13:Am 14:E7 15:Am 16:Am"}  [2 ms]
+Set 16 bar chord(s): bar 1: Am, bar 2: E7, bar 3: G7, bar 4: Cmaj, bar 5: Fmaj, bar 6: Dm, bar 7: E7, bar 8: Fmaj, bar 9: Dm, bar 10: Am, bar 11: E7, bar 12: Am, bar 13: Am, bar 14: E7, bar 15: Am, bar 16: Am.
+
+> voice.from_motif {"voice_name": "violin", "motif_name": "tema", "transform": "transpose", "interval": "P8", "direction": "up"}  [5 ms]
+Created voice 'violin' from motif 'tema' (8 events) with transpose.
+
+> voice.append {"name": "violin", "notes": "C6/dq B5/e A5/q F5/h D5/q E5/q G#5/q B5/q C6/h A5/q F5/q A5/q D6/q C6/q B5/q A5/q G#5/q B5/q E5/q A5/dh E5/dh D5/h B4/q C5/h B4/q A4/q r/q r/q"}  [3 ms]
+Appended 28 events to voice 'violin'. Total: 36 events.
+
+> voice.from_motif {"voice_name": "piano_der", "motif_name": "tema"}  [2 ms]
+Created voice 'piano_der' from motif 'tema' (8 events).
+
+> voice.create {"name": "violin_5_8", "notes": "C6/dq B5/e A5/q F5/h D5/q E5/q G#5/q B5/q C6/h A5/q"}  [3 ms]
+Created voice 'violin_5_8' with 10 events.
+
+> transform.transpose {"voice": "violin_5_8", "interval": "P8", "direction": "down", "target_voice": "der_5_8"}  [5 ms]
+Transposed 'violin_5_8' down by P8 → 'der_5_8' (10 events).
+
+> voice.create {"name": "der_9_16", "notes": "r/q <A4 D5>/q <A4 D5>/q r/q <A4 C5>/q <A4 C5>/q r/q <G#4 B4 D5>/q <G#4 B4 D5>/q <A4 C5 E5>/q r/q r/q E4/h A4/q G#4/h F4/q <C4 E4>/dh <A3 C4 E4>/q r/q r/q"}  [3 ms]
+Created voice 'der_9_16' with 20 events.
+
+> voice.concat {"voice_names": "piano_der, der_5_8, der_9_16", "target_voice": "der_total"}  [2 ms]
+Concatenated 3 voices → 'der_total' (38 events).
+
+> voice.delete {"name": "piano_der"}  [2 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "violin_5_8"}  [2 ms]
+Deleted voice 'violin_5_8'.
+
+> voice.delete {"name": "der_5_8"}  [2 ms]
+Deleted voice 'der_5_8'.
+
+> voice.delete {"name": "der_9_16"}  [2 ms]
+Deleted voice 'der_9_16'.
+
+> voice.concat {"voice_names": "der_total", "target_voice": "piano_der"}  [2 ms]
+Concatenated 1 voices → 'piano_der' (38 events).
+
+> voice.delete {"name": "der_total"}  [2 ms]
+Deleted voice 'der_total'.
+
+> voice.create {"name": "piano_izq", "notes": "A2/q <A3 C4 E4>/q <A3 C4 E4>/q G#2/q <B3 D4 E4>/q <B3 D4 E4>/q G2/q <B3 D4 F4>/q <B3 D4 F4>/q C3/q <G3 C4 E4>/q <G3 C4 E4>/q F2/q <A3 C4>/q <A3 C4>/q D2/q <A3 D4>/q <A3 D4>/q E2/q <G#3 D4>/q <G#3 D4>/q F2/q <A3 C4>/q <A3 C4>/q D3/q <A3 F4>/q <A3 F4>/q E2/q <A3 C4>/q <A3 C4>/q E2/q <G#3 D4>/q <G#3 D4>/q A2/q <A3 C4 E4>/q r/q A2/dh E2/dh A2/dh <A1 A2>/q r/q r/q"}  [4 ms]
+Created voice 'piano_izq' with 42 events.
+
+> harmony.suggest_harmony {"voice": "violin"}  [5 ms]
+Suggested harmony for 'violin': i iio VII iio i iio v i iv i v i i iio i i → Am, Bdim, Gmaj, Bdim, Am, Bdim, Em, Am, Dm, Am, Em, Am, Am, Bdim, Am, Am. Progression saved.
+
+> harmony.set_key {"key": "A minor"}  [2 ms]
+Key set to A minor (no sharps or flats).
+
+> harmony.set_bars {"bars": "1:Am 2:E7 3:G7 4:C 5:F 6:Dm 7:E7 8:F 9:Dm 10:Am 11:E7 12:Am 13:Am 14:E7 15:Am 16:Am"}  [3 ms]
+Set 16 bar chord(s): bar 1: Am, bar 2: E7, bar 3: G7, bar 4: Cmaj, bar 5: Fmaj, bar 6: Dm, bar 7: E7, bar 8: Fmaj, bar 9: Dm, bar 10: Am, bar 11: E7, bar 12: Am, bar 13: Am, bar 14: E7, bar 15: Am, bar 16: Am.
+
+> voice.measure_count {"voice": "violin"}  [2 ms]
+Voice 'violin' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [3 ms]
+Voice 'piano_der' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 16 complete bar(s).
+
+> rules.check {}  [23 ms]
+✓ No violations found.
+
+> form.create_section {"name": "A2", "measures": 16}  [3 ms]
+Created section 'A2' with 3 voice(s) over 16 measure(s).
+
+> voice.delete {"name": "violin"}  [2 ms]
+Deleted voice 'violin'.
+
+> voice.delete {"name": "piano_der"}  [2 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [2 ms]
+Deleted voice 'piano_izq'.
+
+> form.describe {}  [7 ms]
+ABA2: A(16 bars) → B(16 bars) → A2(16 bars)
+Total: 48 measures.
+
+> form.build {}  [8 ms]
+Built score from formal plan: ABA2: A(16 bars) → B(16 bars) → A2(16 bars)
+Total measures: 48
+Assembled 3 part(s). Use score.describe or export.midi to see/export the result.
+
+> score.assign_instrument {"voice": "violin", "instrument": "violin"}  [4 ms]
+Assigned 'violin' to violin (GM program 40, channel 0).
+
+> score.assign_instrument {"voice": "piano_der", "instrument": "piano"}  [2 ms]
+Assigned 'piano_der' to piano (GM program 0, channel 1).
+
+> score.assign_instrument {"voice": "piano_izq", "instrument": "piano"}  [2 ms]
+Assigned 'piano_izq' to piano (GM program 0, channel 2).
+
+> voice.set_dynamics {"voice": "violin", "dynamics": "mf"}  [2 ms]
+Set dynamics for 'violin' to mf (velocity 80).
+
+> voice.set_dynamics {"voice": "piano_der", "dynamics": "p"}  [2 ms]
+Set dynamics for 'piano_der' to p (velocity 49).
+
+> voice.set_dynamics {"voice": "piano_izq", "dynamics": "mp"}  [2 ms]
+Set dynamics for 'piano_izq' to mp (velocity 64).
+
+> voice.add_expression_curve {"voice": "violin", "start_bar": 9, "end_bar": 13, "from_value": 80, "to_value": 110, "curve": "exponential"}  [5 ms]
+Added exponential expression curve to 'violin': bars 9–13, CC 11 80 → 110.
+
+> voice.add_expression_curve {"voice": "violin", "start_bar": 17, "end_bar": 28, "from_value": 65, "to_value": 90, "curve": "linear"}  [2 ms]
+Added linear expression curve to 'violin': bars 17–28, CC 11 65 → 90.
+
+> voice.add_expression_curve {"voice": "violin", "start_bar": 29, "end_bar": 33, "from_value": 80, "to_value": 120, "curve": "exponential"}  [2 ms]
+Added exponential expression curve to 'violin': bars 29–33, CC 11 80 → 120.
+
+> voice.add_expression_curve {"voice": "violin", "start_bar": 41, "end_bar": 48, "from_value": 100, "to_value": 50, "curve": "linear"}  [2 ms]
+Added linear expression curve to 'violin': bars 41–48, CC 11 100 → 50.
+
+> score.set_tempo_change {"start_bar": 45, "end_bar": 48, "to_bpm": 112, "curve": "exponential"}  [5 ms]
+Added ritardando: bars 45–48 → 112 BPM (exponential curve). Will affect both MIDI playback and LilyPond notation.
+
+> voice.list {}  [5 ms]
+Voices:
+  piano_der: 48 bars, 109 events, duration 36/1
+  piano_izq: 48 bars, 111 events, duration 36/1
+  violin: 48 bars, 107 events, duration 36/1
+
+> rules.check {}  [8 ms]
+✓ No violations found.
+
+> rules.check_range {"voice": "violin", "instrument": "violin"}  [6 ms]
+3 violation(s): 0 error(s), 3 warning(s), 0 suggestion(s)
+
+⚠ range: Note A6 is in the extreme register of Violin (note 72) in 'violin'
+⚠ range: Note G#6 is in the extreme register of Violin (note 73) in 'violin'
+⚠ range: Note G6 is in the extreme register of Violin (note 76) in 'violin'
+
+> harmony.set_key {"key": "A minor"}  [2 ms]
+Key set to A minor (no sharps or flats).
+
+> score.describe {}  [4 ms]
+Title: Vals (music.build)
+Tempo: 144 BPM
+Time signature: 3/4
+Key: A minor
+Progression: i iio VII iio i iio v i iv i v i i iio i i
+Bar chords: 48 bars defined
+Voices (3):
+  piano_der: 109 events, duration 36/1 [piano] dyn=p
+  piano_izq: 111 events, duration 36/1 [piano] dyn=mp
+  violin: 107 events, duration 36/1 [violin] dyn=mf
+Motifs (2):
+  tema: 8 events
+  frase_b: 8 events
+
+> form.describe {}  [4 ms]
+ABA2: A(16 bars) → B(16 bars) → A2(16 bars)
+Total: 48 measures.
+
+> export.all {"folder": "mbd_vals"}  [1860 ms]
+<repo>\tools\externos\music.build-salida\examen\vals\mbd_vals.mid
+<repo>\tools\externos\music.build-salida\examen\vals\mbd_vals.ly
+
+> export.musicxml {"filename": "mbd_vals.musicxml"}  [24 ms]
+MusicXML written to: <repo>\tools\externos\music.build-salida\mbd_vals.musicxml
+[recurso mbd_vals.musicxml application/vnd.recordare.musicxml+xml]
+
+TOTAL 2.52 s, 126 llamadas

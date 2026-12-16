@@ -1,0 +1,21 @@
+# Plan de bajo-clavado.ly (prueba de los avisos de banda del bajo, analisis_bajo.py): solo lo que usa el analizador.
+[obra]
+titulo = "bajo-clavado"
+tonalidad = "do mayor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 16
+estilo = "romantico"
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 8
+melodia = "violin"
+
+[[secciones]]
+id = "B"
+inicio = 9
+fin = 16
+melodia = "violin"

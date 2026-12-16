@@ -1,0 +1,63 @@
+# Plan de la prueba sembrada del cuaderno de bocetos (herramientas/pruebas/test_cuaderno.py), copia del del piloto. Modelo completo: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-14-cuaderno-piloto/plan.toml
+# Plan mínimo: solo sirve para dar la armonía común sobre la que se escriben y se miden los 12
+# candidatos de tema de bocetos.ly (sección «Tema»). No es una obra.
+
+[obra]
+titulo = "Cuaderno piloto: tema en mi bemol"
+slug = "cuaderno-sembrado"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "mi bemol mayor"         # no usada en obras/catalogo.md
+compas = "4/4"
+tempo = 66
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 0.6
+compases_totales = 10                # 0,6 × 66 ÷ 4 = 9,9
+recurso_firma = "Piloto del cuaderno de bocetos: 12 candidatos de tema sobre la misma armonía, filtrados con herramientas/cuaderno.py"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una romanza tranquila de violín, a media voz"
+narrativa = """
+Un tema de 8 compases, período de antecedente (semicadencia) y consecuente (cadencia perfecta), y dos
+compases de cierre plagal. Solo existe para probar el cuaderno de bocetos.
+"""
+
+[motivo]
+descripcion = "Se elige entre los finalistas del cuaderno (obras/2026-12-14-cuaderno-piloto/cuaderno/cuaderno.md)"
+ritmo = ""
+
+[climax]
+compas = 6                           # la cima del tema, en el IV del c. 6 (6 / 10)
+descripcion = "La cima del consecuente, sobre el IV (c. 6)."
+
+[[secciones]]
+id = "Tema"
+funcion = "tema: período de 8 (antecedente de 4 → SC; consecuente de 4 → CAP)"
+inicio = 1
+fin = 8
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I | V6 | vi | SC:V | I | V43/IV IV | ii65 V7 | CAP:I"
+# bajo: Mi♭ | Re | Do | Si♭ | Mi♭ | Si♭ La♭ | La♭ Si♭ | Mi♭
+melodia = "violin"
+textura = "violín cantabile en la cuerda La y Mi; piano: acordes en corcheas repetidas en el registro medio (m.d.), bajo en blancas (m.i.)"
+dinamica = "p; regulador hacia la cima (c. 6); p en la cadencia"
+
+[[secciones]]
+id = "Cierre"
+funcion = "cierre plagal sobre pedal de tónica"
+inicio = 9
+fin = 10
+tonalidad = "mi bemol mayor"
+cadencia_final = "PL"
+tension = 2
+armonia = "IV64 | PL:I"
+# bajo: Mi♭ | Mi♭
+melodia = "violin"
+textura = "violín en notas largas; piano: acordes tenidos"
+dinamica = "pp"

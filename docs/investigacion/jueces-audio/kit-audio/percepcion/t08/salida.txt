@@ -1,0 +1,1 @@
+{"respuesta": "menor", "como_lo_sabes": "El arpegio ascendente contiene una tercera menor y el acorde final suena con el carácter sombrío propio de un acorde menor.", "pude_oir_el_audio": true}

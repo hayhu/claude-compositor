@@ -1,0 +1,12 @@
+{
+ "id": "burgmuller-op100-3",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "23",
+  "24",
+  "25",
+  "26"
+ ],
+ "cambios": "Cambios: c. 23–26 (solo la mano izquierda; la melodía queda intacta). En el original, la retransición hacia la vuelta del tema (c. 27) se quedaba sin bajo: la mano izquierda se movía en la región de G4–F#4, por encima de la armonía, y el paso más tenso de la pieza sonaba hueco. **c. 23**: el bajo A2 sostiene el A7(♭9) y la línea interior Bb–A–G baja una octava (Bb3–A3–G3), lo que despeja el registro de la m.d. **c. 24**: un pedal D3 con acordes repetidos [F#3 C4] define el D7(♭9) bajo el Eb5 de la melodía, que gana fuerza como novena. **c. 25**: el bajo G2–A2 convierte la segunda mitad en un la menor (ii), de modo que el F#5 acentuado funciona como apoyatura sobre E5 y el compás prepara una progresión ii–V. **c. 26**: el bajo baja a D3 y las voces interiores dibujan un 6/4–5/3 cadencial ([B3 D4] → [A3 C4], es decir, D7). La semicadencia resultante es firme y resuelve con naturalidad en el G de la reexposición (c. 27).",
+ "intento": 1
+}

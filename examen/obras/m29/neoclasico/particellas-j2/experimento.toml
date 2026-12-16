@@ -1,0 +1,29 @@
+# Particellas (F6, proc.particellas): a (diálogo y cuña en la musette, dúo nuevo en A′) frente a b (el violín canta
+# toda la musette sobre el bordón; A′ con el bajo de A). Kit ciego con la misma reducción que el ancla.
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m29/neoclasico/particellas-j2/experimento.toml salida/k7q3
+semilla = 20261218
+
+[[tema]]
+id = "particella-a"
+ly = "examen/obras/m29/neoclasico/particella-a-gavota.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 34]]
+
+[[tema]]
+id = "particella-b"
+ly = "examen/obras/m29/neoclasico/particella-b-gavota.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 34]]
+
+[[grupo]]
+id = "danza-entera"
+compas = "4/4"
+pulso = "4"
+compases = 34
+pruebas = ["particella-a"]
+anclas = ["particella-b"]
+encargo = "Danza moderada en 4/4 con anacrusa de medio compás, modo mayor, para violín y piano, de estilo neoclásico (danza antigua con armonía del siglo XX: desvíos por semitono, séptimas sin resolver, cadencias que se tuercen): la danza, una sección central contrastante sobre un bordón y la danza abreviada. La obra entera."

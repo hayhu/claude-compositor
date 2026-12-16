@@ -1,0 +1,142 @@
+# ============================================================================
+# PLAN DE LA PIEZA SB8 (calibración de discriminación, exp. 3, «sin alma»).
+# Plan armónico, formal y de textura sacado de un tema real de repertorio (16 compases, sin
+# las repeticiones). No contiene ninguna nota de la melodía: el compositor inventa el tema,
+# sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB8/plan.toml
+#
+# Notas del análisis:
+# - El c. 1 es completo (no hay anacrusa) y no hay introducción: los dos instrumentos empiezan
+#   juntos en el primer tiempo.
+# - Forma binaria de 8 + 8 compases (en el original, cada parte con repetición; aquí sin
+#   repetir). 1.ª parte: antecedente de 4 (semicadencia en sol) y consecuente de 4 que modula a
+#   re (CAP en re). 2.ª parte: secuencia descendente de dos eslabones de 2 compases
+#   (IV–V–i en la menor; IV–V–I en sol) y frase cadencial de 4 en sol (CAP final).
+# - Ritmo armónico: en 2/4, dos cifrados por compás = uno por negra; cuatro = uno por corchea
+#   («%» mantiene el acorde anterior). Lo normal es un acorde por negra; se acelera a corcheas
+#   en los compases que preparan las cadencias (c. 3, 4, 7, 9, 11, 15).
+# - Bajo implícito (m.i. del piano; entre corchetes, notas de paso; «—» = silencio del bajo):
+#   c. 1–4:   Sol Fa# | Mi Re | Do [Do#] | Re [Fa#]
+#   c. 5–8:   Sol Fa# | Mi Do# | Re Sol La La (corcheas) | Re La Re (rebote de octava)
+#   c. 9–12:  — Re [Do] Si Mi | La — | — Do [Si] La Re | Sol —
+#   c. 13–16: Do | Si | Do Re Re | Sol Re Sol (rebote de octava)
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB8"
+slug = "pieza-sb8"
+plantilla = "violin-piano"
+estilo = "clasico"
+caracter = "tema cantable sencillo y gracioso, de movimiento moderado"
+tonalidad = "sol mayor"
+compas = "2/4"
+tempo = 63                           # negra = 63 (andantino); la fuente no da metrónomo
+unidad_tempo = "4"
+anacrusa = false                     # el c. 1 es completo; sin introducción
+duracion_min = 0.5                   # 16 compases × 2 negras ÷ 63
+compases_totales = 16
+recurso_firma = "Dúo de papeles complementarios: el piano lleva el tema en la m.d. sobre un bajo quebrado en corcheas, y el violín le acompaña con un contracanto sencillo, se une a él en terceras en las cadencias y en la 2.ª parte le responde con réplicas breves y enérgicas"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una canción amable y sin prisa, de salón, clara y equilibrada"
+narrativa = """
+Tema cantable de estilo clásico para violín y piano, sencillo, simétrico y de carácter amable.
+La primera parte afirma la tónica en un tono tranquilo, se detiene a media frase en la dominante
+y, en la respuesta, se abre con naturalidad hacia el tono de la dominante, donde cierra a dúo.
+La segunda parte trae el único contraste: una breve secuencia que pasa por el relativo menor de
+la subdominante, con réplicas enérgicas del violín que se apagan enseguida, y que en el segundo
+eslabón regresa a la tónica. Una frase cadencial luminosa, en el registro agudo, cierra el tema
+con una cadencia perfecta tranquila.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 10
+descripcion = "Llegada al i de la menor (ii de la tónica), primer eslabón de la secuencia de la 2.ª parte: tónica menor en estado fundamental tras su V; es el único punto de color menor del tema y el violín alcanza aquí su nota más aguda (agudo del violín), tras una réplica en f que se apaga a p; el piano arpegia el acorde en el registro medio y el bajo calla en la 2.ª mitad del compás. Clímax suave, propio de un tema sencillo: es más de color y de registro que de volumen"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "1.ª parte, antecedente (c. 1–4): presentación de la tónica con bajo que baja por grados desde la tónica hasta la dominante; aceleración armónica en los c. 3–4 y semicadencia en el 1.er tiempo del c. 4, prolongada con V7 que enlaza con el consecuente"
+inicio = 1
+fin = 4
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 2
+armonia = "I V6 | vi iii6 | ii6 % % V65/V | SC:V (retardo 4–3) % V7 V65"
+melodia = "piano"
+textura = "el piano lleva el tema en la m.d., en el registro medio-agudo; m.i.: bajo quebrado en corcheas (bajo y una nota superior del acorde, alternando) en los c. 1–2, y en los c. 3–4 bajo tenido con una voz interior que entra a contratiempo; violín: contracanto sencillo en notas largas, en el mismo registro que la m.d. del piano o justo por debajo"
+dinamica = "p, dolce, sin reguladores marcados"
+
+[[secciones]]
+id = "A2"
+funcion = "1.ª parte, consecuente (c. 5–6): vuelve el principio con la misma armonía que el c. 1; en el c. 6 el acorde semidisminuido sobre la sensible de re hace de pivote hacia la dominante"
+inicio = 5
+fin = 6
+tonalidad = "sol mayor"
+cadencia_final = "-"
+tension = 3
+armonia = "I V6 | vi vii/o7/V (pivote hacia re)"
+melodia = "piano (el violín, en contracanto más movido)"
+textura = "como al principio (m.d. con el tema, m.i. en bajo quebrado de corcheas), pero el contracanto del violín se anima en el c. 6, en el registro medio, por debajo de la m.d."
+dinamica = "p"
+
+[[secciones]]
+id = "A3"
+funcion = "1.ª parte, cierre del consecuente (c. 7–8): cadencia perfecta en re, tono de la dominante, que cierra la 1.ª parte; el c. 7 es el compás cadencial (bajo por corcheas I–IV–V) y el c. 8 llega a la tónica con una apoyatura doble en el 1.er tiempo"
+inicio = 7
+fin = 8
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I ii6 Cad64 V (armonía de paso sobre el bajo) | CAP:I (apoyatura doble del V sobre el bajo de tónica)"
+melodia = "piano y violin a dúo (terceras paralelas)"
+textura = "violín y m.d. del piano a dúo, en terceras paralelas, en el registro medio; m.i.: bajo en corcheas en el c. 7 y, en el c. 8, rebote de octava del bajo (tónica, dominante, tónica grave) con la tónica tenida al final"
+dinamica = "p, con un leve crescendo en el c. 7 y diminuendo a la cadencia"
+
+[[secciones]]
+id = "B1"
+funcion = "2.ª parte, 1.er eslabón de la secuencia (c. 9–10): tonicización de la menor (ii de sol); el acorde de re de la cadencia anterior pasa a funcionar como IV de la menor (con la 6.ª ascendida), el bajo baja por grados hasta la 5.ª del V y salta a su fundamental, y llega el i (clímax)"
+inicio = 9
+fin = 10
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "IV (con 3.ª mayor) % V64 (de paso) V | CAP:i (clímax)"
+melodia = "piano y violin en diálogo (el violín responde)"
+textura = "cambio de textura: el piano en acordes de dos sonidos repetidos por corcheas en la m.d., registro medio, y bajo en octavas a contratiempo en la m.i. (calla en el primer tiempo); en el c. 10, bajo en octava en el 1.er tiempo y silencio después, y la m.d. arpegia el acorde; el violín interviene con réplicas breves que van al agudo, en diálogo con el piano"
+dinamica = "mf en el piano; réplicas del violín en f que caen enseguida a p"
+sorpresa = "Primer color menor del tema y primeras réplicas en f del violín, que rompen la placidez de la 1.ª parte y se apagan enseguida"
+
+[[secciones]]
+id = "B2"
+funcion = "2.ª parte, 2.º eslabón de la secuencia (c. 11–12): el mismo modelo un tono más bajo, ahora en la tónica (IV–V–I); la llegada al I del c. 12 cierra la secuencia, pero no la pieza"
+inicio = 11
+fin = 12
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "IV % V64 (de paso) V | CAP:I (llegada de la secuencia)"
+melodia = "piano y violin en diálogo"
+textura = "la misma textura que el eslabón anterior, un tono más baja: acordes de dos sonidos por corcheas en la m.d., bajo en octavas a contratiempo, y en el c. 12 bajo en el 1.er tiempo con la m.d. arpegiando; el violín repite su papel de réplica, algo menos agudo"
+dinamica = "mf en el piano; réplica del violín en f que cae a p"
+
+[[secciones]]
+id = "B3"
+funcion = "2.ª parte, frase cadencial (c. 13–16): IV–I6 con toda la textura en el registro agudo y cadencia perfecta final con ii6–Cad64–V7–I; el c. 16 llega a la tónica con una apoyatura doble en el 1.er tiempo, como el c. 8"
+inicio = 13
+fin = 16
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "IV | I6 | ii6 % Cad64 V7 | CAP:I (apoyatura doble del V sobre el bajo de tónica)"
+melodia = "piano"
+textura = "la textura más luminosa: en los c. 13–14 la m.i. sube al registro medio con el acorde quebrado en corcheas, la m.d. en el agudo y el violín en arpegios del acorde por debajo de ella; en el c. 15 el piano en acordes de dos sonidos y el bajo tenido que pasa a la dominante; en el c. 16 violín y piano a dúo en terceras y sextas, y rebote de octava del bajo (tónica, dominante, tónica grave)"
+dinamica = "mf luminoso en los c. 13–14; p en el cierre"

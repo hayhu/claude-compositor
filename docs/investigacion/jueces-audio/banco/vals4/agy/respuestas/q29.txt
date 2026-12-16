@@ -1,0 +1,60 @@
+{
+  "descripcion": {
+    "A": "Pieza para violín y piano en compás ternario (~2:20), con sonido seco, cercano y claramente sintético/virtual. 1) Forma: introducción de piano solo (00:00–00:06); sección A con el tema principal al violín con arco en modo menor en dos frases (00:06–00:15 y 00:15–00:24); variación inmediata del tema A en pizzicato (00:24–00:34); breve transición intensa con arco (00:34–00:41); sección B contrastante en modo mayor brillante (00:41–01:01); retransición de tensión (01:01–01:09); reexposición A' donde vuelve el tema principal en menor con arco (01:09–01:28), omitiendo el pizzicato y enlazando mediante un giro ascendente (01:27–01:28) con una sección culminante en modo mayor (01:28–01:55); y coda (01:55–02:20) que evoca el bajo descendente en acordes picados (01:55–02:01), un eco agudo del violín (02:01–02:06), el regreso literal del motivo de la introducción al piano (02:06–02:10) y una nota aguda sostenida final del violín (02:10–02:20). 2) Melodía principal: arranca en 00:06 con un motivo quejumbroso de notas repetidas con inflexiones descendentes y saltos expresivos, subiendo progresivamente en su segunda frase (00:15–00:24); la cima melódica global llega en la sección mayor final, alrededor de 01:45–01:48, en el registro más agudo del violín. 3) Bajo y acompañamiento: el bajo se mueve con dirección clara; en A (00:06–00:34) y A' (01:09–01:27) desciende cromáticamente paso a paso bajo un acompañamiento de acordes ternarios; en B (00:41–01:01) cambia por completo a arpegios fluidos; en 01:01–01:09 pasa a acordes marcados y pesados; en 01:28–01:55 sostiene armonías amplias y direccionales hacia la cadencia; en 01:55–02:01 adopta acordes breves y separados. 4) Contraste: cambio real de tonalidad/modo (menor en A, mayor luminoso en B y mayor homónimo en 01:28), de textura (arco lírico, pizzicato ligero, arpegios cantábiles, acordes plenos y coda transparente) y de registro. 5) Clímax: se prepara desde la retransición (01:01–01:09), el retorno de A' (01:09–01:27) y el impulso ascendente de 01:27–01:28, desarrollándose en dos oleadas en mayor (01:28–01:41 y 01:41–01:55) hasta la cumbre en 01:45–01:48 antes de resolver en 01:55. Producción: mezcla muy seca, violín algo nasal/áspero en el agudo con vibrato artificial evidente y piano de ataque algo duro y poca resonancia de sala.",
+    "B": "Es exactamente la misma composición e idéntica ejecución (mismas notas, ritmo, tempo, estructura y frases) que A, pero con una producción mucho más cuidada y reverberante. 1) Forma: idéntica — introducción al piano (00:00–00:06), tema A en menor con arco (00:06–00:24), tema A en pizzicato (00:24–00:34), transición (00:34–00:41), sección B lírica en mayor (00:41–01:01), retransición (01:01–01:09), regreso A' en menor (01:09–01:28) que en vez del pizzicato desemboca en la sección culminante en mayor (01:28–01:55), y coda cíclica (01:55–02:20) con retorno del motivo inicial al piano (02:06–02:10) y nota larga final del violín (02:10–02:20). 2) Melodía principal: la misma idea quejumbrosa en 00:06–00:24 y la misma culminación en registro agudo alrededor de 01:45–01:48. 3) Bajo y acompañamiento: el mismo bajo descendente cromático en A/A', cambio a arpegios continuos en B (00:41–01:01), acordes densos en 01:01–01:09, soporte armónico amplio en 01:28–01:55 y acordes staccato en 01:55–02:01. 4) Contraste: idéntico contraste compositivo de modo, registro, textura y articulación entre secciones, mejor realzado por la acústica. 5) Clímax: mismo arco de preparación (01:09–01:28) y misma cima en 01:45–01:48. Producción: a diferencia de A, B sitúa ambos instrumentos en una sala resonante y cálida; el violín suena más redondo, suave y con cuerpo (menos nasal en el agudo), el piano tiene mayor profundidad y sustain natural, y el pizzicato (00:24–00:34) se integra mucho mejor en la mezcla, aunque en los finales sostenidos (02:10–02:20) y en la regularidad del pulso aún se percibe su origen de instrumentos virtuales/muestreados."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–00:06 — Solo cambia la producción: el piano en A suena seco y algo metálico/percusivo, mientras que en B tiene mayor cuerpo grave, ataque más suave y reverberación de sala.",
+    "00:06–00:24 — El violín en A es seco, delgado y ligeramente nasal; en B suena más cálido, amplio y fundido con el piano en un espacio acústico común.",
+    "00:24–00:34 — El pizzicato en A destaca demasiado seco y artificial sobre el piano; en B se percibe más natural, redondo y equilibrado dentro de la reverberación.",
+    "00:41–01:01 — Los arpegios del piano en B resuenan con mayor riqueza y sustain, dando un carácter más envolvente a la sección mayor frente al sonido plano y seco de A.",
+    "01:28–01:55 — En el clímax agudo (especialmente 01:45–01:48), el violín de A se vuelve estridente y muestra un vibrato sintético; en B el agudo suena más pleno, suave y controlado.",
+    "02:10–02:20 — En la nota final sostenida del violín, A expone con claridad un timbre seco y artificial, mientras que B suaviza el decaimiento con cola reverberante más musical."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:06 — Motivo rítmico-armónico inicial al piano que reaparecerá como cierre cíclico en 02:06–02:10 (coherencia formal).",
+      "00:06–00:24 — Tema principal bien perfilado sobre bajo descendente cromático en el piano (memorabilidad y dirección armónica).",
+      "00:24–00:34 — Variación inmediata del tema en pizzicato que refresca la textura antes de pasar a la sección B.",
+      "00:41–01:01 — Modulación a modo mayor luminoso y cambio de acompañamiento a arpegios fluidos (contraste real).",
+      "01:01–01:28 — Retransición tensa seguida del retorno del tema A' en menor y un enlace ascendente (01:27–01:28) que prepara el cambio de modo.",
+      "01:28–01:55 — Sección expansiva en modo mayor que culmina en el registro más alto del violín alrededor de 01:45–01:48 (clímax ganado).",
+      "01:55–02:20 — Coda breve con eco del bajo descendente en acordes picados, cita de la introducción y nota final sostenida; el sonido seco y nasal evidencia las limitaciones de producción."
+    ],
+    "B": [
+      "00:00–00:06 — Idéntica introducción al piano que en A, ahora con mayor calidez y reverberación de sala.",
+      "00:06–00:24 — Mismo tema principal y bajo descendente cromático; el timbre más redondo del violín realza la línea sin alterar ninguna nota.",
+      "00:24–00:34 — Mismo pasaje en pizzicato, mucho mejor integrado acústicamente con el piano.",
+      "00:41–01:01 — Misma sección contrastante en mayor con arpegios al piano, favorecida por una mezcla más resonante y profunda.",
+      "01:09–01:28 — Mismo retorno de A' en menor que suprime el pizzicato para proyectarse directamente hacia la sección culminante.",
+      "01:28–01:55 — Misma sección en modo mayor con cima melódica y dinámica en 01:45–01:48, aquí sin la aspereza tímbrica de A.",
+      "01:55–02:20 — Misma coda cíclica con retorno del motivo inicial (02:06–02:10) y nota larga final del violín, más natural en mezcla aunque todavía perceptiblemente virtual."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 4
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}

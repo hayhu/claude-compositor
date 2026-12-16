@@ -1,0 +1,56 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve para violín solo y piano (~02:11). Forma: introducción de piano solo (00:00–00:05); sección A en modo menor en dos frases (00:05–00:15 y 00:15–00:25); interludio con violín en pizzicato (00:25–00:35) y breve puente cantabile agudo con arco (00:35–00:42); sección B contrastante y lírica (00:42–01:02); retransición de acordes pulsados (01:02–01:10); regreso completo de A' en menor (01:10–01:30), con acompañamiento de piano algo más lleno y firme; breve subida de enlace (01:30–01:32) hacia una sección climática en modo mayor (01:32–01:50); corte directo a una coda rítmica en staccato (01:50–01:58); reaparición del motivo inicial del piano (01:58–02:03) y nota larga final del violín (02:03–02:11). Melodía principal: motivo melancólico de suspiros descendentes repetidos en modo menor (00:05) que en su segunda frase asciende hasta una primera cima local en 00:21–00:23; en la transformación a modo mayor (01:32) se vuelve luminosa y alcanza la cima general de la pieza alrededor de 01:44–01:46. Bajo y acompañamiento: el bajo se mueve con dirección clara (especialmente en líneas descendentes por grados conjuntos bajo la sección A y el pizzicato), y el acompañamiento cambia por secciones: acordes marcados/separados en A (00:05), diálogo ligero en el pizzicato (00:25), arpegios fluidos y ligados en B (00:42), acordes repetidos insistentes en la retransición (01:02), apoyo pleno en A' y en el pasaje mayor (01:10–01:50) y acordes secos en staccato en la coda (01:50). Contraste: real en tonalidad/modo (menor inicial → giro armónico lírico en 00:42 → modo mayor brillante en 01:32), textura (arco, pizzicato, arpegios, pulsación dramática, staccato), ritmo y registro. Clímax: en 01:44–01:46, preparado mediante la tensión de la retransición (01:02), la reexposición firme en menor (01:10), la subida de enlace (01:30) y la primera frase en mayor (01:32–01:41), aunque el paso inmediato a la coda en staccato en 01:50 corta algo bruscamente su distensión. Composición vs. producción: la composición está bien estructurada y enmarcada; la producción suena limpia y equilibrada, con reverberación moderada, pero claramente muestreada/sintetizada (vibrato muy uniforme y ataques algo mecánicos en el violín, piano digital).",
+    "B": "Es la misma pieza para violín solo y piano y con la misma producción, pero unos 10 segundos más larga (~02:21) por un pasaje adicional tras el clímax. Forma: idéntica a A desde 00:00 hasta 01:50 (introducción de piano 00:00–00:05; sección A en menor 00:05–00:25; interludio en pizzicato 00:25–00:35; puente agudo con arco 00:35–00:42; sección B lírica sobre arpegios 00:42–01:02; retransición pulsada 01:02–01:10; regreso de A' en menor 01:10–01:30; enlace ascendente 01:30–01:32; sección climática en modo mayor 01:32–01:50). A partir de 01:50, en lugar de saltar directamente a la coda en staccato, B añade una frase lírica de posclímax (01:50–02:00) en un registro medio-cálido del violín y con ritmo melódico más reposado, tras la cual entran la misma coda rítmica en staccato (02:00–02:08), la reaparición del motivo inicial del piano (02:08–02:13) y la nota larga final del violín (02:13–02:21). Melodía principal, bajo/acompañamiento y contraste: iguales a los de A en todo el cuerpo de la obra (motivo de suspiros en menor sobre bajo descendente dirigido, cima local en 00:21–00:23, cambios de textura entre acordes marcados, pizzicato, arpegios en B y pulsación en 01:02, y cima general en modo mayor en 01:44–01:46), pero enriquecidos en 01:50–02:00 por un descenso expresivo y cantabile con armonía cálida y más sostenida que amortigua la salida del clímax. Clímax: mismo punto culminante y preparación que en A (01:44–01:46), pero mejor resuelto gracias a la relajación lírica de 01:50–02:00 antes del giro juguetón de la coda (02:00). Composición vs. producción: la producción es idéntica a la de A (mismos timbres muestreados de violín y piano, misma mezcla y sala), de modo que la diferencia apreciable entre ambas grabaciones es estrictamente compositiva/formal."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "01:50–02:00 — En B aparece una frase lírica adicional de posclímax (violín en registro medio, fraseo más amplio y cálido sobre acompañamiento más sostenido) que en A no está; A pasa directamente de la cadencia del clímax mayor a la coda en staccato en 01:50.",
+    "01:50–02:11 (A) vs 02:00–02:21 (B) — Como consecuencia del pasaje añadido en B, la coda en staccato, el regreso del motivo inicial del piano y la nota larga final ocurren unos 10 segundos más tarde en B, aunque con las mismas notas y el mismo sonido."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 5,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:05–00:25 — Tema principal en menor con motivo reconocible de intervalos descendentes sobre bajo con dirección descendente; cima local en 00:21–00:23.",
+      "00:25–00:35 — Contraste de textura mediante violín en pizzicato en diálogo con el piano.",
+      "00:42–01:02 — Sección B contrastante con cambio tonal y paso del acompañamiento a arpegios fluidos.",
+      "01:02–01:10 — Retransición de acordes repetidos y notas tensas del violín que prepara el regreso de A' en 01:10.",
+      "01:32–01:50 — Giro a modo mayor y clímax principal en 01:44–01:46.",
+      "01:50–01:58 — Entrada inmediata de la coda en staccato nada más cerrar la frase del clímax, generando un contraste algo abrupto antes del marco final del piano (01:58–02:03)."
+    ],
+    "B": [
+      "00:05–00:25 — Mismo tema principal en menor con bajo descendente dirigido y primera cima en 00:21–00:23.",
+      "00:25–00:35 — Mismo interludio en pizzicato y contraste textural.",
+      "00:42–01:02 — Misma sección B cantabile sobre arpegios del piano.",
+      "01:02–01:30 — Misma retransición pulsada (01:02–01:10) y reexposición completa de A' en menor (01:10–01:30).",
+      "01:32–01:50 — Misma sección en modo mayor con el clímax principal en 01:44–01:46.",
+      "01:50–02:00 — Frase lírica adicional de distensión en registro medio que deja respirar el clímax antes de la coda en staccato (02:00–02:08) y el retorno del motivo de piano inicial (02:08–02:13)."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "B",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

@@ -1,0 +1,11 @@
+{
+ "encargo": "lento-chelo",
+ "id": "real:viardot-lamento",
+ "compases_cambiados": [
+  "28",
+  "29",
+  "30"
+ ],
+ "cambios": "Cambios: c. 28–30 (el clímax, que era el pasaje más débil: el solista callaba justo en el ff, repetía G4 y saltaba una 7.ª disminuida, y el piano se reducía a notas sueltas). En el c. 28, el solista entra ya en el tiempo 1 con un bordado Bb4–Ab4–G4 que sube a Bb4. El piano retoma el patrón «acorde + nota» de los cc. 20–27 sobre Eb7, que sigue al C7 del c. 27 por cromatismo del bajo (E3→Eb). Además se suprime el regulador « < » duplicado. En el c. 29, la línea alcanza su verdadero punto culminante en Eb5, con ff y bajo en octavas (Eb2–Eb3). En el c. 30, el Eb7 resuelve en A7(b9), su sustituto a distancia de tritono (G y Db/C# son notas comunes). El solista desciende por el arpegio C#5–Bb4–G4–E4 con diminuendo, lo que disipa el clímax de forma natural y prepara la entrada de A4 en p en el c. 31.",
+ "intento": 1
+}

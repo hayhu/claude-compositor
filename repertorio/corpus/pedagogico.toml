@@ -1,0 +1,1108 @@
+# Corpus pedagógico: compositores menores y maestros de lo sencillo (docs/investigacion/bueno-frente-a-simple.md).
+# Lista de partida de docs/investigacion/bueno-frente-a-simple/corpus.py (la tubería de tuberia.py con otra lista
+# y otro manifiesto). Mismo esquema que ampliado.toml, más `nivel` ("menor" | "maestro").
+
+[[obra]]
+id = "burgmuller-op100-1"
+mutopia = 202
+carpeta = "burgmuller-op100-1"
+inst = "pf"
+titulo = "25 estudios fáciles op. 100, n.º 1, La candeur"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato"
+tempo_negra = 112
+
+[[obra]]
+id = "burgmuller-op100-2"
+mutopia = 203
+carpeta = "burgmuller-op100-2"
+inst = "pf"
+titulo = "op. 100, n.º 2, L'arabesque"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro scherzando"
+tempo_negra = 152
+
+[[obra]]
+id = "burgmuller-op100-3"
+mutopia = 218
+carpeta = "burgmuller-op100-3"
+inst = "pf"
+titulo = "op. 100, n.º 3, La pastorale"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Andantino"
+tempo_negra = 84
+
+[[obra]]
+id = "burgmuller-op100-4"
+mutopia = 219
+carpeta = "burgmuller-op100-4"
+inst = "pf"
+titulo = "op. 100, n.º 4, La petite réunion"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro non troppo"
+tempo_negra = 112
+
+[[obra]]
+id = "burgmuller-op100-5"
+mutopia = 214
+carpeta = "burgmuller-op100-5"
+inst = "pf"
+titulo = "op. 100, n.º 5, Innocence"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Moderato"
+tempo_negra = 112
+
+[[obra]]
+id = "burgmuller-op100-6"
+mutopia = 215
+carpeta = "burgmuller-op100-6"
+inst = "pf"
+titulo = "op. 100, n.º 6, Progrès"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro"
+tempo_negra = 132
+
+[[obra]]
+id = "burgmuller-op100-7"
+mutopia = 216
+carpeta = "burgmuller-op100-7"
+inst = "pf"
+titulo = "op. 100, n.º 7, Le courant limpide"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro vivace"
+tempo_negra = 132
+
+[[obra]]
+id = "burgmuller-op100-8"
+mutopia = 217
+carpeta = "burgmuller-op100-8"
+inst = "pf"
+titulo = "op. 100, n.º 8, La gracieuse"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Moderato"
+tempo_negra = 100
+
+[[obra]]
+id = "burgmuller-op100-9"
+mutopia = 220
+carpeta = "burgmuller-op100-9"
+inst = "pf"
+titulo = "op. 100, n.º 9, La chasse"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro vivace"
+tempo_negra = 132
+
+[[obra]]
+id = "burgmuller-op100-10"
+mutopia = 221
+carpeta = "burgmuller-op100-10"
+inst = "pf"
+titulo = "op. 100, n.º 10, Tendre fleur"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Moderato"
+tempo_negra = 100
+
+[[obra]]
+id = "burgmuller-op100-11"
+mutopia = 222
+carpeta = "burgmuller-op100-11"
+inst = "pf"
+titulo = "op. 100, n.º 11, La bergeronnette"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegretto"
+tempo_negra = 132
+
+[[obra]]
+id = "burgmuller-op100-12"
+tonalidad = "la menor"
+mutopia = 223
+carpeta = "burgmuller-op100-12"
+inst = "pf"
+titulo = "op. 100, n.º 12, L'adieu"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro molto agitato"
+tempo_negra = 132
+
+[[obra]]
+id = "burgmuller-op100-13"
+mutopia = 224
+carpeta = "burgmuller-op100-13"
+inst = "pf"
+titulo = "op. 100, n.º 13, Consolation"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato"
+tempo_negra = 100
+
+[[obra]]
+id = "burgmuller-op100-14"
+mutopia = 225
+carpeta = "burgmuller-op100-14"
+inst = "pf"
+titulo = "op. 100, n.º 14, La styrienne"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "vals"
+tempo = "Tempo di valse"
+tempo_negra = 160
+
+[[obra]]
+id = "burgmuller-op100-15"
+mutopia = 227
+carpeta = "burgmuller-op100-15"
+inst = "pf"
+titulo = "op. 100, n.º 15, Ballade"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro con brio"
+tempo_negra = 168
+
+[[obra]]
+id = "burgmuller-op100-16"
+mutopia = 228
+carpeta = "burgmuller-op100-16"
+inst = "pf"
+titulo = "op. 100, n.º 16, Douce plainte"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato"
+tempo_negra = 100
+
+[[obra]]
+id = "burgmuller-op100-17"
+mutopia = 229
+carpeta = "burgmuller-op100-17"
+inst = "pf"
+titulo = "op. 100, n.º 17, La babillarde"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro moderato"
+tempo_negra = 132
+
+[[obra]]
+id = "burgmuller-op100-18"
+mutopia = 230
+carpeta = "burgmuller-op100-18"
+inst = "pf"
+titulo = "op. 100, n.º 18, Inquiétude"
+compositor = "J. F. F. Burgmüller"
+nivel = "menor"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro agitato"
+tempo_negra = 132
+
+[[obra]]
+id = "czerny-op840-1"
+mutopia = 2146
+carpeta = "czerny-op840-1"
+inst = "pf"
+titulo = "50 piezas melódicas op. 840, n.º 1"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-2"
+mutopia = 2147
+carpeta = "czerny-op840-2"
+inst = "pf"
+titulo = "op. 840, n.º 2"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-3"
+mutopia = 2148
+carpeta = "czerny-op840-3"
+inst = "pf"
+titulo = "op. 840, n.º 3"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-4"
+mutopia = 2149
+carpeta = "czerny-op840-4"
+inst = "pf"
+titulo = "op. 840, n.º 4"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-5"
+mutopia = 2150
+carpeta = "czerny-op840-5"
+inst = "pf"
+titulo = "op. 840, n.º 5"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-6"
+mutopia = 2151
+carpeta = "czerny-op840-6"
+inst = "pf"
+titulo = "op. 840, n.º 6"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-7"
+mutopia = 2152
+carpeta = "czerny-op840-7"
+inst = "pf"
+titulo = "op. 840, n.º 7"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-8"
+mutopia = 2153
+carpeta = "czerny-op840-8"
+inst = "pf"
+titulo = "op. 840, n.º 8"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-9"
+mutopia = 2154
+carpeta = "czerny-op840-9"
+inst = "pf"
+titulo = "op. 840, n.º 9"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "czerny-op840-10"
+mutopia = 2177
+carpeta = "czerny-op840-10"
+inst = "pf"
+titulo = "op. 840, n.º 10"
+compositor = "C. Czerny"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "kuhlau-op20-1-1"
+mutopia = 232
+carpeta = "kuhlau-op20-1-1"
+inst = "pf"
+titulo = "Sonatina op. 20 n.º 1, I. Allegro"
+compositor = "F. Kuhlau"
+nivel = "menor"
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro"
+tempo_negra = 132
+
+[[obra]]
+id = "kuhlau-op20-1-2"
+mutopia = 233
+carpeta = "kuhlau-op20-1-2"
+inst = "pf"
+titulo = "Sonatina op. 20 n.º 1, II. Andante"
+compositor = "F. Kuhlau"
+nivel = "menor"
+caracter = "lento"
+tipo = "sonatina"
+tempo = "Andante"
+tempo_negra = 72
+
+[[obra]]
+id = "kuhlau-op20-1-3"
+mutopia = 234
+carpeta = "kuhlau-op20-1-3"
+inst = "pf"
+titulo = "Sonatina op. 20 n.º 1, III. Rondo"
+compositor = "F. Kuhlau"
+nivel = "menor"
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro (Rondo)"
+tempo_negra = 144
+
+[[obra]]
+id = "clementi-op36"
+mutopia = 804
+carpeta = "clementi-op36"
+inst = "pf"
+titulo = "Sonatina op. 36 n.º 1, I. Allegro"
+compositor = "M. Clementi"
+nivel = "menor"
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro"
+tempo_negra = 132
+
+[[obra]]
+id = "dussek-op46-1"
+mutopia = 1605
+carpeta = "dussek-op46-1"
+inst = "pf"
+titulo = "Seis sonatas fáciles op. 46, n.º 1"
+compositor = "J. L. Dussek"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "dussek-op46-2"
+mutopia = 1607
+carpeta = "dussek-op46-2"
+inst = "pf"
+titulo = "op. 46, n.º 2"
+compositor = "J. L. Dussek"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "dussek-op46-3"
+mutopia = 1608
+carpeta = "dussek-op46-3"
+inst = "pf"
+titulo = "op. 46, n.º 3"
+compositor = "J. L. Dussek"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "dussek-op46-4"
+mutopia = 1609
+carpeta = "dussek-op46-4"
+inst = "pf"
+titulo = "op. 46, n.º 4"
+compositor = "J. L. Dussek"
+nivel = "menor"
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Allegro"
+tempo_negra = 144
+
+[[obra]]
+id = "dussek-op46-5"
+mutopia = 1610
+carpeta = "dussek-op46-5"
+inst = "pf"
+titulo = "op. 46, n.º 5"
+compositor = "J. L. Dussek"
+nivel = "menor"
+caracter = "moderado"
+tipo = "sonatina"
+tempo = "Allegro moderato"
+tempo_negra = 120
+
+[[obra]]
+id = "dussek-op46-6"
+mutopia = 1611
+carpeta = "dussek-op46-6"
+inst = "pf"
+titulo = "op. 46, n.º 6"
+compositor = "J. L. Dussek"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "vanhal-op42-1"
+mutopia = 192
+carpeta = "vanhal-op42-1"
+inst = "pf"
+titulo = "Rondó op. 42 n.º 1"
+compositor = "J. B. Vanhal"
+nivel = "menor"
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Allegretto"
+tempo_negra = 112
+
+[[obra]]
+id = "pleyel-rondo"
+mutopia = 191
+carpeta = "pleyel-rondo"
+inst = "pf"
+titulo = "Rondó"
+compositor = "I. Pleyel"
+nivel = "menor"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Moderato"
+tempo_negra = 116
+
+[[obra]]
+id = "streabbog-etoiles-1"
+mutopia = 2092
+carpeta = "streabbog-etoiles-1"
+inst = "pf"
+titulo = "Les étoiles d'or, n.º 1, Valse"
+compositor = "J. L. Gobbaerts (Streabbog)"
+nivel = "menor"
+caracter = "rapido"
+tipo = "vals"
+tempo = "Tempo di valse"
+tempo_negra = 168
+
+[[obra]]
+id = "behr-in-may"
+mutopia = 2155
+carpeta = "behr-in-may"
+inst = "pf"
+titulo = "In May"
+compositor = "F. Behr"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 120
+
+[[obra]]
+id = "muller-siciliano"
+mutopia = 208
+carpeta = "muller-siciliano"
+inst = "pf"
+titulo = "Siciliano"
+compositor = "A. E. Müller"
+nivel = "menor"
+caracter = "lento"
+tipo = "siciliana"
+tempo = "—"
+tempo_negra = 60
+
+[[obra]]
+id = "smallwood-harebell"
+mutopia = 2156
+carpeta = "smallwood-harebell"
+inst = "pf"
+titulo = "The Harebell"
+compositor = "W. Smallwood"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "blumenthal-deux-anges"
+mutopia = 611
+carpeta = "blumenthal-deux-anges"
+inst = "pf"
+titulo = "Les deux anges"
+compositor = "J. Blumenthal"
+nivel = "menor"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "laub-op7"
+mutopia = 1949
+carpeta = "laub-op7"
+inst = "vn-pf"
+titulo = "Romanze op. 7, violín y piano"
+compositor = "F. Laub"
+nivel = "menor"
+caracter = "moderado"
+tipo = "romanza"
+tempo = "Moderato"
+tempo_negra = 72
+
+[[obra]]
+id = "petzold-anh114"
+mutopia = 75
+carpeta = "petzold-anh114"
+inst = "pf"
+titulo = "Minueto en sol, BWV Anh. 114 (Cuaderno de Anna Magdalena)"
+compositor = "C. Petzold"
+nivel = "menor"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "—"
+tempo_negra = 112
+
+[[obra]]
+id = "petzold-anh115"
+mutopia = 76
+carpeta = "petzold-anh115"
+inst = "pf"
+titulo = "Minueto en sol menor, BWV Anh. 115 (Cuaderno de Anna Magdalena)"
+compositor = "C. Petzold"
+nivel = "menor"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "—"
+tempo_negra = 108
+
+[[obra]]
+id = "schumann-op68-4"
+mutopia = 782
+carpeta = "schumann-op68-4"
+inst = "pf"
+titulo = "Álbum para la juventud op. 68, n.º 4, Choral"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "schumann-op68-5"
+mutopia = 653
+carpeta = "schumann-op68-5"
+inst = "pf"
+titulo = "op. 68, n.º 5, Stückchen"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Nicht schnell"
+tempo_negra = 100
+
+[[obra]]
+id = "schumann-op68-9"
+mutopia = 675
+carpeta = "schumann-op68-9"
+inst = "pf"
+titulo = "op. 68, n.º 9, Volksliedchen"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Im klagenden Ton"
+tempo_negra = 60
+
+[[obra]]
+id = "schumann-op68-13"
+mutopia = 662
+carpeta = "schumann-op68-13"
+inst = "pf"
+titulo = "op. 68, n.º 13, Mai, lieber Mai"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "Nicht schnell"
+tempo_negra = 80
+
+[[obra]]
+id = "schumann-op68-14"
+nombres = ["piano-der", "piano-izq"]
+mutopia = 786
+carpeta = "schumann-op68-14"
+inst = "pf"
+titulo = "op. 68, n.º 14, Kleine Studie"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "estudio"
+tempo = "Leise und sehr egal"
+tempo_negra = 96
+
+[[obra]]
+id = "schumann-op68-25"
+mutopia = 787
+carpeta = "schumann-op68-25"
+inst = "pf"
+titulo = "op. 68, n.º 25, Nachklänge aus dem Theater"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Etwas agitato"
+tempo_negra = 120
+
+[[obra]]
+id = "schumann-op68-32"
+mutopia = 692
+carpeta = "schumann-op68-32"
+inst = "pf"
+titulo = "op. 68, n.º 32, Scheherazade"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Ziemlich langsam"
+tempo_negra = 64
+
+[[obra]]
+id = "schumann-op68-36"
+mutopia = 688
+carpeta = "schumann-op68-36"
+inst = "pf"
+titulo = "op. 68, n.º 36, Matrosenlied"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+tempo_negra = 120
+
+[[obra]]
+id = "schumann-op124-16"
+mutopia = 665
+carpeta = "schumann-op124-16"
+inst = "pf"
+titulo = "Albumblätter op. 124, n.º 16, Schlummerlied"
+compositor = "R. Schumann"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "canción de cuna"
+tempo = "Allegretto"
+tempo_negra = 120
+
+[[obra]]
+id = "mozart-k2"
+mutopia = 1770
+carpeta = "mozart-k2"
+inst = "pf"
+titulo = "Minueto en fa, K. 2"
+compositor = "W. A. Mozart"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "—"
+tempo_negra = 112
+
+[[obra]]
+id = "haydn-hobxvi28-1"
+mutopia = 210
+carpeta = "haydn-hobxvi28-1"
+inst = "pf"
+titulo = "Sonata Hob. XVI:28, I. Allegro moderato"
+compositor = "J. Haydn"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Allegro moderato"
+tempo_negra = 112
+
+[[obra]]
+id = "haydn-hobxvi28-2"
+mutopia = 211
+carpeta = "haydn-hobxvi28-2"
+inst = "pf"
+titulo = "Sonata Hob. XVI:28, II. Menuetto"
+compositor = "J. Haydn"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Menuetto"
+tempo_negra = 116
+# Menuetto da capo: la fuente acaba en el trío y no escribe «Trio» ni «Fine» (correccion-corpus.md)
+da_capo_bloques = 2
+
+[[obra]]
+id = "haydn-hobxvi28-3"
+mutopia = 212
+carpeta = "haydn-hobxvi28-3"
+inst = "pf"
+titulo = "Sonata Hob. XVI:28, III. Presto"
+compositor = "J. Haydn"
+nivel = "maestro"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto"
+tempo_negra = 168
+
+[[obra]]
+id = "beethoven-op49-2-1"
+mutopia = 776
+carpeta = "beethoven-op49-2-1"
+inst = "pf"
+titulo = "Sonata op. 49 n.º 2, I. Allegro ma non troppo"
+compositor = "L. van Beethoven"
+nivel = "maestro"
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, ma non troppo"
+tempo_negra = 132
+
+[[obra]]
+id = "beethoven-op10-2-2"
+mutopia = 993
+carpeta = "beethoven-op10-2-2"
+inst = "pf"
+titulo = "Sonata op. 10 n.º 2, II. Allegretto"
+compositor = "L. van Beethoven"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "scherzo"
+tempo = "Allegretto"
+tempo_negra = 160
+
+[[obra]]
+id = "beethoven-woo82"
+mutopia = 904
+carpeta = "beethoven-woo82"
+inst = "pf"
+titulo = "Minueto en mi bemol, WoO 82"
+compositor = "L. van Beethoven"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Moderato"
+tempo_negra = 112
+
+[[obra]]
+id = "beethoven-woo55"
+mutopia = 939
+carpeta = "beethoven-woo55"
+inst = "pf"
+titulo = "Preludio en fa menor, WoO 55"
+compositor = "L. van Beethoven"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "brahms-op39-10"
+mutopia = 2164
+carpeta = "brahms-op39-10"
+inst = "pf"
+titulo = "Vals op. 39 n.º 10"
+compositor = "J. Brahms"
+nivel = "maestro"
+caracter = "rapido"
+tipo = "vals"
+tempo = "—"
+tempo_negra = 160
+
+[[obra]]
+id = "bach-bwv772"
+mutopia = 40
+carpeta = "bach-bwv772"
+inst = "pf"
+titulo = "Invención n.º 1, BWV 772"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "invencion"
+tempo = "—"
+tempo_negra = 80
+
+[[obra]]
+id = "bach-bwv775"
+mutopia = 67
+carpeta = "bach-bwv775"
+inst = "pf"
+titulo = "Invención n.º 4, BWV 775"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "bach-bwv779"
+mutopia = 61
+carpeta = "bach-bwv779"
+inst = "pf"
+titulo = "Invención n.º 8, BWV 779"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "rapido"
+tipo = "invencion"
+tempo = "—"
+tempo_negra = 132
+
+[[obra]]
+id = "bach-bwv784"
+tonalidad = "la menor"
+mutopia = 59
+carpeta = "bach-bwv784"
+inst = "pf"
+titulo = "Invención n.º 13, BWV 784"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "bach-bwv924"
+mutopia = 978
+carpeta = "bach-bwv924"
+inst = "pf"
+titulo = "Pequeño preludio en do, BWV 924"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "chopin-op28-9"
+mutopia = 2168
+carpeta = "chopin-op28-9"
+inst = "pf"
+titulo = "Preludio op. 28 n.º 9"
+compositor = "F. Chopin"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "chopin-op28-17"
+mutopia = 2190
+carpeta = "chopin-op28-17"
+inst = "pf"
+titulo = "Preludio op. 28 n.º 17"
+compositor = "F. Chopin"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "preludio"
+tempo = "Allegretto"
+tempo_negra = 96
+
+[[obra]]
+id = "chopin-op28-21"
+descartar = "un contexto Dynamics con nombre propio sale como pentagrama sin instrumento"
+mutopia = 2195
+carpeta = "chopin-op28-21"
+inst = "pf"
+titulo = "Preludio op. 28 n.º 21"
+compositor = "F. Chopin"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "chopin-op28-23"
+mutopia = 2220
+carpeta = "chopin-op28-23"
+inst = "pf"
+titulo = "Preludio op. 28 n.º 23"
+compositor = "F. Chopin"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "—"
+
+[[obra]]
+id = "bach-bwv814-menuet"
+descartar = "la fuente no compila en 2.24 (error en la Courante, que va en el mismo fichero)"
+mutopia = 100
+carpeta = "bach-bwv814"
+partitura = 4
+inst = "pf"
+titulo = "Suite francesa n.º 3 BWV 814, Menuet"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "danza"
+tempo = "—"
+
+[[obra]]
+id = "bach-bwv814-gavotte"
+descartar = "la fuente no compila en 2.24 (error en la Courante, que va en el mismo fichero)"
+mutopia = 100
+carpeta = "bach-bwv814"
+partitura = 6
+inst = "pf"
+titulo = "Suite francesa n.º 3 BWV 814, Gavotte"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "danza"
+tempo = "—"
+
+[[obra]]
+id = "bach-bwv816-gavotte"
+mutopia = 99
+carpeta = "bach-bwv816"
+fichero = "french-suite-5-lys/french-suite-5-lys/french-suite-5-gavotte.ly"
+inst = "pf"
+titulo = "Suite francesa n.º 5 BWV 816, Gavotte"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "danza"
+tempo = "—"
+
+[[obra]]
+id = "bach-bwv816-bourree"
+mutopia = 99
+carpeta = "bach-bwv816"
+fichero = "french-suite-5-lys/french-suite-5-lys/french-suite-5-bourree.ly"
+inst = "pf"
+titulo = "Suite francesa n.º 5 BWV 816, Bourrée"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "danza"
+tempo = "—"
+
+[[obra]]
+id = "bach-bwv816-loure"
+mutopia = 99
+carpeta = "bach-bwv816"
+fichero = "french-suite-5-lys/french-suite-5-lys/french-suite-5-loure.ly"
+inst = "pf"
+titulo = "Suite francesa n.º 5 BWV 816, Loure"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "lento"
+tipo = "loure"
+tempo = "—"
+tempo_negra = 60
+
+[[obra]]
+id = "bach-bwv817-menuet"
+mutopia = 1935
+carpeta = "bach-bwv817"
+fichero = "french-suite-6-lys/french-suite-6-lys/bach-french-suite-6-menuet.ly"
+inst = "pf"
+titulo = "Suite francesa n.º 6 BWV 817, Menuet"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "—"
+tempo_negra = 116
+
+[[obra]]
+id = "bach-bwv817-polonaise"
+mutopia = 1935
+carpeta = "bach-bwv817"
+fichero = "french-suite-6-lys/french-suite-6-lys/bach-french-suite-6-polonaise.ly"
+inst = "pf"
+titulo = "Suite francesa n.º 6 BWV 817, Polonaise"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "polonesa"
+tempo = "—"
+tempo_negra = 100
+
+[[obra]]
+id = "bach-bwv817-gavotte"
+mutopia = 1935
+carpeta = "bach-bwv817"
+fichero = "french-suite-6-lys/french-suite-6-lys/bach-french-suite-6-gavotte.ly"
+inst = "pf"
+titulo = "Suite francesa n.º 6 BWV 817, Gavotte"
+compositor = "J. S. Bach"
+nivel = "maestro"
+caracter = "moderado"
+tipo = "danza"
+tempo = "—"
+
+[[obra]]
+id = "clementi-op36-2"
+mutopia = 804
+carpeta = "clementi-op36"
+partitura = 2
+inst = "pf"
+titulo = "Sonatina op. 36 n.º 1, II. Andante"
+compositor = "M. Clementi"
+nivel = "menor"
+caracter = "lento"
+tipo = "sonatina"
+tempo = "Andante"
+
+[[obra]]
+id = "clementi-op36-3"
+mutopia = 804
+carpeta = "clementi-op36"
+partitura = 3
+inst = "pf"
+titulo = "Sonatina op. 36 n.º 1, III. Vivace"
+compositor = "M. Clementi"
+nivel = "menor"
+caracter = "rapido"
+tipo = "sonatina"
+tempo = "Vivace"
+
+[[obra]]
+id = "dussek-op46-6-2"
+mutopia = 1611
+carpeta = "dussek-op46-6"
+partitura = 2
+inst = "pf"
+titulo = "Seis sonatas fáciles op. 46, n.º 6, II. Tempo di minuetto (tema)"
+compositor = "J. L. Dussek"
+nivel = "menor"
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Tempo di minuetto"

@@ -1,0 +1,49 @@
+X:1
+T:Romanza en re menor (mcs, lento-chelo)
+C:music-composition-skills (mc-workflow S0-S7)
+M:6/8
+L:1/8
+Q:3/8=50
+K:Dm
+V:1 clef=bass name="Violonchelo" snm="Vc."
+% Intro (c. 1-2): el violonchelo calla
+z6 | z6 |
+% A (c. 3-18) antecedente c. 3-10
+!p!A,3 D2 E | F3 E2 D | D3 ^C2 E | F2 E D3 | !mp!F2 G A2 B | G3 F2 E | !mf!F2 A ^G2 =B | A3 z3 |
+% A consecuente c. 11-18 (repeat+vary; V7/iv; napolitana; cadencia rota en c. 16)
+!p!A,3 D2 E | F3 ^F2 A | !mf!B3 A2 G | G2 _E ^C3 | !mp!D2 F E2 G | F3 D2 E | F2 G E2 ^C | !p!D3 z3 |
+% B (c. 19-30) en fa mayor: corta-corta-larga, entrada a contratiempo, registro alto
+!mf!z F G A3 | z B A G3 | c3- c B A | B2 A G2 E | z A B c3 | !mp!z B A _A3 | !mf!G2 A B2 c | A2 F ^F2 A |
+!f!G3 B2 c | d3 c2 B | !mf!G3 E2 ^C | !p!E3- E2 z |
+% A' (c. 31-38): recap dinamico, el piano canta una contralinea arriba
+!p!A,3 D2 E | F3 E2 D | D3 ^C2 E | F2 E D3 | !mp!F2 G A2 B | G3 F2 E | !p!F2 G E2 ^C | D3 z3 |
+% Outro (c. 39-42): espejo de la intro, el violonchelo baja a re3
+!pp!A,6 | B,3 A,3 | G,3 F,3 | D,6 |]
+V:2 clef=treble name="Piano" snm="Pno."
+% Intro y antecedente: la mano derecha calla (sustraccion); solo el gancho en c. 10
+z6 | z6 |
+z6 | z6 | z6 | z6 | z6 | z6 | z6 | !p!z3 e ^c A |
+!pp!z [df]2 z [df]2 | z [df]2 z [c^f]2 | z [dg]2 z [dg]2 | z [_eg]2 z [^cg]2 | z [df]2 z [^cg]2 | z [df]2 z [dg]2 | z [df]2 z [^ce]2 | z [df]2 !p!g e c |
+!mp![F,A,C]2 [F,A,C] [F,A,C]2 [F,A,C] | [F,B,D]2 [F,B,D] [E,G,B,]2 [E,G,B,] | [E,A,C]2 [E,A,C] [F,A,D]2 [F,A,D] | [F,B,D]2 [F,B,D] [E,G,B,]2 [E,G,B,] |
+[F,A,C]2 [F,A,C] [F,A,C]2 [F,A,C] | [F,B,D]2 [F,B,D] [F,_A,_D]2 [F,_A,_D] | [F,B,D]2 [F,B,D] [E,G,B,]2 [E,G,B,] | [F,A,C]2 [F,A,C] [^F,A,C]2 [^F,A,C] |
+!mf![G,B,D]2 [G,B,D] [E,G,B,]2 [E,G,B,] | !f![F,B,D]3 [F,B,D]3 | !mf![G,B,D]2 [G,B,D] [E,G,^C]2 [E,G,^C] | !p!z3 g e ^c |
+!pp!f3 e3 | d3 ^c3 | B3 A3 | A6 | !p!f3 d3 | _e3 ^c3 | A3 G3 | [FA]3 [Af] [Fd] [DA] |
+!pp!A3 d2 e | f3 e2 d | [GB]3 [FA]3 | [^FAd]6 |]
+V:3 clef=bass name="Piano izq."
+% Intro
+!p!"Dm"D,, A,, D, F, D, A,, | "Gm/D"D,, B,, G, "Dm"D,, A,, F, |
+% A antecedente
+"Dm"D,, A,, D, F, D, A,, | "Bb"B,,, F,, D, "A7"A,, ^C, G, | "Gm"G,, D, B, "A7"A,, ^C, G, | "Dm"D,, A,, D, F, D, A,, |
+"Bb"B,,, F,, D, "Gm"G,, D, B, | "Em7b5"E,, B,, G, "A7"A,, ^C, G, | "Dm/F"F,, A,, D, "E7"E,, ^G,, D, | "A"A,, E, A, ^C A, E, |
+% A consecuente
+"Dm"D,, A,, D, F, D, A,, | "Bb"B,,, F,, D, "D7"D,, ^F,, C, | "Gm"G,, D, G, B, G, D, | "Eb/G"G,, _E, B, "A7"A,, ^C, G, |
+"Dm/A"A,, D, F, "A7"A,, ^C, G, | "Bb"B,,, F,, D, "Gm"G,, D, B, | "Dm/A"A,, D, F, "A7"A,, ^C, G, | "Dm"D,, A,, F, "C7"C,, G,, B,, |
+% B: bajo largo, la derecha late por debajo del violonchelo
+!mp!"F"F,,3 C,3 | "Bb"B,,3 "C7"C,3 | "Am"A,,3 "Dm"D,3 | "Gm7"G,,3 "C7"C,3 |
+"F"F,,3 "F7/Eb"_E,,3 | "Bb"B,,3 "Bbm7"B,,3 | "Gm7"G,,3 "C7"C,3 | "F"F,,3 "D7"D,,3 |
+!mf!"Gm"G,,3 "C7"C,,3 | !f!"Bb"B,,,3 F,,3 | !mf!"Em7b5"E,,3 "A7"A,,3 | !p!"A7"A,, ^C, E, G, E, ^C, |
+% A'
+!pp!"Dm"D,, A,, D, F, D, A,, | "Gm/Bb"B,,, G,, D, "A7"A,, ^C, G, | "Gm"G,, D, B, "A7"A,, ^C, G, | "Dm"D,, A,, F, "Dm/C"C,, A,, F, |
+!p!"Bb"B,,, F,, D, "Gm"G,, D, B, | "Eb/G"G,, _E, B, "A7"A,, ^C, G, | "Dm/A"A,, D, F, "A7"A,, ^C, G, | "Dm"D,, A,, D, F, D, A,, |
+% Outro: pedal de re, se acaba el arpegio (sustraccion)
+!pp!"Dm"[D,,A,,]6 | "Bb/D"[D,,B,,]3 "Dm"[D,,A,,]3 | "Gm/D"[D,,B,,]3 "Dm"[D,,A,,]3 | "D"[D,,A,,]6 |]

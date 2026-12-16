@@ -1,0 +1,642 @@
+{
+ "p01/o1": {
+  "grupo": "rondo-2-4",
+  "A": "rondo",
+  "B": "mozart-k428-4",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p01/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k428-4",
+  "B": "rondo",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p02/o1": {
+  "grupo": "rondo-2-4",
+  "A": "haydn-hobxvi27-3",
+  "B": "mozart-k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -3
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "sol mayor"
+ },
+ "p02/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k458-4",
+  "B": "haydn-hobxvi27-3",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -3
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "sol mayor"
+ },
+ "p03/o1": {
+  "grupo": "lento-4-4-mayor",
+  "A": "schumann-op68-26",
+  "B": "handel-hwv361-1",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "fa mayor"
+ },
+ "p03/o2": {
+  "grupo": "lento-4-4-mayor",
+  "A": "handel-hwv361-1",
+  "B": "schumann-op68-26",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "fa mayor"
+ },
+ "p04/o1": {
+  "grupo": "lento-4-4-mayor",
+  "A": "arioso",
+  "B": "vivaldi-rv519",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -7
+   ],
+   "baj": [
+    -4,
+    -7
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p04/o2": {
+  "grupo": "lento-4-4-mayor",
+  "A": "vivaldi-rv519",
+  "B": "arioso",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -7
+   ],
+   "baj": [
+    -4,
+    -7
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p05/o1": {
+  "grupo": "rondo-2-4",
+  "A": "haydn-hobxvi27-3",
+  "B": "mozart-k428-4",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "sol mayor"
+ },
+ "p05/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k428-4",
+  "B": "haydn-hobxvi27-3",
+  "transporte_ancla": {
+   "mel": [
+    2,
+    4
+   ],
+   "baj": [
+    2,
+    4
+   ]
+  },
+  "tonalidad": "sol mayor"
+ },
+ "p06/o1": {
+  "grupo": "danza-3-4-menor",
+  "A": "vals-a",
+  "B": "chopin-op33-1",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    4
+   ],
+   "baj": [
+    3,
+    4
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p06/o2": {
+  "grupo": "danza-3-4-menor",
+  "A": "chopin-op33-1",
+  "B": "vals-a",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    4
+   ],
+   "baj": [
+    3,
+    4
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p07/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tarantela",
+  "B": "chaikovski-op37-8",
+  "transporte_ancla": {
+   "mel": [
+    10,
+    17
+   ],
+   "baj": [
+    -4,
+    -7
+   ]
+  },
+  "tonalidad": "mi menor"
+ },
+ "p07/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "chaikovski-op37-8",
+  "B": "tarantela",
+  "transporte_ancla": {
+   "mel": [
+    10,
+    17
+   ],
+   "baj": [
+    -4,
+    -7
+   ]
+  },
+  "tonalidad": "mi menor"
+ },
+ "p08/o1": {
+  "grupo": "lento-4-4-mayor",
+  "A": "schumann-op68-26",
+  "B": "vivaldi-rv519",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -9,
+    -16
+   ]
+  },
+  "tonalidad": "fa mayor"
+ },
+ "p08/o2": {
+  "grupo": "lento-4-4-mayor",
+  "A": "vivaldi-rv519",
+  "B": "schumann-op68-26",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -9,
+    -16
+   ]
+  },
+  "tonalidad": "fa mayor"
+ },
+ "p09/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tarantela",
+  "B": "schumann-op68-36",
+  "transporte_ancla": {
+   "mel": [
+    12,
+    21
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "mi menor"
+ },
+ "p09/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "schumann-op68-36",
+  "B": "tarantela",
+  "transporte_ancla": {
+   "mel": [
+    12,
+    21
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "mi menor"
+ },
+ "p10/o1": {
+  "grupo": "danza-3-4-menor",
+  "A": "haydn-op76-2-3",
+  "B": "chopin-op33-1",
+  "transporte_ancla": {
+   "mel": [
+    4,
+    6
+   ],
+   "baj": [
+    -3,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p10/o2": {
+  "grupo": "danza-3-4-menor",
+  "A": "chopin-op33-1",
+  "B": "haydn-op76-2-3",
+  "transporte_ancla": {
+   "mel": [
+    4,
+    6
+   ],
+   "baj": [
+    -3,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p11/o1": {
+  "grupo": "danza-3-4-menor",
+  "A": "h0-lb02",
+  "B": "gondellied",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    5
+   ],
+   "baj": [
+    3,
+    5
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p11/o2": {
+  "grupo": "danza-3-4-menor",
+  "A": "gondellied",
+  "B": "h0-lb02",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    5
+   ],
+   "baj": [
+    3,
+    5
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p12/o1": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "mozart-k458-2",
+  "B": "mozart-k464-2",
+  "transporte_ancla": {
+   "mel": [
+    1,
+    1
+   ],
+   "baj": [
+    1,
+    1
+   ]
+  },
+  "tonalidad": "si bemol mayor"
+ },
+ "p12/o2": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "mozart-k464-2",
+  "B": "mozart-k458-2",
+  "transporte_ancla": {
+   "mel": [
+    1,
+    1
+   ],
+   "baj": [
+    1,
+    1
+   ]
+  },
+  "tonalidad": "si bemol mayor"
+ },
+ "p13/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "schumann-op68-8",
+  "B": "schumann-op68-36",
+  "transporte_ancla": {
+   "mel": [
+    1,
+    2
+   ],
+   "baj": [
+    8,
+    14
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p13/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "schumann-op68-36",
+  "B": "schumann-op68-8",
+  "transporte_ancla": {
+   "mel": [
+    1,
+    2
+   ],
+   "baj": [
+    8,
+    14
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p14/o1": {
+  "grupo": "rondo-2-4",
+  "A": "rondo",
+  "B": "mozart-k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p14/o2": {
+  "grupo": "rondo-2-4",
+  "A": "mozart-k458-4",
+  "B": "rondo",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p15/o1": {
+  "grupo": "danza-3-4-menor",
+  "A": "haydn-op76-2-3",
+  "B": "gondellied",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    10
+   ],
+   "baj": [
+    6,
+    10
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p15/o2": {
+  "grupo": "danza-3-4-menor",
+  "A": "gondellied",
+  "B": "haydn-op76-2-3",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    10
+   ],
+   "baj": [
+    6,
+    10
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p16/o1": {
+  "grupo": "danza-3-4-menor",
+  "A": "h0-lb02",
+  "B": "chopin-op33-1",
+  "transporte_ancla": {
+   "mel": [
+    1,
+    1
+   ],
+   "baj": [
+    -6,
+    -11
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p16/o2": {
+  "grupo": "danza-3-4-menor",
+  "A": "chopin-op33-1",
+  "B": "h0-lb02",
+  "transporte_ancla": {
+   "mel": [
+    1,
+    1
+   ],
+   "baj": [
+    -6,
+    -11
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p17/o1": {
+  "grupo": "lento-4-4-mayor",
+  "A": "arioso",
+  "B": "handel-hwv361-1",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -7
+   ],
+   "baj": [
+    3,
+    5
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p17/o2": {
+  "grupo": "lento-4-4-mayor",
+  "A": "handel-hwv361-1",
+  "B": "arioso",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -7
+   ],
+   "baj": [
+    3,
+    5
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p18/o1": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "mozart-k458-2",
+  "B": "haydn-op76-5-3",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "si bemol mayor"
+ },
+ "p18/o2": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "haydn-op76-5-3",
+  "B": "mozart-k458-2",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "si bemol mayor"
+ },
+ "p19/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "schumann-op68-8",
+  "B": "chaikovski-op37-8",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    6,
+    10
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p19/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "chaikovski-op37-8",
+  "B": "schumann-op68-8",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    6,
+    10
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p20/o1": {
+  "grupo": "danza-3-4-menor",
+  "A": "vals-a",
+  "B": "gondellied",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p20/o2": {
+  "grupo": "danza-3-4-menor",
+  "A": "gondellied",
+  "B": "vals-a",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ }
+}

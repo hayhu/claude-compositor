@@ -1,0 +1,6 @@
+\version "2.24.4"
+\include "compositor.ly"
+\header { title = "Tema" tagline = ##f }
+\paper { #(set-paper-size "a4") }
+global = { \key ees \major \time 4/4 }
+marcas = { \tempo 4 = 66 s1*16 \bar "|." }

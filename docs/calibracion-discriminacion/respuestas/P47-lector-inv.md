@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B saca casi todo de una sola célula, la bordadura fa♯–sol–fa♯–mi♯–fa♯ de c. 3. Esa célula canta el periodo (3–10), pasa al piano mientras el violín la imita en el grave (11–17) y, sobre 8 compases de pedal de dominante (27–34), sube peldaño a peldaño hasta sol6 *ff* (c. 32). A ese pedal se llega por una sexta aumentada (sol–si–re–mi♯, c. 25). El regreso de B cambia de capa: el violín canta en la octava grave y el piano arpegia encima (35–42). La coda disuelve la célula sobre el pedal de tónica (43–50) y acaba con la cabeza del tema, que rima con el comienzo. A tiene buenos momentos: la napolitana en la cima (fa6 sobre fa/la, c. 30) y el regreso en Mi mayor con el piano cantando (32–35). Pero repite el mismo giro con puntillo en casi todos los compases (3–10, 36–43), y su clímax sale de una escalera cromática del bajo (sol♯–la–la♯–si–do–do♯–re–re♯, c. 20–27) con la misma figura en cada peldaño, que suena más a relleno secuencial que a idea.
+Qué la decide: la economía de B: una célula que canta, se imita, hace la espera de dominante y cierra la obra, frente a la escalera mecánica de A.
+¿Reconoces alguna?: ninguna

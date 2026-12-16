@@ -1,0 +1,57 @@
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano (~1:46) en forma ternaria ABA' con breve introducción y transición. Forma: introducción del piano solo (0:00-0:04); sección A en modo menor (0:05-0:45) con dos frases del tema principal (0:05-0:16 y 0:16-0:27), un puente breve de piano solo en acordes descendentes staccato (0:27-0:32) y una continuación de A que reposa en una nota larga sostenida del violín (0:32-0:45); sección B contrastante en modo mayor (0:45-1:09) y transición modulante ascendente (1:09-1:24); regreso del tema A' (1:24-1:46) que repite casi literalmente las dos primeras frases iniciales y cierra de forma algo escueta en la tónica sin coda elaborada. Melodía principal: motivo sinuoso y expresivo con giros cromáticos en el violín (0:05-0:16) que cierra en semicadencia; la segunda frase asciende hasta una cima local aguda (0:22-0:24) antes de cadenciar (0:27), y la continuación de A alcanza otro punto alto intenso hacia 0:37-0:39. Bajo y acompañamiento: el bajo se mueve con dirección armónica funcional (no es estático); el acompañamiento es acórdico y rítmicamente articulado en A y A', pasa a acordes secos descendentes en el puente (0:27-0:32), cambia radicalmente a arpegios fluidos continuos en B (0:45-1:09) y gana densidad e impulso en la transición (1:09-1:24). Contraste: muy claro entre A (menor, carácter dramático, textura acórdica) y B (mayor luminoso, textura arpegiada legato, fraseo cantabile primero medio-agudo en 0:45-0:58 y luego en registro grave y cálido en 0:58-1:09). Clímax: preparado progresivamente desde 1:09 mediante secuencias ascendentes y tensión armónica modulante hasta culminar en 1:18-1:24, enlazando directamente con la reexposición. Producción: mezcla equilibrada y reverberación de sala agradable, con piano redondo y violín suave, aunque ambos conservan un leve carácter de instrumentos virtuales/muestreados (ataques uniformes y final algo cortado en 1:46).",
+    "B": "Es exactamente la misma composición que A (mismas notas, armonía, forma ABA', tempo y duración aproximada de ~1:46), pero con otra producción y tímbrica. Composición: introducción rítmico-acórdica de piano (0:00-0:04); sección A en modo menor con exposición en dos frases (0:05-0:16 y 0:16-0:27, con cima local aguda hacia 0:22-0:24), puente de cuatro pares de acordes descendentes en el piano (0:27-0:32) y segunda parte de A (0:32-0:45, punto alto en 0:37-0:39 y nota tenida en 0:42-0:45); sección B en modo mayor luminoso sobre arpegios fluidos del piano con melodía cantabile primero en registro medio-agudo (0:45-0:58) y luego en el registro grave del violín (0:58-1:09); transición en secuencias ascendentes (1:09-1:24) que prepara el clímax en 1:18-1:24 antes del regreso literal de las dos primeras frases de A (1:24-1:46). El bajo mantiene la misma conducción armónica clara y los mismos cambios de acompañamiento entre secciones. Producción: inferior a la de A; el piano suena más seco, delgado y metálico en los ataques (muy evidente en 0:00-0:04 y 0:27-0:32), el violín está demasiado adelantado en la mezcla con un timbre más nasal/incisivo y un vibrato ancho y algo mecánico (muy notorio en la nota larga de 0:42-0:45 y en el registro grave de 0:58-1:09), y la acústica resulta menos cohesionada."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "0:00-0:04 — Misma introducción en notas y ritmo, pero en A el piano suena más cálido y resonante, mientras que en B suena más seco, delgado y metálico.",
+    "0:05-0:27 — Misma melodía y acompañamiento, pero en B el violín aparece más adelantado en la mezcla, con un color más nasal y un vibrato más amplio que en A.",
+    "0:27-0:32 — Mismos acordes descendentes de piano solo, pero en B suenan más secos, duros y percusivos que en A.",
+    "0:42-0:45 — Misma nota sostenida del violín antes de B; en B el vibrato es mucho más pronunciado y oscilante, frente al tono más liso e integrado de A.",
+    "0:45-1:09 — Mismos arpegios y melodía lírica en mayor (incluido el paso al registro grave en 0:58); en A ambos instrumentos se funden bien en la sala, mientras que en B el violín domina en exceso sobre un piano más retraído.",
+    "1:09-1:46 — Misma transición, clímax y reexposición literal hasta el cierre en 1:46; en B los agudos del violín (1:18-1:24 y 1:40-1:45) suenan más estridentes y el espacio acústico es menos natural que en A."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "0:05-0:16 — El tema principal del violín tiene un contorno cromático distintivo y fácil de recordar, con respuesta cadencial clara en 0:16-0:27.",
+      "0:27-0:32 — Breve puente del piano solo en acordes descendentes que articula bien la sección A antes de su continuación (0:32-0:45).",
+      "0:45-1:09 — Contraste estructural real al pasar de menor acórdico a mayor arpegiado y cantabile, con cambio expresivo al registro grave del violín en 0:58.",
+      "1:09-1:24 — Secuencias ascendentes y empuje armónico que preparan el clímax hacia 1:18-1:24 y justifican la vuelta del tema en 1:24.",
+      "1:24-1:46 — La reexposición repite casi literalmente la exposición inicial y cierra de modo algo abrupto sin coda, limitando el remate tras el clímax.",
+      "0:00-1:46 — Producción limpia y equilibrada entre violín y piano, con reverberación agradable aunque con articulación todavía algo sintética."
+    ],
+    "B": [
+      "0:05-0:27 — Exactamente la misma melodía, armonía y estructura de A; el violín suena más adelantado y nasal, con vibrato más pesado.",
+      "0:27-0:32 — Mismo puente acórdico de piano que en A, donde destaca el timbre más seco y metálico del piano en esta grabación.",
+      "0:42-0:45 — Misma nota tenida de enlace hacia la sección B, pero aquí el vibrato amplio resulta más artificial.",
+      "0:45-1:09 — Mismo contraste tonal, textural y de registro (bajada al grave en 0:58), aunque el balance deja los arpegios del piano en segundo plano.",
+      "1:09-1:24 — Misma preparación secuencial del clímax hacia 1:18-1:24 y misma reexposición literal y cierre escueto en 1:24-1:46."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}

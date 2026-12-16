@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: En B el violonchelo canta: hay un giro con su bordadura (c. 1), un motivo con puntillo que se repite en secuencia un grado más abajo (c. 4 → 5) y un cromatismo re♯–mi (c. 6). En A, en cambio, todo es la misma fórmula de nota larga más cuatro semicorcheas en escala o en arpegio (c. 1, 4, 5, 8), y las tiradas de seisillos de c. 13–14 suenan a relleno. En B la línea sube con dirección hasta mi5, *f* y tenido dos tiempos (c. 8–9), y el piano baja al registro de do3–mi4 mientras el violonchelo está arriba (c. 9–14); el comienzo vuelve en *pp* (c. 15–16) y el final baja por el arpegio hasta sol2 (c. 20). A solo llega a do5 (c. 9), su piano se mete en el registro del violonchelo (re4–re5) y lo tapa. Lo mejor de A es el piano, que mueve las voces interiores con más gracia (c. 6, 10, 14), frente a los acordes repetidos de B.
+Qué la decide: la melodía de B es una línea con motivo, secuencia y una cima ganada, y la de A es figuración de escala y arpegio.
+¿Reconoces alguna?: ninguna (parecen dos versiones de la misma obra, con el mismo bajo y la misma armonía)

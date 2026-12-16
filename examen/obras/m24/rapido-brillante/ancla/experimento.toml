@@ -1,0 +1,51 @@
+# Ancla del tema (F5, elegir-versiones.md §8), tanda 1.
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m24/rapido-brillante/ancla/experimento.toml <scratchpad>/rb-k1
+# Reales (repertorio/corpus-anclas.toml, grupo anclas-rapido): Mozart, K. 428, IV (2/4, mi♭ mayor, rondó, ♩ 152) y
+# Mozart, K. 458, IV (2/4, si♭ mayor, rondó, ♩ 160): mismo tipo, compás y modo; tempo a +15–21 %. Fuera de la prueba
+# apartada (allí solo mozart-k379-tema), no son el andamio (Beethoven op. 79, III), no están en temas.toml ni en los
+# ejemplos de J2. No se ha podido comprobar en el registro si algún juez los reconoció antes: se vigila en las respuestas.
+semilla = 20261219
+
+[[tema]]
+id = "rb-a"
+ly = "examen/obras/m24/rapido-brillante/candidatos/tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "rb-b"
+ly = "examen/obras/m24/rapido-brillante/candidatos/tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "rb-c"
+ly = "examen/obras/m24/rapido-brillante/candidatos/tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "k428-4"
+corpus = "ancla-mozart-k428-4"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "k458-4"
+corpus = "ancla-mozart-k458-4"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "rapido-2-4-mayor"
+compas = "2/4"
+pulso = "4"
+compases = 16
+pruebas = ["rb-a", "rb-b", "rb-c"]
+anclas = ["k428-4", "k458-4"]
+encargo = "Pieza rápida en 2/4, modo mayor (rondó, final o allegro brillante); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

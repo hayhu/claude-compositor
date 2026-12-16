@@ -1,0 +1,116 @@
+# ============================================================================
+# PLAN DE LA PIEZA SB9 (calibración de discriminación, exp. 3, «sin alma»).
+# Plan armónico, formal y de textura sacado del principio de una obra real de repertorio
+# (c. 1–17 de la fuente: introducción y primer periodo, hasta la primera cadencia perfecta).
+# No contiene ninguna nota de la melodía: el compositor inventa el tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB9/plan.toml
+#
+# Notas del análisis:
+# - Compás de 6/8, que se siente en dos (pulso de negra con puntillo). Sin anacrusa: el c. 1
+#   es completo y lo ocupa solo el acompañamiento.
+# - Forma: introducción de 6 compases (2 de acompañamiento solo, 3 con un breve lema y 1 que
+#   se queda en la dominante) y un periodo de dos frases, las dos sobre el mismo arranque:
+#   frase 1 (anacrusa al final del c. 7 – c. 11), que se cierra en la tónica sin salir del
+#   pedal; frase 2 (anacrusa al final del c. 11 – c. 17), que empieza igual pero se alarga a
+#   6 compases y modula a la dominante menor (re menor), con cadencia perfecta en el c. 17.
+# - Ritmo armónico: un acorde por compás, o dos (uno por medio compás), sobre un bajo que da
+#   la 1.ª corchea de cada medio compás. En el c. 16 (compás cadencial) el cifrado va en
+#   6 posiciones, una por corchea; «%» mantiene el acorde anterior.
+# - Bajo implícito (1.ª corchea de cada medio compás):
+#   c. 1–6:   Sol Sol | Sol Sol | Sol Fa (octavas) | Sib Do (octavas) | Re Re | Re Re
+#   c. 7–14:  Sol, en cada medio compás (pedal de tónica), hasta el c. 14 incluido
+#   c. 15–17: Fa Fa | Sol La | Re Re
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB9"
+slug = "pieza-sb9"
+plantilla = "piano-solo"
+estilo = "romantico"
+caracter = "pieza lírica de balanceo, cantable y melancólica"
+tonalidad = "sol menor"
+compas = "6/8"
+tempo = 54                           # negra con puntillo = 54 (andante sostenido)
+unidad_tempo = "4."
+anacrusa = false                     # el c. 1 es completo; empieza el acompañamiento solo
+duracion_min = 0.63                  # 17 compases × 2 pulsos ÷ 54
+compases_totales = 17
+recurso_firma = "Acompañamiento de balanceo en la m.i., invariable: en cada medio compás, bajo grave en la 1.ª corchea, díada en la 2.ª y una nota interior en la 3.ª, ligadas en arco; durante el primer periodo, el bajo queda clavado en la tónica (pedal) mientras la armonía cambia encima"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un balanceo lento sobre agua quieta, al atardecer; una melancolía tranquila, sin queja"
+narrativa = """
+Pieza lírica romántica para piano en compás compuesto, de balanceo regular. El acompañamiento
+empieza solo y fija el vaivén; un breve lema, apenas un suspiro, se asoma por la región del
+relativo mayor y se queda suspendido en la dominante. Después entra el canto, sencillo y
+doblado a dos voces, sobre un pedal de tónica que no se mueve, y se cierra en reposo. La
+segunda frase repite el arranque, pero se despega del pedal, sube, crece hasta un acento en
+el registro agudo y gira hacia la dominante menor, donde cadencia en piano, como si el
+balanceo se alejara.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 15
+descripcion = "Llegada a la nueva tonalidad (i6 de re menor, bajo en la 3.ª) tras el crescendo del c. 14, que es el primer compás en que el bajo abandona el pedal de tónica; sfz y diminuendo inmediato; la melodía, que en el c. 14 deja de ir doblada y pasa a una sola voz, toca aquí lo más agudo del fragmento, en el registro medio-agudo, por encima del registro de la frase 1; enseguida baja hacia la cadencia en p del c. 16–17"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción (6 compases): 2 de acompañamiento solo en la tónica; 3 con un breve lema de la m.d. que pasa por la región del relativo mayor (V/III – III) y la subdominante hasta el seis-cuatro cadencial; 1 de acompañamiento solo sobre la dominante (semicadencia)"
+inicio = 1
+fin = 6
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 2
+armonia = "i | i ii/o42 (sobre el bajo de tónica) | i V/III | III iv | Cad64 | V7 (sin 3.ª) SC:V"
+melodia = "piano (m.d.): solo un breve lema lento en los c. 3–5, en el registro medio; los c. 1–2 y 6, sin melodía"
+textura = "m.i. sola en los c. 1–2: bajo grave en la 1.ª corchea de cada medio compás, tenido, y en las otras dos corcheas una díada y una nota interior en el registro medio-grave; en los c. 3–4 el bajo pasa a octavas graves; en el c. 5–6 el bajo se queda en la dominante; la m.d. solo en los c. 3–5, una voz en el registro medio"
+dinamica = "p; regulador < > en el c. 3 con un sfz suave en la 2.ª mitad; p en el c. 5"
+
+[[secciones]]
+id = "A1"
+funcion = "periodo, frase 1 (anacrusa en la última corchea del c. 7 – c. 11): el canto entra, cantabile, sobre un pedal de tónica; la armonía oscila tónica – dominante y se cierra por la subdominante en la tónica, sin salir del pedal. En la última corchea del c. 11 arranca la frase 2"
+inicio = 7
+fin = 11
+tonalidad = "sol menor"
+cadencia_final = "PL"
+tension = 3
+armonia = "i | V7 (sobre pedal de tónica) | i | iv64 (sobre pedal de tónica) | PL:i"
+melodia = "piano (m.d.), registro medio, doblada casi siempre a dos voces (terceras o sextas por debajo)"
+textura = "m.i.: el balanceo en corcheas (bajo en la 1.ª de cada medio compás, díada en la 2.ª, nota interior en la 3.ª, en arco), con el bajo en la tónica en todos los medios compases; m.d.: canto a dos voces en el registro medio, por encima de la díada de la m.i., sin acordes de relleno"
+dinamica = "p cantabile, sin grandes oleadas; reposo en p al cerrar"
+
+[[secciones]]
+id = "A2"
+funcion = "periodo, frase 2 (anacrusa en la última corchea del c. 11 – c. 14): empieza como la frase 1 (misma armonía en los c. 12–13), y en el c. 14 se desvía: la melodía pasa a una sola voz, sube y crece sobre una séptima disminuida de la dominante, aún sobre el bajo de tónica"
+inicio = 12
+fin = 14
+tonalidad = "sol menor"
+cadencia_final = "-"
+tension = 5
+armonia = "V7 (sobre pedal de tónica) | i | i (sensible de re de paso en la melodía) viio43/v (sobre el bajo de tónica)"
+melodia = "piano (m.d.): en los c. 12–13 doblada a dos voces como en la frase 1; en el c. 14, una sola voz que sube hacia el registro medio-agudo"
+textura = "el mismo balanceo de la m.i. con el pedal de tónica; en el c. 14 la díada de la m.i. sube y se colorea con la séptima disminuida; m.d. a dos voces, y a una en el c. 14"
+dinamica = "p; crescendo en el c. 14"
+
+[[secciones]]
+id = "A3"
+funcion = "periodo, frase 2, final (c. 15–17): el bajo abandona por fin el pedal; acento y punto culminante sobre el i6 de la dominante menor (c. 15), predominante (iv de re = tónica de partida) y cadencia perfecta en re menor (Cad64 – V7 – i) en el c. 17, en piano"
+inicio = 15
+fin = 17
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "i6 (clímax) | iv % % Cad64 V7 % | CAP:i"
+melodia = "piano (m.d.): una voz en el c. 15, otra vez a dos voces (terceras o sextas por debajo) en los c. 16–17"
+textura = "m.i.: el balanceo con el bajo en la 3.ª de re menor (c. 15), luego en la subdominante y la dominante (c. 16), y en la tónica de re (c. 17); en la 2.ª mitad del c. 16 la díada de la m.i. se reduce a una nota (la sensible); m.d. a dos voces que bajan al registro medio para cadenciar; acorde de llegada tenido medio compás en el c. 17"
+dinamica = "sfz en el c. 15 con diminuendo; p subito en la 2.ª mitad del c. 16; cierre en p"
+sorpresa = "La frase 2, que empieza igual que la 1 y parece ir a cerrar otra vez en la tónica, se despega del pedal y cadencia en la dominante menor (re menor)"

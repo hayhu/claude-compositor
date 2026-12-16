@@ -1,0 +1,5390 @@
+{
+ "familias": {
+  "superficie": {
+   "a": {
+    "auc_menor": 0.5015213889386074,
+    "auc_menor_ped": 0.4365904365904366,
+    "auc_llm": 0.779450130443508,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ]
+   },
+   "b-1": {
+    "auc_menor": 0.68337211383569,
+    "auc_menor_ped": 0.5914760914760915,
+    "auc_llm": 0.9271523178807947,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6878160520544627
+   },
+   "b-1-p4": {
+    "auc_menor": 0.6822981922319671,
+    "auc_menor_ped": 0.6133056133056133,
+    "auc_llm": 0.9131045554886614,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      109,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6856085465356988
+   },
+   "b-3": {
+    "auc_menor": 0.6778235188831215,
+    "auc_menor_ped": 0.5883575883575883,
+    "auc_llm": 0.9347782460365242,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      104,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6925890369598978
+   },
+   "b-3-p4": {
+    "auc_menor": 0.6765706103454447,
+    "auc_menor_ped": 0.6029106029106029,
+    "auc_llm": 0.9181216134858519,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      19,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6968250610634716
+   },
+   "b-10": {
+    "auc_menor": 0.6670843028458923,
+    "auc_menor_ped": 0.5623700623700624,
+    "auc_llm": 0.9468191852297813,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6872375084295613
+   },
+   "b-10-p4": {
+    "auc_menor": 0.6674422767137999,
+    "auc_menor_ped": 0.5821205821205822,
+    "auc_llm": 0.9297611880393337,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      106,
+      151
+     ],
+     "menor": [
+      17,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6699770209703985
+   },
+   "b-30": {
+    "auc_menor": 0.641310184356542,
+    "auc_menor_ped": 0.525987525987526,
+    "auc_llm": 0.9544451133855107,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      93,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      30,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6885084964555164
+   },
+   "b-30-p4": {
+    "auc_menor": 0.6436370144979416,
+    "auc_menor_ped": 0.5540540540540541,
+    "auc_llm": 0.9424041741922536,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      106,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6620600130533906
+   },
+   "b-100": {
+    "auc_menor": 0.5899409343117953,
+    "auc_menor_ped": 0.4677754677754678,
+    "auc_llm": 0.9602649006622517,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      82,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6541249256481044
+   },
+   "b-100-p4": {
+    "auc_menor": 0.6067657061034545,
+    "auc_menor_ped": 0.4781704781704782,
+    "auc_llm": 0.954846478025286,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      116,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6571080412140016
+   },
+   "c1-1": {
+    "auc_menor": 0.6699480937891534,
+    "auc_menor_ped": 0.6070686070686071,
+    "auc_llm": 0.9257475416415814,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6878160520544627
+   },
+   "c1-1-p4": {
+    "auc_menor": 0.6839090746375515,
+    "auc_menor_ped": 0.6309771309771309,
+    "auc_llm": 0.9177202488460766,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      112,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6742130450739722
+   },
+   "c1-3": {
+    "auc_menor": 0.6670843028458923,
+    "auc_menor_ped": 0.5862785862785863,
+    "auc_llm": 0.9329721051575356,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      108,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6834010410169351
+   },
+   "c1-3-p4": {
+    "auc_menor": 0.6794344012887059,
+    "auc_menor_ped": 0.6101871101871101,
+    "auc_llm": 0.92333935380293,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      112,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6922310630919903
+   },
+   "c1-10": {
+    "auc_menor": 0.6629676033649543,
+    "auc_menor_ped": 0.5571725571725572,
+    "auc_llm": 0.9458157736303432,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      98,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6894450139483252
+   },
+   "c1-10-p4": {
+    "auc_menor": 0.6679792375156614,
+    "auc_menor_ped": 0.5873180873180873,
+    "auc_llm": 0.9309652819586595,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      109,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6585815195086718
+   },
+   "c1-30": {
+    "auc_menor": 0.6377304456774655,
+    "auc_menor_ped": 0.527027027027027,
+    "auc_llm": 0.9552478426650612,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      93,
+      151
+     ],
+     "menor": [
+      19,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6693984773454972
+   },
+   "c1-30-p4": {
+    "auc_menor": 0.646321818507249,
+    "auc_menor_ped": 0.5561330561330561,
+    "auc_llm": 0.9420028095524784,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      106,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6620600130533906
+   },
+   "c1-100": {
+    "auc_menor": 0.5926257383211025,
+    "auc_menor_ped": 0.4708939708939709,
+    "auc_llm": 0.9586594421031507,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      86,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6629549477231597
+   },
+   "c1-100-p4": {
+    "auc_menor": 0.610166457848577,
+    "auc_menor_ped": 0.49584199584199584,
+    "auc_llm": 0.9536423841059603,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      114,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.652693030176474
+   },
+   "c2-1": {
+    "auc_menor": 0.44657240021478434,
+    "auc_menor_ped": 0.35343035343035345,
+    "auc_llm": 0.8438691551274333,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ]
+   },
+   "c2-1-p4": {
+    "auc_menor": 0.45104707356362983,
+    "auc_menor_ped": 0.3814968814968815,
+    "auc_llm": 0.8203893237005819,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ]
+   },
+   "c2-3": {
+    "auc_menor": 0.4320744585645248,
+    "auc_menor_ped": 0.34303534303534305,
+    "auc_llm": 0.8396548264097933,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ]
+   },
+   "c2-3-p4": {
+    "auc_menor": 0.42921066762126364,
+    "auc_menor_ped": 0.3596673596673597,
+    "auc_llm": 0.8115593016255268,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ]
+   },
+   "c2-10": {
+    "auc_menor": 0.4057633792733131,
+    "auc_menor_ped": 0.32536382536382535,
+    "auc_llm": 0.8274132048966486,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ]
+   },
+   "c2-10-p4": {
+    "auc_menor": 0.42276713799892607,
+    "auc_menor_ped": 0.3284823284823285,
+    "auc_llm": 0.7936985751555288,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     28,
+     33
+    ]
+   },
+   "c2-30": {
+    "auc_menor": 0.38804367281188473,
+    "auc_menor_ped": 0.33471933471933474,
+    "auc_llm": 0.8129640778647401,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ]
+   },
+   "c2-30-p4": {
+    "auc_menor": 0.43475926257383213,
+    "auc_menor_ped": 0.3264033264033264,
+    "auc_llm": 0.7798514950832831,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     28,
+     33
+    ]
+   },
+   "c2-100": {
+    "auc_menor": 0.3835689994630392,
+    "auc_menor_ped": 0.3295218295218295,
+    "auc_llm": 0.7965081276339554,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ]
+   },
+   "c2-100-p4": {
+    "auc_menor": 0.4782530875246107,
+    "auc_menor_ped": 0.3295218295218295,
+    "auc_llm": 0.7571743929359823,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     28,
+     33
+    ]
+   },
+   "b-1-k4": {
+    "auc_menor": 0.5944156076606407,
+    "auc_menor_ped": 0.42515592515592515,
+    "auc_llm": 0.8575155528797913,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      68,
+      151
+     ],
+     "menor": [
+      22,
+      37
+     ],
+     "llm": [
+      30,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6513388765044393
+   },
+   "b-1-k8": {
+    "auc_menor": 0.574190084123859,
+    "auc_menor_ped": 0.37733887733887733,
+    "auc_llm": 0.8591210114388922,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      74,
+      151
+     ],
+     "menor": [
+      19,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.627455872488985
+   },
+   "b-1-k12": {
+    "auc_menor": 0.6103454447825308,
+    "auc_menor_ped": 0.4490644490644491,
+    "auc_llm": 0.8916315472606864,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      82,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6541249256481044
+   },
+   "b-1-p4-k4": {
+    "auc_menor": 0.5897619473778414,
+    "auc_menor_ped": 0.4022869022869023,
+    "auc_llm": 0.8571141882400161,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      95,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5916404062099426
+   },
+   "b-1-p4-k8": {
+    "auc_menor": 0.5573653123321998,
+    "auc_menor_ped": 0.3908523908523909,
+    "auc_llm": 0.8587196467991169,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      93,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5962344041814241
+   },
+   "b-1-p4-k12": {
+    "auc_menor": 0.596205477000179,
+    "auc_menor_ped": 0.4792099792099792,
+    "auc_llm": 0.8940397350993378,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6512014723935254
+   },
+   "b-10-k4": {
+    "auc_menor": 0.5872561303024879,
+    "auc_menor_ped": 0.4095634095634096,
+    "auc_llm": 0.8611278346377684,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      59,
+      151
+     ],
+     "menor": [
+      24,
+      37
+     ],
+     "llm": [
+      30,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6494893448535833
+   },
+   "b-10-k8": {
+    "auc_menor": 0.5613030248791838,
+    "auc_menor_ped": 0.39604989604989604,
+    "auc_llm": 0.8675496688741722,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      75,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6386723870167579
+   },
+   "b-10-k12": {
+    "auc_menor": 0.5552174691247539,
+    "auc_menor_ped": 0.3970893970893971,
+    "auc_llm": 0.8813967489464178,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      75,
+      151
+     ],
+     "menor": [
+      21,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6375803859247569
+   },
+   "b-10-p4-k4": {
+    "auc_menor": 0.5868981564345803,
+    "auc_menor_ped": 0.3659043659043659,
+    "auc_llm": 0.8593216937587799,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     33,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      102,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      26,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.57788191563026
+   },
+   "b-10-p4-k8": {
+    "auc_menor": 0.5362448541256488,
+    "auc_menor_ped": 0.3783783783783784,
+    "auc_llm": 0.8645394340758579,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      94,
+      151
+     ],
+     "menor": [
+      8,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5523048635631417
+   },
+   "b-10-p4-k12": {
+    "auc_menor": 0.5428673706819402,
+    "auc_menor_ped": 0.40332640332640335,
+    "auc_llm": 0.8805940196668673,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6076299056431508
+   },
+   "c1-1-k4": {
+    "auc_menor": 0.5997852156792555,
+    "auc_menor_ped": 0.43243243243243246,
+    "auc_llm": 0.8701585390327112,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      69,
+      151
+     ],
+     "menor": [
+      23,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6524543809312021
+   },
+   "c1-1-k8": {
+    "auc_menor": 0.6189368176123143,
+    "auc_menor_ped": 0.4584199584199584,
+    "auc_llm": 0.8719646799116998,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      83,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6563324311668683
+   },
+   "c1-1-k12": {
+    "auc_menor": 0.6447109361016646,
+    "auc_menor_ped": 0.5634095634095634,
+    "auc_llm": 0.9066827212522577,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      85,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6506464321033857
+   },
+   "c1-1-p4-k4": {
+    "auc_menor": 0.5890459996420261,
+    "auc_menor_ped": 0.38253638253638256,
+    "auc_llm": 0.8641380694360827,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5975288955421406
+   },
+   "c1-1-p4-k8": {
+    "auc_menor": 0.6155360658671917,
+    "auc_menor_ped": 0.4584199584199584,
+    "auc_llm": 0.8675496688741722,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     31,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      98,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.597170921674233
+   },
+   "c1-1-p4-k12": {
+    "auc_menor": 0.6364775371397888,
+    "auc_menor_ped": 0.5738045738045738,
+    "auc_llm": 0.9032711218141681,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      98,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6342989588022702
+   },
+   "c1-10-k4": {
+    "auc_menor": 0.588151064972257,
+    "auc_menor_ped": 0.40332640332640335,
+    "auc_llm": 0.8619305639173189,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     32,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      66,
+      151
+     ],
+     "menor": [
+      23,
+      37
+     ],
+     "llm": [
+      30,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6559328744759209
+   },
+   "c1-10-k8": {
+    "auc_menor": 0.5718632539824593,
+    "auc_menor_ped": 0.39293139293139295,
+    "auc_llm": 0.8773831025486655,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      77,
+      151
+     ],
+     "menor": [
+      22,
+      37
+     ],
+     "llm": [
+      29,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6611054160723034
+   },
+   "c1-10-k12": {
+    "auc_menor": 0.5589761947377841,
+    "auc_menor_ped": 0.3981288981288981,
+    "auc_llm": 0.8882199478225968,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      78,
+      151
+     ],
+     "menor": [
+      22,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6532119114900573
+   },
+   "c1-10-p4-k4": {
+    "auc_menor": 0.5936996599248255,
+    "auc_menor_ped": 0.36486486486486486,
+    "auc_llm": 0.8619305639173189,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     33,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      103,
+      151
+     ],
+     "menor": [
+      9,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5811814222410249
+   },
+   "c1-10-p4-k8": {
+    "auc_menor": 0.5636298550205835,
+    "auc_menor_ped": 0.39293139293139295,
+    "auc_llm": 0.876580373269115,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     29,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      96,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5837469016276963
+   },
+   "c1-10-p4-k12": {
+    "auc_menor": 0.5598711294075532,
+    "auc_menor_ped": 0.42515592515592515,
+    "auc_llm": 0.8848083483845073,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     30,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      92,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      28,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6120449166806783
+   }
+  },
+  "bajo": {
+   "a": {
+    "auc_menor": 0.28960085913728295,
+    "auc_menor_ped": 0.288981288981289,
+    "auc_llm": 0.5081598864711447,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     39,
+     56
+    ]
+   },
+   "b-1": {
+    "auc_menor": 0.5088598532307141,
+    "auc_menor_ped": 0.5093555093555093,
+    "auc_llm": 0.8896641438032167,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      79,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6102037467931508
+   },
+   "b-1-p4": {
+    "auc_menor": 0.5262215858242348,
+    "auc_menor_ped": 0.5488565488565489,
+    "auc_llm": 0.8934484389782403,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5894412624545075
+   },
+   "b-3": {
+    "auc_menor": 0.5090388401646679,
+    "auc_menor_ped": 0.5114345114345115,
+    "auc_llm": 0.8828051087984863,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      73,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      50,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6029110946329489
+   },
+   "b-3-p4": {
+    "auc_menor": 0.5337390370502954,
+    "auc_menor_ped": 0.5561330561330561,
+    "auc_llm": 0.8880085146641438,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      92,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6028652825010441
+   },
+   "b-10": {
+    "auc_menor": 0.5085018793628066,
+    "auc_menor_ped": 0.5031185031185031,
+    "auc_llm": 0.8707426679280984,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      78,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      50,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6319666402447859
+   },
+   "b-10-p4": {
+    "auc_menor": 0.5373187757293717,
+    "auc_menor_ped": 0.5582120582120582,
+    "auc_llm": 0.8735808893093662,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      99,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6273268301413997
+   },
+   "b-30": {
+    "auc_menor": 0.5085018793628066,
+    "auc_menor_ped": 0.4885654885654886,
+    "auc_llm": 0.8495742667928098,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     51,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      73,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      50,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.638947130668985
+   },
+   "b-30-p4": {
+    "auc_menor": 0.5358868802577412,
+    "auc_menor_ped": 0.5301455301455301,
+    "auc_llm": 0.8442526017029328,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      101,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      48,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6257894602265464
+   },
+   "b-100": {
+    "auc_menor": 0.4882763558260247,
+    "auc_menor_ped": 0.4521829521829522,
+    "auc_llm": 0.8114947965941344,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     50,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      60,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6042971779726747
+   },
+   "b-100-p4": {
+    "auc_menor": 0.5246107034186505,
+    "auc_menor_ped": 0.4812889812889813,
+    "auc_llm": 0.7825212866603595,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      102,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      35,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5325979953463397
+   },
+   "c1-1": {
+    "auc_menor": 0.5797386790764274,
+    "auc_menor_ped": 0.5914760914760915,
+    "auc_llm": 0.896286660359508,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      89,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6232697929717798
+   },
+   "c1-1-p4": {
+    "auc_menor": 0.5709683193126902,
+    "auc_menor_ped": 0.5873180873180873,
+    "auc_llm": 0.8956953642384106,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      96,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6116953045760992
+   },
+   "c1-3": {
+    "auc_menor": 0.5713262931805978,
+    "auc_menor_ped": 0.5945945945945946,
+    "auc_llm": 0.902317880794702,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      84,
+      151
+     ],
+     "menor": [
+      19,
+      37
+     ],
+     "llm": [
+      50,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6542206823663776
+   },
+   "c1-3-p4": {
+    "auc_menor": 0.5784857705387507,
+    "auc_menor_ped": 0.6112266112266113,
+    "auc_llm": 0.9008987701040682,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      96,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6297133225941173
+   },
+   "c1-10": {
+    "auc_menor": 0.5605870771433685,
+    "auc_menor_ped": 0.581081081081081,
+    "auc_llm": 0.8941579943235572,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      81,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      48,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6447024129143335
+   },
+   "c1-10-p4": {
+    "auc_menor": 0.5826024700196886,
+    "auc_menor_ped": 0.6133056133056133,
+    "auc_llm": 0.8966414380321666,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     56,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      96,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      47,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6268175696983644
+   },
+   "c1-30": {
+    "auc_menor": 0.5494898872382316,
+    "auc_menor_ped": 0.5519750519750519,
+    "auc_llm": 0.8682592242194891,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      79,
+      151
+     ],
+     "menor": [
+      19,
+      37
+     ],
+     "llm": [
+      50,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6431831547725587
+   },
+   "c1-30-p4": {
+    "auc_menor": 0.5758009665294433,
+    "auc_menor_ped": 0.5904365904365905,
+    "auc_llm": 0.8651844843897823,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      102,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      45,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6101398228881673
+   },
+   "c1-100": {
+    "auc_menor": 0.526042598890281,
+    "auc_menor_ped": 0.5031185031185031,
+    "auc_llm": 0.8200094607379376,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      66,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.6175422110852574
+   },
+   "c1-100-p4": {
+    "auc_menor": 0.5596921424735994,
+    "auc_menor_ped": 0.5353430353430353,
+    "auc_llm": 0.8000236518448439,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      105,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      38,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.557077654759774
+   },
+   "c2-1": {
+    "auc_menor": 0.35582602470019686,
+    "auc_menor_ped": 0.2972972972972973,
+    "auc_llm": 0.6886234626300851,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     48,
+     56
+    ]
+   },
+   "c2-1-p4": {
+    "auc_menor": 0.41005906568820477,
+    "auc_menor_ped": 0.31704781704781704,
+    "auc_llm": 0.6455771050141911,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     47,
+     56
+    ]
+   },
+   "c2-3": {
+    "auc_menor": 0.33864327904063,
+    "auc_menor_ped": 0.28586278586278585,
+    "auc_llm": 0.6751419110690634,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     47,
+     56
+    ]
+   },
+   "c2-3-p4": {
+    "auc_menor": 0.4012887059244675,
+    "auc_menor_ped": 0.3004158004158004,
+    "auc_llm": 0.6130558183538316,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     48,
+     56
+    ]
+   },
+   "c2-10": {
+    "auc_menor": 0.31949167710757115,
+    "auc_menor_ped": 0.2577962577962578,
+    "auc_llm": 0.6492431409649952,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     46,
+     56
+    ]
+   },
+   "c2-10-p4": {
+    "auc_menor": 0.4104170395561124,
+    "auc_menor_ped": 0.29002079002079,
+    "auc_llm": 0.5728476821192053,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     44,
+     56
+    ]
+   },
+   "c2-30": {
+    "auc_menor": 0.29693932342938967,
+    "auc_menor_ped": 0.23804573804573806,
+    "auc_llm": 0.6369441816461684,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     46,
+     56
+    ]
+   },
+   "c2-30-p4": {
+    "auc_menor": 0.4435296223375694,
+    "auc_menor_ped": 0.27546777546777546,
+    "auc_llm": 0.5397350993377483,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     45,
+     56
+    ]
+   },
+   "c2-100": {
+    "auc_menor": 0.28190442097726864,
+    "auc_menor_ped": 0.24116424116424118,
+    "auc_llm": 0.6315042573320719,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     44,
+     56
+    ]
+   },
+   "c2-100-p4": {
+    "auc_menor": 0.5004474673348845,
+    "auc_menor_ped": 0.3316008316008316,
+    "auc_llm": 0.5244796594134342,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     46,
+     56
+    ]
+   },
+   "b-1-k4": {
+    "auc_menor": 0.4136388043672812,
+    "auc_menor_ped": 0.4760914760914761,
+    "auc_llm": 0.7961210974456008,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      66,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      46,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5546400231830696
+   },
+   "b-1-k8": {
+    "auc_menor": 0.3903705029532844,
+    "auc_menor_ped": 0.37422037422037424,
+    "auc_llm": 0.8460264900662252,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     51,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      71,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      48,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5325372676366054
+   },
+   "b-1-k12": {
+    "auc_menor": 0.4252729550742796,
+    "auc_menor_ped": 0.40124740124740127,
+    "auc_llm": 0.8682592242194891,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      74,
+      151
+     ],
+     "menor": [
+      9,
+      37
+     ],
+     "llm": [
+      51,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5480079180410306
+   },
+   "b-1-p4-k4": {
+    "auc_menor": 0.43601217111150886,
+    "auc_menor_ped": 0.502079002079002,
+    "auc_llm": 0.7798013245033113,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      85,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      41,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5217756782326318
+   },
+   "b-1-p4-k8": {
+    "auc_menor": 0.41310184356541974,
+    "auc_menor_ped": 0.40644490644490644,
+    "auc_llm": 0.8255676442762535,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      8,
+      37
+     ],
+     "llm": [
+      46,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5445570925703377
+   },
+   "b-1-p4-k12": {
+    "auc_menor": 0.44675138714873813,
+    "auc_menor_ped": 0.4407484407484408,
+    "auc_llm": 0.85418637653737,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      89,
+      151
+     ],
+     "menor": [
+      7,
+      37
+     ],
+     "llm": [
+      49,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5511977208997076
+   },
+   "b-10-k4": {
+    "auc_menor": 0.418829425451942,
+    "auc_menor_ped": 0.4896049896049896,
+    "auc_llm": 0.7850047303689688,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     51,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      63,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      45,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5420651256743972
+   },
+   "b-10-k8": {
+    "auc_menor": 0.39484517630212995,
+    "auc_menor_ped": 0.3731808731808732,
+    "auc_llm": 0.8261589403973509,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      71,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      51,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5774214375207752
+   },
+   "b-10-k12": {
+    "auc_menor": 0.44084481832826206,
+    "auc_menor_ped": 0.4230769230769231,
+    "auc_llm": 0.8506385998107853,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      72,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      51,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.579628943039539
+   },
+   "b-10-p4-k4": {
+    "auc_menor": 0.45015213889386074,
+    "auc_menor_ped": 0.5135135135135135,
+    "auc_llm": 0.7631267738883633,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      88,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      40,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5224458138365423
+   },
+   "b-10-p4-k8": {
+    "auc_menor": 0.42437802040451045,
+    "auc_menor_ped": 0.42203742203742206,
+    "auc_llm": 0.8023888363292336,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      91,
+      151
+     ],
+     "menor": [
+      8,
+      37
+     ],
+     "llm": [
+      44,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5348598361843395
+   },
+   "b-10-p4-k12": {
+    "auc_menor": 0.46822981922319673,
+    "auc_menor_ped": 0.46361746361746364,
+    "auc_llm": 0.8289971617786187,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      94,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      46,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5714051326634108
+   },
+   "c1-1-k4": {
+    "auc_menor": 0.40737426167889745,
+    "auc_menor_ped": 0.4875259875259875,
+    "auc_llm": 0.8287606433301797,
+    "pares_menor": [
+     3,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      63,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      46,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5119814705907421
+   },
+   "c1-1-k8": {
+    "auc_menor": 0.4247359942724181,
+    "auc_menor_ped": 0.4106029106029106,
+    "auc_llm": 0.8738174077578051,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     51,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      72,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      51,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.57061993403053
+   },
+   "c1-1-k12": {
+    "auc_menor": 0.4741363880436728,
+    "auc_menor_ped": 0.44490644490644493,
+    "auc_llm": 0.896050141911069,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     53,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      80,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      51,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5792709691716315
+   },
+   "c1-1-p4-k4": {
+    "auc_menor": 0.4161446214426347,
+    "auc_menor_ped": 0.48544698544698545,
+    "auc_llm": 0.8176442762535477,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      82,
+      151
+     ],
+     "menor": [
+      9,
+      37
+     ],
+     "llm": [
+      43,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5180489145720935
+   },
+   "c1-1-p4-k8": {
+    "auc_menor": 0.42706282441381777,
+    "auc_menor_ped": 0.40540540540540543,
+    "auc_llm": 0.8561967833491012,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     51,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      84,
+      151
+     ],
+     "menor": [
+      9,
+      37
+     ],
+     "llm": [
+      48,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5522258303715257
+   },
+   "c1-1-p4-k12": {
+    "auc_menor": 0.4712725971004117,
+    "auc_menor_ped": 0.42723492723492723,
+    "auc_llm": 0.8824503311258278,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      91,
+      151
+     ],
+     "menor": [
+      8,
+      37
+     ],
+     "llm": [
+      50,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5705741218986252
+   },
+   "c1-10-k4": {
+    "auc_menor": 0.4139967782351888,
+    "auc_menor_ped": 0.48544698544698545,
+    "auc_llm": 0.7905629139072847,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     52,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      59,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      45,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.533235103599342
+   },
+   "c1-10-k8": {
+    "auc_menor": 0.40665831394308216,
+    "auc_menor_ped": 0.3991683991683992,
+    "auc_llm": 0.8389309366130558,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      69,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      50,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5760630545398757
+   },
+   "c1-10-k12": {
+    "auc_menor": 0.45444782530875244,
+    "auc_menor_ped": 0.4417879417879418,
+    "auc_llm": 0.8700331125827815,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      74,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      52,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5990053440384566
+   },
+   "c1-10-p4-k4": {
+    "auc_menor": 0.4440665831394308,
+    "auc_menor_ped": 0.5041580041580042,
+    "auc_llm": 0.76620151371807,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      87,
+      151
+     ],
+     "menor": [
+      9,
+      37
+     ],
+     "llm": [
+      41,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5171816802611504
+   },
+   "c1-10-p4-k8": {
+    "auc_menor": 0.42079828172543404,
+    "auc_menor_ped": 0.4126819126819127,
+    "auc_llm": 0.8196546830652791,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     54,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      46,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5625751105883556
+   },
+   "c1-10-p4-k12": {
+    "auc_menor": 0.47037766243064255,
+    "auc_menor_ped": 0.4553014553014553,
+    "auc_llm": 0.8506385998107853,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     55,
+     56
+    ],
+    "tres_clases": {
+     "maestro": [
+      95,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      48,
+      56
+     ]
+    },
+    "exactitud_equilibrada": 0.5855174000869364
+   }
+  },
+  "capas": {
+   "a": {
+    "auc_menor": 0.6174154286737068,
+    "auc_menor_ped": 0.5654885654885655,
+    "auc_llm": 0.5984739418370285,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     18,
+     23
+    ]
+   },
+   "b-1": {
+    "auc_menor": 0.5886880257741185,
+    "auc_menor_ped": 0.5197505197505198,
+    "auc_llm": 0.8085228908724446,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      109,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      15,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.557108504992179
+   },
+   "b-1-p4": {
+    "auc_menor": 0.5847503132271344,
+    "auc_menor_ped": 0.5135135135135135,
+    "auc_llm": 0.8145695364238411,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      17,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5792925087483106
+   },
+   "b-3": {
+    "auc_menor": 0.5729371755861822,
+    "auc_menor_ped": 0.5145530145530145,
+    "auc_llm": 0.8174488914483156,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      108,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      17,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.583886506719792
+   },
+   "b-3-p4": {
+    "auc_menor": 0.5700733846429211,
+    "auc_menor_ped": 0.501039501039501,
+    "auc_llm": 0.8232076014972646,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     23,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      111,
+      151
+     ],
+     "menor": [
+      10,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6104855215134513
+   },
+   "b-10": {
+    "auc_menor": 0.5715052801145516,
+    "auc_menor_ped": 0.5166320166320166,
+    "auc_llm": 0.8200403109703427,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      103,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.619852504390368
+   },
+   "b-10-p4": {
+    "auc_menor": 0.5659566851619832,
+    "auc_menor_ped": 0.5062370062370062,
+    "auc_llm": 0.8295421825511086,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      106,
+      151
+     ],
+     "menor": [
+      9,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5904389849106232
+   },
+   "b-30": {
+    "auc_menor": 0.5718632539824593,
+    "auc_menor_ped": 0.5353430353430353,
+    "auc_llm": 0.8229196659948171,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      101,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      21,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6354139915902081
+   },
+   "b-30-p4": {
+    "auc_menor": 0.5604080902094147,
+    "auc_menor_ped": 0.524948024948025,
+    "auc_llm": 0.824071408004607,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      104,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6275437545233111
+   },
+   "b-100": {
+    "auc_menor": 0.5820655092178271,
+    "auc_menor_ped": 0.5769230769230769,
+    "auc_llm": 0.8108263748920241,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     19,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      94,
+      151
+     ],
+     "menor": [
+      21,
+      37
+     ],
+     "llm": [
+      22,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.715535287663131
+   },
+   "b-100-p4": {
+    "auc_menor": 0.5666726328977985,
+    "auc_menor_ped": 0.5561330561330561,
+    "auc_llm": 0.8108263748920241,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6262960340127055
+   },
+   "c1-1": {
+    "auc_menor": 0.6371934848756041,
+    "auc_menor_ped": 0.5852390852390852,
+    "auc_llm": 0.8157212784336308,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      118,
+      151
+     ],
+     "menor": [
+      9,
+      37
+     ],
+     "llm": [
+      15,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5589580366430352
+   },
+   "c1-1-p4": {
+    "auc_menor": 0.6248433864327904,
+    "auc_menor_ped": 0.5613305613305614,
+    "auc_llm": 0.8246472790095019,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      120,
+      151
+     ],
+     "menor": [
+      6,
+      37
+     ],
+     "llm": [
+      15,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5363460206535358
+   },
+   "c1-3": {
+    "auc_menor": 0.6148201181313764,
+    "auc_menor_ped": 0.5592515592515592,
+    "auc_llm": 0.8194644399654477,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      16,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5738087641341313
+   },
+   "c1-3-p4": {
+    "auc_menor": 0.6094505101127617,
+    "auc_menor_ped": 0.5498960498960499,
+    "auc_llm": 0.8232076014972646,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      114,
+      151
+     ],
+     "menor": [
+      7,
+      37
+     ],
+     "llm": [
+      15,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5321099965499619
+   },
+   "c1-10": {
+    "auc_menor": 0.5944156076606407,
+    "auc_menor_ped": 0.5498960498960499,
+    "auc_llm": 0.8157212784336308,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      104,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      16,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5695727400305575
+   },
+   "c1-10-p4": {
+    "auc_menor": 0.5902989081797029,
+    "auc_menor_ped": 0.5343035343035343,
+    "auc_llm": 0.8191765044630003,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      6,
+      37
+     ],
+     "llm": [
+      17,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5432564727122746
+   },
+   "c1-30": {
+    "auc_menor": 0.5847503132271344,
+    "auc_menor_ped": 0.5446985446985447,
+    "auc_llm": 0.8125539879067089,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     19,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      103,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      18,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6143687597761885
+   },
+   "c1-30-p4": {
+    "auc_menor": 0.5716842670485055,
+    "auc_menor_ped": 0.5187110187110187,
+    "auc_llm": 0.817736826950763,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      109,
+      151
+     ],
+     "menor": [
+      7,
+      37
+     ],
+     "llm": [
+      17,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5500579762025198
+   },
+   "c1-100": {
+    "auc_menor": 0.5752640057275819,
+    "auc_menor_ped": 0.5644490644490644,
+    "auc_llm": 0.7978692772818888,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     19,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      17,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6571362609370096
+   },
+   "c1-100-p4": {
+    "auc_menor": 0.5643458027563988,
+    "auc_menor_ped": 0.5405405405405406,
+    "auc_llm": 0.7993089547941261,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      110,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      18,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.611803280389517
+   },
+   "c2-1": {
+    "auc_menor": 0.4274207982817254,
+    "auc_menor_ped": 0.40436590436590436,
+    "auc_llm": 0.5061906133026202,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     11,
+     23
+    ]
+   },
+   "c2-1-p4": {
+    "auc_menor": 0.463934132808305,
+    "auc_menor_ped": 0.44282744282744285,
+    "auc_llm": 0.5116613878491219,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     12,
+     23
+    ]
+   },
+   "c2-3": {
+    "auc_menor": 0.42491498120637194,
+    "auc_menor_ped": 0.40540540540540543,
+    "auc_llm": 0.47595738554563777,
+    "pares_menor": [
+     3,
+     18
+    ],
+    "pares_llm": [
+     9,
+     23
+    ]
+   },
+   "c2-3-p4": {
+    "auc_menor": 0.45373187757293715,
+    "auc_menor_ped": 0.42203742203742206,
+    "auc_llm": 0.4877627411459833,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     11,
+     23
+    ]
+   },
+   "c2-10": {
+    "auc_menor": 0.4293896545552175,
+    "auc_menor_ped": 0.4074844074844075,
+    "auc_llm": 0.44802764180823496,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     8,
+     23
+    ]
+   },
+   "c2-10-p4": {
+    "auc_menor": 0.4530159298371219,
+    "auc_menor_ped": 0.40644490644490644,
+    "auc_llm": 0.4650158364526346,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     12,
+     23
+    ]
+   },
+   "c2-30": {
+    "auc_menor": 0.43475926257383213,
+    "auc_menor_ped": 0.4095634095634096,
+    "auc_llm": 0.44025338324215374,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     9,
+     23
+    ]
+   },
+   "c2-30-p4": {
+    "auc_menor": 0.4685877930911044,
+    "auc_menor_ped": 0.4074844074844075,
+    "auc_llm": 0.44370860927152317,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     11,
+     23
+    ]
+   },
+   "c2-100": {
+    "auc_menor": 0.4514050474315375,
+    "auc_menor_ped": 0.41476091476091476,
+    "auc_llm": 0.46357615894039733,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     10,
+     23
+    ]
+   },
+   "c2-100-p4": {
+    "auc_menor": 0.4950778593162699,
+    "auc_menor_ped": 0.4189189189189189,
+    "auc_llm": 0.43334293118341494,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     12,
+     23
+    ]
+   },
+   "b-1-k4": {
+    "auc_menor": 0.6055127975657777,
+    "auc_menor_ped": 0.5748440748440748,
+    "auc_llm": 0.6849985603224877,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      74,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      18,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5683691177500565
+   },
+   "b-1-k8": {
+    "auc_menor": 0.6341507069983892,
+    "auc_menor_ped": 0.5135135135135135,
+    "auc_llm": 0.8001727613014684,
+    "pares_menor": [
+     5,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      88,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6192506932501174
+   },
+   "b-1-k12": {
+    "auc_menor": 0.6558081260068015,
+    "auc_menor_ped": 0.5893970893970893,
+    "auc_llm": 0.8257990210192917,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      88,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6462777202771445
+   },
+   "b-1-p4-k4": {
+    "auc_menor": 0.6141041703955611,
+    "auc_menor_ped": 0.603950103950104,
+    "auc_llm": 0.7172473365966023,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      87,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      16,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5320451462115728
+   },
+   "b-1-p4-k8": {
+    "auc_menor": 0.6375514587435117,
+    "auc_menor_ped": 0.5363825363825364,
+    "auc_llm": 0.820904117477685,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5885894532597672
+   },
+   "b-1-p4-k12": {
+    "auc_menor": 0.6484696617146948,
+    "auc_menor_ped": 0.5862785862785863,
+    "auc_llm": 0.8416354736539016,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      96,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6134089747680304
+   },
+   "b-10-k4": {
+    "auc_menor": 0.5849293001610882,
+    "auc_menor_ped": 0.5478170478170478,
+    "auc_llm": 0.6841347538151454,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      67,
+      151
+     ],
+     "menor": [
+      17,
+      37
+     ],
+     "llm": [
+      18,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5619255881277189
+   },
+   "b-10-k8": {
+    "auc_menor": 0.63325577232862,
+    "auc_menor_ped": 0.5550935550935551,
+    "auc_llm": 0.7970054707745465,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      83,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6172221746653074
+   },
+   "b-10-k12": {
+    "auc_menor": 0.6556291390728477,
+    "auc_menor_ped": 0.606029106029106,
+    "auc_llm": 0.832997408580478,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      21,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6651854849378603
+   },
+   "b-10-p4-k4": {
+    "auc_menor": 0.5999642026132093,
+    "auc_menor_ped": 0.579002079002079,
+    "auc_llm": 0.7140800460696803,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      89,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      16,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5364601572491005
+   },
+   "b-10-p4-k8": {
+    "auc_menor": 0.6423841059602649,
+    "auc_menor_ped": 0.581081081081081,
+    "auc_llm": 0.8162971494385257,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      95,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5931834512312485
+   },
+   "b-10-p4-k12": {
+    "auc_menor": 0.6490066225165563,
+    "auc_menor_ped": 0.6101871101871101,
+    "auc_llm": 0.850273538727325,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      94,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6054686993356732
+   },
+   "c1-1-k4": {
+    "auc_menor": 0.6047968498299624,
+    "auc_menor_ped": 0.5602910602910602,
+    "auc_llm": 0.7385545637777138,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      71,
+      151
+     ],
+     "menor": [
+      19,
+      37
+     ],
+     "llm": [
+      18,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.588773628220792
+   },
+   "c1-1-k8": {
+    "auc_menor": 0.6506175049221407,
+    "auc_menor_ped": 0.5332640332640333,
+    "auc_llm": 0.8738842499280162,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      91,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6258732098064087
+   },
+   "c1-1-k12": {
+    "auc_menor": 0.6688741721854304,
+    "auc_menor_ped": 0.5977130977130977,
+    "auc_llm": 0.8848257990210193,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      21,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6626200055511889
+   },
+   "c1-1-p4-k4": {
+    "auc_menor": 0.6119563271881152,
+    "auc_menor_ped": 0.5758835758835759,
+    "auc_llm": 0.7595738554563778,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      88,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      18,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5902651860037406
+   },
+   "c1-1-p4-k8": {
+    "auc_menor": 0.6499015571863254,
+    "auc_menor_ped": 0.5436590436590436,
+    "auc_llm": 0.8810826374892025,
+    "pares_menor": [
+     8,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      98,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.617823985805558
+   },
+   "c1-1-p4-k12": {
+    "auc_menor": 0.6609987470914623,
+    "auc_menor_ped": 0.5925155925155925,
+    "auc_llm": 0.8879930895479413,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      105,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      21,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6712710406922904
+   },
+   "c1-10-k4": {
+    "auc_menor": 0.585108287095042,
+    "auc_menor_ped": 0.5467775467775468,
+    "auc_llm": 0.6939245608983587,
+    "pares_menor": [
+     7,
+     18
+    ],
+    "pares_llm": [
+     20,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      69,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      18,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5573315901562375
+   },
+   "c1-10-k8": {
+    "auc_menor": 0.6320028637909433,
+    "auc_menor_ped": 0.5457380457380457,
+    "auc_llm": 0.8180247624532104,
+    "pares_menor": [
+     4,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      82,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      20,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6150146691465436
+   },
+   "c1-10-k12": {
+    "auc_menor": 0.6590298908179703,
+    "auc_menor_ped": 0.606029106029106,
+    "auc_llm": 0.8571839907860639,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      17,
+      37
+     ],
+     "llm": [
+      21,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.6561764759288514
+   },
+   "c1-10-p4-k4": {
+    "auc_menor": 0.5956685161983175,
+    "auc_menor_ped": 0.5665280665280665,
+    "auc_llm": 0.7186870141088396,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     21,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      16,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5386676627678644
+   },
+   "c1-10-p4-k8": {
+    "auc_menor": 0.6400572758188652,
+    "auc_menor_ped": 0.5748440748440748,
+    "auc_llm": 0.8295421825511086,
+    "pares_menor": [
+     6,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      19,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.5975984622687761
+   },
+   "c1-10-p4-k12": {
+    "auc_menor": 0.6525863611956327,
+    "auc_menor_ped": 0.6081081081081081,
+    "auc_llm": 0.8638065073423553,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     22,
+     23
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      21,
+      23
+     ]
+    },
+    "exactitud_equilibrada": 0.635592978524162
+   }
+  },
+  "forma": {
+   "a": {
+    "auc_menor": 0.6179523894755683,
+    "auc_menor_ped": 0.6621621621621622,
+    "auc_llm": 0.5461569335741521,
+    "pares_menor": [
+     14,
+     18
+    ],
+    "pares_llm": [
+     17,
+     31
+    ]
+   },
+   "b-1": {
+    "auc_menor": 0.5763379273313048,
+    "auc_menor_ped": 0.5239085239085239,
+    "auc_llm": 0.7433273128637367,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      70,
+      151
+     ],
+     "menor": [
+      21,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6164418482299276
+   },
+   "b-1-p4": {
+    "auc_menor": 0.5872561303024879,
+    "auc_menor_ped": 0.5706860706860707,
+    "auc_llm": 0.7170379289584587,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      92,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      21,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5413378459736076
+   },
+   "b-3": {
+    "auc_menor": 0.5808126006801504,
+    "auc_menor_ped": 0.5280665280665281,
+    "auc_llm": 0.7423239012642986,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      71,
+      151
+     ],
+     "menor": [
+      20,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6096403447396824
+   },
+   "b-3-p4": {
+    "auc_menor": 0.5929837121890102,
+    "auc_menor_ped": 0.5727650727650727,
+    "auc_llm": 0.7102147300822798,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      93,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      21,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5435453514923714
+   },
+   "b-10": {
+    "auc_menor": 0.5936996599248255,
+    "auc_menor_ped": 0.5550935550935551,
+    "auc_llm": 0.7439293598233996,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      76,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.6026598543154834
+   },
+   "b-10-p4": {
+    "auc_menor": 0.6013960980848398,
+    "auc_menor_ped": 0.5831600831600832,
+    "auc_llm": 0.6993778848083484,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      91,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      19,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5009103022348055
+   },
+   "b-30": {
+    "auc_menor": 0.5994272418113478,
+    "auc_menor_ped": 0.58004158004158,
+    "auc_llm": 0.7286775035119406,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     24,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      77,
+      151
+     ],
+     "menor": [
+      17,
+      37
+     ],
+     "llm": [
+      26,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5857573407242281
+   },
+   "b-30-p4": {
+    "auc_menor": 0.6065867191695006,
+    "auc_menor_ped": 0.6008316008316008,
+    "auc_llm": 0.6799116997792495,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      102,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      18,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5150918528401972
+   },
+   "b-100": {
+    "auc_menor": 0.6044388759620548,
+    "auc_menor_ped": 0.606029106029106,
+    "auc_llm": 0.7017860726469998,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     24,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      75,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5734253217696926
+   },
+   "b-100-p4": {
+    "auc_menor": 0.6346876678002505,
+    "auc_menor_ped": 0.632016632016632,
+    "auc_llm": 0.643387517559703,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     24,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      115,
+      151
+     ],
+     "menor": [
+      11,
+      37
+     ],
+     "llm": [
+      15,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5044773852720873
+   },
+   "c1-1": {
+    "auc_menor": 0.6076606407732236,
+    "auc_menor_ped": 0.5706860706860707,
+    "auc_llm": 0.7298815974312663,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      81,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      22,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5271562953682158
+   },
+   "c1-1-p4": {
+    "auc_menor": 0.6123143010560229,
+    "auc_menor_ped": 0.5831600831600832,
+    "auc_llm": 0.7064017660044151,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     27,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      96,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      19,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5299658478466426
+   },
+   "c1-3": {
+    "auc_menor": 0.6044388759620548,
+    "auc_menor_ped": 0.5634095634095634,
+    "auc_llm": 0.7375075255869958,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      80,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      22,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5339577988584612
+   },
+   "c1-3-p4": {
+    "auc_menor": 0.6110613925183461,
+    "auc_menor_ped": 0.5925155925155925,
+    "auc_llm": 0.7120208709612683,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      94,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      19,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.525550836809115
+   },
+   "c1-10": {
+    "auc_menor": 0.6044388759620548,
+    "auc_menor_ped": 0.5644490644490644,
+    "auc_llm": 0.7389123018262092,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     27,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      76,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      24,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5543388059944352
+   },
+   "c1-10-p4": {
+    "auc_menor": 0.6139251834616073,
+    "auc_menor_ped": 0.5966735966735967,
+    "auc_llm": 0.701184025687337,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      98,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      18,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.515270839774151
+   },
+   "c1-30": {
+    "auc_menor": 0.6053338106318239,
+    "auc_menor_ped": 0.5852390852390852,
+    "auc_llm": 0.7238611278346377,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      77,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      25,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5576383126052
+   },
+   "c1-30-p4": {
+    "auc_menor": 0.6135672095936997,
+    "auc_menor_ped": 0.5956340956340956,
+    "auc_llm": 0.6809151113786875,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     24,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      106,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      17,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5138208648142423
+   },
+   "c1-100": {
+    "auc_menor": 0.6071236799713621,
+    "auc_menor_ped": 0.6081081081081081,
+    "auc_llm": 0.692755368252057,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     24,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      76,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      27,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5666238182794475
+   },
+   "c1-100-p4": {
+    "auc_menor": 0.6250223733667443,
+    "auc_menor_ped": 0.6185031185031185,
+    "auc_llm": 0.6351595424443106,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     23,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      113,
+      151
+     ],
+     "menor": [
+      12,
+      37
+     ],
+     "llm": [
+      15,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5090713832435687
+   },
+   "c2-1": {
+    "auc_menor": 0.5477000178986934,
+    "auc_menor_ped": 0.5540540540540541,
+    "auc_llm": 0.6374673891230183,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     20,
+     32
+    ]
+   },
+   "c2-1-p4": {
+    "auc_menor": 0.5967424378020405,
+    "auc_menor_ped": 0.6029106029106029,
+    "auc_llm": 0.5856913505920128,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     21,
+     33
+    ]
+   },
+   "c2-3": {
+    "auc_menor": 0.5426883837479864,
+    "auc_menor_ped": 0.5686070686070686,
+    "auc_llm": 0.629239414007626,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     19,
+     32
+    ]
+   },
+   "c2-3-p4": {
+    "auc_menor": 0.6013960980848398,
+    "auc_menor_ped": 0.6143451143451143,
+    "auc_llm": 0.5718442705197672,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     21,
+     33
+    ]
+   },
+   "c2-10": {
+    "auc_menor": 0.5265795596921424,
+    "auc_menor_ped": 0.5956340956340956,
+    "auc_llm": 0.5995384306642585,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     20,
+     32
+    ]
+   },
+   "c2-10-p4": {
+    "auc_menor": 0.6017540719527474,
+    "auc_menor_ped": 0.6237006237006237,
+    "auc_llm": 0.5501705799719044,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     21,
+     33
+    ]
+   },
+   "c2-30": {
+    "auc_menor": 0.5160193305888671,
+    "auc_menor_ped": 0.6164241164241164,
+    "auc_llm": 0.5704394942805538,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     20,
+     32
+    ]
+   },
+   "c2-30-p4": {
+    "auc_menor": 0.6037229282262395,
+    "auc_menor_ped": 0.6309771309771309,
+    "auc_llm": 0.5421432871763998,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     20,
+     33
+    ]
+   },
+   "c2-100": {
+    "auc_menor": 0.504027206013961,
+    "auc_menor_ped": 0.6340956340956341,
+    "auc_llm": 0.5712422235601043,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     20,
+     33
+    ]
+   },
+   "c2-100-p4": {
+    "auc_menor": 0.6112403794523,
+    "auc_menor_ped": 0.632016632016632,
+    "auc_llm": 0.528898254063817,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     20,
+     33
+    ]
+   },
+   "b-1-k4": {
+    "auc_menor": 0.5646142831573295,
+    "auc_menor_ped": 0.5592515592515592,
+    "auc_llm": 0.6535219747140277,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     20,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      68,
+      151
+     ],
+     "menor": [
+      22,
+      37
+     ],
+     "llm": [
+      23,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5806318057973687
+   },
+   "b-1-k8": {
+    "auc_menor": 0.5836763916234115,
+    "auc_menor_ped": 0.5893970893970893,
+    "auc_llm": 0.7476419827413205,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      68,
+      151
+     ],
+     "menor": [
+      17,
+      37
+     ],
+     "llm": [
+      25,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5557887809543439
+   },
+   "b-1-p4-k4": {
+    "auc_menor": 0.5805441202792196,
+    "auc_menor_ped": 0.5738045738045738,
+    "auc_llm": 0.6362632952036925,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     21,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      90,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      20,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5268218248350699
+   },
+   "b-1-p4-k8": {
+    "auc_menor": 0.6039019151601933,
+    "auc_menor_ped": 0.6195426195426196,
+    "auc_llm": 0.7189444109973911,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      91,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      21,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5391303404548438
+   },
+   "b-10-k4": {
+    "auc_menor": 0.5690889565061751,
+    "auc_menor_ped": 0.5550935550935551,
+    "auc_llm": 0.6555287979129039,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     21,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      67,
+      151
+     ],
+     "menor": [
+      17,
+      37
+     ],
+     "llm": [
+      23,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5333792552335599
+   },
+   "b-10-k8": {
+    "auc_menor": 0.603185967424378,
+    "auc_menor_ped": 0.6101871101871101,
+    "auc_llm": 0.7504515352197472,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      71,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      26,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5635032986026364
+   },
+   "b-10-p4-k4": {
+    "auc_menor": 0.587166636835511,
+    "auc_menor_ped": 0.5623700623700624,
+    "auc_llm": 0.6258278145695364,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     22,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      94,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      17,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.49633980759808577
+   },
+   "b-10-p4-k8": {
+    "auc_menor": 0.6194737784141757,
+    "auc_menor_ped": 0.6195426195426196,
+    "auc_llm": 0.7050973309251455,
+    "pares_menor": [
+     12,
+     18
+    ],
+    "pares_llm": [
+     25,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      91,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      19,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5099193112438146
+   },
+   "c1-1-k4": {
+    "auc_menor": 0.5642563092894218,
+    "auc_menor_ped": 0.5634095634095634,
+    "auc_llm": 0.6703792895845876,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     24,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      69,
+      151
+     ],
+     "menor": [
+      18,
+      37
+     ],
+     "llm": [
+      22,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5367022651790864
+   },
+   "c1-1-k8": {
+    "auc_menor": 0.6081976015750851,
+    "auc_menor_ped": 0.6070686070686071,
+    "auc_llm": 0.7584788280152519,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     27,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      74,
+      151
+     ],
+     "menor": [
+      15,
+      37
+     ],
+     "llm": [
+      23,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5308137758468884
+   },
+   "c1-1-p4-k4": {
+    "auc_menor": 0.5646142831573295,
+    "auc_menor_ped": 0.5623700623700624,
+    "auc_llm": 0.6483042343969496,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     24,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      93,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      20,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5244353323823523
+   },
+   "c1-1-p4-k8": {
+    "auc_menor": 0.616252013603007,
+    "auc_menor_ped": 0.6278586278586279,
+    "auc_llm": 0.7325908087497491,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      95,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      19,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5277583423278788
+   },
+   "c1-10-k4": {
+    "auc_menor": 0.5735636298550206,
+    "auc_menor_ped": 0.5634095634095634,
+    "auc_llm": 0.6619506321493076,
+    "pares_menor": [
+     10,
+     18
+    ],
+    "pares_llm": [
+     22,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      70,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      23,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5309927627808423
+   },
+   "c1-10-k8": {
+    "auc_menor": 0.6137461965276535,
+    "auc_menor_ped": 0.6133056133056133,
+    "auc_llm": 0.753662452337949,
+    "pares_menor": [
+     11,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      72,
+      151
+     ],
+     "menor": [
+      16,
+      37
+     ],
+     "llm": [
+      24,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.54550878391938
+   },
+   "c1-10-p4-k4": {
+    "auc_menor": 0.5830499373545731,
+    "auc_menor_ped": 0.5654885654885655,
+    "auc_llm": 0.6312462372065021,
+    "pares_menor": [
+     9,
+     18
+    ],
+    "pares_llm": [
+     23,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      98,
+      151
+     ],
+     "menor": [
+      13,
+      37
+     ],
+     "llm": [
+      16,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.49506881957213084
+   },
+   "c1-10-p4-k8": {
+    "auc_menor": 0.6257383211025596,
+    "auc_menor_ped": 0.6247401247401247,
+    "auc_llm": 0.7163355408388521,
+    "pares_menor": [
+     13,
+     18
+    ],
+    "pares_llm": [
+     26,
+     33
+    ],
+    "tres_clases": {
+     "maestro": [
+      97,
+      151
+     ],
+     "menor": [
+      14,
+      37
+     ],
+     "llm": [
+      19,
+      33
+     ]
+    },
+    "exactitud_equilibrada": 0.5321733533654064
+   }
+  }
+ },
+ "combinacion": {
+  "todas": {
+   "auc_menor": 0.695364238410596,
+   "auc_llm_melodia": NaN,
+   "auc_llm_acomp": NaN,
+   "pares_menor": [
+    8,
+    18
+   ],
+   "pares_llm": [
+    0,
+    0
+   ]
+  },
+  "superficie+bajo+forma": {
+   "auc_menor": 0.6722749239305531,
+   "auc_llm_melodia": 0.9504314669877584,
+   "auc_llm_acomp": NaN,
+   "pares_menor": [
+    7,
+    18
+   ],
+   "pares_llm": [
+    32,
+    33
+   ]
+  },
+  "bajo+capas": {
+   "auc_menor": 0.6506175049221407,
+   "auc_llm_melodia": NaN,
+   "auc_llm_acomp": 0.9055571551972358,
+   "pares_menor": [
+    7,
+    18
+   ],
+   "pares_llm": [
+    23,
+    23
+   ]
+  },
+  "sin_superficie": {
+   "auc_menor": 0.6651154465724002,
+   "auc_llm_melodia": NaN,
+   "auc_llm_acomp": NaN,
+   "pares_menor": [
+    7,
+    18
+   ],
+   "pares_llm": [
+    0,
+    0
+   ]
+  }
+ },
+ "eleccion": {
+  "superficie": "b-10",
+  "bajo": "c1-3-p4",
+  "capas": "c1-1-k12",
+  "forma": "c1-10-k8"
+ },
+ "eleccion_tres_clases": {
+  "superficie": "b-3",
+  "bajo": "c1-3",
+  "capas": "c1-1-p4-k12",
+  "forma": "b-1"
+ },
+ "tres_clases": {
+  "melodia": {
+   "por_clase": {
+    "maestro": [
+     114,
+     151
+    ],
+    "menor": [
+     22,
+     37
+    ],
+    "llm": [
+     30,
+     33
+    ]
+   },
+   "exactitud_equilibrada": 0.7528841303675741
+  },
+  "textura": {
+   "por_clase": {
+    "maestro": [
+     110,
+     151
+    ],
+    "menor": [
+     13,
+     37
+    ],
+    "llm": [
+     20,
+     23
+    ]
+   },
+   "exactitud_equilibrada": 0.6497977966449029
+  }
+ }
+}

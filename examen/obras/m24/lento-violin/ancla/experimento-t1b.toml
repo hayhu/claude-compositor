@@ -1,0 +1,31 @@
+# Repetición del par lv-b–k458 (t1 lo dejó sin juicios válidos: los dos nombraron una obra). No hay otro real
+# lento en 4/4 y mayor en el grupo anclas-lento: se repite con el mismo real, con otra semilla y otros jueces.
+# Ancla del tema (F5.5; elegir-versiones.md §8). Kits en el scratchpad con ficha aleatoria; copia en ancla/t1.
+# Reales lentos cantabile de cámara, en mayor y con compases de redonda (4/4 o 2/2), del grupo anclas-lento:
+# Mozart K. 458, III (Adagio, mi♭ mayor; c. 1–16) y Haydn op. 76 n.º 5, II (Largo cantabile e mesto, fa♯ mayor, 2/2;
+# c. 1–16). Los demás del grupo en mayor están en 3/4 o 6/8 (montar_ancla2 exige compases de la misma duración):
+# 2 reales de 16 c. Ninguno es el andamio (Dvořák op. 75/1), ni está en la prueba apartada ni en temas.toml, ni se
+# ha juzgado antes. El candidato no está en la tonalidad del andamio (si♭ mayor).
+semilla = 20261227
+
+[[tema]]
+id = "lv-b"
+ly = "examen/obras/m24/lento-violin/candidatos/lv-tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "mi bemol mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "k458"
+corpus = "ancla-mozart-k458-3"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "lento-4-4-b"
+compas = "4/4"
+pulso = "4"
+compases = 16
+pruebas = ["lv-b"]
+anclas = ["k458"]
+encargo = "Pieza lenta o moderada y cantable en 4/4 (andante, romanza); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

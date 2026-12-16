@@ -1,0 +1,22 @@
+{
+ "encargo": "lento-violin",
+ "ronda": "m31b-r2",
+ "version": "m31b",
+ "kit": "examen/lento-violin/m31b-r2",
+ "carpeta": "tools/kit-examen/f4f70ff1",
+ "creado": "2026-12-16",
+ "modelo": "claude-opus-5-5",
+ "normalizado": false,
+ "pares": {
+  "p01/o1": {
+   "A": "examen-lento-violin@m31b",
+   "B": "examen-lento-violin@m29",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-lento-violin@m29",
+   "B": "examen-lento-violin@m31b",
+   "orden": 2
+  }
+ }
+}

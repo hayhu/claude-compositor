@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: A tiene una línea cantable de verdad. Sostiene notas largas y las adorna con giros breves (c. 1–2, 4–5), sube por escalones hacia una cima clara en E5 forte (c. 7–9), con la apoyatura G#4 sobre el bajo de mi y una 9.ª menor en el piano, y luego la gasta en un descenso bien dosificado (c. 10–14). B arranca con la misma armonía, pero la melodía se reduce a arpegios de los acordes (c. 4–5: A3–C#4–E4–G4, G3–B3–D4–F#4) y a relleno de escalas y notas repetidas (c. 8, c. 18). Los seisillos de bordaduras de los c. 13–14 suenan a ejercicio y no a frase. Además, A cierra con forma: vuelve al motivo inicial en pp (c. 15–16), baja el violonchelo al registro grave como contraste (c. 17) y cadencia con un arpegio descendente hasta el G2 (c. 20). En B, el regreso y el final se diluyen.
+Qué la decide: la melodía de A respira y tiene un clímax; la de B sigue los acordes nota a nota.
+¿Reconoces alguna?: ninguna (las dos se parecen al Aria de la Suite n.º 3 de Bach, BWV 1068, por el bajo que baja por octavas y la nota larga con giro, pero ninguna es esa obra)

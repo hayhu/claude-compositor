@@ -1,0 +1,92 @@
+[
+ {
+  "q": "q01",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p01/o1",
+  "A": "examen-vals@m32",
+  "B": "examen-vals@m29",
+  "estado": "registrado"
+ },
+ {
+  "q": "q02",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p01/o2",
+  "A": "examen-vals@m29",
+  "B": "examen-vals@m32",
+  "estado": "registrado"
+ },
+ {
+  "q": "q03",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p02/o1",
+  "A": "examen-vals@m32",
+  "B": "real:streabbog-etoiles-1",
+  "estado": "sin respuesta"
+ },
+ {
+  "q": "q04",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p02/o2",
+  "A": "real:streabbog-etoiles-1",
+  "B": "examen-vals@m32",
+  "estado": "registrado"
+ },
+ {
+  "q": "q05",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p03/o1",
+  "A": "examen-vals@m32",
+  "B": "real:zemlinsky-op6-1",
+  "estado": "sin respuesta"
+ },
+ {
+  "q": "q06",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p03/o2",
+  "A": "real:zemlinsky-op6-1",
+  "B": "examen-vals@m32",
+  "estado": "sin respuesta"
+ },
+ {
+  "q": "q07",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p04/o1",
+  "A": "real:zemlinsky-op6-3",
+  "B": "examen-vals@m32",
+  "estado": "registrado"
+ },
+ {
+  "q": "q08",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p04/o2",
+  "A": "examen-vals@m32",
+  "B": "real:zemlinsky-op6-3",
+  "estado": "registrado"
+ },
+ {
+  "q": "q09",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p05/o1",
+  "A": "real:brahms-op48-1",
+  "B": "examen-vals@m32",
+  "estado": "registrado"
+ },
+ {
+  "q": "q10",
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "par": "p05/o2",
+  "A": "examen-vals@m32",
+  "B": "real:brahms-op48-1",
+  "estado": "registrado"
+ }
+]

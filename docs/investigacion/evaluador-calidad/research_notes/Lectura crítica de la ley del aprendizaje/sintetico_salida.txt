@@ -1,0 +1,12 @@
+secuencia                     A (nats)  IC/nota     eta
+repeticion literal                13.2     0.63   0.053
+motivo, var p=0.05                37.4     0.97   0.097
+motivo, var p=0.15                65.7     1.41   0.117
+motivo, var p=0.3                 89.1     1.84   0.122
+motivo, var p=0.6                131.6     2.53   0.130
+Markov 1 sucesores                 5.6     0.15   0.093
+Markov 2 sucesores                31.9     1.05   0.076
+Markov 3 sucesores                51.8     1.49   0.087
+Markov 4 sucesores                67.4     1.77   0.095
+Markov 6 sucesores                92.9     2.13   0.110
+Markov 12 sucesores              142.6     2.65   0.135

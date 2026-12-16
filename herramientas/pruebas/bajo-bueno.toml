@@ -1,0 +1,59 @@
+# Plan de bajo-bueno.ly (prueba de los avisos de banda del bajo, analisis_bajo.py): solo lo que usa el analizador.
+[obra]
+titulo = "bajo-bueno"
+tonalidad = "do mayor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 16
+estilo = "romantico"
+
+[[secciones]]
+id = "A1"
+inicio = 1
+fin = 4
+melodia = "violin"
+
+[secciones.bajo]
+salida = "do3"
+meta = "do2"
+grave = "do2"
+tipo = "grados"
+
+[[secciones]]
+id = "A2"
+inicio = 5
+fin = 8
+melodia = "violin"
+
+[secciones.bajo]
+salida = "do3"
+meta = "do2"
+grave = "do2"
+tipo = "grados"
+repite_de = "A1"
+
+[[secciones]]
+id = "B"
+inicio = 9
+fin = 12
+melodia = "violin"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "sol2"
+tipo = "mixto"
+
+[[secciones]]
+id = "A3"
+inicio = 13
+fin = 16
+melodia = "violin"
+
+[secciones.bajo]
+salida = "do3"
+meta = "do2"
+grave = "do2"
+tipo = "grados"
+repite_de = "A1"

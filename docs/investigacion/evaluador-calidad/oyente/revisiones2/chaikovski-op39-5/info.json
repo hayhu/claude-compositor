@@ -1,0 +1,12 @@
+{
+ "id": "chaikovski-op39-5",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "45",
+  "46",
+  "47",
+  "48"
+ ],
+ "cambios": "Cambios: c. 45 — la m.i. baja a la región grave con quinta D3–A3 y pasa a A2–G3. Así, el segundo tiempo suena como un A7 completo bajo [C#5 E5], en lugar de la A4 suelta que duplicaba la melodía. c. 46 — se elimina el D5 de la m.i., que cruzaba y doblaba la melodía, y el bajo desciende D–B (I → vi). Esto inicia una línea de bajo por grados hacia la cadencia. c. 47 — se sustituye el bordado E5–D#5–E5–F#5, poco direccional y con un F#5 que anticipaba la tónica sobre la dominante, por una cadencia clara IV → V7: el G5 desciende por F#5 hasta E5 con acordes llenos, y el G4–C#5 final (séptima y sensible) prepara la resolución. El bajo en octavas G2–A2 completa el descenso D–B–G–A. c. 48 — el final pasa de un D5 y D4 aislados a una tríada de D mayor con el bajo en octava D2–D3: la sensible resuelve en D5, la séptima G4 en F#4, y la pieza cierra con un peso y un registro que hasta ahora no había usado.",
+ "intento": 1
+}

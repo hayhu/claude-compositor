@@ -1,0 +1,205 @@
+{
+ "PS01": {
+  "maestro_acomp": 0.7647058823529411,
+  "maestro_todo": 0.8823529411764706,
+  "pastiche": 0.803921568627451,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.11666666666666667
+ },
+ "PS02": {
+  "maestro_acomp": 0.826530612244898,
+  "maestro_todo": 0.9489795918367347,
+  "pastiche": 0.9263157894736842,
+  "arp_maestro": 0.03225806451612903,
+  "arp_pastiche": 0.15942028985507245
+ },
+ "PS03": {
+  "maestro_acomp": 0.7891566265060241,
+  "maestro_todo": 0.891566265060241,
+  "pastiche": 0.7947368421052632,
+  "arp_maestro": 0.16326530612244897,
+  "arp_pastiche": 0.15079365079365079
+ },
+ "PS04": {
+  "maestro_acomp": 0.7028423800412633,
+  "maestro_todo": 0.7687338533445504,
+  "pastiche": 0.8953488370939247,
+  "arp_maestro": 0.011976047904191617,
+  "arp_pastiche": 0.24404761904761904
+ },
+ "PS05": {
+  "maestro_acomp": 0.6320921992372116,
+  "maestro_todo": 0.8076241136826618,
+  "pastiche": 0.8969072164948454,
+  "arp_maestro": 0.027522935779816515,
+  "arp_pastiche": 0.2536231884057971
+ },
+ "PS06": {
+  "maestro_acomp": 0.7446236559139785,
+  "maestro_todo": 0.8252688172043011,
+  "pastiche": 0.9574468085106383,
+  "arp_maestro": 0.015625,
+  "arp_pastiche": 0.2
+ },
+ "PS07": {
+  "maestro_acomp": 0.6648599839425383,
+  "maestro_todo": 0.8383017171119482,
+  "pastiche": 0.9237588658638901,
+  "arp_maestro": 0.04938271604938271,
+  "arp_pastiche": 0.16279069767441862
+ },
+ "PS08": {
+  "maestro_acomp": 0.9457364341085271,
+  "maestro_todo": 0.9689922480620154,
+  "pastiche": 0.9652777777777778,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.15384615384615385
+ },
+ "PS09": {
+  "maestro_acomp": 0.45833333197916615,
+  "maestro_todo": 0.8472222232291666,
+  "pastiche": 0.8439716342598459,
+  "arp_maestro": 0.20833333333333334,
+  "arp_pastiche": 0.1368421052631579
+ },
+ "PS10": {
+  "maestro_acomp": 0.6633986907394593,
+  "maestro_todo": 0.9477124152300399,
+  "pastiche": 0.8492063457193251,
+  "arp_maestro": 0.1044776119402985,
+  "arp_pastiche": 0.12903225806451613
+ },
+ "PS11": {
+  "maestro_acomp": 0.6694915254237288,
+  "maestro_todo": 1.0,
+  "pastiche": 0.90625,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.09411764705882353
+ },
+ "PS12": {
+  "maestro_acomp": 0.7903225806451613,
+  "maestro_todo": 0.8870967741935484,
+  "pastiche": 0.9114583333333334,
+  "arp_maestro": 0.011627906976744186,
+  "arp_pastiche": 0.14705882352941177
+ },
+ "PS13": {
+  "maestro_acomp": 0.6907216494845361,
+  "maestro_todo": 0.8814432989690721,
+  "pastiche": 0.8854166666666666,
+  "arp_maestro": 0.02127659574468085,
+  "arp_pastiche": 0.20754716981132076
+ },
+ "PS14": {
+  "maestro_acomp": 0.5935828877005348,
+  "maestro_todo": 0.8074866310160428,
+  "pastiche": 0.8317307692307693,
+  "arp_maestro": 0.03,
+  "arp_pastiche": 0.1651376146788991
+ },
+ "PS15": {
+  "maestro_acomp": 0.7307692307692307,
+  "maestro_todo": 0.9326923076923077,
+  "pastiche": 0.9464285714285714,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.17307692307692307
+ },
+ "PS16": {
+  "maestro_acomp": 0.767515923566879,
+  "maestro_todo": 0.8805732484076433,
+  "pastiche": 0.94375,
+  "arp_maestro": 0.013793103448275862,
+  "arp_pastiche": 0.1507537688442211
+ },
+ "PS17": {
+  "maestro_acomp": 0.5473684210526316,
+  "maestro_todo": 0.9052631578947369,
+  "pastiche": 0.946236559139785,
+  "arp_maestro": 0.19047619047619047,
+  "arp_pastiche": 0.20987654320987653
+ },
+ "PS18": {
+  "maestro_acomp": 0.6235955056179775,
+  "maestro_todo": 0.9550561797752809,
+  "pastiche": 0.9631578947368421,
+  "arp_maestro": 0.009708737864077669,
+  "arp_pastiche": 0.2074074074074074
+ },
+ "PS19": {
+  "maestro_acomp": 0.7021276595744681,
+  "maestro_todo": 0.8297872340425532,
+  "pastiche": 0.782608695652174,
+  "arp_maestro": 0.18181818181818182,
+  "arp_pastiche": 0.1388888888888889
+ },
+ "PS20": {
+  "maestro_acomp": 0.8076062641814934,
+  "maestro_todo": 0.9351230430473101,
+  "pastiche": 0.9066666666666666,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.12631578947368421
+ },
+ "PS21": {
+  "maestro_acomp": 0.7608695652173914,
+  "maestro_todo": 0.8768115942028986,
+  "pastiche": 0.8541666666666666,
+  "arp_maestro": 0.0625,
+  "arp_pastiche": 0.17
+ },
+ "PS22": {
+  "maestro_acomp": 0.8375,
+  "maestro_todo": 0.9875,
+  "pastiche": 0.953125,
+  "arp_maestro": 0.06818181818181818,
+  "arp_pastiche": 0.0392156862745098
+ },
+ "PS23": {
+  "maestro_acomp": 0.7637795275590551,
+  "maestro_todo": 0.9133858267716536,
+  "pastiche": 0.9504132231404959,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.17518248175182483
+ },
+ "PS24": {
+  "maestro_acomp": 0.5520833333333334,
+  "maestro_todo": 0.7864583333333334,
+  "pastiche": 0.875,
+  "arp_maestro": 0.03296703296703297,
+  "arp_pastiche": 0.08421052631578947
+ },
+ "PS25": {
+  "maestro_acomp": 0.6611111111111111,
+  "maestro_todo": 0.85,
+  "pastiche": 0.8645833333333334,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.078125
+ },
+ "PS26": {
+  "maestro_acomp": 0.7649572649572649,
+  "maestro_todo": 0.8290598290598291,
+  "pastiche": 0.9630681818181818,
+  "arp_maestro": 0.0,
+  "arp_pastiche": 0.2288135593220339
+ },
+ "SA1": {
+  "maestro_acomp": 0.7638436477815149,
+  "maestro_todo": 0.8029315955623932,
+  "pastiche": 0.7884615384615384,
+  "arp_maestro": 0.08602150537634409,
+  "arp_pastiche": 0.062146892655367235
+ },
+ "SA2": {
+  "maestro_acomp": 0.7519083969465649,
+  "maestro_todo": 0.7900763358778626,
+  "pastiche": 0.8345588235294118,
+  "arp_maestro": 0.17,
+  "arp_pastiche": 0.04878048780487805
+ },
+ "SA3": {
+  "maestro_acomp": 0.9375,
+  "maestro_todo": 0.953125,
+  "pastiche": 0.82421875,
+  "arp_maestro": 0.0875,
+  "arp_pastiche": 0.05426356589147287
+ }
+}

@@ -1,0 +1,54 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve y virtuosística para violín y piano (con sonido sintético/muestreado, limpio y equilibrado, de timbre algo mecánico en vibrato y articulación). 1) Forma: introducción dramática breve (00:00-00:04); sección A rápida en modo menor en dos frases (00:04-00:12 y 00:12-00:21); transición arpegiada (00:21-00:25) que abre brevemente a un puente lírico descendente (00:25-00:30); sección B en modo mayor (00:30-00:49) resuelta con figuración rápida y picada en el violín; retransición vertiginosa (00:49-00:54); regreso del motivo inicial (00:54-00:59) y de A' variado e intensificado con saltos más amplios (00:59-01:17); desarrollo virtuosístico ascendente hasta el clímax (01:17-01:49); sección C lenta y dramática sobre ostinato rítmico (01:49-02:19); coda presto final (02:19-02:42). 2) Melodía principal: arranca con un giro expresivo agudo (00:00-00:04) y despliega en A un motivo ágil, danzable y escalístico en semicorcheas que alcanza su primera cima local hacia 00:18-00:19; en B (00:30-00:49) no hay una verdadera melodía cantabile sino arpegios y notas repetidas en staccato; en C (02:00-02:19) aparece una línea sostenida y trágica. 3) Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica funcional en A, B y el desarrollo (00:04-01:49); cambia radicalmente en 01:49-02:00 a un ostinato rítmico más estático y sincopado con acentos secos/pizzicato, y luego a acordes espaciados (02:00-02:19) antes de retomar el impulso motor en 02:19. 4) Contraste: hay fuerte contraste en la sección C (01:49-02:19, caída de densidad, tempo percibido lento y registro sostenido), pero en 00:30-00:49 el cambio a modo mayor resulta mayormente superficial porque el violín mantiene una textura picada, densa y motórica que contradice la apertura lírica de 00:25-00:30. 5) Clímax: se prepara desde 01:17 con oleadas ascendentes de semicorcheas y tensión armónica progresiva hasta estallar en notas agudísimas sostenidas y penetrantes en 01:32-01:38, descendiendo en cascada hasta 01:49, con una segunda cumbre de tensión contenida en la nota larga sostenida de 02:10-02:19 antes de la coda.",
+    "B": "Es la misma pieza base y exactamente la misma producción sonora (mismo violín y piano muestreados, sala y mezcla) que A, idéntica en 00:00-00:30 y 00:49-02:42, pero con una reescritura compositiva decisiva en la sección central B (00:30-00:49). 1) Forma: introducción (00:00-00:04), sección A rápida en modo menor (00:04-00:21), puente arpegiado y suspensión lírica (00:21-00:30), sección B cantabile en modo mayor en dos frases amplias (00:30-00:38 y 00:38-00:49), retransición rápida (00:49-00:54), regreso del motivo inicial (00:54-00:59) y de A' intensificado (00:59-01:17), desarrollo y clímax (01:17-01:49), episodio C oscuro sobre ostinato y solo sostenido (01:49-02:19) y coda presto con acordes conclusivos (02:19-02:42). 2) Melodía principal: al motivo ágil y virtuosístico de A (cima local en 00:18-00:19) se opone en B (00:30-00:49) una auténtica melodía lírica, ligada y expresiva en valores largos con vibrato, que asciende a una cima cálida hacia 00:42-00:44 antes de resolver con naturalidad en 00:48-00:49; después la línea se vuelve trágica y suspendida en 02:00-02:19. 3) Bajo y acompañamiento: el bajo avanza con dirección armónica clara a lo largo de las secciones principales; en 00:30-00:49 el acompañamiento del piano fluye en arpegios suaves que sostienen el canto del violín, cambia en 01:49-02:00 al ostinato sincopado y seco, se vuelve escueto en 02:00-02:19 y recupera el empuje rítmico total en la coda (02:19-02:42). 4) Contraste: genuino y multidimensional en dos momentos clave; en 00:30-00:49 cambian a la vez tonalidad (a mayor), ritmo (valores largos frente a semicorcheas), articulación (legato cantabile frente a staccato/virtuosismo) y textura, dando sentido pleno al puente de 00:25-00:30; y en 01:49-02:19 vuelve a contrastar hacia un clima sombrío y suspendido. 5) Clímax: mismo arco ascendente preparado desde 01:17 hasta la cima en el registro sobreagudo en 01:32-01:38 (seguida de cascada descendente hasta 01:49) y nueva acumulación de tensión en la nota larga de 02:10-02:19, pero mejor dosificado en el conjunto gracias al respiro lírico previo de 00:30-00:49."
+  },
+  "misma_musica": false,
+  "diferencias_oidas": [
+    "00:00-00:30 — idénticas en composición (notas, ritmo, armonía) y en producción (timbre, mezcla y sala).",
+    "00:30-00:49 — diferencia compositiva principal sobre la misma sección en modo mayor: en A el violín mantiene una figuración rápida, picada y motórica (staccato/arpegios y notas repetidas sin melodía cantabile), mientras que en B el violín despliega una melodía lírica, amplia y ligada (legato cantabile) en notas largas con vibrato sobre acompañamiento arpegiado fluido.",
+    "00:49-02:42 — nuevamente idénticas en composición y producción hasta el acorde final."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 3,
+      "coherencia_formal": 3,
+      "contraste": 3,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00-00:21 — introducción dramática y tema A ágil en menor con dirección armónica clara y primera cima en 00:18-00:19.",
+      "00:25-00:30 — puente lírico que abre el fraseo pero queda frustrado al entrar 00:30.",
+      "00:30-00:49 — cambio a modo mayor solo en superficie armónica: el violín sigue con figuración rápida y picada, sin melodía que respire ni contraste real de textura o ritmo.",
+      "00:54-01:38 — regreso bien articulado del motivo inicial y desarrollo progresivo desde 01:17 hasta un clímax bien ganado en el registro extremo agudo (01:32-01:38).",
+      "01:49-02:42 — contraste efectivo en el ostinato rítmico y el solo lento sostenido (02:00-02:19), seguido de una coda presto contundente."
+    ],
+    "B": [
+      "00:00-00:21 — misma presentación sólida del tema A virtuosístico en menor con cima local en 00:18-00:19.",
+      "00:25-00:49 — el puente lírico desemboca con total coherencia en un tema B cantabile en modo mayor (frases en 00:30-00:38 y 00:38-00:49, cima cálida en 00:42-00:44), aportando contraste profundo de ritmo, articulación, textura y expresividad.",
+      "00:49-01:38 — la retransición a menor y el regreso de A' (00:54) ganan fuerza tras el oasis lírico, conduciendo al clímax preparado de 01:32-01:38.",
+      "01:49-02:42 — segundo contraste real con el episodio oscuro sobre ostinato y la línea sostenida (02:00-02:19), resuelto con energía en la coda final."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "B",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}
+```

@@ -1,0 +1,174 @@
+# Plan de «Tras la tormenta», romanza (Andante cantabile) para violín y piano, en mi♭ mayor.
+# Examen fijo, versión m28, encargo lento-violin. Método 2.4 («canon»), modo autónomo.
+# Validar:  python herramientas/validar_plan.py examen/obras/m28/lento-violin/plan.toml
+
+[obra]
+titulo = "Tras la tormenta"
+slug = "lento-violin"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "mi bemol mayor"
+compas = "4/4"
+tempo = 66
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.2
+compases_totales = 36                # 2,2 × 66 ÷ 4 = 36 (forma.compases); el encargo pide 32–36
+recurso_firma = "iv–I plagal prestado en el final: el Do♭ (la promesa) se resuelve en Si♭ sobre el pedal de tónica"
+modo = "autonomo"
+version_metodo = 2                   # proc.version; método 2.4 («canon»). Nota: examen m28.
+
+[concepto]
+imagen = "Una tormenta que se aleja"
+narrativa = """
+El aire limpio después de la lluvia: el violín canta un tema que se queda en sus notas largas (a), y lo repite
+con el piano contestando en los huecos hasta posarse en la dominante (a′). Un trueno lejano: la tormenta vuelve un
+momento en do menor (b); el piano toma el canto y el violín, en la cuerda Sol, le responde por debajo, hasta una
+séptima disminuida en f. Sobre el pedal de dominante el violín liquida la cabeza del tema y deja oír el Do♭. El
+tema vuelve con un bajo que sube (a″) y la última oleada abre el cielo: la cima Do♭6, sobre el ♭VI. Una cadencia
+rota retrasa el cierre; la coda deja que el último trueno (iv) se disuelva en el acorde de tónica.
+"""
+promesa = "El Do♭ (♭6̂), el trueno lejano: c. 6, el bajo del iv6 (La♭–Do♭–Si♭, IV→iv, color de paso); c. 24, apoyatura del violín sobre el pedal de dominante (V7 con ♭9, sin su acorde); c. 30, la cima del violín sobre el ♭VI (color firma, una vez); c. 35, otra vez la voz interior del iv plagal, que baja a Si♭ en el último compás (tema.promesa)"
+linea_fondo = "Sol5 (3̂) prolongado en a y a′ con su bordadura La♭5 (techo del tema); en b la línea pasa al piano (Re5–Mi♭5) sobre el pedal de Sol; en a″ la línea sube La♭5–Si♭5–Do♭6 (la cima, solo aquí) y baja por la cabeza del tema; el descenso 3̂–2̂–1̂ (Sol5–Fa5–Mi♭5) se guarda para el último compás (mel.linea-fondo, mel.cima)"
+
+[motivo]
+descripcion = "Célula de dos compases: una nota larga que se queda (blanca con puntillo) y su bordadura inferior en dos corcheas (Sol–Fa–Sol); y su respuesta, negra con puntillo, salto descendente a contratiempo a una corchea breve y vuelta hacia el centro en una blanca (Fa5–Si♭4–Mi♭5). Ritmo fijo, altura móvil: la pareja se repite una 3.ª más abajo sobre el vi (Mi♭–Re–Mi♭ | Fa–Do–Re), para guardar el La♭5 a los c. 5–6 (F5: el ancla señaló la cima gastada en el c. 3). En b, invertida (bordadura superior, salto ascendente) y en el piano"
+ritmo = "blanca con puntillo – corchea – corchea | negra con puntillo – corchea – blanca"
+
+[climax]
+compas = 30
+descripcion = "Clímax de registro (clim.tipo; el último del catálogo fue armónico): en a″, la línea del violín sube por grados La♭5–Si♭5–Do♭6 sobre el bajo Do♭, que se queda todo el compás (iv6 → ♭VI, el color firma, una vez: arm.color-lento); la cima Do♭6 es la promesa, en el t. 3, y en el t. 4 el violín baja a La♮5 (6.ª aumentada con el bajo, resuelta en el Cad64), una 3.ª menor sobre el techo del tema; el ff llega en el t. 1, no con la cima (no corona con todo a la vez). Se gana con la subida del bajo desde el c. 25 (Mi♭–Fa–Sol–La♭–La♮–Si♭–Do) y la figura de tresillos de la m.d., que sigue en el clímax (clim.caracter, clim.ganar). La descarga: Cad64–V7 y una cadencia rota (c. 32) con la cabeza del tema sobre el vi; la coda cierra"
+
+# ----------------------------------------------------------------------------
+# SECCIONES
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "a"
+funcion = "exposición del tema, antecedente del período (8 c.: presentación 2 + 2, continuación 4), termina en semicadencia"
+inicio = 1
+fin = 8
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 2
+armonia = "I | V65 I | vi | ii65 V | I6 vi | IV iv6 | V | SC:V"
+melodia = "violin"
+textura = "violín cantabile en la cuerda La (Si♭4–La♭5); piano: la m.i., bajo en el t. 1 y 3 y arpegio en corcheas (una figura para la sección); la m.d., una voz interior por grados en el alto (Mi♭4–Do5), por debajo del violín, que se mueve cuando el violín se queda en sus notas largas (c. 1, 3, 6, 8) y se queda cuando el violín se mueve; con el IV→iv6 del c. 6 el Do♭ pasa al bajo y la voz interior lo acompaña (Mi♭4–Re4) (piano.voz-interior, piano.voz-escritura)"
+dinamica = "p dolce; oleada a mf en el c. 6, vuelve a p en la semicadencia"
+
+[secciones.bajo]
+salida = "mib3"
+meta = "sib2"
+grave = "sol2"
+tipo = "mixto"
+duo = "c. 1–2: la tónica se queda con su bordadura Re (pedal corto, la voz interior se mueve encima); c. 3–8: vi–ii65–V, I6–vi, IV–iv6 (el bajo sube La♭–Do♭: la promesa en el bajo) y Do♭–Si♭ a la dominante, que dura dos compases (c. 7–8, apoyatura 4–3 del violín); oblicuo en los c. 1, 3 y 6 (el violín se queda en La♭5 mientras el bajo sube a Do♭); 10.as en c. 5"
+
+[[secciones]]
+id = "a2"
+funcion = "consecuente del período (repetición inmediata de a, rep.inmediata): c. 9–13 el bloque de a con su bajo y su armonía; el cambio colocado hacia la meta: el La♮ del bajo en el c. 14 y la cadencia en la dominante (período modulante)"
+inicio = 9
+fin = 16
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | V65 I | vi | ii65 V | I6 vi | V65/V | V I | V7/V CAP:V"
+melodia = "violin"
+textura = "el violín repite el tema; como melodía, bajo y armonía repiten, cambia la textura de la m.d. (rep.inmediata): de voz interior a contracanto en los huecos, una línea de negras que contesta en las notas largas del violín (c. 9, 11, 14) con la célula invertida; la m.i., el mismo arpegio; en el c. 16, la m.i. anticipa el arpegio más amplio de b y el bajo sube Si♭–Si♮ (forma.frontera)"
+dinamica = "p, crescendo a mf en c. 14–15, cadencia en mp"
+cambia = "repetición inmediata dentro del tema (rep.inmediata): melodía, bajo y armonía de a en c. 9–13; cambia la textura de la m.d. (contracanto en los huecos) y, colocado hacia la meta, el bajo La♮ del c. 14 que lleva la cadencia a Si♭"
+
+[secciones.bajo]
+salida = "mib3"
+meta = "sib2"
+grave = "mib2"
+tipo = "mixto"
+duo = "c. 9–13, el bajo de a (repite el bloque); c. 14–16, La♮–Si♭–Mi♭–Fa–Si♭: el cambio colocado (La♮ en lugar de La♭) y la cadencia 2–5–1 en si♭; Si♮ de paso hacia b"
+repite_de = "a"
+
+[[secciones]]
+id = "b"
+funcion = "contraste (forma.b-lento): la tormenta vuelve un momento; dos frases de 3 c. (3 + 3) en do menor, el tema de b en el piano y el violín en contrapunto"
+inicio = 17
+fin = 22
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "V | i64 V7 | i | VI | iv III6 | SC:viio7/VII"
+melodia = "piano"
+textura = "contraste por textura y segunda línea: el piano canta el tema de b (la célula invertida) en la m.d., en el registro medio-agudo (Re5–Sol♭5); el violín, *sul G*, una línea propia en notas largas que sube por grados (Si3–Do4–Re4–Mi♭4–…) y se mueve cuando el piano se queda (mel.contracanto); la m.i., arpegio amplio en corcheas desde el bajo (Sol1–Re3); en el c. 22 el violín sube a reunirse con el piano en la séptima disminuida"
+dinamica = "mp con anima, oleada a f en el c. 22"
+sorpresa = "Séptima disminuida sobre La♮ (c. 22) en f: el trueno, que se desvía hacia la dominante de mi♭ en lugar de cerrar en do menor"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "la2"
+grave = "fa2"
+tipo = "mixto"
+duo = "pedal de Sol (dominante de do) en c. 17–18 con la m.d. que canta y el violín que sube encima: oblicuo; c. 19–22, Do–La♭–Fa–Sol–La♮: el bajo sube por grados hacia la dominante de mi♭, en contrario con la melodía del piano, que baja"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición: pedal de dominante de mi♭; el violín liquida la cabeza del tema y deja oír el Do♭ (♭9) como apoyatura (forma.retransicion)"
+inicio = 23
+fin = 24
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V7 | SC:V7"
+melodia = "violin"
+textura = "pedal de Si♭ en el bajo (bajo.quietud); encima, la m.d. anticipa la figura de a″ (acordes en tresillos de corchea, pp) con su nota superior que sube por grados (Re4–Mi♭4–Fa4); el violín liquida la cabeza (la bordadura Fa–Mi♭–Fa, luego solo la nota larga) y el Do♭5–Si♭4"
+dinamica = "p subito tras el f de b, crescendo hacia a″"
+
+[secciones.bajo]
+salida = "sib2"
+meta = "sib2"
+grave = "sib2"
+tipo = "pedal"
+duo = "pedal de dominante de 2 c.; el violín y la nota superior de los tresillos se mueven encima: oblicuo"
+
+[[secciones]]
+id = "a3"
+funcion = "regreso interno del tema (rep.regreso) con el clímax: la melodía de a, literal en c. 25–29, y debajo otro bajo (subida por grados) y otra textura; la cima en el c. 30; cadencia rota en el c. 32"
+inicio = 25
+fin = 32
+tonalidad = "mi bemol mayor"
+cadencia_final = "CR"
+tension = 9
+armonia = "I | V64 I6 | IV | V6/V V | vi | iv6 bVI | Cad64 V7 | CR:vi ii64"
+melodia = "violin"
+textura = "violín en la cuerda La, appassionato; piano: la m.d. en acordes de tresillos de corchea (la figura que anunció la retransición) cuya nota superior es una voz interior por grados, por debajo del violín (Sol4–La♭4–Si♭4–Do5…); la m.i., el bajo en octavas que sube nota a nota; la figura de tresillos sigue en el clímax y en la cadencia rota (clim.caracter)"
+dinamica = "mf con anima; crescendo desde el c. 27; ff en el c. 30 (t. 1); diminuendo a p en la cadencia rota"
+sorpresa = "Cadencia rota (c. 32) donde se espera la CAP: la cabeza del tema vuelve, piano, sobre el vi"
+cambia = "debajo de la melodía de a, literal en c. 25–29: otro bajo (subida por grados Mi♭–Fa–Sol–La♭–La♮–Si♭–Do, en lugar del pedal y el IV–ii65–V de a), la armonía que sale de él (V64 de paso, I6, V65/V, vi; no «por variar») y la textura (tresillos de acordes en la m.d., octavas en la m.i.); la melodía cambia desde el c. 30 (la cima) para ir a la cadencia rota"
+
+[secciones.bajo]
+salida = "mib2"
+meta = "do2"
+grave = "la1"
+tipo = "grados"
+duo = "contrario hacia el clímax: el bajo sube por grados Mi♭–Fa–Sol–La♭–La♮–Si♭–Do mientras el violín repite su tema, que se queda o baja; desde el c. 28 en octavas graves; en el c. 30 el bajo baja un semitono a Do♭ y se queda (iv6, ♭VI y la 6.ª aumentada con el La♮ del violín), y baja a Si♭ en el Cad64 bajo la subida del violín a la cima; Si♭ del Cad64 y Do de la cadencia rota"
+
+[[secciones]]
+id = "coda"
+funcion = "coda: la cadencia que la rota negó (CAP en el c. 34, el violín en la tónica) y el plagal iv–I sobre el pedal de tónica; liquidación de la cabeza en la m.d. y descenso 3̂–2̂–1̂ guardado para el final (coda.sin-novedades)"
+inicio = 33
+fin = 36
+tonalidad = "mi bemol mayor"
+cadencia_final = "PL"
+tension = 2
+armonia = "IV V | CAP:I | IV64 iv64 | PL:I"
+melodia = "violin"
+textura = "pedal de Mi♭ en el bajo desde el c. 34; la m.d. canta la cabeza del tema (Sol4–Fa4–Sol4) bajo la tónica tenida del violín y, en el c. 35, el semitono Do–Do♭–Si♭ del IV–iv–I (color de paso y la promesa resuelta); arpegio lento de la m.i. que se apaga"
+dinamica = "p, morendo a pp"
+
+[secciones.bajo]
+salida = "lab2"
+meta = "mib2"
+grave = "mib2"
+tipo = "pedal"
+duo = "La♭–Si♭–Mi♭ (ii65–V7–I) y pedal de tónica de 2,5 c.; encima se mueven la voz interior (Do–Do♭–Si♭, mientras el violín se queda en La♭5) y el violín en el descenso final Sol–Fa–Mi♭: oblicuo"
+
+# ----------------------------------------------------------------------------
+# REGISTRO DE LICENCIAS (proc.licencia)
+# ----------------------------------------------------------------------------

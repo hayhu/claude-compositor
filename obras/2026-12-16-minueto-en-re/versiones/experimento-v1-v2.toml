@@ -1,0 +1,28 @@
+# Compuerta de revisión (elegir-versiones.md §5): v2 (tras la crítica 1) frente a v1, obra entera, J2 en los dos órdenes
+# y una tercera con jueces nuevos. La v2 cambia más de un tercio de los compases: se compara como obra entera.
+semilla = 20261218
+
+[[tema]]
+id = "minueto-v2"
+ly = "obras/2026-12-16-minueto-en-re/versiones/minueto-v2.ly"
+melodia = ["violin"]
+bajo = ["cello"]
+tonalidad = "re mayor"
+tramos = [[1, 18]]
+
+[[tema]]
+id = "minueto-v1"
+ly = "obras/2026-12-16-minueto-en-re/versiones/minueto-v1.ly"
+melodia = ["violin"]
+bajo = ["cello"]
+tonalidad = "re mayor"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "minueto-obra"
+compas = "3/4"
+pulso = "4"
+compases = 18
+pruebas = ["minueto-v2"]
+anclas = ["minueto-v1"]
+encargo = "Minueto en 3/4, modo mayor, para dos voces (melodía y bajo), de unos 30 segundos, la obra entera. Juzga la obra: la melodía con su bajo y su armonía, la forma y el clímax, no la riqueza del acompañamiento."

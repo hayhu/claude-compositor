@@ -1,0 +1,19 @@
+violin = { \clef treble \global \violinA }
+pianoDer = { \clef treble \global \pianoDerA }
+pianoIzq = { \clef bass \global \pianoIzqA }
+pianoDin = { s1\p s1*15 }
+partitura = <<
+  \new Staff = "violin" \with { instrumentName = "Vl." midiInstrument = "violin" } << \marcas \violin >>
+  \new PianoStaff <<
+    \new Staff = "piano-der" \with { midiInstrument = "acoustic grand" } \pianoDer
+    \new Dynamics \pianoDin
+    \new Staff = "piano-izq" \with { midiInstrument = "acoustic grand" } \pianoIzq
+  >>
+>>
+audio = <<
+  \new Staff = "violin" \with { midiInstrument = "violin" } << \marcas \violin >>
+  \new Staff = "piano-der" \with { midiInstrument = "acoustic grand" } << \pianoDer \pianoDin >>
+  \new Staff = "piano-izq" \with { midiInstrument = "acoustic grand" } << \pianoIzq \pianoDin >>
+>>
+\score { \partitura \layout { \numerosDeCompas } }
+\score { \articulate \audio \midi { } }

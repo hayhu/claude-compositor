@@ -1,0 +1,1 @@
+{"respuesta": "baja", "como_lo_sabes": "Al escuchar el audio directamente se percibe una sucesión descendente de notas en la que cada nota suena más grave que la anterior.", "pude_oir_el_audio": true}

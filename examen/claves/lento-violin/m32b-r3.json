@@ -1,0 +1,22 @@
+{
+ "encargo": "lento-violin",
+ "ronda": "m32b-r3",
+ "version": "m32b",
+ "kit": "examen/lento-violin/m32b-r3",
+ "carpeta": "tools/kit-examen/3d188a90",
+ "creado": "2026-12-16",
+ "modelo": "claude-opus-5-5",
+ "normalizado": false,
+ "pares": {
+  "p01/o1": {
+   "A": "examen-lento-violin@m32b",
+   "B": "examen-lento-violin@m32",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-lento-violin@m32",
+   "B": "examen-lento-violin@m32b",
+   "orden": 2
+  }
+ }
+}

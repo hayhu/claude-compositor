@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Dúo de violín y piano de carácter concertante y ágil (~03:04 aprox.). 1) Forma: sigue una arquitectura clara en secciones (Intro–A1–B–Intro–A2 desarrollada–Clímax–C lenta–Coda). Abre con un gesto ornamentado del violín sobre una nota tenida (00:00–00:07), pasa a un tema rápido de semicorcheas (A1, 00:07–00:28) y contrasta con una sección lírica cantabile (B, 00:28–00:55). El lema inicial regresa con claridad tras unas escalas ascendentes (00:55–01:04) y da paso a una vuelta ampliada y modulante de A (A2, 01:04–01:44) que desemboca en el clímax (01:44–02:04). Luego irrumpe un episodio contrastante con ostinato y pizzicatos que deriva en un solo lento (C, 02:04–02:38), cerrado por una coda rápida basada en el material de A (02:38–03:04). 2) Melodía principal: el gesto inicial (00:00–00:04) y las figuraciones motorizadas de A1/A2 dialogan con una melodía cantabile muy clara en B (00:28–00:55, pequeña cima hacia 00:38–00:44); la gran cima melódica y registral llega en el clímax de 01:48–01:52 y tiene un eco expresivo en la larga nota aguda sostenida de 02:27–02:37. 3) Bajo y acompañamiento: el bajo del piano se mueve con dirección armónica clara (progresiones, cadencias y marchas ascendentes) en A1, B y A2, cambiando de acordes rítmicos ligeros (A1) a arpegios fluidos (B) y acordes más densos (A2/clímax); solo en 02:04–02:20 se vuelve deliberadamente ostinato y estático para crear suspense junto al pizzicato. 4) Contraste: hay contraste real de ritmo (semicorcheas continuas frente a frases amplias y notas muy largas), registro (agudo brillante frente a centro cálido y graves resonantes), textura (virtuosismo denso frente a pizzicato austero) y color tonal/modulatorio. 5) Clímax: está en 01:44–01:55 y se prepara progresivamente desde 01:04 con secuencias ascendentes, mayor densidad del piano y saltos arpegiados crecientes (01:24–01:44). Composición vs. producción: es exactamente la misma composición que B; en producción, suena limpia y equilibrada pero claramente a instrumentos virtuales/sampleados, con ataque muy uniforme en semicorcheas, vibrato mecánico en notas largas y un violín brillante y algo punzante/metálico en el registro agudo.",
+    "B": "Es exactamente la misma música y la misma partitura que A, pero suena aproximadamente un tono más grave y algo más lenta (~03:25 aprox.), con un color tímbrico más cálido y oscuro. 1) Forma: idéntica estructura Intro–A1–B–Intro–A2–Clímax–C–Coda: gesto de apertura con nota tenida (00:00–00:08), tema rápido A1 (00:08–00:31), sección lírica cantabile B (00:31–01:01), regreso del lema inicial (01:01–01:11), desarrollo intensificado A2 (01:11–01:55), clímax principal (01:55–02:17), episodio contrastante de ostinato con pizzicatos y solo lento (02:17–02:55) y coda virtuosística final (02:55–03:25). 2) Melodía principal: exactamente las mismas ideas, giros, arpegios y arcos melódicos que en A (cima lírica en B hacia 00:42–00:49; gran cima aguda en 02:00–02:05; larga nota sostenida en 02:40–02:55). 3) Bajo y acompañamiento: idéntica escritura direccional del bajo y mismos cambios de textura pianística (acordes picados en A1, arpegios amplios en B, acordes llenos en el clímax y patrón ostinato en 02:17–02:35). 4) Contraste: exactamente los mismos contrastes de ritmo, registro, textura y tonalidad relativa que en A, solo percibidos con un pulso algo más holgado. 5) Clímax: igual de bien preparado por las secuencias ascendentes desde 01:11 y la acumulación de 01:33–01:55 hasta la explosión de 01:55–02:06. Composición vs. producción: composición idéntica a A; en producción comparte el mismo carácter de grabación virtual/sampleada (misma uniformidad rítmica y vibrato programado), aunque la altura más grave y el perfil tonal más cálido suavizan la estridencia del violín en los agudos y dan algo más de cuerpo al piano, a costa de un vibrato algo más pesado/lento en las notas tenidas."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–03:25 — Misma música nota por nota, pero B suena aproximadamente un tono más grave y sensiblemente más lenta que A en todo el recorrido.",
+    "00:02–00:06 — En la nota larga inicial el vibrato de B suena más lento y el timbre del violín menos afilado que en A (00:02–00:05).",
+    "00:08–00:31 — Las semicorcheas de A1 en B resultan algo más reposadas y redondeadas; en A (00:07–00:28) son más nerviosas, brillantes y punzantes.",
+    "01:55–02:06 — En el clímax de B los agudos del violín resultan menos estridentes y el piano tiene algo más de peso en graves que en A (01:44–01:55).",
+    "02:17–02:55 — En la sección C el pulso del ostinato con pizzicatos suena más pausado y grave en B que en A (02:04–02:20), y la nota aguda sostenida (02:40–02:55 en B frente a 02:27–02:37 en A) dura más y muestra un vibrato claramente más lento."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 3,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 3,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:07 — Gesto inicial reconocible con nota tenida que luego reaparece como ancla formal en 01:00–01:04.",
+      "00:07–00:28 — Tema A1 eficaz y fluido, aunque apoyado en figuración de escalas y arpegios algo formularios (limita memorabilidad y expresividad a 3).",
+      "00:28–00:55 — Sección B cantabile con línea expresiva y acompañamiento arpegiado que aporta contraste real frente a A1.",
+      "01:04–01:55 — Regreso desarrollado de A que escala progresivamente en registro y densidad hasta ganar el clímax de 01:44–01:52.",
+      "02:04–02:38 — Corte brusco a ostinato con pizzicato y solo lento con nota sostenida (02:27–02:37) que renueva el interés antes de la coda final (02:38–03:04).",
+      "01:44–02:37 — Producción limpia y bien separada, pero con timbres claramente virtuales, vibrato mecánico y agudos del violín algo ásperos (producción: 3)."
+    ],
+    "B": [
+      "00:00–00:08 — Mismo lema de apertura que reaparece en 01:06–01:11 estructurando con claridad la forma.",
+      "00:08–00:31 — Misma escritura virtuosística de semicorcheas en A1, ágil pero más figural que melódicamente inolvidable.",
+      "00:31–01:01 — Misma sección lírica B, que aporta contraste genuino de carácter, fraseo y acompañamiento.",
+      "01:11–02:06 — Mismo desarrollo ascendente que prepara y sostiene de forma convincente el clímax en 01:55–02:05.",
+      "02:17–03:25 — Mismo episodio contrastante de pizzicato y nota larga sostenida (02:40–02:55) seguido de la coda resolutiva (02:55–03:25).",
+      "01:55–02:55 — Producción limpia y algo más cálida y menos hiriente en los agudos que A, pero con la misma evidencia de instrumentos virtuales y vibrato algo pesado al estar más lento (producción: 3)."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

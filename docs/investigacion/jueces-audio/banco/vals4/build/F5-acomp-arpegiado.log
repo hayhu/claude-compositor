@@ -1,0 +1,21 @@
+== banco-vals4-F5-acomp-arpegiado.ly
+   partitura:    salida\banco-vals4-F5-acomp-arpegiado\banco-vals4-F5-acomp-arpegiado.pdf
+   midi:         salida\banco-vals4-F5-acomp-arpegiado\banco-vals4-F5-acomp-arpegiado.mid
+   eventos:      salida\banco-vals4-F5-acomp-arpegiado\banco-vals4-F5-acomp-arpegiado.eventos.tsv
+   audio:        salida\banco-vals4-F5-acomp-arpegiado\banco-vals4-F5-acomp-arpegiado.mp3
+   interpretado: salida\banco-vals4-F5-acomp-arpegiado\banco-vals4-F5-acomp-arpegiado.interpretado.mp3
+   sonido:
+   banco-vals4-F5-acomp-arpegiado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.4 s, 115 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.4 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.4 s, mezcla 4.4 s; solista: melodía − piano +3.3 dB → +1.7 dB a la cuerda; violin: articulaciones: sustain 165, pizz 30; keyswitches: 3; cambios de arco: 0; mezcla -22.0 LUFS, pico -3.3 dBTP → ganancia +4.0 dB, limitador hasta −2.2 dB → -18.0 LUFS, LRA 6.0 LU, pico -1.5 dBTP
+   banco-vals4-F5-acomp-arpegiado.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.7 s, 114 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.3 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.4 s, mezcla 4.3 s; solista: melodía − piano +4.5 dB → +0.5 dB a la cuerda; violin: articulaciones: legato 143, pizz 30, sustain 22; keyswitches: 14; cambios de arco: 1; valles de legato rellenos: 98; mezcla -24.8 LUFS, pico -9.8 dBTP → ganancia +6.8 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 7.6 LU, pico -3.0 dBTP
+   interpretación:
+      notas: 973; frases: 16 (SC2, SC1, CAP3, SC2, SC2, SC1, CAP3, SC1, SC1, CR2, fin1, fin1, fin1, CAP3, SC2, CAI4)
+      fronteras por nivel: 3 de frase, 5 de período, 3 de sección, 1 final; elididas: 4
+      perfiles (desde la sección): Intro vals (todas)
+      duración: 126.2 s → 126.6 s (×1.003; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +13.3, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −14 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 26
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 122 notas; final de arco en 51
+      notas colgadas: 0
+

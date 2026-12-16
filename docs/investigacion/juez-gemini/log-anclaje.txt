@@ -1,0 +1,37 @@
+36 juicios en <repo>\tools\kit-gemini\85cde6c7
+q02 lento-chelo p04/o2 0 190 s B 5
+q04 lento-chelo p05/o2 0 243 s B 5
+q03 lento-chelo p05/o1 0 275 s A 5
+q05 lento-chelo p06/o1 0 257 s B 5
+q06 lento-chelo p06/o2 0 212 s A 5
+q07 lento-violin p01/o1 0 215 s A 5
+q09 lento-violin p02/o1 0 200 s A 5
+q08 lento-violin p01/o2 0 212 s B 5
+q10 lento-violin p02/o2 0 175 s B 5
+q13 danza-compuesta p05/o1 0 201 s A 5
+q11 lento-violin p03/o1 0 236 s B 5
+q12 lento-violin p03/o2 0 265 s A 5
+q16 danza-compuesta p06/o2 0 134 s B 5
+q14 danza-compuesta p05/o2 0 229 s B 5
+q15 danza-compuesta p06/o1 0 221 s A 5
+q17 danza-compuesta p02/o1 0 178 s B 5
+q18 danza-compuesta p02/o2 0 148 s A 5
+q19 vals p01/o1 0 201 s A 5
+q20 vals p01/o2 0 220 s B 5
+q21 vals p05/o1 0 360 s B 5
+q23 vals p06/o1 0 234 s A 5
+q22 vals p05/o2 0 386 s A 5
+q24 vals p06/o2 0 189 s B 5
+q25 rapido-brillante p01/o1 0 133 s A 5
+q26 rapido-brillante p01/o2 0 139 s B 5
+q27 rapido-brillante p03/o1 0 138 s A 5
+q29 rapido-brillante p06/o1 0 199 s B 5
+q28 rapido-brillante p03/o2 0 235 s B 5
+q30 rapido-brillante p06/o2 0 213 s A 5
+q31 neoclasico p03/o1 0 222 s A 5
+q32 neoclasico p03/o2 0 228 s B 5
+q33 neoclasico p05/o1 0 210 s B 5
+q34 neoclasico p05/o2 0 124 s A 5
+q35 neoclasico p01/o1 0 168 s A 5
+q36 neoclasico p01/o2 0 154 s B 5
+{'ya registrado': 1, 'registrado': 35}

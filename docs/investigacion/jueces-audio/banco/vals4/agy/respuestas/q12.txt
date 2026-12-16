@@ -1,0 +1,55 @@
+{
+  "descripcion": {
+    "A": "Pieza breve (~01:48) para violín y piano en carácter melancólico-lírico. 1) Forma: introducción de piano solo en modo menor (00:00–00:05); sección A con el tema principal en violín arco en dos frases (00:05–00:25); regreso inmediato variado A' con el violín en pizzicato sobre la primera frase (00:25–00:35); breve puente dramático con arco que reposa en la dominante (00:35–00:42); sección B contrastante en modo mayor (00:42–00:57); retransición sobre nota tenida del violín (00:57–01:02); reexposición de A en modo menor (01:02–01:19) que, en lugar de cerrar igual, desemboca en una expansión/clímax en modo mayor (01:19–01:35); y coda rítmica con recuerdo del motivo introductorio del piano (~01:40) y cierre en tercera mayor sostenida (01:35–01:48). 2) Melodía principal: idea muy perfilada en 00:05 basada en apoyaturas descendentes con ritmo con puntillo que primero semicadencia (~00:13) y luego asciende hacia el registro agudo para cerrar (~00:23); su cima global llega en el desarrollo/clímax en modo mayor hacia 01:28–01:31 sobre la nota más aguda y sostenida de la obra. 3) Bajo y acompañamiento: el bajo se mueve con clara dirección armónica —destaca la línea cromática descendente en A y A' (00:05–00:14 y 00:25–00:34)— y el acompañamiento cambia por secciones: patrón marcado de bajo-acorde en A, más seco/articulado bajo el pizzicato en A' (00:25), arpegios ligados y fluidos en B (00:42), acordes más llenos en el clímax (01:19) y acordes staccato incisivos en la coda (01:35). 4) Contraste: real en tonalidad (menor en A frente a un giro luminoso a modo mayor lejano en B a 00:42 y cierre en mayor desde 01:19), textura (arco, pizzicato en 00:25, arpegios cantabile en 00:42), ritmo (puntillos marcados vs. fluidez ligada) y registro (descenso a registro medio-grave en 00:40 frente al agudo del clímax). 5) Clímax: entre 01:28 y 01:31, preparado desde 01:19 tras la reexposición mediante un cambio a modo mayor y una escalada secuencial ascendente del violín apoyada por acordes más rotundos del piano. Composición vs. producción: la escritura musical está bien estructurada y tiene buena línea melódica y variedad formal, mientras que la producción suena claramente a instrumentos virtuales/MIDI (violín con timbre sintético algo nasal, vibrato mecánico uniforme y agudos algo ásperos; piano limpio y equilibrado pero rígido en dinámicas, con reverberación sencilla).",
+    "B": "Suena exactamente igual que A tanto en composición como en interpretación y producción (~01:48). 1) Forma: introducción de piano en modo menor (00:00–00:05), exposición de A en violín arco (00:05–00:25), variación A' en pizzicato (00:25–00:35), puente de transición con arco (00:35–00:42), sección B lírica en modo mayor (00:42–00:57), retransición (00:57–01:02), reexposición de A (01:02–01:19), expansión climática en modo mayor (01:19–01:35) y coda con acordes staccato, cita de la introducción (~01:40) y nota larga final en modo mayor (01:35–01:48). 2) Melodía principal: mismo tema de apoyaturas con puntillo en 00:05 y misma cima melódica en la nota más aguda sostenida hacia 01:28–01:31. 3) Bajo y acompañamiento: mismo bajo direccional con descenso cromático en A y A', y los mismos cambios de acompañamiento (bajo-acorde en A, textura ligera en A', arpegios fluidos en B a 00:42, acordes plenos en el clímax y staccato en 01:35). 4) Contraste: idéntico contraste tonal, rítmico, textural y de registro entre A, A', B y el clímax final. 5) Clímax: mismo clímax en 01:28–01:31 preparado por el ascenso secuencial en modo mayor desde 01:19. Composición vs. producción: es la misma música y tampoco aprecio diferencias audibles en el sonido de los instrumentos, la sala ni la mezcla; comparte el mismo carácter de renderizado virtual/MIDI limpio pero sintético."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–01:48 — No se perciben diferencias audibles entre A y B ni en la composición (notas, armonía, forma) ni en la interpretación ni en la producción (timbre, reverberación, balance)."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:05 — Introducción de piano en modo menor que fija el pulso y reaparece evocada en la coda (~01:40).",
+      "00:05–00:25 — Tema A memorable con apoyaturas descendentes con puntillo sobre bajo cromático descendente direccional.",
+      "00:25–00:35 — Variación A' en pizzicato que renueva la textura en lugar de repetir literalmente.",
+      "00:42–00:57 — Sección B contrastante en modo mayor con cambio real de acompañamiento a arpegios fluidos y melodía cantabile.",
+      "01:02–01:19 — Reexposición coherente de A en modo menor tras la breve retransición (00:57–01:02).",
+      "01:19–01:35 — Preparación ascendente en modo mayor que culmina en el clímax agudo y sostenido (01:28–01:31).",
+      "01:35–01:48 — Coda con acordes rítmicos staccato, eco de la intro y cierre sostenido en modo mayor; el timbre sintético y vibrato uniforme evidencian producción MIDI."
+    ],
+    "B": [
+      "00:00–00:05 — Misma introducción de piano en modo menor, con idéntico ataque, reverberación y balance.",
+      "00:05–00:25 — Mismo tema principal en violín arco y mismo bajo cromático descendente en el piano.",
+      "00:25–00:35 — Misma variación en pizzicato con idéntica articulación y acompañamiento.",
+      "00:42–00:57 — Mismo contraste en modo mayor con arpegios ligados y fraseo cantabile.",
+      "01:02–01:19 — Misma reexposición de A en modo menor tras la retransición (00:57–01:02).",
+      "01:19–01:35 — Mismo ascenso en modo mayor hasta la cima aguda en 01:28–01:31.",
+      "01:35–01:48 — Misma coda rítmica, recuerdo de la intro (~01:40) y final sostenido en mayor con idéntico sonido virtual/MIDI."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

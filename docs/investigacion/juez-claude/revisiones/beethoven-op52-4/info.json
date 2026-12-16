@@ -1,0 +1,12 @@
+{
+ "encargo": "rapido-brillante",
+ "id": "real:beethoven-op52-4",
+ "compases_cambiados": [
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "cambios": "Cambios: c. 6–9 (solo la mano izquierda del piano; la melodía de la m.d. no se toca). En el original, la m.i. subía hasta D5/E5, se cruzaba con la m.d. y formaba segundas con ella, y en los compases de mayor impulso de la introducción se quedaba sin bajo. — c. 6: F#3–A3 / B2–A3 da un bajo real con fa# menor → B7 (V/V), de modo que el D#5 de la melodía suena como sensible del dominante. — c. 7: E3–G#3–B3 / C#3; el mi mayor desemboca en C#7 justo cuando entra el E#5, y la dominante secundaria de fa# queda clara. — c. 8: F#3–C#4 / E3–D4; resuelve en fa# menor y pasa a E7 bajo el G#5, con la séptima (D4) preparada. — c. 9: arpegio de la tónica desde A2 (A2–E3–A3–C#4); ancla con firmeza la llegada del A5 y conduce por grado conjunto hacia el F#4 del c. 10. En conjunto, la línea cromática ascendente de la melodía (C#–D#–E–E#–F#–G#–A) queda sostenida por un bajo con dirección, y las dos manos se separan en registros distintos.",
+ "intento": 1
+}

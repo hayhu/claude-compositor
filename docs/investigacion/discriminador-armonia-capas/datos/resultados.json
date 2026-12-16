@@ -1,0 +1,1304 @@
+{
+ "n_pares": 30,
+ "n_maestros": 168,
+ "rasgos": [
+  "acomp_ambito",
+  "acomp_bajo_a_melodia",
+  "acomp_cromatico",
+  "acomp_notas_acorde",
+  "acomp_repite_con_melodia",
+  "bajo_ambito",
+  "bajo_ataques_propios",
+  "bajo_contramelodia",
+  "bajo_cromatico",
+  "bajo_cuartas_quintas",
+  "bajo_grados",
+  "bajo_octavas",
+  "bajo_repite_pulso",
+  "cad_autentica",
+  "cad_otra",
+  "cad_plagal",
+  "cad_preparada",
+  "cad_rota",
+  "cad_semicadencia",
+  "comp_coinciden",
+  "comp_corr_pulso",
+  "comp_phi",
+  "comp_rellena",
+  "corr_intervalos_mel_bajo",
+  "decimas_paralelas",
+  "dens_acomp_ataques",
+  "dens_acomp_notas",
+  "dens_acomp_sobre_mel",
+  "dens_bajo",
+  "duplica_melodia",
+  "espacio_sobre_bajo",
+  "fig_cambia_en_frase",
+  "fig_dominante",
+  "fig_duracion",
+  "fig_tipos_compas",
+  "hr_cambios_compas",
+  "hr_compas_sostenido",
+  "hr_corr_melodia",
+  "hr_cv_duracion",
+  "hr_distintos_compas",
+  "hr_lz",
+  "hueco_de",
+  "hueco_medio",
+  "inversiones",
+  "mel_disonancia_en_pulso",
+  "mel_notas_acorde",
+  "mv_contrario",
+  "mv_directo",
+  "mv_oblicuo",
+  "pedal",
+  "rearmonizacion",
+  "voc_V",
+  "voc_cromaticos",
+  "voc_diatonicos_sec",
+  "voc_dom_secundarias",
+  "voc_entropia",
+  "voc_primarios",
+  "voc_septimas",
+  "voc_tonica",
+  "voces_acomp"
+ ],
+ "hipotesis": {
+  "H1": {
+   "rasgo": "hr_cambios_compas",
+   "direccion": -1,
+   "M>P": 9,
+   "M<P": 19,
+   "n": 30,
+   "p_perm": 0.0351982400879956,
+   "mediana_M": 1.3912037037037037,
+   "mediana_P": 1.5590277777777777,
+   "d_tipificada": -0.4041965467515413,
+   "p_holm": 0.2815859207039648,
+   "en_la_direccion": true
+  },
+  "H2": {
+   "rasgo": "hr_corr_melodia",
+   "direccion": -1,
+   "M>P": 10,
+   "M<P": 17,
+   "n": 27,
+   "p_perm": 0.05784710764461777,
+   "mediana_M": 0.10991149581709678,
+   "mediana_P": 0.2705827157281613,
+   "d_tipificada": -0.3795235944852062,
+   "p_holm": 0.4049297535123244,
+   "en_la_direccion": true
+  },
+  "H3": {
+   "rasgo": "rearmonizacion",
+   "direccion": 1,
+   "M>P": 5,
+   "M<P": 20,
+   "n": 29,
+   "p_perm": 0.0032998350082495873,
+   "mediana_M": 0.1875,
+   "mediana_P": 0.6363636363636364,
+   "d_tipificada": -0.5963989053951907,
+   "p_holm": 0.03629818509074546,
+   "en_la_direccion": false
+  },
+  "H4": {
+   "rasgo": "inversiones",
+   "direccion": 1,
+   "M>P": 16,
+   "M<P": 13,
+   "n": 30,
+   "p_perm": 0.33763311834408277,
+   "mediana_M": 0.25,
+   "mediana_P": 0.2578125,
+   "d_tipificada": 0.17666099298909332,
+   "p_holm": 1.0,
+   "en_la_direccion": true
+  },
+  "H5": {
+   "rasgo": "bajo_grados",
+   "direccion": 1,
+   "M>P": 20,
+   "M<P": 10,
+   "n": 30,
+   "p_perm": 0.007299635018249088,
+   "mediana_M": 0.3060790273556231,
+   "mediana_P": 0.2462962962962963,
+   "d_tipificada": 0.5236432925762866,
+   "p_holm": 0.07299635018249087,
+   "en_la_direccion": true
+  },
+  "H6": {
+   "rasgo": "voc_primarios",
+   "direccion": 1,
+   "M>P": 14,
+   "M<P": 14,
+   "n": 30,
+   "p_perm": 0.8183090845457727,
+   "mediana_M": 0.6568627450980392,
+   "mediana_P": 0.6328125,
+   "d_tipificada": -0.04242002508815265,
+   "p_holm": 1.0,
+   "en_la_direccion": false
+  },
+  "H7": {
+   "rasgo": "voc_dom_secundarias",
+   "direccion": -1,
+   "M>P": 11,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.15869206539673017,
+   "mediana_M": 0.10615808823529412,
+   "mediana_P": 0.12731481481481483,
+   "d_tipificada": -0.26583794899878616,
+   "p_holm": 0.952152392380381,
+   "en_la_direccion": true
+  },
+  "H8": {
+   "rasgo": "pedal",
+   "direccion": 1,
+   "M>P": 11,
+   "M<P": 3,
+   "n": 30,
+   "p_perm": 0.020998950052497377,
+   "mediana_M": 0.0,
+   "mediana_P": 0.0,
+   "d_tipificada": 0.43825655727118307,
+   "p_holm": 0.1889905504724764,
+   "en_la_direccion": true
+  },
+  "H9": {
+   "rasgo": "comp_phi",
+   "direccion": -1,
+   "M>P": 12,
+   "M<P": 16,
+   "n": 28,
+   "p_perm": 0.27303634818259087,
+   "mediana_M": 0.41182784026398633,
+   "mediana_P": 0.47706620784099707,
+   "d_tipificada": -0.21324945192099806,
+   "p_holm": 1.0,
+   "en_la_direccion": true
+  },
+  "H10": {
+   "rasgo": "mv_contrario",
+   "direccion": 1,
+   "M>P": 15,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.3869806509674516,
+   "mediana_M": 0.2245564892623716,
+   "mediana_P": 0.23065476190476192,
+   "d_tipificada": 0.15995299297020638,
+   "p_holm": 1.0,
+   "en_la_direccion": false
+  },
+  "H11": {
+   "rasgo": "fig_duracion",
+   "direccion": 1,
+   "M>P": 10,
+   "M<P": 17,
+   "n": 30,
+   "p_perm": 0.5203739813009349,
+   "mediana_M": 1.3333333333333333,
+   "mediana_P": 1.375,
+   "d_tipificada": 0.1263225367180863,
+   "p_holm": 1.0,
+   "en_la_direccion": false
+  },
+  "H12": {
+   "rasgo": "mel_notas_acorde",
+   "direccion": -1,
+   "M>P": 5,
+   "M<P": 24,
+   "n": 30,
+   "p_perm": 4.999750012499375e-05,
+   "mediana_M": 0.6736565034344175,
+   "mediana_P": 0.8100345799180328,
+   "d_tipificada": -0.8584492729304027,
+   "p_holm": 0.000599970001499925,
+   "en_la_direccion": true
+  }
+ },
+ "univariante": {
+  "acomp_ambito": {
+   "M>P": 6,
+   "M<P": 22,
+   "n": 30,
+   "p_perm": 0.00024998750062496874,
+   "mediana_M": 33.0,
+   "mediana_P": 41.0,
+   "d_tipificada": -0.6990361899683524,
+   "p_holm_todos": 0.013249337533123344
+  },
+  "acomp_bajo_a_melodia": {
+   "M>P": 4,
+   "M<P": 26,
+   "n": 30,
+   "p_perm": 4.999750012499375e-05,
+   "mediana_M": 19.8643453456795,
+   "mediana_P": 25.169950117393757,
+   "d_tipificada": -1.1142331503587488,
+   "p_holm_todos": 0.002999850007499625
+  },
+  "acomp_cromatico": {
+   "M>P": 21,
+   "M<P": 8,
+   "n": 30,
+   "p_perm": 0.000199990000499975,
+   "mediana_M": 0.05330452003014125,
+   "mediana_P": 0.02402443891805594,
+   "d_tipificada": 0.792761502331455,
+   "p_holm_todos": 0.01079946002699865
+  },
+  "acomp_notas_acorde": {
+   "M>P": 6,
+   "M<P": 24,
+   "n": 30,
+   "p_perm": 4.999750012499375e-05,
+   "mediana_M": 0.9574740328164986,
+   "mediana_P": 0.9930892241173759,
+   "d_tipificada": -0.9401727515021442,
+   "p_holm_todos": 0.002999850007499625
+  },
+  "acomp_repite_con_melodia": {
+   "M>P": 23,
+   "M<P": 0,
+   "n": 29,
+   "p_perm": 4.999750012499375e-05,
+   "mediana_M": 0.5,
+   "mediana_P": 0.0,
+   "d_tipificada": 1.2923143654835125,
+   "p_holm_todos": 0.002999850007499625
+  },
+  "bajo_ambito": {
+   "M>P": 13,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.7507124643767812,
+   "mediana_M": 22.5,
+   "mediana_P": 21.5,
+   "d_tipificada": -0.06203108036658291,
+   "p_holm_todos": 1.0
+  },
+  "bajo_ataques_propios": {
+   "M>P": 14,
+   "M<P": 16,
+   "n": 30,
+   "p_perm": 0.608319584020799,
+   "mediana_M": 0.37833333333333335,
+   "mediana_P": 0.3498411016949152,
+   "d_tipificada": -0.09495239055927565,
+   "p_holm_todos": 1.0
+  },
+  "bajo_contramelodia": {
+   "M>P": 16,
+   "M<P": 7,
+   "n": 30,
+   "p_perm": 0.0016999150042497876,
+   "mediana_M": 0.027780159478693306,
+   "mediana_P": 0.0035460992907801418,
+   "d_tipificada": 0.5633647344594214,
+   "p_holm_todos": 0.08669566521673916
+  },
+  "bajo_cromatico": {
+   "M>P": 19,
+   "M<P": 10,
+   "n": 30,
+   "p_perm": 0.018049097545122742,
+   "mediana_M": 0.14907407407407408,
+   "mediana_P": 0.1387329591018444,
+   "d_tipificada": 0.45236733290865677,
+   "p_holm_todos": 0.8302584870756461
+  },
+  "bajo_cuartas_quintas": {
+   "M>P": 21,
+   "M<P": 9,
+   "n": 30,
+   "p_perm": 0.15234238288085597,
+   "mediana_M": 0.23928571428571427,
+   "mediana_P": 0.2071307300509338,
+   "d_tipificada": 0.26925836509595846,
+   "p_holm_todos": 1.0
+  },
+  "bajo_grados": {
+   "M>P": 20,
+   "M<P": 10,
+   "n": 30,
+   "p_perm": 0.007299635018249088,
+   "mediana_M": 0.3060790273556231,
+   "mediana_P": 0.2462962962962963,
+   "d_tipificada": 0.5236432925762866,
+   "p_holm_todos": 0.3503824808759562
+  },
+  "bajo_octavas": {
+   "M>P": 15,
+   "M<P": 11,
+   "n": 30,
+   "p_perm": 0.4517274136293185,
+   "mediana_M": 0.05857385398981324,
+   "mediana_P": 0.03398617511520737,
+   "d_tipificada": 0.13874749151556237,
+   "p_holm_todos": 1.0
+  },
+  "bajo_repite_pulso": {
+   "M>P": 21,
+   "M<P": 8,
+   "n": 30,
+   "p_perm": 0.000599970001499925,
+   "mediana_M": 0.3452807646356033,
+   "mediana_P": 0.1278964107223989,
+   "d_tipificada": 0.6884509944970313,
+   "p_holm_todos": 0.0311984400779961
+  },
+  "cad_autentica": {
+   "M>P": 10,
+   "M<P": 11,
+   "n": 30,
+   "p_perm": 0.5987700614969251,
+   "mediana_M": 0.2264957264957265,
+   "mediana_P": 0.25,
+   "d_tipificada": 0.09870198114945802,
+   "p_holm_todos": 1.0
+  },
+  "cad_otra": {
+   "M>P": 12,
+   "M<P": 9,
+   "n": 30,
+   "p_perm": 0.4423278836058197,
+   "mediana_M": 0.5773809523809523,
+   "mediana_P": 0.42857142857142855,
+   "d_tipificada": 0.14497459516632596,
+   "p_holm_todos": 1.0
+  },
+  "cad_plagal": {
+   "M>P": 4,
+   "M<P": 4,
+   "n": 30,
+   "p_perm": 0.37073146342682867,
+   "mediana_M": 0.0,
+   "mediana_P": 0.0,
+   "d_tipificada": -0.19792465632850084,
+   "p_holm_todos": 1.0
+  },
+  "cad_preparada": {
+   "M>P": 4,
+   "M<P": 6,
+   "n": 17,
+   "p_perm": 0.22713864306784662,
+   "mediana_M": 0.6666666666666666,
+   "mediana_P": 0.6666666666666666,
+   "d_tipificada": -0.3168406894502262,
+   "p_holm_todos": 1.0
+  },
+  "cad_rota": {
+   "M>P": 1,
+   "M<P": 1,
+   "n": 30,
+   "p_perm": 1.0,
+   "mediana_M": 0.0,
+   "mediana_P": 0.0,
+   "d_tipificada": 0.1794659141822941,
+   "p_holm_todos": 1.0
+  },
+  "cad_semicadencia": {
+   "M>P": 6,
+   "M<P": 11,
+   "n": 30,
+   "p_perm": 0.27728613569321536,
+   "mediana_M": 0.0,
+   "mediana_P": 0.029411764705882353,
+   "d_tipificada": -0.2049397524013156,
+   "p_holm_todos": 1.0
+  },
+  "comp_coinciden": {
+   "M>P": 12,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.08099595020248987,
+   "mediana_M": 0.8325831457864467,
+   "mediana_P": 0.8647660818713451,
+   "d_tipificada": -0.32824014642962324,
+   "p_holm_todos": 1.0
+  },
+  "comp_corr_pulso": {
+   "M>P": 13,
+   "M<P": 15,
+   "n": 28,
+   "p_perm": 0.5993200339983001,
+   "mediana_M": 0.08127843517038294,
+   "mediana_P": 0.19021174051820527,
+   "d_tipificada": -0.10009340226230683,
+   "p_holm_todos": 1.0
+  },
+  "comp_phi": {
+   "M>P": 12,
+   "M<P": 16,
+   "n": 28,
+   "p_perm": 0.27303634818259087,
+   "mediana_M": 0.41182784026398633,
+   "mediana_P": 0.47706620784099707,
+   "d_tipificada": -0.21324945192099806,
+   "p_holm_todos": 1.0
+  },
+  "comp_rellena": {
+   "M>P": 8,
+   "M<P": 6,
+   "n": 25,
+   "p_perm": 0.9946502674866257,
+   "mediana_M": 1.0,
+   "mediana_P": 0.8666666666666667,
+   "d_tipificada": -0.002020638259331227,
+   "p_holm_todos": 1.0
+  },
+  "corr_intervalos_mel_bajo": {
+   "M>P": 14,
+   "M<P": 16,
+   "n": 30,
+   "p_perm": 0.4584770761461927,
+   "mediana_M": 0.01789816100394016,
+   "mediana_P": -0.015521265310375357,
+   "d_tipificada": 0.1398548921207428,
+   "p_holm_todos": 1.0
+  },
+  "decimas_paralelas": {
+   "M>P": 14,
+   "M<P": 10,
+   "n": 30,
+   "p_perm": 0.03799810009499525,
+   "mediana_M": 0.02214902317128578,
+   "mediana_P": 0.020620748299319726,
+   "d_tipificada": 0.38233294480019153,
+   "p_holm_todos": 1.0
+  },
+  "dens_acomp_ataques": {
+   "M>P": 14,
+   "M<P": 16,
+   "n": 30,
+   "p_perm": 0.9352032398380081,
+   "mediana_M": 1.9947916666666665,
+   "mediana_P": 1.9692234848484849,
+   "d_tipificada": 0.015674778840373407,
+   "p_holm_todos": 1.0
+  },
+  "dens_acomp_notas": {
+   "M>P": 12,
+   "M<P": 18,
+   "n": 30,
+   "p_perm": 0.36033198340082995,
+   "mediana_M": 3.8046343537414966,
+   "mediana_P": 3.8267952127659575,
+   "d_tipificada": -0.17351503613427066,
+   "p_holm_todos": 1.0
+  },
+  "dens_acomp_sobre_mel": {
+   "M>P": 14,
+   "M<P": 16,
+   "n": 30,
+   "p_perm": 0.544322783860807,
+   "mediana_M": 1.1342835708927232,
+   "mediana_P": 1.4500174155346568,
+   "d_tipificada": -0.11307663840856126,
+   "p_holm_todos": 1.0
+  },
+  "dens_bajo": {
+   "M>P": 14,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.8200089995500225,
+   "mediana_M": 1.6736111111111112,
+   "mediana_P": 1.8970753655793025,
+   "d_tipificada": -0.04087271758060588,
+   "p_holm_todos": 1.0
+  },
+  "duplica_melodia": {
+   "M>P": 8,
+   "M<P": 21,
+   "n": 30,
+   "p_perm": 0.11704414779261037,
+   "mediana_M": 0.1886102403343783,
+   "mediana_P": 0.32133838383838387,
+   "d_tipificada": -0.29508459563794065,
+   "p_holm_todos": 1.0
+  },
+  "espacio_sobre_bajo": {
+   "M>P": 2,
+   "M<P": 27,
+   "n": 29,
+   "p_perm": 4.999750012499375e-05,
+   "mediana_M": 8.509803921568627,
+   "mediana_P": 13.113636363636363,
+   "d_tipificada": -1.0041229993474814,
+   "p_holm_todos": 0.002999850007499625
+  },
+  "fig_cambia_en_frase": {
+   "M>P": 12,
+   "M<P": 7,
+   "n": 30,
+   "p_perm": 0.6698665066746663,
+   "mediana_M": 0.0,
+   "mediana_P": 0.0,
+   "d_tipificada": 0.08012793686423116,
+   "p_holm_todos": 1.0
+  },
+  "fig_dominante": {
+   "M>P": 10,
+   "M<P": 18,
+   "n": 30,
+   "p_perm": 0.6795160241987901,
+   "mediana_M": 0.25,
+   "mediana_P": 0.375,
+   "d_tipificada": -0.07652543229239503,
+   "p_holm_todos": 1.0
+  },
+  "fig_duracion": {
+   "M>P": 10,
+   "M<P": 17,
+   "n": 30,
+   "p_perm": 0.5203739813009349,
+   "mediana_M": 1.3333333333333333,
+   "mediana_P": 1.375,
+   "d_tipificada": 0.1263225367180863,
+   "p_holm_todos": 1.0
+  },
+  "fig_tipos_compas": {
+   "M>P": 17,
+   "M<P": 13,
+   "n": 30,
+   "p_perm": 0.5812209389530524,
+   "mediana_M": 0.4375,
+   "mediana_P": 0.47058823529411764,
+   "d_tipificada": 0.10020584445816604,
+   "p_holm_todos": 1.0
+  },
+  "hr_cambios_compas": {
+   "M>P": 9,
+   "M<P": 19,
+   "n": 30,
+   "p_perm": 0.0351982400879956,
+   "mediana_M": 1.3912037037037037,
+   "mediana_P": 1.5590277777777777,
+   "d_tipificada": -0.4041965467515413,
+   "p_holm_todos": 1.0
+  },
+  "hr_compas_sostenido": {
+   "M>P": 13,
+   "M<P": 6,
+   "n": 30,
+   "p_perm": 0.021798910054497276,
+   "mediana_M": 0.06666666666666667,
+   "mediana_P": 0.05298913043478261,
+   "d_tipificada": 0.4307076131931288,
+   "p_holm_todos": 0.9373531323433829
+  },
+  "hr_corr_melodia": {
+   "M>P": 10,
+   "M<P": 17,
+   "n": 27,
+   "p_perm": 0.05784710764461777,
+   "mediana_M": 0.10991149581709678,
+   "mediana_P": 0.2705827157281613,
+   "d_tipificada": -0.3795235944852062,
+   "p_holm_todos": 1.0
+  },
+  "hr_cv_duracion": {
+   "M>P": 20,
+   "M<P": 10,
+   "n": 30,
+   "p_perm": 0.011749412529373532,
+   "mediana_M": 0.5737315395702428,
+   "mediana_P": 0.475172779718411,
+   "d_tipificada": 0.4817519986030744,
+   "p_holm_todos": 0.552222388880556
+  },
+  "hr_distintos_compas": {
+   "M>P": 14,
+   "M<P": 11,
+   "n": 30,
+   "p_perm": 0.36508174591270437,
+   "mediana_M": 0.5868055555555556,
+   "mediana_P": 0.5625,
+   "d_tipificada": 0.16594753313107521,
+   "p_holm_todos": 1.0
+  },
+  "hr_lz": {
+   "M>P": 8,
+   "M<P": 19,
+   "n": 30,
+   "p_perm": 0.018999050047497624,
+   "mediana_M": 1.9710463905370474,
+   "mediana_P": 2.1628243427231766,
+   "d_tipificada": -0.4574607363369825,
+   "p_holm_todos": 0.854957252137393
+  },
+  "hueco_de": {
+   "M>P": 18,
+   "M<P": 12,
+   "n": 30,
+   "p_perm": 0.9721513924303785,
+   "mediana_M": 4.939652216040434,
+   "mediana_P": 4.617157502904857,
+   "d_tipificada": 0.006345096584468309,
+   "p_holm_todos": 1.0
+  },
+  "hueco_medio": {
+   "M>P": 18,
+   "M<P": 12,
+   "n": 30,
+   "p_perm": 0.17079146042697865,
+   "mediana_M": 9.127717391304348,
+   "mediana_P": 8.446775446775447,
+   "d_tipificada": 0.25767824887379864,
+   "p_holm_todos": 1.0
+  },
+  "inversiones": {
+   "M>P": 16,
+   "M<P": 13,
+   "n": 30,
+   "p_perm": 0.33763311834408277,
+   "mediana_M": 0.25,
+   "mediana_P": 0.2578125,
+   "d_tipificada": 0.17666099298909332,
+   "p_holm_todos": 1.0
+  },
+  "mel_disonancia_en_pulso": {
+   "M>P": 25,
+   "M<P": 4,
+   "n": 30,
+   "p_perm": 4.999750012499375e-05,
+   "mediana_M": 0.3188405797101449,
+   "mediana_P": 0.1837719298245614,
+   "d_tipificada": 1.0489162896490785,
+   "p_holm_todos": 0.002999850007499625
+  },
+  "mel_notas_acorde": {
+   "M>P": 5,
+   "M<P": 24,
+   "n": 30,
+   "p_perm": 4.999750012499375e-05,
+   "mediana_M": 0.6736565034344175,
+   "mediana_P": 0.8100345799180328,
+   "d_tipificada": -0.8584492729304027,
+   "p_holm_todos": 0.002999850007499625
+  },
+  "mv_contrario": {
+   "M>P": 15,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.3869806509674516,
+   "mediana_M": 0.2245564892623716,
+   "mediana_P": 0.23065476190476192,
+   "d_tipificada": 0.15995299297020638,
+   "p_holm_todos": 1.0
+  },
+  "mv_directo": {
+   "M>P": 19,
+   "M<P": 11,
+   "n": 30,
+   "p_perm": 0.13549322533873306,
+   "mediana_M": 0.21218487394957983,
+   "mediana_P": 0.18776709401709402,
+   "d_tipificada": 0.2800565846514434,
+   "p_holm_todos": 1.0
+  },
+  "mv_oblicuo": {
+   "M>P": 9,
+   "M<P": 21,
+   "n": 30,
+   "p_perm": 0.0759462026898655,
+   "mediana_M": 0.543186895011169,
+   "mediana_P": 0.586336530982629,
+   "d_tipificada": -0.33522889257076954,
+   "p_holm_todos": 1.0
+  },
+  "pedal": {
+   "M>P": 11,
+   "M<P": 3,
+   "n": 30,
+   "p_perm": 0.020998950052497377,
+   "mediana_M": 0.0,
+   "mediana_P": 0.0,
+   "d_tipificada": 0.43825655727118307,
+   "p_holm_todos": 0.9239538023098846
+  },
+  "rearmonizacion": {
+   "M>P": 5,
+   "M<P": 20,
+   "n": 29,
+   "p_perm": 0.0032998350082495873,
+   "mediana_M": 0.1875,
+   "mediana_P": 0.6363636363636364,
+   "d_tipificada": -0.5963989053951907,
+   "p_holm_todos": 0.16169191540422978
+  },
+  "voc_V": {
+   "M>P": 13,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.9938503074846258,
+   "mediana_M": 0.23721227621483376,
+   "mediana_P": 0.24366110080395795,
+   "d_tipificada": 0.0014717948846814852,
+   "p_holm_todos": 1.0
+  },
+  "voc_cromaticos": {
+   "M>P": 16,
+   "M<P": 4,
+   "n": 30,
+   "p_perm": 0.00279986000699965,
+   "mediana_M": 0.029411764705882353,
+   "mediana_P": 0.0,
+   "d_tipificada": 0.487256744349188,
+   "p_holm_todos": 0.1399930003499825
+  },
+  "voc_diatonicos_sec": {
+   "M>P": 11,
+   "M<P": 16,
+   "n": 30,
+   "p_perm": 0.9657517124143793,
+   "mediana_M": 0.16927083333333331,
+   "mediana_P": 0.1909722222222222,
+   "d_tipificada": 0.00781089259188048,
+   "p_holm_todos": 1.0
+  },
+  "voc_dom_secundarias": {
+   "M>P": 11,
+   "M<P": 15,
+   "n": 30,
+   "p_perm": 0.15869206539673017,
+   "mediana_M": 0.10615808823529412,
+   "mediana_P": 0.12731481481481483,
+   "d_tipificada": -0.26583794899878616,
+   "p_holm_todos": 1.0
+  },
+  "voc_entropia": {
+   "M>P": 14,
+   "M<P": 16,
+   "n": 30,
+   "p_perm": 0.6923653817309134,
+   "mediana_M": 2.833207613532121,
+   "mediana_P": 2.82828528564913,
+   "d_tipificada": -0.07309315483674336,
+   "p_holm_todos": 1.0
+  },
+  "voc_primarios": {
+   "M>P": 14,
+   "M<P": 14,
+   "n": 30,
+   "p_perm": 0.8183090845457727,
+   "mediana_M": 0.6568627450980392,
+   "mediana_P": 0.6328125,
+   "d_tipificada": -0.04242002508815265,
+   "p_holm_todos": 1.0
+  },
+  "voc_septimas": {
+   "M>P": 12,
+   "M<P": 17,
+   "n": 30,
+   "p_perm": 0.05689715514224289,
+   "mediana_M": 0.3077651515151515,
+   "mediana_P": 0.3521462639109698,
+   "d_tipificada": -0.3622940877072314,
+   "p_holm_todos": 1.0
+  },
+  "voc_tonica": {
+   "M>P": 18,
+   "M<P": 11,
+   "n": 30,
+   "p_perm": 0.1431928403579821,
+   "mediana_M": 0.3250300120048019,
+   "mediana_P": 0.3180147058823529,
+   "d_tipificada": 0.27646711925873313,
+   "p_holm_todos": 1.0
+  },
+  "voces_acomp": {
+   "M>P": 9,
+   "M<P": 21,
+   "n": 30,
+   "p_perm": 0.042197890105494726,
+   "mediana_M": 2.470950379709504,
+   "mediana_P": 2.7227784730913642,
+   "d_tipificada": -0.3878732806697773,
+   "p_holm_todos": 1.0
+  }
+ },
+ "condicional": {
+  "todos": {
+   "1.0": 0.9666666666666667,
+   "3.0": 0.9666666666666667,
+   "10.0": 0.9666666666666667
+  },
+  "H1–H12": {
+   "1.0": 0.9333333333333333,
+   "3.0": 0.9,
+   "10.0": 0.9333333333333333
+  },
+  "armonía": {
+   "1.0": 0.9333333333333333,
+   "3.0": 0.9333333333333333,
+   "10.0": 0.9333333333333333
+  },
+  "bajo": {
+   "1.0": 0.8,
+   "3.0": 0.8666666666666667,
+   "10.0": 0.9
+  },
+  "capas": {
+   "1.0": 0.9,
+   "3.0": 0.8666666666666667,
+   "10.0": 0.8666666666666667
+  },
+  "registro": {
+   "1.0": 0.8333333333333334,
+   "3.0": 0.9,
+   "10.0": 0.9
+  },
+  "sin registro": {
+   "1.0": 0.9333333333333333,
+   "3.0": 0.9333333333333333,
+   "10.0": 0.9333333333333333
+  },
+  "armonía + bajo": {
+   "1.0": 0.9,
+   "3.0": 0.9333333333333333,
+   "10.0": 0.9333333333333333
+  },
+  "mejor_rasgo": {
+   "precision": 0.9166666666666666,
+   "elegidos": [
+    "espacio_sobre_bajo"
+   ]
+  },
+  "permutacion": {
+   "todos": {
+    "obs": 0.9666666666666667,
+    "p": 0.0033222591362126247,
+    "nula_p95": 0.6666666666666666
+   },
+   "sin registro": {
+    "obs": 0.9333333333333333,
+    "p": 0.0033222591362126247,
+    "nula_p95": 0.6683333333333337
+   },
+   "armonía": {
+    "obs": 0.9333333333333333,
+    "p": 0.0033222591362126247,
+    "nula_p95": 0.7
+   },
+   "capas": {
+    "obs": 0.8666666666666667,
+    "p": 0.0033222591362126247,
+    "nula_p95": 0.6666666666666666
+   },
+   "mejor_rasgo": {
+    "obs": 0.9166666666666666,
+    "p": 0.0033222591362126247,
+    "nula_p95": 0.7833333333333333
+   }
+  },
+  "pesos": {
+   "acomp_repite_con_melodia": 0.5098571229356745,
+   "acomp_cromatico": 0.4078269320125982,
+   "mel_disonancia_en_pulso": 0.3987565413208756,
+   "acomp_bajo_a_melodia": -0.384506444827083,
+   "acomp_notas_acorde": -0.3700498406375756,
+   "espacio_sobre_bajo": -0.36126188134726284,
+   "mel_notas_acorde": -0.2702678218130039,
+   "cad_autentica": 0.20826021966815275,
+   "bajo_repite_pulso": 0.20797377701913186,
+   "acomp_ambito": -0.19882290398994845,
+   "rearmonizacion": -0.1829770780280779,
+   "bajo_cuartas_quintas": 0.18016088817739043,
+   "voc_tonica": 0.1792203284714544,
+   "pedal": 0.17148416815030842,
+   "inversiones": 0.1675183697136048,
+   "comp_coinciden": -0.1594456346017206,
+   "mv_oblicuo": -0.14350391498087114,
+   "voc_cromaticos": 0.13811840974931064,
+   "decimas_paralelas": 0.1380500732841193,
+   "cad_semicadencia": -0.13172968751049358,
+   "voc_septimas": -0.12339318703811948,
+   "comp_phi": -0.12047889058269051,
+   "bajo_cromatico": 0.11825463037705547,
+   "hueco_medio": 0.1159899081143568,
+   "cad_otra": -0.11483852152799792,
+   "bajo_grados": 0.11089064985551945,
+   "mv_contrario": 0.11017020000461307,
+   "hr_distintos_compas": 0.10802684622843943,
+   "comp_rellena": -0.10613198423701319,
+   "comp_corr_pulso": -0.10471218327001837,
+   "bajo_contramelodia": 0.09656580210888864,
+   "bajo_octavas": 0.09232514569330284,
+   "fig_dominante": -0.08550179740802535,
+   "bajo_ataques_propios": -0.08158570857384075,
+   "mv_directo": 0.08149208058135299,
+   "hr_lz": -0.08076793839855359,
+   "hr_cv_duracion": 0.0760174487349145,
+   "voc_dom_secundarias": -0.06898446759843904,
+   "cad_preparada": -0.06492530186434128,
+   "corr_intervalos_mel_bajo": 0.0642255420858255,
+   "fig_cambia_en_frase": -0.06389054008106991,
+   "hr_corr_melodia": -0.06262244699003552,
+   "hr_compas_sostenido": 0.056405751826209966,
+   "fig_duracion": -0.043371788227474964,
+   "voc_diatonicos_sec": -0.042932061422153237,
+   "hueco_de": 0.03774338446722026,
+   "dens_bajo": -0.0370600687363621,
+   "bajo_ambito": 0.03323793380897114,
+   "fig_tipos_compas": -0.028560946279235073,
+   "duplica_melodia": -0.02840851598420638,
+   "cad_rota": 0.024871332161127555,
+   "dens_acomp_sobre_mel": -0.02320383431345978,
+   "hr_cambios_compas": 0.02252076304543086,
+   "voc_primarios": 0.021092496120726407,
+   "voc_entropia": 0.020021161036434094,
+   "dens_acomp_notas": 0.011819640096432275,
+   "voc_V": -0.007646669869054658,
+   "cad_plagal": 0.007615746158773819,
+   "voces_acomp": 0.003704598866671922,
+   "dens_acomp_ataques": -0.00010270804590668705
+  },
+  "estabilidad": {
+   "acomp_ambito": 1.0,
+   "acomp_bajo_a_melodia": 1.0,
+   "acomp_cromatico": 1.0,
+   "acomp_notas_acorde": 1.0,
+   "acomp_repite_con_melodia": 1.0,
+   "bajo_ambito": 0.9,
+   "bajo_ataques_propios": 1.0,
+   "bajo_contramelodia": 1.0,
+   "bajo_cromatico": 1.0,
+   "bajo_cuartas_quintas": 1.0,
+   "bajo_grados": 1.0,
+   "bajo_octavas": 1.0,
+   "bajo_repite_pulso": 1.0,
+   "cad_autentica": 1.0,
+   "cad_otra": 0.9666666666666667,
+   "cad_plagal": 0.9333333333333333,
+   "cad_preparada": 0.9666666666666667,
+   "cad_rota": 0.9666666666666667,
+   "cad_semicadencia": 1.0,
+   "comp_coinciden": 1.0,
+   "comp_corr_pulso": 1.0,
+   "comp_phi": 1.0,
+   "comp_rellena": 1.0,
+   "corr_intervalos_mel_bajo": 1.0,
+   "decimas_paralelas": 1.0,
+   "dens_acomp_ataques": 0.4,
+   "dens_acomp_notas": 0.7666666666666667,
+   "dens_acomp_sobre_mel": 0.9666666666666667,
+   "dens_bajo": 1.0,
+   "duplica_melodia": 0.9,
+   "espacio_sobre_bajo": 1.0,
+   "fig_cambia_en_frase": 1.0,
+   "fig_dominante": 1.0,
+   "fig_duracion": 1.0,
+   "fig_tipos_compas": 0.9,
+   "hr_cambios_compas": 0.8666666666666667,
+   "hr_compas_sostenido": 1.0,
+   "hr_corr_melodia": 1.0,
+   "hr_cv_duracion": 1.0,
+   "hr_distintos_compas": 1.0,
+   "hr_lz": 1.0,
+   "hueco_de": 0.9666666666666667,
+   "hueco_medio": 1.0,
+   "inversiones": 1.0,
+   "mel_disonancia_en_pulso": 1.0,
+   "mel_notas_acorde": 1.0,
+   "mv_contrario": 1.0,
+   "mv_directo": 1.0,
+   "mv_oblicuo": 1.0,
+   "pedal": 1.0,
+   "rearmonizacion": 1.0,
+   "voc_V": 0.7333333333333333,
+   "voc_cromaticos": 1.0,
+   "voc_diatonicos_sec": 0.9666666666666667,
+   "voc_dom_secundarias": 1.0,
+   "voc_entropia": 0.9333333333333333,
+   "voc_primarios": 0.9666666666666667,
+   "voc_septimas": 1.0,
+   "voc_tonica": 1.0,
+   "voces_acomp": 0.7
+  },
+  "margen_loo": {
+   "AC01": 4.482013672600814,
+   "AC02": 6.53915281691336,
+   "AC03": -26.29567050337222,
+   "AC04": 7.787619042780721,
+   "AC05": 3.077872498368909,
+   "AC06": 3.8040492075948884,
+   "AC07": 3.1169621548165596,
+   "AC08": 5.233991185231686,
+   "AC09": 3.5791496794475415,
+   "AC10": 2.7794871398470926,
+   "AC11": 7.0078380136693506,
+   "AC12": 2.894945076260837,
+   "AC13": 4.086327924467924,
+   "AC14": 0.39604893657395684,
+   "AC15": 4.165496102409339,
+   "AC16": 1.6046494515727237,
+   "AC17": 4.325527834133535,
+   "AC18": 3.800791699649677,
+   "AC19": 2.1043922276667155,
+   "AC20": 3.079268907453381,
+   "AC21": 5.735049611096836,
+   "AC22": 5.247640030280852,
+   "AC23": 1.5825706658430267,
+   "AC24": 2.4215423027741885,
+   "AC25": 1.5338644173385965,
+   "AC26": 4.382016055893433,
+   "AC27": 2.1750435452582058,
+   "AC28": 0.45500425912595904,
+   "AC29": 2.378534288988192,
+   "AC30": 3.391221555075265
+  }
+ },
+ "subgrupos": {
+  "no reconocida": [
+   14,
+   15
+  ],
+  "lento": [
+   12,
+   13
+  ],
+  "piano": [
+   21,
+   22
+  ],
+  "reconocida": [
+   15,
+   15
+  ],
+  "rapido": [
+   11,
+   11
+  ],
+  "moderado": [
+   6,
+   6
+  ],
+  "cuarteto": [
+   7,
+   7
+  ],
+  "solista-piano": [
+   1,
+   1
+  ]
+ },
+ "corpus_frente_a_pastiches": {
+  "todos": {
+   "auc": 0.9595833333333331,
+   "de": 0.0059662866670652515
+  },
+  "sin registro": {
+   "auc": 0.9391865079365079,
+   "de": 0.009611963871046436
+  },
+  "armonía": {
+   "auc": 0.9026388888888889,
+   "de": 0.01245805825742829
+  },
+  "capas": {
+   "auc": 0.8149206349206348,
+   "de": 0.011488352246487747
+  },
+  "perm_p": 0.009900990099009901,
+  "nula_p95": 0.598881820506567
+ },
+ "nuestras": {
+  "todos": {
+   "mediana_maestros_sin_par": -9.224678425224006,
+   "mediana_maestros_par": -9.00324627684812,
+   "mediana_pastiches": -12.366821509920857,
+   "obras": {
+    "arioso-en-re": {
+     "puntuacion": -9.455628928037457,
+     "n": 1,
+     "maestros_debajo": 0.463768115942029,
+     "pastiches_debajo": 0.9666666666666667
+    },
+    "romanza-en-sol": {
+     "puntuacion": -10.337938858880861,
+     "n": 2,
+     "maestros_debajo": 0.2318840579710145,
+     "pastiches_debajo": 0.9333333333333333
+    },
+    "rondo-brillante": {
+     "puntuacion": -11.090189662802459,
+     "n": 7,
+     "maestros_debajo": 0.12318840579710146,
+     "pastiches_debajo": 0.8333333333333334
+    },
+    "largo-en-do": {
+     "puntuacion": -11.345348140764598,
+     "n": 1,
+     "maestros_debajo": 0.08695652173913043,
+     "pastiches_debajo": 0.7666666666666667
+    },
+    "csardas": {
+     "puntuacion": -11.469938889390011,
+     "n": 5,
+     "maestros_debajo": 0.07246376811594203,
+     "pastiches_debajo": 0.7666666666666667
+    },
+    "humoresque-en-fa": {
+     "puntuacion": -11.808112800105677,
+     "n": 3,
+     "maestros_debajo": 0.050724637681159424,
+     "pastiches_debajo": 0.7
+    },
+    "intermezzo-primera-luz": {
+     "puntuacion": -11.87748611131699,
+     "n": 2,
+     "maestros_debajo": 0.043478260869565216,
+     "pastiches_debajo": 0.6
+    },
+    "romanza-en-vela": {
+     "puntuacion": -12.50641908230037,
+     "n": 3,
+     "maestros_debajo": 0.028985507246376812,
+     "pastiches_debajo": 0.4666666666666667
+    },
+    "lamento-camino-alto": {
+     "puntuacion": -12.59829162775455,
+     "n": 2,
+     "maestros_debajo": 0.028985507246376812,
+     "pastiches_debajo": 0.4666666666666667
+    },
+    "tarantela-en-mi": {
+     "puntuacion": -12.832609106630832,
+     "n": 9,
+     "maestros_debajo": 0.021739130434782608,
+     "pastiches_debajo": 0.36666666666666664
+    }
+   },
+   "maestros_sin_par_sobre_mediana_pastiche": 0.9710144927536232,
+   "auc_sin_par_frente_pastiches": 0.9282608695652174
+  },
+  "sin registro": {
+   "mediana_maestros_sin_par": -8.780220043008857,
+   "mediana_maestros_par": -8.498488563795426,
+   "mediana_pastiches": -11.30680150492271,
+   "obras": {
+    "romanza-en-sol": {
+     "puntuacion": -8.472619033528758,
+     "n": 2,
+     "maestros_debajo": 0.5579710144927537,
+     "pastiches_debajo": 0.9666666666666667
+    },
+    "arioso-en-re": {
+     "puntuacion": -8.757182572310876,
+     "n": 1,
+     "maestros_debajo": 0.5217391304347826,
+     "pastiches_debajo": 0.9666666666666667
+    },
+    "rondo-brillante": {
+     "puntuacion": -9.271187774295228,
+     "n": 7,
+     "maestros_debajo": 0.3333333333333333,
+     "pastiches_debajo": 0.9666666666666667
+    },
+    "humoresque-en-fa": {
+     "puntuacion": -9.463069489947395,
+     "n": 3,
+     "maestros_debajo": 0.2463768115942029,
+     "pastiches_debajo": 0.9333333333333333
+    },
+    "intermezzo-primera-luz": {
+     "puntuacion": -9.526185590193439,
+     "n": 2,
+     "maestros_debajo": 0.2318840579710145,
+     "pastiches_debajo": 0.9333333333333333
+    },
+    "romanza-en-vela": {
+     "puntuacion": -9.726855972557091,
+     "n": 3,
+     "maestros_debajo": 0.21014492753623187,
+     "pastiches_debajo": 0.9
+    },
+    "csardas": {
+     "puntuacion": -9.862230754994943,
+     "n": 5,
+     "maestros_debajo": 0.1956521739130435,
+     "pastiches_debajo": 0.8666666666666667
+    },
+    "largo-en-do": {
+     "puntuacion": -10.13827079473335,
+     "n": 1,
+     "maestros_debajo": 0.17391304347826086,
+     "pastiches_debajo": 0.8
+    },
+    "tarantela-en-mi": {
+     "puntuacion": -10.618656671942606,
+     "n": 9,
+     "maestros_debajo": 0.10869565217391304,
+     "pastiches_debajo": 0.7666666666666667
+    },
+    "lamento-camino-alto": {
+     "puntuacion": -10.915966459197312,
+     "n": 2,
+     "maestros_debajo": 0.057971014492753624,
+     "pastiches_debajo": 0.6333333333333333
+    }
+   },
+   "maestros_sin_par_sobre_mediana_pastiche": 0.9710144927536232,
+   "auc_sin_par_frente_pastiches": 0.914975845410628
+  },
+  "medianas_rasgos": {
+   "maestros (todos)": {
+    "acomp_repite_con_melodia": 0.5,
+    "acomp_cromatico": 0.04100057765575611,
+    "mel_disonancia_en_pulso": 0.25,
+    "acomp_bajo_a_melodia": 19.43792108274867,
+    "acomp_notas_acorde": 0.9474196587459436,
+    "espacio_sobre_bajo": 9.044444444444444,
+    "mel_notas_acorde": 0.724337194741955,
+    "cad_autentica": 0.26136363636363635,
+    "bajo_repite_pulso": 0.31957446808510637,
+    "acomp_ambito": 37.0,
+    "rearmonizacion": 0.2403846153846154,
+    "bajo_cuartas_quintas": 0.23904761904761904,
+    "voc_tonica": 0.3169642857142857,
+    "pedal": 0.0,
+    "inversiones": 0.2916666666666667
+   },
+   "pastiches": {
+    "acomp_repite_con_melodia": 0.0,
+    "acomp_cromatico": 0.02402443891805594,
+    "mel_disonancia_en_pulso": 0.1837719298245614,
+    "acomp_bajo_a_melodia": 25.169950117393757,
+    "acomp_notas_acorde": 0.9930892241173759,
+    "espacio_sobre_bajo": 13.24570707070707,
+    "mel_notas_acorde": 0.8100345799180328,
+    "cad_autentica": 0.25,
+    "bajo_repite_pulso": 0.1278964107223989,
+    "acomp_ambito": 41.0,
+    "rearmonizacion": 0.6363636363636364,
+    "bajo_cuartas_quintas": 0.2071307300509338,
+    "voc_tonica": 0.3180147058823529,
+    "pedal": 0.0,
+    "inversiones": 0.2578125
+   },
+   "nuestras": {
+    "acomp_repite_con_melodia": 0.0,
+    "acomp_cromatico": 0.02622950819672131,
+    "mel_disonancia_en_pulso": 0.24324324324324326,
+    "acomp_bajo_a_melodia": 29.85476314419573,
+    "acomp_notas_acorde": 0.9777777777777777,
+    "espacio_sobre_bajo": 17.087719298245613,
+    "mel_notas_acorde": 0.7395833333333334,
+    "cad_autentica": 0.2,
+    "bajo_repite_pulso": 0.3111111111111111,
+    "acomp_ambito": 53.0,
+    "rearmonizacion": 1.0,
+    "bajo_cuartas_quintas": 0.20588235294117646,
+    "voc_tonica": 0.20833333333333334,
+    "pedal": 0.09375,
+    "inversiones": 0.3125
+   }
+  }
+ }
+}

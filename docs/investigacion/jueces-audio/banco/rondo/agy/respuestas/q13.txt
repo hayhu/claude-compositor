@@ -1,0 +1,57 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve de concierto para violín y piano (~03:35) con sonoridad claramente sintetizada/MIDI. 1) Forma: estructura ternaria ampliada con episodios, cadencia y coda. Sección A brillante y ágil en modo mayor (00:00–00:34), seguida de un episodio contrastante más incisivo hacia la dominante con figuraciones virtuosísticas (00:35–01:08) y una transición cantabile que calma la tensión (01:08–01:22); sección central C en modo menor, lírica y más pausada (01:22–01:45); retransición con figuraciones rápidas secuenciales en ascenso (01:45–01:58) y escalada virtuosística hasta el clímax (01:58–02:27); regreso condensado del tema A en la tonalidad principal (02:27–02:45), que en vez de repetir la exposición se desvía hacia un interludio cadencial lento con dobles cuerdas del violín y un pasaje agudo sostenido tipo trino (02:45–03:03), seguido de un breve recuerdo cantabile fluido (03:03–03:17) y una coda rápida y concluyente (03:17–03:35). 2) Melodía principal: arranca en 00:00 con un motivo saltarín de notas repetidas en staccato seguido de cascadas rápidas; tiene cimas parciales en 00:18–00:25 y 01:04–01:08, y alcanza su cima absoluta en la nota sobreaguda sostenida de 02:14–02:21. 3) Bajo y acompañamiento: el piano lleva un bajo con dirección armónica clara (cadencias definidas, modulaciones y progresiones ascendentes en 01:45–02:14) y cambia de textura según la sección: acordes picados y ligeros en 00:00–00:34, apoyo rítmico más denso en 00:35–01:08, arpegios fluidos y ligados en 01:08–01:45 y 03:03–03:17, acompañamiento casi ausente/puntual durante la cadencia de 02:45–03:03 y acordes enfáticos en la coda (03:17–03:35). 4) Contraste: real y sostenido entre secciones en modo (mayor en 00:00 y 02:27 frente a menor en 01:22), ritmo (semicorcheas picadas frente a notas largas cantabile y pulso libre de cadencia en 02:45), registro (medio-grave en 01:22 y dobles cuerdas en 02:45 frente a registro sobreagudo en 02:14 y 02:56) y textura. 5) Clímax: entre 02:14 y 02:21, preparado en dos etapas desde 01:45 (secuencia armónica ascendente con figuraciones rápidas) y 01:58 (subida virtuosística continua) hasta sostener el agudo culminante antes de descender y resolver en 02:26. Separando composición de producción: la escritura musical está muy bien construida y articulada, pero la producción suena artificial (violín MIDI ligeramente nasal con vibrato mecánico uniforme, piano digital plano y escasa profundidad de sala).",
+    "B": "Es exactamente la misma música y composición que A (~03:35), con idéntica estructura, notas, tonalidad, tempo, fraseo y marcas temporales. 1) Forma: exposición viva en modo mayor (00:00–00:34), episodio brillante con pasajes rápidos (00:35–01:08) y transición cantabile (01:08–01:22), sección central lírica en modo menor (01:22–01:45), retransición ascendente y clímax (01:45–02:27), retorno abreviado del tema principal (02:27–02:45), cadencia lenta de dobles cuerdas con suspensión aguda trémula (02:45–03:03), breve sección cantabile arpegiada (03:03–03:17) y coda rápida final (03:17–03:35). 2) Melodía principal: mismo motivo rítmico picado inicial en 00:00 con desarrollos ágiles y misma cima melódica sobreaguda en 02:14–02:21. 3) Bajo y acompañamiento: mismo piano funcional con bajo direccional que alterna acordes staccato, arpegios fluidos (01:08–01:45, 03:03–03:17) y apoyo escueto en la cadencia (02:45–03:03). 4) Contraste: idéntico contraste estructural de tonalidad, ritmo, registro y textura entre las partes brillantes, el centro menor (01:22–01:45) y el pasaje cadencial (02:45–03:03). 5) Clímax: idéntica preparación secuencial desde 01:45 y escalada desde 01:58 hacia la nota aguda sostenida de 02:14–02:21. Separando composición de producción: presenta la misma calidad compositiva sólida que A y también la misma sonoridad sintetizada/MIDI en violín y piano, sin cambios perceptibles claros en timbre, mezcla ni reverberación."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00-03:35 — No se perciben diferencias audibles claras entre A y B ni en composición (notas, forma, ritmo, tempo) ni en producción (timbre MIDI de violín y piano, dinámica y sala suenan prácticamente idénticos de principio a fin)."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 5,
+      "contraste": 5,
+      "climax": 5,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 5,
+      "contraste": 5,
+      "climax": 5,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00-00:12 — Motivo principal incisivo y reconocible en violín sobre acompañamiento ligero y direccional del piano.",
+      "00:31-00:35 — Articulación cadencial clara con breve respiro antes de abrir el episodio en 00:35.",
+      "01:22-01:45 — Contraste genuino en modo menor, registro más grave, melodía de valores largos y piano arpegiado.",
+      "01:45-02:21 — Preparación progresiva muy bien construida (secuencia rápida ascendente y escalada virtuosística) hacia el clímax agudo sostenido en 02:14-02:21.",
+      "02:27-03:03 — Regreso condensado del tema A seguido de un giro formal muy eficaz: cadencia de dobles cuerdas (02:45) y trino/oscilación aguda suspendida (02:56).",
+      "03:03-03:35 — Breve reminiscencia lírica que enlaza de forma natural con la coda brillante y los acordes finales.",
+      "01:22-02:21 — En producción, las notas largas del violín dejan oír un vibrato uniforme y timbre artificial propio de síntesis MIDI, con dinámica plana."
+    ],
+    "B": [
+      "00:00-00:12 — Mismo tema principal picado y ágil con idéntica armonía y respuesta del piano.",
+      "00:31-00:35 — Misma cadencia y silencio breve previos al episodio de 00:35.",
+      "01:22-01:45 — Mismo contraste en modo menor con línea cantabile en registro medio-grave y arpegios fluidos.",
+      "01:45-02:21 — Misma retransición secuencial y ascenso virtuosístico que desemboca en la cima sostenida de 02:14-02:21.",
+      "02:27-03:03 — Mismo retorno abreviado del tema inicial desviado hacia las dobles cuerdas cadenciales (02:45) y la suspensión aguda (02:56).",
+      "03:03-03:35 — Mismo pasaje cantabile breve seguido de la coda acelerada hasta el cierre acordal.",
+      "01:22-02:21 — En producción, se percibe la misma sonoridad sintetizada de violín y piano digital que en A, limpia pero carente de realismo acústico y matices humanos."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

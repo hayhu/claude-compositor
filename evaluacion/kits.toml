@@ -1,0 +1,380 @@
+# Kits de juicios pareados guardados antes del registro común (evaluacion/juicios.jsonl).
+# `python -m herramientas.juicios recolectar` los lee y rehace la parte histórica del registro.
+#
+# Tipos:
+#   ordenes      carpeta con orden1/, orden2/ (orden1b…) y respuesta*.md; en orden1, A = items[0]
+#                `extra`: respuestas sueltas (respuesta-3.md) con la pieza que era A
+#   ficheros     lista explícita de respuestas con su A y su B
+#   clave-pares  clave.json {"p01/o1": {"A", "B"}} y kits/p01/o1/respuesta.md; `mapa` traduce los ids locales
+#                (los que no están en el mapa son reales: "real:" + prefijo_real + id)
+#   clave-pq     clave.json {"p1": {"orden1": [x, y]}} y p1/orden1/respuesta.md
+#   banco-j2     resultados.json del banco FLIP/STAY (J2)
+#   banco-agy    lote-resultados.json del juez de audio (Antigravity)
+#
+# Ids de pieza: <obra>@<versión>[:<parte>] (lo nuestro), real:<id>, banco:<obra>:<variante>.
+# La versión del Rondó y de «En vela» que se usó como referencia es la final («@final»).
+# Cada identificación se comprobó con la clave del kit, su evaluación y, cuando se pudo, con la huella del montaje
+# (A de orden1 = B de orden2). Ver docs/investigacion/escala-y-ruido.md.
+
+# ---------------------------------------------------------------- Vals del último baile: obras enteras
+
+[[kit]]
+id = "vals/final-v1/frente-rondo"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v1/frente-rondo"
+items = ["vals@v1", "rondo@final"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v1/frente-chopin-op69-2"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v1/frente-chopin-op69-2"
+items = ["vals@v1", "real:chopin-op69-2"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v2/frente-rondo"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v2/frente-rondo"
+items = ["vals@v2", "rondo@final"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v2/frente-brahms-op39-10"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v2/frente-brahms-op39-10"
+items = ["vals@v2", "real:brahms-op39-10"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v3/frente-v2"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v3/frente-v2"
+items = ["vals@v3", "vals@v2"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v3/frente-rondo"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v3/frente-rondo"
+items = ["vals@v3", "rondo@final"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v3/frente-brahms-op39-15"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v3/frente-brahms-op39-15"
+items = ["vals@v3", "real:brahms-op39-15"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v4/frente-v3"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v4/frente-v3"
+items = ["vals@v4", "vals@v3"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v4/frente-rondo"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v4/frente-rondo"
+items = ["vals@v4", "rondo@final"]
+nivel = "obra"
+
+[[kit]]
+id = "vals/final-v4/frente-brahms-op39-15"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v4/frente-brahms-op39-15"
+items = ["vals@v4", "real:brahms-op39-15"]
+nivel = "obra"
+
+# q3: dos juicios más de la v4 frente a Brahms op. 39/15 (p1 con la v4 como A, p2 al revés)
+[[kit]]
+id = "vals/final-v4/q3"
+tipo = "ficheros"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/final-v4/q3"
+nivel = "obra"
+respuestas = [
+  { ruta = "p1/respuesta.md", a = "vals@v4", b = "real:brahms-op39-15", orden = 1 },
+  { ruta = "p2/respuesta.md", a = "real:brahms-op39-15", b = "vals@v4", orden = 2 },
+]
+
+# ---------------------------------------------------------------- Vals: tema, particellas, clímax, B y mapa
+
+[[kit]]
+id = "vals/v1/tema-ab"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/tema-ab"
+items = ["vals@v1:tema-a", "vals@v1:tema-b"]
+nivel = "tema"
+
+[[kit]]
+id = "vals/v1/tema-ac"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/tema-ac"
+items = ["vals@v1:tema-a", "vals@v1:tema-c"]
+nivel = "tema"
+
+[[kit]]
+id = "vals/v1/tema-bc"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/tema-bc"
+items = ["vals@v1:tema-b", "vals@v1:tema-c"]
+nivel = "tema"
+
+[[kit]]
+id = "vals/v1/particella-ac"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/particella-ac"
+items = ["vals@v1:particella-a", "vals@v1:particella-c"]
+nivel = "particella"
+
+[[kit]]
+id = "vals/v1/particella-bc"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/particella-bc"
+items = ["vals@v1:particella-b", "vals@v1:particella-c"]
+nivel = "particella"
+
+[[kit]]
+id = "vals/v3/climax-ronda1"
+tipo = "clave-pq"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/v3-climax/ronda1"
+nivel = "climax"
+mapa = { a = "vals@v3:climax-a", b = "vals@v3:climax-b", c = "vals@v3:climax-c", d = "vals@v3:climax-d" }
+
+[[kit]]
+id = "vals/v3/climax-ronda2"
+tipo = "clave-pq"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/v3-climax/ronda2"
+nivel = "climax"
+mapa = { a = "vals@v3:climax-a", b = "vals@v3:climax-b", c = "vals@v3:climax-c", d = "vals@v3:climax-d" }
+
+[[kit]]
+id = "vals/v4/b-ab"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/v4-b/ab"
+items = ["vals@v4:b-a", "vals@v4:b-b"]
+nivel = "pasaje"
+
+[[kit]]
+id = "vals/v4/b-ac"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/v4-b/ac"
+items = ["vals@v4:b-a", "vals@v4:b-c"]
+nivel = "pasaje"
+
+[[kit]]
+id = "vals/v4/b-bc"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/v4-b/bc"
+items = ["vals@v4:b-b", "vals@v4:b-c"]
+nivel = "pasaje"
+
+[[kit]]
+id = "vals/v4/mapa"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/juicios-j2/v4-mapa"
+items = ["vals@v4:mapa-m1", "vals@v4:mapa-m2"]
+nivel = "particella"
+
+# ---------------------------------------------------------------- Anclas del tema (16 c. frente a temas reales)
+
+[[kit]]
+id = "ancla/vals-v2"
+tipo = "clave-pares"
+carpeta = "docs/investigacion/ancla-tema"
+nivel = "tema"
+prefijo_real = "tema-"
+mapa = { cand-A = "vals@v2:tema-cand-a", cand-B = "vals@v2:tema-cand-b", cand-C = "vals@v2:tema-cand-c", final = "vals@v2:tema-final" }
+
+[[kit]]
+id = "ancla/control"
+tipo = "clave-pares"
+carpeta = "docs/investigacion/ancla-tema/control"
+nivel = "tema"
+prefijo_real = "tema-"
+mapa = { rondo = "rondo@final:tema", tarantela = "tarantela@final:tema", arioso = "arioso@final:tema", vals-a = "vals@v2:tema-final", h0-lb02 = "lb02@h0:tema" }
+
+[[kit]]
+id = "ancla/vals-v3"
+tipo = "clave-pares"
+carpeta = "obras/2026-12-15-vals-del-ultimo-baile/ancla-v3/t1"
+nivel = "tema"
+prefijo_real = "tema-"
+mapa = { vals3-d = "vals@v3:tema-d", vals3-e = "vals@v3:tema-e", vals3-f = "vals@v3:tema-f" }
+
+[[kit]]
+id = "ancla/nocturno-t1"
+tipo = "clave-pares"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/ancla/t1"
+nivel = "tema"
+prefijo_real = "tema-"
+mapa = { noc-a = "nocturno@v1:tema-a", noc-b = "nocturno@v1:tema-b", noc-c = "nocturno@v1:tema-c" }
+
+[[kit]]
+id = "ancla/nocturno-t2"
+tipo = "clave-pares"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/ancla/t2"
+nivel = "tema"
+prefijo_real = "tema-"
+mapa = { noc-b = "nocturno@v1:tema-b", noc-b2 = "nocturno@v1:tema-b2" }
+
+# ---------------------------------------------------------------- Nocturno de las dos orillas
+
+[[kit]]
+id = "nocturno/v1/particellas"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/juicios-j2/particellas"
+items = ["nocturno@v1:particella-a", "nocturno@v1:particella-b"]
+nivel = "particella"
+extra = [{ ruta = "respuesta-3.md", A = "nocturno@v1:particella-a", orden = 3 }]
+
+[[kit]]
+id = "nocturno/v1/climax"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/juicios-j2/climax"
+items = ["nocturno@v1:climax-x", "nocturno@v1:climax-y"]
+nivel = "climax"
+extra = [{ ruta = "respuesta-3.md", A = "nocturno@v1:climax-y", orden = 3 }]
+
+[[kit]]
+id = "nocturno/v1/frente-schumann-op28-2"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/juicios-j2/final-frente-schumann-op28-2"
+items = ["nocturno@v1", "real:schumann-op28-2"]
+nivel = "obra"
+
+[[kit]]
+id = "nocturno/v1/frente-en-vela"
+tipo = "ordenes"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/juicios-j2/final-frente-en-vela"
+items = ["nocturno@v1", "en-vela@final"]
+nivel = "obra"
+
+# Nocturno v2: A y B de cada orden según juicios-v2/clave.json (¡en v2r1-frente-schumann el orden 1 tiene a Schumann
+# como A!). La clave también da el ganador: el cotejo con las respuestas está en docs/investigacion/escala-y-ruido.md.
+[[kit]]
+id = "nocturno/v2/juicios"
+tipo = "ficheros"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/juicios-v2"
+nivel = "obra"
+respuestas = [
+  { ruta = "v2r1-frente-v1/orden1/respuesta.md", a = "nocturno@v2r1", b = "nocturno@v1", orden = 1 },
+  { ruta = "v2r1-frente-v1/orden2/respuesta.md", a = "nocturno@v1", b = "nocturno@v2r1", orden = 2 },
+  { ruta = "v2r1-frente-schumann/orden1/respuesta.md", a = "real:schumann-op28-2", b = "nocturno@v2r1", orden = 1 },
+  { ruta = "v2r1-frente-schumann/orden2/respuesta.md", a = "nocturno@v2r1", b = "real:schumann-op28-2", orden = 2 },
+  { ruta = "final-frente-v1/orden1/respuesta.md", a = "nocturno@v1", b = "nocturno@v2", orden = 1 },
+  { ruta = "final-frente-v1/orden2/respuesta.md", a = "nocturno@v2", b = "nocturno@v1", orden = 2 },
+  { ruta = "final-frente-schumann/orden1/respuesta.md", a = "nocturno@v2", b = "real:schumann-op28-2", orden = 1 },
+  { ruta = "final-frente-schumann/orden2/respuesta.md", a = "real:schumann-op28-2", b = "nocturno@v2", orden = 2 },
+]
+
+[[kit]]
+id = "nocturno/v2/texturas"
+tipo = "ficheros"
+carpeta = "obras/2026-12-15-nocturno-dos-orillas/juicios-v2"
+nivel = "particella"
+respuestas = [
+  { ruta = "textura-a1/orden1/respuesta.md", a = "nocturno@v2:a1-halo", b = "nocturno@v2:a1-contracanto", orden = 1 },
+  { ruta = "textura-a1/orden2/respuesta.md", a = "nocturno@v2:a1-contracanto", b = "nocturno@v2:a1-halo", orden = 2 },
+  { ruta = "textura-b/orden1/respuesta.md", a = "nocturno@v2:b-canta-vc", b = "nocturno@v2:b-canta-piano", orden = 1 },
+  { ruta = "textura-b/orden2/respuesta.md", a = "nocturno@v2:b-canta-piano", b = "nocturno@v2:b-canta-vc", orden = 2 },
+]
+
+# ---------------------------------------------------------------- Scherzo del reloj (montar_j2.py: orden1, A = primero)
+
+[[kit]]
+id = "scherzo/juicios"
+tipo = "ficheros"
+carpeta = "obras/2026-12-15-scherzo-del-reloj/juicios-j2"
+nivel = "obra"
+respuestas = [
+  { ruta = "final-rondo-orden1.md", a = "scherzo@v1", b = "rondo@final", orden = 1 },
+  { ruta = "final-rondo-orden2.md", a = "rondo@final", b = "scherzo@v1", orden = 2 },
+  { ruta = "final2-rondo-orden1.md", a = "scherzo@v2", b = "rondo@final", orden = 1 },
+  { ruta = "final2-rondo-orden2.md", a = "rondo@final", b = "scherzo@v2", orden = 2 },
+  { ruta = "final-op69-orden1.md", a = "scherzo@v1", b = "real:beethoven-op69-2", orden = 1 },
+  { ruta = "final-op69-orden2.md", a = "real:beethoven-op69-2", b = "scherzo@v1", orden = 2 },
+  { ruta = "gate-v2v1-orden1.md", a = "scherzo@v2", b = "scherzo@v1", orden = 1 },
+  { ruta = "gate-v2v1-orden2.md", a = "scherzo@v1", b = "scherzo@v2", orden = 2 },
+  { ruta = "v3-rondo-orden1.md", a = "scherzo@v3", b = "rondo@final", orden = 1 },
+  { ruta = "v3-rondo-orden2.md", a = "rondo@final", b = "scherzo@v3", orden = 2 },
+  { ruta = "v3-rondo-sinplan-orden1.md", a = "scherzo@v3", b = "rondo@final", orden = 1 },
+  { ruta = "v3-rondo-sinplan-orden2.md", a = "rondo@final", b = "scherzo@v3", orden = 2 },
+]
+
+[[kit]]
+id = "scherzo/candidatos"
+tipo = "ficheros"
+carpeta = "obras/2026-12-15-scherzo-del-reloj/juicios-j2"
+nivel = "pasaje"
+respuestas = [
+  { ruta = "tema-cb-orden1.md", a = "scherzo@v1:tema-c", b = "scherzo@v1:tema-b", orden = 1 },
+  { ruta = "tema-cb-orden2.md", a = "scherzo@v1:tema-b", b = "scherzo@v1:tema-c", orden = 2 },
+  { ruta = "climax-ab-orden1.md", a = "scherzo@v1:climax-a", b = "scherzo@v1:climax-b", orden = 1 },
+  { ruta = "climax-ab-orden2.md", a = "scherzo@v1:climax-b", b = "scherzo@v1:climax-a", orden = 2 },
+  { ruta = "climax-ac-orden1.md", a = "scherzo@v1:climax-a", b = "scherzo@v1:climax-c", orden = 1 },
+  { ruta = "climax-ac-orden2.md", a = "scherzo@v1:climax-c", b = "scherzo@v1:climax-a", orden = 2 },
+  { ruta = "costura-ac-orden1.md", a = "scherzo@v1:costura-a", b = "scherzo@v1:costura-c", orden = 1 },
+  { ruta = "costura-ac-orden2.md", a = "scherzo@v1:costura-c", b = "scherzo@v1:costura-a", orden = 2 },
+]
+
+[[kit]]
+id = "scherzo/v3/particella-ab"
+tipo = "ordenes"
+carpeta = "docs/investigacion/metodo-2-1/j2-particellas/ab"
+items = ["scherzo@v3:particella-a", "scherzo@v3:particella-b"]
+nivel = "particella"
+
+[[kit]]
+id = "scherzo/v3/particella-ac"
+tipo = "ordenes"
+carpeta = "docs/investigacion/metodo-2-1/j2-particellas/ac"
+items = ["scherzo@v3:particella-a", "scherzo@v3:particella-c"]
+nivel = "particella"
+
+[[kit]]
+id = "scherzo/v3/particella-bc"
+tipo = "ordenes"
+carpeta = "docs/investigacion/metodo-2-1/j2-particellas/bc"
+items = ["scherzo@v3:particella-b", "scherzo@v3:particella-c"]
+nivel = "particella"
+
+# ---------------------------------------------------------------- Banco FLIP/STAY (respuesta conocida)
+
+[[kit]]
+id = "banco/vals4/j2"
+tipo = "banco-j2"
+carpeta = "docs/investigacion/jueces-audio/banco/vals4/j2"
+obra = "vals4"
+
+[[kit]]
+id = "banco/rondo/j2"
+tipo = "banco-j2"
+carpeta = "docs/investigacion/jueces-audio/banco/rondo/j2"
+obra = "rondo"
+
+[[kit]]
+id = "banco/tarantela/j2"
+tipo = "banco-j2"
+carpeta = "docs/investigacion/jueces-audio/banco/tarantela/j2"
+obra = "tarantela"
+
+[[kit]]
+id = "banco/vals4/agy"
+tipo = "banco-agy"
+carpeta = "docs/investigacion/jueces-audio/banco/vals4/agy"
+obra = "vals4"
+
+[[kit]]
+id = "banco/rondo/agy"
+tipo = "banco-agy"
+carpeta = "docs/investigacion/jueces-audio/banco/rondo/agy"
+obra = "rondo"
+
+[[kit]]
+id = "banco/tarantela/agy"
+tipo = "banco-agy"
+carpeta = "docs/investigacion/jueces-audio/banco/tarantela/agy"
+obra = "tarantela"

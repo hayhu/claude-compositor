@@ -1,0 +1,61 @@
+{
+ "encargo": "lento-chelo",
+ "ronda": "m25-r1",
+ "version": "m25",
+ "kit": "examen/lento-chelo/m25-r1",
+ "carpeta": "tools/kit-examen/40e004c0",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "examen-lento-chelo@m25",
+   "B": "real:viardot-lamento",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "real:viardot-lamento",
+   "B": "examen-lento-chelo@m25",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "examen-lento-chelo@m25",
+   "B": "real:schubert-d772",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "real:schubert-d772",
+   "B": "examen-lento-chelo@m25",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "examen-lento-chelo@m25",
+   "B": "examen-lento-chelo@m24",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "examen-lento-chelo@m24",
+   "B": "examen-lento-chelo@m25",
+   "orden": 2
+  },
+  "p04/o1": {
+   "A": "examen-lento-chelo@m25",
+   "B": "real:muller-siciliano",
+   "orden": 1
+  },
+  "p04/o2": {
+   "A": "real:muller-siciliano",
+   "B": "examen-lento-chelo@m25",
+   "orden": 2
+  },
+  "p05/o1": {
+   "A": "examen-lento-chelo@m25",
+   "B": "real:brahms-op7-3",
+   "orden": 1
+  },
+  "p05/o2": {
+   "A": "real:brahms-op7-3",
+   "B": "examen-lento-chelo@m25",
+   "orden": 2
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "descripcion": {
+    "A": "Pieza breve (~02:40) para violín y piano de carácter virtuosístico neobarroco/romántico en modo menor, con sonido de instrumentos muestreados/sintetizados relativamente cálido y con reverberación de sala. 1) Forma: estructura seccional tipo rondó-concertino: sección A (00:00-00:21), transición rápida (00:22-00:26), sección B lírica contrastante (00:26-00:47), puente rápido de retorno (00:48-00:53), regreso de A' (00:53-01:10) que en lugar de cerrar igual se expande en un episodio/desarrollo virtuosístico (01:10-01:45), interludio lento y expresivo D (01:46-02:14) y coda rápida final (02:15-02:39). Al volver el tema en 00:53 reaparece el gesto inicial casi idéntico (00:53-00:55), pero enseguida deriva hacia figuraciones más densas, secuencias ascendentes y nuevo diálogo rítmico (01:10-01:32). 2) Melodía principal: arranca (00:00-00:03) con una figura enérgica con nota tenida dramática respondida por el piano; se repite (00:04-00:05) y se dispara en semicorcheas rápidas tipo moto perpetuo (00:06-00:10), reiterándose con variación (00:11-00:21) hasta una cima aguda local hacia 00:17-00:18. La melodía lírica de B (00:26-00:47) es cantabile y arqueada, con su cima expresiva en 00:41-00:42; la cima aguda más intensa de toda la obra llega en 01:31-01:32. 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara (no se queda fijo) y el acompañamiento cambia por secciones: acordes rítmicos secos y marcados en A (00:00-00:21), arpegios fluidos y ligados en B (00:26-00:47), impulso rítmico y diálogo en 00:53-01:25, acordes más amplios y enfáticos en 01:26-01:32, arpegios de piano solo cálidos y con pedal de sustain en 01:46-01:57 (que continúan bajo el violín hasta 02:14) y acompañamiento motorizado con acordes martillados finales en 02:15-02:39. 4) Contraste: cambio real de textura, ritmo, registro y color tonal entre las secciones rápidas en menor (00:00, 00:53, 02:15), la sección B más luminosa/mayor y cantabile (00:26-00:47) y el remanso dramático y espacioso iniciado por el piano solo en 01:46-02:14. 5) Clímax: hay un clímax virtuosístico principal en 01:31-01:32 (nota aguda sostenida/trino del violín), preparado desde 01:16 mediante secuencias ascendentes y progresiones acordales de tensión creciente (01:26-01:30) y descargado en una cascada de semicorcheas (01:33-01:45); además, un segundo clímax de tensión dramática contenida en las notas largas del violín (02:06-02:14) que prepara la explosión de la coda final (02:15-02:39).",
+    "B": "Es exactamente la misma música que A —mismas notas, misma forma, mismas duraciones, misma armonía, mismo tempo mecánico y mismas marcas de tiempo—, pero con una producción y síntesis sonora claramente distintas (más seca, delgada y estridente). 1) Forma: idéntica a A: sección A (00:00-00:21), transición (00:22-00:26), sección B lírica (00:26-00:47), puente (00:48-00:53), regreso de A' y desarrollo virtuosístico (00:53-01:45), interludio lento D (01:46-02:14) y coda final (02:15-02:39), con el mismo retorno del motivo en 00:53 y la misma expansión posterior. 2) Melodía principal: exactamente las mismas líneas y cimas que en A (cima local en 00:17-00:18, cima lírica en 00:41-00:42, cima aguda principal en 01:31-01:32 y línea sostenida en 01:58-02:14), aunque el timbre del violín suena más nasal, fino y punzante en el agudo, con un vibrato sintético muy oscilante en las notas largas. 3) Bajo y acompañamiento: idéntico movimiento direccional del bajo y los mismos cambios de escritura por sección, pero en B el piano suena mucho más seco, delgado y percusivo, casi sin pedal de sustain; esto es especialmente notorio en el interludio de piano solo (01:46-01:57), donde los arpegios que en A resuenan ligados aquí suenan cortados y golpeados con ataques mecánicos secos. 4) Contraste: el mismo contraste compositivo de ritmo, registro, tonalidad y textura que en A, algo mermado en calidez y profundidad por la sequedad de la mezcla y la falta de resonancia del piano en 01:46-02:14. 5) Clímax: exactamente los mismos puntos culminantes y preparaciones (subida secuencial desde 01:16, empuje armónico en 01:26-01:30 y pico agudo en 01:31-01:32; tensión sostenida en 02:06-02:14 y cierre acordal enfático en 02:34-02:39), pero con un violín más áspero y acordes finales menos corpulentos."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00-00:21 — Solo cambia la producción/timbre: mismas notas y ritmo exactos, pero B tiene un violín más fino, nasal y seco y un piano más metálico y con menos reverberación que A.",
+    "00:17-00:18 — En el pico agudo del violín, B suena más estridente y penetrante que A.",
+    "00:26-00:47 — En la sección lírica B, A presenta mayor calidez, cuerpo y cohesión de sala; B suena más plano, seco y con vibrato más artificial.",
+    "01:30-01:32 — En el clímax agudo del violín, B resulta más chirriante y estrecho tímbricamente que A.",
+    "01:46-01:57 — Diferencia de producción más llamativa: en el interludio de piano solo, A tiene un piano cálido, resonante y con pedal ligado; B suena muy seco, sin sustain, casi punteado/percusivo con ataques secos en cada nota.",
+    "01:58-02:14 — En las notas largas del violín sobre el piano, B exhibe un vibrato sintético muy pronunciado y mecánico con un timbre más áspero, mientras A integra mejor la línea en la reverberación.",
+    "02:34-02:39 — En los acordes finales, A tiene mayor peso grave y cola acústica; B suena más delgado, plano y seco."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 3,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 3,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00-00:05 — Motivo inicial con nota tenida y respuesta del piano que aporta un gancho claro y reconocible.",
+      "00:26-00:47 — Sección B lírica en carácter más luminoso y arpegiado que introduce contraste genuino de textura, ritmo y melodía.",
+      "00:53-01:10 — Regreso coherente del motivo inicial (00:53) que pronto se transforma hacia un desarrollo virtuosístico en lugar de repetirse sin cambios.",
+      "01:16-01:32 — Preparación secuencial y armónica del clímax principal, culminando en el registro agudo del violín en 01:31-01:32.",
+      "01:46-02:14 — Cambio drástico al piano solo arpegiado con pedal (producción cálida y limpia, aunque aún con aire secuenciado) y entrada cantabile del violín que crea tensión hacia la coda.",
+      "02:15-02:39 — Coda rápida y energética rematada por acordes cadenciales enfáticos (02:34-02:39) que cierran con firmeza, si bien las semicorcheas rápidas resultan algo motorizadas."
+    ],
+    "B": [
+      "00:00-00:21 — Mismo diseño melódico y armónico que A, confirmando que la composición es idéntica pese al timbre más seco y delgado.",
+      "00:26-00:47 — Misma sección B lírica y mismo arco hasta 00:41-00:42, con menor naturalidad tímbrica por la producción.",
+      "00:53-01:32 — Mismo regreso temático, desarrollo rítmico (01:10) y construcción del clímax hacia 01:31-01:32, aunque el agudo del violín suena estridente.",
+      "01:46-01:57 — Mismos arpegios de piano que en A, pero la ausencia de sustain y el ataque percusivo seco delatan una síntesis/producción inferior.",
+      "01:58-02:14 — Misma línea expresiva sostenida y preparación de la coda, empañada en producción por un vibrato sintético muy mecánico.",
+      "02:15-02:39 — Misma coda y cadencia final en acordes con menor cuerpo grave y resonancia que en A."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}

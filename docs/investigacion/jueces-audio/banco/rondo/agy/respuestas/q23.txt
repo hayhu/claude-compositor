@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve de concierto para violín y piano (alrededor de 3:12) con forma muy articulada. 1) Forma: expone un tema principal vivo en modo mayor (00:00–00:30), seguido de un breve episodio entrecortado de acordes y notas sueltas (00:30–00:35) y una continuación brillante y ágil (00:35–01:00); una transición ondulante (01:00–01:12) abre paso a una sección central más lenta y cantabile en modo menor (01:12–01:28), que enlaza con un puente de tensión de figuraciones rápidas oscilantes (01:28–01:44) y secuencias ascendentes hasta el clímax (01:44–02:04). El tema principal regresa en 02:05–02:22 con el mismo carácter vivo pero algo más condensado, da paso a una cadencia de violín solo sin piano (02:22–02:44), un breve puente lírico al reentrar el piano (02:44–02:54) y una coda virtuosística cerrada con dos acordes firmes (~03:10–03:12). 2) Melodía principal: idea rítmica, juguetona y picada en el violín con giros rápidos y saltos; asciende por fases en la exposición y alcanza su gran cima registral y expresiva en 01:56–02:02 (con una segunda cumbre aguda al cierre de la cadencia en 02:40–02:44). 3) Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica y pulso cadencial, nunca estático; el acompañamiento cambia mucho de textura (acordes rítmicos secos al inicio, intervenciones muy espaciadas en 00:30–00:35, acordes tenidos en la sección menor de 01:12–01:28, impulso creciente hacia 01:44–02:02, silencio total en 02:22–02:44 y reentrada suave antes del empuje final). 4) Contraste: real en tonalidad/modo (mayor brillante frente a menor oscuro en 01:12–01:28), ritmo, registro (medio-grave cantado frente a agudos incisivos) y textura (dúo rítmico, acordes sueltos, cantabile acompañado y solo con dobles cuerdas). 5) Clímax: en 01:56–02:02, preparado progresivamente desde la calma menor (01:12) mediante el tejido palpitante (01:28–01:44) y secuencias ascendentes (01:44–01:56) hasta una nota aguda sostenida seguida de descenso y breve pausa en ~02:04. Separando composición y producción: la escritura musical está muy bien estructurada, con temas claros, desarrollo y contraste genuino; en cambio, la producción suena claramente sintética (violín y piano muestreados/MIDI, vibrato mecánico uniforme, agudo algo áspero y poca profundidad acústica de sala), aunque limpia y equilibrada.",
+    "B": "Suena exactamente igual que A tanto en composición como en producción: la misma pieza para violín y piano (~3:12), con idéntica estructura, notas, tempos, articulación y sonoridad sintética. 1) Forma: exposición viva en modo mayor (00:00–00:30), pasaje suelto y espaciado (00:30–00:35), continuación rítmica brillante (00:35–01:00), transición (01:00–01:12), sección central lenta y expresiva en menor (01:12–01:28), subida de tensión con figuración rápida oscilante (01:28–01:44) y secuencias ascendentes al clímax (01:44–02:04), regreso condensado del tema principal (02:05–02:22), cadencia de violín solo con dobles cuerdas y ascenso final al agudo (02:22–02:44), breve puente cantabile (02:44–02:54) y coda brillante cerrada en dos acordes (~03:10–03:12). 2) Melodía principal: mismo motivo ágil y rítmico en el violín, con su cima principal en 01:56–02:02 y remate agudo en 02:40–02:44. 3) Bajo y acompañamiento: misma marcha armónica con dirección en el piano y los mismos cambios de densidad y textura, incluido el silencio completo durante la cadencia (02:22–02:44). 4) Contraste: idéntico contraste de modo, tempo, registro y textura entre el marco virtuosístico mayor, la sección cantabile menor y la cadencia sola. 5) Clímax: mismo clímax preparado en 01:56–02:02 seguido de pausa breve (~02:04) antes de la reexposición. Composición y producción coinciden completamente con A: buena arquitectura compositiva sobre una realización sonora limpia pero artificial/MIDI."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00 — Tema principal vivo y rítmico en modo mayor en el violín sobre acordes secos y con dirección del piano.",
+      "00:30 — Cambio súbito de textura con acordes y notas sueltas espaciadas antes de relanzar la continuación brillante en 00:35.",
+      "01:12 — Contraste claro de modo, tempo y carácter: sección cantabile en modo menor con melodía sostenida en registro medio-grave y acordes más lentos.",
+      "01:28 — Inicio de figuraciones rápidas oscilantes en el violín que construyen tensión progresiva.",
+      "01:44 — Secuencias ascendentes cada vez más intensas preparando la cima.",
+      "01:56 — Clímax principal sobre nota aguda sostenida del violín y armonía llena, seguido de descenso y pausa breve en ~02:04.",
+      "02:05 — Regreso claro y bien preparado del tema inicial, algo más compacto.",
+      "02:22 — Cadencia de violín solo (el piano desaparece) con dobles cuerdas, motivos incisivos repetidos y ascenso rápido hasta una nota aguda tenida en 02:40–02:44.",
+      "02:54 — Arranque de la coda virtuosística rápida hacia los dos acordes concluyentes en ~03:10–03:12."
+    ],
+    "B": [
+      "00:00 — Idéntico tema principal vivo y rítmico en el violín con acompañamiento seco del piano y el mismo timbre sintético.",
+      "00:30 — Mismo pasaje entrecortado de respuestas espaciadas antes del relanzamiento en 00:35.",
+      "01:12 — Misma sección central cantabile en menor, más lenta y oscura, con idéntica articulación y balance.",
+      "01:28 — Mismo pasaje rápido oscilante de acumulación de tensión.",
+      "01:44 — Mismas secuencias ascendentes hacia el punto culminante.",
+      "01:56 — Mismo clímax en nota aguda sostenida, resolución descendente y pausa breve en ~02:04.",
+      "02:05 — Misma reexposición del tema principal.",
+      "02:22 — Misma cadencia de violín solo con dobles cuerdas y nota aguda sostenida en 02:40–02:44.",
+      "02:54 — Misma coda brillante hasta los dos acordes finales en ~03:10–03:12."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

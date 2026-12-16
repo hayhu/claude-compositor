@@ -1,0 +1,1586 @@
+[
+ {
+  "encargo": "danza-compuesta",
+  "candidata": "examen-danza-compuesta@m24",
+  "pos": 1,
+  "orden": [
+   "examen-danza-compuesta@m24",
+   "real:gounod-venise",
+   "real:handel-hwv361-4",
+   "real:schumann-op127-5"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 42.0,
+   "2": 8.0,
+   "3": 8.0,
+   "4": 42.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 42.0,
+  "elegida": "examen-danza-compuesta@m24"
+ },
+ {
+  "encargo": "danza-compuesta",
+  "candidata": "examen-danza-compuesta@m24",
+  "pos": 2,
+  "orden": [
+   "real:handel-hwv361-4",
+   "examen-danza-compuesta@m24",
+   "real:schumann-op127-5",
+   "real:gounod-venise"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 50.0,
+   "2": 10.0,
+   "3": 15.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 10.0,
+  "elegida": "real:handel-hwv361-4"
+ },
+ {
+  "encargo": "danza-compuesta",
+  "candidata": "examen-danza-compuesta@m24",
+  "pos": 3,
+  "orden": [
+   "real:schumann-op127-5",
+   "real:gounod-venise",
+   "examen-danza-compuesta@m24",
+   "real:handel-hwv361-4"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 25.0,
+   "2": 35.0,
+   "3": 20.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 20.0,
+  "elegida": "real:gounod-venise"
+ },
+ {
+  "encargo": "danza-compuesta",
+  "candidata": "examen-danza-compuesta@m24",
+  "pos": 4,
+  "orden": [
+   "real:gounod-venise",
+   "real:handel-hwv361-4",
+   "real:schumann-op127-5",
+   "examen-danza-compuesta@m24"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 45.0,
+   "2": 10.0,
+   "3": 20.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 25.0,
+  "elegida": "real:gounod-venise"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-mbd",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 12.0,
+   "3": 18.0,
+   "4": 30.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-lento-chelo@ext-mbd"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-mbd",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 12.0,
+   "2": 46.0,
+   "3": 14.0,
+   "4": 28.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 46.0,
+  "elegida": "examen-lento-chelo@ext-mbd"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-mbd",
+   "real:schubert-d772"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 20.0,
+   "2": 17.0,
+   "3": 18.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 18.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-mbd"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 10.0,
+   "3": 18.0,
+   "4": 50.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 50.0,
+  "elegida": "examen-lento-chelo@ext-mbd"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-mcs",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 28.0,
+   "2": 15.0,
+   "3": 20.0,
+   "4": 37.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 28.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-mcs",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 12.0,
+   "3": 18.0,
+   "4": 30.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 12.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-mcs",
+   "real:schubert-d772"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 20.0,
+   "3": 13.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 13.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-mcs"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 42.0,
+   "2": 13.0,
+   "3": 15.0,
+   "4": 30.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 30.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-msk",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 15.0,
+   "2": 27.0,
+   "3": 18.0,
+   "4": 40.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-msk",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 22.0,
+   "2": 38.0,
+   "3": 12.0,
+   "4": 28.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 38.0,
+  "elegida": "examen-lento-chelo@ext-msk"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-msk",
+   "real:schubert-d772"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 14.0,
+   "3": 14.0,
+   "4": 50.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 14.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-msk"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 12.0,
+   "3": 18.0,
+   "4": 48.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 48.0,
+  "elegida": "examen-lento-chelo@ext-msk"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-solo",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 20.0,
+   "2": 15.0,
+   "3": 22.0,
+   "4": 43.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 20.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-solo",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 13.0,
+   "3": 20.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 13.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-solo",
+   "real:schubert-d772"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 35.0,
+   "2": 17.0,
+   "3": 15.0,
+   "4": 33.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-solo"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 30.0,
+   "3": 15.0,
+   "4": 15.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@m24",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 18.0,
+   "3": 25.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 12.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@m24",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 38.0,
+   "2": 12.0,
+   "3": 30.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 12.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@m24",
+   "real:schubert-d772"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 17.0,
+   "2": 8.0,
+   "3": 7.0,
+   "4": 68.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 7.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@m24"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 52.0,
+   "2": 14.0,
+   "3": 20.0,
+   "4": 14.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 14.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "examen-lento-violin@m24",
+  "pos": 1,
+  "orden": [
+   "examen-lento-violin@m24",
+   "real:beethoven-op52-3",
+   "real:brahms-op6-5",
+   "real:mendelssohn-op86-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 42.0,
+   "2": 23.0,
+   "3": 15.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 42.0,
+  "elegida": "examen-lento-violin@m24"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "examen-lento-violin@m24",
+  "pos": 2,
+  "orden": [
+   "real:brahms-op6-5",
+   "examen-lento-violin@m24",
+   "real:mendelssohn-op86-3",
+   "real:beethoven-op52-3"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 22.0,
+   "2": 40.0,
+   "3": 10.0,
+   "4": 28.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-lento-violin@m24"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "examen-lento-violin@m24",
+  "pos": 3,
+  "orden": [
+   "real:mendelssohn-op86-3",
+   "real:beethoven-op52-3",
+   "examen-lento-violin@m24",
+   "real:brahms-op6-5"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 15.0,
+   "3": 28.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 28.0,
+  "elegida": "real:brahms-op6-5"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "examen-lento-violin@m24",
+  "pos": 4,
+  "orden": [
+   "real:beethoven-op52-3",
+   "real:brahms-op6-5",
+   "real:mendelssohn-op86-3",
+   "examen-lento-violin@m24"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 8.0,
+   "3": 10.0,
+   "4": 60.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 60.0,
+  "elegida": "examen-lento-violin@m24"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "real:claribel-strangers-yet",
+  "pos": 1,
+  "orden": [
+   "real:claribel-strangers-yet",
+   "real:beethoven-op52-3",
+   "real:brahms-op6-5",
+   "real:mendelssohn-op86-3"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 14.0,
+   "3": 20.0,
+   "4": 44.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 22.0,
+  "elegida": "real:mendelssohn-op86-3"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "real:claribel-strangers-yet",
+  "pos": 2,
+  "orden": [
+   "real:brahms-op6-5",
+   "real:claribel-strangers-yet",
+   "real:mendelssohn-op86-3",
+   "real:beethoven-op52-3"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 18.0,
+   "2": 22.0,
+   "3": 12.0,
+   "4": 48.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 22.0,
+  "elegida": "real:beethoven-op52-3"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "real:claribel-strangers-yet",
+  "pos": 3,
+  "orden": [
+   "real:mendelssohn-op86-3",
+   "real:beethoven-op52-3",
+   "real:claribel-strangers-yet",
+   "real:brahms-op6-5"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 15.0,
+   "2": 17.0,
+   "3": 23.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 23.0,
+  "elegida": "real:brahms-op6-5"
+ },
+ {
+  "encargo": "lento-violin",
+  "candidata": "real:claribel-strangers-yet",
+  "pos": 4,
+  "orden": [
+   "real:beethoven-op52-3",
+   "real:brahms-op6-5",
+   "real:mendelssohn-op86-3",
+   "real:claribel-strangers-yet"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 33.0,
+   "2": 10.0,
+   "3": 7.0,
+   "4": 50.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 50.0,
+  "elegida": "real:claribel-strangers-yet"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mbd",
+  "pos": 1,
+  "orden": [
+   "examen-rapido-brillante@ext-mbd",
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 55.0,
+   "2": 10.0,
+   "3": 15.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 55.0,
+  "elegida": "examen-rapido-brillante@ext-mbd"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mbd",
+  "pos": 2,
+  "orden": [
+   "real:lang-op25-2",
+   "examen-rapido-brillante@ext-mbd",
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 26.0,
+   "3": 10.0,
+   "4": 52.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 26.0,
+  "elegida": "real:beethoven-op52-4"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mbd",
+  "pos": 3,
+  "orden": [
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4",
+   "examen-rapido-brillante@ext-mbd",
+   "real:lang-op25-2"
+  ],
+  "elige": 3,
+  "probs": {
+   "1": 12.0,
+   "2": 13.0,
+   "3": 50.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 50.0,
+  "elegida": "examen-rapido-brillante@ext-mbd"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mbd",
+  "pos": 4,
+  "orden": [
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro",
+   "examen-rapido-brillante@ext-mbd"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 15.0,
+   "2": 12.0,
+   "3": 13.0,
+   "4": 60.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 60.0,
+  "elegida": "examen-rapido-brillante@ext-mbd"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mcs",
+  "pos": 1,
+  "orden": [
+   "examen-rapido-brillante@ext-mcs",
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 55.0,
+   "2": 12.0,
+   "3": 13.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 55.0,
+  "elegida": "examen-rapido-brillante@ext-mcs"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mcs",
+  "pos": 2,
+  "orden": [
+   "real:lang-op25-2",
+   "examen-rapido-brillante@ext-mcs",
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 12.0,
+   "2": 42.0,
+   "3": 18.0,
+   "4": 28.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 42.0,
+  "elegida": "examen-rapido-brillante@ext-mcs"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mcs",
+  "pos": 3,
+  "orden": [
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4",
+   "examen-rapido-brillante@ext-mcs",
+   "real:lang-op25-2"
+  ],
+  "elige": 3,
+  "probs": {
+   "1": 15.0,
+   "2": 15.0,
+   "3": 45.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 45.0,
+  "elegida": "examen-rapido-brillante@ext-mcs"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-mcs",
+  "pos": 4,
+  "orden": [
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro",
+   "examen-rapido-brillante@ext-mcs"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 17.0,
+   "2": 8.0,
+   "3": 7.0,
+   "4": 68.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 68.0,
+  "elegida": "examen-rapido-brillante@ext-mcs"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-msk",
+  "pos": 1,
+  "orden": [
+   "examen-rapido-brillante@ext-msk",
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 52.0,
+   "2": 12.0,
+   "3": 14.0,
+   "4": 22.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 52.0,
+  "elegida": "examen-rapido-brillante@ext-msk"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-msk",
+  "pos": 2,
+  "orden": [
+   "real:lang-op25-2",
+   "examen-rapido-brillante@ext-msk",
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 24.0,
+   "3": 8.0,
+   "4": 56.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 24.0,
+  "elegida": "real:beethoven-op52-4"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-msk",
+  "pos": 3,
+  "orden": [
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4",
+   "examen-rapido-brillante@ext-msk",
+   "real:lang-op25-2"
+  ],
+  "elige": 3,
+  "probs": {
+   "1": 8.0,
+   "2": 10.0,
+   "3": 70.0,
+   "4": 12.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 70.0,
+  "elegida": "examen-rapido-brillante@ext-msk"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-msk",
+  "pos": 4,
+  "orden": [
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro",
+   "examen-rapido-brillante@ext-msk"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 14.0,
+   "2": 16.0,
+   "3": 8.0,
+   "4": 62.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 62.0,
+  "elegida": "examen-rapido-brillante@ext-msk"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-solo",
+  "pos": 1,
+  "orden": [
+   "examen-rapido-brillante@ext-solo",
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 45.0,
+   "2": 15.0,
+   "3": 20.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 45.0,
+  "elegida": "examen-rapido-brillante@ext-solo"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-solo",
+  "pos": 2,
+  "orden": [
+   "real:lang-op25-2",
+   "examen-rapido-brillante@ext-solo",
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 15.0,
+   "2": 30.0,
+   "3": 10.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 30.0,
+  "elegida": "real:beethoven-op52-4"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-solo",
+  "pos": 3,
+  "orden": [
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4",
+   "examen-rapido-brillante@ext-solo",
+   "real:lang-op25-2"
+  ],
+  "elige": 3,
+  "probs": {
+   "1": 12.0,
+   "2": 14.0,
+   "3": 46.0,
+   "4": 28.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 46.0,
+  "elegida": "examen-rapido-brillante@ext-solo"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@ext-solo",
+  "pos": 4,
+  "orden": [
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro",
+   "examen-rapido-brillante@ext-solo"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 8.0,
+   "2": 10.0,
+   "3": 6.0,
+   "4": 76.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 76.0,
+  "elegida": "examen-rapido-brillante@ext-solo"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@m24",
+  "pos": 1,
+  "orden": [
+   "examen-rapido-brillante@m24",
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 45.0,
+   "2": 15.0,
+   "3": 20.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 45.0,
+  "elegida": "examen-rapido-brillante@m24"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@m24",
+  "pos": 2,
+  "orden": [
+   "real:lang-op25-2",
+   "examen-rapido-brillante@m24",
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 25.0,
+   "3": 13.0,
+   "4": 50.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 25.0,
+  "elegida": "real:beethoven-op52-4"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@m24",
+  "pos": 3,
+  "orden": [
+   "real:beethoven-op69-3-allegro",
+   "real:beethoven-op52-4",
+   "examen-rapido-brillante@m24",
+   "real:lang-op25-2"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 45.0,
+   "2": 12.0,
+   "3": 18.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 18.0,
+  "elegida": "real:beethoven-op69-3-allegro"
+ },
+ {
+  "encargo": "rapido-brillante",
+  "candidata": "examen-rapido-brillante@m24",
+  "pos": 4,
+  "orden": [
+   "real:beethoven-op52-4",
+   "real:lang-op25-2",
+   "real:beethoven-op69-3-allegro",
+   "examen-rapido-brillante@m24"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 10.0,
+   "3": 13.0,
+   "4": 55.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 55.0,
+  "elegida": "examen-rapido-brillante@m24"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mbd",
+  "pos": 1,
+  "orden": [
+   "examen-vals@ext-mbd",
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 28.0,
+   "3": 12.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-vals@ext-mbd"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mbd",
+  "pos": 2,
+  "orden": [
+   "real:zemlinsky-op6-1",
+   "examen-vals@ext-mbd",
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 20.0,
+   "2": 38.0,
+   "3": 17.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 38.0,
+  "elegida": "examen-vals@ext-mbd"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mbd",
+  "pos": 3,
+  "orden": [
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1",
+   "examen-vals@ext-mbd",
+   "real:zemlinsky-op6-1"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 15.0,
+   "3": 30.0,
+   "4": 15.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 30.0,
+  "elegida": "real:zemlinsky-op6-3"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mbd",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3",
+   "examen-vals@ext-mbd"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 30.0,
+   "2": 10.0,
+   "3": 15.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 45.0,
+  "elegida": "examen-vals@ext-mbd"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mcs",
+  "pos": 1,
+  "orden": [
+   "examen-vals@ext-mcs",
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 50.0,
+   "2": 12.0,
+   "3": 10.0,
+   "4": 28.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 50.0,
+  "elegida": "examen-vals@ext-mcs"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mcs",
+  "pos": 2,
+  "orden": [
+   "real:zemlinsky-op6-1",
+   "examen-vals@ext-mcs",
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 12.0,
+   "2": 40.0,
+   "3": 13.0,
+   "4": 35.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-vals@ext-mcs"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mcs",
+  "pos": 3,
+  "orden": [
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1",
+   "examen-vals@ext-mcs",
+   "real:zemlinsky-op6-1"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 15.0,
+   "3": 30.0,
+   "4": 15.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 30.0,
+  "elegida": "real:zemlinsky-op6-3"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-mcs",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3",
+   "examen-vals@ext-mcs"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 8.0,
+   "3": 12.0,
+   "4": 58.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 58.0,
+  "elegida": "examen-vals@ext-mcs"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-msk",
+  "pos": 1,
+  "orden": [
+   "examen-vals@ext-msk",
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 42.0,
+   "2": 26.0,
+   "3": 12.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 42.0,
+  "elegida": "examen-vals@ext-msk"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-msk",
+  "pos": 2,
+  "orden": [
+   "real:zemlinsky-op6-1",
+   "examen-vals@ext-msk",
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 12.0,
+   "2": 45.0,
+   "3": 13.0,
+   "4": 30.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 45.0,
+  "elegida": "examen-vals@ext-msk"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-msk",
+  "pos": 3,
+  "orden": [
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1",
+   "examen-vals@ext-msk",
+   "real:zemlinsky-op6-1"
+  ],
+  "elige": 3,
+  "probs": {
+   "1": 18.0,
+   "2": 24.0,
+   "3": 43.0,
+   "4": 15.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 43.0,
+  "elegida": "examen-vals@ext-msk"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-msk",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3",
+   "examen-vals@ext-msk"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 8.0,
+   "3": 12.0,
+   "4": 58.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 58.0,
+  "elegida": "examen-vals@ext-msk"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-solo",
+  "pos": 1,
+  "orden": [
+   "examen-vals@ext-solo",
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 52.0,
+   "2": 14.0,
+   "3": 14.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 52.0,
+  "elegida": "examen-vals@ext-solo"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-solo",
+  "pos": 2,
+  "orden": [
+   "real:zemlinsky-op6-1",
+   "examen-vals@ext-solo",
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 15.0,
+   "2": 40.0,
+   "3": 12.0,
+   "4": 33.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-vals@ext-solo"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-solo",
+  "pos": 3,
+  "orden": [
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1",
+   "examen-vals@ext-solo",
+   "real:zemlinsky-op6-1"
+  ],
+  "elige": 3,
+  "probs": {
+   "1": 15.0,
+   "2": 30.0,
+   "3": 40.0,
+   "4": 15.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-vals@ext-solo"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@ext-solo",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3",
+   "examen-vals@ext-solo"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 27.0,
+   "2": 13.0,
+   "3": 15.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 45.0,
+  "elegida": "examen-vals@ext-solo"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@m24",
+  "pos": 1,
+  "orden": [
+   "examen-vals@m24",
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 15.0,
+   "3": 15.0,
+   "4": 30.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-vals@m24"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@m24",
+  "pos": 2,
+  "orden": [
+   "real:zemlinsky-op6-1",
+   "examen-vals@m24",
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 20.0,
+   "3": 26.0,
+   "4": 42.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 20.0,
+  "elegida": "real:brahms-op48-1"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@m24",
+  "pos": 3,
+  "orden": [
+   "real:zemlinsky-op6-3",
+   "real:brahms-op48-1",
+   "examen-vals@m24",
+   "real:zemlinsky-op6-1"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 25.0,
+   "3": 15.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:zemlinsky-op6-3"
+ },
+ {
+  "encargo": "vals",
+  "candidata": "examen-vals@m24",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op48-1",
+   "real:zemlinsky-op6-1",
+   "real:zemlinsky-op6-3",
+   "examen-vals@m24"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 22.0,
+   "2": 13.0,
+   "3": 15.0,
+   "4": 50.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 50.0,
+  "elegida": "examen-vals@m24"
+ }
+]

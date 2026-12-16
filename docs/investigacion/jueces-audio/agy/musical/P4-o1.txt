@@ -1,0 +1,56 @@
+{
+  "descripcion": {
+    "A": "Pieza breve en compás ternario (aire de vals melancólico) para violín y piano, en modo menor. (1) Forma: introducción de piano solo (00:00–00:05); exposición del tema A en dos frases (00:05–00:13 y 00:13–00:21), seguida de una repetición literal de la primera frase (00:21–00:29) y un puente ascendente modulante (00:29–00:36); sección B contrastante y lírica (00:36–01:11) con retransición ornamentada (01:04–01:11); reexposición literal de ambas frases del tema A (01:11–01:19 y 01:19–01:27) sin cambios significativos al volver; sección climática en modo mayor (01:27–01:38); breve episodio rítmico de piano solo (01:38–01:44) y coda conclusiva del violín en mayor (01:44–01:59). (2) Melodía principal: arranca en 00:05 con un motivo suspirante y balanceado que asciende hasta un primer pico expresivo hacia 00:11–00:12, respondido por una segunda frase secuencial ascendente con cima local en 00:18–00:19; su punto más alto absoluto llega mucho después, en la sección climática mayor (01:34–01:37). (3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara (pasos conjuntos y cadencias definidas, nunca estático); el acompañamiento cambia de forma clara entre secciones: acordes rítmicos y articulados en A (00:00–00:36 y 01:11–01:27), arpegios fluidos y ligados en B (00:36–01:11), acordes plenos en el clímax (01:27–01:38) y bloques marcados en el solo de piano (01:38–01:44). (4) Contraste: hay contraste real entre A (menor, rítmico, motivos breves) y B (cambio tonal más cálido, textura arpegiada continua, líneas largas ligadas que bajan al registro grave-medio en 00:46–00:55 y luego se elevan en 00:55–01:04), además del giro luminoso a mayor en 01:27; sin embargo, los primeros 29 segundos permanecen en la misma textura y tonalidad por la repetición literal de 00:21. (5) Clímax: se sitúa en 01:27–01:38 (cima aguda del violín en 01:34–01:37), pero entra de forma algo directa tras la cadencia ordinaria de la reexposición literal (01:27). Composición vs. producción: composición clara y expresiva con repeticiones literales y un solo de piano final (01:38) sin antecedente previo; producción de sonido muestreado/MIDI limpio, balanceado y con reverberación moderada, aunque con vibrato uniforme y articulación algo sintética.",
+    "B": "Misma pieza base y exactamente la misma producción sonora (timbre de violín y piano muestreados, sala y mezcla idénticos) que A, pero en una versión revisada con dos cambios compositivos relevantes que mejoran la forma y el flujo. (1) Forma: introducción de piano solo idéntica (00:00–00:05); exposición del tema A en dos frases (00:05–00:13 y 00:13–00:21); en lugar de repetir la primera frase, entra un interludio rítmico de piano solo en modo mayor contrastante (00:21–00:28) y una breve frase nueva del violín (00:28–00:33) que enlaza con el puente modulante (00:33–00:39); sección B idéntica a la de A (00:39–01:14, con retransición en 01:07–01:14); reexposición del tema A donde la primera frase vuelve igual (01:14–01:22) pero la segunda se modifica con mayor empuje ascendente y un giro ornamental rápido (01:22–01:30) que lanza el clímax; clímax en mayor (01:30–01:40); regreso del episodio rítmico de piano solo (01:40–01:46) y coda final del violín en mayor (01:46–02:01). (2) Melodía principal: misma idea suspirante inicial (00:05–00:13, cima local en 00:11–00:12) y segunda frase ascendente (00:13–00:21, cima en 00:18–00:19), enriquecida por el enlace lírico nuevo de 00:28–00:33 y la variación impulsora de 01:22–01:30 hacia la cima absoluta del violín en 01:36–01:39. (3) Bajo y acompañamiento: el bajo conduce la armonía con dirección clara y variedad; además del cambio de textura entre A (acordes rítmicos), B (arpegios fluidos en 00:39–01:14) y clímax (acordes llenos), el piano adquiere protagonismo solista en dos momentos simétricos (00:21–00:28 y 01:40–01:46) con progresiones de acordes destacados y línea de bajo descendente. (4) Contraste: superior al de A, porque además del contraste entre A, B y el clímax mayor, introduce tempranamente un contraste tonal, rítmico y textural neto en 00:21–00:33 (silencio del violín, piano articulado en mayor y nueva entrada lírica). (5) Clímax: mismo punto culminante en modo mayor (01:30–01:40, pico en 01:36–01:39), pero mejor preparado gracias a la modificación de la segunda frase de la reexposición y al floreo ascendente de 01:27–01:30 que genera impulso directo hacia el registro agudo. Composición vs. producción: la producción es la misma que en A (muestras limpias pero algo sintéticas), mientras que la composición está mejor cohesionada y desarrollada."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:21–00:33 — En A (00:21–00:29) se repite literalmente la primera frase del tema principal en menor; en B se elimina esa repetición y se inserta un interludio rítmico de piano solo en modo mayor (00:21–00:28) seguido de una nueva frase puente ascendente del violín (00:28–00:33).",
+    "01:19–01:30 — En la reexposición de A (01:19–01:27), la segunda frase del tema vuelve literal y cierra antes del clímax; en B (01:22–01:30), esa segunda frase se transforma con mayor dirección y culmina en un giro/impulso ornamental rápido (01:27–01:30) que enlaza y dispara directamente el clímax.",
+    "01:38–01:46 — El pasaje de acordes destacados de piano solo tras el clímax (01:38–01:44 en A; 01:40–01:46 en B) usa el mismo material, pero en B remite estructuralmente al solo de piano de 00:21–00:28, dando simetría formal ausente en A.",
+    "00:33–02:01 — A partir del puente hacia B, los eventos compartidos aparecen unos 2–3 segundos más tarde en B debido a la distinta extensión de la sección de 00:21–00:33; la producción (instrumentos, mezcla y sala) no cambia."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 3,
+      "contraste": 3,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 3
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:05–00:21 — Tema principal claro, cantable y memorable en menor sobre acompañamiento rítmico con bajo direccional.",
+      "00:21–00:29 — Repetición literal de la primera frase que resta frescura e interés en la exposición.",
+      "00:36–01:11 — Sección B con contraste real de tonalidad, textura (arpegios ligados) y registro del violín (descenso cálido en 00:46–00:55 y ascenso expresivo en 00:55–01:04).",
+      "01:11–01:27 — Reexposición completamente literal de las dos frases del tema A, dejando una transición algo yuxtapuesta hacia el clímax.",
+      "01:27–01:38 — Clímax efectivo en modo mayor con cima aguda del violín en 01:34–01:37.",
+      "01:38–01:44 — Interludio rítmico de piano solo llamativo pero sin preparación ni eco previo dentro de la forma."
+    ],
+    "B": [
+      "00:05–00:21 — Mismo tema principal memorable y expresivo en menor.",
+      "00:21–00:33 — El solo rítmico de piano en mayor (00:21–00:28) y la nueva frase puente del violín (00:28–00:33) evitan la repetición literal, aportan contraste real temprano y siembran el gesto que volverá al final.",
+      "00:39–01:14 — Sección B lírica y fluida con buen arco expresivo y retransición ornamentada (01:07–01:14) que prepara naturalmente el regreso.",
+      "01:22–01:30 — Reexposición variada en la segunda frase con giro ascendente rápido (01:27–01:30) que prepara e impulsa el clímax de forma orgánica.",
+      "01:30–01:40 — Clímax en modo mayor ganado y brillante, con cima del violín en 01:36–01:39.",
+      "01:40–02:01 — El episodio de piano solo (01:40–01:46) actúa como rima estructural con 00:21–00:28 antes de la coda serena en mayor."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "B",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

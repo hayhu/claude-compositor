@@ -1,0 +1,41 @@
+{
+ "encargo": "rapido-brillante",
+ "ronda": "ext-mcs-r1",
+ "version": "ext-mcs",
+ "kit": "examen/rapido-brillante/ext-mcs-r1",
+ "carpeta": "tools/kit-examen/8302380f",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "examen-rapido-brillante@m24",
+   "B": "examen-rapido-brillante@ext-mcs",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-rapido-brillante@ext-mcs",
+   "B": "examen-rapido-brillante@m24",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "real:vanhal-op42-1",
+   "B": "examen-rapido-brillante@ext-mcs",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "examen-rapido-brillante@ext-mcs",
+   "B": "real:vanhal-op42-1",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "real:lang-op25-2",
+   "B": "examen-rapido-brillante@ext-mcs",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "examen-rapido-brillante@ext-mcs",
+   "B": "real:lang-op25-2",
+   "orden": 2
+  }
+ }
+}

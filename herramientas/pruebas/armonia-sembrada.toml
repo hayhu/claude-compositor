@@ -1,0 +1,17 @@
+# Plan de armonia-sembrada.ly (prueba de H5): solo lo que usa el analizador.
+[obra]
+titulo = "Armonía sembrada"
+tonalidad = "do mayor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 8
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 8
+tonalidad = "do mayor"
+tension = 3
+melodia = "piano"
+armonia = "I V | I % | IV V | V7 I | V I | I % | ii6 % | CAP:I %"

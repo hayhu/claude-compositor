@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A tiene una forma que se oye. El tema del violín (c. 3–10, el giro fa#–sol–fa#–mi#–fa#) pasa al piano en c. 11–18, con el violín de contracanto en el grave. El clímax se construye con la cabeza del tema sobre el pedal de dominante (c. 27–34, hasta el sol6 ff de c. 32). El tema vuelve en otro registro y con el color napolitano de c. 37, y la coda liquida la cabeza sobre el pedal de tónica (c. 43–50). B nace de un tema casi todo de notas del acorde con caídas de octava (c. 1–16), repite los 16 compases literalmente con todas sus capas (c. 17–32) y mantiene la misma figura de semicorcheas del piano durante los 60 compases. Su mejor música (el ♭VI y el cromatismo de c. 33–44 y la rearmonización cromática de c. 45–48) llega tarde y es breve. En A, lo más débil es el giro del tema, que se usa en exceso, y un final abierto en 5̂ (c. 50).
+Qué la decide: A tiene arco y clímax hechos con el tema y un piano que es socio; B tiene un acompañamiento mecánico y una repetición literal de 16 compases.
+¿Reconoces alguna?: ninguna (B tiene rasgos de transcripción de una obra real, con voces superpuestas y matices erráticos, pero no la identifico)

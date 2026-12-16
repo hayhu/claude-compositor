@@ -1,0 +1,194 @@
+{
+ "E1-men": {
+  "O": {
+   "estructura": 1.21875,
+   "superficie": 6.0625,
+   "reparto": 0.20103092783505155,
+   "imperfectas": 0.5625,
+   "cima_pos": 0.0,
+   "cima_compases": 2.0,
+   "crom_por_pulso": 0.25,
+   "crom_paso": 0.0,
+   "crom_bordadura": 0.0
+  },
+  "X": {
+   "estructura": 0.96875,
+   "superficie": 6.0625,
+   "reparto": 0.15979381443298968,
+   "imperfectas": 0.125,
+   "cima_pos": 0.0,
+   "cima_compases": 2.0,
+   "crom_por_pulso": 0.125,
+   "crom_paso": 0.0,
+   "crom_bordadura": 0.0
+  }
+ },
+ "E1-mae": {
+  "O": {
+   "estructura": 0.25,
+   "superficie": 3.53125,
+   "reparto": 0.07079646017699115,
+   "imperfectas": 0.45161290322580644,
+   "cima_pos": 0.125,
+   "cima_compases": 2.0,
+   "crom_por_pulso": 0.0,
+   "crom_paso": NaN,
+   "crom_bordadura": NaN
+  },
+  "X": {
+   "estructura": 0.34375,
+   "superficie": 3.46875,
+   "reparto": 0.0990990990990991,
+   "imperfectas": 0.3225806451612903,
+   "cima_pos": 0.125,
+   "cima_compases": 2.0,
+   "crom_por_pulso": 0.0,
+   "crom_paso": NaN,
+   "crom_bordadura": NaN
+  }
+ },
+ "E2-men": {
+  "O": {
+   "estructura": 1.3125,
+   "superficie": 3.1458333333333335,
+   "reparto": 0.4172185430463576,
+   "imperfectas": 0.9545454545454546,
+   "cima_pos": 0.5,
+   "cima_compases": 1.3333333333333333,
+   "crom_por_pulso": 0.0625,
+   "crom_paso": 0.3333333333333333,
+   "crom_bordadura": 0.6666666666666666
+  },
+  "X": {
+   "estructura": 1.3125,
+   "superficie": 3.1458333333333335,
+   "reparto": 0.4172185430463576,
+   "imperfectas": 0.9545454545454546,
+   "cima_pos": 0.3333333333333333,
+   "cima_compases": 1.3333333333333333,
+   "crom_por_pulso": 0.0625,
+   "crom_paso": 0.3333333333333333,
+   "crom_bordadura": 0.6666666666666666
+  }
+ },
+ "E2-mae": {
+  "O": {
+   "estructura": 0.15625,
+   "superficie": 2.53125,
+   "reparto": 0.06172839506172839,
+   "imperfectas": 0.16129032258064516,
+   "cima_pos": 0.125,
+   "cima_compases": 1.0,
+   "crom_por_pulso": 0.0,
+   "crom_paso": NaN,
+   "crom_bordadura": NaN
+  },
+  "X": {
+   "estructura": 0.15625,
+   "superficie": 2.53125,
+   "reparto": 0.06172839506172839,
+   "imperfectas": 0.3225806451612903,
+   "cima_pos": 0.75,
+   "cima_compases": 1.0,
+   "crom_por_pulso": 0.03125,
+   "crom_paso": 1.0,
+   "crom_bordadura": 0.0
+  }
+ },
+ "E3-men": {
+  "O": {
+   "estructura": 1.59375,
+   "superficie": 5.25,
+   "reparto": 0.30357142857142855,
+   "imperfectas": 0.6,
+   "cima_pos": 0.03125,
+   "cima_compases": 1.0,
+   "crom_por_pulso": 0.34375,
+   "crom_paso": 0.0,
+   "crom_bordadura": 0.36363636363636365
+  },
+  "X": {
+   "estructura": 1.5625,
+   "superficie": 5.25,
+   "reparto": 0.2976190476190476,
+   "imperfectas": 0.56,
+   "cima_pos": 0.03125,
+   "cima_compases": 1.0,
+   "crom_por_pulso": 0.0625,
+   "crom_paso": 0.0,
+   "crom_bordadura": 1.0
+  }
+ },
+ "E3-mae": {
+  "O": {
+   "estructura": 0.5416666666666666,
+   "superficie": 2.1041666666666665,
+   "reparto": 0.25742574257425743,
+   "imperfectas": 0.4791666666666667,
+   "cima_pos": 0.1875,
+   "cima_compases": 1.0,
+   "crom_por_pulso": 0.0,
+   "crom_paso": NaN,
+   "crom_bordadura": NaN
+  },
+  "X": {
+   "estructura": 0.5625,
+   "superficie": 2.125,
+   "reparto": 0.2647058823529412,
+   "imperfectas": 0.5,
+   "cima_pos": 0.1875,
+   "cima_compases": 1.0,
+   "crom_por_pulso": 0.020833333333333332,
+   "crom_paso": 0.0,
+   "crom_bordadura": 0.0
+  }
+ },
+ "E4-men": {
+  "O": {
+   "estructura": 1.09375,
+   "superficie": 2.8854166666666665,
+   "reparto": 0.37906137184115524,
+   "imperfectas": 0.925531914893617,
+   "cima_pos": 0.90625,
+   "cima_compases": 0.3333333333333333,
+   "crom_por_pulso": 0.09375,
+   "crom_paso": 0.6666666666666666,
+   "crom_bordadura": 0.1111111111111111
+  },
+  "X": {
+   "estructura": 1.0729166666666667,
+   "superficie": 2.8854166666666665,
+   "reparto": 0.3718411552346571,
+   "imperfectas": 0.9042553191489362,
+   "cima_pos": 0.90625,
+   "cima_compases": 0.3333333333333333,
+   "crom_por_pulso": 0.09375,
+   "crom_paso": 0.6666666666666666,
+   "crom_bordadura": 0.1111111111111111
+  }
+ },
+ "E4-mae": {
+  "O": {
+   "estructura": 0.3203125,
+   "superficie": 3.515625,
+   "reparto": 0.09111111111111111,
+   "imperfectas": 0.3870967741935484,
+   "cima_pos": 0.65234375,
+   "cima_compases": 0.5,
+   "crom_por_pulso": 0.046875,
+   "crom_paso": 0.3333333333333333,
+   "crom_bordadura": 0.3333333333333333
+  },
+  "X": {
+   "estructura": 0.328125,
+   "superficie": 3.5,
+   "reparto": 0.09375,
+   "imperfectas": 0.41935483870967744,
+   "cima_pos": 0.65234375,
+   "cima_compases": 0.5,
+   "crom_por_pulso": 0.046875,
+   "crom_paso": 0.3333333333333333,
+   "crom_bordadura": 0.3333333333333333
+  }
+ }
+}

@@ -1,0 +1,162 @@
+[
+ {
+  "cod": "S13",
+  "orden": "kit-invertido",
+  "exp": "E3-men",
+  "rasgo": "cromatismo-de-linea",
+  "dir": "m",
+  "elegido": "O",
+  "a_favor_del_rasgo": true,
+  "confianza": 3
+ },
+ {
+  "cod": "S13",
+  "orden": "kit",
+  "exp": "E3-men",
+  "rasgo": "cromatismo-de-linea",
+  "dir": "m",
+  "elegido": "O",
+  "a_favor_del_rasgo": true,
+  "confianza": 4
+ },
+ {
+  "cod": "S14",
+  "orden": "kit-invertido",
+  "exp": "E1-mae",
+  "rasgo": "bajo-linea",
+  "dir": "M",
+  "elegido": "X",
+  "a_favor_del_rasgo": true,
+  "confianza": 2
+ },
+ {
+  "cod": "S14",
+  "orden": "kit",
+  "exp": "E1-mae",
+  "rasgo": "bajo-linea",
+  "dir": "M",
+  "elegido": "X",
+  "a_favor_del_rasgo": true,
+  "confianza": 2
+ },
+ {
+  "cod": "S23",
+  "orden": "kit-invertido",
+  "exp": "E4-mae",
+  "rasgo": "cadencias-graduadas",
+  "dir": "M",
+  "elegido": "O",
+  "a_favor_del_rasgo": false,
+  "confianza": 3
+ },
+ {
+  "cod": "S23",
+  "orden": "kit",
+  "exp": "E4-mae",
+  "rasgo": "cadencias-graduadas",
+  "dir": "M",
+  "elegido": "O",
+  "a_favor_del_rasgo": false,
+  "confianza": 3
+ },
+ {
+  "cod": "S33",
+  "orden": "kit-invertido",
+  "exp": "E4-men",
+  "rasgo": "cadencias-graduadas",
+  "dir": "m",
+  "elegido": "O",
+  "a_favor_del_rasgo": true,
+  "confianza": 2
+ },
+ {
+  "cod": "S33",
+  "orden": "kit",
+  "exp": "E4-men",
+  "rasgo": "cadencias-graduadas",
+  "dir": "m",
+  "elegido": "O",
+  "a_favor_del_rasgo": true,
+  "confianza": 3
+ },
+ {
+  "cod": "S49",
+  "orden": "kit-invertido",
+  "exp": "E1-men",
+  "rasgo": "bajo-linea",
+  "dir": "m",
+  "elegido": "O",
+  "a_favor_del_rasgo": true,
+  "confianza": 4
+ },
+ {
+  "cod": "S49",
+  "orden": "kit",
+  "exp": "E1-men",
+  "rasgo": "bajo-linea",
+  "dir": "m",
+  "elegido": "O",
+  "a_favor_del_rasgo": true,
+  "confianza": 4
+ },
+ {
+  "cod": "S80",
+  "orden": "kit-invertido",
+  "exp": "E2-mae",
+  "rasgo": "cima-ganada",
+  "dir": "M",
+  "elegido": "X",
+  "a_favor_del_rasgo": true,
+  "confianza": 4
+ },
+ {
+  "cod": "S80",
+  "orden": "kit",
+  "exp": "E2-mae",
+  "rasgo": "cima-ganada",
+  "dir": "M",
+  "elegido": "X",
+  "a_favor_del_rasgo": true,
+  "confianza": 4
+ },
+ {
+  "cod": "S88",
+  "orden": "kit-invertido",
+  "exp": "E3-mae",
+  "rasgo": "cromatismo-de-linea",
+  "dir": "M",
+  "elegido": "O",
+  "a_favor_del_rasgo": false,
+  "confianza": 2
+ },
+ {
+  "cod": "S88",
+  "orden": "kit",
+  "exp": "E3-mae",
+  "rasgo": "cromatismo-de-linea",
+  "dir": "M",
+  "elegido": "O",
+  "a_favor_del_rasgo": false,
+  "confianza": 3
+ },
+ {
+  "cod": "S97",
+  "orden": "kit-invertido",
+  "exp": "E2-men",
+  "rasgo": "cima-ganada",
+  "dir": "m",
+  "elegido": "X",
+  "a_favor_del_rasgo": false,
+  "confianza": 3
+ },
+ {
+  "cod": "S97",
+  "orden": "kit",
+  "exp": "E2-men",
+  "rasgo": "cima-ganada",
+  "dir": "m",
+  "elegido": "O",
+  "a_favor_del_rasgo": true,
+  "confianza": 4
+ }
+]

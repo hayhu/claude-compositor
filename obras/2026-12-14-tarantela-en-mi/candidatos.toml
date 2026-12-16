@@ -1,0 +1,62 @@
+[comun]
+plan_compases = "5-12"
+
+[[candidato]]
+id = "c01"
+compases = "1-8"
+nombre = "salto de 4.ª y notas repetidas"
+
+[[candidato]]
+id = "c02"
+compases = "9-16"
+nombre = "síncopa"
+
+[[candidato]]
+id = "c03"
+compases = "17-24"
+nombre = "hemiolia en la cabeza (5–♭6–5)"
+
+[[candidato]]
+id = "c04"
+compases = "25-32"
+nombre = "golpeteo de notas repetidas"
+
+[[candidato]]
+id = "c05"
+compases = "33-40"
+nombre = "negra-corchea con salto de 6.ª"
+
+[[candidato]]
+id = "c06"
+compases = "41-48"
+nombre = "entrada a contratiempo (silencio en la parte fuerte)"
+
+[[candidato]]
+id = "c07"
+compases = "49-56"
+nombre = "cuerda Sol, grave"
+
+[[candidato]]
+id = "c08"
+compases = "57-64"
+nombre = "llamada: notas repetidas y caída de 6.ª"
+
+[[candidato]]
+id = "c09"
+compases = "65-72"
+nombre = "suspiro (apoyatura en parte fuerte)"
+
+[[candidato]]
+id = "c10"
+compases = "73-80"
+nombre = "bordadura de semitono y caída de 5.ª"
+
+[[candidato]]
+id = "c11"
+compases = "81-88"
+nombre = "hemiolia y bordadura en disminución"
+
+[[candidato]]
+id = "c12"
+compases = "89-96"
+nombre = "hemiolia que se comprime a negra-corchea"

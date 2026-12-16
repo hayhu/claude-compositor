@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: En B el violín canta de verdad: bordaduras y notas de paso (c. 1 D5–Eb5–D5–C5–Bb4, c. 2–3 con la ligadura F5 por encima de la barra) forman una frase que sube por el compás 4 (A5) y el 5 (Bb5) hasta la cima del c. 14 (Db6–C6 sobre el séptima disminuida de mi), mientras que en A la «melodía» es un esqueleto de notas largas que cae a la octava grave en casi cada compás (c. 2 F5→F4, c. 4 D5→D4) y se queda parada en F4 en los c. 15–16. Además, B varía la segunda mitad en lugar de repetirla: los c. 18–22 cambian el diseño y suben a D6 en el c. 22, y los c. 29–30 alargan la cima (Db6 de tres tiempos); A repite los c. 1–16 nota por nota en los c. 17–32 y solo cambia los matices. A tiene también momentos torpes, como el C4 del c. 13, que cae de golpe a la cuerda grave en mitad de la frase, y una cadencia final plana (F4 repetido en los c. 31–32), frente al cierre de B, que resuelve Eb5–D5–Bb4 en los c. 32.
+Qué la decide: la línea del violín: en B es una melodía con arco y cima, y en A son notas del acorde sostenidas, con una segunda mitad repetida tal cual.
+¿Reconoces alguna?: ninguna

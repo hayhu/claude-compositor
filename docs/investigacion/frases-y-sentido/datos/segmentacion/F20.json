@@ -1,0 +1,22 @@
+{"fragmento": "F20", "pentagrama": "Piano (m.i.)",
+ "limites": [
+  {"compas": 2, "tiempo": 4.5, "nivel": "inciso", "razones": ["nota_larga"], "confianza": 1,
+   "explicacion": "Tras la subida por el arpegio y la negra con puntillo C4, la corchea A3 lleva a la bajada de la segunda mitad."},
+  {"compas": 4, "tiempo": 4.5, "nivel": "frase", "razones": ["cadencia", "respiracion", "repeticion"], "confianza": 3,
+   "explicacion": "Semicadencia en C3 con silencio; la anacrusa C3 (f) reabre el tema."},
+  {"compas": 6, "tiempo": 4.5, "nivel": "inciso", "razones": ["nota_larga"], "confianza": 1,
+   "explicacion": "Como c. 2."},
+  {"compas": 8, "tiempo": 4.5, "nivel": "frase", "razones": ["cadencia", "respiracion", "cambio_material"], "confianza": 3,
+   "explicacion": "Misma semicadencia y silencio; la anacrusa C3 lleva a un material nuevo (G3–F3–E3) sobre la dominante."},
+  {"compas": 10, "tiempo": 4.5, "nivel": "frase", "razones": ["nota_larga", "repeticion"], "confianza": 2,
+   "explicacion": "El pasaje de contraste de dos compases reposa en E3 (negra con puntillo, sobre do); la anacrusa C3 (f) trae de vuelta el tema inicial, que ahora cadencia en fa."},
+  {"compas": 12, "tiempo": 4.5, "nivel": "inciso", "razones": ["nota_larga"], "confianza": 1,
+   "explicacion": "Como c. 2."},
+  {"compas": 14, "tiempo": 4.5, "nivel": "frase", "razones": ["cadencia", "respiracion", "repeticion"], "confianza": 3,
+   "explicacion": "Cadencia perfecta en fa (t. 3) y silencio; la anacrusa C3 empieza la repetición de la segunda parte."},
+  {"compas": 16, "tiempo": 4.5, "nivel": "frase", "razones": ["nota_larga", "repeticion"], "confianza": 2,
+   "explicacion": "Como c. 10."},
+  {"compas": 18, "tiempo": 4.5, "nivel": "inciso", "razones": ["nota_larga"], "confianza": 1,
+   "explicacion": "Como c. 2."}
+ ],
+ "comentario": "Melodía de canción en la mano izquierda, con ritmo con puntillo y anacrusa de corchea, bajo acordes a contratiempo. Forma binaria redondeada: dos frases de 4 compases que acaban en semicadencia; luego 2 compases de contraste sobre la dominante y la vuelta del tema con cadencia en fa, todo repetido (c. 15–20). Creo que es «Fröhlicher Landmann» (Álbum para la juventud, op. 68 n.º 10) de Schumann. En el c. 1 el recuento de tiempos parece incluir la anacrusa, así que no marco límites ahí."}

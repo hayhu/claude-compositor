@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "lento-6-8",
+  "A": "lc-c",
+  "B": "bwv1031",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -10,
+    -17
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p01/o2": {
+  "grupo": "lento-6-8",
+  "A": "bwv1031",
+  "B": "lc-c",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -10,
+    -17
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p02/o1": {
+  "grupo": "lento-6-8",
+  "A": "lc-a",
+  "B": "bwv1031",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p02/o2": {
+  "grupo": "lento-6-8",
+  "A": "bwv1031",
+  "B": "lc-a",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p03/o1": {
+  "grupo": "lento-6-8",
+  "A": "lc-b",
+  "B": "d774",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p03/o2": {
+  "grupo": "lento-6-8",
+  "A": "d774",
+  "B": "lc-b",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p04/o1": {
+  "grupo": "lento-6-8",
+  "A": "lc-c",
+  "B": "d774",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p04/o2": {
+  "grupo": "lento-6-8",
+  "A": "d774",
+  "B": "lc-c",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p05/o1": {
+  "grupo": "lento-6-8",
+  "A": "lc-b",
+  "B": "bwv1031",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p05/o2": {
+  "grupo": "lento-6-8",
+  "A": "bwv1031",
+  "B": "lc-b",
+  "transporte_ancla": {
+   "mel": [
+    -3,
+    -5
+   ],
+   "baj": [
+    -3,
+    -5
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p06/o1": {
+  "grupo": "lento-6-8",
+  "A": "lc-a",
+  "B": "d774",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p06/o2": {
+  "grupo": "lento-6-8",
+  "A": "d774",
+  "B": "lc-a",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "re menor"
+ }
+}

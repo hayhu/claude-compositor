@@ -1,0 +1,358 @@
+# Plan de «Minueto en re» (método 2.4, modo modelo «a la manera de» el Minueto en sol BWV Anh. 114).
+# Validar:  python herramientas/validar_plan.py obras/2026-12-16-minueto-en-re/plan.toml
+#
+# Cuentas del plan (F3), v2 tras la crítica 1, a la escala de 18 c. (≈ 30 s):
+#   materiales (forma.materiales): uno solo, la célula (cuatro corcheas que bajan y una negra), y su respuesta, el
+#     paso de minueto en negras (c. 2, 4, 10, 16) que el violín da mientras el violonchelo imita la célula.
+#     «Un movimiento, un afecto, un material» (adn/bach.md §6).
+#   lo que vuelve (forma.vuelve): c. 5–6 (la célula en secuencia), c. 9 (la cabeza en la dominante), c. 11–12 (la
+#     célula en las dos voces a la vez), c. 15–16 (la cabeza literal), c. 17 (la célula liquidada).
+#   el tema entero (8 c.) suena una vez: a 30 s no caben las repeticiones de las dos partes; vale la cabeza (c. 1–2)
+#     literal en el regreso (c. 15–16) y transportada en la dominante (c. 9).
+#   densidad (rep.densidad): ninguna unidad de 4 c. idéntica en todas las capas suena dos veces.
+#   asimetría (forma.asimetria): 4 + 4 | 6 + 5 (la hemiolia final añade un compás): la 2.ª parte se alarga en B (la secuencia en 10.as y el clímax).
+#   clímax (clim.sitio): c. 13 de 18 (72 %), en B. Tipo registral (la única Mi6 de la obra); la última obra del
+#     catálogo (Nocturno) tuvo un clímax armónico (clim.tipo).
+#   proporciones: 1.ª parte 8 c.; 2.ª parte 10 c. (6 en la región de la dominante y el relativo, 4 de vuelta).
+#   coda (coda.duracion): no hay coda: el final es la cadencia en hemiolia de la 2.ª parte (c. 17–19).
+
+[obra]
+titulo = "Minueto en re"
+slug = "minueto-en-re"
+plantilla = "cuarteto-cuerda"          # solo dos pentagramas: violin y cello (dúo, como el arreglo del Anh. 114)
+estilo = "barroco"
+caracter = "minueto"
+tonalidad = "re mayor"
+compas = "3/4"
+tempo = 112                            # Tempo di minuetto; el del andamio (♩ = 112). v2: 18 c. caben en 30 s
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 0.52                    # 19 × 3 ÷ 112 = 0,51 min + el ensanche final ≈ 31 s (v3: la hemiolia final añade un compás)
+compases_totales = 19
+recurso_firma = "El bajo que contesta: cada vez que el violín se queda en una nota larga, el violonchelo canta la célula debajo (ritmo complementario del Anh. 114, c. 8, hecho principio del diálogo); en la retransición (c. 14) contesta con el Sol♮ que devuelve a re"
+modo = "autonomo"
+version_metodo = 2
+
+[modelo]
+id = "petzold-anh114"                  # Minueto en sol BWV Anh. 114 (Cuaderno de Anna Magdalena; C. Petzold)
+perfil = "ampliado-cuerda-sola"        # no hay grupo «minueto barroco»; Bach, suites para violonchelo (minuetos incluidos)
+obra_modelo = "petzold-anh114"         # id del corpus pedagógico para no_copia.py
+pulso_estructural = "2."               # una nota del esqueleto por compás (3/4)
+
+[estilo]
+melodia = ["violin"]
+bajo = ["cello"]
+
+[concepto]
+imagen = "Una lección de clave en una casa de Leipzig: la alumna toca la frase y se queda en la nota; el maestro le contesta desde el grave con la misma frase"
+narrativa = """
+El violín canta una célula de cuatro corcheas que bajan y se posan, y se queda; el violonchelo le contesta con la
+misma célula debajo. La pregunta sube por grados y la conversación se va a la dominante, donde el violín gana la
+cima (Re6) y llega a la mayor. En la 2.ª parte el violín dice la cabeza en la dominante, el violonchelo la lleva al
+relativo menor, y las dos voces se juntan en el único compás en que suben a la vez de registro: la Mi6 del violín
+sobre el Sol del bajo. El violonchelo contesta con el Sol♮ que devuelve la música a casa; la cabeza vuelve literal
+con el violonchelo una octava más arriba, en el registro del tenor, y baja de golpe al grave para cerrar.
+"""
+promesa = "El Sol: 7.ª del V42 en el bajo (c. 4), que se vuelve Sol♯ para ir a la dominante (c. 6) y vuelve a ser Sol♮ en la respuesta del violonchelo que devuelve a re (c. 13–14: la célula del violonchelo bajo el Mi6 y la escala sobre V7); suena por última vez en la cadencia final (c. 17, el Sol5 en blanca de la hemiolia, sobre IV6). Cuatro apariciones: presentación, transición, retransición y cadencia (tema.promesa)"
+linea_fondo = "Re5 (c. 1) → La4 (c. 2) → Mi5 (c. 3) → Do♯5 (c. 4) | Fa♯5–Sol♯5 → Do♯6, la cima del tema (c. 7) → La5 (c. 8) | Si5–Re6 (c. 11–12) → Mi6, la cima de la obra (c. 13) → La5 (c. 14) | Re5–La4 (c. 15–16) → Re5 (c. 18)"
+
+[motivo]
+descripcion = "La célula: cuatro corcheas que bajan por grados y una negra que vuelve un grado arriba (Fa♯–Mi–Re–Do♯ | Re); se reconoce por el ritmo (mel.motivo). La dicen las dos voces por turnos (diálogo); en secuencia sube (c. 1, 3, 5, 6 y 11–12) y baja (c. 9, 10); invertida no se usa. Ideas derivadas: (1) la célula en el violonchelo bajo el paso de negras o la nota larga del violín (c. 2, 4, 8, 10, 13, 14, 16); (2) la célula en la dominante, en el registro grave del violín (c. 9, lógica de ritornello); (3) las dos voces a la vez, en 10.as (c. 11–12); (4) el largo–corto del minueto en la respuesta del violín (c. 4, 10) y la hemiolia final (c. 17–18)"
+ritmo = "corchea ×4 – negra"
+
+[climax]
+compas = 13
+descripcion = "Clímax registral y del diálogo: tras dos compases en que las dos voces cantan por fin la célula a la vez, en 10.as y en secuencia (c. 11–12, cabezas Si5–Re6), el violín llega a Mi6 por grados (Do♯6–Re6–Mi6) y no se detiene: Mi6–Do♯6–La5 en negras, el paso del minueto, mientras el violonchelo contesta con la célula sobre la dominante (Do♯4–Si3–La3–Sol3–La3, el Sol♮ de la promesa); f solo en el t. 1, el único de la obra. La cima del tema se rebajó a Do♯6 (c. 7) para no gastar la zona"
+
+[[secciones]]
+id = "A1"
+funcion = "antecedente (inicio): la célula en el violín y su respuesta en el violonchelo; el violín contesta con el paso de minueto en negras (c. 2, 4); semicadencia en V (c. 4)"
+inicio = 1
+fin = 4
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 2
+armonia = "I | I6 | ii | V42 SC:V"
+melodia = "violin"
+textura = "dúo de dos voces reales: en los c. 1 y 3 el violín canta la célula sobre una nota larga del violonchelo (Re3, Mi3); en los c. 2 y 4 el violonchelo imita la célula mientras el violín da el paso de minueto en negras (La4–Si4–Re5; Do♯5–Mi5–Do♯5): ritmo complementario"
+dinamica = "mp, con el violonchelo también mp (no es un eco)"
+
+[secciones.bajo]
+salida = "re3"
+meta = "la2"
+grave = "la2"
+tipo = "mixto"
+duo = "en el c. 2 el bajo baja Fa♯–Mi–Re–Do♯–Re contra las negras que suben del violín (contrario); en el c. 4 baja Sol–Fa♯–Mi–Re y cae a La2 bajo Do♯5–Mi5–Do♯5 (el Sol, 7.ª del V42 que resuelve en Fa♯, es la promesa)"
+
+[[secciones]]
+id = "A2"
+funcion = "consecuente modulante (medio → final): la célula sube en secuencia con el violín solo (c. 5–6, el Sol♯), el violín llega a la cima del tema (Do♯6, c. 7, mordente en el La5 del tiempo fuerte) y cadencia en la mayor con apoyatura (c. 8); el violonchelo contesta con la célula y cae a La2"
+inicio = 5
+fin = 8
+tonalidad = "la mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "IV6 | V | IV I6 V | CAP:I"
+melodia = "violin"
+textura = "el violín canta dos compases seguidos (c. 5–6) sobre notas largas del violonchelo (Fa♯3, Mi3): el diálogo se acelera; en el c. 7 negras de los dos (La5–Do♯6–Si5–Sol♯5 sobre Re3–Do♯3–Mi3: IV–I6–V, el bajo como línea); en el c. 8 el violín se queda en La5 (apoyatura Si5) y el violonchelo contesta con la célula en la mayor"
+dinamica = "mf (un grado más que A1); llegada mf en el c. 8"
+cambia = "repetición inmediata dentro del tema (rep.inmediata): no repite el bloque, lo secuencia una 3.ª arriba (c. 5–6 sobre c. 1 y c. 3) y cambia la meta (la dominante en lugar de la semicadencia); el bajo baja Fa♯–Mi–Re mientras las cabezas suben (cuña en contrario)"
+
+[secciones.bajo]
+salida = "fa#3"
+meta = "la2"
+grave = "la2"
+tipo = "grados"
+duo = "el bajo baja por grados Fa♯3–Mi3–Re3–Do♯3 mientras las cabezas de la melodía suben Fa♯5–Sol♯5–La5–Do♯6 (cuña abierta en contrario); el 5–1 de la cadencia en la mayor, con la célula del bajo La3–Sol♯–Fa♯–Mi y la caída a La2"
+
+[[secciones]]
+id = "B"
+funcion = "2.ª parte (medio): la cabeza en la dominante en el violín grave (c. 9), la célula en el violonchelo hacia si menor mientras el violín sube en negras (c. 10), las dos voces a la vez en 10.as, en secuencia (c. 11–12), el clímax (c. 13: Mi6 tenido y la célula del violonchelo con el Sol♮) y la retransición sobre V7 (c. 14)"
+inicio = 9
+fin = 14
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 7
+armonia = "V | vi6 | IV ii | vi IV V | V6 | V7"
+melodia = "violin"
+textura = "c. 9: el violín dice la cabeza en la dominante, una 8.ª más grave (Do♯5–La4), y el violonchelo da negras staccato (La3–Do♯3–Do♯4); c. 10: el violonchelo canta la célula en si menor y el violín sube Si4–Re5–Fa♯5 en negras; c. 11–12: la célula en las dos voces en 10.as (la única vez); c. 13: el violín tiene el Mi6 y el violonchelo contesta debajo; c. 14: el violín se queda en La5 y el violonchelo baja en corcheas La4–Do♯4 (la firma)"
+dinamica = "mf en el c. 9; crescendo del c. 10 al f del c. 13 (el único f de la obra); diminuendo en el c. 14"
+sorpresa = "La secuencia en 10.as que se rompe (c. 13): las dos voces que siempre se turnaban cantan juntas dos compases, y en la cima el violín se para y vuelve el diálogo"
+
+[secciones.bajo]
+salida = "la3"
+meta = "do#4"
+grave = "do#3"
+tipo = "mixto"
+duo = "c. 9: negras La3–Do♯3–Do♯4 bajo la cabeza que baja; c. 10: la célula en si menor contra las negras que suben del violín (contrario); c. 11–12: paralelo en 10.as, Sol3–Mi3 y Si3–Sol3 (el único tramo paralelo, a propósito); c. 13: la célula Do♯4–La3 bajo el Mi6 (oblicuo); c. 14: escala La4–Do♯4 bajo el La5 tenido, hacia el Re4 del regreso (bassetto)"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso y final (final): la cabeza literal en el violín (c. 15–16) con el violonchelo una 8.ª más arriba, en el registro de tenor (bassetto); la cadencia en hemiolia (c. 17–18: Sol5 blanca, Mi5, Do♯5 blanca, sobre Si2–Sol2–La2), la firma del minueto, y la CAP en re con el bajo que cae de golpe al grave (c. 19)"
+inicio = 15
+fin = 19
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | I6 | IV6 ii6 | ii6 V | CAP:I"
+melodia = "violin"
+textura = "c. 15: el violín canta la cabeza sobre el Re4 tenido del violonchelo (bassetto); c. 16: el violín da el paso de negras y el violonchelo contesta con la célula una 8.ª más alta que en el c. 2 (Fa♯4–Re4); c. 17–18: hemiolia (tres blancas sobre dos compases) en las dos voces, en 10.as y 6.as (IV6–ii6–V); c. 19: el violín se queda en Re5 y el violonchelo cierra Re3–La2–Re2"
+dinamica = "mp, como al principio; diminuendo en la hemiolia y poco rit. al final (c. 18–19), p"
+cambia = "debajo de la cabeza literal (c. 15–16 = c. 1–2 en el violín), el bajo cambia de registro: una 8.ª más arriba, en el tenor (bassetto, rep.regreso, bajo.regreso); la cadencia cambia (CAP en re en lugar de la semicadencia del c. 4) y el bajo vuelve de golpe al grave"
+
+[secciones.bajo]
+salida = "re4"
+meta = "re2"
+grave = "re2"
+tipo = "mixto"
+duo = "bassetto: Re4 tenido bajo la célula del violín (oblicuo); la célula del bajo en el tenor (Fa♯4–Re4) contra las negras que suben del violín; después la hemiolia Si2–Sol2–La2 (IV6–ii6–V) y Re3–La2–Re2 (la caída de 8.ª de la cadencia final, como el andamio)"
+
+[notas]
+hueco_grave = "Dúo de dos voces reales sin relleno (adn/bach.md §5: «evitar acordes de relleno»); entre el bajo y la melodía no hay otra voz, y en el minueto real el hueco es el normal (Mozart K. 2, Bach BWV 817). Se compacta donde se puede: bassetto en el regreso (c. 15–16) y el violín grave en los c. 9–10. El analizador lo da como tasa de escritura (no licenciable)."
+portador = "Aviso del validador «la melodía la lleva siempre el mismo instrumento»: justificado. En el dúo la célula cambia de portador cada compás (el violonchelo la canta en los c. 2, 4, 8, 10, 13, 14, 16): el cambio de portador es la textura misma, compás a compás."
+critica_1 = "v2 tras la crítica 1 (3,0): el violín contesta con el paso de minueto en negras en lugar de la blanca con puntillo (c. 2, 4, 10, 16); la 2.ª parte se alarga a 6 c. con las dos voces en 10.as y el clímax como ruptura de la secuencia (c. 11–13); la cima del tema baja a Do♯6 (c. 7); ♩ = 112 para que 18 c. quepan en 30 s; dinámicas en terrazas, con menos reguladores; el violonchelo en clave de tenor en los c. 14–16. No se escriben las repeticiones (el encargo pide 30 s)."
+critica_2 = "v3 tras la crítica 2 (3,1): el largo–corto del minueto en la respuesta del violín (c. 4: Do♯5 blanca–Mi5; c. 10: Si4 blanca–Fa♯5) en lugar de ♩♩♩; la cima llega por grados y no se para (c. 12–13), sin el tritono del bajo; cadencia final en hemiolia (c. 17–18, un compás más: 19 c., ≈ 31 s). Sin trino en el Do♯5: al usuario no le gustaron los adornos de tipo trino en otra obra. Compuerta (J2, obra entera): v2 gana a v1 3–0; v3 frente a v2, 2–1 (empate por la regla: los dos votos de v3 del mismo orden); v4 (v3 con el Mi6 tenido) frente a v2, 2–1 (confianzas 4 y 2: empate). v5 (la final) = v4 con lo que los jueces premiaron de v2: la secuencia del c. 6 y el bajo Re–Do♯–Mi del c. 7. Queda el aviso global [melodía] (33 % de células que vuelven): lo produce la hemiolia, que sustituye la célula de la cadencia."
+
+[[licencias]]
+compas = 4
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Dúo de dos voces reales: suenan dos notas (5.ª, 8.ª o 10.ª) y el acorde queda implícito por la línea, como en los minuetos a dos voces del Cuaderno de Anna Magdalena (el Anh. 114 cierra en 8.ª)"
+
+[[licencias]]
+compas = 7
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Dúo de dos voces reales: suenan dos notas (5.ª, 8.ª o 10.ª) y el acorde queda implícito por la línea, como en los minuetos a dos voces del Cuaderno de Anna Magdalena (el Anh. 114 cierra en 8.ª)"
+
+[[licencias]]
+compas = 8
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Dúo de dos voces reales: suenan dos notas (5.ª, 8.ª o 10.ª) y el acorde queda implícito por la línea, como en los minuetos a dos voces del Cuaderno de Anna Magdalena (el Anh. 114 cierra en 8.ª)"
+
+[[licencias]]
+compas = 13
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Dúo de dos voces reales: suenan dos notas (5.ª, 8.ª o 10.ª) y el acorde queda implícito por la línea, como en los minuetos a dos voces del Cuaderno de Anna Magdalena (el Anh. 114 cierra en 8.ª)"
+
+[[licencias]]
+compas = 17
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Dúo de dos voces reales: suenan dos notas (5.ª, 8.ª o 10.ª) y el acorde queda implícito por la línea, como en los minuetos a dos voces del Cuaderno de Anna Magdalena (el Anh. 114 cierra en 8.ª)"
+
+[[licencias]]
+compas = 18
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Dúo de dos voces reales: suenan dos notas (5.ª, 8.ª o 10.ª) y el acorde queda implícito por la línea, como en los minuetos a dos voces del Cuaderno de Anna Magdalena (el Anh. 114 cierra en 8.ª)"
+
+[[licencias]]
+compas = 19
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Dúo de dos voces reales: suenan dos notas (5.ª, 8.ª o 10.ª) y el acorde queda implícito por la línea, como en los minuetos a dos voces del Cuaderno de Anna Magdalena (el Anh. 114 cierra en 8.ª)"
+
+[[licencias]]
+compas = 4
+regla = "sensible"
+aviso = "sensible"
+justificacion = "Semicadencia (c. 4): la sensible es la 3.ª de la dominante en que se para la frase; el c. 5 empieza una frase nueva (la secuencia de la célula) sobre IV6, tras la cesura"
+
+[[licencias]]
+compas = 5
+regla = "sensible"
+aviso = "sensible"
+justificacion = "Semicadencia (c. 4): la sensible es la 3.ª de la dominante en que se para la frase; el c. 5 empieza una frase nueva (la secuencia de la célula) sobre IV6, tras la cesura"
+
+[[licencias]]
+compas = 1
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 2
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 3
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 4
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 5
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 6
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 7
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 8
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 9
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 10
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 11
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 12
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 13
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 14
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 15
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 16
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 17
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 18
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 19
+regla = "ritmo"
+aviso = "ritmo"
+justificacion = "Minueto barroco de un solo material (adn/bach.md §6); la célula, el paso de negras y el largo–corto se reparten entre las dos voces y el ritmo de conjunto es continuo (ritmo complementario)"
+
+[[licencias]]
+compas = 11
+regla = "repetición rearmonizada"
+aviso = "repetición rearmonizada"
+justificacion = "Secuencia, no repetición: la célula sube una 3.ª (c. 11→12, las dos voces en 10.as hacia el clímax); la armonía avanza con el eslabón, como en las secuencias de Bach (adn/bach.md §6)"
+
+[[licencias]]
+compas = 12
+regla = "repetición rearmonizada"
+aviso = "repetición rearmonizada"
+justificacion = "Secuencia, no repetición: la célula sube una 3.ª (c. 11→12, las dos voces en 10.as hacia el clímax); la armonía avanza con el eslabón, como en las secuencias de Bach (adn/bach.md §6)"
+
+[[licencias]]
+compas = 15
+regla = "repetición rearmonizada (regreso, regla 9)"
+aviso = "repetición rearmonizada"
+justificacion = "Regreso, regla 9: la cabeza vuelve literal en el violín (c. 15–16 = c. 1–2) y cambia una capa: el bajo, una 8.ª más arriba (bassetto)"
+
+[[licencias]]
+compas = 16
+regla = "repetición rearmonizada (regreso, regla 9)"
+aviso = "repetición rearmonizada"
+justificacion = "Regreso, regla 9: la cabeza vuelve literal en el violín (c. 15–16 = c. 1–2) y cambia una capa: el bajo, una 8.ª más arriba (bassetto)"
+
+[[licencias]]
+compas = 17
+regla = "salto de manual"
+aviso = "salto de manual"
+justificacion = "La hemiolia cadencial: el Sol5 en blanca es su primer tiempo, el sitio del salto expresivo a la nota larga (la promesa, Sol♮, en el tiempo fuerte)"
+
+[[licencias]]
+compas = 12
+regla = "armonía"
+aviso = "armonía"
+justificacion = "Corcheas de paso en las dos voces a la vez (Fa♯3 bajo La5, en 10.ª) dentro de la secuencia en 10.as; el IV suena en el tiempo (Sol3–Si5)"

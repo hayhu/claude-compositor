@@ -1,0 +1,1 @@
+{"respuesta": "distinto", "como_lo_sabes": "Al escuchar ambos audios, las primeras cuatro notas y las últimas tres coinciden, pero la quinta nota es distinta: en s1.mp3 salta más agudo y baja hacia la sexta, mientras que en s2.mp3 es más grave y sube hacia la sexta.", "pude_oir_el_audio": true}

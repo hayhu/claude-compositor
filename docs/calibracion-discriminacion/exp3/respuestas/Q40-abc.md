@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B nace de una sola célula, el grupeto en tresillo con el salto que le sigue (c. 1–4), y la lleva por una secuencia cromática descendente muy limpia (c. 5–8: do♯–si♯, si–la♯, la–sol♯, sol–fa♯) sobre un bajo que también baja por semitonos, de modo que melodía y bajo dicen lo mismo y el oído sabe adónde va. A tiene un perfil más lírico, pero en la secuencia (c. 5–8) es más confusa, con notas que se llenan sin una figura que se reconozca, y en los c. 13–14 mete un sol natural y un fa natural sobre re que suenan a color forzado y no a necesidad armónica. Además, A cierra débil, con la tónica sobre el bajo la/re (c. 16). B cierra con una cadencia clara sobre fa♯ (c. 15–16), y su triple insistencia en los c. 13–15 suena a gesto de danza, aunque se le puede echar en cara que sea monótona.
+Qué la decide: la unidad motívica de B (el grupeto que se secuencia) frente a la deriva y el final flojo de A.
+¿Reconoces alguna?: B: me parece la Mazurca en fa♯ menor op. 6 n.º 1 de Chopin (los grupetos en secuencia cromática descendente).

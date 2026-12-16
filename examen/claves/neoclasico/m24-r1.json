@@ -1,0 +1,51 @@
+{
+ "encargo": "neoclasico",
+ "ronda": "m24-r1",
+ "version": "m24",
+ "kit": "examen/neoclasico/m24-r1",
+ "carpeta": "tools/kit-examen/edf49729",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "real:poldowski-musette",
+   "B": "examen-neoclasico@m24",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-neoclasico@m24",
+   "B": "real:poldowski-musette",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "real:handel-gavotte-sol",
+   "B": "examen-neoclasico@m24",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "examen-neoclasico@m24",
+   "B": "real:handel-gavotte-sol",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "real:czerny-op840-8",
+   "B": "examen-neoclasico@m24",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "examen-neoclasico@m24",
+   "B": "real:czerny-op840-8",
+   "orden": 2
+  },
+  "p04/o1": {
+   "A": "examen-neoclasico@m24",
+   "B": "real:bach-bwv817-gavotte",
+   "orden": 1
+  },
+  "p04/o2": {
+   "A": "real:bach-bwv817-gavotte",
+   "B": "examen-neoclasico@m24",
+   "orden": 2
+  }
+ }
+}

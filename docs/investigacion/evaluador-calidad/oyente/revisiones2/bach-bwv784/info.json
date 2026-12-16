@@ -1,0 +1,11 @@
+{
+ "id": "bach-bwv784",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "20",
+  "21",
+  "22"
+ ],
+ "cambios": "Cambios: c. 20 (m.d., último tiempo): la figura B4–F5–E5–D5 sustituye a B3–F4–E4–D4. En lugar de seguir bajando hacia el registro grave, la línea gira hacia arriba y prepara el C5 del compás siguiente por grado conjunto. c. 21: la m.d. sube una octava. Así deja de pisar el registro del bajo (antes bajaba hasta F#3/A3 sobre A2–D#2 y la textura quedaba turbia) y conserva el diseño de c. 19. En la m.i., un bajo descendente A2–G2–F#2–D#2 (Lm – Lm7/G – F#ø – re#°7) da dirección armónica hacia la dominante y llena el silencio final que dejaba el compás cojo. c. 22: la m.d. G#4–B4–D5–B4 elimina el cruce de manos (el G#3 de la m.d. quedaba por debajo del B3 de la m.i.) y el salto torpe G#3→B4, y arpegia limpiamente el Mi7 antes de la reentrada del tema. En la m.i., el E2 en el primer tiempo resuelve el D#2 de c. 21 y ancla la dominante, donde antes había un silencio.",
+ "intento": 1
+}

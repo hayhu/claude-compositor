@@ -1,0 +1,526 @@
+{
+ "familias": {
+  "armonia_melodia": {
+   "rasgos": [
+    "ct_dur",
+    "ct_notas",
+    "ct_en_tiempo",
+    "ct_fuera_tiempo",
+    "ct_en_parte_fuerte",
+    "arpegio_frac",
+    "nct_paso",
+    "nct_bordadura",
+    "nct_apoyatura",
+    "nct_retardo",
+    "nct_paso_acentuada",
+    "nct_escapada",
+    "nct_anticipacion",
+    "nct_otra",
+    "disonancia_acentuada_por_compas",
+    "nct_acentuadas_frac",
+    "largas_acorde",
+    "cromatismo"
+   ],
+   "precision": 0.896551724137931
+  },
+  "repeticion_expectativa": {
+   "rasgos": [
+    "lz_complejidad",
+    "lz_contorno",
+    "zlib_razon",
+    "motivo_literal",
+    "motivo_variado",
+    "compas_transportado",
+    "ritmo_compas_repetido",
+    "ritmo_compases_distintos",
+    "ic_medio",
+    "ic_stm",
+    "ic_de",
+    "entropia_prediccion"
+   ],
+   "precision": 1.0
+  },
+  "bajo": {
+   "rasgos": [
+    "mov_contrario",
+    "mov_directo",
+    "mov_oblicuo",
+    "paralelas_perfectas_por_compas",
+    "perfecta_en_fuerte",
+    "imperfecta_en_tiempo",
+    "disonante_en_tiempo",
+    "relleno_mel_por_bajo",
+    "bajo_notas_por_pulso",
+    "sincronia_ataques",
+    "distancia_mel_bajo"
+   ],
+   "precision": 0.9310344827586207
+  },
+  "contorno_ritmo": {
+   "rasgos": [
+    "ambito",
+    "arco_frase",
+    "cambios_direccion",
+    "cima_en_centro",
+    "cima_repetida",
+    "entropia_duraciones",
+    "entropia_grados",
+    "entropia_intervalos",
+    "final_duracion",
+    "final_estable_largo",
+    "frase_pulsos",
+    "frases_por_compas",
+    "grados_conjuntos",
+    "intervalo_medio",
+    "largas_altura_rel",
+    "largas_en_tiempo",
+    "largas_frac",
+    "largas_por_grado",
+    "notas_por_pulso",
+    "npvi",
+    "posicion_cima_frase",
+    "posicion_cima_global",
+    "puntillo_frac",
+    "recuperacion_salto",
+    "repeticion_nota",
+    "rho_duracion_altura",
+    "rho_salto_duracion",
+    "saltos",
+    "saltos_grandes",
+    "sincopas_por_compas"
+   ],
+   "precision": 0.9310344827586207
+  }
+ },
+ "sin": {
+  "armonia_melodia": 1.0,
+  "repeticion_expectativa": 0.9655172413793104,
+  "bajo": 1.0,
+  "contorno_ritmo": 1.0
+ },
+ "solo_melodia_local": 0.9655172413793104,
+ "SA": {
+  "SA1": {
+   "ct_dur": [
+    0.7638436477815149,
+    0.7884615384615384
+   ],
+   "arpegio_frac": [
+    0.06989247311827956,
+    0.03954802259887006
+   ],
+   "motivo_literal": [
+    0.2568306010928962,
+    0.14942528735632185
+   ],
+   "compas_transportado": [
+    0.0,
+    0.0
+   ],
+   "lz_complejidad": [
+    3.8674661554002685,
+    3.7297158093186487
+   ],
+   "ic_medio": [
+    3.0266670182449453,
+    2.9713177846741448
+   ],
+   "ic_de": [
+    2.008604012986607,
+    1.865997326772829
+   ],
+   "disonancia_acentuada_por_compas": [
+    0.45,
+    0.45
+   ],
+   "sincopas_por_compas": [
+    0.15,
+    0.05
+   ],
+   "entropia_duraciones": [
+    1.6862495713164347,
+    1.868063374730032
+   ],
+   "saltos": [
+    0.35359116022099446,
+    0.34502923976608185
+   ],
+   "distancia_mel_bajo": [
+    1.6547619047619049,
+    2.160416666666667
+   ]
+  },
+  "SA2": {
+   "ct_dur": [
+    0.7519083969465649,
+    0.8345588235294118
+   ],
+   "arpegio_frac": [
+    0.14,
+    0.024390243902439025
+   ],
+   "motivo_literal": [
+    0.6391752577319587,
+    0.27848101265822783
+   ],
+   "compas_transportado": [
+    0.6086956521739131,
+    0.25
+   ],
+   "lz_complejidad": [
+    2.87941752185276,
+    3.6786783967355223
+   ],
+   "ic_medio": [
+    2.520002200565196,
+    3.117412287321757
+   ],
+   "ic_de": [
+    2.047752408044809,
+    1.7531487920928313
+   ],
+   "disonancia_acentuada_por_compas": [
+    0.2,
+    0.12
+   ],
+   "sincopas_por_compas": [
+    0.12,
+    0.04
+   ],
+   "entropia_duraciones": [
+    2.2489976012655926,
+    2.005941753211391
+   ],
+   "saltos": [
+    0.39361702127659576,
+    0.38461538461538464
+   ],
+   "distancia_mel_bajo": [
+    0.9981884057971014,
+    2.335271317829457
+   ]
+  },
+  "SA3": {
+   "ct_dur": [
+    0.9375,
+    0.82421875
+   ],
+   "arpegio_frac": [
+    0.0,
+    0.03875968992248062
+   ],
+   "motivo_literal": [
+    0.935064935064935,
+    0.18253968253968253
+   ],
+   "compas_transportado": [
+    1.0,
+    0.25
+   ],
+   "lz_complejidad": [
+    2.234251404417201,
+    3.71875
+   ],
+   "ic_medio": [
+    1.969447978576779,
+    2.8038304119304605
+   ],
+   "ic_de": [
+    1.8597567159413448,
+    1.762341721616587
+   ],
+   "disonancia_acentuada_por_compas": [
+    0.1875,
+    0.5
+   ],
+   "sincopas_por_compas": [
+    0.0,
+    0.125
+   ],
+   "entropia_duraciones": [
+    1.9890562765411044,
+    1.9142740210141136
+   ],
+   "saltos": [
+    0.3142857142857143,
+    0.3302752293577982
+   ],
+   "distancia_mel_bajo": [
+    1.1028645833333333,
+    3.3528645833333335
+   ]
+  }
+ },
+ "copia": {
+  "PS01": {
+   "original": 0.0,
+   "otros": 0.005454545454545454
+  },
+  "PS02": {
+   "original": 0.0,
+   "otros": 0.0078125
+  },
+  "PS03": {
+   "original": 0.0,
+   "otros": 0.0049586776859504135
+  },
+  "PS04": {
+   "original": 0.012269938650306749,
+   "otros": 0.004294478527607362
+  },
+  "PS05": {
+   "original": 0.0,
+   "otros": 0.018796992481203006
+  },
+  "PS06": {
+   "original": 0.0,
+   "otros": 0.0015384615384615385
+  },
+  "PS07": {
+   "original": 0.0,
+   "otros": 0.008641975308641974
+  },
+  "PS08": {
+   "original": 0.02127659574468085,
+   "otros": 0.0
+  },
+  "PS09": {
+   "original": 0.0,
+   "otros": 0.01
+  },
+  "PS10": {
+   "original": 0.0,
+   "otros": 0.003409090909090909
+  },
+  "PS11": {
+   "original": 0.0,
+   "otros": 0.0037500000000000007
+  },
+  "PS12": {
+   "original": 0.0,
+   "otros": 0.007216494845360824
+  },
+  "PS13": {
+   "original": 0.0,
+   "otros": 0.00625
+  },
+  "PS14": {
+   "original": 0.057692307692307696,
+   "otros": 0.007692307692307693
+  },
+  "PS15": {
+   "original": 0.0,
+   "otros": 0.0
+  },
+  "PS16": {
+   "original": 0.0,
+   "otros": 0.003092783505154639
+  },
+  "PS17": {
+   "original": 0.02631578947368421,
+   "otros": 0.002631578947368421
+  },
+  "PS18": {
+   "original": 0.0,
+   "otros": 0.0015384615384615385
+  },
+  "PS19": {
+   "original": 0.014925373134328358,
+   "otros": 0.0029850746268656717
+  },
+  "PS20": {
+   "original": 0.0,
+   "otros": 0.006666666666666666
+  },
+  "PS21": {
+   "original": 0.0,
+   "otros": 0.002105263157894737
+  },
+  "PS22": {
+   "original": 0.0,
+   "otros": 0.008695652173913044
+  },
+  "PS23": {
+   "original": 0.0,
+   "otros": 0.0015151515151515152
+  },
+  "PS24": {
+   "original": 0.0,
+   "otros": 0.015555555555555555
+  },
+  "PS25": {
+   "original": 0.0,
+   "otros": 0.0288135593220339
+  },
+  "PS26": {
+   "original": 0.0,
+   "otros": 0.0008849557522123894
+  }
+ },
+ "caracter": {
+  "lento": [
+   13,
+   12,
+   13,
+   10
+  ],
+  "moderado": [
+   8,
+   8,
+   8,
+   8
+  ],
+  "rapido": [
+   7,
+   7,
+   6,
+   7
+  ]
+ },
+ "sin_etiquetas": {
+  "rasgos": [
+   "ambito",
+   "arco_frase",
+   "cambios_direccion",
+   "cima_en_centro",
+   "cima_repetida",
+   "compas_transportado",
+   "entropia_duraciones",
+   "entropia_grados",
+   "entropia_intervalos",
+   "entropia_prediccion",
+   "final_duracion",
+   "final_estable_largo",
+   "frase_pulsos",
+   "frases_por_compas",
+   "grados_conjuntos",
+   "ic_de",
+   "ic_medio",
+   "ic_stm",
+   "intervalo_medio",
+   "largas_altura_rel",
+   "largas_en_tiempo",
+   "largas_frac",
+   "largas_por_grado",
+   "lz_complejidad",
+   "lz_contorno",
+   "motivo_literal",
+   "motivo_variado",
+   "notas_por_pulso",
+   "npvi",
+   "posicion_cima_frase",
+   "posicion_cima_global",
+   "puntillo_frac",
+   "recuperacion_salto",
+   "repeticion_nota",
+   "rho_duracion_altura",
+   "rho_salto_duracion",
+   "ritmo_compas_repetido",
+   "ritmo_compases_distintos",
+   "saltos",
+   "saltos_grandes",
+   "sincopas_por_compas",
+   "zlib_razon"
+  ],
+  "pares_loo": 1.0,
+  "auc": 0.9865314401622717,
+  "maestros_mediana": 2.8020257566677316,
+  "pastiches_mediana": -2.4931221693069867,
+  "pesos": {
+   "repeticion_nota": 0.5527751746922865,
+   "ic_de": 0.4969957465057593,
+   "saltos_grandes": 0.4504996780121227,
+   "cima_repetida": 0.4485929473113061,
+   "lz_contorno": -0.4261704090214663,
+   "motivo_literal": 0.4147961539246427,
+   "saltos": -0.37849962750228533,
+   "frase_pulsos": -0.3723298841622445,
+   "lz_complejidad": -0.37146557712671874,
+   "sincopas_por_compas": 0.3685669653863906,
+   "compas_transportado": 0.3494346714603114,
+   "entropia_prediccion": -0.3201492545562136,
+   "motivo_variado": -0.307216904761963,
+   "posicion_cima_frase": -0.2780746395985312,
+   "ic_medio": -0.2651169138830348,
+   "frases_por_compas": 0.20936730573233064,
+   "largas_por_grado": -0.1986067687278417,
+   "arco_frase": -0.18757878611270806,
+   "cambios_direccion": 0.18628777531666835,
+   "rho_duracion_altura": -0.18534789411010527,
+   "ambito": 0.17378679801823635,
+   "largas_en_tiempo": -0.17037375005872635,
+   "zlib_razon": 0.16890538309489717,
+   "recuperacion_salto": 0.1650051706471184,
+   "intervalo_medio": 0.15238348667439858,
+   "final_duracion": -0.14940284235372847,
+   "entropia_duraciones": 0.149392237612201,
+   "entropia_grados": -0.13953847606811598,
+   "ritmo_compases_distintos": 0.13430622217449625,
+   "puntillo_frac": 0.12223491895029175,
+   "entropia_intervalos": 0.1065827718031103,
+   "largas_frac": -0.08938512159729958,
+   "npvi": -0.08347649101273104,
+   "rho_salto_duracion": -0.07523339339348932,
+   "ic_stm": -0.06895201097373152,
+   "ritmo_compas_repetido": -0.0677058807476694,
+   "posicion_cima_global": 0.06193986123244564,
+   "cima_en_centro": 0.05863465642282998,
+   "largas_altura_rel": -0.03851393776481349,
+   "notas_por_pulso": 0.0361223315090176,
+   "final_estable_largo": -0.031681886889069096,
+   "grados_conjuntos": 0.0006265377671402326
+  },
+  "nuestras": {
+   "arioso-en-re": {
+    "puntuacion": 1.2397831290910906,
+    "pct_maestros": 17.647058823529413,
+    "pct_pastiches": 100.0
+   },
+   "intermezzo-primera-luz": {
+    "puntuacion": -0.6660146105360796,
+    "pct_maestros": 1.7647058823529411,
+    "pct_pastiches": 79.3103448275862
+   },
+   "lamento-camino-alto": {
+    "puntuacion": -1.3672298014907747,
+    "pct_maestros": 1.1764705882352942,
+    "pct_pastiches": 68.96551724137932
+   },
+   "largo-en-do": {
+    "puntuacion": -0.05540216690498179,
+    "pct_maestros": 5.294117647058823,
+    "pct_pastiches": 89.65517241379311
+   },
+   "romanza-en-sol": {
+    "puntuacion": -1.9460053828222728,
+    "pct_maestros": 0.0,
+    "pct_pastiches": 62.06896551724138
+   },
+   "romanza-en-vela": {
+    "puntuacion": 0.10005264672622956,
+    "pct_maestros": 6.470588235294118,
+    "pct_pastiches": 89.65517241379311
+   },
+   "humoresque-en-fa": {
+    "puntuacion": 0.3669836236514754,
+    "pct_maestros": 8.235294117647058,
+    "pct_pastiches": 96.55172413793103
+   },
+   "rondo-brillante": {
+    "puntuacion": 0.9917706596954238,
+    "pct_maestros": 15.294117647058824,
+    "pct_pastiches": 100.0
+   },
+   "tarantela-en-mi": {
+    "puntuacion": 0.42473529099158736,
+    "pct_maestros": 8.235294117647058,
+    "pct_pastiches": 96.55172413793103
+   },
+   "csardas": {
+    "puntuacion": -0.1523655378624078,
+    "pct_maestros": 4.705882352941177,
+    "pct_pastiches": 89.65517241379311
+   }
+  }
+ }
+}

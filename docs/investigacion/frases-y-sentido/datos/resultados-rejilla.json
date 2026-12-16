@@ -1,0 +1,50 @@
+{
+ "cada-2|recall-en-rejilla": [
+  164,
+  173
+ ],
+ "cada-2|recall-fuera": [
+  0,
+  51
+ ],
+ "cada-2|precision-fuera": [
+  0,
+  0
+ ],
+ "grouper|recall-en-rejilla": [
+  150,
+  173
+ ],
+ "grouper|recall-fuera": [
+  32,
+  51
+ ],
+ "grouper|precision-fuera": [
+  41,
+  117
+ ],
+ "lbdm|recall-en-rejilla": [
+  108,
+  173
+ ],
+ "lbdm|recall-fuera": [
+  31,
+  51
+ ],
+ "lbdm|precision-fuera": [
+  34,
+  103
+ ],
+ "llm-todo|recall-en-rejilla": [
+  146,
+  173
+ ],
+ "llm-todo|recall-fuera": [
+  22,
+  51
+ ],
+ "llm-todo|precision-fuera": [
+  26,
+  48
+ ]
+}

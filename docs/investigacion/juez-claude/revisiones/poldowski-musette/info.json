@@ -1,0 +1,11 @@
+{
+ "encargo": "neoclasico",
+ "id": "real:poldowski-musette",
+ "compases_cambiados": [
+  "15",
+  "16",
+  "17"
+ ],
+ "cambios": "Cambios: c. 15 — el descenso cromático del solista (F–E–Eb–D) ya no queda sin bajo y con un piano errático: ahora lo armoniza una progresión clara, Bb – A7 – F#°7 – Gm. El bajo (Bb2–A2–F#2–G2) se mueve por movimiento contrario con el tenor, y la voz interna acompaña al solista en terceras paralelas. c. 16 — elimino el acorde defectuoso [Bb3 Bb3] (una nota duplicada) y la inercia de la mano izquierda. El compás pasa a ser una semicadencia preparada: Gm → sexta aumentada francesa sobre Bb2 (Bb–D–E–G#) → La mayor. El Bb resuelve en A y el G# en A en la voz interna, y el pequeño giro D–F–E del piano rellena el tiempo en que calla el solista. c. 17 — el solista deja de oscilar E–D al unísono con la mano derecha del piano. Ahora sale de esa duplicación con una línea que sube y gira (E–D–E–F–G–F–E–F) y da impulso hacia el A4 que abre el c. 18; el acompañamiento no cambia.",
+ "intento": 1
+}

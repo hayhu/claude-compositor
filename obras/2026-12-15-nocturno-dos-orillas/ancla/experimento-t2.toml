@@ -1,0 +1,33 @@
+# Ancla del tema, tanda 2 (elegir-versiones.md §8.5): b2 (la melodía de b con el bajo como línea y el consecuente
+# que sube a una cima nueva) frente al real que ganó a b en los dos órdenes (Müller, Siciliano) y frente a b (hermano).
+semilla = 20261222
+
+[[tema]]
+id = "noc-b2"
+ly = "obras/2026-12-15-nocturno-dos-orillas/candidatos/tema-b2.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "fa sostenido menor"
+tramos = [[3, 18]]
+
+[[tema]]
+id = "noc-b"
+ly = "obras/2026-12-15-nocturno-dos-orillas/candidatos/tema-b.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "fa sostenido menor"
+tramos = [[3, 18]]
+
+[[tema]]
+id = "siciliano"
+corpus = "muller-siciliano"
+tramos = [[1, 8], [17, 24]]
+
+[[grupo]]
+id = "lento-6-8"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["noc-b2"]
+anclas = ["siciliano", "noc-b"]
+encargo = "Pieza lenta y cantable en 6/8 (nocturno, barcarola, romanza o andante); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete."

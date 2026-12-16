@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: En B, el violín canta una frase con un gancho real (c. 3–6: F#5–D5, C#5–B4, la sensible A#4 que se resuelve). Esa frase vuelve literal en los c. 11–13 y en el c. 14 se abre en una secuencia ascendente hasta la cima B5 (c. 16). La cima reaparece en el clímax f del c. 27, que baja por grados hasta cerrar en 1̂ (B4, c. 30–32) sobre el bajo más grave (B1). A tiene una forma clara y bien repetida: el tema vuelve a la octava y en f en los c. 17–20, y la coda baja al E2. Pero su melodía es casi toda escala y fórmula (c. 3, 7, 15, 27: cuatro negras por grados), el piano son acordes de coral en blancas sin ninguna vida propia, y el violonchelo pasa media obra en el grave (c. 25–31). El defecto de B es que el piano mantiene la misma figura arpegiada en los 33 compases, pero el bajo y la armonía se mueven (c. 7–9, 15–17, 19–26) y la línea lo sostiene.
+Qué la decide: la melodía de B tiene perfil, secuencia y un clímax construido con su propio tema; la de A es un ejercicio de grados sobre un coral.
+¿Reconoces alguna?: ninguna

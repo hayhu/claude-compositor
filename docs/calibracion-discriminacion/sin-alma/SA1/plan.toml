@@ -1,0 +1,134 @@
+# ============================================================================
+# PLAN DE LA PIEZA SA1 (calibración de discriminación, «sin alma»).
+# Plan armónico, formal y de textura sacado de una obra real de repertorio, entera
+# (20 compases). No contiene ninguna nota de la melodía: el compositor inventa el tema,
+# sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/sin-alma/SA1/plan.toml
+#
+# Notas del análisis:
+# - El c. 1 es completo (no hay anacrusa) y no hay introducción: solista y piano empiezan
+#   juntos en el primer tiempo.
+# - Forma binaria en dos partes (en el original, cada una con repetición; aquí sin repetir):
+#   1.ª parte c. 1 – c. 7, t. 2 (sol → re); 2.ª parte c. 7, t. 3 – c. 20 (la menor → sol, con
+#   vuelta del principio). Desde la 2.ª frase, todas las frases del solista empiezan en el
+#   3.er tiempo (a mitad de compás) y cadencian en el 1.er tiempo; por eso las secciones de
+#   abajo, que van por compases enteros, contienen en su último compás el arranque de la
+#   frase siguiente.
+# - Ritmo armónico: dos acordes por compás (uno por medio compás) como norma; en los
+#   compases cadenciales (c. 6, 10, 14, 19) se acelera a un acorde por corchea. Los cifrados
+#   de esos compases van en 8 posiciones (una por corchea); «%» mantiene el acorde anterior.
+# ============================================================================
+
+[obra]
+titulo = "Pieza SA1"
+slug = "pieza-sa1"
+plantilla = "violonchelo-piano"
+estilo = "barroco"
+caracter = "movimiento lento cantable, íntimo y expresivo"
+tonalidad = "sol mayor"
+compas = "4/4"
+tempo = 63                           # corchea = 63 (Adagio); equivale a negra ≈ 32
+unidad_tempo = "8"
+anacrusa = false                     # el c. 1 es completo; sin introducción
+duracion_min = 2.5                   # 20 compases × 8 corcheas ÷ 63
+compases_totales = 20
+recurso_firma = "Acompañamiento de pulso constante: bajo en octavas que cae en cada medio compás y se repite en la última corchea, y acordes picados-ligados de la m.d. en la 2.ª y 3.ª corcheas de cada medio compás; sobre él, una única línea cantable larga del solista, con frases que arrancan a mitad de compás"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un canto sereno y recogido, como una plegaria íntima; dolor dulce más que drama"
+narrativa = """
+Movimiento lento cantable en estilo barroco tardío: una sola línea larga y muy ornamentada del
+violonchelo, sostenida por un acompañamiento de pulso tranquilo e invariable. La primera parte
+parte de la tónica, cierra pronto una primera frase y se abre con naturalidad hacia la
+dominante, donde cadencia. La segunda parte se oscurece: pasa al relativo menor de la
+subdominante (el ii), sube al registro agudo del solista y alcanza ahí el forte y la mayor
+densidad disonante (séptimas disminuidas, bajo que baja por grados). Después regresa a la
+tónica por la subdominante, se apaga en una semicadencia pianissimo y deja volver el principio,
+que esta vez se desvía, baja al grave, sorprende con una cadencia rota en forte y se cierra con
+un calderón y una tónica tenida.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 9
+descripcion = "Arranque de la región de la menor (ii de la tónica): i en estado fundamental tras su V9, primer forte de la pieza en los dos instrumentos; el solista toca la nota más aguda de toda la obra (agudo del solista) y la sostiene; el piano pasa a acordes ligados a contratiempo en el registro medio-grave, por debajo del solista; el bajo empieza a bajar por grados (i – i42 – VI7) hacia el Cad64 del c. 10. Es un clímax temprano (45 %), propio de esta forma binaria: el resto de la pieza es descenso y regreso, con un segundo punto fuerte en la cadencia rota del c. 19"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# Bajo implícito (piano, m.i., en octavas; entre corchetes, notas de paso de una corchea):
+#   c. 1–3:   Sol | Fa# | Mi | Re | Sol [Fa#] | Mi [Re]
+#   c. 4–7:   Do# | Re [Do#] | Si | Do# | Re, Fa#, Sol, Mi, La, La (corcheas) | Re [Do] | Si
+#   c. 8–11:  Mi [Fa] | Sol# [Mi] | La | Sol | Fa, Fa, Mi, Re, Mi, Mi (corcheas) | La [Sol] | Fa# [Re]
+#   c. 12–15: Sol [Fa] | Mi [Sol] | Do [Si] | La [Sol] | Fa# [Re] Sol Si Mi Do (corcheas) | Re [Fa#] | Sol
+#   c. 16–20: Fa# | Mi | Re | Sol [Sol grave] | Do [La] | Re | Mi [La] Si Do Re Re (corcheas) | Sol (redonda)
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "1.ª parte, frase 1 (c. 1 – c. 3, t. 2; 2½ compases): presentación de la tónica con bajo que baja por grados; cadencia perfecta temprana en el 1.er tiempo del c. 3. En el 3.er tiempo del c. 3 arranca la frase 2 sobre vi, que hace de pivote (= ii de re)"
+inicio = 1
+fin = 3
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I V6 | IV6 V7 | CAP:I vi (pivote: ii de re)"
+melodia = "cello"
+textura = "solista en su registro medio-agudo; piano: m.i. en octavas graves (negra con puntillo en el 1.er y el 3.er tiempo y una corchea en la 4.ª corchea de cada medio compás), m.d. con acordes de tres sonidos en la 2.ª y la 3.ª corcheas de cada medio compás, picados bajo ligadura, en el registro medio-agudo, por encima del solista"
+dinamica = "mf, molto espressivo y con mucho sonido; pequeño crescendo en el c. 2 y diminuendo al cadenciar; la frase 2 empieza en p"
+
+[[secciones]]
+id = "A2"
+funcion = "1.ª parte, frase 2 (c. 3, t. 3 – c. 7, t. 2): modulación a la dominante; secuencia armónica descendente de dos eslabones de un compás (c. 4–5: V65–I, IV65–V65) y aceleración armónica en el c. 6 hacia la cadencia perfecta en re (c. 7, t. 1), que cierra la 1.ª parte. En el 3.er tiempo del c. 7 empieza la 2.ª parte con un acorde semidisminuido que apunta a la menor"
+inicio = 4
+fin = 7
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "V65 I | IV65 (con 7.ª mayor) V65 | I % % viio6/ii IV ii V7 (6–5) V7 | CAP:I (retardo 4–3) ii/o7/v (= ii/o7 de la menor: arranca la 2.ª parte)"
+melodia = "cello"
+textura = "el mismo acompañamiento de pulso (m.i. en octavas, m.d. en la 2.ª y 3.ª corcheas), con un regulador < > en cada medio compás de los c. 4–5; en el c. 6 la m.d. rompe el patrón y toca un acorde en cada corchea, y el bajo se mueve por corcheas en la 2.ª mitad (compás cadencial); en el c. 7 la m.d. baja al registro medio-grave"
+dinamica = "p con oleadas de medio compás (< >) en los c. 4–5; crescendo en el c. 6; diminuendo a la cadencia; la 2.ª parte arranca en mf (c. 7, t. 3)"
+
+[[secciones]]
+id = "B1"
+funcion = "2.ª parte, frase 1 (c. 7, t. 3 – c. 11, t. 2): tonicización larga del ii (la menor) con dominante novena y séptimas disminuidas, clímax en el c. 9 y bajo que baja por grados hasta la cadencia perfecta en la menor (c. 11, t. 1). En el 3.er tiempo del c. 11, giro de vuelta hacia sol (vii/o7 y V7 de sol) y arranca la frase siguiente"
+inicio = 8
+fin = 11
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 7
+armonia = "V9 (9.ª menor) viio7 | i (clímax) i42 | VI7 ii/o43 % viio42 Cad64 viio43 V7 % | CAP:i % % % vii/o7/VII % % V7/VII (con 4.ª suspendida)"
+melodia = "cello"
+textura = "solista en el agudo, la línea más intensa; piano: la m.d. por debajo del solista, en el registro medio-grave; la m.i. añade una voz interior de terceras en la 2.ª y 3.ª corcheas sobre el bajo en octavas; en el c. 9, acordes de la m.d. ligados a contratiempo (síncopas); en el c. 10, un acorde por corchea y el bajo por corcheas (compás cadencial, el más disonante)"
+dinamica = "mf con crescendo en el c. 8; f en el c. 9 (los dos); c. 10 con molta espressione, sosteniendo el f; al cadenciar, diminuendo; la frase siguiente en mp (solista) y p (piano)"
+
+[[secciones]]
+id = "B2"
+funcion = "2.ª parte, frase 2 (c. 11, t. 3 – c. 15, t. 2): regreso a la tónica por la subdominante, con bajo que baja por grados (Do–Si–La–Sol–Fa#) bajo un ii7–V; la línea del solista más florida de la pieza; aceleración armónica en el c. 14 (poco rit.) y semicadencia en el c. 15, t. 1. En el 3.er tiempo del c. 15 vuelve el principio (a tempo, pp)"
+inicio = 12
+fin = 15
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "I % % V42/IV IV6 % % I | IV % ii7 V43 | V65 vii/o7 V6 V7 I I6 IV6 IV | SC:V (retardo 4–3) I (vuelve el principio)"
+melodia = "cello"
+textura = "piano con el pulso de partida pero en el registro medio-grave (m.d. por debajo del solista) y sin voz interior en la m.i.; en el c. 14, un acorde por corchea y el bajo por corcheas en la 2.ª mitad; desde el c. 15, t. 3, la m.d. sube de nuevo por encima del solista, como al principio"
+dinamica = "mp con crescendo largo en el c. 12 (largamente); diminuendo a p y nuevo crescendo en el c. 13; f en el c. 14 con diminuendo y poco rit.; pp a tempo en la vuelta del c. 15"
+
+[[secciones]]
+id = "A3"
+funcion = "vuelta del principio (desde el c. 15, t. 3), desplazada medio compás respecto al c. 1, con la misma armonía durante compás y medio; en el c. 17 se desvía hacia la subdominante (V7/IV), el solista baja a su registro grave, cadencia rota en forte en el c. 19, calderón sobre el V7 (c. 19, t. 4) y cadencia perfecta final sobre tónica tenida (c. 20)"
+inicio = 16
+fin = 20
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "V6 IV6 | V7 % I V7/IV | IV % ii6 ii Cad64 % V7 % | CR:vi7 % % V7/V I6 IV V7 (4–3, calderón) % | CAP:I (pedal de tónica; la m.d. borda con un IV64 de paso)"
+melodia = "cello"
+textura = "piano como al principio (m.d. por encima, pulso de 2.ª y 3.ª corcheas) en el c. 16; desde el c. 17, la m.d. baja al registro grave con el solista, que pasa al grave; en el c. 19, un acorde por corchea y el bajo por corcheas hasta el calderón; en el c. 20, pedal de tónica en la m.i. (redonda en octavas) y un breve adorno de la m.d. en terceras de semicorcheas alrededor del acorde de tónica, que acaba en un acorde tenido; el solista termina en su registro más grave"
+dinamica = "pp a tempo; crescendo desde el c. 17 al c. 18; f en la cadencia rota del c. 19, molto rit. con calderón; final tenido"
+sorpresa = "Cadencia rota (V7 → vi7) en el c. 19, en forte, donde se espera la cadencia final: la pieza se alarga un compás con V7/V y un calderón antes de cerrar"

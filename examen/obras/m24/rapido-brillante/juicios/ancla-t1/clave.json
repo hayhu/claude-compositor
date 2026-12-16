@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "rb-a",
+  "B": "k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p01/o2": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "k458-4",
+  "B": "rb-a",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p02/o1": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "rb-a",
+  "B": "k428-4",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p02/o2": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "k428-4",
+  "B": "rb-a",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p03/o1": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "rb-b",
+  "B": "k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p03/o2": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "k458-4",
+  "B": "rb-b",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p04/o1": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "rb-c",
+  "B": "k458-4",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p04/o2": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "k458-4",
+  "B": "rb-c",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -1
+   ],
+   "baj": [
+    -8,
+    -13
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p05/o1": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "rb-b",
+  "B": "k428-4",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p05/o2": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "k428-4",
+  "B": "rb-b",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p06/o1": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "rb-c",
+  "B": "k428-4",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "la mayor"
+ },
+ "p06/o2": {
+  "grupo": "rapido-2-4-mayor",
+  "A": "k428-4",
+  "B": "rb-c",
+  "transporte_ancla": {
+   "mel": [
+    3,
+    6
+   ],
+   "baj": [
+    3,
+    6
+   ]
+  },
+  "tonalidad": "la mayor"
+ }
+}

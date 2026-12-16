@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 2
+Por qué: Las dos son idénticas hasta el c. 50 (y en los c. 73–78 y en la retransición) y A tiene más diálogo en el centro: el bajo imita la célula del chelo en los c. 51–52, el piano lleva un contracanto en suspiros en los c. 59–64 y la célula do–re♯–mi se fragmenta entre los dos en los c. 83–88. Pero B construye mejor la gran forma: la secuencia ascendente de los c. 79–86 sobre el pedal de mi (c. 87–90) lleva de verdad al clímax, y en los c. 95–100 el chelo baja fa–mi–re–do–si sobre VI–♯iv°–V, donde A sostiene notas largas doce compases (c. 91–102), una tensión más estática. La coda de B (c. 108–123) une el *moto perpetuo* con la célula en octavas en el piano y desemboca en una apoteosis cantabile del chelo (c. 119–123); en la de A, el piano calla con la derecha ocho compases (c. 110–117) y el chelo hace semicorcheas sin parar hasta el final.
+Qué la decide: el arco del clímax y de la coda de B (línea descendente y final que canta) frente a la meseta y la coda más mecánica de A.
+¿Reconoces alguna?: ninguna

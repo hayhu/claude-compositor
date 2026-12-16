@@ -1,0 +1,134 @@
+== vals3-original.ly
+   partitura:    salida\vals3-original\vals3-original.pdf
+   midi:         salida\vals3-original\vals3-original.mid
+   eventos:      salida\vals3-original\vals3-original.eventos.tsv
+   audio:        salida\vals3-original\vals3-original.mp3
+   interpretado: salida\vals3-original\vals3-original.interpretado.mp3
+   sonido:
+   vals3-original.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.5 s, 116 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.1 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.2 s, mezcla 5.0 s; solista: melodía − piano +2.7 dB → +2.3 dB a la cuerda; violin: articulaciones: sustain 222; keyswitches: 1; cambios de arco: 0; mezcla -22.3 LUFS, pico -9.3 dBTP → ganancia +4.3 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 4.1 LU, pico -5.0 dBTP
+   vals3-original.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.9 s, 116 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.1 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.2 s, mezcla 4.2 s; solista: melodía − piano +2.3 dB → +2.7 dB a la cuerda; violin: articulaciones: legato 174, sustain 48; keyswitches: 22; cambios de arco: 0; mezcla -24.9 LUFS, pico -10.9 dBTP → ganancia +6.9 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 6.4 LU, pico -4.0 dBTP
+   interpretación:
+      notas: 841; frases: 25 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC)
+      duración: 125.7 s → 126.0 s (×1.002; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.4, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −11 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 19
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 156 notas; final de arco en 85
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía
+== vals3-F1-regresos-literales.ly
+   partitura:    salida\vals3-F1-regresos-literales\vals3-F1-regresos-literales.pdf
+   midi:         salida\vals3-F1-regresos-literales\vals3-F1-regresos-literales.mid
+   eventos:      salida\vals3-F1-regresos-literales\vals3-F1-regresos-literales.eventos.tsv
+   audio:        salida\vals3-F1-regresos-literales\vals3-F1-regresos-literales.mp3
+   interpretado: salida\vals3-F1-regresos-literales\vals3-F1-regresos-literales.interpretado.mp3
+   sonido:
+   vals3-F1-regresos-literales.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.4 s, 113 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.0 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.0 s, mezcla 4.1 s; solista: melodía − piano +4.4 dB → +0.6 dB a la cuerda; violin: articulaciones: sustain 209; keyswitches: 1; cambios de arco: 0; mezcla -23.1 LUFS, pico -10.4 dBTP → ganancia +5.1 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 3.7 LU, pico -5.3 dBTP
+   vals3-F1-regresos-literales.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.9 s, 113 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.1 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.2 s, mezcla 6.8 s; solista: melodía − piano +2.6 dB → +2.4 dB a la cuerda; violin: articulaciones: legato 178, sustain 31; keyswitches: 18; cambios de arco: 0; mezcla -25.1 LUFS, pico -9.8 dBTP → ganancia +7.1 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 6.4 LU, pico -2.7 dBTP
+   interpretación:
+      notas: 799; frases: 25 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC)
+      duración: 125.7 s → 126.0 s (×1.002; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.5, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −11 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 18
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 164 notas; final de arco en 88
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía
+== vals3-F2-climax-plano.ly
+   partitura:    salida\vals3-F2-climax-plano\vals3-F2-climax-plano.pdf
+   midi:         salida\vals3-F2-climax-plano\vals3-F2-climax-plano.mid
+   eventos:      salida\vals3-F2-climax-plano\vals3-F2-climax-plano.eventos.tsv
+   audio:        salida\vals3-F2-climax-plano\vals3-F2-climax-plano.mp3
+   interpretado: salida\vals3-F2-climax-plano\vals3-F2-climax-plano.interpretado.mp3
+   sonido:
+   vals3-F2-climax-plano.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 2.2 s, 115 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.7 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.7 s, mezcla 4.5 s; solista: melodía − piano +2.6 dB → +2.4 dB a la cuerda; violin: articulaciones: sustain 222; keyswitches: 1; cambios de arco: 0; mezcla -22.3 LUFS, pico -9.3 dBTP → ganancia +4.3 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 4.0 LU, pico -5.0 dBTP
+   vals3-F2-climax-plano.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.9 s, 115 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.5 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.5 s, mezcla 4.3 s; solista: melodía − piano +2.2 dB → +2.8 dB a la cuerda; violin: articulaciones: legato 174, sustain 48; keyswitches: 22; cambios de arco: 0; mezcla -24.9 LUFS, pico -10.9 dBTP → ganancia +6.9 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 5.9 LU, pico -4.0 dBTP
+   interpretación:
+      notas: 841; frases: 25 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC)
+      duración: 125.7 s → 126.0 s (×1.002; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.4, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −11 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 15
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 156 notas; final de arco en 85
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía
+== vals3-F3-bajo-clavado.ly
+   partitura:    salida\vals3-F3-bajo-clavado\vals3-F3-bajo-clavado.pdf
+   midi:         salida\vals3-F3-bajo-clavado\vals3-F3-bajo-clavado.mid
+   eventos:      salida\vals3-F3-bajo-clavado\vals3-F3-bajo-clavado.eventos.tsv
+   audio:        salida\vals3-F3-bajo-clavado\vals3-F3-bajo-clavado.mp3
+   interpretado: salida\vals3-F3-bajo-clavado\vals3-F3-bajo-clavado.interpretado.mp3
+   sonido:
+   vals3-F3-bajo-clavado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.4 s, 116 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.5 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.5 s, mezcla 4.0 s; solista: melodía − piano +2.8 dB → +2.2 dB a la cuerda; violin: articulaciones: sustain 222; keyswitches: 1; cambios de arco: 0; mezcla -22.3 LUFS, pico -9.4 dBTP → ganancia +4.3 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 3.9 LU, pico -5.1 dBTP
+   vals3-F3-bajo-clavado.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 2.2 s, 116 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.1 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.1 s, mezcla 4.1 s; solista: melodía − piano +2.3 dB → +2.7 dB a la cuerda; violin: articulaciones: legato 174, sustain 48; keyswitches: 22; cambios de arco: 0; mezcla -24.8 LUFS, pico -10.3 dBTP → ganancia +6.8 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 6.1 LU, pico -3.5 dBTP
+   interpretación:
+      notas: 840; frases: 25 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC)
+      duración: 125.7 s → 126.0 s (×1.002; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.4, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −11 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 19
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 156 notas; final de arco en 85
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía
+== vals3-F4-b-ritmo-de-a.ly
+   partitura:    salida\vals3-F4-b-ritmo-de-a\vals3-F4-b-ritmo-de-a.pdf
+   midi:         salida\vals3-F4-b-ritmo-de-a\vals3-F4-b-ritmo-de-a.mid
+   eventos:      salida\vals3-F4-b-ritmo-de-a\vals3-F4-b-ritmo-de-a.eventos.tsv
+   audio:        salida\vals3-F4-b-ritmo-de-a\vals3-F4-b-ritmo-de-a.mp3
+   interpretado: salida\vals3-F4-b-ritmo-de-a\vals3-F4-b-ritmo-de-a.interpretado.mp3
+   sonido:
+   vals3-F4-b-ritmo-de-a.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.5 s, 116 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.0 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.0 s, mezcla 4.0 s; solista: melodía − piano +2.9 dB → +2.1 dB a la cuerda; violin: articulaciones: sustain 205; keyswitches: 1; cambios de arco: 0; mezcla -22.4 LUFS, pico -9.5 dBTP → ganancia +4.4 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 3.9 LU, pico -5.1 dBTP
+   vals3-F4-b-ritmo-de-a.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.8 s, 116 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.0 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.1 s, mezcla 4.1 s; solista: melodía − piano +2.9 dB → +2.1 dB a la cuerda; violin: articulaciones: legato 156, sustain 49; keyswitches: 26; cambios de arco: 0; mezcla -25.3 LUFS, pico -10.5 dBTP → ganancia +7.3 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 6.1 LU, pico -3.2 dBTP
+   interpretación:
+      notas: 824; frases: 25 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC)
+      duración: 125.7 s → 126.0 s (×1.002; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.6, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −11 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 18
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 155 notas; final de arco en 81
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía
+== vals3-S1-transporte.ly
+   partitura:    salida\vals3-S1-transporte\vals3-S1-transporte.pdf
+   midi:         salida\vals3-S1-transporte\vals3-S1-transporte.mid
+   eventos:      salida\vals3-S1-transporte\vals3-S1-transporte.eventos.tsv
+   audio:        salida\vals3-S1-transporte\vals3-S1-transporte.mp3
+   interpretado: salida\vals3-S1-transporte\vals3-S1-transporte.interpretado.mp3
+   sonido:
+   vals3-S1-transporte.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.5 s, 117 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.1 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.1 s, mezcla 4.1 s; solista: melodía − piano +3.2 dB → +1.8 dB a la cuerda; violin: articulaciones: sustain 222; keyswitches: 1; cambios de arco: 0; mezcla -22.5 LUFS, pico -10.6 dBTP → ganancia +4.5 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 4.7 LU, pico -6.1 dBTP
+   vals3-S1-transporte.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 1.8 s, 117 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 5.3 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 5.4 s, mezcla 4.1 s; solista: melodía − piano +3.1 dB → +1.9 dB a la cuerda; violin: articulaciones: legato 174, sustain 48; keyswitches: 22; cambios de arco: 0; mezcla -25.4 LUFS, pico -9.4 dBTP → ganancia +7.4 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 6.7 LU, pico -2.0 dBTP
+   interpretación:
+      notas: 841; frases: 25 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC)
+      duración: 125.7 s → 126.0 s (×1.002; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.4, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −11 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 19
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 156 notas; final de arco en 85
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía
+== chopin-op69-2.ly
+   [warning] línea 1172: cannot end slur
+   [warning] línea 511: already have slur
+   partitura:    salida\chopin-op69-2\chopin-op69-2.pdf
+   midi:         salida\chopin-op69-2\chopin-op69-2.mid
+   eventos:      salida\chopin-op69-2\chopin-op69-2.eventos.tsv
+   audio:        salida\chopin-op69-2\chopin-op69-2.mp3
+   interpretado: salida\chopin-op69-2\chopin-op69-2.interpretado.mp3
+   sonido:
+   chopin-op69-2.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: piano (FluidSynth 7.2 s, 34 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 7.2 s, mezcla 5.0 s; mezcla -22.5 LUFS, pico -9.0 dBTP → ganancia +4.5 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 2.9 LU, pico -4.5 dBTP
+   chopin-op69-2.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: piano (FluidSynth 7.1 s, 34 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 7.2 s, mezcla 5.0 s; mezcla -22.0 LUFS, pico -8.7 dBTP → ganancia +4.0 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 1.7 LU, pico -4.7 dBTP
+   interpretación:
+      notas: 1940; frases: 44 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI)
+      duración: 208.8 s → 209.5 s (×1.003; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.0, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −13 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 9
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía

@@ -1,0 +1,7464 @@
+{
+  "schema": "music-production/v1",
+  "title": "Vals de la marioneta",
+  "version": "1.0",
+  "clock": {
+    "bars": 48,
+    "meter": [
+      3,
+      4
+    ],
+    "tail_seconds": 3,
+    "tempo": [
+      [
+        0,
+        144.0
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "id": "a",
+      "start_bar": 0,
+      "bars": 16,
+      "intent": "la marioneta baila: período en la menor, semicadencia c. 8, cadencia perfecta c. 16 tras la hemiolia (el hombro) de c. 14-15"
+    },
+    {
+      "id": "b",
+      "start_bar": 16,
+      "bars": 16,
+      "intent": "el titiritero ronca: do mayor cantabile sobre pedal de do; secuencia de quintas (la celosía) c. 25-30; retransición sobre Mi7 con la escala del trineo c. 31"
+    },
+    {
+      "id": "a2",
+      "start_bar": 32,
+      "bars": 16,
+      "intent": "la marioneta se suelta: el antecedente vuelve; el consecuente sube a la cima (Fa6, c. 44) sobre la napolitana y cierra con hemiolia"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "violin",
+      "role": "melody",
+      "engine": "soundfont",
+      "notes": [
+        {
+          "id": "violin_b001_t000_p69",
+          "on": 0.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b001_t048_p76",
+          "on": 1.0,
+          "duration": 2,
+          "pitch": 76,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b002_t000_p75",
+          "on": 3.0,
+          "duration": 1,
+          "pitch": 75,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b002_t048_p76",
+          "on": 4.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b002_t096_p72",
+          "on": 5.0,
+          "duration": 1,
+          "pitch": 72,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b003_t000_p69",
+          "on": 6.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b003_t048_p77",
+          "on": 7.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b004_t000_p76",
+          "on": 9.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b004_t048_p74",
+          "on": 10.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b004_t096_p71",
+          "on": 11.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p1",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b005_t000_p69",
+          "on": 12.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b005_t048_p72",
+          "on": 13.0,
+          "duration": 1,
+          "pitch": 72,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b005_t096_p77",
+          "on": 14.0,
+          "duration": 1,
+          "pitch": 77,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b006_t000_p76",
+          "on": 15.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b006_t048_p74",
+          "on": 16.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b006_t096_p69",
+          "on": 17.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b007_t000_p69",
+          "on": 18.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b007_t048_p71",
+          "on": 19.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b007_t096_p75",
+          "on": 20.0,
+          "duration": 1,
+          "pitch": 75,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b008_t000_p76",
+          "on": 21.0,
+          "duration": 2,
+          "pitch": 76,
+          "phrase": "p5",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b009_t000_p69",
+          "on": 24.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b009_t048_p76",
+          "on": 25.0,
+          "duration": 2,
+          "pitch": 76,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b010_t000_p75",
+          "on": 27.0,
+          "duration": 1,
+          "pitch": 75,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b010_t048_p76",
+          "on": 28.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b010_t096_p81",
+          "on": 29.0,
+          "duration": 1,
+          "pitch": 81,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b011_t000_p81",
+          "on": 30.0,
+          "duration": 1,
+          "pitch": 81,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b011_t048_p79",
+          "on": 31.0,
+          "duration": 1,
+          "pitch": 79,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b011_t096_p77",
+          "on": 32.0,
+          "duration": 1,
+          "pitch": 77,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b012_t000_p77",
+          "on": 33.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b012_t096_p74",
+          "on": 35.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p9",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b013_t000_p79",
+          "on": 36.0,
+          "duration": 2,
+          "pitch": 79,
+          "phrase": "p13",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b013_t096_p76",
+          "on": 38.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p13",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b014_t000_p77",
+          "on": 39.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p13",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b014_t096_p74",
+          "on": 41.0,
+          "duration": 2,
+          "pitch": 74,
+          "phrase": "p13",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b015_t048_p71",
+          "on": 43.0,
+          "duration": 2,
+          "pitch": 71,
+          "phrase": "p13",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b016_t000_p69",
+          "on": 45.0,
+          "duration": 3,
+          "pitch": 69,
+          "phrase": "p13",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b017_t000_p76",
+          "on": 48.0,
+          "duration": 3,
+          "pitch": 76,
+          "phrase": "p17",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b018_t000_p77",
+          "on": 51.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p17",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b018_t096_p74",
+          "on": 53.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p17",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b019_t000_p79",
+          "on": 54.0,
+          "duration": 2,
+          "pitch": 79,
+          "phrase": "p17",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b019_t096_p77",
+          "on": 56.0,
+          "duration": 1,
+          "pitch": 77,
+          "phrase": "p17",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b020_t000_p76",
+          "on": 57.0,
+          "duration": 3,
+          "pitch": 76,
+          "phrase": "p17",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b021_t000_p81",
+          "on": 60.0,
+          "duration": 2,
+          "pitch": 81,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b021_t096_p76",
+          "on": 62.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b022_t000_p78",
+          "on": 63.0,
+          "duration": 2,
+          "pitch": 78,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b022_t096_p81",
+          "on": 65.0,
+          "duration": 1,
+          "pitch": 81,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b023_t000_p79",
+          "on": 66.0,
+          "duration": 2,
+          "pitch": 79,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b023_t096_p74",
+          "on": 68.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b024_t000_p77",
+          "on": 69.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b024_t096_p71",
+          "on": 71.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p21",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b025_t000_p69",
+          "on": 72.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b025_t048_p72",
+          "on": 73.0,
+          "duration": 1,
+          "pitch": 72,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b025_t096_p79",
+          "on": 74.0,
+          "duration": 1,
+          "pitch": 79,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b026_t000_p77",
+          "on": 75.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b026_t096_p72",
+          "on": 77.0,
+          "duration": 1,
+          "pitch": 72,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b027_t000_p67",
+          "on": 78.0,
+          "duration": 1,
+          "pitch": 67,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b027_t048_p71",
+          "on": 79.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b027_t096_p77",
+          "on": 80.0,
+          "duration": 1,
+          "pitch": 77,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b028_t000_p76",
+          "on": 81.0,
+          "duration": 2,
+          "pitch": 76,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b028_t096_p71",
+          "on": 83.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p25",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b029_t000_p65",
+          "on": 84.0,
+          "duration": 1,
+          "pitch": 65,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b029_t048_p69",
+          "on": 85.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b029_t096_p76",
+          "on": 86.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b030_t000_p74",
+          "on": 87.0,
+          "duration": 2,
+          "pitch": 74,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b030_t096_p77",
+          "on": 89.0,
+          "duration": 1,
+          "pitch": 77,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b031_t000_p86",
+          "on": 90.0,
+          "duration": 0.5,
+          "pitch": 86,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b031_t024_p84",
+          "on": 90.5,
+          "duration": 0.5,
+          "pitch": 84,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b031_t048_p83",
+          "on": 91.0,
+          "duration": 0.5,
+          "pitch": 83,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b031_t072_p81",
+          "on": 91.5,
+          "duration": 0.5,
+          "pitch": 81,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b031_t096_p80",
+          "on": 92.0,
+          "duration": 0.5,
+          "pitch": 80,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b031_t120_p77",
+          "on": 92.5,
+          "duration": 0.5,
+          "pitch": 77,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b032_t000_p76",
+          "on": 93.0,
+          "duration": 2,
+          "pitch": 76,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b032_t096_p71",
+          "on": 95.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p29",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b033_t000_p69",
+          "on": 96.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b033_t048_p76",
+          "on": 97.0,
+          "duration": 2,
+          "pitch": 76,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b034_t000_p75",
+          "on": 99.0,
+          "duration": 1,
+          "pitch": 75,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b034_t048_p76",
+          "on": 100.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b034_t096_p72",
+          "on": 101.0,
+          "duration": 1,
+          "pitch": 72,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b035_t000_p69",
+          "on": 102.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b035_t048_p77",
+          "on": 103.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b036_t000_p76",
+          "on": 105.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b036_t048_p74",
+          "on": 106.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b036_t096_p71",
+          "on": 107.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p33",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b037_t000_p69",
+          "on": 108.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b037_t048_p72",
+          "on": 109.0,
+          "duration": 1,
+          "pitch": 72,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b037_t096_p77",
+          "on": 110.0,
+          "duration": 1,
+          "pitch": 77,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b038_t000_p76",
+          "on": 111.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b038_t048_p74",
+          "on": 112.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b038_t096_p77",
+          "on": 113.0,
+          "duration": 1,
+          "pitch": 77,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b039_t000_p75",
+          "on": 114.0,
+          "duration": 1,
+          "pitch": 75,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b039_t048_p78",
+          "on": 115.0,
+          "duration": 1,
+          "pitch": 78,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b039_t096_p81",
+          "on": 116.0,
+          "duration": 1,
+          "pitch": 81,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b040_t000_p80",
+          "on": 117.0,
+          "duration": 2,
+          "pitch": 80,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b040_t096_p71",
+          "on": 119.0,
+          "duration": 1,
+          "pitch": 71,
+          "phrase": "p37",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b041_t000_p69",
+          "on": 120.0,
+          "duration": 1,
+          "pitch": 69,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b041_t048_p76",
+          "on": 121.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b041_t096_p81",
+          "on": 122.0,
+          "duration": 1,
+          "pitch": 81,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b042_t000_p79",
+          "on": 123.0,
+          "duration": 2,
+          "pitch": 79,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b042_t096_p76",
+          "on": 125.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b043_t000_p77",
+          "on": 126.0,
+          "duration": 2,
+          "pitch": 77,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b043_t096_p74",
+          "on": 128.0,
+          "duration": 1,
+          "pitch": 74,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b044_t000_p89",
+          "on": 129.0,
+          "duration": 2,
+          "pitch": 89,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b044_t096_p86",
+          "on": 131.0,
+          "duration": 1,
+          "pitch": 86,
+          "phrase": "p41",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b045_t000_p84",
+          "on": 132.0,
+          "duration": 2,
+          "pitch": 84,
+          "phrase": "p45",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b045_t096_p83",
+          "on": 134.0,
+          "duration": 2,
+          "pitch": 83,
+          "phrase": "p45",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b046_t048_p80",
+          "on": 136.0,
+          "duration": 2,
+          "pitch": 80,
+          "phrase": "p45",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b047_t000_p81",
+          "on": 138.0,
+          "duration": 2,
+          "pitch": 81,
+          "phrase": "p45",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b047_t096_p76",
+          "on": 140.0,
+          "duration": 1,
+          "pitch": 76,
+          "phrase": "p45",
+          "articulation": "connected_line"
+        },
+        {
+          "id": "violin_b048_t000_p69",
+          "on": 141.0,
+          "duration": 3,
+          "pitch": 69,
+          "phrase": "p45",
+          "articulation": "connected_line"
+        }
+      ],
+      "performance": {
+        "notes": {
+          "violin_b001_t000_p69": {
+            "velocity": 68,
+            "timing_ms": 5.01,
+            "gate": 1.0233,
+            "in": {
+              "note": "f76b8f6f2258ff05",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b001_t048_p76": {
+            "velocity": 69,
+            "timing_ms": 2.37,
+            "gate": 1.0191,
+            "in": {
+              "note": "f64417978a78d785",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b002_t000_p75": {
+            "velocity": 72,
+            "timing_ms": 0.39,
+            "gate": 1.0143,
+            "in": {
+              "note": "8918514648754af9",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b002_t048_p76": {
+            "velocity": 76,
+            "timing_ms": -3.18,
+            "gate": 0.9852,
+            "in": {
+              "note": "ab5ad340afeb6be3",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b002_t096_p72": {
+            "velocity": 76,
+            "timing_ms": 6.84,
+            "gate": 0.9767,
+            "in": {
+              "note": "8061bf15ff620b6a",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b003_t000_p69": {
+            "velocity": 74,
+            "timing_ms": 6.63,
+            "gate": 0.9581,
+            "in": {
+              "note": "1471e533902774fc",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b003_t048_p77": {
+            "velocity": 82,
+            "timing_ms": 7.44,
+            "gate": 0.9797,
+            "in": {
+              "note": "f60ba2206ef2cb57",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b004_t000_p76": {
+            "velocity": 79,
+            "timing_ms": 8.92,
+            "gate": 0.9569,
+            "in": {
+              "note": "21cc31b6e980a10c",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b004_t048_p74": {
+            "velocity": 79,
+            "timing_ms": 19.38,
+            "gate": 0.9828,
+            "in": {
+              "note": "c0ed1c9c277e5eab",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b004_t096_p71": {
+            "velocity": 79,
+            "timing_ms": -1.32,
+            "gate": 0.9948,
+            "in": {
+              "note": "686ba56101646617",
+              "phrase": "a2586120ee63c911"
+            }
+          },
+          "violin_b005_t000_p69": {
+            "velocity": 75,
+            "timing_ms": 0.76,
+            "gate": 1.032,
+            "in": {
+              "note": "e3e436388363b146",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b005_t048_p72": {
+            "velocity": 76,
+            "timing_ms": -4.55,
+            "gate": 1.0067,
+            "in": {
+              "note": "0f8f84d14ed0f1b5",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b005_t096_p77": {
+            "velocity": 81,
+            "timing_ms": -10.69,
+            "gate": 1.0108,
+            "in": {
+              "note": "3a52cd3e522d6eba",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b006_t000_p76": {
+            "velocity": 80,
+            "timing_ms": -17.78,
+            "gate": 1.0129,
+            "in": {
+              "note": "0ab358a18667b689",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b006_t048_p74": {
+            "velocity": 80,
+            "timing_ms": -1.67,
+            "gate": 0.9946,
+            "in": {
+              "note": "874b07673d4626c4",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b006_t096_p69": {
+            "velocity": 80,
+            "timing_ms": -1.64,
+            "gate": 0.9751,
+            "in": {
+              "note": "ba5e28e7b0e078be",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b007_t000_p69": {
+            "velocity": 79,
+            "timing_ms": 18.09,
+            "gate": 1.0067,
+            "in": {
+              "note": "86aa20c445fd1279",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b007_t048_p71": {
+            "velocity": 78,
+            "timing_ms": 7.44,
+            "gate": 1.0131,
+            "in": {
+              "note": "a162cfedcf0025c8",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b007_t096_p75": {
+            "velocity": 80,
+            "timing_ms": 13.23,
+            "gate": 1.0204,
+            "in": {
+              "note": "ff6a88b3a52605b3",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b008_t000_p76": {
+            "velocity": 77,
+            "timing_ms": 2.26,
+            "gate": 1.0376,
+            "in": {
+              "note": "24272944e0f1293d",
+              "phrase": "a851eefd71242f68"
+            }
+          },
+          "violin_b009_t000_p69": {
+            "velocity": 63,
+            "timing_ms": -8.77,
+            "gate": 1.0076,
+            "in": {
+              "note": "c9cd78379b001ca1",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b009_t048_p76": {
+            "velocity": 66,
+            "timing_ms": -2.31,
+            "gate": 1.0372,
+            "in": {
+              "note": "e6bfdf9610cd914c",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b010_t000_p75": {
+            "velocity": 70,
+            "timing_ms": -1.62,
+            "gate": 0.9881,
+            "in": {
+              "note": "afd3934a7eeb9c42",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b010_t048_p76": {
+            "velocity": 73,
+            "timing_ms": -3.68,
+            "gate": 0.9987,
+            "in": {
+              "note": "c931c4d587880d37",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b010_t096_p81": {
+            "velocity": 71,
+            "timing_ms": -14.03,
+            "gate": 0.9935,
+            "in": {
+              "note": "5d7ab8fd08af3de2",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b011_t000_p81": {
+            "velocity": 77,
+            "timing_ms": -8.91,
+            "gate": 0.991,
+            "in": {
+              "note": "b979b00d0bbb979c",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b011_t048_p79": {
+            "velocity": 74,
+            "timing_ms": -5.93,
+            "gate": 0.9907,
+            "in": {
+              "note": "8b0896e01bf9a761",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b011_t096_p77": {
+            "velocity": 72,
+            "timing_ms": -11.61,
+            "gate": 1.0309,
+            "in": {
+              "note": "9db05d476002aacf",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b012_t000_p77": {
+            "velocity": 73,
+            "timing_ms": -10.98,
+            "gate": 1.0423,
+            "in": {
+              "note": "414cce1642834666",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b012_t096_p74": {
+            "velocity": 78,
+            "timing_ms": 2.33,
+            "gate": 1.0376,
+            "in": {
+              "note": "84376a16a24f863f",
+              "phrase": "84600308e11bee0a"
+            }
+          },
+          "violin_b013_t000_p79": {
+            "velocity": 72,
+            "timing_ms": 6.06,
+            "gate": 1.0358,
+            "in": {
+              "note": "543e27344223cdfc",
+              "phrase": "d98223141446315a"
+            }
+          },
+          "violin_b013_t096_p76": {
+            "velocity": 73,
+            "timing_ms": 1.75,
+            "gate": 1.0196,
+            "in": {
+              "note": "b0a17220bb435cb5",
+              "phrase": "d98223141446315a"
+            }
+          },
+          "violin_b014_t000_p77": {
+            "velocity": 77,
+            "timing_ms": -1.15,
+            "gate": 1.0234,
+            "in": {
+              "note": "3314ae9bd39222d0",
+              "phrase": "d98223141446315a"
+            }
+          },
+          "violin_b014_t096_p74": {
+            "velocity": 78,
+            "timing_ms": -0.54,
+            "gate": 1.0652,
+            "in": {
+              "note": "ec9b7b6cdb1e4024",
+              "phrase": "d98223141446315a"
+            }
+          },
+          "violin_b015_t048_p71": {
+            "velocity": 83,
+            "timing_ms": 0.34,
+            "gate": 1.0552,
+            "in": {
+              "note": "1a6d7037a2682620",
+              "phrase": "d98223141446315a"
+            }
+          },
+          "violin_b016_t000_p69": {
+            "velocity": 77,
+            "timing_ms": 3.01,
+            "gate": 1.0137,
+            "in": {
+              "note": "bb775e9e32cb466a",
+              "phrase": "d98223141446315a"
+            }
+          },
+          "violin_b017_t000_p76": {
+            "velocity": 59,
+            "timing_ms": 4.21,
+            "gate": 1.0236,
+            "in": {
+              "note": "e40b6388341d84dd",
+              "phrase": "4ba9bb67de3ae71a"
+            }
+          },
+          "violin_b018_t000_p77": {
+            "velocity": 63,
+            "timing_ms": 2.73,
+            "gate": 1.019,
+            "in": {
+              "note": "2bf10edf016ca872",
+              "phrase": "4ba9bb67de3ae71a"
+            }
+          },
+          "violin_b018_t096_p74": {
+            "velocity": 68,
+            "timing_ms": 3.41,
+            "gate": 0.9886,
+            "in": {
+              "note": "900da5a13e04dfcd",
+              "phrase": "4ba9bb67de3ae71a"
+            }
+          },
+          "violin_b019_t000_p79": {
+            "velocity": 67,
+            "timing_ms": 6.4,
+            "gate": 1.0045,
+            "in": {
+              "note": "b1e34d3270043cd8",
+              "phrase": "4ba9bb67de3ae71a"
+            }
+          },
+          "violin_b019_t096_p77": {
+            "velocity": 65,
+            "timing_ms": 3.05,
+            "gate": 0.9895,
+            "in": {
+              "note": "5dc27fec0445a2b0",
+              "phrase": "4ba9bb67de3ae71a"
+            }
+          },
+          "violin_b020_t000_p76": {
+            "velocity": 63,
+            "timing_ms": -5.19,
+            "gate": 1.0332,
+            "in": {
+              "note": "a81db722ada42bfa",
+              "phrase": "4ba9bb67de3ae71a"
+            }
+          },
+          "violin_b021_t000_p81": {
+            "velocity": 62,
+            "timing_ms": -10.15,
+            "gate": 1.0502,
+            "in": {
+              "note": "e8830fbcaaf4a72e",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b021_t096_p76": {
+            "velocity": 66,
+            "timing_ms": -17.34,
+            "gate": 0.9968,
+            "in": {
+              "note": "3abc2c99f6c78ec3",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b022_t000_p78": {
+            "velocity": 68,
+            "timing_ms": -1.46,
+            "gate": 1.0069,
+            "in": {
+              "note": "3e3f2dba653677cc",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b022_t096_p81": {
+            "velocity": 67,
+            "timing_ms": -4.5,
+            "gate": 1.0056,
+            "in": {
+              "note": "7ec2eab6e7708d66",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b023_t000_p79": {
+            "velocity": 67,
+            "timing_ms": -6.17,
+            "gate": 1.0146,
+            "in": {
+              "note": "78b833599bfdb981",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b023_t096_p74": {
+            "velocity": 67,
+            "timing_ms": 7.27,
+            "gate": 0.9971,
+            "in": {
+              "note": "dda7bdd2432ed0b3",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b024_t000_p77": {
+            "velocity": 66,
+            "timing_ms": -8.04,
+            "gate": 0.9946,
+            "in": {
+              "note": "c4dc6d9cb68249d8",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b024_t096_p71": {
+            "velocity": 61,
+            "timing_ms": -9.12,
+            "gate": 0.962,
+            "in": {
+              "note": "ac381c2ee7200fef",
+              "phrase": "a50c49e8e19c4871"
+            }
+          },
+          "violin_b025_t000_p69": {
+            "velocity": 58,
+            "timing_ms": -6.04,
+            "gate": 0.9848,
+            "in": {
+              "note": "878f9ea443f39451",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b025_t048_p72": {
+            "velocity": 63,
+            "timing_ms": -3.56,
+            "gate": 1.0008,
+            "in": {
+              "note": "f7aa15702bff5aa5",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b025_t096_p79": {
+            "velocity": 64,
+            "timing_ms": 3.48,
+            "gate": 1.0301,
+            "in": {
+              "note": "9791decd0243d759",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b026_t000_p77": {
+            "velocity": 68,
+            "timing_ms": 2.72,
+            "gate": 1.001,
+            "in": {
+              "note": "d9e4a6813cdc937d",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b026_t096_p72": {
+            "velocity": 70,
+            "timing_ms": -1.44,
+            "gate": 0.9996,
+            "in": {
+              "note": "2d450e47a75a7888",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b027_t000_p67": {
+            "velocity": 68,
+            "timing_ms": 2.45,
+            "gate": 0.9904,
+            "in": {
+              "note": "76e933dc146c2f60",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b027_t048_p71": {
+            "velocity": 74,
+            "timing_ms": 2.84,
+            "gate": 0.9864,
+            "in": {
+              "note": "ed6372305536d4a0",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b027_t096_p77": {
+            "velocity": 73,
+            "timing_ms": -9.11,
+            "gate": 0.981,
+            "in": {
+              "note": "531d84eeb322e011",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b028_t000_p76": {
+            "velocity": 74,
+            "timing_ms": -11.96,
+            "gate": 1.0128,
+            "in": {
+              "note": "3f3ef5d2de64b47b",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b028_t096_p71": {
+            "velocity": 71,
+            "timing_ms": -2.69,
+            "gate": 0.9877,
+            "in": {
+              "note": "7a7625feb0f6e2d2",
+              "phrase": "c32c50a3c55954f3"
+            }
+          },
+          "violin_b029_t000_p65": {
+            "velocity": 69,
+            "timing_ms": 3.62,
+            "gate": 0.9622,
+            "in": {
+              "note": "1249b8cf8db94734",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b029_t048_p69": {
+            "velocity": 72,
+            "timing_ms": 1.36,
+            "gate": 0.9933,
+            "in": {
+              "note": "f078bca42b2c3a81",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b029_t096_p76": {
+            "velocity": 76,
+            "timing_ms": 9.85,
+            "gate": 0.967,
+            "in": {
+              "note": "2174eff5a4a97ee3",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b030_t000_p74": {
+            "velocity": 76,
+            "timing_ms": 11.95,
+            "gate": 1.0205,
+            "in": {
+              "note": "9e81d8cbfc2de539",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b030_t096_p77": {
+            "velocity": 81,
+            "timing_ms": 12.91,
+            "gate": 0.9705,
+            "in": {
+              "note": "265436c25e327aac",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b031_t000_p86": {
+            "velocity": 93,
+            "timing_ms": 4.69,
+            "gate": 0.9413,
+            "in": {
+              "note": "e8a9b356d5d504fe",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b031_t024_p84": {
+            "velocity": 89,
+            "timing_ms": 5.7,
+            "gate": 0.9283,
+            "in": {
+              "note": "76ba0c5d41001f18",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b031_t048_p83": {
+            "velocity": 90,
+            "timing_ms": -1.83,
+            "gate": 0.955,
+            "in": {
+              "note": "26e5f340861706fb",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b031_t072_p81": {
+            "velocity": 87,
+            "timing_ms": -3.54,
+            "gate": 0.9359,
+            "in": {
+              "note": "e7aaecbc18022fe2",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b031_t096_p80": {
+            "velocity": 85,
+            "timing_ms": 1.7,
+            "gate": 0.929,
+            "in": {
+              "note": "1e7377b74011720e",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b031_t120_p77": {
+            "velocity": 88,
+            "timing_ms": -2.94,
+            "gate": 0.9457,
+            "in": {
+              "note": "3ec5152562f919cb",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b032_t000_p76": {
+            "velocity": 86,
+            "timing_ms": 1.3,
+            "gate": 1.003,
+            "in": {
+              "note": "04bf878cfe4ae8d5",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b032_t096_p71": {
+            "velocity": 79,
+            "timing_ms": 2.11,
+            "gate": 0.984,
+            "in": {
+              "note": "3f69765cf571e8a5",
+              "phrase": "9488f6fde4240610"
+            }
+          },
+          "violin_b033_t000_p69": {
+            "velocity": 72,
+            "timing_ms": 0.81,
+            "gate": 0.9684,
+            "in": {
+              "note": "1682f4f30737bbc8",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b033_t048_p76": {
+            "velocity": 77,
+            "timing_ms": -0.1,
+            "gate": 1.0046,
+            "in": {
+              "note": "222f113a60f7f8f2",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b034_t000_p75": {
+            "velocity": 80,
+            "timing_ms": -2.7,
+            "gate": 0.9909,
+            "in": {
+              "note": "91db9cecda73b314",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b034_t048_p76": {
+            "velocity": 82,
+            "timing_ms": 1.13,
+            "gate": 1.0054,
+            "in": {
+              "note": "8128b0ce2921c4ab",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b034_t096_p72": {
+            "velocity": 84,
+            "timing_ms": 1.51,
+            "gate": 1.0194,
+            "in": {
+              "note": "81d61edaa2f22408",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b035_t000_p69": {
+            "velocity": 80,
+            "timing_ms": 2.55,
+            "gate": 0.9982,
+            "in": {
+              "note": "bd590a64436632c6",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b035_t048_p77": {
+            "velocity": 83,
+            "timing_ms": -3.07,
+            "gate": 1.0232,
+            "in": {
+              "note": "a636a8d51f7f60b3",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b036_t000_p76": {
+            "velocity": 82,
+            "timing_ms": 1.9,
+            "gate": 0.9763,
+            "in": {
+              "note": "7e55b5c61d8fec60",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b036_t048_p74": {
+            "velocity": 81,
+            "timing_ms": -8.92,
+            "gate": 0.9626,
+            "in": {
+              "note": "f37c85e4a48966e1",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b036_t096_p71": {
+            "velocity": 76,
+            "timing_ms": -2.26,
+            "gate": 0.9702,
+            "in": {
+              "note": "d33691e1b017e4b8",
+              "phrase": "1e9887871d0089c8"
+            }
+          },
+          "violin_b037_t000_p69": {
+            "velocity": 74,
+            "timing_ms": 1.73,
+            "gate": 0.9627,
+            "in": {
+              "note": "e7ceeddac3a4120c",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b037_t048_p72": {
+            "velocity": 79,
+            "timing_ms": 3.82,
+            "gate": 0.9891,
+            "in": {
+              "note": "f9baac55a4199dfb",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b037_t096_p77": {
+            "velocity": 80,
+            "timing_ms": -3.06,
+            "gate": 0.9996,
+            "in": {
+              "note": "452ba8d1fcdecb0d",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b038_t000_p76": {
+            "velocity": 81,
+            "timing_ms": -6.07,
+            "gate": 0.9775,
+            "in": {
+              "note": "d31dc290c5ebe0e8",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b038_t048_p74": {
+            "velocity": 84,
+            "timing_ms": 3.97,
+            "gate": 0.9825,
+            "in": {
+              "note": "03d87c83497ea34a",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b038_t096_p77": {
+            "velocity": 87,
+            "timing_ms": 1.29,
+            "gate": 0.9849,
+            "in": {
+              "note": "4d3e81cd9b6ddcc4",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b039_t000_p75": {
+            "velocity": 86,
+            "timing_ms": -7.31,
+            "gate": 0.9958,
+            "in": {
+              "note": "2919bdaf57ab6896",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b039_t048_p78": {
+            "velocity": 86,
+            "timing_ms": -1.69,
+            "gate": 1.0221,
+            "in": {
+              "note": "143c1e6e488b0978",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b039_t096_p81": {
+            "velocity": 89,
+            "timing_ms": 3.06,
+            "gate": 1.0142,
+            "in": {
+              "note": "d2424ed5bb456f77",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b040_t000_p80": {
+            "velocity": 91,
+            "timing_ms": -0.61,
+            "gate": 1.0502,
+            "in": {
+              "note": "85490c9cc02b8e8c",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b040_t096_p71": {
+            "velocity": 79,
+            "timing_ms": 6.76,
+            "gate": 1.0181,
+            "in": {
+              "note": "7e56b511bac0a4c1",
+              "phrase": "4aebfe887c957b7d"
+            }
+          },
+          "violin_b041_t000_p69": {
+            "velocity": 79,
+            "timing_ms": 5.34,
+            "gate": 0.9975,
+            "in": {
+              "note": "7ad758f86672f0ef",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b041_t048_p76": {
+            "velocity": 84,
+            "timing_ms": 0.08,
+            "gate": 1.0145,
+            "in": {
+              "note": "019371e4b01c602d",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b041_t096_p81": {
+            "velocity": 93,
+            "timing_ms": 5.0,
+            "gate": 1.0151,
+            "in": {
+              "note": "edbf4690863cb6fb",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b042_t000_p79": {
+            "velocity": 92,
+            "timing_ms": -7.12,
+            "gate": 1.0394,
+            "in": {
+              "note": "6908df3f7f69bb29",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b042_t096_p76": {
+            "velocity": 102,
+            "timing_ms": -3.66,
+            "gate": 1.0061,
+            "in": {
+              "note": "386df3c7d8323e06",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b043_t000_p77": {
+            "velocity": 104,
+            "timing_ms": 5.72,
+            "gate": 1.0341,
+            "in": {
+              "note": "8ed24cac90eb4608",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b043_t096_p74": {
+            "velocity": 111,
+            "timing_ms": -3.98,
+            "gate": 0.9658,
+            "in": {
+              "note": "e3c07233b6eaabb7",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b044_t000_p89": {
+            "velocity": 117,
+            "timing_ms": 0.98,
+            "gate": 1.0121,
+            "in": {
+              "note": "063de95642305efe",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b044_t096_p86": {
+            "velocity": 104,
+            "timing_ms": -3.8,
+            "gate": 1.0037,
+            "in": {
+              "note": "a39f028eededc452",
+              "phrase": "1f56224c01a22e23"
+            }
+          },
+          "violin_b045_t000_p84": {
+            "velocity": 94,
+            "timing_ms": -2.81,
+            "gate": 1.0357,
+            "in": {
+              "note": "ba7a9d2ddc25b341",
+              "phrase": "c931224663f1c1b4"
+            }
+          },
+          "violin_b045_t096_p83": {
+            "velocity": 95,
+            "timing_ms": 0.65,
+            "gate": 1.0294,
+            "in": {
+              "note": "7b095093602783ff",
+              "phrase": "c931224663f1c1b4"
+            }
+          },
+          "violin_b046_t048_p80": {
+            "velocity": 91,
+            "timing_ms": -1.97,
+            "gate": 1.0649,
+            "in": {
+              "note": "4405c495b59b0a3a",
+              "phrase": "c931224663f1c1b4"
+            }
+          },
+          "violin_b047_t000_p81": {
+            "velocity": 86,
+            "timing_ms": 4.75,
+            "gate": 1.0103,
+            "in": {
+              "note": "9cb8b86d884ede7f",
+              "phrase": "c931224663f1c1b4"
+            }
+          },
+          "violin_b047_t096_p76": {
+            "velocity": 77,
+            "timing_ms": -6.01,
+            "gate": 0.9954,
+            "in": {
+              "note": "ab5ca9702a2c6dc5",
+              "phrase": "c931224663f1c1b4"
+            }
+          },
+          "violin_b048_t000_p69": {
+            "velocity": 69,
+            "timing_ms": -3.88,
+            "gate": 1.031,
+            "in": {
+              "note": "76eaee1f27d95db9",
+              "phrase": "c931224663f1c1b4"
+            }
+          }
+        },
+        "cc": [],
+        "legato": {
+          "mode": "crossfade",
+          "crossfade_ms": 100,
+          "portamento_ms": 60
+        },
+        "bow_change_s": 4,
+        "dynamics": [
+          [
+            0.0,
+            70
+          ],
+          [
+            1.0,
+            71
+          ],
+          [
+            1.9,
+            77
+          ],
+          [
+            2.8,
+            68
+          ],
+          [
+            3.0,
+            74
+          ],
+          [
+            4.0,
+            75
+          ],
+          [
+            5.0,
+            77
+          ],
+          [
+            6.0,
+            78
+          ],
+          [
+            7.0,
+            79
+          ],
+          [
+            7.9,
+            85
+          ],
+          [
+            8.8,
+            76
+          ],
+          [
+            9.0,
+            77
+          ],
+          [
+            10.0,
+            75
+          ],
+          [
+            11.0,
+            74
+          ],
+          [
+            12.0,
+            72
+          ],
+          [
+            13.0,
+            74
+          ],
+          [
+            14.0,
+            75
+          ],
+          [
+            15.0,
+            76
+          ],
+          [
+            16.0,
+            78
+          ],
+          [
+            17.0,
+            79
+          ],
+          [
+            18.0,
+            81
+          ],
+          [
+            19.0,
+            81
+          ],
+          [
+            20.0,
+            79
+          ],
+          [
+            21.0,
+            78
+          ],
+          [
+            21.9,
+            82
+          ],
+          [
+            22.8,
+            71
+          ],
+          [
+            24.0,
+            68
+          ],
+          [
+            25.0,
+            69
+          ],
+          [
+            25.9,
+            75
+          ],
+          [
+            26.8,
+            67
+          ],
+          [
+            27.0,
+            72
+          ],
+          [
+            28.0,
+            74
+          ],
+          [
+            29.0,
+            75
+          ],
+          [
+            30.0,
+            77
+          ],
+          [
+            31.0,
+            78
+          ],
+          [
+            32.0,
+            78
+          ],
+          [
+            33.0,
+            76
+          ],
+          [
+            33.9,
+            82
+          ],
+          [
+            34.8,
+            74
+          ],
+          [
+            35.0,
+            74
+          ],
+          [
+            36.0,
+            73
+          ],
+          [
+            36.9,
+            79
+          ],
+          [
+            37.8,
+            71
+          ],
+          [
+            38.0,
+            76
+          ],
+          [
+            39.0,
+            77
+          ],
+          [
+            39.9,
+            83
+          ],
+          [
+            40.8,
+            75
+          ],
+          [
+            41.0,
+            80
+          ],
+          [
+            41.9,
+            86
+          ],
+          [
+            42.8,
+            78
+          ],
+          [
+            43.0,
+            83
+          ],
+          [
+            43.9,
+            89
+          ],
+          [
+            44.8,
+            81
+          ],
+          [
+            45.0,
+            81
+          ],
+          [
+            46.35,
+            79
+          ],
+          [
+            47.7,
+            62
+          ],
+          [
+            48.0,
+            58
+          ],
+          [
+            49.35,
+            64
+          ],
+          [
+            50.7,
+            56
+          ],
+          [
+            51.0,
+            62
+          ],
+          [
+            51.9,
+            68
+          ],
+          [
+            52.8,
+            59
+          ],
+          [
+            53.0,
+            65
+          ],
+          [
+            54.0,
+            66
+          ],
+          [
+            54.9,
+            72
+          ],
+          [
+            55.8,
+            63
+          ],
+          [
+            56.0,
+            66
+          ],
+          [
+            57.0,
+            65
+          ],
+          [
+            58.35,
+            71
+          ],
+          [
+            59.7,
+            63
+          ],
+          [
+            60.0,
+            60
+          ],
+          [
+            60.9,
+            66
+          ],
+          [
+            61.8,
+            57
+          ],
+          [
+            62.0,
+            63
+          ],
+          [
+            63.0,
+            64
+          ],
+          [
+            63.9,
+            70
+          ],
+          [
+            64.8,
+            61
+          ],
+          [
+            65.0,
+            67
+          ],
+          [
+            66.0,
+            68
+          ],
+          [
+            66.9,
+            74
+          ],
+          [
+            67.8,
+            65
+          ],
+          [
+            68.0,
+            68
+          ],
+          [
+            69.0,
+            67
+          ],
+          [
+            69.9,
+            72
+          ],
+          [
+            70.8,
+            63
+          ],
+          [
+            71.0,
+            62
+          ],
+          [
+            72.0,
+            60
+          ],
+          [
+            73.0,
+            62
+          ],
+          [
+            74.0,
+            64
+          ],
+          [
+            75.0,
+            66
+          ],
+          [
+            75.9,
+            73
+          ],
+          [
+            76.8,
+            64
+          ],
+          [
+            77.0,
+            69
+          ],
+          [
+            78.0,
+            71
+          ],
+          [
+            79.0,
+            73
+          ],
+          [
+            80.0,
+            73
+          ],
+          [
+            81.0,
+            72
+          ],
+          [
+            81.9,
+            79
+          ],
+          [
+            82.8,
+            70
+          ],
+          [
+            83.0,
+            70
+          ],
+          [
+            84.0,
+            69
+          ],
+          [
+            85.0,
+            71
+          ],
+          [
+            86.0,
+            73
+          ],
+          [
+            87.0,
+            75
+          ],
+          [
+            87.9,
+            82
+          ],
+          [
+            88.8,
+            73
+          ],
+          [
+            89.0,
+            79
+          ],
+          [
+            90.0,
+            81
+          ],
+          [
+            90.5,
+            82
+          ],
+          [
+            91.0,
+            83
+          ],
+          [
+            91.5,
+            84
+          ],
+          [
+            92.0,
+            83
+          ],
+          [
+            92.5,
+            83
+          ],
+          [
+            93.0,
+            83
+          ],
+          [
+            93.9,
+            87
+          ],
+          [
+            94.8,
+            76
+          ],
+          [
+            95.0,
+            76
+          ],
+          [
+            96.0,
+            72
+          ],
+          [
+            97.0,
+            73
+          ],
+          [
+            97.9,
+            79
+          ],
+          [
+            98.8,
+            71
+          ],
+          [
+            99.0,
+            76
+          ],
+          [
+            100.0,
+            78
+          ],
+          [
+            101.0,
+            79
+          ],
+          [
+            102.0,
+            81
+          ],
+          [
+            103.0,
+            82
+          ],
+          [
+            103.9,
+            88
+          ],
+          [
+            104.8,
+            80
+          ],
+          [
+            105.0,
+            80
+          ],
+          [
+            106.0,
+            79
+          ],
+          [
+            107.0,
+            78
+          ],
+          [
+            108.0,
+            77
+          ],
+          [
+            109.0,
+            78
+          ],
+          [
+            110.0,
+            80
+          ],
+          [
+            111.0,
+            81
+          ],
+          [
+            112.0,
+            83
+          ],
+          [
+            113.0,
+            84
+          ],
+          [
+            114.0,
+            86
+          ],
+          [
+            115.0,
+            87
+          ],
+          [
+            116.0,
+            86
+          ],
+          [
+            117.0,
+            85
+          ],
+          [
+            117.9,
+            92
+          ],
+          [
+            118.8,
+            83
+          ],
+          [
+            119.0,
+            83
+          ],
+          [
+            120.0,
+            82
+          ],
+          [
+            121.0,
+            86
+          ],
+          [
+            122.0,
+            89
+          ],
+          [
+            123.0,
+            93
+          ],
+          [
+            123.9,
+            101
+          ],
+          [
+            124.8,
+            94
+          ],
+          [
+            125.0,
+            100
+          ],
+          [
+            126.0,
+            103
+          ],
+          [
+            126.9,
+            111
+          ],
+          [
+            127.8,
+            104
+          ],
+          [
+            128.0,
+            108
+          ],
+          [
+            129.0,
+            109
+          ],
+          [
+            129.9,
+            112
+          ],
+          [
+            130.8,
+            100
+          ],
+          [
+            131.0,
+            99
+          ],
+          [
+            132.0,
+            94
+          ],
+          [
+            132.9,
+            98
+          ],
+          [
+            133.8,
+            87
+          ],
+          [
+            134.0,
+            92
+          ],
+          [
+            134.9,
+            96
+          ],
+          [
+            135.8,
+            85
+          ],
+          [
+            136.0,
+            89
+          ],
+          [
+            136.9,
+            93
+          ],
+          [
+            137.8,
+            82
+          ],
+          [
+            138.0,
+            87
+          ],
+          [
+            138.9,
+            91
+          ],
+          [
+            139.8,
+            79
+          ],
+          [
+            140.0,
+            81
+          ],
+          [
+            141.0,
+            77
+          ],
+          [
+            142.35,
+            79
+          ],
+          [
+            143.7,
+            67
+          ]
+        ]
+      },
+      "mix": {
+        "level_dbfs": -18,
+        "reverb_db": -14,
+        "pan": -0.2,
+        "space": "hall",
+        "highpass": 150,
+        "depth_m": 1.5,
+        "eq": [
+          {
+            "type": "high_shelf",
+            "hz": 2500,
+            "db": -3
+          }
+        ]
+      },
+      "soundfont": "iowa_strings",
+      "patch": {
+        "bank": 0,
+        "program": 40
+      },
+      "program": 40,
+      "range": [
+        55,
+        107
+      ]
+    },
+    {
+      "id": "piano_izq",
+      "role": "bass",
+      "engine": "soundfont",
+      "notes": [
+        {
+          "id": "piano_izq_b001_t000_p33",
+          "on": 0.0,
+          "duration": 1,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b002_t000_p36",
+          "on": 3.0,
+          "duration": 1,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b003_t000_p38",
+          "on": 6.0,
+          "duration": 1,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b004_t000_p40",
+          "on": 9.0,
+          "duration": 1,
+          "pitch": 40
+        },
+        {
+          "id": "piano_izq_b005_t000_p41",
+          "on": 12.0,
+          "duration": 1,
+          "pitch": 41
+        },
+        {
+          "id": "piano_izq_b006_t000_p38",
+          "on": 15.0,
+          "duration": 1,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b007_t000_p39",
+          "on": 18.0,
+          "duration": 1,
+          "pitch": 39
+        },
+        {
+          "id": "piano_izq_b008_t000_p40",
+          "on": 21.0,
+          "duration": 1,
+          "pitch": 40
+        },
+        {
+          "id": "piano_izq_b009_t000_p33",
+          "on": 24.0,
+          "duration": 1,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b010_t000_p36",
+          "on": 27.0,
+          "duration": 1,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b011_t000_p38",
+          "on": 30.0,
+          "duration": 1,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b012_t000_p31",
+          "on": 33.0,
+          "duration": 1,
+          "pitch": 31
+        },
+        {
+          "id": "piano_izq_b013_t000_p36",
+          "on": 36.0,
+          "duration": 1,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b014_t000_p29",
+          "on": 39.0,
+          "duration": 2,
+          "pitch": 29
+        },
+        {
+          "id": "piano_izq_b014_t096_p29",
+          "on": 41.0,
+          "duration": 2,
+          "pitch": 29
+        },
+        {
+          "id": "piano_izq_b015_t048_p28",
+          "on": 43.0,
+          "duration": 2,
+          "pitch": 28
+        },
+        {
+          "id": "piano_izq_b016_t000_p33",
+          "on": 45.0,
+          "duration": 1,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b017_t000_p36",
+          "on": 48.0,
+          "duration": 3,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b018_t000_p36",
+          "on": 51.0,
+          "duration": 3,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b019_t000_p35",
+          "on": 54.0,
+          "duration": 3,
+          "pitch": 35
+        },
+        {
+          "id": "piano_izq_b020_t000_p36",
+          "on": 57.0,
+          "duration": 3,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b021_t000_p33",
+          "on": 60.0,
+          "duration": 2,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b021_t096_p45",
+          "on": 62.0,
+          "duration": 1,
+          "pitch": 45
+        },
+        {
+          "id": "piano_izq_b022_t000_p38",
+          "on": 63.0,
+          "duration": 2,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b022_t096_p50",
+          "on": 65.0,
+          "duration": 1,
+          "pitch": 50
+        },
+        {
+          "id": "piano_izq_b023_t000_p31",
+          "on": 66.0,
+          "duration": 2,
+          "pitch": 31
+        },
+        {
+          "id": "piano_izq_b023_t096_p43",
+          "on": 68.0,
+          "duration": 1,
+          "pitch": 43
+        },
+        {
+          "id": "piano_izq_b024_t000_p31",
+          "on": 69.0,
+          "duration": 2,
+          "pitch": 31
+        },
+        {
+          "id": "piano_izq_b024_t096_p43",
+          "on": 71.0,
+          "duration": 1,
+          "pitch": 43
+        },
+        {
+          "id": "piano_izq_b025_t000_p33",
+          "on": 72.0,
+          "duration": 2,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b025_t096_p45",
+          "on": 74.0,
+          "duration": 1,
+          "pitch": 45
+        },
+        {
+          "id": "piano_izq_b026_t000_p38",
+          "on": 75.0,
+          "duration": 2,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b026_t096_p50",
+          "on": 77.0,
+          "duration": 1,
+          "pitch": 50
+        },
+        {
+          "id": "piano_izq_b027_t000_p31",
+          "on": 78.0,
+          "duration": 2,
+          "pitch": 31
+        },
+        {
+          "id": "piano_izq_b027_t096_p43",
+          "on": 80.0,
+          "duration": 1,
+          "pitch": 43
+        },
+        {
+          "id": "piano_izq_b028_t000_p36",
+          "on": 81.0,
+          "duration": 2,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b028_t096_p48",
+          "on": 83.0,
+          "duration": 1,
+          "pitch": 48
+        },
+        {
+          "id": "piano_izq_b029_t000_p29",
+          "on": 84.0,
+          "duration": 2,
+          "pitch": 29
+        },
+        {
+          "id": "piano_izq_b029_t096_p41",
+          "on": 86.0,
+          "duration": 1,
+          "pitch": 41
+        },
+        {
+          "id": "piano_izq_b030_t000_p35",
+          "on": 87.0,
+          "duration": 2,
+          "pitch": 35
+        },
+        {
+          "id": "piano_izq_b030_t096_p47",
+          "on": 89.0,
+          "duration": 1,
+          "pitch": 47
+        },
+        {
+          "id": "piano_izq_b031_t000_p28",
+          "on": 90.0,
+          "duration": 3,
+          "pitch": 28
+        },
+        {
+          "id": "piano_izq_b031_t000_p40",
+          "on": 90.0,
+          "duration": 3,
+          "pitch": 40
+        },
+        {
+          "id": "piano_izq_b032_t000_p28",
+          "on": 93.0,
+          "duration": 3,
+          "pitch": 28
+        },
+        {
+          "id": "piano_izq_b032_t000_p40",
+          "on": 93.0,
+          "duration": 3,
+          "pitch": 40
+        },
+        {
+          "id": "piano_izq_b033_t000_p33",
+          "on": 96.0,
+          "duration": 1,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b034_t000_p36",
+          "on": 99.0,
+          "duration": 1,
+          "pitch": 36
+        },
+        {
+          "id": "piano_izq_b035_t000_p38",
+          "on": 102.0,
+          "duration": 1,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b036_t000_p40",
+          "on": 105.0,
+          "duration": 1,
+          "pitch": 40
+        },
+        {
+          "id": "piano_izq_b037_t000_p41",
+          "on": 108.0,
+          "duration": 1,
+          "pitch": 41
+        },
+        {
+          "id": "piano_izq_b038_t000_p38",
+          "on": 111.0,
+          "duration": 1,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b039_t000_p39",
+          "on": 114.0,
+          "duration": 1,
+          "pitch": 39
+        },
+        {
+          "id": "piano_izq_b040_t000_p40",
+          "on": 117.0,
+          "duration": 1,
+          "pitch": 40
+        },
+        {
+          "id": "piano_izq_b041_t000_p33",
+          "on": 120.0,
+          "duration": 1,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b042_t000_p37",
+          "on": 123.0,
+          "duration": 1,
+          "pitch": 37
+        },
+        {
+          "id": "piano_izq_b043_t000_p38",
+          "on": 126.0,
+          "duration": 1,
+          "pitch": 38
+        },
+        {
+          "id": "piano_izq_b044_t000_p22",
+          "on": 129.0,
+          "duration": 3,
+          "pitch": 22
+        },
+        {
+          "id": "piano_izq_b044_t000_p34",
+          "on": 129.0,
+          "duration": 3,
+          "pitch": 34
+        },
+        {
+          "id": "piano_izq_b045_t000_p28",
+          "on": 132.0,
+          "duration": 2,
+          "pitch": 28
+        },
+        {
+          "id": "piano_izq_b045_t096_p28",
+          "on": 134.0,
+          "duration": 2,
+          "pitch": 28
+        },
+        {
+          "id": "piano_izq_b046_t048_p28",
+          "on": 136.0,
+          "duration": 2,
+          "pitch": 28
+        },
+        {
+          "id": "piano_izq_b047_t000_p33",
+          "on": 138.0,
+          "duration": 1,
+          "pitch": 33
+        },
+        {
+          "id": "piano_izq_b048_t000_p21",
+          "on": 141.0,
+          "duration": 3,
+          "pitch": 21
+        },
+        {
+          "id": "piano_izq_b048_t000_p33",
+          "on": 141.0,
+          "duration": 3,
+          "pitch": 33
+        }
+      ],
+      "performance": {
+        "notes": {
+          "piano_izq_b001_t000_p33": {
+            "velocity": 62,
+            "timing_ms": 3.3,
+            "gate": 0.9965,
+            "in": {
+              "note": "c083cd82968f7a77",
+              "phrase": "0e090b4c2a1404aa"
+            }
+          },
+          "piano_izq_b002_t000_p36": {
+            "velocity": 64,
+            "timing_ms": 4.61,
+            "gate": 0.9878,
+            "in": {
+              "note": "b2184333e1b8aac6",
+              "phrase": "657a8b3cd31caac8"
+            }
+          },
+          "piano_izq_b003_t000_p38": {
+            "velocity": 67,
+            "timing_ms": 7.8,
+            "gate": 1.0005,
+            "in": {
+              "note": "f0d2ea064fb205bc",
+              "phrase": "0bb9455beac10133"
+            }
+          },
+          "piano_izq_b004_t000_p40": {
+            "velocity": 64,
+            "timing_ms": 8.65,
+            "gate": 0.9713,
+            "in": {
+              "note": "72bd7ce5946fa81b",
+              "phrase": "c0b967ca437da982"
+            }
+          },
+          "piano_izq_b005_t000_p41": {
+            "velocity": 62,
+            "timing_ms": 2.55,
+            "gate": 1.0217,
+            "in": {
+              "note": "a3ab58ddf28e09ec",
+              "phrase": "d8af79acd9750158"
+            }
+          },
+          "piano_izq_b006_t000_p38": {
+            "velocity": 64,
+            "timing_ms": 13.43,
+            "gate": 0.994,
+            "in": {
+              "note": "e7d683072f2479c7",
+              "phrase": "833001c414f12146"
+            }
+          },
+          "piano_izq_b007_t000_p39": {
+            "velocity": 67,
+            "timing_ms": 2.35,
+            "gate": 1.0174,
+            "in": {
+              "note": "998e99978e44ebe6",
+              "phrase": "77cc49ba2ea46c2b"
+            }
+          },
+          "piano_izq_b008_t000_p40": {
+            "velocity": 64,
+            "timing_ms": 0.57,
+            "gate": 1.0068,
+            "in": {
+              "note": "79711dea52b2ffb1",
+              "phrase": "b2dd303ab14e8310"
+            }
+          },
+          "piano_izq_b009_t000_p33": {
+            "velocity": 63,
+            "timing_ms": 1.24,
+            "gate": 0.9803,
+            "in": {
+              "note": "09d232a64d5f471e",
+              "phrase": "3e540b4d6d440a08"
+            }
+          },
+          "piano_izq_b010_t000_p36": {
+            "velocity": 66,
+            "timing_ms": 13.03,
+            "gate": 0.9711,
+            "in": {
+              "note": "47497c299b590b6d",
+              "phrase": "e88857b453380a50"
+            }
+          },
+          "piano_izq_b011_t000_p38": {
+            "velocity": 66,
+            "timing_ms": 3.56,
+            "gate": 0.9892,
+            "in": {
+              "note": "a7780af269145ce8",
+              "phrase": "f2cff53d689d9249"
+            }
+          },
+          "piano_izq_b012_t000_p31": {
+            "velocity": 68,
+            "timing_ms": 9.84,
+            "gate": 1.0132,
+            "in": {
+              "note": "7b59ab9c01ba3abb",
+              "phrase": "f8aa124e77c37aa8"
+            }
+          },
+          "piano_izq_b013_t000_p36": {
+            "velocity": 64,
+            "timing_ms": 3.99,
+            "gate": 1.0283,
+            "in": {
+              "note": "d71f818ee7e32729",
+              "phrase": "985df46910079f27"
+            }
+          },
+          "piano_izq_b014_t000_p29": {
+            "velocity": 67,
+            "timing_ms": 1.97,
+            "gate": 1.0147,
+            "in": {
+              "note": "bd5260d877f067a5",
+              "phrase": "4f723673079e5352"
+            }
+          },
+          "piano_izq_b014_t096_p29": {
+            "velocity": 61,
+            "timing_ms": 3.44,
+            "gate": 1.0166,
+            "in": {
+              "note": "567cea273d154bc7",
+              "phrase": "4f723673079e5352"
+            }
+          },
+          "piano_izq_b015_t048_p28": {
+            "velocity": 61,
+            "timing_ms": 0.52,
+            "gate": 1.0137,
+            "in": {
+              "note": "73b7c311c46d5a37",
+              "phrase": "4f723673079e5352"
+            }
+          },
+          "piano_izq_b016_t000_p33": {
+            "velocity": 67,
+            "timing_ms": -1.08,
+            "gate": 0.9995,
+            "in": {
+              "note": "f607254a9438dd7d",
+              "phrase": "4f723673079e5352"
+            }
+          },
+          "piano_izq_b017_t000_p36": {
+            "velocity": 51,
+            "timing_ms": 4.64,
+            "gate": 1.0193,
+            "in": {
+              "note": "92b87106ee8caeb5",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b018_t000_p36": {
+            "velocity": 49,
+            "timing_ms": 3.38,
+            "gate": 1.0464,
+            "in": {
+              "note": "e68bf436d38fd805",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b019_t000_p35": {
+            "velocity": 51,
+            "timing_ms": 8.62,
+            "gate": 0.9908,
+            "in": {
+              "note": "f78149505a900aab",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b020_t000_p36": {
+            "velocity": 52,
+            "timing_ms": 7.25,
+            "gate": 0.9976,
+            "in": {
+              "note": "300438e9176a806b",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b021_t000_p33": {
+            "velocity": 47,
+            "timing_ms": 9.13,
+            "gate": 0.9758,
+            "in": {
+              "note": "423498c0efa5648d",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b021_t096_p45": {
+            "velocity": 40,
+            "timing_ms": 7.51,
+            "gate": 1.0057,
+            "in": {
+              "note": "574ca3d4077de2bf",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b022_t000_p38": {
+            "velocity": 51,
+            "timing_ms": 5.51,
+            "gate": 0.9994,
+            "in": {
+              "note": "e16452fe077d602f",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b022_t096_p50": {
+            "velocity": 41,
+            "timing_ms": 6.39,
+            "gate": 1.0157,
+            "in": {
+              "note": "6a418236f05c7450",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b023_t000_p31": {
+            "velocity": 51,
+            "timing_ms": -1.95,
+            "gate": 0.9942,
+            "in": {
+              "note": "d4696cc656bedf52",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b023_t096_p43": {
+            "velocity": 43,
+            "timing_ms": 5.26,
+            "gate": 1.0014,
+            "in": {
+              "note": "143599d63ec11457",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b024_t000_p31": {
+            "velocity": 51,
+            "timing_ms": 6.24,
+            "gate": 1.0154,
+            "in": {
+              "note": "31c947e59fec49a5",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b024_t096_p43": {
+            "velocity": 41,
+            "timing_ms": 4.59,
+            "gate": 0.9986,
+            "in": {
+              "note": "60676dc63d4f8315",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b025_t000_p33": {
+            "velocity": 50,
+            "timing_ms": 4.26,
+            "gate": 0.9993,
+            "in": {
+              "note": "57bee46bc36cbc95",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b025_t096_p45": {
+            "velocity": 40,
+            "timing_ms": 4.94,
+            "gate": 1.0324,
+            "in": {
+              "note": "3583b2903525d41e",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b026_t000_p38": {
+            "velocity": 53,
+            "timing_ms": 5.53,
+            "gate": 0.9996,
+            "in": {
+              "note": "e793e63d2210320f",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b026_t096_p50": {
+            "velocity": 44,
+            "timing_ms": 9.33,
+            "gate": 0.9756,
+            "in": {
+              "note": "7a746d0eb470c1c6",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b027_t000_p31": {
+            "velocity": 55,
+            "timing_ms": 6.53,
+            "gate": 0.984,
+            "in": {
+              "note": "bce94ab44c9c4e72",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b027_t096_p43": {
+            "velocity": 45,
+            "timing_ms": 2.51,
+            "gate": 0.9965,
+            "in": {
+              "note": "f4e9dad401c8b8db",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b028_t000_p36": {
+            "velocity": 57,
+            "timing_ms": 2.45,
+            "gate": 1.0165,
+            "in": {
+              "note": "6da343a53051e38f",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b028_t096_p48": {
+            "velocity": 46,
+            "timing_ms": 1.93,
+            "gate": 1.0122,
+            "in": {
+              "note": "dcce706e7868ef07",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b029_t000_p29": {
+            "velocity": 53,
+            "timing_ms": -0.85,
+            "gate": 1.008,
+            "in": {
+              "note": "2982351410a221c9",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b029_t096_p41": {
+            "velocity": 46,
+            "timing_ms": 7.01,
+            "gate": 1.0101,
+            "in": {
+              "note": "1ab4d2c2afd32941",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b030_t000_p35": {
+            "velocity": 58,
+            "timing_ms": 5.46,
+            "gate": 1.0112,
+            "in": {
+              "note": "5faaa74f85f799c5",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b030_t096_p47": {
+            "velocity": 46,
+            "timing_ms": 6.46,
+            "gate": 1.0008,
+            "in": {
+              "note": "649af7d27e6fa7f0",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b031_t000_p28": {
+            "velocity": 58,
+            "timing_ms": 10.19,
+            "gate": 0.9954,
+            "in": {
+              "note": "df7298180900065f",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b031_t000_p40": {
+            "velocity": 58,
+            "timing_ms": 10.19,
+            "gate": 0.9954,
+            "in": {
+              "note": "bd2fe5aa5cbb1340",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b032_t000_p28": {
+            "velocity": 58,
+            "timing_ms": 10.9,
+            "gate": 0.9769,
+            "in": {
+              "note": "f29bae30fbb0fed6",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b032_t000_p40": {
+            "velocity": 58,
+            "timing_ms": 10.9,
+            "gate": 0.9769,
+            "in": {
+              "note": "fab22df393376922",
+              "phrase": "d7c1f88aa6dc52ff"
+            }
+          },
+          "piano_izq_b033_t000_p33": {
+            "velocity": 67,
+            "timing_ms": 6.99,
+            "gate": 1.0169,
+            "in": {
+              "note": "c360a2bc10224119",
+              "phrase": "d69bf19b7d1f2f3b"
+            }
+          },
+          "piano_izq_b034_t000_p36": {
+            "velocity": 67,
+            "timing_ms": 2.18,
+            "gate": 1.0163,
+            "in": {
+              "note": "3e2ce125820984d2",
+              "phrase": "09646b08c418834d"
+            }
+          },
+          "piano_izq_b035_t000_p38": {
+            "velocity": 68,
+            "timing_ms": 2.12,
+            "gate": 0.9754,
+            "in": {
+              "note": "19e9564d6d0c5842",
+              "phrase": "30513f677291cc38"
+            }
+          },
+          "piano_izq_b036_t000_p40": {
+            "velocity": 66,
+            "timing_ms": 0.93,
+            "gate": 1.0175,
+            "in": {
+              "note": "4599209bd01836ab",
+              "phrase": "5b55adb79a91b309"
+            }
+          },
+          "piano_izq_b037_t000_p41": {
+            "velocity": 64,
+            "timing_ms": -3.41,
+            "gate": 0.9792,
+            "in": {
+              "note": "2a4295989d60231f",
+              "phrase": "00fff5524b8fc65c"
+            }
+          },
+          "piano_izq_b038_t000_p38": {
+            "velocity": 64,
+            "timing_ms": -0.52,
+            "gate": 0.9598,
+            "in": {
+              "note": "1f203fe12497b001",
+              "phrase": "e0c61b5eecbef68f"
+            }
+          },
+          "piano_izq_b039_t000_p39": {
+            "velocity": 69,
+            "timing_ms": -0.98,
+            "gate": 0.9752,
+            "in": {
+              "note": "0f029526160d0616",
+              "phrase": "d749e229331bd78c"
+            }
+          },
+          "piano_izq_b040_t000_p40": {
+            "velocity": 65,
+            "timing_ms": 1.83,
+            "gate": 1.0062,
+            "in": {
+              "note": "d78f3dc75b4d6790",
+              "phrase": "b4d38e39b13e2a36"
+            }
+          },
+          "piano_izq_b041_t000_p33": {
+            "velocity": 66,
+            "timing_ms": 8.13,
+            "gate": 1.0159,
+            "in": {
+              "note": "b11c27082fb06930",
+              "phrase": "f744e248bfbd4923"
+            }
+          },
+          "piano_izq_b042_t000_p37": {
+            "velocity": 65,
+            "timing_ms": 0.08,
+            "gate": 0.9704,
+            "in": {
+              "note": "8ab70fccd1a0591c",
+              "phrase": "ee74190cf0634dfa"
+            }
+          },
+          "piano_izq_b043_t000_p38": {
+            "velocity": 68,
+            "timing_ms": 2.52,
+            "gate": 0.9964,
+            "in": {
+              "note": "142e8aa0cac56df7",
+              "phrase": "37d28cef6c84f33d"
+            }
+          },
+          "piano_izq_b044_t000_p22": {
+            "velocity": 77,
+            "timing_ms": -4.28,
+            "gate": 0.9956,
+            "in": {
+              "note": "b7cb6a148880694a",
+              "phrase": "bb41f14b3ee2222d"
+            }
+          },
+          "piano_izq_b044_t000_p34": {
+            "velocity": 77,
+            "timing_ms": -4.28,
+            "gate": 0.9956,
+            "in": {
+              "note": "85b2950ca177336c",
+              "phrase": "bb41f14b3ee2222d"
+            }
+          },
+          "piano_izq_b045_t000_p28": {
+            "velocity": 69,
+            "timing_ms": -0.22,
+            "gate": 1.002,
+            "in": {
+              "note": "97651de3e766d6de",
+              "phrase": "bb41f14b3ee2222d"
+            }
+          },
+          "piano_izq_b045_t096_p28": {
+            "velocity": 64,
+            "timing_ms": 3.62,
+            "gate": 1.0133,
+            "in": {
+              "note": "9cc4d3afe7feeb85",
+              "phrase": "bb41f14b3ee2222d"
+            }
+          },
+          "piano_izq_b046_t048_p28": {
+            "velocity": 65,
+            "timing_ms": 1.83,
+            "gate": 1.0019,
+            "in": {
+              "note": "ded5880bab871efb",
+              "phrase": "bb41f14b3ee2222d"
+            }
+          },
+          "piano_izq_b047_t000_p33": {
+            "velocity": 69,
+            "timing_ms": 0.31,
+            "gate": 0.966,
+            "in": {
+              "note": "ea0880e88c4bdde6",
+              "phrase": "bb41f14b3ee2222d"
+            }
+          },
+          "piano_izq_b048_t000_p21": {
+            "velocity": 64,
+            "timing_ms": 3.15,
+            "gate": 0.9587,
+            "in": {
+              "note": "639403f4ba4b1d76",
+              "phrase": "be2c956811e7bd57"
+            }
+          },
+          "piano_izq_b048_t000_p33": {
+            "velocity": 64,
+            "timing_ms": 3.15,
+            "gate": 0.9587,
+            "in": {
+              "note": "611e6991c674ab98",
+              "phrase": "be2c956811e7bd57"
+            }
+          }
+        },
+        "cc": []
+      },
+      "mix": {
+        "level_dbfs": -24,
+        "reverb_db": -14,
+        "pan": 0.15,
+        "space": "hall",
+        "highpass": 18,
+        "depth_m": 2.5
+      },
+      "soundfont": "vcsl",
+      "patch": {
+        "bank": 0,
+        "program": 0
+      },
+      "program": 0,
+      "range": [
+        21,
+        108
+      ]
+    },
+    {
+      "id": "piano_der",
+      "role": "harmony",
+      "engine": "soundfont",
+      "notes": [
+        {
+          "id": "piano_der_b001_t048_p57",
+          "on": 1.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b001_t048_p60",
+          "on": 1.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b001_t048_p64",
+          "on": 1.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b001_t096_p57",
+          "on": 2.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b001_t096_p60",
+          "on": 2.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b001_t096_p64",
+          "on": 2.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b002_t048_p57",
+          "on": 4.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b002_t048_p60",
+          "on": 4.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b002_t048_p64",
+          "on": 4.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b002_t096_p57",
+          "on": 5.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b002_t096_p60",
+          "on": 5.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b002_t096_p64",
+          "on": 5.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b003_t048_p57",
+          "on": 7.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b003_t048_p62",
+          "on": 7.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b003_t048_p65",
+          "on": 7.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b003_t096_p57",
+          "on": 8.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b003_t096_p62",
+          "on": 8.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b003_t096_p65",
+          "on": 8.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b004_t048_p56",
+          "on": 10.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b004_t048_p62",
+          "on": 10.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b004_t048_p64",
+          "on": 10.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b004_t096_p56",
+          "on": 11.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b004_t096_p62",
+          "on": 11.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b004_t096_p64",
+          "on": 11.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b005_t048_p57",
+          "on": 13.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b005_t048_p60",
+          "on": 13.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b005_t048_p65",
+          "on": 13.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b005_t096_p57",
+          "on": 14.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b005_t096_p60",
+          "on": 14.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b005_t096_p65",
+          "on": 14.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b006_t048_p57",
+          "on": 16.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b006_t048_p62",
+          "on": 16.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b006_t048_p65",
+          "on": 16.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b006_t096_p57",
+          "on": 17.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b006_t096_p62",
+          "on": 17.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b006_t096_p65",
+          "on": 17.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b007_t048_p57",
+          "on": 19.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b007_t048_p59",
+          "on": 19.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b007_t048_p63",
+          "on": 19.0,
+          "duration": 1,
+          "pitch": 63
+        },
+        {
+          "id": "piano_der_b007_t096_p57",
+          "on": 20.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b007_t096_p59",
+          "on": 20.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b007_t096_p63",
+          "on": 20.0,
+          "duration": 1,
+          "pitch": 63
+        },
+        {
+          "id": "piano_der_b008_t048_p56",
+          "on": 22.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b008_t048_p59",
+          "on": 22.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b008_t048_p64",
+          "on": 22.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b008_t096_p56",
+          "on": 23.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b008_t096_p59",
+          "on": 23.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b008_t096_p64",
+          "on": 23.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b009_t048_p57",
+          "on": 25.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b009_t048_p60",
+          "on": 25.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b009_t048_p64",
+          "on": 25.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b009_t096_p57",
+          "on": 26.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b009_t096_p60",
+          "on": 26.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b009_t096_p64",
+          "on": 26.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b010_t048_p57",
+          "on": 28.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b010_t048_p60",
+          "on": 28.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b010_t048_p64",
+          "on": 28.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b010_t096_p57",
+          "on": 29.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b010_t096_p60",
+          "on": 29.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b010_t096_p64",
+          "on": 29.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b011_t048_p57",
+          "on": 31.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b011_t048_p62",
+          "on": 31.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b011_t048_p65",
+          "on": 31.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b011_t096_p57",
+          "on": 32.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b011_t096_p62",
+          "on": 32.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b011_t096_p65",
+          "on": 32.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b012_t048_p55",
+          "on": 34.0,
+          "duration": 1,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b012_t048_p59",
+          "on": 34.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b012_t048_p65",
+          "on": 34.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b012_t096_p55",
+          "on": 35.0,
+          "duration": 1,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b012_t096_p59",
+          "on": 35.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b012_t096_p65",
+          "on": 35.0,
+          "duration": 1,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b013_t048_p55",
+          "on": 37.0,
+          "duration": 1,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b013_t048_p60",
+          "on": 37.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b013_t048_p64",
+          "on": 37.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b013_t096_p55",
+          "on": 38.0,
+          "duration": 1,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b013_t096_p60",
+          "on": 38.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b013_t096_p64",
+          "on": 38.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b014_t000_p57",
+          "on": 39.0,
+          "duration": 2,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b014_t000_p60",
+          "on": 39.0,
+          "duration": 2,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b014_t000_p65",
+          "on": 39.0,
+          "duration": 2,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b014_t096_p57",
+          "on": 41.0,
+          "duration": 2,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b014_t096_p62",
+          "on": 41.0,
+          "duration": 2,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b014_t096_p65",
+          "on": 41.0,
+          "duration": 2,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b015_t048_p56",
+          "on": 43.0,
+          "duration": 2,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b015_t048_p62",
+          "on": 43.0,
+          "duration": 2,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b015_t048_p64",
+          "on": 43.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b016_t000_p57",
+          "on": 45.0,
+          "duration": 3,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b016_t000_p60",
+          "on": 45.0,
+          "duration": 3,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b016_t000_p64",
+          "on": 45.0,
+          "duration": 3,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b017_t048_p55",
+          "on": 49.0,
+          "duration": 0.5,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b017_t072_p60",
+          "on": 49.5,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b017_t096_p64",
+          "on": 50.0,
+          "duration": 0.5,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b017_t120_p60",
+          "on": 50.5,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b018_t048_p60",
+          "on": 52.0,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b018_t072_p62",
+          "on": 52.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b018_t096_p65",
+          "on": 53.0,
+          "duration": 0.5,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b018_t120_p62",
+          "on": 53.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b019_t048_p59",
+          "on": 55.0,
+          "duration": 0.5,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b019_t072_p65",
+          "on": 55.5,
+          "duration": 0.5,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b019_t096_p67",
+          "on": 56.0,
+          "duration": 0.5,
+          "pitch": 67
+        },
+        {
+          "id": "piano_der_b019_t120_p65",
+          "on": 56.5,
+          "duration": 0.5,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b020_t048_p60",
+          "on": 58.0,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b020_t072_p64",
+          "on": 58.5,
+          "duration": 0.5,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b020_t096_p67",
+          "on": 59.0,
+          "duration": 0.5,
+          "pitch": 67
+        },
+        {
+          "id": "piano_der_b020_t120_p64",
+          "on": 59.5,
+          "duration": 0.5,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b021_t048_p60",
+          "on": 61.0,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b021_t072_p64",
+          "on": 61.5,
+          "duration": 0.5,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b021_t096_p69",
+          "on": 62.0,
+          "duration": 0.5,
+          "pitch": 69
+        },
+        {
+          "id": "piano_der_b021_t120_p64",
+          "on": 62.5,
+          "duration": 0.5,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b022_t048_p60",
+          "on": 64.0,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b022_t072_p62",
+          "on": 64.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b022_t096_p66",
+          "on": 65.0,
+          "duration": 0.5,
+          "pitch": 66
+        },
+        {
+          "id": "piano_der_b022_t120_p62",
+          "on": 65.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b023_t048_p59",
+          "on": 67.0,
+          "duration": 0.5,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b023_t072_p62",
+          "on": 67.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b023_t096_p67",
+          "on": 68.0,
+          "duration": 0.5,
+          "pitch": 67
+        },
+        {
+          "id": "piano_der_b023_t120_p62",
+          "on": 68.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b024_t048_p55",
+          "on": 70.0,
+          "duration": 0.5,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b024_t072_p59",
+          "on": 70.5,
+          "duration": 0.5,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b024_t096_p65",
+          "on": 71.0,
+          "duration": 0.5,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b024_t120_p59",
+          "on": 71.5,
+          "duration": 0.5,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b025_t048_p55",
+          "on": 73.0,
+          "duration": 0.5,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b025_t072_p57",
+          "on": 73.5,
+          "duration": 0.5,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b025_t096_p60",
+          "on": 74.0,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b025_t120_p57",
+          "on": 74.5,
+          "duration": 0.5,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b026_t048_p60",
+          "on": 76.0,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b026_t072_p62",
+          "on": 76.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b026_t096_p65",
+          "on": 77.0,
+          "duration": 0.5,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b026_t120_p62",
+          "on": 77.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b027_t048_p53",
+          "on": 79.0,
+          "duration": 0.5,
+          "pitch": 53
+        },
+        {
+          "id": "piano_der_b027_t072_p55",
+          "on": 79.5,
+          "duration": 0.5,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b027_t096_p59",
+          "on": 80.0,
+          "duration": 0.5,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b027_t120_p55",
+          "on": 80.5,
+          "duration": 0.5,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b028_t048_p55",
+          "on": 82.0,
+          "duration": 0.5,
+          "pitch": 55
+        },
+        {
+          "id": "piano_der_b028_t072_p59",
+          "on": 82.5,
+          "duration": 0.5,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b028_t096_p64",
+          "on": 83.0,
+          "duration": 0.5,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b028_t120_p59",
+          "on": 83.5,
+          "duration": 0.5,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b029_t048_p52",
+          "on": 85.0,
+          "duration": 0.5,
+          "pitch": 52
+        },
+        {
+          "id": "piano_der_b029_t072_p57",
+          "on": 85.5,
+          "duration": 0.5,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b029_t096_p60",
+          "on": 86.0,
+          "duration": 0.5,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b029_t120_p57",
+          "on": 86.5,
+          "duration": 0.5,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b030_t048_p57",
+          "on": 88.0,
+          "duration": 0.5,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b030_t072_p62",
+          "on": 88.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b030_t096_p65",
+          "on": 89.0,
+          "duration": 0.5,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b030_t120_p62",
+          "on": 89.5,
+          "duration": 0.5,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b031_t000_p56",
+          "on": 90.0,
+          "duration": 3,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b031_t000_p62",
+          "on": 90.0,
+          "duration": 3,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b031_t000_p74",
+          "on": 90.0,
+          "duration": 3,
+          "pitch": 74
+        },
+        {
+          "id": "piano_der_b032_t048_p56",
+          "on": 94.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b032_t048_p62",
+          "on": 94.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b032_t048_p64",
+          "on": 94.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b032_t096_p56",
+          "on": 95.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b032_t096_p62",
+          "on": 95.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b032_t096_p64",
+          "on": 95.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b033_t048_p64",
+          "on": 97.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b033_t048_p57",
+          "on": 97.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b033_t048_p60",
+          "on": 97.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b033_t096_p57",
+          "on": 98.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b033_t096_p60",
+          "on": 98.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b034_t048_p64",
+          "on": 100.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b034_t048_p57",
+          "on": 100.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b034_t048_p60",
+          "on": 100.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b034_t096_p57",
+          "on": 101.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b034_t096_p60",
+          "on": 101.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b035_t048_p65",
+          "on": 103.0,
+          "duration": 2,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b035_t048_p57",
+          "on": 103.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b035_t048_p62",
+          "on": 103.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b035_t096_p57",
+          "on": 104.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b035_t096_p62",
+          "on": 104.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b036_t048_p64",
+          "on": 106.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b036_t048_p56",
+          "on": 106.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b036_t048_p62",
+          "on": 106.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b036_t096_p56",
+          "on": 107.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b036_t096_p62",
+          "on": 107.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b037_t048_p65",
+          "on": 109.0,
+          "duration": 2,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b037_t048_p57",
+          "on": 109.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b037_t048_p60",
+          "on": 109.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b037_t096_p57",
+          "on": 110.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b037_t096_p60",
+          "on": 110.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b038_t048_p65",
+          "on": 112.0,
+          "duration": 2,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b038_t048_p57",
+          "on": 112.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b038_t048_p62",
+          "on": 112.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b038_t096_p57",
+          "on": 113.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b038_t096_p62",
+          "on": 113.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b039_t048_p63",
+          "on": 115.0,
+          "duration": 2,
+          "pitch": 63
+        },
+        {
+          "id": "piano_der_b039_t048_p57",
+          "on": 115.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b039_t048_p59",
+          "on": 115.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b039_t096_p57",
+          "on": 116.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b039_t096_p59",
+          "on": 116.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b040_t048_p56",
+          "on": 118.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b040_t048_p59",
+          "on": 118.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b040_t048_p64",
+          "on": 118.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b040_t096_p56",
+          "on": 119.0,
+          "duration": 1,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b040_t096_p59",
+          "on": 119.0,
+          "duration": 1,
+          "pitch": 59
+        },
+        {
+          "id": "piano_der_b040_t096_p64",
+          "on": 119.0,
+          "duration": 1,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b041_t048_p64",
+          "on": 121.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b041_t048_p57",
+          "on": 121.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b041_t048_p60",
+          "on": 121.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b041_t096_p57",
+          "on": 122.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b041_t096_p60",
+          "on": 122.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b042_t048_p67",
+          "on": 124.0,
+          "duration": 2,
+          "pitch": 67
+        },
+        {
+          "id": "piano_der_b042_t048_p57",
+          "on": 124.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b042_t048_p61",
+          "on": 124.0,
+          "duration": 1,
+          "pitch": 61
+        },
+        {
+          "id": "piano_der_b042_t096_p57",
+          "on": 125.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b042_t096_p61",
+          "on": 125.0,
+          "duration": 1,
+          "pitch": 61
+        },
+        {
+          "id": "piano_der_b043_t048_p65",
+          "on": 127.0,
+          "duration": 2,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b043_t048_p57",
+          "on": 127.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b043_t048_p62",
+          "on": 127.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b043_t096_p57",
+          "on": 128.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b043_t096_p62",
+          "on": 128.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b044_t048_p65",
+          "on": 130.0,
+          "duration": 2,
+          "pitch": 65
+        },
+        {
+          "id": "piano_der_b044_t048_p58",
+          "on": 130.0,
+          "duration": 1,
+          "pitch": 58
+        },
+        {
+          "id": "piano_der_b044_t048_p62",
+          "on": 130.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b044_t096_p58",
+          "on": 131.0,
+          "duration": 1,
+          "pitch": 58
+        },
+        {
+          "id": "piano_der_b044_t096_p62",
+          "on": 131.0,
+          "duration": 1,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b045_t000_p60",
+          "on": 132.0,
+          "duration": 2,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b045_t000_p64",
+          "on": 132.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b045_t000_p69",
+          "on": 132.0,
+          "duration": 2,
+          "pitch": 69
+        },
+        {
+          "id": "piano_der_b045_t096_p62",
+          "on": 134.0,
+          "duration": 2,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b045_t096_p64",
+          "on": 134.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b045_t096_p68",
+          "on": 134.0,
+          "duration": 2,
+          "pitch": 68
+        },
+        {
+          "id": "piano_der_b046_t048_p56",
+          "on": 136.0,
+          "duration": 2,
+          "pitch": 56
+        },
+        {
+          "id": "piano_der_b046_t048_p62",
+          "on": 136.0,
+          "duration": 2,
+          "pitch": 62
+        },
+        {
+          "id": "piano_der_b046_t048_p64",
+          "on": 136.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b047_t048_p64",
+          "on": 139.0,
+          "duration": 2,
+          "pitch": 64
+        },
+        {
+          "id": "piano_der_b047_t048_p57",
+          "on": 139.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b047_t048_p60",
+          "on": 139.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b047_t096_p57",
+          "on": 140.0,
+          "duration": 1,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b047_t096_p60",
+          "on": 140.0,
+          "duration": 1,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b048_t000_p57",
+          "on": 141.0,
+          "duration": 3,
+          "pitch": 57
+        },
+        {
+          "id": "piano_der_b048_t000_p60",
+          "on": 141.0,
+          "duration": 3,
+          "pitch": 60
+        },
+        {
+          "id": "piano_der_b048_t000_p64",
+          "on": 141.0,
+          "duration": 3,
+          "pitch": 64
+        }
+      ],
+      "performance": {
+        "notes": {
+          "piano_der_b001_t048_p57": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": 8.79,
+            "in": {
+              "note": "e60832befd005fbb",
+              "phrase": "982de33c9db76401"
+            }
+          },
+          "piano_der_b001_t048_p60": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -1.94,
+            "in": {
+              "note": "33a02016d13ca83f",
+              "phrase": "982de33c9db76401"
+            }
+          },
+          "piano_der_b001_t048_p64": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -6.89,
+            "in": {
+              "note": "78b5b6aff634bfba",
+              "phrase": "982de33c9db76401"
+            }
+          },
+          "piano_der_b001_t096_p57": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -9.05,
+            "in": {
+              "note": "daa9aac6d4cc52e6",
+              "phrase": "982de33c9db76401"
+            }
+          },
+          "piano_der_b001_t096_p60": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -12.0,
+            "in": {
+              "note": "5d63a5aa4f748a79",
+              "phrase": "982de33c9db76401"
+            }
+          },
+          "piano_der_b001_t096_p64": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -12.54,
+            "in": {
+              "note": "b9cf7f512efa9944",
+              "phrase": "982de33c9db76401"
+            }
+          },
+          "piano_der_b002_t048_p57": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -11.58,
+            "in": {
+              "note": "98e6854381223db9",
+              "phrase": "9065814fc3a93188"
+            }
+          },
+          "piano_der_b002_t048_p60": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -4.86,
+            "in": {
+              "note": "f7c21e1e9189d4cb",
+              "phrase": "9065814fc3a93188"
+            }
+          },
+          "piano_der_b002_t048_p64": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -13.63,
+            "in": {
+              "note": "697737301182af59",
+              "phrase": "9065814fc3a93188"
+            }
+          },
+          "piano_der_b002_t096_p57": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": 2.17,
+            "in": {
+              "note": "c41f32a571e11624",
+              "phrase": "9065814fc3a93188"
+            }
+          },
+          "piano_der_b002_t096_p60": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": 11.4,
+            "in": {
+              "note": "aad1aee12d5b4ee6",
+              "phrase": "9065814fc3a93188"
+            }
+          },
+          "piano_der_b002_t096_p64": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -6.84,
+            "in": {
+              "note": "98cdfec3110aad65",
+              "phrase": "9065814fc3a93188"
+            }
+          },
+          "piano_der_b003_t048_p57": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": 0.47,
+            "in": {
+              "note": "03523b8eef22e816",
+              "phrase": "014c095af54ab7e6"
+            }
+          },
+          "piano_der_b003_t048_p62": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -0.58,
+            "in": {
+              "note": "e1de165452117ba5",
+              "phrase": "014c095af54ab7e6"
+            }
+          },
+          "piano_der_b003_t048_p65": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -6.93,
+            "in": {
+              "note": "ccacb235ae542e18",
+              "phrase": "014c095af54ab7e6"
+            }
+          },
+          "piano_der_b003_t096_p57": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": 14.22,
+            "in": {
+              "note": "54394f0f1d47d5c3",
+              "phrase": "014c095af54ab7e6"
+            }
+          },
+          "piano_der_b003_t096_p62": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": 12.1,
+            "in": {
+              "note": "d06c1f77a0328853",
+              "phrase": "014c095af54ab7e6"
+            }
+          },
+          "piano_der_b003_t096_p65": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": 1.65,
+            "in": {
+              "note": "f61bf0b35192675b",
+              "phrase": "014c095af54ab7e6"
+            }
+          },
+          "piano_der_b004_t048_p56": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -4.18,
+            "in": {
+              "note": "eb16305caf518df1",
+              "phrase": "0b34eba5c9ef15cc"
+            }
+          },
+          "piano_der_b004_t048_p62": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -3.92,
+            "in": {
+              "note": "0e6622736218c922",
+              "phrase": "0b34eba5c9ef15cc"
+            }
+          },
+          "piano_der_b004_t048_p64": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -5.9,
+            "in": {
+              "note": "4e89eec1c443b16d",
+              "phrase": "0b34eba5c9ef15cc"
+            }
+          },
+          "piano_der_b004_t096_p56": {
+            "velocity": 52,
+            "gate": 0.55,
+            "timing_ms": 4.93,
+            "in": {
+              "note": "85404a0b35fbcb46",
+              "phrase": "0b34eba5c9ef15cc"
+            }
+          },
+          "piano_der_b004_t096_p62": {
+            "velocity": 52,
+            "gate": 0.55,
+            "timing_ms": 3.26,
+            "in": {
+              "note": "415ad44defff56d2",
+              "phrase": "0b34eba5c9ef15cc"
+            }
+          },
+          "piano_der_b004_t096_p64": {
+            "velocity": 52,
+            "gate": 0.55,
+            "timing_ms": -11.69,
+            "in": {
+              "note": "c2bf565da94960e2",
+              "phrase": "0b34eba5c9ef15cc"
+            }
+          },
+          "piano_der_b005_t048_p57": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -10.06,
+            "in": {
+              "note": "f56b7cabadc7e221",
+              "phrase": "f76311ccd8a54672"
+            }
+          },
+          "piano_der_b005_t048_p60": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": 7.44,
+            "in": {
+              "note": "5ae68305877e266e",
+              "phrase": "f76311ccd8a54672"
+            }
+          },
+          "piano_der_b005_t048_p65": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -12.33,
+            "in": {
+              "note": "8de093750581bcce",
+              "phrase": "f76311ccd8a54672"
+            }
+          },
+          "piano_der_b005_t096_p57": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -6.12,
+            "in": {
+              "note": "4b66b8fce7704d43",
+              "phrase": "f76311ccd8a54672"
+            }
+          },
+          "piano_der_b005_t096_p60": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -5.69,
+            "in": {
+              "note": "797be4a86e874a81",
+              "phrase": "f76311ccd8a54672"
+            }
+          },
+          "piano_der_b005_t096_p65": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -8.93,
+            "in": {
+              "note": "c83323376f0fa642",
+              "phrase": "f76311ccd8a54672"
+            }
+          },
+          "piano_der_b006_t048_p57": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": 2.69,
+            "in": {
+              "note": "144250cb57fb9532",
+              "phrase": "534950096cb381ef"
+            }
+          },
+          "piano_der_b006_t048_p62": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": 7.06,
+            "in": {
+              "note": "16d1c7ae09ef904c",
+              "phrase": "534950096cb381ef"
+            }
+          },
+          "piano_der_b006_t048_p65": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -3.88,
+            "in": {
+              "note": "26a675207b4be4b0",
+              "phrase": "534950096cb381ef"
+            }
+          },
+          "piano_der_b006_t096_p57": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -5.33,
+            "in": {
+              "note": "d7d542b9e041fc3a",
+              "phrase": "534950096cb381ef"
+            }
+          },
+          "piano_der_b006_t096_p62": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -7.36,
+            "in": {
+              "note": "8abad9c33be2b888",
+              "phrase": "534950096cb381ef"
+            }
+          },
+          "piano_der_b006_t096_p65": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -7.38,
+            "in": {
+              "note": "150af1d214d1fa5d",
+              "phrase": "534950096cb381ef"
+            }
+          },
+          "piano_der_b007_t048_p57": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": 11.83,
+            "in": {
+              "note": "2474091b0cfe26a7",
+              "phrase": "34f1ae148c9c1d0b"
+            }
+          },
+          "piano_der_b007_t048_p59": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": -1.1,
+            "in": {
+              "note": "0c4535c6e50f12a4",
+              "phrase": "34f1ae148c9c1d0b"
+            }
+          },
+          "piano_der_b007_t048_p63": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": -5.56,
+            "in": {
+              "note": "05692909b566825d",
+              "phrase": "34f1ae148c9c1d0b"
+            }
+          },
+          "piano_der_b007_t096_p57": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -1.65,
+            "in": {
+              "note": "94d21103becc652a",
+              "phrase": "34f1ae148c9c1d0b"
+            }
+          },
+          "piano_der_b007_t096_p59": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": 2.62,
+            "in": {
+              "note": "88afd18cb956c4c6",
+              "phrase": "34f1ae148c9c1d0b"
+            }
+          },
+          "piano_der_b007_t096_p63": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -6.38,
+            "in": {
+              "note": "0d7665b45ddc447f",
+              "phrase": "34f1ae148c9c1d0b"
+            }
+          },
+          "piano_der_b008_t048_p56": {
+            "velocity": 56,
+            "gate": 0.55,
+            "timing_ms": 8.54,
+            "in": {
+              "note": "02054dd537b927d3",
+              "phrase": "b1840b2b9ffe72ea"
+            }
+          },
+          "piano_der_b008_t048_p59": {
+            "velocity": 56,
+            "gate": 0.55,
+            "timing_ms": -4.83,
+            "in": {
+              "note": "d4c931a0c72b76d8",
+              "phrase": "b1840b2b9ffe72ea"
+            }
+          },
+          "piano_der_b008_t048_p64": {
+            "velocity": 56,
+            "gate": 0.55,
+            "timing_ms": -7.52,
+            "in": {
+              "note": "5e3a614dc5f66733",
+              "phrase": "b1840b2b9ffe72ea"
+            }
+          },
+          "piano_der_b008_t096_p56": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": 13.18,
+            "in": {
+              "note": "613ab9b22ce4e1b2",
+              "phrase": "b1840b2b9ffe72ea"
+            }
+          },
+          "piano_der_b008_t096_p59": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": 0.92,
+            "in": {
+              "note": "d26f36393f4bbe7e",
+              "phrase": "b1840b2b9ffe72ea"
+            }
+          },
+          "piano_der_b008_t096_p64": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -4.23,
+            "in": {
+              "note": "13ddb29a59c3a91a",
+              "phrase": "b1840b2b9ffe72ea"
+            }
+          },
+          "piano_der_b009_t048_p57": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -15.08,
+            "in": {
+              "note": "f35e5a5291750cf6",
+              "phrase": "7fc77d1b6dfb563e"
+            }
+          },
+          "piano_der_b009_t048_p60": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -14.72,
+            "in": {
+              "note": "897d835a97169c04",
+              "phrase": "7fc77d1b6dfb563e"
+            }
+          },
+          "piano_der_b009_t048_p64": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -18.8,
+            "in": {
+              "note": "b160ed09f0c5824a",
+              "phrase": "7fc77d1b6dfb563e"
+            }
+          },
+          "piano_der_b009_t096_p57": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -11.13,
+            "in": {
+              "note": "f8f518398846c2f6",
+              "phrase": "7fc77d1b6dfb563e"
+            }
+          },
+          "piano_der_b009_t096_p60": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -11.36,
+            "in": {
+              "note": "aefd195c2ffbcd4b",
+              "phrase": "7fc77d1b6dfb563e"
+            }
+          },
+          "piano_der_b009_t096_p64": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -18.01,
+            "in": {
+              "note": "c5c09dcf01b71d7d",
+              "phrase": "7fc77d1b6dfb563e"
+            }
+          },
+          "piano_der_b010_t048_p57": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -0.62,
+            "in": {
+              "note": "560f633776a18ce9",
+              "phrase": "33e9a37df0fcde1e"
+            }
+          },
+          "piano_der_b010_t048_p60": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": 5.19,
+            "in": {
+              "note": "bffd9193d2a77564",
+              "phrase": "33e9a37df0fcde1e"
+            }
+          },
+          "piano_der_b010_t048_p64": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -14.05,
+            "in": {
+              "note": "55e5d99dd71d8836",
+              "phrase": "33e9a37df0fcde1e"
+            }
+          },
+          "piano_der_b010_t096_p57": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -4.75,
+            "in": {
+              "note": "965489719baa7f48",
+              "phrase": "33e9a37df0fcde1e"
+            }
+          },
+          "piano_der_b010_t096_p60": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -10.7,
+            "in": {
+              "note": "90cc6e99fd8c7333",
+              "phrase": "33e9a37df0fcde1e"
+            }
+          },
+          "piano_der_b010_t096_p64": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -12.62,
+            "in": {
+              "note": "0ece7e5db3bcd9fe",
+              "phrase": "33e9a37df0fcde1e"
+            }
+          },
+          "piano_der_b011_t048_p57": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": 10.03,
+            "in": {
+              "note": "fd396732b502c40a",
+              "phrase": "d148e561700f23fb"
+            }
+          },
+          "piano_der_b011_t048_p62": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": 5.46,
+            "in": {
+              "note": "11e5271056eb5860",
+              "phrase": "d148e561700f23fb"
+            }
+          },
+          "piano_der_b011_t048_p65": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": -8.07,
+            "in": {
+              "note": "99ec769611dfd79c",
+              "phrase": "d148e561700f23fb"
+            }
+          },
+          "piano_der_b011_t096_p57": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -2.15,
+            "in": {
+              "note": "63364395f4e010f3",
+              "phrase": "d148e561700f23fb"
+            }
+          },
+          "piano_der_b011_t096_p62": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -11.17,
+            "in": {
+              "note": "932b98c19a28c583",
+              "phrase": "d148e561700f23fb"
+            }
+          },
+          "piano_der_b011_t096_p65": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -15.48,
+            "in": {
+              "note": "668ca3a5c354df7e",
+              "phrase": "d148e561700f23fb"
+            }
+          },
+          "piano_der_b012_t048_p55": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -10.94,
+            "in": {
+              "note": "e3960b55f51b41c8",
+              "phrase": "b8f8033c63e2afcc"
+            }
+          },
+          "piano_der_b012_t048_p59": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -12.35,
+            "in": {
+              "note": "804b6404534dff79",
+              "phrase": "b8f8033c63e2afcc"
+            }
+          },
+          "piano_der_b012_t048_p65": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -20.68,
+            "in": {
+              "note": "db9b0b8dd3046264",
+              "phrase": "b8f8033c63e2afcc"
+            }
+          },
+          "piano_der_b012_t096_p55": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -1.01,
+            "in": {
+              "note": "a07fcabc69e0387d",
+              "phrase": "b8f8033c63e2afcc"
+            }
+          },
+          "piano_der_b012_t096_p59": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -3.86,
+            "in": {
+              "note": "ddcff3d0c13db98d",
+              "phrase": "b8f8033c63e2afcc"
+            }
+          },
+          "piano_der_b012_t096_p65": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -18.16,
+            "in": {
+              "note": "2ec64877dea14135",
+              "phrase": "b8f8033c63e2afcc"
+            }
+          },
+          "piano_der_b013_t048_p55": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -0.51,
+            "in": {
+              "note": "bc0a4420248838b7",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b013_t048_p60": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": 9.06,
+            "in": {
+              "note": "006a2278e356bc8e",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b013_t048_p64": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -9.69,
+            "in": {
+              "note": "a8b2d5b676323fe1",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b013_t096_p55": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -5.33,
+            "in": {
+              "note": "a69cd7785e3888c9",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b013_t096_p60": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -4.82,
+            "in": {
+              "note": "4e490976b6f8b195",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b013_t096_p64": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -9.79,
+            "in": {
+              "note": "602e798670921f37",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b014_t000_p57": {
+            "velocity": 56,
+            "timing_ms": -1.6,
+            "gate": 1.015,
+            "in": {
+              "note": "ae3343dfcc1f56e4",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b014_t000_p60": {
+            "velocity": 56,
+            "timing_ms": -2.62,
+            "gate": 1.015,
+            "in": {
+              "note": "8f821288eb3a060b",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b014_t000_p65": {
+            "velocity": 56,
+            "timing_ms": -12.44,
+            "gate": 1.015,
+            "in": {
+              "note": "683227c89a6339dd",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b014_t096_p57": {
+            "velocity": 56,
+            "timing_ms": -0.98,
+            "gate": 1.015,
+            "in": {
+              "note": "b591c5446a650485",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b014_t096_p62": {
+            "velocity": 56,
+            "timing_ms": 4.58,
+            "gate": 1.015,
+            "in": {
+              "note": "3b35529ada3cdf6f",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b014_t096_p65": {
+            "velocity": 56,
+            "timing_ms": -9.25,
+            "gate": 1.015,
+            "in": {
+              "note": "5f96b0d3b9aa7252",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b015_t048_p56": {
+            "velocity": 56,
+            "timing_ms": 9.82,
+            "gate": 1.015,
+            "in": {
+              "note": "9d4344ba878f09d6",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b015_t048_p62": {
+            "velocity": 56,
+            "timing_ms": 7.89,
+            "gate": 1.015,
+            "in": {
+              "note": "9bf83ceeba3cd87f",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b015_t048_p64": {
+            "velocity": 56,
+            "timing_ms": -9.49,
+            "gate": 1.015,
+            "in": {
+              "note": "b4316a5c4bd32615",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b016_t000_p57": {
+            "velocity": 52,
+            "timing_ms": -9.78,
+            "gate": 1.015,
+            "in": {
+              "note": "09427a45d99d40e2",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b016_t000_p60": {
+            "velocity": 52,
+            "timing_ms": -10.09,
+            "gate": 1.015,
+            "in": {
+              "note": "ea08581afbb56885",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b016_t000_p64": {
+            "velocity": 52,
+            "timing_ms": -12.64,
+            "gate": 1.015,
+            "in": {
+              "note": "4451073f805bbed0",
+              "phrase": "c59fe8f9e1c5e961"
+            }
+          },
+          "piano_der_b017_t048_p55": {
+            "velocity": 38,
+            "timing_ms": -4.91,
+            "gate": 0.97,
+            "in": {
+              "note": "34f2025547b7402a",
+              "phrase": "eefacde7c9760971"
+            }
+          },
+          "piano_der_b017_t072_p60": {
+            "velocity": 39,
+            "timing_ms": -3.51,
+            "gate": 0.97,
+            "in": {
+              "note": "5c9095342d7e96e9",
+              "phrase": "eefacde7c9760971"
+            }
+          },
+          "piano_der_b017_t096_p64": {
+            "velocity": 40,
+            "timing_ms": -1.49,
+            "gate": 0.97,
+            "in": {
+              "note": "4ef7ebaef956e005",
+              "phrase": "eefacde7c9760971"
+            }
+          },
+          "piano_der_b017_t120_p60": {
+            "velocity": 40,
+            "timing_ms": -3.74,
+            "gate": 0.97,
+            "in": {
+              "note": "d8e235a81ca06fa5",
+              "phrase": "eefacde7c9760971"
+            }
+          },
+          "piano_der_b018_t048_p60": {
+            "velocity": 41,
+            "timing_ms": -4.54,
+            "gate": 0.97,
+            "in": {
+              "note": "d1f74bf8d28ac7e2",
+              "phrase": "e2776b38e0a01ed8"
+            }
+          },
+          "piano_der_b018_t072_p62": {
+            "velocity": 42,
+            "timing_ms": -1.05,
+            "gate": 0.97,
+            "in": {
+              "note": "1379527845174b4e",
+              "phrase": "e2776b38e0a01ed8"
+            }
+          },
+          "piano_der_b018_t096_p65": {
+            "velocity": 44,
+            "timing_ms": -1.0,
+            "gate": 0.97,
+            "in": {
+              "note": "e072f3054cf405b3",
+              "phrase": "e2776b38e0a01ed8"
+            }
+          },
+          "piano_der_b018_t120_p62": {
+            "velocity": 41,
+            "timing_ms": -3.84,
+            "gate": 0.97,
+            "in": {
+              "note": "ea508fbe398789ce",
+              "phrase": "e2776b38e0a01ed8"
+            }
+          },
+          "piano_der_b019_t048_p59": {
+            "velocity": 42,
+            "timing_ms": 4.99,
+            "gate": 0.97,
+            "in": {
+              "note": "824f5028b6171c4e",
+              "phrase": "175262211fd1426f"
+            }
+          },
+          "piano_der_b019_t072_p65": {
+            "velocity": 44,
+            "timing_ms": -0.67,
+            "gate": 0.97,
+            "in": {
+              "note": "91c583ed49704d9c",
+              "phrase": "175262211fd1426f"
+            }
+          },
+          "piano_der_b019_t096_p67": {
+            "velocity": 45,
+            "timing_ms": 3.33,
+            "gate": 0.97,
+            "in": {
+              "note": "5463a9c67570bcdd",
+              "phrase": "175262211fd1426f"
+            }
+          },
+          "piano_der_b019_t120_p65": {
+            "velocity": 45,
+            "timing_ms": 1.33,
+            "gate": 0.97,
+            "in": {
+              "note": "6889c756d53371fc",
+              "phrase": "175262211fd1426f"
+            }
+          },
+          "piano_der_b020_t048_p60": {
+            "velocity": 41,
+            "timing_ms": 0.3,
+            "gate": 0.97,
+            "in": {
+              "note": "8919e72a6088383e",
+              "phrase": "56c5790b028cc7f1"
+            }
+          },
+          "piano_der_b020_t072_p64": {
+            "velocity": 41,
+            "timing_ms": -3.39,
+            "gate": 0.97,
+            "in": {
+              "note": "7c6777a8cb8f43f4",
+              "phrase": "56c5790b028cc7f1"
+            }
+          },
+          "piano_der_b020_t096_p67": {
+            "velocity": 42,
+            "timing_ms": 4.64,
+            "gate": 0.97,
+            "in": {
+              "note": "82793b4df4c1d8d8",
+              "phrase": "56c5790b028cc7f1"
+            }
+          },
+          "piano_der_b020_t120_p64": {
+            "velocity": 39,
+            "timing_ms": 3.86,
+            "gate": 0.97,
+            "in": {
+              "note": "aa30a297b213b5d1",
+              "phrase": "56c5790b028cc7f1"
+            }
+          },
+          "piano_der_b021_t048_p60": {
+            "velocity": 39,
+            "timing_ms": -3.68,
+            "gate": 0.97,
+            "in": {
+              "note": "1b26db326e6f1403",
+              "phrase": "fd13c0dc2100a4ca"
+            }
+          },
+          "piano_der_b021_t072_p64": {
+            "velocity": 41,
+            "timing_ms": -8.18,
+            "gate": 0.97,
+            "in": {
+              "note": "8be443345430a5cb",
+              "phrase": "fd13c0dc2100a4ca"
+            }
+          },
+          "piano_der_b021_t096_p69": {
+            "velocity": 44,
+            "timing_ms": -5.62,
+            "gate": 0.97,
+            "in": {
+              "note": "1fdc6c945de8dcbe",
+              "phrase": "fd13c0dc2100a4ca"
+            }
+          },
+          "piano_der_b021_t120_p64": {
+            "velocity": 39,
+            "timing_ms": -4.3,
+            "gate": 0.97,
+            "in": {
+              "note": "09b8cd752a896e93",
+              "phrase": "fd13c0dc2100a4ca"
+            }
+          },
+          "piano_der_b022_t048_p60": {
+            "velocity": 42,
+            "timing_ms": -1.89,
+            "gate": 0.97,
+            "in": {
+              "note": "d7e642e334aab0d2",
+              "phrase": "fa53b89fd7194cfd"
+            }
+          },
+          "piano_der_b022_t072_p62": {
+            "velocity": 41,
+            "timing_ms": 1.83,
+            "gate": 0.97,
+            "in": {
+              "note": "28c39fa233b1cfda",
+              "phrase": "fa53b89fd7194cfd"
+            }
+          },
+          "piano_der_b022_t096_p66": {
+            "velocity": 45,
+            "timing_ms": 2.71,
+            "gate": 0.97,
+            "in": {
+              "note": "05f0ec33d12df79b",
+              "phrase": "fa53b89fd7194cfd"
+            }
+          },
+          "piano_der_b022_t120_p62": {
+            "velocity": 42,
+            "timing_ms": -0.38,
+            "gate": 0.97,
+            "in": {
+              "note": "34c375f4ca6c6af3",
+              "phrase": "fa53b89fd7194cfd"
+            }
+          },
+          "piano_der_b023_t048_p59": {
+            "velocity": 42,
+            "timing_ms": 7.59,
+            "gate": 0.97,
+            "in": {
+              "note": "3e5649678138edd7",
+              "phrase": "1258c7dc00618457"
+            }
+          },
+          "piano_der_b023_t072_p62": {
+            "velocity": 43,
+            "timing_ms": 6.77,
+            "gate": 0.97,
+            "in": {
+              "note": "0a62d31bcc482e11",
+              "phrase": "1258c7dc00618457"
+            }
+          },
+          "piano_der_b023_t096_p67": {
+            "velocity": 46,
+            "timing_ms": 11.98,
+            "gate": 0.97,
+            "in": {
+              "note": "0d3951ad1a55aab3",
+              "phrase": "1258c7dc00618457"
+            }
+          },
+          "piano_der_b023_t120_p62": {
+            "velocity": 40,
+            "timing_ms": 2.81,
+            "gate": 0.97,
+            "in": {
+              "note": "0ca556014968d8dc",
+              "phrase": "1258c7dc00618457"
+            }
+          },
+          "piano_der_b024_t048_p55": {
+            "velocity": 40,
+            "timing_ms": -3.64,
+            "gate": 0.97,
+            "in": {
+              "note": "25362d9b3ff2b574",
+              "phrase": "bf19826418b8f9d5"
+            }
+          },
+          "piano_der_b024_t072_p59": {
+            "velocity": 39,
+            "timing_ms": -1.61,
+            "gate": 0.97,
+            "in": {
+              "note": "17e857748ba4ba43",
+              "phrase": "bf19826418b8f9d5"
+            }
+          },
+          "piano_der_b024_t096_p65": {
+            "velocity": 41,
+            "timing_ms": 5.01,
+            "gate": 0.97,
+            "in": {
+              "note": "c9adb84f22d6ec44",
+              "phrase": "bf19826418b8f9d5"
+            }
+          },
+          "piano_der_b024_t120_p59": {
+            "velocity": 38,
+            "timing_ms": -3.15,
+            "gate": 0.97,
+            "in": {
+              "note": "9940f09f51c4fb88",
+              "phrase": "bf19826418b8f9d5"
+            }
+          },
+          "piano_der_b025_t048_p55": {
+            "velocity": 41,
+            "timing_ms": -1.4,
+            "gate": 0.97,
+            "in": {
+              "note": "09befdaccb327ca4",
+              "phrase": "62ec2e2e02aa9a43"
+            }
+          },
+          "piano_der_b025_t072_p57": {
+            "velocity": 40,
+            "timing_ms": 3.71,
+            "gate": 0.97,
+            "in": {
+              "note": "47626a2e9b77e2cb",
+              "phrase": "62ec2e2e02aa9a43"
+            }
+          },
+          "piano_der_b025_t096_p60": {
+            "velocity": 44,
+            "timing_ms": 0.28,
+            "gate": 0.97,
+            "in": {
+              "note": "76b050bbda2da45c",
+              "phrase": "62ec2e2e02aa9a43"
+            }
+          },
+          "piano_der_b025_t120_p57": {
+            "velocity": 39,
+            "timing_ms": 4.88,
+            "gate": 0.97,
+            "in": {
+              "note": "43e1fb15069ad82f",
+              "phrase": "62ec2e2e02aa9a43"
+            }
+          },
+          "piano_der_b026_t048_p60": {
+            "velocity": 46,
+            "timing_ms": 0.64,
+            "gate": 0.97,
+            "in": {
+              "note": "8a2bbf26546ecdaf",
+              "phrase": "789f63da8e03e5b0"
+            }
+          },
+          "piano_der_b026_t072_p62": {
+            "velocity": 45,
+            "timing_ms": 4.9,
+            "gate": 0.97,
+            "in": {
+              "note": "9ba5492a3fee4512",
+              "phrase": "789f63da8e03e5b0"
+            }
+          },
+          "piano_der_b026_t096_p65": {
+            "velocity": 48,
+            "timing_ms": 3.3,
+            "gate": 0.97,
+            "in": {
+              "note": "eb5f912e18931060",
+              "phrase": "789f63da8e03e5b0"
+            }
+          },
+          "piano_der_b026_t120_p62": {
+            "velocity": 45,
+            "timing_ms": 6.94,
+            "gate": 0.97,
+            "in": {
+              "note": "202dd51ea44cc0cf",
+              "phrase": "789f63da8e03e5b0"
+            }
+          },
+          "piano_der_b027_t048_p53": {
+            "velocity": 45,
+            "timing_ms": 8.3,
+            "gate": 0.97,
+            "in": {
+              "note": "44b35672b13176a7",
+              "phrase": "94295b1a4701c59a"
+            }
+          },
+          "piano_der_b027_t072_p55": {
+            "velocity": 46,
+            "timing_ms": 1.44,
+            "gate": 0.97,
+            "in": {
+              "note": "04fd5d47c6ef56d1",
+              "phrase": "94295b1a4701c59a"
+            }
+          },
+          "piano_der_b027_t096_p59": {
+            "velocity": 50,
+            "timing_ms": 3.31,
+            "gate": 0.97,
+            "in": {
+              "note": "678e3fc3e4bd071b",
+              "phrase": "94295b1a4701c59a"
+            }
+          },
+          "piano_der_b027_t120_p55": {
+            "velocity": 45,
+            "timing_ms": 2.06,
+            "gate": 0.97,
+            "in": {
+              "note": "77c894563277b93d",
+              "phrase": "94295b1a4701c59a"
+            }
+          },
+          "piano_der_b028_t048_p55": {
+            "velocity": 43,
+            "timing_ms": 5.83,
+            "gate": 0.97,
+            "in": {
+              "note": "1dcc998eab4d3a1d",
+              "phrase": "3f65aa2e7bef7578"
+            }
+          },
+          "piano_der_b028_t072_p59": {
+            "velocity": 44,
+            "timing_ms": 8.73,
+            "gate": 0.97,
+            "in": {
+              "note": "97181354d7cfe05d",
+              "phrase": "3f65aa2e7bef7578"
+            }
+          },
+          "piano_der_b028_t096_p64": {
+            "velocity": 48,
+            "timing_ms": 6.03,
+            "gate": 0.97,
+            "in": {
+              "note": "da85feb23edf8603",
+              "phrase": "3f65aa2e7bef7578"
+            }
+          },
+          "piano_der_b028_t120_p59": {
+            "velocity": 42,
+            "timing_ms": 5.38,
+            "gate": 0.97,
+            "in": {
+              "note": "4051201a4df4ce26",
+              "phrase": "3f65aa2e7bef7578"
+            }
+          },
+          "piano_der_b029_t048_p52": {
+            "velocity": 43,
+            "timing_ms": -2.28,
+            "gate": 0.97,
+            "in": {
+              "note": "95059cbe93ca8585",
+              "phrase": "555434e0a0af1dd8"
+            }
+          },
+          "piano_der_b029_t072_p57": {
+            "velocity": 43,
+            "timing_ms": 3.33,
+            "gate": 0.97,
+            "in": {
+              "note": "5d582e588dd0cfeb",
+              "phrase": "555434e0a0af1dd8"
+            }
+          },
+          "piano_der_b029_t096_p60": {
+            "velocity": 48,
+            "timing_ms": 11.69,
+            "gate": 0.97,
+            "in": {
+              "note": "be273c05112082f8",
+              "phrase": "555434e0a0af1dd8"
+            }
+          },
+          "piano_der_b029_t120_p57": {
+            "velocity": 45,
+            "timing_ms": 10.18,
+            "gate": 0.97,
+            "in": {
+              "note": "2805b9601fea3d06",
+              "phrase": "555434e0a0af1dd8"
+            }
+          },
+          "piano_der_b030_t048_p57": {
+            "velocity": 48,
+            "timing_ms": 4.85,
+            "gate": 0.97,
+            "in": {
+              "note": "fdecf09c8b2ac187",
+              "phrase": "d5d4429de3027088"
+            }
+          },
+          "piano_der_b030_t072_p62": {
+            "velocity": 49,
+            "timing_ms": -0.7,
+            "gate": 0.97,
+            "in": {
+              "note": "dfc21c8bfd211ccd",
+              "phrase": "d5d4429de3027088"
+            }
+          },
+          "piano_der_b030_t096_p65": {
+            "velocity": 49,
+            "timing_ms": -4.16,
+            "gate": 0.97,
+            "in": {
+              "note": "60efda660947e881",
+              "phrase": "d5d4429de3027088"
+            }
+          },
+          "piano_der_b030_t120_p62": {
+            "velocity": 47,
+            "timing_ms": -2.34,
+            "gate": 0.97,
+            "in": {
+              "note": "35f0faa701458c7d",
+              "phrase": "d5d4429de3027088"
+            }
+          },
+          "piano_der_b031_t000_p56": {
+            "velocity": 59,
+            "timing_ms": 3.92,
+            "gate": 1.015,
+            "in": {
+              "note": "da9f508edefc7c38",
+              "phrase": "d5d4429de3027088"
+            }
+          },
+          "piano_der_b031_t000_p62": {
+            "velocity": 59,
+            "timing_ms": 2.33,
+            "gate": 1.015,
+            "in": {
+              "note": "4f00b45a39304b28",
+              "phrase": "d5d4429de3027088"
+            }
+          },
+          "piano_der_b031_t000_p74": {
+            "velocity": 59,
+            "timing_ms": -9.95,
+            "gate": 1.015,
+            "in": {
+              "note": "6807f031fed475fd",
+              "phrase": "d5d4429de3027088"
+            }
+          },
+          "piano_der_b032_t048_p56": {
+            "velocity": 54,
+            "gate": 0.6,
+            "timing_ms": 13.72,
+            "in": {
+              "note": "6e5f51ecaae84ee1",
+              "phrase": "d9dc4ec97fc37f43"
+            }
+          },
+          "piano_der_b032_t048_p62": {
+            "velocity": 54,
+            "gate": 0.6,
+            "timing_ms": 1.24,
+            "in": {
+              "note": "fa655e627d89a0d2",
+              "phrase": "d9dc4ec97fc37f43"
+            }
+          },
+          "piano_der_b032_t048_p64": {
+            "velocity": 54,
+            "gate": 0.6,
+            "timing_ms": -2.01,
+            "in": {
+              "note": "bbd7d24990c9f0af",
+              "phrase": "d9dc4ec97fc37f43"
+            }
+          },
+          "piano_der_b032_t096_p56": {
+            "velocity": 55,
+            "gate": 0.6,
+            "timing_ms": -8.29,
+            "in": {
+              "note": "01ae2d0cc5f3f54d",
+              "phrase": "d9dc4ec97fc37f43"
+            }
+          },
+          "piano_der_b032_t096_p62": {
+            "velocity": 55,
+            "gate": 0.6,
+            "timing_ms": 4.76,
+            "in": {
+              "note": "4d1b6f0f1813dee7",
+              "phrase": "d9dc4ec97fc37f43"
+            }
+          },
+          "piano_der_b032_t096_p64": {
+            "velocity": 55,
+            "gate": 0.6,
+            "timing_ms": -10.46,
+            "in": {
+              "note": "868e54339b5c3090",
+              "phrase": "d9dc4ec97fc37f43"
+            }
+          },
+          "piano_der_b033_t048_p64": {
+            "velocity": 60,
+            "timing_ms": -9.31,
+            "gate": 1.015,
+            "in": {
+              "note": "d29eedd33eb93846",
+              "phrase": "1dc8c3b3864dfdd4"
+            }
+          },
+          "piano_der_b033_t048_p57": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": -0.93,
+            "in": {
+              "note": "6d5edadbf642dcdd",
+              "phrase": "1dc8c3b3864dfdd4"
+            }
+          },
+          "piano_der_b033_t048_p60": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": 0.87,
+            "in": {
+              "note": "8ec47032b5901db7",
+              "phrase": "1dc8c3b3864dfdd4"
+            }
+          },
+          "piano_der_b033_t096_p57": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -1.63,
+            "in": {
+              "note": "223bfe2e80181b99",
+              "phrase": "1dc8c3b3864dfdd4"
+            }
+          },
+          "piano_der_b033_t096_p60": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -14.39,
+            "in": {
+              "note": "37d5faff69e6d7b8",
+              "phrase": "1dc8c3b3864dfdd4"
+            }
+          },
+          "piano_der_b034_t048_p64": {
+            "velocity": 62,
+            "timing_ms": -8.21,
+            "gate": 1.015,
+            "in": {
+              "note": "efa1e04c0675a13b",
+              "phrase": "b897336a3267d888"
+            }
+          },
+          "piano_der_b034_t048_p57": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": 9.92,
+            "in": {
+              "note": "f771fc6a7535c6fb",
+              "phrase": "b897336a3267d888"
+            }
+          },
+          "piano_der_b034_t048_p60": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -7.01,
+            "in": {
+              "note": "1ff593807e98b014",
+              "phrase": "b897336a3267d888"
+            }
+          },
+          "piano_der_b034_t096_p57": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": -7.31,
+            "in": {
+              "note": "13f2aca33bf3c1f6",
+              "phrase": "b897336a3267d888"
+            }
+          },
+          "piano_der_b034_t096_p60": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": -9.43,
+            "in": {
+              "note": "29e978051edf3501",
+              "phrase": "b897336a3267d888"
+            }
+          },
+          "piano_der_b035_t048_p65": {
+            "velocity": 67,
+            "timing_ms": -10.54,
+            "gate": 1.015,
+            "in": {
+              "note": "d960f1b4497c4ac4",
+              "phrase": "fa998bc3a0c2fe5c"
+            }
+          },
+          "piano_der_b035_t048_p57": {
+            "velocity": 65,
+            "gate": 0.55,
+            "timing_ms": -3.7,
+            "in": {
+              "note": "3551d550e50b7a4d",
+              "phrase": "fa998bc3a0c2fe5c"
+            }
+          },
+          "piano_der_b035_t048_p62": {
+            "velocity": 65,
+            "gate": 0.55,
+            "timing_ms": -2.63,
+            "in": {
+              "note": "a5c06e85a7a10fcc",
+              "phrase": "fa998bc3a0c2fe5c"
+            }
+          },
+          "piano_der_b035_t096_p57": {
+            "velocity": 61,
+            "gate": 0.55,
+            "timing_ms": 3.33,
+            "in": {
+              "note": "e35f98d73e0a1ad9",
+              "phrase": "fa998bc3a0c2fe5c"
+            }
+          },
+          "piano_der_b035_t096_p62": {
+            "velocity": 61,
+            "gate": 0.55,
+            "timing_ms": -7.8,
+            "in": {
+              "note": "6833a81aa63fd425",
+              "phrase": "fa998bc3a0c2fe5c"
+            }
+          },
+          "piano_der_b036_t048_p64": {
+            "velocity": 59,
+            "timing_ms": -0.45,
+            "gate": 1.015,
+            "in": {
+              "note": "4204d4d5dfa57a40",
+              "phrase": "3865e2d15f7fa254"
+            }
+          },
+          "piano_der_b036_t048_p56": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": 6.39,
+            "in": {
+              "note": "2cebe9df59014e26",
+              "phrase": "3865e2d15f7fa254"
+            }
+          },
+          "piano_der_b036_t048_p62": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": 4.22,
+            "in": {
+              "note": "d28b7f5ae8e71984",
+              "phrase": "3865e2d15f7fa254"
+            }
+          },
+          "piano_der_b036_t096_p56": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": 4.7,
+            "in": {
+              "note": "6e35c70f6be78d3b",
+              "phrase": "3865e2d15f7fa254"
+            }
+          },
+          "piano_der_b036_t096_p62": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -7.69,
+            "in": {
+              "note": "e8c4593ae5e72bec",
+              "phrase": "3865e2d15f7fa254"
+            }
+          },
+          "piano_der_b037_t048_p65": {
+            "velocity": 59,
+            "timing_ms": -13.25,
+            "gate": 1.015,
+            "in": {
+              "note": "7f068b9bfc86fb39",
+              "phrase": "04e28f0df562b909"
+            }
+          },
+          "piano_der_b037_t048_p57": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -9.0,
+            "in": {
+              "note": "d7a77407df4e7897",
+              "phrase": "04e28f0df562b909"
+            }
+          },
+          "piano_der_b037_t048_p60": {
+            "velocity": 57,
+            "gate": 0.55,
+            "timing_ms": -1.68,
+            "in": {
+              "note": "35029f87c599b583",
+              "phrase": "04e28f0df562b909"
+            }
+          },
+          "piano_der_b037_t096_p57": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": 0.04,
+            "in": {
+              "note": "92674befb32ff298",
+              "phrase": "04e28f0df562b909"
+            }
+          },
+          "piano_der_b037_t096_p60": {
+            "velocity": 53,
+            "gate": 0.55,
+            "timing_ms": -11.09,
+            "in": {
+              "note": "7fbb89aa75ab3d7c",
+              "phrase": "04e28f0df562b909"
+            }
+          },
+          "piano_der_b038_t048_p65": {
+            "velocity": 62,
+            "timing_ms": -11.51,
+            "gate": 1.015,
+            "in": {
+              "note": "1ef18d9efbe540b5",
+              "phrase": "e1248506f70cbe97"
+            }
+          },
+          "piano_der_b038_t048_p57": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -8.16,
+            "in": {
+              "note": "e46ef40c295d54a4",
+              "phrase": "e1248506f70cbe97"
+            }
+          },
+          "piano_der_b038_t048_p62": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": 7.56,
+            "in": {
+              "note": "49477a2bea62596d",
+              "phrase": "e1248506f70cbe97"
+            }
+          },
+          "piano_der_b038_t096_p57": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -2.45,
+            "in": {
+              "note": "3f88ee3d50f70bd7",
+              "phrase": "e1248506f70cbe97"
+            }
+          },
+          "piano_der_b038_t096_p62": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -11.84,
+            "in": {
+              "note": "06232acebd367bed",
+              "phrase": "e1248506f70cbe97"
+            }
+          },
+          "piano_der_b039_t048_p63": {
+            "velocity": 64,
+            "timing_ms": -14.84,
+            "gate": 1.015,
+            "in": {
+              "note": "471b6056c8277e74",
+              "phrase": "253698397f344562"
+            }
+          },
+          "piano_der_b039_t048_p57": {
+            "velocity": 62,
+            "gate": 0.55,
+            "timing_ms": -3.22,
+            "in": {
+              "note": "37c2d1416c2b2636",
+              "phrase": "253698397f344562"
+            }
+          },
+          "piano_der_b039_t048_p59": {
+            "velocity": 62,
+            "gate": 0.55,
+            "timing_ms": -0.18,
+            "in": {
+              "note": "9800e3026920588d",
+              "phrase": "253698397f344562"
+            }
+          },
+          "piano_der_b039_t096_p57": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": -18.16,
+            "in": {
+              "note": "32b4882a83790b2c",
+              "phrase": "253698397f344562"
+            }
+          },
+          "piano_der_b039_t096_p59": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": -18.74,
+            "in": {
+              "note": "542aea655ce9d557",
+              "phrase": "253698397f344562"
+            }
+          },
+          "piano_der_b040_t048_p56": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -13.39,
+            "in": {
+              "note": "2b3d62fcf4c489f4",
+              "phrase": "6543dcdb953a22b2"
+            }
+          },
+          "piano_der_b040_t048_p59": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -5.21,
+            "in": {
+              "note": "245f73150b5575f3",
+              "phrase": "6543dcdb953a22b2"
+            }
+          },
+          "piano_der_b040_t048_p64": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -16.46,
+            "in": {
+              "note": "63930a4642a6daff",
+              "phrase": "6543dcdb953a22b2"
+            }
+          },
+          "piano_der_b040_t096_p56": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -12.69,
+            "in": {
+              "note": "8f6a2e864f6f80c8",
+              "phrase": "6543dcdb953a22b2"
+            }
+          },
+          "piano_der_b040_t096_p59": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -7.06,
+            "in": {
+              "note": "b6d8fbb81f4e8198",
+              "phrase": "6543dcdb953a22b2"
+            }
+          },
+          "piano_der_b040_t096_p64": {
+            "velocity": 55,
+            "gate": 0.55,
+            "timing_ms": -17.62,
+            "in": {
+              "note": "e1435cff2727a191",
+              "phrase": "6543dcdb953a22b2"
+            }
+          },
+          "piano_der_b041_t048_p64": {
+            "velocity": 62,
+            "timing_ms": -10.2,
+            "gate": 1.015,
+            "in": {
+              "note": "942e39c3a2d55b34",
+              "phrase": "c6858ce05b41cc02"
+            }
+          },
+          "piano_der_b041_t048_p57": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": 0.04,
+            "in": {
+              "note": "d21283eafda74c8e",
+              "phrase": "c6858ce05b41cc02"
+            }
+          },
+          "piano_der_b041_t048_p60": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -0.08,
+            "in": {
+              "note": "dbf57a4cbb35ec41",
+              "phrase": "c6858ce05b41cc02"
+            }
+          },
+          "piano_der_b041_t096_p57": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": 1.6,
+            "in": {
+              "note": "65db2b368e15086a",
+              "phrase": "c6858ce05b41cc02"
+            }
+          },
+          "piano_der_b041_t096_p60": {
+            "velocity": 54,
+            "gate": 0.55,
+            "timing_ms": -14.72,
+            "in": {
+              "note": "f2465a295141b0a1",
+              "phrase": "c6858ce05b41cc02"
+            }
+          },
+          "piano_der_b042_t048_p67": {
+            "velocity": 62,
+            "timing_ms": -12.11,
+            "gate": 1.015,
+            "in": {
+              "note": "933b428da6184298",
+              "phrase": "114a4a112ac366c0"
+            }
+          },
+          "piano_der_b042_t048_p57": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": 5.83,
+            "in": {
+              "note": "4444b73eeeb0a724",
+              "phrase": "114a4a112ac366c0"
+            }
+          },
+          "piano_der_b042_t048_p61": {
+            "velocity": 60,
+            "gate": 0.55,
+            "timing_ms": -11.63,
+            "in": {
+              "note": "b0ee6b8eee989c35",
+              "phrase": "114a4a112ac366c0"
+            }
+          },
+          "piano_der_b042_t096_p57": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": -1.73,
+            "in": {
+              "note": "efc058dd4f3d4d02",
+              "phrase": "114a4a112ac366c0"
+            }
+          },
+          "piano_der_b042_t096_p61": {
+            "velocity": 59,
+            "gate": 0.55,
+            "timing_ms": -13.62,
+            "in": {
+              "note": "41988981125ccec0",
+              "phrase": "114a4a112ac366c0"
+            }
+          },
+          "piano_der_b043_t048_p65": {
+            "velocity": 67,
+            "timing_ms": -13.72,
+            "gate": 1.015,
+            "in": {
+              "note": "28155f350a3b276d",
+              "phrase": "cc8cd88952009964"
+            }
+          },
+          "piano_der_b043_t048_p57": {
+            "velocity": 65,
+            "gate": 0.55,
+            "timing_ms": 0.31,
+            "in": {
+              "note": "f9473b2f3b707931",
+              "phrase": "cc8cd88952009964"
+            }
+          },
+          "piano_der_b043_t048_p62": {
+            "velocity": 65,
+            "gate": 0.55,
+            "timing_ms": -5.5,
+            "in": {
+              "note": "f7d130aa69674fac",
+              "phrase": "cc8cd88952009964"
+            }
+          },
+          "piano_der_b043_t096_p57": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": 11.23,
+            "in": {
+              "note": "86e2c5661420b6c7",
+              "phrase": "cc8cd88952009964"
+            }
+          },
+          "piano_der_b043_t096_p62": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": -0.05,
+            "in": {
+              "note": "f087f343bdb06e35",
+              "phrase": "cc8cd88952009964"
+            }
+          },
+          "piano_der_b044_t048_p65": {
+            "velocity": 77,
+            "timing_ms": -8.79,
+            "gate": 1.015,
+            "in": {
+              "note": "b5bdf9a8444e8d2e",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b044_t048_p58": {
+            "velocity": 75,
+            "gate": 0.55,
+            "timing_ms": 10.63,
+            "in": {
+              "note": "f7a72847728795b1",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b044_t048_p62": {
+            "velocity": 75,
+            "gate": 0.55,
+            "timing_ms": 3.35,
+            "in": {
+              "note": "2612d0c4d23721f6",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b044_t096_p58": {
+            "velocity": 68,
+            "gate": 0.55,
+            "timing_ms": -3.85,
+            "in": {
+              "note": "5e8d1119412d8119",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b044_t096_p62": {
+            "velocity": 68,
+            "gate": 0.55,
+            "timing_ms": -18.31,
+            "in": {
+              "note": "dc86013d2f20b2f7",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b045_t000_p60": {
+            "velocity": 64,
+            "timing_ms": -15.72,
+            "gate": 1.015,
+            "in": {
+              "note": "baef680abaa3b420",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b045_t000_p64": {
+            "velocity": 64,
+            "timing_ms": -16.53,
+            "gate": 1.015,
+            "in": {
+              "note": "1def13f249a23c11",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b045_t000_p69": {
+            "velocity": 64,
+            "timing_ms": -17.97,
+            "gate": 1.015,
+            "in": {
+              "note": "defa5ea6a377ee2d",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b045_t096_p62": {
+            "velocity": 63,
+            "timing_ms": -19.43,
+            "gate": 1.015,
+            "in": {
+              "note": "4cf72acf22078a60",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b045_t096_p64": {
+            "velocity": 63,
+            "timing_ms": -3.63,
+            "gate": 1.015,
+            "in": {
+              "note": "4ecd8747ce156a2a",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b045_t096_p68": {
+            "velocity": 63,
+            "timing_ms": -21.32,
+            "gate": 1.015,
+            "in": {
+              "note": "906536a041e6443c",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b046_t048_p56": {
+            "velocity": 68,
+            "timing_ms": -2.0,
+            "gate": 1.015,
+            "in": {
+              "note": "b953b5b8e2ba7026",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b046_t048_p62": {
+            "velocity": 68,
+            "timing_ms": -0.17,
+            "gate": 1.015,
+            "in": {
+              "note": "a1cbb1926ba0277a",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b046_t048_p64": {
+            "velocity": 68,
+            "timing_ms": -15.5,
+            "gate": 1.015,
+            "in": {
+              "note": "63b37060a0c69207",
+              "phrase": "f97a39d1c61af6de"
+            }
+          },
+          "piano_der_b047_t048_p64": {
+            "velocity": 65,
+            "timing_ms": -2.98,
+            "gate": 1.015,
+            "in": {
+              "note": "937a9d5af3815687",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          },
+          "piano_der_b047_t048_p57": {
+            "velocity": 63,
+            "gate": 0.55,
+            "timing_ms": 13.29,
+            "in": {
+              "note": "d9438fae66430fc6",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          },
+          "piano_der_b047_t048_p60": {
+            "velocity": 63,
+            "gate": 0.55,
+            "timing_ms": 5.33,
+            "in": {
+              "note": "b733a04951a8caaa",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          },
+          "piano_der_b047_t096_p57": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": 1.2,
+            "in": {
+              "note": "2e51d3fa0a982ea1",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          },
+          "piano_der_b047_t096_p60": {
+            "velocity": 58,
+            "gate": 0.55,
+            "timing_ms": -6.81,
+            "in": {
+              "note": "a7eb24201112897d",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          },
+          "piano_der_b048_t000_p57": {
+            "velocity": 53,
+            "timing_ms": 6.86,
+            "gate": 1.015,
+            "in": {
+              "note": "9c931640a33b15f9",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          },
+          "piano_der_b048_t000_p60": {
+            "velocity": 53,
+            "timing_ms": 1.3,
+            "gate": 1.015,
+            "in": {
+              "note": "bbcd5c37f159a72d",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          },
+          "piano_der_b048_t000_p64": {
+            "velocity": 53,
+            "timing_ms": -1.41,
+            "gate": 1.015,
+            "in": {
+              "note": "ea7d1ca329a377f2",
+              "phrase": "c54770ad7d9c1f85"
+            }
+          }
+        },
+        "cc": []
+      },
+      "mix": {
+        "level_dbfs": -27,
+        "reverb_db": -14,
+        "pan": 0.15,
+        "space": "hall",
+        "highpass": 100,
+        "depth_m": 2.5
+      },
+      "soundfont": "vcsl",
+      "patch": {
+        "bank": 0,
+        "program": 0
+      },
+      "program": 0,
+      "range": [
+        21,
+        108
+      ]
+    }
+  ],
+  "mix": {
+    "chain": "bus",
+    "rules": 2,
+    "target_lufs": -18,
+    "dynamics": "wide",
+    "c80_db": 3
+  },
+  "performance": {
+    "version": 2
+  },
+  "style": "orchestral/romantic",
+  "brief": "Vals (Tempo di valse) para violín y piano, la menor, 3/4, negra = 144, 40-48 c.; A 16 c., B 16 c. en do mayor, A' 16 c. (o más corto con una coda breve).",
+  "harmony": [
+    {
+      "bar": 1,
+      "symbol": "Am"
+    },
+    {
+      "bar": 2,
+      "symbol": "Am/C"
+    },
+    {
+      "bar": 3,
+      "symbol": "Dm"
+    },
+    {
+      "bar": 4,
+      "symbol": "E7"
+    },
+    {
+      "bar": 5,
+      "symbol": "F"
+    },
+    {
+      "bar": 6,
+      "symbol": "Dm"
+    },
+    {
+      "bar": 7,
+      "symbol": "B7/D#"
+    },
+    {
+      "bar": 8,
+      "symbol": "E"
+    },
+    {
+      "bar": 9,
+      "symbol": "Am"
+    },
+    {
+      "bar": 10,
+      "symbol": "Am/C"
+    },
+    {
+      "bar": 11,
+      "symbol": "Dm"
+    },
+    {
+      "bar": 12,
+      "symbol": "G7"
+    },
+    {
+      "bar": 13,
+      "symbol": "C"
+    },
+    {
+      "bar": 14,
+      "symbol": "F"
+    },
+    {
+      "bar": 14,
+      "beat": 2,
+      "symbol": "Dm/F"
+    },
+    {
+      "bar": 15,
+      "symbol": "Dm/F"
+    },
+    {
+      "bar": 15,
+      "beat": 1,
+      "symbol": "E7"
+    },
+    {
+      "bar": 16,
+      "symbol": "Am"
+    },
+    {
+      "bar": 17,
+      "symbol": "C"
+    },
+    {
+      "bar": 18,
+      "symbol": "Dm7/C"
+    },
+    {
+      "bar": 19,
+      "symbol": "G7/B"
+    },
+    {
+      "bar": 20,
+      "symbol": "C"
+    },
+    {
+      "bar": 21,
+      "symbol": "Am"
+    },
+    {
+      "bar": 22,
+      "symbol": "D7"
+    },
+    {
+      "bar": 23,
+      "symbol": "G"
+    },
+    {
+      "bar": 24,
+      "symbol": "G7"
+    },
+    {
+      "bar": 25,
+      "symbol": "Am7"
+    },
+    {
+      "bar": 26,
+      "symbol": "Dm7"
+    },
+    {
+      "bar": 27,
+      "symbol": "G7"
+    },
+    {
+      "bar": 28,
+      "symbol": "Cmaj7"
+    },
+    {
+      "bar": 29,
+      "symbol": "Fmaj7"
+    },
+    {
+      "bar": 30,
+      "symbol": "Bm7b5"
+    },
+    {
+      "bar": 31,
+      "symbol": "E7"
+    },
+    {
+      "bar": 32,
+      "symbol": "E7"
+    },
+    {
+      "bar": 33,
+      "symbol": "Am"
+    },
+    {
+      "bar": 34,
+      "symbol": "Am/C"
+    },
+    {
+      "bar": 35,
+      "symbol": "Dm"
+    },
+    {
+      "bar": 36,
+      "symbol": "E7"
+    },
+    {
+      "bar": 37,
+      "symbol": "F"
+    },
+    {
+      "bar": 38,
+      "symbol": "Dm"
+    },
+    {
+      "bar": 39,
+      "symbol": "B7/D#"
+    },
+    {
+      "bar": 40,
+      "symbol": "E"
+    },
+    {
+      "bar": 41,
+      "symbol": "Am"
+    },
+    {
+      "bar": 42,
+      "symbol": "A7/C#"
+    },
+    {
+      "bar": 43,
+      "symbol": "Dm"
+    },
+    {
+      "bar": 44,
+      "symbol": "Bb"
+    },
+    {
+      "bar": 45,
+      "symbol": "Am/E"
+    },
+    {
+      "bar": 45,
+      "beat": 2,
+      "symbol": "E7"
+    },
+    {
+      "bar": 46,
+      "symbol": "E7"
+    },
+    {
+      "bar": 47,
+      "symbol": "Am"
+    },
+    {
+      "bar": 48,
+      "symbol": "Am"
+    }
+  ],
+  "plan": {
+    "identity": "Vals en la menor de una marioneta: tema de violín con la apoyatura cromática (Re#-Mi) y hemiolia en las cadencias; B en do mayor sobre pedal, con secuencia de quintas; la cima, un salto de décima a Fa6 sobre la napolitana",
+    "high_point": {
+      "section": "a2",
+      "means": "el violín salta una décima a Fa6 (c. 44), su nota más aguda y reservada, sobre la napolitana (Si bemol), bajo en octavas, f; la hemiolia de c. 45-46 la asienta"
+    },
+    "sections": [
+      {
+        "section": "a",
+        "sounds": [
+          "violin",
+          "piano_der",
+          "piano_izq"
+        ],
+        "leads": "violin",
+        "intensity": 0.45
+      },
+      {
+        "section": "b",
+        "leads": "violin",
+        "dynamics": "softer",
+        "intensity": 0.35,
+        "differs": "do mayor; notas largas en el violín; pedal de do y acordes quebrados en corcheas en el piano"
+      },
+      {
+        "section": "a2",
+        "leads": "violin",
+        "dynamics": "louder",
+        "intensity": 0.8,
+        "differs": "el consecuente es nuevo y sube a la cima; la voz superior del piano se mueve"
+      }
+    ]
+  },
+  "association": {
+    "source": "draw",
+    "seed": 2425151843,
+    "words": [
+      "sled",
+      "puppet",
+      "snore",
+      "glue",
+      "taxi",
+      "slither",
+      "maple",
+      "suitcase",
+      "pelican",
+      "shoulder",
+      "bamboo",
+      "lattice"
+    ],
+    "whole": "Un titiritero ronca (snore) en un taxi (taxi) camino de un baile de invierno, con la maleta (suitcase) llena de marionetas de varillas de bambú (bamboo) pegadas con cola (glue). En la plaza, junto a un arce (maple) nevado, los niños bajan en trineo (sled); en el salón, tras la celosía (lattice), un pelícano (pelican) de madera mira cómo una marioneta (puppet), colgada del hombro (shoulder) del titiritero dormido, se desliza (slither) sola por el suelo encerado y baila el vals.",
+    "gives": [
+      {
+        "level": "form",
+        "what": "A la marioneta baila; B el sueño del titiritero (do mayor, el arce cálido); A' la marioneta se suelta y sube a la cima",
+        "where": "all sections"
+      },
+      {
+        "level": "melody",
+        "what": "se desliza: la apoyatura cromática Re#-Mi del tema; el pelícano: salto de décima a Fa6; el trineo: la escala que baja de Re6",
+        "where": "c. 2, 10, 34; 44; 31"
+      },
+      {
+        "level": "rhythm",
+        "what": "el hombro: hemiolia (tres blancas en dos compases) en las cadencias; el ronquido: notas largas y pedal de do",
+        "where": "c. 14-15, 45-46; 17-20"
+      },
+      {
+        "level": "harmony",
+        "what": "la celosía: secuencia de quintas Lam7-Rem7-Sol7-Domaj7-Famaj7-Si semidisminuido-Mi7; el taxi espera: pedal de dominante; la cola: Do mayor ligado a la menor por las notas comunes",
+        "where": "c. 25-32"
+      },
+      {
+        "level": "sounds",
+        "what": "el bambú: los acordes del vals cortos y secos (gate 0,55) en A y A'",
+        "where": "a, a2"
+      }
+    ]
+  },
+  "decisions": [
+    "plan:a2: the plan changed before round one: it no longer says the violin is higher in A' than in B. A' restates A's antecedent at A's pitch (c. 33-40) and only its consequent climbs (c. 41-44, to F6, the piece's top); B's long notes sit around E5, so the two medians are both E5 (76). The rise is the high point's, not the section's middle: the plan keeps it in the high point's means.",
+    "Treatment (step 6): the low end is the piano's left hand (A0 to E3); the violin sits above the right hand, which is voiced under it (ceilings a minor third under the violin's lowest note in each bar). One shared hall (space hall, reverb send -14 dB on every part, c80_db +3: a recital room heard from a good seat, piano-and-chamber.md), dynamics wide, -18 LUFS, as the map of orchestral/romantic documents for sample mock-ups. High-passes about an octave under each part's lowest note: violin 150 Hz (G3 is its floor, its lowest note A4), right hand 100 Hz, left hand 18 Hz (its A0 at the close). No other processing before a measurement: the violin is in front by level (-19 dBFS against -24 and -26) and depth (1.5 m against 2.5 m).",
+    "Instruments: the violin is the Iowa solo violin (iowa_strings 0:40, three recorded dynamics, legato presets), with crossfade legato at 100 ms, portamento 60 ms on leaps of a third or more and a bow change every 4 s on long notes; its dynamics follow a performance.dynamics curve in take mode (a solo). The VSCO solo violin is the other the guides name; the Iowa one was chosen for its three dynamics and legato presets. The piano is the Steinway (vcsl 0:0).",
+    "vocab:orchestral.cadence.neapolitan: B-flat major (bII) at the high point, c. 44, under the violin's F6, moving to the cadential six-four (Am/E) and E7 of the closing hemiola.",
+    "Texture: A strikes the waltz's after-beats as short dry chords (the bamboo); B holds a pedal C in the bass and breaks the right hand's chords into eighths on beats 2 and 3; A' holds the right hand's top tone over beats 2 and 3 while its lower voices strike, and both cadences (c. 14-15, 45-46) are hemiolas in every part.",
+    "Round r1 (analysis): analyze warned that the master falls only 1.2 dB per octave over 100 Hz-4 kHz; against the orchestral reference it tilts 1.7 dB per octave brighter, +3 to +4 dB from 2 to 8 kHz, and the violin makes all the top end: the Iowa violin is recorded anechoic and close (orchestration.md: reverb covers a close recording, it does not undo it). A high shelf of -3 dB from 2.5 kHz on the violin (EQ a last resort, one small move). In A the violin stood +4.8 dB over the accompaniment but its 10th percentile fell to -1.4 dB, under the right hand's after-beats: the right hand 1 dB lower (-27 dBFS). The arc follows the plan (a -23.0, b -24.9, a2 -20.5 dBFS RMS).",
+    "Round r2 (comparison): compare r1 -> r2 shows only the two mix moves. The shelf took 1.07 dB from the violin as a whole, so the master now falls 1.6 dB per octave (no warning), and in A the violin stands +4.2 dB over the accompaniment (10th percentile -1.6): the violin 1 dB up (-18 dBFS) in r3, its level and not its velocities (SKILL.md, step 7).",
+    "Round r3 (comparison): only the violin's level changed; in A it now stands +5.2 dB over the accompaniment (median +5.6; 10th percentile -0.6 on the right hand's after-beats, a waltz's accompaniment at the violin's lower notes, kept). The tonal balance is -1.3 dB per octave: the bright, close violin against a piano with no bass instrument under it, kept after one correction."
+  ]
+}

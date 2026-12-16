@@ -1,0 +1,128 @@
+# ============================================================================
+# PLAN SB10 (calibración del discriminador, experimento 3, «sin alma»).
+# Plan armónico, forma, textura y carácter del primer período de una pieza real para piano
+# (c. 1–16 de la partitura en texto de la fuente: la primera parte entera, que en el original
+# lleva repetición; aquí sin repetir). No contiene ninguna nota de la melodía: el compositor
+# inventa el tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB10/plan.toml
+#
+# Notas del análisis:
+# - Empieza en anacrusa de un tiempo (negra), con la melodía sola y la m.i. en silencio: c. 0.
+#   En la partitura en texto de la fuente, esa anacrusa va dentro de su c. 1; desde el c. 1 la
+#   numeración de este plan coincide con la de la fuente. Como compensación, el último compás
+#   (c. 16) puede cerrar con el acorde final tenido o dejar el último tiempo en silencio.
+# - Forma: período de 16 compases en cuatro frases de 4: a (c. 0–4) – b (c. 5–8) – a' (c. 9–12) –
+#   c (c. 13–16). a y a' son la misma frase (a' con el bajo doblado en octava y un final
+#   ligeramente distinto en la voz interior); b es una secuencia cromática que deja el primer
+#   hemiperíodo abierto (ii/o7 → V7 del c. 9); c es la frase cadencial.
+# - La obra NO empieza en la tónica: el primer acorde es la dominante con séptima, y la tónica
+#   llega en el c. 2.
+# - Ritmo armónico: un acorde por compás en a y a' (salvo el c. 3, que se completa en el 3.er
+#   tiempo con la séptima); dos por compás en b (2 + 1 tiempos); uno por tiempo en c. «%» mantiene
+#   el anterior (reparto por tiempos).
+# - Disonancias de partida: casi cada compás de a, a' y b empieza con una nota extraña acentuada
+#   (retardo o apoyatura de 4.ª sobre el bajo, o 9–8 en la voz interior) que resuelve dentro del
+#   compás. Es lo que da el carácter quejumbroso; el compositor elige dónde y cómo resolverla.
+# - Registro: la melodía en la zona media (alrededor y por encima del do central, sin pasar de
+#   la zona media-aguda); su nota más aguda llega en la frase c, en piano. El bajo, profundo en
+#   a y a' (octava 2), desaparece en b (la m.i. sube a la zona de tenor) y vuelve a la octava 2–3
+#   en c.
+# - Bajo implícito (por tiempos; «–» = se mantiene):
+#     c. 0–4:   (silencio) | Do# – – | Fa# – – | Mi – – | La – –
+#     c. 5–8:   Re# – Do# | Do# – Do♮ | Si – La# (Si♭) | La – Sol#      (bajada cromática)
+#     c. 9–12:  Do# (en octava) – – | Fa# – – | Mi – – | La – –
+#     c. 13–16: Re Re La | Re Re La | La Sol# – | (paso en el 1.er tiempo, por grados) La –
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB10"
+slug = "pieza-sb10"
+plantilla = "piano-solo"
+estilo = "romantico"
+caracter = "danza en 3/4 de carácter popular, melancólica y con rubato"
+tonalidad = "fa sostenido menor"
+compas = "3/4"
+tempo = 132                          # negra = 132 (moderato de danza, con rubato)
+unidad_tempo = "4"
+anacrusa = true                      # anacrusa de un tiempo, la melodía sola (c. 0)
+duracion_min = 0.36                  # 16 compases × 3 negras ÷ 132
+compases_totales = 16
+recurso_firma = "Acompañamiento de danza en la m.i. (bajo grave en el 1.er tiempo y acorde en el 2.º y el 3.º, el del 2.º más corto) bajo una melodía que empieza casi cada compás con un retardo o una apoyatura; en el centro, una cadena de dominantes por quintas con el bajo bajando por semitonos"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una danza de pueblo recordada con nostalgia: el paso sigue, pero el ánimo es triste"
+narrativa = """
+Danza en 3/4 de carácter popular, romántica, para piano: melancólica, flexible de tempo, con el
+acento de la danza en el acompañamiento y una melodía que suspira en casi cada compás. Arranca
+sin tónica, sobre la dominante, y se posa en el relativo mayor; crece hasta el comienzo de una
+secuencia cromática de dominantes que se desliza hacia abajo, decreciendo, y devuelve la frase
+inicial. La última frase se ilumina con un color prestado del modo menor del relativo mayor, toca
+la cima del registro en piano y con ritenuto, y se apaga en pianissimo sobre la tónica.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 5
+descripcion = "Llegada del crescendo de los c. 2–4: primer acorde cromático del período (V43/V, la dominante de la dominante con la 5.ª en el bajo), con la apoyatura más intensa en el 1.er tiempo; la melodía en su registro medio-agudo, cerca de la cima del fragmento; la m.i. abandona el bajo grave y pasa a díadas en la zona de tenor. Desde aquí, decrescendo a lo largo de la secuencia. Hay un segundo punto culminante, de registro y no de fuerza, en el c. 13: la nota más aguda de la melodía sobre el iv prestado del relativo, en p y ritenuto"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local (fa sostenido menor en todas).
+# III = La mayor (relativo); VII = Mi mayor; VI = Re mayor; bII = Sol mayor.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "a"
+funcion = "frase a (c. 0–4, 4 compases más la anacrusa): presentación; empieza en la dominante, alcanza la tónica en el c. 2 y se va al relativo mayor por su dominante; cadencia imperfecta en III (llega con la 3.ª del acorde arriba)"
+inicio = 0
+fin = 4
+tonalidad = "fa sostenido menor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "i (anacrusa: la melodía sola, sin acompañamiento) | V7 (retardo 4–3 en la melodía, preparado en la anacrusa; el acorde se completa en el 2.º y el 3.er tiempo) | i | V/III (retardos 4–3 en la melodía y 9–8 en la voz interior) % V7/III | CAI:III (retardo 4–3 en la voz interior)"
+melodia = "piano"
+textura = "melodía en la m.d., registro medio; m.i. con el patrón de danza: bajo grave (octava 2) en el 1.er tiempo, con pedal que se levanta al llegar el 2.º; acorde de tres sonidos (o 5.ª abierta) en la zona de tenor en el 2.º tiempo, corto; el mismo acorde, más largo, en el 3.º. Desde el 3.er tiempo del c. 2 hasta el c. 4, una voz interior en la m.d. (bajo la melodía) baja por grados, nota a nota por tiempos, y crea los retardos 9–8 y 4–3"
+dinamica = "p; crescendo desde el c. 2 hasta el c. 4"
+
+[[secciones]]
+id = "b"
+funcion = "frase b (c. 5–8): secuencia de un compás, cuatro eslabones, sobre una cadena de dominantes con séptima por quintas descendentes (Sol#7 – Do#7 – Fa#7 – Si7 – Mi7 – La7 – Re7) en la que las dominantes de los 3.os tiempos aparecen sin fundamental (acordes disminuidos) y el bajo baja por semitonos; el último eslabón se desvía al ii/o7, que enlaza con la dominante del c. 9: el hemiperíodo queda abierto"
+inicio = 5
+fin = 8
+tonalidad = "fa sostenido menor"
+cadencia_final = "-"
+tension = 6
+armonia = "V43/V (apoyatura en el 1.er tiempo; clímax) % V7 | V43/iv (retardo 4–3) % viio42/VII | V43/III (retardo 4–3) % viio42/VI | V43/bII (eslabón de la cadena: no resuelve en su objetivo) % ii/o7 (enlaza con el V7 del c. 9)"
+melodia = "piano"
+textura = "melodía en la m.d., en secuencia, siguiendo los eslabones de la armonía; la m.i., legato, deja el bajo grave y toca díadas (3.ªs o 4.ªs) en la zona de tenor, alrededor del do central: una díada de dos tiempos y otra de un tiempo por compás, bajando por semitonos; sin pedal de bajo. Textura más ligera y sin el golpe de bajo de la danza"
+dinamica = "decrescendo largo desde el c. 5 hasta el c. 8; rubato"
+
+[[secciones]]
+id = "a2"
+funcion = "frase a' (c. 9–12): vuelta de la frase a, con la misma armonía; en el c. 12 la voz interior se queda en el acorde de III y el bajo se liga hacia la frase siguiente"
+inicio = 9
+fin = 12
+tonalidad = "fa sostenido menor"
+cadencia_final = "CAI"
+tension = 4
+armonia = "V7 (retardo 4–3) | i | V/III % V7/III | CAI:III (retardo 4–3 en la voz interior)"
+melodia = "piano"
+textura = "como en a, pero el bajo del 1.er tiempo del c. 9 va en octava (más peso al volver); en el c. 12 la m.i. toca un bajo y la fundamental del acorde sola en el 2.º y el 3.er tiempo (sin acordes), y la deja ligada al compás siguiente; la voz interior de la m.d., como en a"
+dinamica = "p, rubato; crescendo desde el c. 10; en el c. 12, un regulador < > que se apaga hacia el p del c. 13"
+
+[[secciones]]
+id = "c"
+funcion = "frase c, cadencial (c. 13–16): un gesto de un compás dicho tres veces (dos iguales en el relativo mayor con su iv menor prestado; la tercera vuelve a la tónica por la dominante en 2.ª inversión) y cadencia final en el c. 16, con la melodía en la tónica y el bajo en la 3.ª del acorde"
+inicio = 13
+fin = 16
+tonalidad = "fa sostenido menor"
+cadencia_final = "CAI"
+tension = 5
+armonia = "iv/III (prestado, con apoyatura; cima de registro) ii/o65/III III | iv/III ii/o65/III III | i6 V43 (retardo 4–3 en la voz interior) V64 | iv6 (1.er tiempo: acordes de paso iv6 – i64 – ii/o en tresillo) CAI:i6 %"
+melodia = "piano"
+textura = "a tres partes, un acorde por tiempo: m.i. en 5.ªs abiertas o en octavas en la octava 2–3 (sin el patrón de danza), una voz interior de la m.d. en negras bajo la melodía; en el c. 16, la m.i. se mueve en el 1.er tiempo en movimiento paralelo con la melodía (6.ªs) y se posa en la 3.ª del acorde de tónica, con la voz interior tenida en la fundamental"
+dinamica = "p con ritenuto; pequeño crescendo en el c. 14; pp en el c. 16"
+sorpresa = "Color prestado: el acorde menor sobre el IV del relativo (iv/III) en el c. 13, en la cima del registro y en piano, después de una frase a' que prometía otra secuencia"

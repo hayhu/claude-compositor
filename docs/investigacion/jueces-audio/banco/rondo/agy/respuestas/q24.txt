@@ -1,0 +1,55 @@
+{
+  "descripcion": {
+    "A": "Pieza breve (~02:57) para violín y piano de carácter vivo y concertante (en interpretación claramente sintética/muestreada). 1) Forma: exposición de un tema principal rítmico y danzable en modo mayor (00:00–00:27); desarrollo motívico con figuración ágil y secuencias ascendentes hasta una nota aguda sostenida (00:27–00:53); sección central lírica más reposada, primero sobre arpegios fluidos del piano (00:53–01:03) y luego con un giro más oscuro y expresivo (01:04–01:19); transición agitada sobre patrón repetitivo y escalas ascendentes (01:19–01:42) que culmina en el gran clímax (01:42–01:50) y una breve pausa (01:51); reexposición condensada del tema principal (01:52–02:07); interludio solista del violín con dobles cuerdas lentas, ataques cortos y subida virtuosística hasta un trino/nota aguda (02:08–02:25), seguido de un breve recuerdo cantabile con piano suave (02:26–02:36); y coda rápida y conclusiva (02:37–02:57). 2) Melodía principal: motivo breve, saltarín y articulado de aire danzable (00:00–00:15), que alcanza una primera cima brillante en 00:51–00:53 y su cumbre expresiva más alta en el clímax de 01:42–01:50 (además del pico solista en 02:22–02:25). 3) Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica funcional y cadencial, no queda estático; el acompañamiento cambia notablemente entre acordes rítmicos marcados (00:00–00:27), arpegios fluidos (00:53–01:03), acordes tenidos más lentos y sombríos (01:04–01:19), impulso motorizado en la transición (01:19–01:42), retirada total durante la cadencia de violín solo (02:08–02:25) y acordes rotundos en la coda (02:37–02:57). 4) Contraste: hay cambios reales de ritmo (picado/rápido frente a legato pausado y declamación libre), registro (medio cálido frente a sobreagudo), color tonal (mayor luminoso frente al episodio más oscuro en 01:04–01:19) y textura (dúo homofónico, melodía arpegiada y violín solo en dobles cuerdas). 5) Clímax: se sitúa en 01:42–01:50 con notas muy agudas y sostenidas del violín sobre armonía densa del piano, preparado desde el contraste calmo de 01:04–01:19 mediante el ostinato tenso de 01:19–01:26 y la escalada secuencial de 01:26–01:42. Producción: mezcla limpia y bien balanceada con reverberación moderada, pero timbres claramente virtuales/sintéticos (especialmente el vibrato uniforme y ataque rígido del violín).",
+    "B": "Es la misma pieza y prácticamente la misma realización sonora (~02:57) para violín y piano. 1) Forma idéntica: tema principal vivo y danzable (00:00–00:27); continuación brillante con arpegios y secuencias ascendentes hasta la nota aguda (00:27–00:53); sección central lírica con arpegios suaves (00:53–01:03) y episodio más oscuro y cantabile (01:04–01:19); preparación agitada sobre figuración repetitiva y escalas en ascenso (01:19–01:42) hacia el clímax principal (01:42–01:50) y respiro (01:51); regreso abreviado del tema inicial (01:52–02:07); episodio de violín solo en dobles cuerdas, notas cortas incisivas y ascenso rápido al registro sobreagudo (02:08–02:25), seguido de una breve frase lírica acompañada (02:26–02:36); y coda enérgica con acordes finales contundentes (02:37–02:57). 2) Melodía principal: exactamente la misma idea motívica rítmica y pegadiza, con sus cimas en 00:51–00:53, 01:42–01:50 (clímax principal) y 02:22–02:25. 3) Bajo y acompañamiento: idéntica conducción armónica direccional en el bajo y los mismos cambios de escritura pianística entre danza articulada, arpegios, acordes lentos, impulso motorizado, silencio en la cadencia solista y acordes finales. 4) Contraste: mismos contrastes efectivos de ritmo, registro, color tonal (giro oscuro en 01:04–01:19) y textura (dúo frente a violín solo en 02:08–02:25). 5) Clímax: mismo punto culminante en 01:42–01:50, preparado paso a paso desde 01:19 hasta 01:42. Producción: prácticamente indistinguible de A, con mezcla clara, reverberación moderada y el mismo carácter sintético/muestreado en el violín y el piano."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–02:57 — No se oyen diferencias compositivas (notas, armonía, forma, ritmo ni tempo) ni interpretativas; incluso en producción (timbre sintético de violín y piano, balance y sala) A y B suenan prácticamente idénticas de principio a fin."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:27 — Tema principal rítmico y danzable de perfil muy reconocible con bajo funcional y acompañamiento articulado del piano.",
+      "00:27–00:53 — Desarrollo brillante con figuraciones rápidas y secuencias ascendentes que alcanzan una primera cumbre aguda en 00:51–00:53.",
+      "00:53–01:19 — Contraste lírico genuino: arpegios fluidos (00:53) y luego un episodio más oscuro, legato y de ritmo armónico pausado (01:04–01:19).",
+      "01:19–01:51 — Preparación gradual mediante ostinato inquieto (01:19) y escalas ascendentes (01:26–01:42) hasta el clímax sostenido en el registro agudo (01:42–01:50) y pausa (01:51).",
+      "01:52–02:07 — Regreso condensado y muy efectivo del tema principal tras la descarga del clímax.",
+      "02:08–02:36 — Contraste textural fuerte con violín solo en dobles cuerdas y ascenso virtuoso hasta nota aguda/trino (02:08–02:25), seguido de un breve respiro cantabile (02:26–02:36).",
+      "02:37–02:57 — Coda rápida y decidida que cierra la forma con impulso claro; en toda la grabación el timbre del violín suena claramente muestreado/sintético pese a la limpieza de la mezcla."
+    ],
+    "B": [
+      "00:00–00:27 — Mismo tema principal danzable, articulación y conducción armónica del piano que en A.",
+      "00:27–00:53 — Mismos arpegios virtuosísticos y ascenso secuencial hasta la nota aguda sostenida en 00:51–00:53.",
+      "00:53–01:19 — Mismo contraste lírico con arpegios fluidos y sección central más sombría y expresiva en 01:04–01:19.",
+      "01:19–01:51 — Misma preparación de tensión desde 01:19 y clímax agudo en 01:42–01:50 con breve pausa en 01:51.",
+      "01:52–02:07 — Misma reexposición condensada del tema principal.",
+      "02:08–02:36 — Mismo interludio solista de violín en dobles cuerdas y carrera ascendente (02:08–02:25) más recuerdo lírico breve (02:26–02:36).",
+      "02:37–02:57 — Misma coda brillante y acordes finales; idéntico perfil sonoro sintético y balance limpio que en A."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 5,
+  "reconoces_alguna": "ninguna"
+}

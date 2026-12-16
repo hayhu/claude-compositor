@@ -1,0 +1,9 @@
+{
+  "nota": "Clave de los juicios J2 de la v2. Los kits (texto sin --plan, carpetas neutras, A/B) se montaron en el scratchpad de la sesión; aquí quedan las respuestas. 'gana' es la versión elegida por el juez.",
+  "textura-a1": {"compases": "1-18", "orden1": {"A": "P (halo)", "B": "Q (contracanto en los huecos)", "gana": "Q", "confianza": 4}, "orden2": {"A": "Q", "B": "P", "gana": "Q", "confianza": 4}},
+  "textura-b": {"compases": "19-37", "orden1": {"A": "Q (canta el vc, la m.d. en contracanto)", "B": "P (canta el piano, el vc en contrapunto)", "gana": "Q", "confianza": 3}, "orden2": {"A": "P", "B": "Q", "gana": "Q", "confianza": 3}},
+  "v2r1-frente-v1": {"version": "v2 ronda 1 (antes de la crítica v2-1)", "orden1": {"A": "v2r1", "B": "v1", "gana": "v2r1", "confianza": 4}, "orden2": {"A": "v1", "B": "v2r1", "gana": "v2r1", "confianza": 4}},
+  "v2r1-frente-schumann": {"version": "v2 ronda 1; las dos transportadas medio tono arriba (Sol)", "orden1": {"A": "Schumann op. 28/2", "B": "v2r1", "gana": "Schumann", "confianza": 4, "reconoce": "no (la toma por una canción sin palabras de Mendelssohn)"}, "orden2": {"A": "v2r1", "B": "Schumann op. 28/2", "gana": "Schumann", "confianza": 3, "reconoce": "no"}},
+  "final-frente-v1": {"version": "v2 final (tras la crítica v2-1)", "orden1": {"A": "v1", "B": "v2", "gana": "v2", "confianza": 4}, "orden2": {"A": "v2", "B": "v1", "gana": "v2", "confianza": 4}},
+  "final-frente-schumann": {"version": "v2 final; las dos transportadas medio tono arriba (Sol)", "orden1": {"A": "v2", "B": "Schumann op. 28/2", "gana": "Schumann", "confianza": 4, "reconoce": "no"}, "orden2": {"A": "Schumann op. 28/2", "B": "v2", "gana": "Schumann", "confianza": 4, "reconoce": "no"}}
+}

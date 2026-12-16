@@ -1,0 +1,395 @@
+{
+ "obras": [
+  "beethoven-kreutzer-presto",
+  "beethoven-op30-2-finale",
+  "beethoven-op69-scherzo",
+  "rieding-op35-allegro"
+ ],
+ "perfil": {
+  "mel_notas_pulso": {
+   "media": 1.68,
+   "min": 1.51,
+   "max": 1.97,
+   "de": 0.18,
+   "n": 4
+  },
+  "mel_corta": {
+   "media": 35.17,
+   "min": 0.0,
+   "max": 51.2,
+   "de": 20.59,
+   "n": 4
+  },
+  "mel_media": {
+   "media": 19.73,
+   "min": 0.0,
+   "max": 42.7,
+   "de": 19.86,
+   "n": 4
+  },
+  "mel_pulso": {
+   "media": 5.0,
+   "min": 0.4,
+   "max": 10.1,
+   "de": 3.47,
+   "n": 4
+  },
+  "mel_larga": {
+   "media": 2.33,
+   "min": 1.1,
+   "max": 3.8,
+   "de": 1.03,
+   "n": 4
+  },
+  "mel_puntillo": {
+   "media": 1.5,
+   "min": 0.0,
+   "max": 3.5,
+   "de": 1.27,
+   "n": 4
+  },
+  "mel_tresillo": {
+   "media": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "de": 0.0,
+   "n": 4
+  },
+  "mel_entropia_ritmo": {
+   "media": 1.55,
+   "min": 1.24,
+   "max": 1.78,
+   "de": 0.2,
+   "n": 4
+  },
+  "mel_repetida": {
+   "media": 13.72,
+   "min": 11.1,
+   "max": 15.7,
+   "de": 1.99,
+   "n": 4
+  },
+  "mel_paso": {
+   "media": 61.55,
+   "min": 54.1,
+   "max": 71.0,
+   "de": 6.5,
+   "n": 4
+  },
+  "mel_tercera": {
+   "media": 13.12,
+   "min": 7.6,
+   "max": 19.1,
+   "de": 4.44,
+   "n": 4
+  },
+  "mel_salto": {
+   "media": 9.12,
+   "min": 7.1,
+   "max": 12.9,
+   "de": 2.24,
+   "n": 4
+  },
+  "mel_gran_salto": {
+   "media": 2.48,
+   "min": 0.4,
+   "max": 3.5,
+   "de": 1.22,
+   "n": 4
+  },
+  "mel_intervalo_medio": {
+   "media": 2.34,
+   "min": 2.13,
+   "max": 2.67,
+   "de": 0.22,
+   "n": 4
+  },
+  "mel_salto_compensado": {
+   "media": 27.6,
+   "min": 17.5,
+   "max": 43.1,
+   "de": 10.57,
+   "n": 4
+  },
+  "mel_racha": {
+   "media": 1.57,
+   "min": 1.21,
+   "max": 1.79,
+   "de": 0.22,
+   "n": 4
+  },
+  "mel_ambito": {
+   "media": 32.25,
+   "min": 25,
+   "max": 37,
+   "de": 4.76,
+   "n": 4
+  },
+  "mel_cromatismo": {
+   "media": 7.72,
+   "min": 2.5,
+   "max": 10.0,
+   "de": 3.05,
+   "n": 4
+  },
+  "mel_frase": {
+   "media": 12.82,
+   "min": 9.1,
+   "max": 17.4,
+   "de": 3.65,
+   "n": 4
+  },
+  "mel_sincopa": {
+   "media": 0.55,
+   "min": 0.0,
+   "max": 1.6,
+   "de": 0.65,
+   "n": 4
+  },
+  "mel_pulso_ligado": {
+   "media": 13.2,
+   "min": 5.7,
+   "max": 23.5,
+   "de": 6.45,
+   "n": 4
+  },
+  "mel_secuencia": {
+   "media": 26.05,
+   "min": 12.2,
+   "max": 40.2,
+   "de": 9.91,
+   "n": 4
+  },
+  "mel_repeticion": {
+   "media": 36.02,
+   "min": 8.8,
+   "max": 48.1,
+   "de": 16.1,
+   "n": 4
+  },
+  "mel_reuso_motivo": {
+   "media": 62.12,
+   "min": 32.6,
+   "max": 91.6,
+   "de": 21.02,
+   "n": 4
+  },
+  "mel_culmen_pos": {
+   "media": 0.37,
+   "min": 0.08,
+   "max": 0.95,
+   "de": 0.34,
+   "n": 4
+  },
+  "mel_culmen_veces": {
+   "media": 7,
+   "min": 1,
+   "max": 20,
+   "de": 7.58,
+   "n": 4
+  },
+  "bajo_notas_pulso": {
+   "media": 1.73,
+   "min": 1.28,
+   "max": 2.39,
+   "de": 0.46,
+   "n": 4
+  },
+  "bajo_ataque_pulso": {
+   "media": 78.3,
+   "min": 67.0,
+   "max": 88.9,
+   "de": 7.82,
+   "n": 4
+  },
+  "bajo_repetida": {
+   "media": 13.23,
+   "min": 10.9,
+   "max": 17.1,
+   "de": 2.35,
+   "n": 4
+  },
+  "bajo_paso": {
+   "media": 32.23,
+   "min": 22.8,
+   "max": 45.0,
+   "de": 8.04,
+   "n": 4
+  },
+  "bajo_paso_desc": {
+   "media": 17.3,
+   "min": 11.5,
+   "max": 25.3,
+   "de": 5.0,
+   "n": 4
+  },
+  "bajo_cuarta_quinta": {
+   "media": 18.55,
+   "min": 9.0,
+   "max": 26.9,
+   "de": 6.37,
+   "n": 4
+  },
+  "bajo_octava": {
+   "media": 14.3,
+   "min": 2.4,
+   "max": 39.9,
+   "de": 14.96,
+   "n": 4
+  },
+  "arm_cambios_compas": {
+   "media": 1.61,
+   "min": 0.8,
+   "max": 2.8,
+   "de": 0.73,
+   "n": 4
+  },
+  "arm_triada_mayor": {
+   "media": 33.82,
+   "min": 27.0,
+   "max": 45.3,
+   "de": 6.99,
+   "n": 4
+  },
+  "arm_triada_menor": {
+   "media": 19.45,
+   "min": 12.1,
+   "max": 25.9,
+   "de": 5.77,
+   "n": 4
+  },
+  "arm_septima": {
+   "media": 43.73,
+   "min": 41.0,
+   "max": 46.3,
+   "de": 2.23,
+   "n": 4
+  },
+  "arm_disminuido": {
+   "media": 7.6,
+   "min": 3.1,
+   "max": 11.2,
+   "de": 3.07,
+   "n": 4
+  },
+  "arm_quinta_desc": {
+   "media": 23.5,
+   "min": 16.9,
+   "max": 29.5,
+   "de": 4.57,
+   "n": 4
+  },
+  "arm_quinta_asc": {
+   "media": 15.25,
+   "min": 10.0,
+   "max": 21.0,
+   "de": 3.93,
+   "n": 4
+  },
+  "arm_segunda": {
+   "media": 25.9,
+   "min": 19.4,
+   "max": 35.4,
+   "de": 6.16,
+   "n": 4
+  },
+  "arm_tercera": {
+   "media": 20.02,
+   "min": 16.3,
+   "max": 23.0,
+   "de": 2.9,
+   "n": 4
+  },
+  "arm_inversion": {
+   "media": 44.12,
+   "min": 41.0,
+   "max": 46.3,
+   "de": 2.14,
+   "n": 4
+  },
+  "arm_disonancia_pulso": {
+   "media": 12.07,
+   "min": 9.8,
+   "max": 14.4,
+   "de": 1.65,
+   "n": 4
+  },
+  "arm_retardos_8": {
+   "media": 0.43,
+   "min": 0.15,
+   "max": 1.22,
+   "de": 0.46,
+   "n": 4
+  },
+  "arm_apoyaturas_8": {
+   "media": 1.69,
+   "min": 1.0,
+   "max": 2.52,
+   "de": 0.57,
+   "n": 4
+  },
+  "arm_cadencias_8": {
+   "media": 0.37,
+   "min": 0.13,
+   "max": 0.78,
+   "de": 0.25,
+   "n": 4
+  },
+  "arm_tonalidades": {
+   "media": 10.5,
+   "min": 7,
+   "max": 13,
+   "de": 2.6,
+   "n": 4
+  },
+  "arm_en_tonica": {
+   "media": 21.85,
+   "min": 15.9,
+   "max": 35.6,
+   "de": 7.99,
+   "n": 4
+  },
+  "tex_voces": {
+   "media": 3.59,
+   "min": 3.1,
+   "max": 4.05,
+   "de": 0.35,
+   "n": 4
+  },
+  "tex_ataques_acomp": {
+   "media": 2.54,
+   "min": 1.99,
+   "max": 3.11,
+   "de": 0.47,
+   "n": 4
+  },
+  "tex_separacion": {
+   "media": 1.35,
+   "min": -11.4,
+   "max": 8.6,
+   "de": 7.65,
+   "n": 4
+  },
+  "tex_ostinato": {
+   "media": 41.75,
+   "min": 27.2,
+   "max": 51.2,
+   "de": 9.11,
+   "n": 4
+  },
+  "exp_dinamicas_8": {
+   "media": 5.05,
+   "min": 1.86,
+   "max": 7.13,
+   "de": 2.12,
+   "n": 4
+  },
+  "exp_reguladores_8": {
+   "media": 0.73,
+   "min": 0.0,
+   "max": 2.43,
+   "de": 1.0,
+   "n": 4
+  }
+ }
+}

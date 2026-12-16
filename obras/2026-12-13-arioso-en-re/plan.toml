@@ -1,0 +1,150 @@
+# Plan de «Arioso en re» (H8: composición desde modelo). Validar:
+#   python herramientas/validar_plan.py obras/2026-12-13-arioso-en-re/plan.toml
+# Modelo: references/modelos/arioso-bach.md · Esquemas: references/esquemas.md
+
+[obra]
+titulo = "Arioso en re"
+slug = "arioso-en-re"
+plantilla = "violonchelo-piano"
+estilo = "barroco"
+caracter = "arioso"
+tonalidad = "re mayor"
+compas = "4/4"
+tempo = 32
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.6
+compases_totales = 21
+recurso_firma = "Retardos 7–6 sobre un bajo que baja por negras (c. 2, 16: con mordente en la vuelta) y un bassetto sin teclado (c. 5)"
+modo = "autonomo"
+
+[modelo]
+id = "arioso-bach"                 # references/modelos/arioso-bach.md
+perfil = "barroco-cantabile"       # repertorio/perfiles/<perfil>.json
+obra_modelo = "arioso-bach"        # id del corpus para la comprobación de no-copia
+pulso_estructural = "2"            # una nota del esqueleto por medio compás
+
+[estilo]
+melodia = ["cello"]
+bajo = ["piano-izq"]
+
+[texto]
+# Texto escondido (no se canta): da las respiraciones y pone cada sílaba tónica en una nota larga.
+poema = """
+Cae la tarde, y en tu mano
+duerme el mundo sin temor.
+Todo vuelve a su reposo,
+todo encuentra su canción.
+
+Pero el alma, aún desvelada,
+busca lejos tu fulgor;
+ve la noche, teme el frío,
+y te llama, mi Señor.
+
+Cae la tarde, y en tu mano
+duerme el mundo… y duermo yo.
+"""
+
+[concepto]
+imagen = "Atardecer: una nana devota, de cantata"
+narrativa = """
+A: la tarde cae (el esqueleto baja despacio de la4 a la3 en dos frases) y la música se va a la
+dominante por una cadena de séptimas preparadas. B: el alma no duerme: un Monte cromático sube
+paso a paso hasta si menor, donde el chelo toca su nota más aguda (fa♯5, f). Un Fonte la devuelve
+a casa y se detiene, pp, en una semicadencia. A': vuelve la primera frase; la cadencia se rompe
+(vi) y, tras un IV con la 7.ª rebajada, el chelo baja a su registro grave para dormirse en re.
+"""
+
+[motivo]
+descripcion = "Nota larga que entra sobre un pedal (messa di voce) y se convierte en retardo de 7.ª cuando el bajo empieza a bajar"
+ritmo = "blanca ligada | negra con puntillo, negra, negra, corchea ligada (síncopas)"
+
+[climax]
+compas = 11
+descripcion = "Sol5 del chelo como apoyatura larga (negra) sobre el 6/4 cadencial de si menor, f, tras la napolitana del c. 10"
+
+[[secciones]]
+id = "A1"
+funcion = "exposición: pedal, cadena de retardos 7–6, cadencia; el bajo sube en corcheas hasta el bassetto y cadencia en la dominante"
+inicio = 1
+fin = 5
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | V6 IV6 iii6 ii6 | I6 V7 | CAP:I viio/V | vi6 V/V CAP:V V"
+melodia = "cello"
+textura = "m.i. bajo continuo (pedal en corcheas, negras que caminan, corcheas que suben); m.d. acordes tenidos o 10.as bajo el chelo; c. 5 bassetto, el teclado calla"
+dinamica = "p; mf en el chelo con messa di voce"
+
+[[secciones]]
+id = "A2"
+funcion = "la cadena de retardos 7–6 del comienzo, transportada a la dominante sobre un bassetto (el teclado calla), y cadencia con trino"
+inicio = 6
+fin = 8
+tonalidad = "la mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "V6 IV6 iii6 ii6 | I6 IV V7 V7 | CAP:I V/ii"
+melodia = "cello"
+textura = "c. 6 bassetto: bajo en registro de tenor y teclado en silencio; c. 7 el bajo cae a la cadencia con salto de octava"
+dinamica = "p"
+
+[[secciones]]
+id = "B1"
+funcion = "declamado (accompagnato) en si menor, napolitana y cima"
+inicio = 9
+fin = 11
+tonalidad = "si menor"
+cadencia_final = "SC"
+tension = 9
+armonia = "i | VI N6 | Cad64 V7"
+melodia = "cello"
+textura = "acordes tenidos (redonda, blancas) y bajo lento; el chelo declama con notas repetidas"
+dinamica = "mp, cresc., f en la cima"
+
+[[secciones]]
+id = "B2"
+funcion = "cadencia en si menor, bajada a la dominante de re; pedal y calderón"
+inicio = 12
+fin = 14
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "vi V IV ii | V V Cad64 V7 | V7"
+melodia = "cello"
+textura = "bajo en negras; pedal de la en corcheas; calderón sobre V7"
+dinamica = "mp, p, pp en el calderón"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso: messa di voce más larga, retardos con mordente, cadencia rota, IV con 7.ª rebajada, cadencia con trino y pedal final"
+inicio = 15
+fin = 21
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | V6 IV6 iii6 ii6 | I6 V7 | CR:vi V7/IV V42/IV IV6 | IV viio7/V Cad64 V7 | CAP:I I IV64 I | I"
+melodia = "cello"
+textura = "como A; pedal de tónica al final con IV64 plagal; el chelo baja a re3"
+dinamica = "mf → p en la cadencia rota; pp al final"
+sorpresa = "Cadencia rota (c. 18) donde se repetía la cadencia del c. 4"
+
+[[licencias]]
+compas = 11
+regla = "Violonchelo por encima del registro cómodo (sol5)"
+justificacion = "La cima, una sola vez, como apoyatura larga; el Arioso de Bach (arr. Franko) llega al do6."
+
+[[licencias]]
+compas = 10
+regla = "Violonchelo por encima del registro cómodo (mi5–sol5)"
+justificacion = "Subida a la cima (napolitana); registro normal del chelo en la cuerda La."
+
+[[licencias]]
+compas = 19
+regla = "Violonchelo por encima del registro cómodo (fa5)"
+justificacion = "Una semicorchea (fa natural, color de vii°7/V) antes de la caída de octava a la cadencia."
+
+[[licencias]]
+compas = 4
+regla = "Acordes de paso y sensible del bajo en corcheas"
+justificacion = "Bajo que sube por grados en corcheas (regla de la octava): sol♯ es nota de paso hacia la, no sensible con función cadencial; el plan cifra por medio compás."

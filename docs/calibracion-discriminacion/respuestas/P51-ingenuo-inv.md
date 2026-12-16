@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: En A el piano repite la misma fórmula en los 22 compases (silencio, acorde, acorde, silencio, sobre octavas de 1½ + ½), y el violonchelo calca el mismo molde en cada medio compás (nota larga más cuatro semicorcheas); la armonía se mueve con interés en los c. 8–13 (bajo cromático G#–A#–B#–C# hacia do# menor), pero la textura y el ritmo no cambian nunca. B construye una línea de verdad: el descenso B4–A4–G#4–F#4 sobre el bajo en décimas (c. 2) vuelve una quinta más grave en el c. 6, el bajo sube por grados en el c. 4, el pivote B#–G# (c. 8) lleva a do# menor, y el D natural del c. 10 abre camino a la cima en A5 del c. 11 (f). La textura respira (pedal en corcheas, acordes, piano que calla en los c. 5–6), la reexposición del c. 15 vuelve variada (G5 natural en el c. 19) y cierra sobre el pedal de mi en los c. 20–21.
+Qué la decide: B desarrolla su motivo y va hacia una cima; A es una fórmula de acompañamiento que no cambia en toda la obra.
+¿Reconoces alguna?: ninguna

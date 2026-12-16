@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A nace de una sola célula, el giro cromático de nota inferior (A#–B, D#–E, E#–F#). Esa célula pasa por el tema (c. 3–12), el episodio en mi menor (c. 27–35) y el clímax preparado desde el c. 44 hasta el ff del c. 52, y vuelve con una sola capa cambiada: el piano canta el tema literal y el violonchelo acompaña (c. 61–68). Es un regreso de verdad, y la coda sobre el pedal de Sol (c. 77–88) liquida la cabeza y la tiñe con un ♭VI (c. 87) sin añadir nada nuevo. B es eficaz y fácil de recordar, pero la bordadura C#–D–C# suena una y otra vez sobre el piano en «— acorde acorde» (c. 1, 5, 13, 23, 61, 79, 86, 117, 141, 152), con arpegios de relleno (c. 25–28, 98–101). Además encadena tres tempos (207 → 156 → 252) y cierra con una stretta y martillos (c. 157–170) que añaden energía, no discurso; el trío en Fa# mayor (c. 121–140) es lo mejor que tiene.
+Qué la decide: en A la forma sale de un motivo y el tema vuelve igual con otra capa; B repite un gancho sobre un acompañamiento mecánico.
+¿Reconoces alguna?: ninguna (B tiene aire de mazurca o vals brillante de salón, a lo Wieniawski o Hubay, pero no la identifico)

@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B construye toda la obra con un solo gancho, el giro F#5–G5–F#5–E#5–F#5 de los c. 3-10, un tema cuadrado de 8 compases. Ese giro vuelve con una capa distinta cada vez: en el piano con contracanto del violín en el grave (c. 11-18), en secuencia ascendente hasta el ff de los c. 27-32, en el registro grave con el color napolitano de Do natural (c. 35-42) y deshecho sobre el pedal de tónica en la coda (c. 43-50). A tiene más riqueza armónica y un diálogo hermoso: el motivo del piano de los c. 19-21 pasa al violonchelo en los c. 47-49, y la subida de los c. 31-44 hasta el F#5 en ff es muy buena. Pero A estrena material sección tras sección, cambia de figura de piano casi en cada bloque (acordes a contratiempo, arpegios, tresillos, síncopas), y su tema de los c. 3-10 solo vuelve como cabeza en el c. 55, así que la obra se oye como una sucesión de buenos pasajes más que como un todo.
+Qué la decide: la economía y el regreso del tema en B frente a la riqueza dispersa de A.
+¿Reconoces alguna?: ninguna

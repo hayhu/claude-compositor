@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: A cambia de portador en los regresos y prepara cada vuelta: en c. 61–68 el piano toma el tema y el violín canta encima, el pedal de fa♯ de c. 105–110 abre la cima sol6 (c. 112) y una bajada por terceras lleva al silencio de c. 121 antes del tema *f* (c. 122), que en c. 123 ya se desvía hacia sol♯ menor. Además, el sol natural sembrado en el tema (c. 7) recorre la obra como color: mi menor en c. 93, sol6 sobre el pedal en c. 112, los suspiros sol–fa♯ de c. 144–145, el tema en Sol mayor *pp* en c. 150 y el sol5 de c. 168 en la coda; y el final rima con el comienzo, con la cabeza en si3 en c. 138 y c. 170. B, en cambio, gasta su única célula (la bordadura do♯–re–do♯ de c. 1, 5, 13, 23, 61, 79, 86, 117 y 141) casi siempre sobre i–V, con 12 compases sobre el pedal de do♯ (c. 80–91), y tiene al violín pegado al registro 6 desde c. 17 (la6 ya en c. 25 y 27), de modo que la cima do♯7 de c. 104 llega sin que el registro se haya reservado.
+Qué la decide: el plan de A (color de sol♮ sembrado y devuelto, cambio de portador y esperas sobre la dominante) frente a la célula de B repetida sin cambiar de capa.
+¿Reconoces alguna?: ninguna

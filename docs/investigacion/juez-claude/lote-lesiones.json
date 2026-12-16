@@ -1,0 +1,242 @@
+[
+ {
+  "q": "l01",
+  "encargo": "lesion",
+  "ronda": "L-sin-retorno-sic",
+  "par": "P85/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P85-o1"
+ },
+ {
+  "q": "l02",
+  "encargo": "lesion",
+  "ronda": "L-sin-retorno-sic",
+  "par": "P85/o2",
+  "orden": 2,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P85-o2"
+ },
+ {
+  "q": "l03",
+  "encargo": "lesion",
+  "ronda": "L-sin-retorno-op69",
+  "par": "P29/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P29-o1"
+ },
+ {
+  "q": "l04",
+  "encargo": "lesion",
+  "ronda": "L-sin-retorno-op69",
+  "par": "P29/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P29-o2"
+ },
+ {
+  "q": "l05",
+  "encargo": "lesion",
+  "ronda": "L-orden-dvo",
+  "par": "P94/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P94-o1"
+ },
+ {
+  "q": "l06",
+  "encargo": "lesion",
+  "ronda": "L-orden-dvo",
+  "par": "P94/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P94-o2"
+ },
+ {
+  "q": "l07",
+  "encargo": "lesion",
+  "ronda": "L-sin-cima-dvo",
+  "par": "P54/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P54-o1"
+ },
+ {
+  "q": "l08",
+  "encargo": "lesion",
+  "ronda": "L-sin-cima-dvo",
+  "par": "P54/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P54-o2"
+ },
+ {
+  "q": "l09",
+  "encargo": "lesion",
+  "ronda": "L-sin-cima-op69",
+  "par": "P76/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P76-o1"
+ },
+ {
+  "q": "l10",
+  "encargo": "lesion",
+  "ronda": "L-sin-cima-op69",
+  "par": "P76/o2",
+  "orden": 2,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P76-o2"
+ },
+ {
+  "q": "l11",
+  "encargo": "lesion",
+  "ronda": "L-tonal-op69",
+  "par": "P36/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P36-o1"
+ },
+ {
+  "q": "l12",
+  "encargo": "lesion",
+  "ronda": "L-tonal-op69",
+  "par": "P36/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P36-o2"
+ },
+ {
+  "q": "l13",
+  "encargo": "lesion",
+  "ronda": "L-tonal-sic",
+  "par": "P65/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P65-o1"
+ },
+ {
+  "q": "l14",
+  "encargo": "lesion",
+  "ronda": "L-tonal-sic",
+  "par": "P65/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P65-o2"
+ },
+ {
+  "q": "l15",
+  "encargo": "lesion",
+  "ronda": "L-repeticion-dvo",
+  "par": "P34/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P34-o1"
+ },
+ {
+  "q": "l16",
+  "encargo": "lesion",
+  "ronda": "L-repeticion-dvo",
+  "par": "P34/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P34-o2"
+ },
+ {
+  "q": "l17",
+  "encargo": "lesion",
+  "ronda": "L-oompah-dvo",
+  "par": "P59/o1",
+  "orden": 1,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P59-o1"
+ },
+ {
+  "q": "l18",
+  "encargo": "lesion",
+  "ronda": "L-oompah-dvo",
+  "par": "P59/o2",
+  "orden": 2,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P59-o2"
+ },
+ {
+  "q": "l19",
+  "encargo": "lesion",
+  "ronda": "L-oompah-sic",
+  "par": "P64/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P64-o1"
+ },
+ {
+  "q": "l20",
+  "encargo": "lesion",
+  "ronda": "L-oompah-sic",
+  "par": "P64/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P64-o2"
+ },
+ {
+  "q": "l21",
+  "encargo": "lesion",
+  "ronda": "L-local-dvo",
+  "par": "P92/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P92-o1"
+ },
+ {
+  "q": "l22",
+  "encargo": "lesion",
+  "ronda": "L-local-dvo",
+  "par": "P92/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P92-o2"
+ },
+ {
+  "q": "l23",
+  "encargo": "lesion",
+  "ronda": "L-local-op69",
+  "par": "P42/o1",
+  "orden": 1,
+  "A": "dañada",
+  "B": "real:original",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P42-o1"
+ },
+ {
+  "q": "l24",
+  "encargo": "lesion",
+  "ronda": "L-local-op69",
+  "par": "P42/o2",
+  "orden": 2,
+  "A": "real:original",
+  "B": "dañada",
+  "carpeta": "C:\\Users\\<usuario>\\AppData\\Local\\Temp\\claude\\s\\065682800099\\scratchpad\\kit-lesiones\\P42-o2"
+ }
+]

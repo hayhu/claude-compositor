@@ -1,0 +1,237 @@
+# Plan de «Gavota» (examen m24, encargo `neoclasico`). Modelo: artefactos/plan-rapido.toml
+# Validar:  python herramientas/validar_plan.py examen/obras/m24/neoclasico/plan.toml
+#
+# Cuentas del plan (F3), a mano:
+#   materiales (forma.materiales): a (la gavota: arpegio con salto y la blanca que respira; el Si♭ «equivocado»),
+#     b (la musette: el canto por grados sobre el bordón). La retransición es la cabeza de a sobre V. 2 materiales.
+#   compases de material ya oído (forma.vuelve): la repetición escrita (c. 9–16, 8), la segunda mitad de la musette
+#     (c. 21–24, 4, con otro portador), la gavota abreviada (c. 27–34, 8): 20 de 34 (59 %). Por debajo de los 2/3 de
+#     lo rápido: la forma la fija el examen (gavota 16 – musette 8–12 – gavota 8); anotado en [[licencias]].
+#   el tema entero: c. 1–8, 9–16 y 27–34 (melodía literal salvo la cadencia y la cima): 3 veces.
+#   regresos que menguan (forma.regresos-menguan): gavota 16 → 8.
+#   asimetría (forma.asimetria): gavota 8 + 8 (cuadrada: es la danza); musette 4 + 4 + RT 2.
+#   clímax: c. 32 de 34 (94 %): en lo rápido, en la vuelta (clim.sitio); melódico, ganado por un solo cambio en la
+#     cima del tema (Si5 → Re6) con el bajo que baja (clim.tipo).
+#   Cad64: ninguna como fórmula; la sexta aumentada, ninguna (cad.formula). Cadencias: SC (c. 4), CAP (c. 8),
+#     SC (c. 12), la cadencia torcida ♭II7 → I (c. 15–16, cad.neo-torcida), CAI modal (v → i, c. 24), SC (c. 26),
+#     la cadencia torcida final (c. 33–34).
+
+[obra]
+titulo = "Gavota"
+slug = "neoclasico"
+plantilla = "violin-piano"
+estilo = "neoclasico"
+caracter = "gavota"
+tonalidad = "re mayor"
+compas = "4/4"
+tempo = 104                          # un solo tempo, sin rubato (tempo.neo-sin-rubato); rit. solo al final
+unidad_tempo = "4"
+anacrusa = true
+duracion_min = 1.3
+compases_totales = 34                # 1,3 × 104 ÷ 4 ≈ 34 (forma.compases); el encargo: 32–36
+recurso_firma = "La cadencia que resbala por semitono: donde se espera V7, Mi♭7 (♭II7) cae en la tónica (c. 15–16 y 33–34); la nota «equivocada» Si♭ del tema (c. 3) es su semilla, y la musette la contesta con la cadencia modal sin sensible (v → i)"
+modo = "autonomo"
+version_metodo = 2                   # proc.version (método 2.4)
+
+[concepto]
+imagen = "Una gavota de corte tocada por músicos del siglo XX que la saben de memoria y la tuercen con ironía: la danza se reconoce, y una nota «equivocada» y una cadencia que resbala medio tono la hacen nuestra"
+narrativa = """
+El violín expone la gavota con el piano seco a contratiempo: un arpegio con salto, la blanca que respira y un Si♭
+que no toca (c. 3); el período cierra limpio en el c. 8. La repetición escrita, en eco, cambia las capas: el bajo
+camina en negras y una voz de tenor se mueve contra el violín; la cadencia resbala por semitono (Mi♭7 → Re). En la
+musette, sobre el bordón Re–La, el violín canta en re dórico con un contracanto de alto en el piano; luego el piano
+toma el canto y el violín hace el bordón al aire. Sobre la dominante vuelve la gavota, abreviada, forte, con un bajo
+nuevo que baja por grados: la cima Si5 se estira a Re6 (c. 32) y la cadencia final vuelve a resbalar.
+"""
+promesa = "El Si♭ «equivocado» del c. 3 (♭VI en re mayor) que nadie explica: vuelve como la 5.ª de Mi♭7 en las dos cadencias torcidas (c. 15 y 33) y, en el c. 33, el violín lo canta en el agudo (Si♭5) antes del Re final: la nota equivocada se vuelve la cadencia (tema.promesa)"
+linea_fondo = "Fa♯5 (3̂, c. 1) – Mi5 (2̂, SC del c. 4) – Si5 (la cima del tema, c. 6) – Re5 (1̂, c. 8); la musette, La4–Sol5–Re5 en re menor; la vuelta, Re6 (la cima única, c. 32) – Si♭5 (c. 33) – La5 sobre Re (c. 34) (mel.miembros)"
+
+[motivo]
+descripcion = "La cabeza de la gavota: anacrusa La–Si en negras staccato y el arpegio con salto Re–La–Fa♯–Re (cuarta abajo, sexta arriba); se reconoce por la anacrusa de dos negras y el salto de 6.ª (mel.motivo)"
+ritmo = "negra negra | negra ×4 | blanca negra negra"
+
+[climax]
+compas = 32                          # clim.sitio: en la vuelta
+descripcion = "Clímax melódico (clim.tipo): el c. 31 cambia una sola nota del tema (La5 por Re5, crescendo) y el c. 32 sube por terceras Sol5–Si5–Re6, la cima única, sobre el Sol2 del bajo nuevo que baja Re–Do♯–Si–Sol; desde ahí la línea baja Si5 → Si♭5 (la nota equivocada, c. 33) → La5 sobre la tónica. Forte desde el c. 27; nada de ff: el neoclásico sube en terrazas (dinámica de bloque)"
+
+[[secciones]]
+id = "G"
+funcion = "la gavota: período de 8, cuadrado (es la danza; forma.exposicion-cuadrada): 2 + 2 con SC en el c. 4 y 2 + 2 con la CAP limpia en el c. 8; el consecuente repite el c. 1 y gana la cima Si5 (c. 6)"
+inicio = 0
+fin = 8
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "V | I I6 | IV V | bVI ii | SC:V7 | I I6 | IV | ii V7 | CAP:I"
+melodia = "violin"
+textura = "violín: la gavota en negras staccato y blancas; piano seco (piano.neo-seco): la m.i. en blancas con la línea del bajo, la m.d. díadas staccato a contratiempo (2.º y 4.º tiempo), por debajo del violín"
+dinamica = "mf, terraza; la anacrusa del c. 8 en p (eco)"
+
+[secciones.bajo]
+salida = "re3"
+meta = "re3"
+grave = "sol2"
+tipo = "mixto"
+duo = "en blancas, línea que sube Re–Fa♯–Sol–La–Si♭ (c. 1–3) contra el arpegio del violín; Si♭ (♭VI) bajo el Si♭ equivocado del canto y Mi–La a la SC; el consecuente igual hasta la cima, Sol–Sol (c. 6) en 8.as y Mi–La–Re a la CAP"
+
+[[secciones]]
+id = "G2"
+funcion = "la repetición escrita de la gavota, en eco (rep.inmediata): melodía literal (c. 9–14 = c. 1–6) con el cambio colocado en las capas (el bajo camina en negras, una voz de tenor por grados) y en la cadencia, que resbala por semitono: ♭II7 → I (cad.neo-torcida)"
+inicio = 9
+fin = 16
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I V65 I IV6 | IV IV6 I64 ii6 | bVI V/V | SC:V | I V65 I IV6 | IV I6 ii V | ii43 bII7 | CAP:I"
+melodia = "violin"
+textura = "violín, la gavota en p; piano: la m.i. camina en negras (bajo.neo-caminante) y la m.d. deja las díadas por una voz de tenor en negras ligadas que se mueve por grados cuando el violín se queda o salta (piano.voz-interior)"
+dinamica = "p (eco, terraza); mf en la cadencia torcida"
+cambia = "las capas, bajo la melodía literal: el bajo camina en negras (Re–Do♯–Si–La, Sol–Si–La–Do♯…) y la m.d. es una voz de tenor; la cadencia: Mi♭7 por V7 (c. 15)"
+sorpresa = "La cadencia torcida (c. 15): Mi♭–Re♭ en el violín sobre Mi♭7, donde el oído espera La7; cae en Re como si nada"
+
+[secciones.bajo]
+salida = "re3"
+meta = "re3"
+grave = "do#2"
+tipo = "grados"
+duo = "el bajo camina en negras por grados (Re–Do♯–Si–La bajo el arpegio Re–La–Fa♯–Re, en contrario o en 10.as); en la cadencia baja Sol–Mi♭ por tritono y cae a Re"
+repite_de = "G"
+
+[[secciones]]
+id = "M"
+funcion = "la musette, en re menor dórico, sobre el bordón Re–La (bajo.neo-bordon, 8 c.): 4 + 4; material nuevo (b): canto por grados, sin sensible (mel.neo-modo); la segunda frase cambia de portador y cierra con la cadencia modal v → i"
+inicio = 17
+fin = 24
+tonalidad = "re menor"
+cadencia_final = "CAI"
+tension = 2
+armonia = "i | iv64 | i | i | i | iv64 | i v | CAI:i"
+melodia = "violin"
+textura = "c. 17–20: el violín canta y la m.d. hace un contracanto de alto por grados, en contrario; la m.i., el bordón Re–La en redondas. c. 21–24: el piano canta y el violín hace el bordón al aire (Re–La en dobles cuerdas, negras tenutas) (piano.portador)"
+dinamica = "p, legato; sin crescendo (terraza)"
+cambia = "material nuevo, otro modo (re dórico), otro pie (legato por grados), otra textura (bordón) y el portador en la segunda frase (forma.b-contraste)"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "el bordón Re–La de la musette (bajo.quietud): se mueven el canto y el contracanto"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición sobre la dominante (forma.retransicion), 2 c.: el violín sube por el acorde de La7 y desemboca en la anacrusa de la gavota"
+inicio = 25
+fin = 26
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "V7 | SC:V7"
+melodia = "violin"
+textura = "violín, arpegio de La7 con crescendo y la anacrusa en mf; piano, La2 en redonda y la díada Mi–Sol"
+dinamica = "crescendo de p a mf (la única rampa: el paso a la terraza de la vuelta)"
+
+[secciones.bajo]
+salida = "la2"
+meta = "la2"
+grave = "la2"
+tipo = "pedal"
+duo = "pedal de dominante (bajo.quietud): se mueve el violín"
+
+[[secciones]]
+id = "Ga"
+funcion = "la gavota abreviada (8 c.), forte: la melodía literal con un bajo nuevo que baja por grados (otra armonía); el c. 31 cambia una nota y el c. 32 gana la cima Re6; la cadencia final resbala otra vez (♭II7 → I), con el Si♭5 en el violín; mf en la vuelta y f solo en la cima"
+inicio = 27
+fin = 34
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "I I42 | IV6 V6 | iv V6 | V V7 | I I42 | IV6 IV | ii7 bII7 | CAP:I"
+melodia = "violin"
+textura = "violín, la gavota en forte; piano seco otra vez (díadas a contratiempo), sobre el bajo nuevo en blancas; el final, acorde seco en las dos manos"
+dinamica = "mf (terraza); crescendo en el c. 31 hacia el f de la cima (c. 32, la única vez); diminuendo y rit. solo en los 2 últimos compases; el acorde final p, seco"
+cambia = "el bajo, bajo la melodía literal: Re–Do♯–Si–Do♯–Sol–Do♯–La (baja por grados donde en G subía; Dmaj7/Do♯ y el iv7 menor prestado en el c. 29); la cima del c. 32 (Re6) y la cadencia final"
+sorpresa = "El iv7 menor (Sol–Si♭–Re–Fa, c. 29) bajo el Si♭ del tema: la nota equivocada, ahora con su acorde"
+
+[secciones.bajo]
+salida = "re3"
+meta = "re2"
+grave = "re2"
+tipo = "grados"
+duo = "baja Re–Do♯–Si–Do♯ (c. 27–28) en contrario con el arpegio; Sol–Do♯–La–La; Re–Do♯–Si–Sol bajo la subida a la cima (contrario, c. 31–32); Mi–Mi♭–Re, la cadencia que resbala"
+repite_de = "G"
+
+[[licencias]]
+compases = "1-34"
+regla = "forma.vuelve (obra)"
+justificacion = "La forma la fija el examen (gavota 16 – musette 8–12 – gavota 8): el material ya oído es el 59 %, por debajo de los 2/3 de lo rápido"
+
+[[licencias]]
+compas = 1
+regla = "[ritmo], [melodía] de arpegio, [línea larga], [piano socio], [salto de manual] (avisos de toda la obra)"
+justificacion = "Gavota: el pie de negras y blancas es la danza (estilo neoclásico: la danza como suelo); el tema arpegiado es el elegido por el ancla (ganó o empató con los dos reales); las frases de 8 compás a compás son la gavota; el piano seco a contratiempo es la textura neoclásica (piano.neo-seco), con voz propia en la repetición y en la musette"
+
+[[licencias]]
+compas = 2
+regla = "[sensible] c. 2→3 (V → bVI)"
+justificacion = "La nota equivocada: el V cae en ♭VI (Si♭) por semitono (arm.neo-desvio); la sensible de la m.d. baja con él"
+
+[[licencias]]
+compas = 28
+regla = "[sensible] c. 28→29 (V6 → iv)"
+justificacion = "La nota equivocada en la vuelta: el V6 cae en el iv menor prestado (Sol–Si♭–Re), el bajo baja Do♯–Sol por tritono (arm.neo-desvio)"
+
+[[licencias]]
+compas = 15
+regla = "[séptima] c. 15 y 15→16 (ii43 → bII7 → I)"
+justificacion = "La cadencia torcida (cad.neo-torcida, el recurso firma): el Re5 de la m.d. sube a Do♯5→Re5 en el tenor y se deja (7.ª sin resolver, arm.neo-color); la 7.ª Re♭ de Mi♭7 sube por semitono a Re, como la sensible enarmónica de un sustituto de tritono"
+
+[[licencias]]
+compas = 33
+regla = "[séptima] c. 33→34 (bII7 → I)"
+justificacion = "La cadencia torcida final (cad.neo-torcida): Re♭ → Re por semitono, como en el c. 16"
+
+[[licencias]]
+compas = 18
+regla = "[armonía] sobre el bordón"
+justificacion = "Musette: el canto (Sol5) y el contracanto se mueven sobre el bordón Re–La sin cambiar el bajo (bajo.neo-bordon); el acorde es el que el canto dibuja"
+
+[[licencias]]
+compas = 20
+regla = "[armonía] sobre el bordón"
+justificacion = "Musette: la apoyatura Mi5–Re5 del canto y el contracanto Sol–Fa–Mi–Re sobre el bordón"
+
+[[licencias]]
+compas = 22
+regla = "[armonía] sobre el bordón"
+justificacion = "Musette: el canto del piano (Sol5) sobre el bordón al aire del violín"
+
+[[licencias]]
+compas = 23
+regla = "[armonía] sobre el bordón"
+justificacion = "Musette: la cadencia modal v → i (Do♮, sin sensible: mel.neo-modo) suena sobre el bordón Re–La, que no se mueve"
+
+[[licencias]]
+compas = 21
+regla = "[registro relativo] (c. 21–24)"
+justificacion = "En la segunda frase de la musette el piano lleva el canto y el violín el bordón al aire (Re4–La4): es el cambio de portador, no la m.d. que tapa la melodía"
+
+[[licencias]]
+compas = 3
+regla = "[sensible] c. 2→3 (destino)"
+justificacion = "La otra mitad de la licencia del c. 2: el ♭VI de la nota equivocada"
+
+[[licencias]]
+compas = 16
+regla = "[séptima] c. 15→16 (destino)"
+justificacion = "La otra mitad de la licencia del c. 15: la cadencia torcida"
+
+[[licencias]]
+compas = 29
+regla = "[sensible] c. 28→29 (destino)"
+justificacion = "La otra mitad de la licencia del c. 28: el iv menor prestado"
+
+[[licencias]]
+compas = 34
+regla = "[séptima] c. 33→34 (destino)"
+justificacion = "La otra mitad de la licencia del c. 33: la cadencia torcida final"

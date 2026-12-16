@@ -1,0 +1,1819 @@
+# ============================================================================
+# CANON DE REGLAS DEL MÉTODO (versión 2.4, «canon», 15-12-2026)
+#
+# Es la única fuente de las cifras del método. Los demás ficheros citan el `id` de la regla
+# (entre comillas invertidas: `rep.densidad`) y no repiten la cifra. Los paquetes de lectura
+# (`references/paquetes/*.md`) llevan un bloque generado desde aquí; se regenera con
+#     python -m herramientas.pruebas.test_canon --regenerar
+# y la prueba comprueba que no se desfasa.
+#
+# Campos de cada [[regla]]:
+#   id          familia.nombre, único (familias: proc, eleg, forma, rep, tema, mel, duo, bajo, arm, cad, tex, piano,
+#               sup, clim, coda, tempo, reg, eng, mod)
+#   enunciado   la regla en una o dos frases, sin cifras si la cifra va en `cifra`
+#   escala      nota | compas | frase | seccion | regreso | obra   (references/escalas.md)
+#   caracter    todos | lento | lento-canto | rapido   (lento incluye lento-canto)
+#   cifra       la cifra objetivo, o "" si la regla no tiene cifra
+#   solidez     S (medida en corpus, dos o más estudios) | H (heurística, un estudio o inferencia) | P (provisional)
+#   fuente      informes de docs/investigacion/ (o referencias de la skill) de donde sale
+#   fases       fases del flujo en que se aplica (F0–F11)
+#   aviso       el aviso de herramientas/ que la comprueba, o ""
+#   mala_lectura (opcional) la lectura a otra escala que produce el defecto contrario
+#   estilo      (opcional) la regla es de un estilo concreto ("neoclasico"): no entra en los paquetes por carácter;
+#               la cita su ficha references/estilos/<estilo>.md, que la prueba exige que exista y la cite
+#   [[regla.umbral]] (opcional) el umbral de herramientas/ que corresponde a la regla:
+#       fichero, ruta (constante y claves, separadas por puntos) o patron (texto literal del fichero),
+#       valor y relacion: «igual» (la cifra de la regla ES el umbral: la prueba comprueba que aparece en
+#       `cifra`) o «alarma» (el aviso salta más lejos que el objetivo, por calibración).
+# ============================================================================
+
+version = "2.4"
+nombre = "canon"
+
+# --------------------------------------------------------------------------- proceso
+
+[[regla]]
+id = "proc.compuerta"
+enunciado = "Fase a fase, con su compuerta: no se escriben notas (F7) sin un plan validado (F2–F6) ni se entrega (F10) con errores del analizador."
+escala = "obra"
+caracter = "todos"
+cifra = "0 errores de validar_plan.py y de analizar.py"
+solidez = "H"
+fuente = [".claude/skills/compositor/SKILL.md"]
+fases = ["F3", "F4", "F6", "F7", "F8", "F10"]
+aviso = "validar_plan.py; analizar.py (errores)"
+
+[[regla]]
+id = "proc.artefacto"
+enunciado = "Cada fase deja su artefacto en obras/<fecha>-<slug>/; la fase siguiente y el crítico trabajan con el artefacto, no con la memoria del compositor."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = ["docs/diseno-skillflow-compositor.md"]
+fases = ["F0", "F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11"]
+aviso = ""
+
+[[regla]]
+id = "proc.no-copiar"
+enunciado = "Se emulan técnicas; nunca temas, progresiones firmadas ni pasajes de obras existentes. Si un juez toma un candidato por una obra concreta, es un parecido: se cambia su ritmo o su intervalo característico."
+escala = "frase"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = ["docs/h8-componer-desde-modelos.md"]
+fases = ["F1", "F5", "F9"]
+aviso = "no_copia.py (modo modelo)"
+
+[[regla]]
+id = "proc.licencia"
+enunciado = "Romper una regla es legítimo si se anota en [[licencias]] con los compases, la regla, la escala y el aviso que licencia (`aviso = \"sensible duplicada\"`, el nombre entre corchetes del informe, o [sensible] en la regla): solo tapa ese aviso en sus compases. Sin aviso, la licencia tapa todo su compás y el informe lo anota. Una licencia genérica para toda la obra no vale si el aviso cuenta compases de otra escala: se separan los compases."
+escala = "compas"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = [".claude/skills/compositor/references/escalas.md", "docs/investigacion/escala-y-ruido.md", "docs/investigacion/fricciones-analizador.md"]
+fases = ["F7", "F8"]
+aviso = "[licencias]"
+mala_lectura = "licencia en bloque («es la regla 9») que tapa también los consecuentes rearmonizados, o licencia sin aviso que tapa todo el compás (las 5.as del c. 9 de lento-violin m29 bajo una licencia de [repetición rearmonizada])"
+
+[[regla]]
+id = "proc.arriba-abajo"
+enunciado = "De arriba abajo: idea germinal, forma con su mapa de repeticiones, particella de toda la obra y, al final, el detalle. El detalle lo vigila el analizador; no se gasta esfuerzo en él mientras la obra entera no esté construida."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/oficio-proceso-compositores.md", "docs/investigacion/sintesis-oficio-obra-completa.md"]
+fases = ["F2", "F3", "F6"]
+aviso = ""
+
+[[regla]]
+id = "proc.andamio"
+enunciado = "Antes de planificar se elige una obra real del mismo género y duración parecida como andamio: su forma y proporciones, su plan tonal, dónde caen clímax y coda y su mapa de repeticiones (qué vuelve literal y qué capa cambia debajo en cada regreso). No se toma ni una nota. Si el andamio es de piano solo y la obra un dúo, se anota qué hará la m.d. cuando el canto pase a la cuerda."
+escala = "obra"
+caracter = "todos"
+cifra = "las clases de compás de la obra (literal, transportado, variado, nuevo) a < 15 puntos de las del modelo"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-estructura-maquina.md", "docs/investigacion/oficio-proceso-compositores.md"]
+fases = ["F1", "F3"]
+aviso = "anatomia.py (a mano)"
+
+[[regla]]
+id = "proc.rasgos"
+enunciado = "La investigación anota rasgos técnicos concretos y aplicables de obras reales del banco de repertorio, con la obra de la que salen y dónde se emularán; uno de ellos, del bajo (cómo se mueve y dónde se queda)."
+escala = "obra"
+caracter = "todos"
+cifra = "3 rasgos"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/repertorio-referencia.md"]
+fases = ["F1"]
+aviso = ""
+
+[[regla]]
+id = "proc.particellas"
+enunciado = "La elección que más pesa: entre particellas enteras (el dúo de toda la obra, coda incluida) con el mismo material y mapas distintos de repetición, de asimetrías y de qué capa cambia en cada regreso. A esa escala el evaluador y J2 coinciden."
+escala = "obra"
+caracter = "todos"
+cifra = "2–3 particellas"
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F6"]
+aviso = ""
+
+[[regla]]
+id = "proc.pasadas"
+enunciado = "La particella elegida se trabaja en pasadas: v1 toda la obra de un tirón; v2 proporciones y costuras; v3 el clímax y el final. Entre pasadas, una lectura en frío. Lo que falle en la particella se arregla en la particella: la textura no la salvará."
+escala = "obra"
+caracter = "todos"
+cifra = "~35 % del esfuerzo en la particella y su revisión"
+solidez = "H"
+fuente = ["docs/investigacion/oficio-proceso-compositores.md"]
+fases = ["F6"]
+aviso = ""
+
+[[regla]]
+id = "proc.brahms"
+enunciado = "Prueba de Brahms: con solo la melodía y el bajo se oyen la forma, el tema que vuelve y el clímax; las ideas por minuto y el mapa de repetición se cumplen."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = ["docs/investigacion/oficio-proceso-compositores.md"]
+fases = ["F6"]
+aviso = ""
+
+[[regla]]
+id = "proc.siete-preguntas"
+enunciado = "La particella pasa las siete preguntas de composicion-global.md §6 (línea de fondo y cima, promesa, regresos y densidad, frase con dirección, matriz por sección, economía y coda, bajo que canta) antes de la textura."
+escala = "obra"
+caracter = "todos"
+cifra = "7 preguntas"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/composicion-global.md"]
+fases = ["F6"]
+aviso = ""
+
+[[regla]]
+id = "proc.revision-global"
+enunciado = "La revisión es global antes que local: las mejoras van primero a la forma, el tema y la repetición. El esfuerzo va donde se oye: el tema reconocible en dos segundos, sus regresos, las costuras, el comienzo y el final; lo sutil, al final."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = ["docs/investigacion/oficio-proceso-compositores.md"]
+fases = ["F6", "F9"]
+aviso = ""
+
+[[regla]]
+id = "proc.critica"
+enunciado = "Crítica independiente de un juez que no es Claude: el crítico G1 (Gemini, `docs/investigacion/juez-gemini/critico_g1.py`) lee el borrador a ciegas frente a una obra real del corpus del mismo carácter que no esté en el examen y nombra los pasajes flojos de cada pieza y qué conservar. Cada punto se comprueba en la partitura en texto (acierta ~4 de 5) y se corrige con cambios locales, sin quitar material. El agente critico-musical (Claude) queda como complemento opcional: comparte el gusto del compositor. El crítico sirve para encontrar defectos, no para medir el nivel (su veredicto no se mueve entre rondas)."
+escala = "obra"
+caracter = "todos"
+cifra = "2 rondas, cada una frente a una obra distinta del corpus; como mucho 2 rondas"
+solidez = "H"
+fuente = ["docs/investigacion/examen-m24-linea-base.md", "docs/investigacion/revision-experta-sistema.md", "docs/investigacion/escala-y-ruido.md"]
+fases = ["F9"]
+aviso = ""
+
+[[regla]]
+id = "proc.sesgo-critico"
+enunciado = "Las mejoras del crítico que piden más movimiento (bajo «clavado», regreso «sin transformar») se aceptan solo si las medidas del bajo y del evaluador le dan la razón; las que señalan un regreso sin cambio debajo, repetición anidada o superficie por debajo de los suelos se comprueban con los números, no se descartan como sesgo."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/evaluador-banda.md", "docs/investigacion/metodo-2-1.md"]
+fases = ["F9"]
+aviso = ""
+
+[[regla]]
+id = "proc.version"
+enunciado = "En plan.toml, [obra] version_metodo = 2: el validador solo admite enteros; las versiones 2.1–2.4 no añaden campos obligatorios."
+escala = "obra"
+caracter = "todos"
+cifra = "version_metodo = 2"
+solidez = "H"
+fuente = ["docs/investigacion/integracion-metodo-2.md"]
+fases = ["F2"]
+aviso = "validar_plan.py"
+[[regla.umbral]]
+fichero = "herramientas/validar_plan.py"
+ruta = "METODO_ACTUAL"
+valor = 2
+relacion = "igual"
+
+# --------------------------------------------------------------------------- elegir y juzgar
+
+[[regla]]
+id = "eleg.no-pulir"
+enunciado = "Elegir entre versiones, no pulir: dos versiones distintas y escoger valen más que cinco retoques. Ninguna herramienta puntúa una obra entera: solo escoge."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/evaluador-banda.md", "docs/calibracion-discriminacion/resultados.md"]
+fases = ["F5", "F6", "F9"]
+aviso = ""
+
+[[regla]]
+id = "eleg.candidatos"
+enunciado = "Para cada frase clave (tema, consecuente, costura del regreso) se escriben candidatos con enfoques distintos, cada uno como dúo; para el clímax, menos, con la textura de verdad desde la subida hasta la descarga."
+escala = "frase"
+caracter = "todos"
+cifra = "3–5 candidatos por frase clave; 2–3 para el clímax"
+solidez = "H"
+fuente = ["docs/investigacion/metodo-2-1.md", "docs/investigacion/ancla-tema.md"]
+fases = ["F5", "F6"]
+aviso = ""
+
+[[regla]]
+id = "eleg.ancla"
+enunciado = "El tema se ancla en temas reales del mismo carácter (tipo, compás, modo y tempo parecidos), fuera de la prueba apartada y que el juez no reconozca. El candidato que pierde con todos los reales no se elige aunque gane a sus hermanos; entre los que quedan, decide la puntuación del ancla."
+escala = "frase"
+caracter = "todos"
+cifra = "2–3 reales (en lo lento, 3 o 16 c.); como mucho dos tandas de candidatos"
+solidez = "H"
+fuente = ["docs/investigacion/ancla-tema.md"]
+fases = ["F5"]
+aviso = ""
+
+[[regla]]
+id = "eleg.ancla-montaje"
+enunciado = "El ancla nunca se monta en la tonalidad, el compás y la figura del andamio a la vez: se transportan los dos lados a otra tonalidad y se reducen a melodía, bajo y armonía (montar_ancla2.py). El real va transportado a la tonalidad y al registro del candidato."
+escala = "frase"
+caracter = "todos"
+cifra = "16 compases por lado"
+solidez = "H"
+fuente = ["docs/investigacion/ancla-tema.md", "docs/investigacion/integracion-metodo-2.md"]
+fases = ["F5"]
+aviso = ""
+
+[[regla]]
+id = "eleg.j2"
+enunciado = "J2 a ciegas, en los dos órdenes, un subagente nuevo por juicio, con la partitura en texto SIN --plan, con la pregunta de capas obligatoria (instrucciones-J2.md). J2 decide bien cuando las versiones difieren en una sola clase de cambio; la grafía se iguala antes."
+escala = "obra"
+caracter = "todos"
+cifra = "2 órdenes por par"
+solidez = "S"
+fuente = ["docs/investigacion/evaluador-banda.md", "docs/investigacion/panel-jueces.md"]
+fases = ["F5", "F6", "F9"]
+aviso = ""
+
+[[regla]]
+id = "eleg.kit-ciego"
+enunciado = "El kit es ciego de verdad: sin títulos de sección, cifrados, títulos, tempos con nombre ni nombres de fichero; carpetas con nombres anónimos (p01/o1), nunca el nombre de la obra ni del rival; la clave, fuera de la carpeta del juez. Antes de lanzar, la búsqueda de etiquetas sale vacía."
+escala = "obra"
+caracter = "todos"
+cifra = "carpetas pNN/oN"
+solidez = "S"
+fuente = ["docs/investigacion/escala-y-ruido.md", "docs/investigacion/metodo-2-1.md"]
+fases = ["F5", "F6", "F9"]
+aviso = ""
+mala_lectura = "una carpeta «frente-brahms-op39-15»: los dos jueces reconocieron a Brahms y se perdieron los juicios"
+
+[[regla]]
+id = "eleg.registro"
+enunciado = "OBLIGATORIO: cada juicio se anota en el registro común en cuanto se lee (python -m herramientas.juicios anotar …), con los ids de pieza <obra>@<versión>[:<parte>] para lo nuestro y real:<id> para las reales."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/escala-y-ruido.md"]
+fases = ["F5", "F6", "F9"]
+aviso = "juicios.py validar"
+
+[[regla]]
+id = "eleg.veredicto"
+enunciado = "«A es mejor que B» solo si el intervalo al 95 % de la escala Bradley–Terry (escala_bt.py frente … --estricto) excluye el 0; si depende del prior, es «frágil». Con 2 juicios por par ningún veredicto de obra entera es firme: «gana 2–0» es una señal, no una prueba."
+escala = "obra"
+caracter = "todos"
+cifra = "IC 95 % sin el 0; ~17 juicios independientes para P = 0,75 (~9 para P = 0,9)"
+solidez = "S"
+fuente = ["docs/investigacion/escala-y-ruido.md"]
+fases = ["F5", "F6", "F9", "F10"]
+aviso = "escala_bt.py frente"
+[[regla.umbral]]
+fichero = "herramientas/escala_bt.py"
+ruta = "TAUS_PRUEBA"
+valor = [1.0, 3.0]
+relacion = "alarma"
+
+[[regla]]
+id = "eleg.empate"
+enunciado = "Un 1–1 en los dos órdenes es «no se distinguen», un dato y no un fallo: no se desempata con una tercera respuesta del mismo juez (menos aún de confianza ≤ 3). La confianza de J2 está calibrada; uno de cada cinco pares cambia al invertir el orden."
+escala = "obra"
+caracter = "todos"
+cifra = "coherencia entre órdenes 79 %; confianza 4–5: 88 % coherente; 1–3: 71 %"
+solidez = "S"
+fuente = ["docs/investigacion/escala-y-ruido.md"]
+fases = ["F5", "F6", "F9"]
+aviso = ""
+mala_lectura = "la respuesta-3 de J2 que «rompe» empates que la escala no da por rotos (Nocturno v1)"
+
+[[regla]]
+id = "eleg.juez-audio"
+enunciado = "El juez de audio (juez_audio.py, otra familia) solo desempata cuando oye una diferencia: un «iguales» suyo no informa. Solo si las versiones difieren en forma, regresos, contraste o clímax, con la misma producción en las dos; no oye el bajo ni el acompañamiento."
+escala = "obra"
+caracter = "todos"
+cifra = "ve el 34 % de los cambios del banco; decide con ≥ 3 de 4 juicios"
+solidez = "S"
+fuente = ["docs/investigacion/escala-y-ruido.md", "docs/investigacion/jueces-audio.md"]
+fases = ["F6", "F9"]
+aviso = ""
+
+[[regla]]
+id = "eleg.panel"
+enunciado = "Panel para decisiones baratas y reversibles (qué particella, qué clímax, qué costura): decide J2 si gana la misma versión en los dos órdenes; si sale 1–1, es empate (eleg.empate) y decide el juez de audio solo si oye la diferencia; si no, la que cumple techos y suelos y, si los cumplen las dos, la más sencilla. El evaluador no vota si difieren en el clímax, los regresos o el bajo. Afirmar que una obra gana a otra (o a una real) exige eleg.veredicto."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/panel-jueces.md", "docs/investigacion/escala-y-ruido.md"]
+fases = ["F5", "F6", "F9"]
+aviso = ""
+
+[[regla]]
+id = "eleg.banco"
+enunciado = "Todo juez nuevo pasa antes el banco FLIP/STAY (banco_flip_stay.py): acierta los FLIP y da «iguales» en los STAY."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/panel-jueces.md"]
+fases = ["F5", "F6"]
+aviso = "banco_flip_stay.py"
+
+[[regla]]
+id = "eleg.validez"
+enunciado = "Se descarta el juicio que nombra bien una obra real; el que atribuye un nombre de obra a una pieza que no lo es queda en el registro, pero fuera con --estricto (ancla y obra entera). Si un real se reconoce en los dos órdenes, se sustituye."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/escala-y-ruido.md", "docs/investigacion/ancla-tema.md"]
+fases = ["F5", "F6", "F9"]
+aviso = ""
+
+[[regla]]
+id = "eleg.evaluador"
+enunciado = "evaluador.py es diagnóstico, no objetivo: fiable contra el pastiche de LLM, débil contra el menor; no ordena obras distintas, sí particellas de la misma obra (familia «forma»); entre candidatos locales no distingue. No se cambian notas para subir su z."
+escala = "obra"
+caracter = "todos"
+cifra = "Δ «todas» ≥ 2: clara; 0,75–2: leve; < 0,75: empate"
+solidez = "S"
+fuente = ["docs/investigacion/evaluador-banda.md", "docs/investigacion/metodo-2-1.md"]
+fases = ["F5", "F6", "F8"]
+aviso = "evaluador.py"
+
+[[regla]]
+id = "eleg.compuerta-revision"
+enunciado = "Revisar es elegir: cada mejora aceptada es una versión nueva del pasaje, con un diff acotado a uno o dos defectos con nombre, y pasa tres comparaciones a ciegas (A/B, B/A y una tercera con jueces nuevos). Si toca el regreso o la cima, control de lesiones (degradar.py). Cada juicio, al registro."
+escala = "frase"
+caracter = "todos"
+cifra = "diff ≤ 1/3 de los compases; se acepta con 3 de 3, o 2 de 3 con confianza ≥ 3 en órdenes distintos"
+solidez = "H"
+fuente = ["docs/calibracion-discriminacion/resultados.md"]
+fases = ["F9", "F10"]
+aviso = "degradar.py"
+
+[[regla]]
+id = "eleg.no-usuario"
+enunciado = "No se piden escuchas al usuario para validar: su escucha es el juez final de la obra, no la herramienta de cada paso. Tampoco se pide al crítico que elija entre candidatos."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = ["docs/investigacion/vision-de-conjunto.md"]
+fases = ["F5", "F6", "F9"]
+aviso = ""
+
+# --------------------------------------------------------------------------- forma
+
+[[regla]]
+id = "forma.compases"
+enunciado = "Compases totales = duración (min) × tempo (pulsos por minuto, la unidad del metrónomo) ÷ pulsos por compás."
+escala = "obra"
+caracter = "todos"
+cifra = "fórmula; el validador da error con > 25 % de desvío y aviso con > 10 %"
+solidez = "S"
+fuente = [".claude/skills/compositor/references/forma.md"]
+fases = ["F2", "F3"]
+aviso = "validar_plan.py"
+
+[[regla]]
+id = "forma.funciones"
+enunciado = "Cada sección cumple una función (inicio, medio o final) con al menos tres señales de ella, y tiene su laxitud: el tema es lo más apretado; lo suelto va entre medias. La tónica se establece pronto."
+escala = "seccion"
+caracter = "todos"
+cifra = "laxitud 1–5: A 1–2, TR 3–4, B 2–4, RT 4, A′ 1–2, coda 3; tónica antes del 15 %"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-forma-global.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "forma.proporciones"
+enunciado = "Reparto orientativo de una ternaria (el andamio real manda)."
+escala = "obra"
+caracter = "todos"
+cifra = "introducción 0–8 %, A 30–35 %, B 25–35 %, A′ 20–30 %, coda 10–20 %"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/forma.md", "docs/investigacion/anatomia-obras-redondas-corpus.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "forma.economia"
+enunciado = "Pocas ideas que duran: toda idea que suena una sola vez y dura poco se elimina o se deriva de otra. Si la obra varía mucho (poco literal), un solo motor rítmico cubre la mayoría de los pulsos."
+escala = "obra"
+caracter = "todos"
+cifra = "≤ 2 ideas nuevas por minuto (ideal 1–1,5), cada una ≥ 40 s en total; la idea única de < 20 s se elimina; con < 15 % literal, un motor en ≥ 75 % de los pulsos"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/anatomia-obras-redondas-suzuki.md", "docs/investigacion/oficio-modelos-de-genero.md"]
+fases = ["F2", "F3", "F6"]
+aviso = "[ideas por minuto]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.ideas_min"
+valor = 2.0
+relacion = "igual"
+
+[[regla]]
+id = "forma.materiales"
+enunciado = "Materiales, no secciones: la matriz cuenta materiales (A, B…), no secciones del plan. Pocos materiales y como mucho uno que no vuelva (en un rondó, sus episodios). Lo que separa al maestro es cuánto vuelve, no cuántas secciones tiene."
+escala = "obra"
+caracter = "todos"
+cifra = "en ~2 min: 3–4 materiales en lo rápido, 2–3 en lo lento; ≤ 1 que no vuelva (rondó: 2)"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-forma.md"]
+fases = ["F3"]
+aviso = "[forma de catálogo]"
+mala_lectura = "una fila nueva de la matriz en cada sección del plan, que multiplica los materiales"
+[[regla.umbral]]
+fichero = "herramientas/analisis_forma.py"
+ruta = "UMBRALES.rapido.unicas_max"
+valor = 2.07
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_forma.py"
+ruta = "UMBRALES.lento.unicas_max"
+valor = 1.5
+relacion = "alarma"
+
+[[regla]]
+id = "forma.vuelve"
+enunciado = "Buena parte de la obra está en secciones que ya sonaron."
+escala = "obra"
+caracter = "todos"
+cifra = "≥ 1/2 de la obra (≥ 2/3 en lo rápido)"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-forma.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "forma.tema-veces"
+enunciado = "El tema suena entero varias veces y ocupa, con sus regresos parciales, una parte grande de la obra; el regreso inmediato con otro portador cuenta una vez. Su cabeza vuelve a menudo."
+escala = "obra"
+caracter = "todos"
+cifra = "tema entero ≥ 2 veces (≥ 3 en lo rápido de más de 3 min); con sus regresos parciales, 25–30 % de la obra y nunca < 20 %; la cabeza ≥ 8 veces"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-forma.md", "docs/investigacion/oficio-escucha-global.md"]
+fases = ["F3"]
+aviso = "[regreso literal] (tema_pct)"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.tema_pct"
+valor = 20.0
+relacion = "igual"
+
+[[regla]]
+id = "forma.tema-pronto"
+enunciado = "El tema se expone dos veces antes del contraste (la segunda, repetición o consecuente); su primera repetición llega pronto y nunca pasa mucho tiempo sin su cabeza."
+escala = "obra"
+caracter = "todos"
+cifra = "1.ª repetición antes del 25 % de la duración; nunca > 90 s sin la cabeza"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-suzuki.md", "docs/investigacion/oficio-forma-global.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "forma.exposicion-cuadrada"
+enunciado = "La primera exposición del tema es cuadrada; en lo lento, suele ser el período 8 + 8. Sin una regularidad previa, la irregularidad no se oye."
+escala = "frase"
+caracter = "todos"
+cifra = "4 + 4 u 8 + 8"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F3", "F5"]
+aviso = ""
+
+[[regla]]
+id = "forma.asimetria"
+enunciado = "En cada sección larga, al menos una unidad que no sea múltiplo de 4 (atasco, compresión, extensión cadencial, expansión interna, elisión, frase de 3, 5 o 6), sin contar la primera exposición del tema. La irregularidad va en la transición, B, los regresos y la coda; como mucho una dentro del tema."
+escala = "seccion"
+caracter = "todos"
+cifra = "≥ 1 por sección de ≥ 16 c."
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md", "docs/investigacion/integracion-metodo-2.md"]
+fases = ["F3", "F6"]
+aviso = ""
+mala_lectura = "romper la primera exposición del tema, o partir el período 8 + 8 del lento para cumplir la regla"
+
+[[regla]]
+id = "forma.frontera"
+enunciado = "Cada cambio de sección se prepara en sus últimos compases (anticipar la figura siguiente, puente de dinámica o agógica, nota común o pivote, liquidar) y un hilo continúa; nunca cambia todo a la vez tras una doble barra. Una sola cesura media en toda la obra."
+escala = "seccion"
+caracter = "todos"
+cifra = "cambian 2–4 rasgos; preparación en los últimos 1–2 c.; 1 cesura media"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-escucha-global.md", "docs/investigacion/oficio-forma-global.md"]
+fases = ["F3", "F6"]
+aviso = ""
+
+[[regla]]
+id = "forma.retransicion"
+enunciado = "La retransición liquida la cabeza del tema sobre V y es proporcional a la distancia de la sección que cierra: la más larga contiene a la corta."
+escala = "seccion"
+caracter = "todos"
+cifra = "≥ 2 c. sobre V; ≥ 4 tras la sección más lejana; 3–7 % de la obra"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-forma-global.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "forma.regresos-menguan"
+enunciado = "Los regresos menguan respecto a la exposición; se comprime quitando frases enteras (la repetición, el consecuente), no reescribiendo la melodía. El primer regreso del tema llega a mitad de obra."
+escala = "obra"
+caracter = "todos"
+cifra = "1.er regreso 75–100 %, 2.º 50–75 %, último 25–60 % de la exposición; el 1.er regreso entre el 35 y el 60 % de la obra, tras 40–90 s"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-forma-global.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "forma.b-contraste"
+enunciado = "La sección B contrasta en al menos dos dimensiones (tonalidad, carácter, textura, registro, compás); nunca solo de tonalidad. B y la coda derivan en parte del material de A (ritmo, intervalo característico o su inversión)."
+escala = "seccion"
+caracter = "todos"
+cifra = "≥ 2 dimensiones"
+solidez = "S"
+fuente = [".claude/skills/compositor/references/forma.md", "docs/investigacion/calibracion-forma.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "forma.b-pie-rapido"
+enunciado = "En lo rápido, B tiene su propio pie rítmico: la célula del tema casi no suena fuera del tema y el perfil de duraciones de B se aleja del de A. Una anacrusa nueva por frase no basta."
+escala = "seccion"
+caracter = "rapido"
+cifra = "célula del tema en ≤ 10 % de los compases fuera del tema; perfil de duraciones de B a ≥ 0,4 del de A"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-forma.md"]
+fases = ["F3", "F6"]
+aviso = "[un solo ritmo]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_forma.py"
+ruta = "UMBRALES.rapido.fuera_max"
+valor = 0.35
+relacion = "alarma"
+
+[[regla]]
+id = "forma.b-lento"
+enunciado = "En lo lento, B contrasta en al menos dos columnas de la matriz y una es la textura con una segunda línea que canta (contracanto de la m.d., dobles cuerdas, o el tema en el piano y la cuerda en contrapunto). El ritmo propio es opcional; si B pasa a notas iguales, necesita esa segunda línea. Si salta [un solo ritmo], la licencia cita los compases de B y la segunda línea."
+escala = "seccion"
+caracter = "lento"
+cifra = "≥ 2 columnas, una la textura con segunda línea"
+solidez = "H"
+fuente = ["docs/investigacion/integracion-metodo-2.md", "docs/investigacion/calibracion-forma.md"]
+fases = ["F3", "F6"]
+aviso = "[un solo ritmo]"
+mala_lectura = "B en notas iguales sobre acordes tenidos y sin segunda línea: un coral (el Nocturno, c. 25–37)"
+
+[[regla]]
+id = "forma.final"
+enunciado = "El final se oye como cierre: CAP en la tónica con la melodía en la tónica (o plagal tras la CAP) y ralentización escrita. Un final abierto solo si el encargo lo pide; si la imagen pide algo sin resolver, va en la penúltima frase."
+escala = "seccion"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/evaluacion-h6.md"]
+fases = ["F3", "F7"]
+aviso = "validar_plan.py (final)"
+
+[[regla]]
+id = "forma.plantillas"
+enunciado = "Plantillas de género (lírica de salón, brillante, danza, rapsódica, rondó, scherzo): son el punto de partida; el andamio real manda. La tabla está en obra-completa.md §13 y los caracteres rápidos en caracteres.md."
+escala = "obra"
+caracter = "todos"
+cifra = "tabla de obra-completa.md §13"
+solidez = "H"
+fuente = ["docs/investigacion/oficio-modelos-de-genero.md"]
+fases = ["F1", "F2", "F3"]
+aviso = ""
+
+# --------------------------------------------------------------------------- repetición y regresos
+
+[[regla]]
+id = "rep.inmediata"
+enunciado = "Repetición inmediata dentro del tema (el consecuente, la segunda vuelta del período): el bloque vuelve con su bajo y su armonía y cambia una sola cosa, colocada hacia la meta (una nota del bajo, la cadencia, una nota de la melodía en el sitio conocido). Si la melodía repite, el bajo y el cifrado repiten. En solista con piano, el cambio de portador ya es el cambio. Nunca copia nota por nota de todo el pentagrama: si melodía, bajo y armonía repiten, el acompañamiento cambia de textura (contracanto de la m.d., otra figuración u otro registro); m27 ganó a m26 4–0 con G1 por eso (docs/investigacion/examen-m24-linea-base.md)."
+escala = "frase"
+caracter = "todos"
+cifra = "1 cambio colocado; el aviso salta si se rearmoniza más de 0,60 de los pasajes repetidos en lo lento y de 0,50 en lo rápido (bajo pulso a pulso y notas de acorde: maestros 18 %, pastiches 60 %)"
+solidez = "S"
+fuente = ["docs/investigacion/discriminador-armonia-capas.md", "docs/investigacion/fricciones-analizador.md"]
+fases = ["F3", "F4", "F6", "F8"]
+aviso = "[repetición rearmonizada]"
+mala_lectura = "leerla en cada regreso de la obra: el regreso sí cambia una capa (rep.regreso)"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.lento.rearm_max"
+valor = 0.6
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.rapido.rearm_max"
+valor = 0.5
+relacion = "igual"
+
+[[regla]]
+id = "rep.regreso"
+enunciado = "Regla 9: en cada regreso interno (un bloque de ≥ 4 c. que vuelve a ≤ 40 c.) la melodía se reconoce y debajo cambia al menos una capa: el bajo o la textura primero; después el portador, el registro o el transporte. La armonía cambia solo porque cambia el bajo, nunca «por variar»."
+escala = "regreso"
+caracter = "todos"
+cifra = "≥ 1 capa por regreso, unas 2 de media; ≥ 0,6 de los regresos con alguna capa cambiada"
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F3", "F6", "F8"]
+aviso = ""
+mala_lectura = "aplicarla a la repetición del consecuente: es la rearmonización del pastiche"
+
+[[regla]]
+id = "rep.sin-cambio"
+enunciado = "El regreso sin ningún cambio debajo solo como repetición de signo, da capo o reexposición lejana, y nunca dos seguidos. Ninguna sección entera de más de 30 s se repite seguida con todas sus capas."
+escala = "regreso"
+caracter = "todos"
+cifra = "≤ 0,2 de los regresos internos sin cambio; nunca dos seguidos; nada > 30 s repetido seguido igual"
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F3", "F8"]
+aviso = ""
+
+[[regla]]
+id = "rep.densidad"
+enunciado = "Techo de densidad: la misma unidad, idéntica en todas las capas, no suena más de lo que da el tipo; nada de repetición anidada (el período repetido dentro de sí y la sección entera repetida enseguida). En lo lento las cifras son orientativas: vale el principio."
+escala = "obra"
+caracter = "rapido"
+cifra = "unidad de 4 c. ≤ 2 veces en 32 c. (scherzo, minueto), ≤ 3 en un rondó; unidad de 8 c. ≤ 2 veces en 64 c."
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F3", "F6", "F8"]
+aviso = ""
+mala_lectura = "«repite el bloque» leído en todas las escalas: repetición anidada (el Scherzo: 4 veces en 32)"
+
+[[regla]]
+id = "rep.regreso-literal"
+enunciado = "La melodía se reconoce: al menos un regreso con la melodía literal, en el instrumento original y en la tónica. Si en un regreso cambia la mayoría de los compases de la melodía, ya no es un regreso."
+escala = "obra"
+caracter = "todos"
+cifra = "≥ 1 regreso literal de ≥ 8 compases; ≥ 50 % de los regresos del tema literales; un regreso que cambia > 70 % de la melodía ya no lo es"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F3", "F8"]
+aviso = "[regreso literal]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.tirada_literal"
+valor = 8
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.tema_literal"
+valor = 50.0
+relacion = "igual"
+
+[[regla]]
+id = "rep.proporciones"
+enunciado = "Proporciones de repetición por compás, medidas en obras reales (anatomia.py): mucho literal, poco variado, lo «ya oído» domina, y pocos compases nuevos en la recta del clímax."
+escala = "obra"
+caracter = "todos"
+cifra = "25–50 % de compases literales, ≤ 40 % variados; «ya oído» ≥ 60 %; ≥ 35 % de compases de nota idéntica; ≤ 20 % de compases nuevos en el tramo del 60–80 %"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F3", "F8"]
+aviso = "[reexposición nueva]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "REEXPO_NUEVA.rapido"
+valor = 32.0
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "REEXPO_NUEVA.lento"
+valor = 49.0
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "REEXPO_NUEVA.lento-canto"
+valor = 61.0
+relacion = "alarma"
+
+[[regla]]
+id = "rep.matriz"
+enunciado = "La matriz de contraste va por material y por sección: una fila por material (A, B…), que no cambia dentro de la sección; A1, A2 y A′ comparten la fila de A y cambian una columna colocada. Entre A y B cambian varias columnas (en lo rápido, el ritmo de superficie siempre). La coda o el regreso final combinan rasgos de al menos dos personajes."
+escala = "seccion"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-forma.md", "docs/investigacion/oficio-forma-global.md"]
+fases = ["F3", "F6"]
+aviso = "[piano cambiante]"
+mala_lectura = "cambiar de fila dentro de la sección, compás a compás: un catálogo (el Vals v2)"
+
+# --------------------------------------------------------------------------- tema y melodía
+
+[[regla]]
+id = "tema.germinal"
+enunciado = "La idea germinal: una célula con ritmo, intervalo y gesto armónico propios, de la que salen los temas (tabla «de dónde sale cada tema»). Se prueba por fecundidad antes de adoptarla."
+escala = "frase"
+caracter = "todos"
+cifra = "3–5 notas; ≥ 3 ideas derivadas (para B, la retransición y la coda)"
+solidez = "H"
+fuente = ["docs/investigacion/oficio-proceso-compositores.md"]
+fases = ["F2", "F5"]
+aviso = ""
+
+[[regla]]
+id = "tema.promesa"
+enunciado = "La promesa: una nota o giro extraño al principio que la obra reinterpreta y resuelve; va en [concepto] con sus apariciones en los puntos estructurales."
+escala = "obra"
+caracter = "todos"
+cifra = "3–4 apariciones (presentación, transición, regreso, coda)"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/composicion-global.md"]
+fases = ["F2"]
+aviso = ""
+
+[[regla]]
+id = "tema.perfil"
+enunciado = "Perfil del tema: pocas clases de altura, ámbito contenido, el gancho al principio; cierra en 1̂ al menos una vez, en su última aparición."
+escala = "frase"
+caracter = "todos"
+cifra = "≤ 9 clases de altura; ámbito ≤ 22 semitonos; gancho en los c. 1–3"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/oficio-modelos-de-genero.md"]
+fases = ["F5"]
+aviso = ""
+
+[[regla]]
+id = "tema.potencial"
+enunciado = "Prueba de potencial: con cada candidato, 4 c. de fragmentación, una secuencia de 2 eslabones y un cambio de modo o registro. Es aviso de riesgo, no filtro de calidad: la cabeza pobre obliga a descartar el tema o a cambiar una capa debajo en cada regreso. Si dos candidatos empatan, gana el de más potencial."
+escala = "frase"
+caracter = "todos"
+cifra = "riesgo si la cabeza tiene < 4 alturas distintas y ningún cambio de dirección (alturas distintas ~ potencial, ρ +0,73)"
+solidez = "H"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F5"]
+aviso = ""
+mala_lectura = "elegir el tema solo por lo bueno que es como dúo de 16 compases (el Scherzo eligió el 10.º de 12)"
+
+[[regla]]
+id = "mel.motivo"
+enunciado = "El motivo es la firma: se reconoce antes por el ritmo que por las alturas; ritmo fijo, altura móvil. La célula rítmica en buena parte de los compases es normal; el vicio es el compás repetido igual sin cambiar altura ni armonía."
+escala = "frase"
+caracter = "todos"
+cifra = "2–6 notas, de medio compás a 2 c.; la célula en el 45–68 % de los compases"
+solidez = "S"
+fuente = ["docs/investigacion/melodias-nota-a-nota.md", "docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F5"]
+aviso = "[melodía] células"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRAL_CELULAS"
+valor = 40.0
+relacion = "alarma"
+
+[[regla]]
+id = "mel.linea-fondo"
+enunciado = "La línea de fondo: 1–3 notas estables por frase, sobre todo de la tríada, prolongadas (repetidas, bordadas, en otra octava). La primera frase gira en un ámbito estrecho; el ámbito se abre entre frases. La nota repetida es estructura."
+escala = "frase"
+caracter = "todos"
+cifra = "primera frase en una 5.ª–6.ª; el tema completo, una 10.ª–12.ª"
+solidez = "S"
+fuente = ["docs/investigacion/melodias-nota-a-nota.md", "docs/investigacion/teoria-melodia.md"]
+fases = ["F4", "F5"]
+aviso = ""
+
+[[regla]]
+id = "mel.grados"
+enunciado = "Proporción melódica: domina el grado conjunto, con saltos escasos y algo de nota repetida. Solo por grados es anodina; solo por saltos, incoherente."
+escala = "obra"
+caracter = "todos"
+cifra = "≈ 55 % de grados, 30 % de saltos y 10 % de notas repetidas"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F5"]
+aviso = ""
+
+[[regla]]
+id = "mel.duracion"
+enunciado = "La duración es la expresión: la nota que importa se queda mientras la armonía cambia debajo (oblicuo), no el salto a la nota aguda."
+escala = "nota"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/melodias-nota-a-nota.md"]
+fases = ["F5"]
+aviso = ""
+
+[[regla]]
+id = "mel.salto"
+enunciado = "El salto del maestro: amplio (5.ª–8.ª), a contratiempo, a nota breve, a menudo desde una nota repetida y de vuelta al centro del ámbito. El de 3.ª–6.ª al tiempo fuerte, a nota larga y rellenado bajando por grados es el del pastiche."
+escala = "nota"
+caracter = "todos"
+cifra = "uno por frase, más o menos"
+solidez = "S"
+fuente = ["docs/investigacion/teoria-melodia.md"]
+fases = ["F5", "F8"]
+aviso = "[salto de manual]"
+mala_lectura = "el mismo salto convertido en la firma de cada frase (el Vals: 17 veces en 100 c.)"
+[[regla.umbral]]
+fichero = "herramientas/analisis_gramatica.py"
+ruta = "UMBRALES.romantico.lento.manual_max"
+valor = 0.36
+relacion = "alarma"
+
+[[regla]]
+id = "mel.arpegio"
+enunciado = "El arpegio en la melodía, una vez y con un oficio (el nombre del tema, una disonancia deletreada, la cadencia, escondido); nunca el acorde que ya suena, arpegiado en cada compás."
+escala = "frase"
+caracter = "todos"
+cifra = "3.as ≤ 25 % de los intervalos de la melodía"
+solidez = "S"
+fuente = ["docs/investigacion/melodias-nota-a-nota.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F5", "F8"]
+aviso = "[melodía] 3.as"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRAL_TERCERAS"
+valor = 25.0
+relacion = "igual"
+
+[[regla]]
+id = "mel.olas"
+enunciado = "Pocas olas: una dirección larga hacia la meta o una línea que gira en torno a una nota, no un arco por compás. La figura cambia al menos una vez antes de la cadencia (aceleración, nota larga o silencio)."
+escala = "frase"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/teoria-melodia.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F5", "F8"]
+aviso = "[línea larga]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_global.py"
+ruta = "UMBRALES.lento.compas_a_compas"
+valor = 38.0
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_global.py"
+ruta = "UMBRALES.rapido.compas_a_compas"
+valor = 65.0
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_global.py"
+ruta = "CANTO_LENTO.compas_a_compas"
+valor = 80.0
+relacion = "alarma"
+
+[[regla]]
+id = "mel.miembros"
+enunciado = "Miembros cortos y emparejados: la melodía respira cada pocos compases y un miembro se contesta con otro de la misma longitud. La frase no siempre cierra en la tónica: la tónica de la melodía se guarda para la última cadencia."
+escala = "frase"
+caracter = "todos"
+cifra = "respira cada 2–4 c.; miembros de 3,3–3,5 c. emparejados"
+solidez = "H"
+fuente = ["docs/investigacion/melodias-nota-a-nota.md", "docs/investigacion/teoria-melodia.md"]
+fases = ["F4", "F5"]
+aviso = ""
+
+[[regla]]
+id = "mel.repetir-cambiar"
+enunciado = "Se repite casi todo; cambia una sola cosa, en el sitio que la repetición ha preparado, hacia la meta. Una sorpresa por tema, preparada. No se planifican «notas decisivas»: se planifica qué se repite y dónde cambia."
+escala = "frase"
+caracter = "todos"
+cifra = "1 cambio colocado; 1 sorpresa por tema"
+solidez = "S"
+fuente = ["docs/investigacion/melodias-nota-a-nota.md"]
+fases = ["F5"]
+aviso = ""
+
+[[regla]]
+id = "mel.apoyaturas"
+enunciado = "Nota larga y de tiempo fuerte: del acorde, o retardo o apoyatura que resuelve por grado. La apoyatura larga expresiva se guarda para los momentos clave, no para cada frase."
+escala = "nota"
+caracter = "todos"
+cifra = "la apoyatura larga en 2–3 momentos de la obra"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-gramatica.md", "docs/investigacion/teoria-melodia.md"]
+fases = ["F5", "F7", "F8"]
+aviso = "[sin apoyaturas]"
+mala_lectura = "la apoyatura larga expresiva en cada frase"
+[[regla.umbral]]
+fichero = "herramientas/analisis_gramatica.py"
+ruta = "UMBRALES.romantico.lento.apoy_min"
+valor = 0.005
+relacion = "alarma"
+
+[[regla]]
+id = "mel.verticalidad"
+enunciado = "Regla de verticalidad: en tiempo fuerte, una nota ajena al acorde es apoyatura, retardo, o nota de paso o bordadura acentuada que resuelve por grado. Regla de la nota de resolución: mientras suena una apoyatura o un retardo, ninguna otra voz toca su resolución (salvo el bajo en el 9–8)."
+escala = "nota"
+caracter = "todos"
+cifra = "notas ≥ corchea en tempo lento, ≥ negra en rápido"
+solidez = "S"
+fuente = [".claude/skills/compositor/references/armonia.md", "docs/validacion-h5.md"]
+fases = ["F7", "F8"]
+aviso = "[armonía] [apoyatura]"
+
+[[regla]]
+id = "mel.cima"
+enunciado = "La cima del tema no se gasta pronto ni se ronda su zona sin el tema; puede volver con el tema. La cima reservada es una opción lírica, no una ley. Si [cima reservada] salta en compases del tema, no es defecto."
+escala = "obra"
+caracter = "todos"
+cifra = "mediana del corpus: 2 ataques a la cima; > 3 c. en la zona de la cima antes del clímax, aviso"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/sencillez-justa.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F2", "F5", "F8"]
+aviso = "[cima reservada]"
+mala_lectura = "convertir el aviso en una escalera de cimas que corona"
+[[regla.umbral]]
+fichero = "herramientas/analisis_global.py"
+ruta = "UMBRALES.lento.cima_compases"
+valor = 3
+relacion = "igual"
+
+[[regla]]
+id = "mel.secuencia"
+enunciado = "Secuencia: como mucho dos eslabones idénticos; el tercero se rompe y sale con un gesto distinto, a menudo la cadencia. La cadena completa de quintas, solo hacia una cadencia importante y con licencia. Tampoco tiradas largas de compases transportados (escalera)."
+escala = "frase"
+caracter = "todos"
+cifra = "2–3 eslabones (el 3.º roto); ≤ 4 c. seguidos transportados"
+solidez = "S"
+fuente = [".claude/skills/compositor/references/armonia.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F4", "F5", "F8"]
+aviso = "[escalera]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRAL_ESCALERA"
+valor = 4
+relacion = "igual"
+
+[[regla]]
+id = "mel.contracanto"
+enunciado = "El contracanto: línea secundaria con perfil propio, en otro registro; se mueve cuando la melodía sostiene (oblicuo y complementario, no contrario por sistema). Cuando la cuerda pasa el canto al piano (la B de lo lento), su contracanto canta: diálogo por miembros, intercambio de voces o un gesto del tema en su registro de canto, no notas largas de relleno (`concepcion.md` P2)."
+escala = "frase"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = [".claude/skills/compositor/references/conduccion-voces.md", "docs/investigacion/bajo-como-linea.md"]
+fases = ["F6", "F7"]
+aviso = ""
+
+# --------------------------------------------------------------------------- dúo y bajo
+
+[[regla]]
+id = "duo.primero"
+enunciado = "Dúo primero: la melodía y el bajo se escriben juntos, nota contra nota en el pulso estructural, antes que la armonía y la textura. El cifrado se lee en el dúo con la regla de la octava; si un cifrado da un bajo que no canta, se cambia el bajo, no se maquilla el cifrado."
+escala = "compas"
+caracter = "todos"
+cifra = "pulso estructural: medio compás en 4/4 y 2/2; un compás en 3/4, 6/8 y 3/2"
+solidez = "S"
+fuente = ["docs/investigacion/bajo-como-linea.md", "docs/investigacion/oficio-proceso-compositores.md"]
+fases = ["F4", "F5"]
+aviso = ""
+
+[[regla]]
+id = "duo.bandas"
+enunciado = "Las medidas del dúo en el pulso estructural y del bajo en el pulso caen dentro de la banda de los maestros (objetivo p25–p75; suelo p10 y techo p90); las que salen del objetivo se justifican. La tabla única está en dos-voces.md §3 y §5."
+escala = "compas"
+caracter = "todos"
+cifra = "tabla de dos-voces.md §3 y §5 (168 maestros)"
+solidez = "S"
+fuente = ["docs/investigacion/bajo-como-linea.md"]
+fases = ["F4", "F5"]
+aviso = "[bajo inquieto] [bajo clavado] [bajo saltarín]"
+
+[[regla]]
+id = "duo.oblicuo"
+enunciado = "Contrario u oblicuo, sin preferir el contrario: el contrario por sistema es la marca del pastiche. Una voz se queda mientras la otra se mueve; 10.as paralelas en tiradas cortas; disonancia en el pulso estructural solo como retardo preparado; sin 5.as ni 8.as paralelas ni directas con salto en la voz superior, tampoco de pulso a pulso con una nota de paso entre medias."
+escala = "compas"
+caracter = "todos"
+cifra = "una voz se queda 1 de cada 3–4 pulsos estructurales; 10.as en tiradas de 2–4 notas"
+solidez = "S"
+fuente = ["docs/investigacion/bajo-como-linea.md", "docs/investigacion/teoria-melodia.md", "docs/investigacion/fricciones-analizador.md"]
+fases = ["F4", "F7", "F8"]
+aviso = "[paralelas]"
+
+[[regla]]
+id = "bajo.plan"
+enunciado = "Cada sección declara su bajo en [secciones.bajo] (salida, meta, grave, tipo, duo y, si repite, repite_de). El tipo de línea cambia de una sección a la siguiente; la misma bajada por grados en cada frase es la plantilla."
+escala = "seccion"
+caracter = "todos"
+cifra = "ámbito del bajo de 9 a 17 semitonos por período"
+solidez = "S"
+fuente = ["docs/investigacion/bajo-como-linea.md"]
+fases = ["F4"]
+aviso = "[plantilla de bajo]; validar_plan.py (mismo tipo)"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.lento.plantilla_max"
+valor = 0.22
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.rapido.plantilla_max"
+valor = 0.18
+relacion = "alarma"
+
+[[regla]]
+id = "bajo.cadencias"
+enunciado = "El 5 de la cadencia se prepara sobre todo desde la tónica (6/4 cadencial o I–V–I), o desde ii o IV; por cromatismo (♭6 o ♯4), muy poco. La primera cadencia, débil; la fuerte, la última. Nada de llegar al 5 «desde otro sitio» con saltos de 3.ª o 7.ª."
+escala = "frase"
+caracter = "todos"
+cifra = "el 5 cromático como mucho una vez por período"
+solidez = "S"
+fuente = ["docs/investigacion/bajo-como-linea.md", "docs/investigacion/sencillez-justa.md"]
+fases = ["F4"]
+aviso = ""
+
+[[regla]]
+id = "bajo.quietud"
+enunciado = "La quietud del bajo se justifica: donde el bajo se queda (pedal, nota repetida, bajo que calla), la textura dice qué capa se mueve (voz interior por grados, figura, contracanto o la melodía que gira). El tipo declarado exime del aviso, no de la banda."
+escala = "frase"
+caracter = "todos"
+cifra = "pedales: ≤ 1 cada 8 c., de 1,5 a 4 c.; en 1 al empezar o en la coda, en 5 antes de una vuelta o de la cadencia"
+solidez = "S"
+fuente = ["docs/investigacion/bajo-como-linea.md"]
+fases = ["F4", "F6"]
+aviso = "[bajo clavado]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.lento.repite_max"
+valor = 0.68
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.rapido.cambia_min"
+valor = 0.37
+relacion = "alarma"
+
+[[regla]]
+id = "bajo.inquieto"
+enunciado = "El bajo no camina por las inversiones con una nota nueva en cada pulso: repite cuando la melodía repite y se queda en los pedales con medida."
+escala = "compas"
+caracter = "todos"
+cifra = "banda de dos-voces.md §5 (b_cambia_pc, b_repite)"
+solidez = "S"
+fuente = ["docs/investigacion/discriminador-armonia-capas.md", "docs/investigacion/calibracion-bajo.md"]
+fases = ["F4", "F8"]
+aviso = "[bajo inquieto]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.lento.cambia_max"
+valor = 0.82
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.rapido.cambia_max"
+valor = 0.84
+relacion = "alarma"
+
+[[regla]]
+id = "bajo.saltarin"
+enunciado = "Pocos tritonos, 6.as, 7.as o intervalos compuestos en el bajo (la 8.ª no cuenta); tras un salto de 4.ª o más, vuelve por grado en dirección contraria, salvo el 5–1 de la cadencia. No cuentan las secciones con tipo «saltos» o «arpegio»."
+escala = "compas"
+caracter = "todos"
+cifra = "iv_otro: techo 0,23 en lento (lento-canto 0,29; rápido 0,25)"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-bajo.md", "docs/investigacion/calibracion-caracter.md"]
+fases = ["F4", "F8"]
+aviso = "[bajo saltarín]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.lento.otro_max"
+valor = 0.23
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.lento-canto.otro_max"
+valor = 0.29
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_bajo.py"
+ruta = "UMBRALES.rapido.otro_max"
+valor = 0.25
+relacion = "igual"
+
+[[regla]]
+id = "bajo.figura"
+enunciado = "Si el bajo tiene ritmo propio, una figura por bloque, que vuelve; no una figura nueva cada compás. El bajo de Alberti no es un bajo: su nota grave sí, y hace una línea."
+escala = "seccion"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/bajo-como-linea.md"]
+fases = ["F4", "F6"]
+aviso = "[bajo] ritmo"
+
+[[regla]]
+id = "bajo.regreso"
+enunciado = "En el regreso interno, el bajo es la primera capa que cambia (otro tipo de línea, el bajo en el t. 3, una bajada en contrario bajo la misma melodía). Calcar el bajo bajo otra melodía es la plantilla de nuestras obras."
+escala = "regreso"
+caracter = "todos"
+cifra = "el bajo cambia en el 75 % de los regresos del maestro"
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F3", "F6", "F8"]
+aviso = "[regreso]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRALES_CARACTER.lento.calco"
+valor = 12.0
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRALES_CARACTER.rapido.calco"
+valor = 13.0
+relacion = "alarma"
+
+[[regla]]
+id = "bajo.grave"
+enunciado = "El bajo no baja del suelo del corpus; textura compacta: el bajo cerca de la voz siguiente, mejor el registro medio que el bajo profundo con un relleno lejano."
+escala = "nota"
+caracter = "todos"
+cifra = "no por debajo de Re1 (MIDI 26); el bajo a ≤ una 10.ª de la voz siguiente (maestro 8,5 semitonos)"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-h9.md", "docs/investigacion/bajo-como-linea.md"]
+fases = ["F6", "F7", "F8"]
+aviso = "[registro]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "SUELO_BAJO"
+valor = 26
+relacion = "igual"
+
+[[regla]]
+id = "bajo.inversiones"
+enunciado = "Acordes invertidos suficientes en el plan: el bajo-metrónomo de fundamentales es del menor."
+escala = "obra"
+caracter = "todos"
+cifra = "≥ 30 % de los acordes del plan invertidos (barroco ≥ 20 %); en lo rápido, ac_inversiones ≥ 0,2"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-h9.md", "docs/investigacion/metodo-2-1.md"]
+fases = ["F4", "F8"]
+aviso = "[bajo] inversiones"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRAL_INVERSION_DEFECTO"
+valor = 30.0
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRAL_INVERSION.barroco"
+valor = 20.0
+relacion = "igual"
+
+[[regla]]
+id = "bajo.ritmo"
+enunciado = "El ritmo del bajo tiene vocabulario: la figura vuelve, pero no un solo ritmo en toda la obra, ni el mismo ritmo de bajo muchos compases seguidos."
+escala = "obra"
+caracter = "todos"
+cifra = "aviso con el mismo ritmo de bajo > 18 c. seguidos en lento (28 en rápido) o en > 85 % de los compases (rápido 70 %)"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-h9.md", "docs/investigacion/calibracion-caracter.md"]
+fases = ["F6", "F8"]
+aviso = "[bajo] ritmo"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRALES_CARACTER.lento.bajo_ritmo"
+valor = 18
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRALES_CARACTER.rapido.bajo_ritmo"
+valor = 28
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRALES_CARACTER.lento.bajo_comun"
+valor = 85.0
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRALES_CARACTER.rapido.bajo_comun"
+valor = 70.0
+relacion = "igual"
+
+# --------------------------------------------------------------------------- armonía y cadencias
+
+[[regla]]
+id = "arm.color"
+enunciado = "El color armónico funciona por contraste con un fondo diatónico funcional; cada recurso fuerte (N6, sexta aumentada, mediante cromática) va donde la curva lo pide. El cromatismo, con función: dominantes secundarias, una línea cromática en el bajo o en una voz interior; nada de colores sueltos."
+escala = "obra"
+caracter = "todos"
+cifra = "≥ 60 % de los compases diatónicos funcionales; cada color fuerte 1–3 veces; vocabulario cromático por 16 c. dentro de la banda del estilo"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/armonia.md", "docs/investigacion/calibracion-gramatica.md"]
+fases = ["F4", "F8"]
+aviso = "[diatonismo plano] [cromatismo de catálogo] [catálogo]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_gramatica.py"
+ruta = "UMBRALES.romantico.lento.crom_min"
+valor = 3.91
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_gramatica.py"
+ruta = "UMBRALES.romantico.rapido.crom_max"
+valor = 16.54
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRAL_COLORES"
+valor = 3
+relacion = "alarma"
+
+[[regla]]
+id = "arm.color-lento"
+enunciado = "En lo lento hay dos clases de color: el de paso (dominantes secundarias, iv prestado, el semitono de la voz interior, apoyaturas cromáticas en la figura), en todas las secciones y antes en la voz interior y el bajo que en la melodía; y el color firma (napolitana como acorde, sexta aumentada, mediante cromática), una vez, en el clímax. Antes del clímax, el color firma va como mucho sembrado como nota, sin su acorde."
+escala = "obra"
+caracter = "lento"
+cifra = "color de paso en cada tramo de 16 c.; color firma 1 vez"
+solidez = "H"
+fuente = ["docs/investigacion/integracion-metodo-2.md"]
+fases = ["F4", "F6"]
+aviso = "[diatonismo plano]"
+mala_lectura = "quitar todo el color para guardar el clímax: [diatonismo plano] (el Nocturno, 3,8 < 3,9)"
+
+[[regla]]
+id = "arm.regiones"
+enunciado = "Pocas regiones tonales; el contraste en el otro modo o en una tonalidad vecina; la tónica domina; lo que se oyó fuera de la tónica vuelve en la tónica (principio de sonata: B en la reexposición o en la coda; en lo brillante, en la coda). Una modulación existe si se confirma con una cadencia."
+escala = "obra"
+caracter = "todos"
+cifra = "2–3 regiones; tónica ≥ 50 % de la duración, lo lejano 15–30 %; ninguna tonalidad nueva tras el 80 % (salvo un acorde de color que no se tonaliza)"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-forma-global.md", "docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F2", "F3"]
+aviso = ""
+
+[[regla]]
+id = "cad.jerarquia"
+enunciado = "Jerarquía de llegadas: CAP en la tónica solo al cerrar secciones principales; la llegada más fuerte es la última antes de la coda; ninguna cadencia anterior iguala el índice de cierre de la final. Cada cadencia del plan lleva su fuerza."
+escala = "obra"
+caracter = "todos"
+cifra = "≥ 3 CAP igual de fuertes en la tónica antes de la coda, aviso; índice de cierre final ≥ 5 de 6"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-forma-global.md", "docs/investigacion/oficio-escucha-global.md"]
+fases = ["F3", "F4"]
+aviso = "validar_plan.py (CAP seguidas)"
+
+[[regla]]
+id = "cad.formula"
+enunciado = "Las llegadas se gradúan: no todas por la misma fórmula; el 6/4 cadencial y la sexta aumentada, para las fuertes."
+escala = "obra"
+caracter = "todos"
+cifra = "Cad64 y 6.ª aumentada ≤ 2 por obra, en las cadencias fuertes"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-gramatica.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F4", "F8"]
+aviso = "[cadencia de fórmula] [cadencias] [fórmulas]"
+mala_lectura = "seis cadencias por Cad64–V7 (el Vals)"
+[[regla.umbral]]
+fichero = "herramientas/analisis_gramatica.py"
+ruta = "UMBRALES.romantico.lento.formula_max"
+valor = 0.56
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_global.py"
+ruta = "UMBRALES.rapido.cadencia_misma"
+valor = 40.0
+relacion = "alarma"
+
+# --------------------------------------------------------------------------- textura y piano
+
+[[regla]]
+id = "tex.figura"
+enunciado = "Una figura de acompañamiento por sección (como mucho dos), sostenida; el cambio va en las costuras y en los regresos. Ser socio es una decisión de sección, no un papel nuevo en cada compás. Sostenida no es invariable: la figura va en tres planos (bajo, centro con voces reales, línea) y llega a la cadencia (`concepcion.md` P1)."
+escala = "seccion"
+caracter = "todos"
+cifra = "cada figura ≥ 2,5 c. (en lo lento ≥ 4); ≤ 15 figuras en toda la obra"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/calibracion-gramatica.md"]
+fases = ["F6", "F8"]
+aviso = "[piano cambiante] [acompañamiento]"
+mala_lectura = "el piano socio leído como un papel nuevo en cada compás (el Vals: cada 1,6 c.)"
+[[regla.umbral]]
+fichero = "herramientas/analisis_gramatica.py"
+ruta = "FIGURA_MIN.cuerda-piano"
+valor = 2.37
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRALES_CARACTER.lento.figura"
+valor = 12
+relacion = "alarma"
+
+[[regla]]
+id = "tex.curva"
+enunciado = "La textura sigue la curva de tensión: la más densa en el clímax (sin perder el carácter) y la más clara en la coda. Trémolo y octavas, reservados para el clímax."
+escala = "seccion"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = [".claude/skills/compositor/references/enganche.md"]
+fases = ["F6"]
+aviso = ""
+
+[[regla]]
+id = "piano.socio"
+enunciado = "En lo rápido el piano es socio (contracanto, imitación, el tema) en una parte de los compases y el «oom-pah» es poco; en lo lento no hay mínimo de socio, pero sí la voz interior (piano.voz-interior)."
+escala = "obra"
+caracter = "rapido"
+cifra = "piano socio ≥ 25 % de los compases; «oom-pah» ≤ 10 %"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F6", "F8"]
+aviso = "[piano socio]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_piano.py"
+ruta = "UMBRALES.rapido.socio_min"
+valor = 15.0
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_piano.py"
+ruta = "UMBRALES.rapido.oompah"
+valor = 15.0
+relacion = "alarma"
+[[regla.umbral]]
+fichero = "herramientas/analisis_piano.py"
+ruta = "UMBRALES.lento.oompah"
+valor = 22.0
+relacion = "alarma"
+
+[[regla]]
+id = "piano.voz-interior"
+enunciado = "En lo lento con cuerda, cada sección dice en `textura` qué hace la m.d. con una línea propia: voz interior por grados, nota que canta dentro de la figura, contracanto en los huecos o el tema. Callar es una decisión de unos compases, no el estado normal. La barcarola, el Alberti y los acordes repetidos no cuentan como línea. Se apunta a la mediana del maestro, no al umbral."
+escala = "seccion"
+caracter = "lento"
+cifra = "fracción de compases con línea propia ≥ 0,27 en lento (P10; mediana del maestro 0,54) y ≥ 0,16 en rápido; m.d. muda en el 0–5 % de los compases"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-caracter.md", "docs/investigacion/integracion-metodo-2.md"]
+fases = ["F1", "F6", "F7", "F8"]
+aviso = "[piano sin voz interior]"
+mala_lectura = "dejar la m.d. muda porque «la figura se sostiene» (el Nocturno: muda en 39 de 64 c.); al revés, una voz nueva en cada compás"
+[[regla.umbral]]
+fichero = "herramientas/analisis_voz_interior.py"
+ruta = "UMBRALES.lento.cuerda-piano"
+valor = 0.27
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_voz_interior.py"
+ruta = "UMBRALES.rapido.cuerda-piano"
+valor = 0.16
+relacion = "igual"
+
+[[regla]]
+id = "piano.voz-escritura"
+enunciado = "Cómo se escribe la voz interior: se mueve cuando el solista se queda (oblicuo); al pulso estructural o más lenta, por grados; en el registro libre (debajo del solista si canta agudo, encima si canta grave); vuelve con el bloque en la repetición inmediata y es la capa que cambia en el regreso; lleva el color de paso. No dobla la melodía en su ritmo más de una frase seguida."
+escala = "compas"
+caracter = "lento"
+cifra = "dobla la melodía en su ritmo ≤ 1 frase seguida"
+solidez = "H"
+fuente = ["docs/investigacion/integracion-metodo-2.md"]
+fases = ["F6", "F7"]
+aviso = ""
+
+[[regla]]
+id = "piano.portador"
+enunciado = "La melodía cambia de instrumento al menos una vez (salvo piano solo); el piano toma el tema al menos una vez, a menudo en el 2.º regreso, con la cuerda en contracanto."
+escala = "obra"
+caracter = "todos"
+cifra = "≥ 1 cambio de portador"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md"]
+fases = ["F3", "F6"]
+aviso = "validar_plan.py (mismo instrumento)"
+
+[[regla]]
+id = "piano.registro"
+enunciado = "Los registros de la melodía y del acompañamiento no se pisan: el piano no dobla la melodía de la cuerda a la misma altura (a la 8.ª, puntual, en un clímax) ni la tapa con la m.d. en su franja; en f, cuidado con la m.i. en el registro medio-grave bajo el violonchelo."
+escala = "compas"
+caracter = "todos"
+cifra = "m.d. tapando al solista en ≤ 10 % de los pulsos"
+solidez = "S"
+fuente = ["docs/investigacion/calibracion-h9.md"]
+fases = ["F6", "F7", "F8"]
+aviso = "[piano] tapa; [piano socio] doblaje"
+[[regla.umbral]]
+fichero = "herramientas/analisis_oficio.py"
+ruta = "UMBRAL_ENCIMA"
+valor = 10.0
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_piano.py"
+ruta = "UMBRALES.rapido.doblaje"
+valor = 10.0
+relacion = "alarma"
+
+[[regla]]
+id = "piano.tocabilidad"
+enunciado = "Límites del piano: abertura cómoda hasta la 8.ª (la 9.ª avisa; la 10.ª, arpegiada o repartida); notas por mano limitadas; en el grave, acordes abiertos según los límites graves de los intervalos (piano.md §1); octavas rápidas, solo en los clímax; el piano no hace crescendo sobre una nota tenida."
+escala = "nota"
+caracter = "todos"
+cifra = "≤ 5 notas por mano (3–4 en pasajes rápidos)"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/piano.md"]
+fases = ["F7", "F8"]
+aviso = "analizar.py (tocabilidad, instrumentos.py)"
+
+[[regla]]
+id = "sup.suelos-rapido"
+enunciado = "Vocabulario rico dentro de su banda, por cada 16 compases de lo rápido: el bajo con varios ritmos, la armonía que cambia casi cada compás (sin contar los pedales declarados), ninguna figura que domine, inversiones, una melodía con ámbito. La forma no arregla el vocabulario: hay que escribirlo (F6–F7). En lo lento no está medido: vale el principio, no los números."
+escala = "obra"
+caracter = "rapido"
+cifra = "ritmos distintos del bajo ≥ 3,5; ritmos de todas las voces ≥ 5; compases con cambio de armonía ≥ 80 %; tramos dominados por una figura ≤ 60 %; ac_inversiones ≥ 0,2; ámbito de la melodía ≥ 20 semitonos en la obra"
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F6", "F8"]
+aviso = "evaluador.py (familia «superficie»); a mano"
+mala_lectura = "cambiar de figura en cada compás para «tener vocabulario»: se cuenta por 16 c., no se exhibe en cada uno"
+
+[[regla]]
+id = "sup.capa-rapida"
+enunciado = "Una capa más rápida que el pulso escrito en algún sitio (en 3/4, corcheas o tresillos; en 2/4, semicorcheas), al menos en la preparación del clímax."
+escala = "obra"
+caracter = "rapido"
+cifra = "≥ 1 tramo; al menos antes del clímax"
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F5", "F6"]
+aviso = ""
+
+[[regla]]
+id = "sup.riqueza-tema"
+enunciado = "La riqueza va en el material y después se repite: el tema nace con un acorde de color en su cadencia, una voz interior que se mueve, un giro rítmico propio y, en lo rápido, una figura más rápida que el pulso en alguna capa. No se compensa un tema simple variándolo todo."
+escala = "frase"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = ["docs/investigacion/oficio-escucha-global.md", "docs/investigacion/sencillez-justa.md"]
+fases = ["F5"]
+aviso = ""
+
+[[regla]]
+id = "sup.sorpresa-forma"
+enunciado = "En lo rápido la sorpresa va en la forma (bloques irregulares, silencios, atascos, regresos con otra capa), no en la nota: los maestros rápidos son menos sorprendentes nota a nota que los menores."
+escala = "obra"
+caracter = "rapido"
+cifra = "entropía nota a nota: maestros 2,10 frente a menores 2,69"
+solidez = "S"
+fuente = ["docs/investigacion/metodo-2-1.md"]
+fases = ["F3", "F5"]
+aviso = ""
+
+# --------------------------------------------------------------------------- clímax, coda, tempo, registro, enganche
+
+[[regla]]
+id = "clim.sitio"
+enunciado = "Dónde va el clímax, por carácter: en lo lírico hacia el final de B o el principio de A′; en lo brillante, en la coda; en el rondó, dos picos (C y la coda); en lo lento, en B o en el regreso del tema, con una coda que lo descarga. El aviso del validador es orientativo: no se mueve el clímax para entrar en él."
+escala = "obra"
+caracter = "todos"
+cifra = "lírico 60–80 %; lento: en B ~40–60 % o en el regreso ~68–85 % con coda ≥ 10 %"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-modelos-de-genero.md", "docs/investigacion/integracion-metodo-2.md"]
+fases = ["F2"]
+aviso = "validar_plan.py ([climax])"
+mala_lectura = "adelantar el clímax de un lento para entrar en el rango del validador"
+[[regla.umbral]]
+fichero = "herramientas/validar_plan.py"
+patron = "0.40 <= posicion <= 0.60 or (0.60 < posicion <= 0.85 and pct_coda >= 0.10)"
+valor = 0.85
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/validar_plan.py"
+patron = "elif not 0.55 <= posicion <= 0.80"
+valor = 0.8
+relacion = "alarma"
+
+[[regla]]
+id = "clim.ganar"
+enunciado = "El clímax se construye con el tema o su cabeza y se gana con una línea que sube durante varios compases (en lo rápido, con la capa rápida), con el tema transportado, o por sorpresa; suma varios ejes (abanico de registro, dinámica máxima, la primera novedad armónica de su tipo). No corona con todo a la vez en una nota, ni por una escalera de compases iguales; nada del acompañamiento por encima de la cima; no se gana con compases de pedal y una melodía que baja."
+escala = "seccion"
+caracter = "todos"
+cifra = "subida ≥ 15 s o ≥ 2 frases"
+solidez = "S"
+fuente = ["docs/investigacion/oficio-escucha-global.md", "docs/investigacion/melodias-nota-a-nota.md"]
+fases = ["F2", "F6"]
+aviso = "[clímax]"
+
+[[regla]]
+id = "clim.caracter"
+enunciado = "La textura del clímax conserva la figura del carácter (en un vals, el bajo en el 1 y el acorde en el 2–3; en una tarantela, el motor de corcheas; en una marcha, el paso; en una barcarola, el balanceo): se dobla, se abre el registro, se añade una voz, pero no se pasa a bloques que borran la danza."
+escala = "seccion"
+caracter = "todos"
+cifra = "2–3 candidatos de clímax"
+solidez = "H"
+fuente = ["docs/investigacion/integracion-metodo-2.md"]
+fases = ["F6", "F7"]
+aviso = ""
+mala_lectura = "la apoteosis en bloques de blancas que borró el vals (c. 77–88)"
+
+[[regla]]
+id = "clim.tipo"
+enunciado = "El tipo de clímax (registral agudo, grave y oscuro, armónico, textural, rítmico, de ruptura) es distinto del de la última obra del catálogo."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = ["docs/evaluacion-h6.md"]
+fases = ["F2"]
+aviso = ""
+
+[[regla]]
+id = "clim.registro"
+enunciado = "La obra se abre al abanico de registro solo en el clímax; el techo de cada sección cae en un punto formal, a menudo con la cima del tema en otra octava, no un grado más por sección."
+escala = "obra"
+caracter = "todos"
+cifra = ""
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md"]
+fases = ["F2", "F3"]
+aviso = "[cima reservada]"
+
+[[regla]]
+id = "coda.duracion"
+enunciado = "La coda dura lo que en las obras reales y tiene su propia forma (inicio, medio y final): un personaje, no una cola."
+escala = "seccion"
+caracter = "todos"
+cifra = "10–20 % de la obra (mediana del corpus 16 %)"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F3"]
+aviso = ""
+
+[[regla]]
+id = "coda.sin-novedades"
+enunciado = "La coda no trae nada nuevo: ni material, ni tonalidad, ni tempo; se hace con lo oído (liquidar la cabeza, pedal de tónica, recordar B en la tónica, el descenso 2̂–1̂ guardado para aquí). Una pausa Adagio o una cadenza cuentan como un rit.: como mucho una, antes de la coda."
+escala = "seccion"
+caracter = "todos"
+cifra = "cambios de tempo y de tonalidad tras el 80 % de la obra: ≤ 1 cada uno; en lo brillante, un solo escalón de stretta de +8–15 %"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-corpus.md", "docs/investigacion/oficio-modelos-de-genero.md"]
+fases = ["F3", "F7"]
+aviso = ""
+
+[[regla]]
+id = "tempo.base"
+enunciado = "Un tempo base durante casi toda la obra; como mucho una zona contrastante y un escalón final de stretta. El brillo sale de la escritura (densidad, articulación, registro), no del metrónomo."
+escala = "obra"
+caracter = "todos"
+cifra = "tempo base ≥ 75 % del tiempo; una zona contrastante ≤ 25 %; ninguna aceleración de más de +15 % sobre el base; ≤ 6 marcas de metrónomo"
+solidez = "S"
+fuente = ["docs/investigacion/anatomia-obras-redondas-suzuki.md", "docs/investigacion/calibracion-h9.md"]
+fases = ["F2", "F7", "F8"]
+aviso = "[tempo]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.base_pct"
+valor = 75.0
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.aceleracion"
+valor = 15.0
+relacion = "igual"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.marcas"
+valor = 6
+relacion = "igual"
+
+[[regla]]
+id = "tempo.techo"
+enunciado = "Techo de tempo (escucha del usuario): lo rápido no pasa de este pulso, también en las tablas de caracteres.md. El vértigo sale de la escritura."
+escala = "obra"
+caracter = "rapido"
+cifra = "≤ 144 pulsos por minuto (♩ en 2/4, ♩. en 6/8)"
+solidez = "H"
+fuente = ["docs/investigacion/calibracion-h9.md", "obras/catalogo.md"]
+fases = ["F2"]
+aviso = "[tempo]"
+[[regla.umbral]]
+fichero = "herramientas/analisis_economia.py"
+ruta = "UMBRALES.techo_pulso"
+valor = 144.0
+relacion = "igual"
+
+[[regla]]
+id = "reg.lento"
+enunciado = "La melodía lenta canta en el registro de tenor del violonchelo o en el centro del violín; ninguna pieza lenta se abre en las cuerdas Do o Sol. Al usuario no le gusta el lento largo en el grave."
+escala = "obra"
+caracter = "lento"
+cifra = "violonchelo La3–La4"
+solidez = "H"
+fuente = ["docs/investigacion/anatomia-obras-redondas-suzuki.md"]
+fases = ["F2", "F6"]
+aviso = ""
+
+[[regla]]
+id = "eng.sorpresas"
+enunciado = "Las sorpresas, dosificadas, preparadas por un fondo regular y con sentido retrospectivo."
+escala = "obra"
+caracter = "todos"
+cifra = "≤ 1 por sección; 2–3 en toda la obra"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/enganche.md"]
+fases = ["F2", "F3"]
+aviso = "validar_plan.py (sin sorpresa)"
+
+[[regla]]
+id = "eng.renovacion"
+enunciado = "Renovación de la atención: algo cambia (textura, registro, dinámica, portador, armonía) cada poco; ningún pasaje largo sin cambios. Es una heurística de escucha, no una norma rígida."
+escala = "obra"
+caracter = "todos"
+cifra = "cada 15–30 s; ningún pasaje de > 30 s sin cambios"
+solidez = "H"
+fuente = [".claude/skills/compositor/references/enganche.md"]
+fases = ["F6", "F9"]
+aviso = ""
+
+[[regla]]
+id = "eng.claridad"
+enunciado = "Claridad primero: el motivo se capta en los primeros compases, en primer plano y sin competencia de texturas densas."
+escala = "frase"
+caracter = "todos"
+cifra = ""
+solidez = "H"
+fuente = [".claude/skills/compositor/references/enganche.md"]
+fases = ["F5", "F6"]
+aviso = ""
+
+# --------------------------------------------------------------------------- modo modelo
+
+[[regla]]
+id = "mod.falsificador"
+enunciado = "Modo modelo («a la manera de»): antes de F9, el falsificador con extractos de igual longitud y sin final; la obra propia, transportada a la tonalidad de cada auténtica; un juez nuevo por par. Lo que los jueces nombran como delator se corrige y se anota en autenticidad.md."
+escala = "obra"
+caracter = "todos"
+cifra = "acierto ≤ 60 % en ≥ 5 pares no reconocidos"
+solidez = "H"
+fuente = ["docs/h8-componer-desde-modelos.md"]
+fases = ["F8", "F9"]
+aviso = "falsificador.py"
+
+[[regla]]
+id = "mod.estilo"
+enunciado = "Modo modelo: el perfil de estilo cerca del grupo del corpus, sin copia, y sin la «misma mano» frente a las imitaciones anteriores; un procedimiento central y pocos colores; el bajo con vida propia (pedal con función, caminar, bassetto, inversiones, silencios)."
+escala = "obra"
+caracter = "todos"
+cifra = "perfil_estilo: distancia ≤ 0,15; huella: ninguna desviación compartida de |z| > 1; ~40 % de acordes invertidos en el romántico"
+solidez = "H"
+fuente = ["docs/investigacion/huella-del-metodo.md", "docs/h8-componer-desde-modelos.md"]
+fases = ["F4", "F8"]
+aviso = "perfil_estilo.py; no_copia.py; huella.py"
+
+# --------------------------------------------------------------------------- estilo neoclásico
+# Reglas de un estilo (campo `estilo`): solo cuando plan.toml dice estilo = "neoclasico". Las cita
+# references/estilos/neoclasico.md; salen de 6 lecturas (docs/investigacion/estilo-neoclasico.md), contadas a mano.
+
+[[regla]]
+id = "arm.neo-color"
+enunciado = "Neoclásico: la 7.ª y la 9.ª son color del acorde, no apoyatura: se cifran en el plan (I7, IV7, v7, V9), se sostienen en tiempo fuerte y no resuelven por grado. Pocas sonoridades de color, fijas y repetidas, sobre un fondo de tríadas. El aviso «séptima» de analizar.py en esos compases se anota como licencia con esta regla."
+escala = "seccion"
+caracter = "todos"
+estilo = "neoclasico"
+cifra = "2–3 sonoridades de color por sección, cada una sostenida o repetida al menos 1 c.; el resto, tríadas"
+solidez = "H"
+fuente = ["docs/investigacion/estilo-neoclasico.md"]
+fases = ["F4", "F7", "F8"]
+aviso = "analizar.py (séptima), como licencia"
+mala_lectura = "una disonancia nueva en cada compás, puesta al azar: el pastiche de Bach con notas modernas"
+
+[[regla]]
+id = "cad.neo-torcida"
+enunciado = "Neoclásico: la cadencia que cierra cada sección grande se tuerce y vuelve: el V se cambia por ♭II7 (desvío por semitono), por v menor sin sensible o por tríadas paralelas, y la tónica llega en su compás. Las cadencias interiores pueden ser limpias (V–I): el desvío se oye porque el fondo es clásico."
+escala = "seccion"
+caracter = "todos"
+estilo = "neoclasico"
+cifra = "al menos 1 cadencia torcida por sección grande, con la tónica en el compás de llegada; en marco clásico, como mucho la mitad de las cadencias de la obra (Tyrolienne turque: 2 de 5)"
+solidez = "H"
+fuente = ["docs/investigacion/estilo-neoclasico.md"]
+fases = ["F4", "F7"]
+aviso = ""
+mala_lectura = "todas las cadencias torcidas: sin fondo clásico el desvío no se oye y la danza pierde el suelo"
+
+[[regla]]
+id = "arm.neo-desvio"
+enunciado = "Neoclásico: la «nota equivocada» es lineal y vuelve: bordadura o paso cromático en una voz interior o en el acompañamiento, o la melodía que cae a un semitono de la nota esperada y se corrige enseguida. Nunca una alteración suelta en una nota larga del canto, ni dos desvíos seguidos sin volver."
+escala = "frase"
+caracter = "todos"
+estilo = "neoclasico"
+cifra = "1–2 desvíos por frase de 4 c., cada uno corregido en 1 c. como mucho"
+solidez = "H"
+fuente = ["docs/investigacion/estilo-neoclasico.md", ".claude/skills/compositor/references/adn/prokofiev.md"]
+fases = ["F5", "F6", "F7"]
+aviso = ""
+
+[[regla]]
+id = "mel.neo-modo"
+enunciado = "Neoclásico: modalidad: la melodía y las cadencias interiores evitan la sensible (eólico o dórico en menor; mixolidio o lidio en mayor; v menor en lugar de V); la sensible, si aparece, en la cadencia que cierra una sección. El cambio de modo es una capa del regreso: la estrofa que vuelve igual y cierra en el otro modo."
+escala = "frase"
+caracter = "todos"
+estilo = "neoclasico"
+cifra = "la sensible, solo en las cadencias de cierre de sección (o en ninguna)"
+solidez = "H"
+fuente = ["docs/investigacion/estilo-neoclasico.md"]
+fases = ["F4", "F5"]
+aviso = ""
+
+[[regla]]
+id = "bajo.neo-bordon"
+enunciado = "Neoclásico: la musette (o la sección pastoral o antigua) va sobre bordón: la tónica, o tónica y 5.ª, sostenida o repetida en el bajo mientras arriba cambian los acordes, aunque disuenen con él; la sección de danza, con el bajo en negras que camina. Es la quietud justificada de bajo.quietud."
+escala = "seccion"
+caracter = "todos"
+estilo = "neoclasico"
+cifra = "bordón de 4–8 c. seguidos en la musette"
+solidez = "H"
+fuente = ["docs/investigacion/estilo-neoclasico.md", ".claude/skills/compositor/references/caracteres.md"]
+fases = ["F3", "F4", "F6"]
+aviso = ""
+mala_lectura = "pedal en toda la obra: el bordón es de la musette; la gavota camina"
+
+[[regla]]
+id = "tempo.neo-sin-rubato"
+enunciado = "Neoclásico: pulso fijo y articulación seca: sin rubato de frase ni reguladores de oleada; la expresión va en la articulación (staccato, portato, acentos) y en la dinámica por bloques (terrazas). El único ritardando, en la cadencia final."
+escala = "obra"
+caracter = "todos"
+estilo = "neoclasico"
+cifra = "0 cambios de tempo dentro de las secciones; ritardando solo en los 1–2 últimos compases"
+solidez = "H"
+fuente = ["docs/investigacion/estilo-neoclasico.md"]
+fases = ["F6", "F7", "F10"]
+aviso = ""
+
+# ---- m25 (15-12-2026): errores de escritura que ve el juez G1 (docs/investigacion/errores-escritura-g1.md) ----
+
+[[regla]]
+id = "piano.choque-manos"
+enunciado = "Las dos manos del piano no tocan la misma tecla a la vez por debajo de Do4 ni se cruzan en el grave: suena turbio y delata la escritura por capas sin mirar el teclado. No se licencia: se corrige."
+escala = "nota"
+caracter = "todos"
+cifra = "≤ 2,5 % de los compases en lento, ≤ 2,0 % en rápido (P95 de los maestros), con al menos 2 compases para el aviso"
+solidez = "H"
+fuente = ["docs/investigacion/errores-escritura-g1.md", "docs/investigacion/juez-gemini/README.md"]
+fases = ["F7", "F8"]
+aviso = "[choque de manos]"
+
+[[regla.umbral]]
+fichero = "herramientas/analisis_escritura.py"
+ruta = "UMBRALES.lento.choque de manos"
+valor = 2.5
+relacion = "igual"
+
+[[regla]]
+id = "piano.grave-cerrado"
+enunciado = "Respetar el límite grave de los intervalos: en la m.d., 3.as y acordes cerrados no bajan de la zona de Do3–Do4 sobre un bajo cercano. Un acorde cerrado y grave embarra el sonido. No se licencia: se corrige."
+escala = "nota"
+caracter = "todos"
+cifra = "≤ 8 % de los compases en lento, ≤ 4 % en rápido (P95 de los maestros)"
+solidez = "H"
+fuente = ["docs/investigacion/errores-escritura-g1.md"]
+fases = ["F6", "F7", "F8"]
+aviso = "[grave cerrado]"
+
+[[regla.umbral]]
+fichero = "herramientas/analisis_escritura.py"
+ruta = "UMBRALES.lento.grave cerrado"
+valor = 8.0
+relacion = "igual"
+
+[[regla]]
+id = "arm.disonancia-suelta"
+enunciado = "Toda disonancia larga (un pulso o más) entre la melodía y el acompañamiento es nota de paso, bordadura, apoyatura o retardo, preparada o resuelta. Superponer materiales (la cabeza del tema sobre los acordes de la introducción, un bajo cromático nuevo bajo las voces de antes) sin reescribir las voces interiores produce choques sueltos: al cambiar una capa, se revisan las otras."
+escala = "compas"
+caracter = "todos"
+cifra = "≤ 4,1 % de los compases (P95 de los maestros)"
+solidez = "H"
+fuente = ["docs/investigacion/errores-escritura-g1.md"]
+fases = ["F7", "F8", "F9"]
+aviso = "[disonancia suelta]"
+mala_lectura = "quitar toda disonancia: el roce preparado y resuelto es de maestro (el roce largo va solo en la tabla)"
+
+[[regla.umbral]]
+fichero = "herramientas/analisis_escritura.py"
+ruta = "UMBRALES.lento.disonancia suelta"
+valor = 4.1
+relacion = "igual"

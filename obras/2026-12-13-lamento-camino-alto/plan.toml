@@ -1,0 +1,138 @@
+# Plan de «Lamento «El camino alto»». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-13-lamento-camino-alto/plan.toml
+
+[obra]
+titulo = "Lamento «El camino alto»"
+slug = "lamento-camino-alto"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "lamento"
+tonalidad = "re menor"
+compas = "6/8"
+tempo = 46
+unidad_tempo = "4."
+anacrusa = false
+duracion_min = 2.1
+compases_totales = 48               # 2,1 × 46 ÷ 2 = 48,3
+recurso_firma = "Canon a medio compás entre la mano derecha del piano (en el agudo) y el violín (una 8.ª más grave) en el regreso del tema, ya en re mayor: mientras uno cae, el otro sostiene"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un camino que sube hasta una cima y se abre al paisaje"
+narrativa = """
+El piano, solo, marca un paso lento de siciliana sobre un Re grave (Intro). El violín, en
+su registro oscuro, canta un lamento: tres notas que caen y un salto que intenta subir; el
+bajo desciende el tetracordo Re–Do–Si♭–La (a). El tema vuelve con el bajo cromático y se
+desvía a fa mayor, como un primer claro en el bosque que no llega a cerrarse (a'). Empieza
+la subida: el bajo asciende por semitonos y el violín sube en tres oleadas, cada una más
+alta. La segunda se corta en seco y la tercera llega a la cima en *ff*, sobre una 6.ª
+napolitana (b). En lo alto, el paisaje se abre: el tema vuelve en re mayor, el piano lo
+canta y el violín lo sigue en canon, como un eco en el valle (a''). La coda se queda
+mirando: sobre un pedal de Re, la cabeza del tema se deshace en el agudo.
+"""
+
+[motivo]
+# F5: candidato 2 de bocetos.ly (ver tematico.md).
+descripcion = "Lamento que intenta subir: tres notas que caen por grado en ritmo de siciliana y un salto ascendente de 5.ª (Fa–Mi–Re ↗ La); la respuesta lo intenta con una 6.ª"
+ritmo = "corchea con puntillo – semicorchea – corchea | negra con puntillo"
+
+[climax]
+compas = 30                          # 30 / 48 = 62,5 %
+descripcion = """
+Tercera oleada de b. El bajo sube por semitonos desde el c. 20 (Fa♯–Sol–Sol♯–La |
+Si♭–Si–Do–Do♯) y llega a Re (c. 28). En c. 28–29, *ff* subito tras el corte de la 2.ª oleada,
+el violín sube cantando (Si♭5–Sol5–Re6–Do6) sobre acordes de la m.d. en corcheas. Llegada en
+el c. 30: N6 con el violín en Mi♭6 tenido (la nota más aguda de la obra, 9.ª menor de lamento
+sobre Re), octavas en la m.i. y \\tempoOculto (allargando). En el c. 31 el violín baja cantando:
+Re6 (la 4.ª de la Cad64) → Do♯6–La5–Mi5 sobre el V7, en diminuendo hacia la apertura en re mayor.
+(Revisado tras la crítica 1: antes, una doble cuerda inmóvil en Si♭5.)
+"""
+
+# ----------------------------------------------------------------------------
+# SECCIONES. F3 forma, F4 armonía y bajo, F6 textura. Modo autónomo: sin pausas.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: piano solo, el paso de siciliana sobre un pedal de Re; anticipa la caída Fa–Mi–Re del motivo"
+inicio = 1
+fin = 2
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 1
+armonia = "i | SC:V"
+# bajo: D2 (pedal) | A1
+melodia = "piano"
+textura = "m.i.: Re2 en negra con puntillo y la 5.ª Re3–La3 en corcheas (paso de siciliana); m.d.: la caída Fa4–Mi4–Re4 en el ritmo del motivo, pp"
+dinamica = "pp"
+
+[[secciones]]
+id = "a"
+funcion = "tema del lamento: período de 8 (antecedente de 4 → SC sobre el tetracordo de lamento; consecuente de 4 → CAI con la melodía en la 3.ª)"
+inicio = 3
+fin = 10
+tonalidad = "re menor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "i | v6 | iv6 | SC:V | i | VI | iio6 V7 | CAI:i"
+# bajo: D C B♭ A | D B♭ | G A | D   (tetracordo de lamento en el antecedente)
+melodia = "violin"
+textura = "violín en las cuerdas Re y La (Re4–Mi5), con el culminante del c. 8: salto de 6.ª (Si♭4 → Sol5) a una apoyatura que cae al Fa5; piano: bajo en negra con puntillo y acordes de la m.d. en las corcheas 2-3 y 5-6 del compás (síncopa suave), en el registro medio (Fa3–Re4), por debajo del violín"
+dinamica = "p espressivo; mp en el culminante del consecuente (c. 8); p en la cadencia"
+
+[[secciones]]
+id = "a'"
+funcion = "el tema con el bajo de lamento cromático; se desvía a fa mayor (III) y extiende su cadencia: 4 + 5 = 9 compases"
+inicio = 11
+fin = 19
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "i | V6 | V42/iv | iv6 | VI | V7/III | III | VI V7/III | CAP:III"
+# bajo: D C♯ C B♭ | B♭ C | F | B♭ C | F   (lamento cromático D–C♯–C–B♭; después, el camino a fa mayor)
+melodia = "violin"
+textura = "violín una 8.ª más alto que en a (Re5–Fa5 en el culminante), con contracanto de la m.d. del piano en la voz superior (notas largas, movimiento contrario); m.i. en arpegios de corcheas (Re2–Re3–La3), con el bajo cromático en el 1.er tiempo"
+dinamica = "mp; crescendo a mf hacia fa mayor (c. 17); p en la cadencia (c. 19)"
+
+[[secciones]]
+id = "b"
+funcion = "la subida: bajo que asciende por semitonos en tres oleadas (c. 20–23, 24–27, 28–31); la 2.ª se corta con un silencio; la 3.ª llega a la cima (c. 30) y cae sobre la dominante"
+inicio = 20
+fin = 31
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 8
+sorpresa = "Corte en seco al final de la 2.ª oleada (c. 27, silencio de medio compás) y entrada subito ff de la 3.ª"
+armonia = "V65/iv | iv | V65/V | V | iv6 | V43/V | V7/III | V6 | V7/iv | iv | N6 (clímax) | Cad64 SC:V7"
+# bajo: F♯ G G♯ A | B♭ B C C♯ | D G G A   (el camino que sube; en el clímax, la N6 sobre Sol)
+melodia = "violin"
+textura = "rompe la siciliana: el violín en corcheas continuas y síncopas sobre la barra (cuerda La y Mi); piano: acordes sincopados de la m.d. y el bajo ascendente en octavas en la m.i.; 3.ª oleada con dobles cuerdas del violín y acordes de la m.d. en corcheas, por debajo del violín; c. 31: Cad64–V7 con trémolo medido que se apaga"
+dinamica = "mf → f (oleada 1, retrocede a mp); mp → f (oleada 2, corte); ff subito (oleada 3, c. 28–30); diminuendo rápido en c. 31 hasta p"
+
+[[secciones]]
+id = "a''"
+funcion = "regreso del tema en re mayor, el paisaje: canon a medio compás (piano m.d. en el agudo → violín una 8.ª más grave) en la 1.ª frase; la 2.ª evita la CAP con una cadencia rota a bVI y la repite: 4 + 6 = 10 compases"
+inicio = 32
+fin = 41
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I | V65 | vi | V | I | iv6 | ii65 V7 | CR:bVI | ii65 V7 | CAP:I"
+# bajo: D C♯ B A | D B♭ | G A | B♭ | G A | D   (el lamento, ahora en mayor; el iv6 y el bVI prestados son la sombra)
+melodia = "piano"
+textura = "c. 32–35: la m.d. del piano canta el tema en el agudo (Fa♯5–Mi6) y el violín lo imita medio compás después, una 8.ª más grave (canon: cuando uno cae, el otro sostiene); m.i. en arpegios amplios de corcheas con pedal; c. 36–41: el violín toma el tema solo, el piano vuelve a acompañar en acordes de corcheas"
+dinamica = "p dolce (la cima se abre en calma); crescendo a mf en c. 37–38; p subito en la cadencia rota (c. 39); mp en la CAP"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda sobre pedal de Re: la cabeza del motivo, liquidada, sube al agudo del violín; ii42 y V7/IV como sombras sobre el pedal; última palabra del violín"
+inicio = 42
+fin = 48
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 2
+armonia = "I | ii42 | I | V7/IV IV64 | V7 | CAP:I | I"
+# bajo: D (pedal) D D D | A | D D
+melodia = "violin"
+textura = "pedal de Re2 en la m.i. (negras con puntillo); m.d. en acordes tenidos en el registro medio; el violín liquida la cabeza del motivo (Fa♯–Mi–Re) y cierra con el salto del motivo, Re5 ↗ La5, en pp: el intento de subir que por fin se queda arriba"
+dinamica = "p → pp morendo; \\tempoOculto en los dos últimos compases"

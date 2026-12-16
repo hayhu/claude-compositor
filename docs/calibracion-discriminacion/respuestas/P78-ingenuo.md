@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B saca toda la obra de una sola célula, la bordadura do♯–re–do♯ (c. 1, 13, 61, 141). La transforma en coral en re mayor (c. 25–29), en pedal de dominante que crece de p a f (c. 80–91) y en un clímax ff con la cima en do♯7 sobre el pedal de re y de do♯ (c. 102–105), y eso le da una forma de scherzo coherente con un trío de verdad. En el trío (c. 121–140) los papeles se invierten: el violín da acordes a contratiempo y el piano canta. A tiene escritura de violín más vistosa e idiomática (bariolage en c. 39–42, sextillos en c. 85–92, cadencia sola en c. 138–149), pero es un mosaico de secciones con cambios bruscos de tempo y tonalidad (c. 73, 93, 138, 150, 160). Además repite casi sin variar la fórmula corto-corto-largo y las escalas descendentes en semicorcheas del tema (c. 1, 5, 9, 16, 122, 128).
+Qué la decide: la unidad motívica de B y su arco hacia el clímax, frente a la sucesión de episodios de A.
+¿Reconoces alguna?: ninguna (A suena a pieza de lucimiento de salón, y B a valse-scherzo romántico en fa♯ menor, pero no identifico ninguna obra concreta)

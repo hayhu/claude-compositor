@@ -1,0 +1,931 @@
+\version "2.24.4"
+\include "compositor.ly"
+
+% ============================================================================
+% Scherzo del reloj, para violonchelo y piano. Método 2 (dúo primero).
+% Generado desde los datos por compás (plan.toml, particella).
+% ============================================================================
+
+\header {
+  title = "Scherzo del reloj"
+  subtitle = "particella: el dúo de toda la obra"
+  composer = "Compositor"
+  tagline = ##f
+}
+
+\paper { #(set-paper-size "a4") }
+
+global = {
+  \key g \major
+  \time 3/4
+}
+marcas = {
+  \tempo "Allegro vivace" 2. = 76
+  \mark \default
+  s2.*16 |                      % c. 1   A1 (c. 1–16)
+  \mark \default
+  s2.*16 |                      % c. 17   A2 (c. 17–32)
+  \mark \default
+  s2.*8 |                      % c. 33   B1 (c. 33–40)
+  \mark \default
+  s2.*8 |                      % c. 41   B2 (c. 41–48)
+  \mark \default
+  s2.*7 |                       % c. 49   RT (c. 49–56)
+  \tempoOculto 60 s2.\fermata |  % c. 56 (silencio general con calderón)
+  \tempoOculto 228
+  \mark \default
+  s2.*16 |                      % c. 57   A3 (c. 57–72)
+  \bar "||" \mark \markup \box "Trio"
+  s2.*16 |                      % c. 73   T1 (c. 73–88)
+  \mark \default
+  s2.*16 |                      % c. 89   T2 (c. 89–104)
+  \mark \default
+  s2.*8 |                      % c. 105   RT2 (c. 105–112)
+  \bar "||" \mark \markup \box "Scherzo"
+  s2.*16 |                      % c. 113   Aprima (c. 113–128)
+  \mark \default
+  s2.*14 |                      % c. 129   Coda (c. 129–152)
+  \tempoOculto 60 s2.\fermata |  % c. 143 (el reloj se para)
+  \tempoOculto 228
+  s2.*7 |                       % c. 144
+  \tempoOculto 190 s2 \tempoOculto 150 s4 |  % c. 151
+  \tempoOculto 120 s2. |       % c. 152
+  \bar "|."
+}
+celloAuno = \fixed c {
+  \key g \major \clef tenor
+  b4-.^\markup \italic "leggiero"\p b-. b-. |  % c. 1
+  c'4-. r4 g'-. |  % c. 2
+  e'4-. e'-. e'-. |  % c. 3
+  fis'4-. r4 g'-. |  % c. 4
+  a'4-. a'-. a'-. |  % c. 5
+  b'4-. r4 b-. |  % c. 6
+  e'4-. d'-. cis'-. |  % c. 7
+  d'2 r4 |  % c. 8
+  b4-. b-. b-. |  % c. 9
+  c'4-. r4 g'-. |  % c. 10
+  e'4-. e'-. e'-. |  % c. 11
+  fis'4-. r4 g'-. |  % c. 12
+  a'4-. a'-. a'-. |  % c. 13
+  c''4-. r4 b'-. |  % c. 14
+  a'4( g') fis'-. |  % c. 15
+  b2 r4 |  % c. 16
+}
+pianoDerAuno = \fixed c' {
+  \key g \major \clef bass
+  R2. |  % c. 1
+  R2. |  % c. 2
+  R2. |  % c. 3
+  R2. |  % c. 4
+  R2. |  % c. 5
+  R2. |  % c. 6
+  R2. |  % c. 7
+  R2. |  % c. 8
+  R2. |  % c. 9
+  R2. |  % c. 10
+  R2. |  % c. 11
+  R2. |  % c. 12
+  R2. |  % c. 13
+  R2. |  % c. 14
+  R2. |  % c. 15
+  R2. |  % c. 16
+}
+pianoIzqAuno = \fixed c {
+  \key g \major
+  g,4-. r2 |  % c. 1
+  a,4-. r2 |  % c. 2
+  c4-. r2 |  % c. 3
+  d4-. r4 d,-. |  % c. 4
+  fis,4-. r2 |  % c. 5
+  g,4-. r4 b,-. |  % c. 6
+  a,4-. r4 a-. |  % c. 7
+  d2. |  % c. 8
+  g,4-. r2 |  % c. 9
+  a,4-. r2 |  % c. 10
+  c4-. r2 |  % c. 11
+  d4-. r4 d,-. |  % c. 12
+  fis,4-. r2 |  % c. 13
+  e,4-. r4 c-. |  % c. 14
+  d4-. r4 d,-. |  % c. 15
+  g,2. |  % c. 16
+}
+celloAdos = \fixed c {
+  b4-. b-. b-. |  % c. 17
+  c'4-. r4 g'-. |  % c. 18
+  e'4-. e'-. e'-. |  % c. 19
+  fis'4-. r4 g'-. |  % c. 20
+  a'4-. a'-. a'-. |  % c. 21
+  b'4-. r4 b-. |  % c. 22
+  e'4-. d'-. cis'-. |  % c. 23
+  d'2 r4 |  % c. 24
+  b4-. b-. b-. |  % c. 25
+  c'4-. r4 g'-. |  % c. 26
+  e'4-. e'-. e'-. |  % c. 27
+  fis'4-. r4 g'-. |  % c. 28
+  a'4-. a'-. a'-. |  % c. 29
+  b'4-. r4 g'-. |  % c. 30
+  g'4( fis') e'-. |  % c. 31
+  d'2 r4 |  % c. 32
+}
+pianoDerAdos = \fixed c' {
+  R2. |  % c. 17
+  R2. |  % c. 18
+  R2. |  % c. 19
+  R2. |  % c. 20
+  R2. |  % c. 21
+  R2. |  % c. 22
+  R2. |  % c. 23
+  R2. |  % c. 24
+  R2. |  % c. 25
+  R2. |  % c. 26
+  R2. |  % c. 27
+  R2. |  % c. 28
+  R2. |  % c. 29
+  R2. |  % c. 30
+  R2. |  % c. 31
+  R2. |  % c. 32
+}
+pianoIzqAdos = \fixed c {
+  g,4-. r2 |  % c. 17
+  a,4-. r2 |  % c. 18
+  c4-. r2 |  % c. 19
+  d4-. r4 d,-. |  % c. 20
+  fis,4-. r2 |  % c. 21
+  g,4-. r4 b,-. |  % c. 22
+  a,4-. r4 a-. |  % c. 23
+  d2. |  % c. 24
+  g,4-. r2 |  % c. 25
+  a,4-. r2 |  % c. 26
+  c4-. r2 |  % c. 27
+  d4-. r4 d,-. |  % c. 28
+  fis,4-. r2 |  % c. 29
+  g,4-. r4 g-. |  % c. 30
+  a,4-. r4 a-. |  % c. 31
+  d2. |  % c. 32
+}
+celloBuno = \fixed c {
+  \clef bass
+  a2.~_\markup \italic "espressivo"\p |  % c. 33
+  a2. |  % c. 34
+  g2.~ |  % c. 35
+  g2 a4 |  % c. 36
+  fis2. |  % c. 37
+  e2. |  % c. 38
+  fis2. |  % c. 39
+  cis2. |  % c. 40
+}
+pianoDerBuno = \fixed c' {
+  \clef treble
+  a'4-. a'-. a'-. |  % c. 33
+  g'4-. r4 fis'-. |  % c. 34
+  e'4-. e'-. e'-. |  % c. 35
+  d'4-. r4 cis'-. |  % c. 36
+  b4-. b-. b-. |  % c. 37
+  a4-. r4 g-. |  % c. 38
+  fis4( e) d-. |  % c. 39
+  e2. |  % c. 40
+}
+pianoIzqBuno = \fixed c {
+  d4-. r2 |  % c. 33
+  cis4-. r2 |  % c. 34
+  g,4-. r2 |  % c. 35
+  a,4-. r4 a-. |  % c. 36
+  b,4-. r2 |  % c. 37
+  cis4-. r2 |  % c. 38
+  d4-. r4 d,-. |  % c. 39
+  a,2. |  % c. 40
+}
+celloBdos = \fixed c {
+  \clef tenor
+  g'4-.\f g'-. g'-. |  % c. 41
+  a'4-. r4 b'-. |  % c. 42
+  c''4-. c''-. c''-. |  % c. 43
+  b'4-. r4 a'-. |  % c. 44
+  g'2( fis'4~ |  % c. 45
+  fis'4) e'2~ |  % c. 46
+  e'4( dis'2) |  % c. 47
+  fis'4-. r2 |  % c. 48
+}
+pianoDerBdos = \fixed c' {
+  R2. |  % c. 41
+  R2. |  % c. 42
+  R2. |  % c. 43
+  R2. |  % c. 44
+  R2. |  % c. 45
+  R2. |  % c. 46
+  R2. |  % c. 47
+  R2. |  % c. 48
+}
+pianoIzqBdos = \fixed c {
+  e,4-. r4 e-. |  % c. 41
+  a,4-. r4 a-. |  % c. 42
+  c4-. r2 |  % c. 43
+  g,4-. r4 g-. |  % c. 44
+  a,2 a,4~ |  % c. 45
+  a,4 b,2~ |  % c. 46
+  b,2.~ |  % c. 47
+  b,4-. r2 |  % c. 48
+}
+celloRet = \fixed c {
+  fis'4-.\p fis'-. fis'-. |  % c. 49
+  a'4-. r4 fis'-. |  % c. 50
+  d'4-. d'-. d'-. |  % c. 51
+  c'4-. r2 |  % c. 52
+  c'4-. r2 |  % c. 53
+  R2. |  % c. 54
+  R2. |  % c. 55
+  R2.\fermata |  % c. 56
+}
+pianoDerRet = \fixed c' {
+  \clef treble
+  R2. |  % c. 49
+  R2. |  % c. 50
+  R2. |  % c. 51
+  R2. |  % c. 52
+  R2. |  % c. 53
+  R2. |  % c. 54
+  R2. |  % c. 55
+  R2.\fermata |  % c. 56
+}
+pianoIzqRet = \fixed c {
+  d,4-. d,-. d,-. |  % c. 49
+  d,4-. r4 d,-. |  % c. 50
+  d,4-. d,-. d,-. |  % c. 51
+  d,4-. r4 d,-. |  % c. 52
+  d,4-. d,-. d,-. |  % c. 53
+  d,4-. r4 d,-. |  % c. 54
+  d,4-. r2 |  % c. 55
+  R2.\fermata |  % c. 56
+}
+celloAtres = \fixed c {
+  b4-.\p b-. b-. |  % c. 57
+  c'4-. r4 g'-. |  % c. 58
+  e'4-. e'-. e'-. |  % c. 59
+  fis'4-. r4 g'-. |  % c. 60
+  a'4-. a'-. a'-. |  % c. 61
+  b'4-. r4 b-. |  % c. 62
+  e'4-. d'-. cis'-. |  % c. 63
+  d'2 r4 |  % c. 64
+  b4-. b-. b-. |  % c. 65
+  c'4-. r4 g'-. |  % c. 66
+  e'4-. e'-. e'-. |  % c. 67
+  fis'4-. r4 g'-. |  % c. 68
+  a'4-. a'-. a'-. |  % c. 69
+  c''4-. r4 b'-. |  % c. 70
+  a'4( g') fis'-. |  % c. 71
+  g'2 r4 |  % c. 72
+}
+pianoDerAtres = \fixed c' {
+  \clef bass
+  R2. |  % c. 57
+  R2. |  % c. 58
+  R2. |  % c. 59
+  R2. |  % c. 60
+  R2. |  % c. 61
+  R2. |  % c. 62
+  R2. |  % c. 63
+  R2. |  % c. 64
+  R2. |  % c. 65
+  R2. |  % c. 66
+  R2. |  % c. 67
+  R2. |  % c. 68
+  R2. |  % c. 69
+  R2. |  % c. 70
+  R2. |  % c. 71
+  R2. |  % c. 72
+}
+pianoIzqAtres = \fixed c {
+  g,4-. r2 |  % c. 57
+  a,4-. r2 |  % c. 58
+  c4-. r2 |  % c. 59
+  d4-. r4 d,-. |  % c. 60
+  fis,4-. r2 |  % c. 61
+  g,4-. r4 b,-. |  % c. 62
+  a,4-. r4 a-. |  % c. 63
+  d2. |  % c. 64
+  g,4-. r2 |  % c. 65
+  a,4-. r2 |  % c. 66
+  c4-. r2 |  % c. 67
+  d4-. r4 d,-. |  % c. 68
+  fis,4-. r2 |  % c. 69
+  e,4-. r4 c-. |  % c. 70
+  d4-. r4 d,-. |  % c. 71
+  g,2. |  % c. 72
+}
+celloTuno = \fixed c {
+  \key c \major
+  g'2.~^\markup \italic "dolce, cantabile"\p |  % c. 73
+  g'2 a'4 |  % c. 74
+  f'2 e'4 |  % c. 75
+  d'2. |  % c. 76
+  e'2.~ |  % c. 77
+  e'2 f'4 |  % c. 78
+  d'2 c'4 |  % c. 79
+  b2. |  % c. 80
+  g'2.~ |  % c. 81
+  g'2 a'4 |  % c. 82
+  b'2 c''4 |  % c. 83
+  d''2. |  % c. 84
+  c''2 b'4 |  % c. 85
+  a'2 f'4 |  % c. 86
+  e'2 d'4 |  % c. 87
+  c'2. |  % c. 88
+}
+pianoDerTuno = \fixed c' {
+  \key c \major \clef treble
+  R2. |  % c. 73
+  R2. |  % c. 74
+  R2. |  % c. 75
+  R2. |  % c. 76
+  R2. |  % c. 77
+  R2. |  % c. 78
+  R2. |  % c. 79
+  R2. |  % c. 80
+  R2. |  % c. 81
+  R2. |  % c. 82
+  R2. |  % c. 83
+  R2. |  % c. 84
+  R2. |  % c. 85
+  R2. |  % c. 86
+  R2. |  % c. 87
+  R2. |  % c. 88
+}
+pianoIzqTuno = \fixed c {
+  \key c \major
+  c2.~ |  % c. 73
+  c2.~ |  % c. 74
+  c2.~ |  % c. 75
+  c2 b,4 |  % c. 76
+  a,2.~ |  % c. 77
+  a,2. |  % c. 78
+  b,2. |  % c. 79
+  g,2 b,4 |  % c. 80
+  c2.~ |  % c. 81
+  c2. |  % c. 82
+  e,2. |  % c. 83
+  f,2. |  % c. 84
+  g,2. |  % c. 85
+  f,2 a,4 |  % c. 86
+  g,2. |  % c. 87
+  c,2. |  % c. 88
+}
+celloTdos = \fixed c {
+  \clef bass
+  \pizz r4^"pizz."\p g-. g-. |  % c. 89
+  r4 a-. a-. |  % c. 90
+  r4 a-. a-. |  % c. 91
+  r4 g-. g-. |  % c. 92
+  r4 e-. e-. |  % c. 93
+  r4 f-. f-. |  % c. 94
+  r4 g-. g-. |  % c. 95
+  r4 d-. d-. |  % c. 96
+  r4 g-. g-. |  % c. 97
+  r4 a-. a-. |  % c. 98
+  r4 g-. g-. |  % c. 99
+  r4 a-. a-. |  % c. 100
+  r4 g-. g-. |  % c. 101
+  r4 a-. a-. |  % c. 102
+  r4 g-. g-. |  % c. 103
+  r4 e-. e-. |  % c. 104
+}
+pianoDerTdos = \fixed c' {
+  \clef treble
+  g2.~ |  % c. 89
+  g2 a4 |  % c. 90
+  f2 e4 |  % c. 91
+  d2. |  % c. 92
+  e2.~ |  % c. 93
+  e2 f4 |  % c. 94
+  d2 c4 |  % c. 95
+  b,2. |  % c. 96
+  g2.~ |  % c. 97
+  g2 a4 |  % c. 98
+  b2 c'4 |  % c. 99
+  d'2. |  % c. 100
+  c'2 b4 |  % c. 101
+  a2 f4 |  % c. 102
+  e2 d4 |  % c. 103
+  c2. |  % c. 104
+}
+pianoIzqTdos = \fixed c {
+  c2.~ |  % c. 89
+  c2.~ |  % c. 90
+  c2.~ |  % c. 91
+  c2 b,4 |  % c. 92
+  a,2.~ |  % c. 93
+  a,2. |  % c. 94
+  b,2. |  % c. 95
+  g,2 b,4 |  % c. 96
+  c2.~ |  % c. 97
+  c2. |  % c. 98
+  e,2. |  % c. 99
+  f,2. |  % c. 100
+  g,2. |  % c. 101
+  f,2 a,4 |  % c. 102
+  g,2. |  % c. 103
+  c,2. |  % c. 104
+}
+celloRetdos = \fixed c {
+  \key g \major
+  \arco "cello" g'2.^"arco"\p |  % c. 105
+  g'4-. g'-. g'-. |  % c. 106
+  fis'4-. fis'-. fis'-. |  % c. 107
+  fis'4-. r4 e'-. |  % c. 108
+  d'4-. d'-. d'-. |  % c. 109
+  c'4-. r4 c'-. |  % c. 110
+  c'4-. c'-. c'-. |  % c. 111
+  c'4-. r2 |  % c. 112
+}
+pianoDerRetdos = \fixed c' {
+  \key g \major \clef treble
+  R2. |  % c. 105
+  R2. |  % c. 106
+  R2. |  % c. 107
+  R2. |  % c. 108
+  R2. |  % c. 109
+  R2. |  % c. 110
+  R2. |  % c. 111
+  R2. |  % c. 112
+}
+pianoIzqRetdos = \fixed c {
+  \key g \major
+  c2. |  % c. 105
+  cis2. |  % c. 106
+  d,4-. d,-. d,-. |  % c. 107
+  d,4-. r4 d,-. |  % c. 108
+  d4-. d,-. d,-. |  % c. 109
+  d4-. r4 d,-. |  % c. 110
+  d4-. d,-. d,-. |  % c. 111
+  d4-. r2 |  % c. 112
+}
+celloAprima = \fixed c {
+  \clef tenor
+  b4-.\mf b-. b-. |  % c. 113
+  c'4-. r4 g'-. |  % c. 114
+  e'4-. e'-. e'-. |  % c. 115
+  fis'4-. r4 g'-. |  % c. 116
+  a'4-. a'-. a'-. |  % c. 117
+  b'4-. r4 b-. |  % c. 118
+  e'4-. d'-. cis'-. |  % c. 119
+  d'2 r4 |  % c. 120
+  b4-. b-. b-. |  % c. 121
+  c'4-. r4 g'-. |  % c. 122
+  e'4-. e'-. e'-. |  % c. 123
+  fis'4-. r4 g'-. |  % c. 124
+  a'4-. a'-. a'-. |  % c. 125
+  c''4-. r4 b'-. |  % c. 126
+  a'4( g') fis'-. |  % c. 127
+  b2 r4 |  % c. 128
+}
+pianoDerAprima = \fixed c' {
+  \clef treble
+  R2. |  % c. 113
+  R2. |  % c. 114
+  R2. |  % c. 115
+  R2. |  % c. 116
+  R2. |  % c. 117
+  R2. \clef bass |  % c. 118
+  R2. |  % c. 119
+  R2. \clef treble |  % c. 120
+  R2. |  % c. 121
+  R2. |  % c. 122
+  R2. |  % c. 123
+  R2. |  % c. 124
+  R2. |  % c. 125
+  R2. \clef bass |  % c. 126
+  R2. |  % c. 127
+  R2. \clef treble |  % c. 128
+}
+pianoIzqAprima = \fixed c {
+  g,4-. r2 |  % c. 113
+  a,4-. r2 |  % c. 114
+  c4-. r2 |  % c. 115
+  d4-. r4 d,-. |  % c. 116
+  fis,4-. r2 |  % c. 117
+  g,4-. r4 b,-. |  % c. 118
+  a,4-. r4 a-. |  % c. 119
+  d2. |  % c. 120
+  g,4-. r2 |  % c. 121
+  a,4-. r2 |  % c. 122
+  c4-. r2 |  % c. 123
+  d4-. r4 d,-. |  % c. 124
+  fis,4-. r2 |  % c. 125
+  e,4-. r4 c-. |  % c. 126
+  d4-. r4 d,-. |  % c. 127
+  g,2. |  % c. 128
+}
+celloCoda = \fixed c {
+  d'4-.\f d'-. d'-. |  % c. 129
+  d'4-. r4 d'-. |  % c. 130
+  d'4-. d'-. d'-. |  % c. 131
+  d'4-. r4 d'-. |  % c. 132
+  d'4-. d'-. d'-. |  % c. 133
+  d'4-. r4 d'-. |  % c. 134
+  d'4-. d'-. d'-. |  % c. 135
+  d'4-. r4 d'-. |  % c. 136
+  d'4-. d'-. d'-. |  % c. 137
+  d'4-. r4 d''-. |  % c. 138
+  f''2.->\ff |  % c. 139
+  f''4( ees'') d''-. |  % c. 140
+  c''2.~ |  % c. 141
+  c''4-.\> r4 c''-.\! |  % c. 142
+  R2.\fermata |  % c. 143
+  b4-.^\markup \italic "a tempo"\p b-. b-. |  % c. 144
+  c'4-. r4 d'-. |  % c. 145
+  e'4-.\< e'-. e'-. |  % c. 146
+  fis'4-. r4 g'-. |  % c. 147
+  a'4( g') fis'-. |  % c. 148
+  g'4-.\f g'-. g'-. |  % c. 149
+  fis'4-. g'-. a'-. |  % c. 150
+  g'4-. d'-. g-. |  % c. 151
+  g,4->\ff r2 |  % c. 152
+}
+pianoDerCoda = \fixed c' {
+  \clef treble
+  d'2.~ |  % c. 129
+  d'2 e'4 |  % c. 130
+  c'2 b4 |  % c. 131
+  a2. |  % c. 132
+  b2.~ |  % c. 133
+  b2 c'4 |  % c. 134
+  a2 g4 |  % c. 135
+  fis2. |  % c. 136
+  R2. |  % c. 137
+  R2. |  % c. 138
+  R2. |  % c. 139
+  R2. |  % c. 140
+  R2. |  % c. 141
+  R2. |  % c. 142
+  R2.\fermata \clef bass |  % c. 143
+  R2. |  % c. 144
+  R2. |  % c. 145
+  R2. |  % c. 146
+  R2. |  % c. 147
+  R2. |  % c. 148
+  R2. \clef treble |  % c. 149
+  R2. |  % c. 150
+  R2. |  % c. 151
+  R2. |  % c. 152
+}
+pianoIzqCoda = \fixed c {
+  g,4 b,2 |  % c. 129
+  g,4 c2 |  % c. 130
+  g,4 c2 |  % c. 131
+  g,4 c2 |  % c. 132
+  e,4 g2 |  % c. 133
+  e,4 g2 |  % c. 134
+  fis,4 a2 |  % c. 135
+  d,4 a2 |  % c. 136
+  g,4-. r4 g-. |  % c. 137
+  g,4-. r4 g-. |  % c. 138
+  bes,,4-> r4 bes,-. |  % c. 139
+  bes,,4-> r4 bes,-. |  % c. 140
+  d,4-> r4 d-. |  % c. 141
+  d,4-. r2 |  % c. 142
+  R2.\fermata |  % c. 143
+  g,4-. r2 |  % c. 144
+  a,4-. r2 |  % c. 145
+  c4-. r2 |  % c. 146
+  d4-. r4 d,-. |  % c. 147
+  d4-. r4 d,-. |  % c. 148
+  g,4-. r4 g-. |  % c. 149
+  d4-. r4 d,-. |  % c. 150
+  g,,4-> r4 g,,-. |  % c. 151
+  g,,4-> r2 |  % c. 152
+}
+cello = { \clef bass \global \celloAuno \celloAdos \celloBuno \celloBdos \celloRet \celloAtres \celloTuno \celloTdos \celloRetdos \celloAprima \celloCoda }
+pianoDer = { \clef bass \global \pianoDerAuno \pianoDerAdos \pianoDerBuno \pianoDerBdos \pianoDerRet \pianoDerAtres \pianoDerTuno \pianoDerTdos \pianoDerRetdos \pianoDerAprima \pianoDerCoda }
+pianoIzq = { \clef bass \global \pianoIzqAuno \pianoIzqAdos \pianoIzqBuno \pianoIzqBdos \pianoIzqRet \pianoIzqAtres \pianoIzqTuno \pianoIzqTdos \pianoIzqRetdos \pianoIzqAprima \pianoIzqCoda }
+pianoDin = {
+  s2.\p |  % c. 1
+  s2. |  % c. 2
+  s2. |  % c. 3
+  s2. |  % c. 4
+  s2. |  % c. 5
+  s2. |  % c. 6
+  s2. |  % c. 7
+  s2. |  % c. 8
+  s2. |  % c. 9
+  s2. |  % c. 10
+  s2. |  % c. 11
+  s2. |  % c. 12
+  s2. |  % c. 13
+  s2. |  % c. 14
+  s2. |  % c. 15
+  s2. |  % c. 16
+  s2. |  % c. 17
+  s2. |  % c. 18
+  s2. |  % c. 19
+  s2. |  % c. 20
+  s2. |  % c. 21
+  s2. |  % c. 22
+  s2. |  % c. 23
+  s2. |  % c. 24
+  s2. |  % c. 25
+  s2. |  % c. 26
+  s2. |  % c. 27
+  s2. |  % c. 28
+  s2.\< |  % c. 29
+  s2. |  % c. 30
+  s2. |  % c. 31
+  s2.\mf |  % c. 32
+  s2.\mf |  % c. 33
+  s2. |  % c. 34
+  s2. |  % c. 35
+  s2. |  % c. 36
+  s2. |  % c. 37
+  s2. |  % c. 38
+  s2. |  % c. 39
+  s2. |  % c. 40
+  s2.\f |  % c. 41
+  s2. |  % c. 42
+  s2. |  % c. 43
+  s2. |  % c. 44
+  s2. |  % c. 45
+  s2.\> |  % c. 46
+  s2. |  % c. 47
+  s2.\p |  % c. 48
+  s2.\p |  % c. 49
+  s2. |  % c. 50
+  s2. |  % c. 51
+  s2. |  % c. 52
+  s2.\> |  % c. 53
+  s2. |  % c. 54
+  s2.\pp |  % c. 55
+  s2. |  % c. 56
+  s2.\p |  % c. 57
+  s2. |  % c. 58
+  s2. |  % c. 59
+  s2. |  % c. 60
+  s2. |  % c. 61
+  s2. |  % c. 62
+  s2. |  % c. 63
+  s2. |  % c. 64
+  s2. |  % c. 65
+  s2. |  % c. 66
+  s2. |  % c. 67
+  s2. |  % c. 68
+  s2.\< |  % c. 69
+  s2. |  % c. 70
+  s2. |  % c. 71
+  s2.\mf |  % c. 72
+  s2.\p |  % c. 73
+  s2. |  % c. 74
+  s2. |  % c. 75
+  s2. |  % c. 76
+  s2. |  % c. 77
+  s2. |  % c. 78
+  s2. |  % c. 79
+  s2. |  % c. 80
+  s2. |  % c. 81
+  s2. |  % c. 82
+  s2.\< |  % c. 83
+  s2.\mf |  % c. 84
+  s2. |  % c. 85
+  s2.\> |  % c. 86
+  s2. |  % c. 87
+  s2.\p |  % c. 88
+  s2.\mp |  % c. 89
+  s2. |  % c. 90
+  s2. |  % c. 91
+  s2. |  % c. 92
+  s2. |  % c. 93
+  s2. |  % c. 94
+  s2. |  % c. 95
+  s2. |  % c. 96
+  s2. |  % c. 97
+  s2. |  % c. 98
+  s2. |  % c. 99
+  s2. |  % c. 100
+  s2. |  % c. 101
+  s2. |  % c. 102
+  s2. |  % c. 103
+  s2. |  % c. 104
+  s2.\p |  % c. 105
+  s2. |  % c. 106
+  s2. |  % c. 107
+  s2.\< |  % c. 108
+  s2. |  % c. 109
+  s2. |  % c. 110
+  s2. |  % c. 111
+  s2.\mf |  % c. 112
+  s2.\mf |  % c. 113
+  s2. |  % c. 114
+  s2. |  % c. 115
+  s2. |  % c. 116
+  s2. |  % c. 117
+  s2. |  % c. 118
+  s2. |  % c. 119
+  s2. |  % c. 120
+  s2.\< |  % c. 121
+  s2. |  % c. 122
+  s2. |  % c. 123
+  s2. |  % c. 124
+  s2. |  % c. 125
+  s2. |  % c. 126
+  s2. |  % c. 127
+  s2. |  % c. 128
+  s2.\f |  % c. 129
+  s2. |  % c. 130
+  s2. |  % c. 131
+  s2. |  % c. 132
+  s2. |  % c. 133
+  s2. |  % c. 134
+  s2. |  % c. 135
+  s2. |  % c. 136
+  s2.\< |  % c. 137
+  s2. |  % c. 138
+  s2.\ff |  % c. 139
+  s2. |  % c. 140
+  s2.\> |  % c. 141
+  s2.\p |  % c. 142
+  s2. |  % c. 143
+  s2.\p |  % c. 144
+  s2. |  % c. 145
+  s2.\< |  % c. 146
+  s2. |  % c. 147
+  s2. |  % c. 148
+  s2.\f |  % c. 149
+  s2. |  % c. 150
+  s2.\ff |  % c. 151
+  s2. |  % c. 152
+}
+pianoPedal = {
+  s2. |  % c. 1
+  s2. |  % c. 2
+  s2. |  % c. 3
+  s2. |  % c. 4
+  s2. |  % c. 5
+  s2. |  % c. 6
+  s2. |  % c. 7
+  s2. |  % c. 8
+  s2. |  % c. 9
+  s2. |  % c. 10
+  s2. |  % c. 11
+  s2. |  % c. 12
+  s2. |  % c. 13
+  s2. |  % c. 14
+  s2. |  % c. 15
+  s2. |  % c. 16
+  s2. |  % c. 17
+  s2. |  % c. 18
+  s2. |  % c. 19
+  s2. |  % c. 20
+  s2. |  % c. 21
+  s2. |  % c. 22
+  s2. |  % c. 23
+  s2. |  % c. 24
+  s2. |  % c. 25
+  s2. |  % c. 26
+  s2. |  % c. 27
+  s2. |  % c. 28
+  s2. |  % c. 29
+  s2. |  % c. 30
+  s2. |  % c. 31
+  s2. |  % c. 32
+  s2. |  % c. 33
+  s2. |  % c. 34
+  s2. |  % c. 35
+  s2. |  % c. 36
+  s2. |  % c. 37
+  s2. |  % c. 38
+  s2. |  % c. 39
+  s2. |  % c. 40
+  s2. |  % c. 41
+  s2. |  % c. 42
+  s2. |  % c. 43
+  s2. |  % c. 44
+  s2. |  % c. 45
+  s2. |  % c. 46
+  s2. |  % c. 47
+  s2. |  % c. 48
+  s2. |  % c. 49
+  s2. |  % c. 50
+  s2. |  % c. 51
+  s2. |  % c. 52
+  s2. |  % c. 53
+  s2. |  % c. 54
+  s2. |  % c. 55
+  s2. |  % c. 56
+  s2. |  % c. 57
+  s2. |  % c. 58
+  s2. |  % c. 59
+  s2. |  % c. 60
+  s2. |  % c. 61
+  s2. |  % c. 62
+  s2. |  % c. 63
+  s2. |  % c. 64
+  s2. |  % c. 65
+  s2. |  % c. 66
+  s2. |  % c. 67
+  s2. |  % c. 68
+  s2. |  % c. 69
+  s2. |  % c. 70
+  s2. |  % c. 71
+  s2. |  % c. 72
+  s2.\sustainOn |  % c. 73
+  s2. |  % c. 74
+  s2. |  % c. 75
+  s2. |  % c. 76
+  s2.\sustainOff\sustainOn |  % c. 77
+  s2. |  % c. 78
+  s2.\sustainOff\sustainOn |  % c. 79
+  s2.\sustainOff\sustainOn |  % c. 80
+  s2.\sustainOn |  % c. 81
+  s2. |  % c. 82
+  s2.\sustainOff\sustainOn |  % c. 83
+  s2.\sustainOff\sustainOn |  % c. 84
+  s2.\sustainOff\sustainOn |  % c. 85
+  s2.\sustainOff\sustainOn |  % c. 86
+  s2.\sustainOff\sustainOn |  % c. 87
+  s2.\sustainOff\sustainOn |  % c. 88
+  s2.\sustainOn |  % c. 89
+  s2. |  % c. 90
+  s2. |  % c. 91
+  s2. |  % c. 92
+  s2.\sustainOff\sustainOn |  % c. 93
+  s2. |  % c. 94
+  s2.\sustainOff\sustainOn |  % c. 95
+  s2.\sustainOff\sustainOn |  % c. 96
+  s2.\sustainOn |  % c. 97
+  s2. |  % c. 98
+  s2.\sustainOff\sustainOn |  % c. 99
+  s2.\sustainOff\sustainOn |  % c. 100
+  s2.\sustainOff\sustainOn |  % c. 101
+  s2.\sustainOff\sustainOn |  % c. 102
+  s2.\sustainOff\sustainOn |  % c. 103
+  s2.\sustainOff\sustainOn |  % c. 104
+  s2.\sustainOff |  % c. 105
+  s2. |  % c. 106
+  s2. |  % c. 107
+  s2. |  % c. 108
+  s2. |  % c. 109
+  s2. |  % c. 110
+  s2. |  % c. 111
+  s2. |  % c. 112
+  s2. |  % c. 113
+  s2. |  % c. 114
+  s2. |  % c. 115
+  s2. |  % c. 116
+  s2. |  % c. 117
+  s2. |  % c. 118
+  s2. |  % c. 119
+  s2. |  % c. 120
+  s2. |  % c. 121
+  s2. |  % c. 122
+  s2. |  % c. 123
+  s2. |  % c. 124
+  s2. |  % c. 125
+  s2. |  % c. 126
+  s2. |  % c. 127
+  s2. |  % c. 128
+  s2.\sustainOn |  % c. 129
+  s2. |  % c. 130
+  s2. |  % c. 131
+  s2. |  % c. 132
+  s2.\sustainOff\sustainOn |  % c. 133
+  s2. |  % c. 134
+  s2.\sustainOff\sustainOn |  % c. 135
+  s2.\sustainOff\sustainOn |  % c. 136
+  s2.\sustainOff |  % c. 137
+  s2. |  % c. 138
+  s2. |  % c. 139
+  s2. |  % c. 140
+  s2. |  % c. 141
+  s2. |  % c. 142
+  s2. |  % c. 143
+  s2. |  % c. 144
+  s2. |  % c. 145
+  s2. |  % c. 146
+  s2. |  % c. 147
+  s2. |  % c. 148
+  s2. |  % c. 149
+  s2. |  % c. 150
+  s2. |  % c. 151
+  s2. |  % c. 152
+}
+partitura = <<
+  \new Staff = "cello" \with {
+    instrumentName = "Violonchelo"
+    shortInstrumentName = "Vc."
+    midiInstrument = "cello"
+  } << \marcas \cello >>
+  \new PianoStaff = "piano" \with {
+    instrumentName = "Piano"
+    shortInstrumentName = "Pno."
+  } <<
+    \new Staff = "piano-der" \with { midiInstrument = "acoustic grand" } \pianoDer
+    \new Dynamics = "piano-din" \pianoDin
+    \new Staff = "piano-izq" \with { midiInstrument = "acoustic grand" } \pianoIzq
+    \new Dynamics = "piano-pedal" \pianoPedal
+  >>
+>>
+
+audio = <<
+  \new Staff = "cello" \with { midiInstrument = "cello" } << \marcas \cello >>
+  \new Staff = "piano-der" \with { midiInstrument = "acoustic grand" } << \pianoDer \pianoDin \pianoPedal >>
+  \new Staff = "piano-izq" \with { midiInstrument = "acoustic grand" } << \pianoIzq \pianoDin \pianoPedal >>
+>>
+
+\score { \partitura \layout { \numerosDeCompas } }
+\score { \articulate \audio \midi { } }

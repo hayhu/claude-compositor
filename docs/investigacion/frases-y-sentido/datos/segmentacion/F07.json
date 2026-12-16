@@ -1,0 +1,18 @@
+{"fragmento": "F07", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 3, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion", "nota_larga"], "confianza": 3,
+   "explicacion": "Tras el do#5 largo de c. 2, el motivo de dos compases se repite como eco (pp)."},
+  {"compas": 5, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "nota_larga", "cambio_material"], "confianza": 2,
+   "explicacion": "El eco termina en do#5 largo sobre la (reposo de dominante); en c. 5 entra un motivo nuevo más grave sobre pedal de re."},
+  {"compas": 7, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion", "nota_larga"], "confianza": 3,
+   "explicacion": "Eco (pp) del motivo de c. 5-6, que reposa en fa#4 largo."},
+  {"compas": 9, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "cambio_material"], "confianza": 2,
+   "explicacion": "Tras el reposo en fa#4 sobre re, motivo nuevo (fa#-sol#-la-si, do#-si-la) que modula hacia la."},
+  {"compas": 11, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 3,
+   "explicacion": "Eco (pp) de c. 9-10."},
+  {"compas": 13, "tiempo": 1, "nivel": "frase", "razones": ["repeticion", "cadencia"], "confianza": 3,
+   "explicacion": "Tras el reposo en la (c. 12) vuelve literalmente el motivo inicial (p)."},
+  {"compas": 15, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 3,
+   "explicacion": "Eco (pp) del motivo inicial, que acaba en el acorde de la7 del c. 17 (semicadencia)."}
+ ],
+ "comentario": "Melodía de motivos de dos compases, cada uno repetido en eco (p y luego pp), que reposan en una nota larga: a a | b b | c c | a a, más el acorde final de la7 (dominante de re). La línea melódica (si-sol-fa#-mi, re-si-do#) se oye dentro de una figuración de semicorcheas de la mano derecha. No identifico la obra con seguridad."}

@@ -1,0 +1,53 @@
+{
+  "descripcion": {
+    "A": "Pieza para violín y piano en modo menor (~02:28) con sonido limpio pero claramente muestreado/MIDI (vibrato algo mecánico en las notas tenidas del violín y ataque uniforme del piano). 1) Forma: introducción breve con gesto dramático (00:00–00:04); tema principal A rápido y ágil (00:04–00:17); transición virtuosística de arpegios/saltos (00:17–00:24); sección B lírica y cantabile en modo mayor (00:24–00:44); escala rápida de enlace (00:44–00:48) y regreso del gesto introductorio (00:48–00:52); desarrollo/intensificación virtuosística (00:52–01:26); reexposición clara del tema principal A casi literal (01:26–01:36), que cierra el primer gran arco antes de un corte brusco; sección C1 en pizzicato sobre ostinato rítmico del piano (01:36–01:49); sección C2 lenta y cantada con arco (01:49–02:04); y coda Presto virtuosística con acordes martillados y cadencia enfática en menor (02:04–02:28). 2) Melodía principal: motivo ágil, saltarín y rítmicamente incisivo en el violín (00:04–00:17), con dos semifrases que ascienden progresivamente; su cima dentro de la exposición llega hacia 00:15–00:17, mientras que la cima absoluta del violín aparece en el clímax agudo de 01:17–01:22 (y una segunda cima expresiva sostenida en 01:56–02:04). 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara en las secciones rápidas (acordes picados y bajos activos en 00:04–00:24 y 00:52–01:36) y pasa a arpegios fluidos y ligados en la sección lírica (00:24–00:44); en cambio, entre 01:36 y 01:49 el acompañamiento se vuelve un ostinato rítmico más fijo/pedal, y entre 01:49 y 02:04 se reduce a acordes espaciados y graves antes de retomar el impulso motor en 02:04. 4) Contraste: marcado en todos los planos — modo menor agitado (00:04) frente a mayor cantabile y amplio (00:24); registro sobreagudo y textura densa (01:17) frente al corte seco del pizzicato en registro medio-grave (01:36); y la suspensión lenta con nota tenida (01:49–02:04) frente a la explosión Presto final (02:04). 5) Clímax: hay un clímax virtuosístico principal en 01:17–01:22 (nota sobreaguda sostenida del violín), preparado desde 00:52 mediante secuencias ascendentes, aceleración figurativa y densidad creciente del piano, seguido por un segundo pico expresivo y suspendido en 01:56–02:04, preparado por la tensión contenida del pizzicato (01:36–01:49). Separación composición/producción: la producción es discreta y sintética, pero la escritura tiene forma equilibrada y un regreso temático bien colocado en 01:26–01:36.",
+    "B": "Es esencialmente la misma pieza que A (~02:28) y con exactamente la misma producción (mismo timbre muestreado de violín y piano, misma reverberación de sala y misma mezcla). 1) Forma: idéntica a A desde 00:00 hasta 01:26 (introducción 00:00–00:04, tema A 00:04–00:17, transición 00:17–00:24, sección lírica B en mayor 00:24–00:44, regreso del gesto inicial 00:48–00:52 y desarrollo hasta el clímax 00:52–01:26) y también idéntica desde 01:36 hasta el final (pizzicato 01:36–01:49, cantilena lenta con nota tenida 01:49–02:04 y coda Presto 02:04–02:28). La diferencia compositiva crucial ocurre en 01:26–01:36: en lugar de reexponer el tema principal A, B continúa con un pasaje ininterrumpido de figuraciones rápidas en semicorcheas (escalas y arpegios virtuosísticos del violín sobre acompañamiento activo del piano), omitiendo el regreso temático reconocible. 2) Melodía principal: igual que en A al principio (00:04–00:17, cima local hacia 00:15–00:17) y en las cimas de 01:17–01:22 y 01:56–02:04, pero al no reaparecer el tema principal en 01:26–01:36 la idea central queda menos fijada en la memoria. 3) Bajo y acompañamiento: mismos cambios de textura y dirección armónica que en A (activos en 00:04–00:24 y 00:52–01:26, arpegiados en 00:24–00:44, ostinato más estático en 01:36–01:49, acordes espaciados en 01:49–02:04), pero en 01:26–01:36 el acompañamiento sigue en modo motor/agitado sin recuperar el carácter ligero y saltarín de 00:04. 4) Contraste: conserva los grandes contrastes estructurales de A (menor/mayor, rápido/lento, arco/pizzicato), aunque pierde el alivio rítmico-melódico entre la tormenta virtuosística (00:52–01:26) y el tramo 01:26–01:36, que prolonga la misma textura corrida. 5) Clímax: idéntica preparación y ubicación de los dos clímax (01:17–01:22 y 01:56–02:04), pero la descarga posterior al primer clímax (01:26–01:36) se siente menos resuelta formalmente al no aterrizar en el tema principal. Separación composición/producción: la producción no cambia respecto a A; la diferencia es puramente compositiva en el pasaje 01:26–01:36."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "01:26–01:36 — Única diferencia clara: en A vuelve claramente el tema principal (el de 00:04–00:17) con su ritmo saltarín y acompañamiento picado, dando cierre formal antes del pizzicato; en B ese regreso se sustituye por un pasaje continuo de semicorcheas/arpegios virtuosísticos del violín que prolonga la textura agitada previa sin recuperar la melodía principal. El resto de la obra (00:00–01:26 y 01:36–02:28) y la producción/sonido son idénticos."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 3,
+      "coherencia_formal": 3,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:04 — Gesto introductorio dramático en menor que luego reaparece en 00:48–00:52 como señal formal.",
+      "00:04–00:17 — Exposición del tema principal A, ágil y reconocible, con acompañamiento picado del piano.",
+      "00:24–00:44 — Sección B cantabile en mayor con arpegios en el piano y cima lírica hacia 00:38–00:41.",
+      "00:52–01:22 — Desarrollo en secuencias ascendentes que prepara y alcanza el clímax agudo sostenido (01:17–01:22).",
+      "01:26–01:36 — Reexposición clara del tema principal A tras la bajada del clímax, cerrando coherentemente la primera gran parte.",
+      "01:36–02:04 — Contraste fuerte de textura: pizzicato sobre ostinato (01:36–01:49) que desemboca en una cantilena lenta y nota aguda largamente tenida (01:56–02:04).",
+      "02:04–02:28 — Coda Presto virtuosística con acordes martillados (02:16–02:20) y cierre rotundo en menor."
+    ],
+    "B": [
+      "00:00–00:44 — Idéntica a A en introducción, tema principal A y contraste lírico en mayor.",
+      "00:48–01:26 — Mismo regreso del gesto inicial, desarrollo progresivo y clímax sobreagudo (01:17–01:22).",
+      "01:26–01:36 — En lugar de reexponer el tema A, encadena pasajes corridos de semicorcheas/arpegios virtuosísticos; se diluye el retorno temático y la textura rápida se alarga sin nuevo rumbo.",
+      "01:36–02:04 — Misma irrupción del pizzicato con ostinato y posterior melodía lenta sostenida hasta 02:04.",
+      "02:04–02:28 — Misma coda Presto y cadencia final que en A."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

@@ -1,0 +1,34 @@
+{
+ "p01/o1": {
+  "grupo": "solo-v4",
+  "A": "minueto-v4",
+  "B": "minueto-v4",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p01/o2": {
+  "grupo": "solo-v4",
+  "A": "minueto-v4",
+  "B": "minueto-v4",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "re mayor"
+ }
+}

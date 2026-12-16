@@ -1,0 +1,17 @@
+X:1
+T:A
+M:3/4
+L:1/8
+K:F#m
+V:1 name="melodía"
+V:2 name="bajo" clef=bass
+[V:1]
+(3FGF ^E F G3/2 D/ | C z/ F/ A2 A2- | (3ABA G A B3/2 z// F// | E z/ A/ c z c2- |  % c. 1–4
+(3c^dc ^B z/ G/ =B2- | (3BcB ^A z/ F/ =A2- | (3ABA G z/ E/ =G2 | (3GA=G F D F2- |  % c. 5–8
+(3FGF ^E F G3/2 D/ | C z/ F/ A2 A2- | (3ABA G A B3/2 F/ | E z/ A/ c z c2 |  % c. 9–12
+e d/ c/ B2 c2 | e d/ c/ B2 c2 | e d/ c/ B2 c2 | (3BAG F4 |]  % c. 13–16
+[V:2]
+C,,2 C,2 C,2 | F,,2 F,2 F,2 | E,,2 E,2 E,2 | A,,2 A,2 A,2 |  % c. 1–4
+A,2 G,4 | =G,2 F,4 | =F,2 E,4 | _E,2 D,4 |  % c. 5–8
+C,,2 C,2 C,2 | F,,2 F,2 F,2 | E,,2 E,2 E,2 | A,,2 A,2 A,2 |  % c. 9–12
+D,2 D,2 A,,2 | D,2 D,2 A,,2 | D,4 C,2 | F,6 |]  % c. 13–16

@@ -1,0 +1,14 @@
+{"fragmento": "F16", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 2, "tiempo": 2.5, "nivel": "inciso", "razones": ["respiracion"], "confianza": 2, "explicacion": "La melodía (las notas dobladas: la–do#–fa#–mi | re–la) se corta en un silencio; la anacrusa la4 abre el segundo inciso."},
+  {"compas": 5, "tiempo": 2.5, "nivel": "frase", "razones": ["cadencia", "respiracion"], "confianza": 2, "explicacion": "Llegada a la4 sobre la (cadencia en la dominante) en el t. 1 y silencio; la anacrusa do#4 abre la segunda frase (re–fa#–si–la…)."},
+  {"compas": 7, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1, "explicacion": "Segundo eslabón de la secuencia de dos compases (sol–si–mi–re | do#–si–la–sol#)."},
+  {"compas": 9, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "repeticion"], "confianza": 3, "explicacion": "Sol#4–la4 resuelve en la y vuelve el comienzo literal (cc. 9–16 = cc. 1–8)."},
+  {"compas": 10, "tiempo": 2.5, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 2, "explicacion": "Como en el c. 2."},
+  {"compas": 13, "tiempo": 2.5, "nivel": "frase", "razones": ["cadencia", "respiracion", "repeticion"], "confianza": 2, "explicacion": "Como en el c. 5."},
+  {"compas": 15, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1, "explicacion": "Como en el c. 7; ahora acaba en la4 en vez de sol#4 y abre la modulación."},
+  {"compas": 17, "tiempo": 1, "nivel": "frase", "razones": ["repeticion", "cambio_material"], "confianza": 2, "explicacion": "El motivo inicial vuelve transportado (si♭–mi–la–sol sobre do), hacia fa mayor."},
+  {"compas": 18, "tiempo": 2.5, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 2, "explicacion": "Como en el c. 2, transportado: silencio y anacrusa do5."},
+  {"compas": 21, "tiempo": 1, "nivel": "frase", "razones": ["repeticion"], "confianza": 2, "explicacion": "Tras la llegada a la dominante de fa (c. 20), el motivo empieza otra vez y se desvía en secuencia descendente hasta la cadencia en re (c. 24)."}
+ ],
+ "comentario": "Melodía en 2/4 metida en una figuración de semicorcheas: suenan las notas dobladas de la m.d., una por corchea, sobre un bajo en blancas y corcheas. El tema son dos frases de cuatro compases (la primera, dos incisos separados por un silencio; la segunda, una secuencia de dos compases hacia la dominante); se repite y luego se transporta a fa para modular y cerrar en re. No identifico la obra."}

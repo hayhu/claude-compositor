@@ -1,0 +1,181 @@
+{
+ "pares": {
+  "L01": {
+   "maestro": "haydn-op76-2-2",
+   "lesion": "variar_celula",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L02": {
+   "maestro": "schumann-op68-26",
+   "lesion": "variar_celula",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L03": {
+   "maestro": "mozart-k379-allegro",
+   "lesion": "variar_celula",
+   "original": "B",
+   "elegido": "B",
+   "original_gana": true
+  },
+  "L04": {
+   "maestro": "mozart-k387-3",
+   "lesion": "sin_nota_repetida",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L05": {
+   "maestro": "schumann-op68-18",
+   "lesion": "sin_nota_repetida",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L06": {
+   "maestro": "haydn-op76-2-2",
+   "lesion": "sin_nota_repetida",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L07": {
+   "maestro": "mozart-k379-allegro",
+   "lesion": "pasos_a_arpegio",
+   "original": "B",
+   "elegido": "B",
+   "original_gana": true
+  },
+  "L08": {
+   "maestro": "handel-hwv370-1",
+   "lesion": "pasos_a_arpegio",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L09": {
+   "maestro": "schumann-op68-26",
+   "lesion": "pasos_a_arpegio",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L10": {
+   "maestro": "beethoven-op59-3-2",
+   "lesion": "sin_respirar",
+   "original": "B",
+   "elegido": "A",
+   "original_gana": false
+  },
+  "L11": {
+   "maestro": "schumann-op68-18",
+   "lesion": "sin_respirar",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L12": {
+   "maestro": "mozart-k379-allegro",
+   "lesion": "sin_respirar",
+   "original": "B",
+   "elegido": "A",
+   "original_gana": false
+  },
+  "L13": {
+   "maestro": "schumann-op68-18",
+   "lesion": "ritmo_igual",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L14": {
+   "maestro": "beethoven-op18-4-3",
+   "lesion": "ritmo_igual",
+   "original": "B",
+   "elegido": "B",
+   "original_gana": true
+  },
+  "L15": {
+   "maestro": "beethoven-op49-1-1",
+   "lesion": "ritmo_igual",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L16": {
+   "maestro": "mozart-k379-allegro",
+   "lesion": "cima_adelantada",
+   "original": "B",
+   "elegido": "B",
+   "original_gana": true
+  },
+  "L17": {
+   "maestro": "schumann-op68-26",
+   "lesion": "cima_adelantada",
+   "original": "B",
+   "elegido": "B",
+   "original_gana": true
+  },
+  "L18": {
+   "maestro": "beethoven-op59-3-2",
+   "lesion": "cima_adelantada",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L19": {
+   "maestro": "haydn-op76-2-2",
+   "lesion": "variar_celula_acorde",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L20": {
+   "maestro": "schumann-op68-26",
+   "lesion": "variar_celula_acorde",
+   "original": "A",
+   "elegido": "A",
+   "original_gana": true
+  },
+  "L21": {
+   "maestro": "schumann-op68-18",
+   "lesion": "variar_celula_acorde",
+   "original": "B",
+   "elegido": "B",
+   "original_gana": true
+  }
+ },
+ "por_lesion": {
+  "variar_celula": [
+   3,
+   3
+  ],
+  "sin_nota_repetida": [
+   3,
+   3
+  ],
+  "pasos_a_arpegio": [
+   3,
+   3
+  ],
+  "sin_respirar": [
+   1,
+   3
+  ],
+  "ritmo_igual": [
+   3,
+   3
+  ],
+  "cima_adelantada": [
+   3,
+   3
+  ],
+  "variar_celula_acorde": [
+   3,
+   3
+  ]
+ }
+}

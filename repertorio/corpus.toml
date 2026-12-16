@@ -1,0 +1,3468 @@
+# Corpus de estilo (H8): obras reales medidas con herramientas/perfil_estilo.py.
+#
+#     python herramientas/perfil_estilo.py corpus repertorio/corpus.toml
+#
+# Cada [[pieza]]: id, titulo, compositor, ly (ruta desde la raíz), grupos, tonalidad (la del
+# movimiento), pulso (el pulso sentido, como duración de LilyPond), melodia y bajo (nombres de
+# pentagrama: melodía = la nota más aguda de esos pentagramas; bajo = la más grave) y, si hace
+# falta, compases = "a-b" para medir solo una parte.
+#
+# Para los avisos globales (herramientas/calibrar_global.py): caracter ("lento", "moderado" o "rapido") y
+# tempo_negra (negras por minuto de una interpretación de referencia; da la duración en minutos).
+#
+# Los envoltorios de repertorio/corpus/ incluyen las fuentes de Mutopia de repertorio/fuentes/
+# (o su copia convertida con convert-ly en repertorio/corpus/fuentes-convertidas/, que se rehace
+# con `python repertorio/corpus/preparar_fuentes.py`). Ni las fuentes ni las copias van a git.
+#
+# Grupos:
+#   barroco-cantabile — movimientos lentos cantables del Barroco (Bach, Händel, Vivaldi);
+#   vivaldi-lento     — los movimientos lentos con línea solista de op. 3 (n.º 1–6, los que hay)
+#                       y de Las cuatro estaciones;
+#   dvorak-lirico     — Dvořák: op. 75, Lento del op. 96, Largo de la 9.ª.
+
+# --------------------------------------------------------------------------- barroco
+
+[[pieza]]
+id = "arioso-bach"
+caracter = "lento"
+tempo_negra = 32                    # ♪ = 63 en la partitura (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "Arioso (Sinfonía de la cantata BWV 156), arr. Franko, violonchelo y piano"
+compositor = "J. S. Bach"
+ly = "repertorio/arioso-bach-franko.ly"
+grupos = ["barroco-cantabile"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+
+[[pieza]]
+id = "bach-air"
+caracter = "lento"
+tempo_negra = 36                    # Air, ≈ 4 min con las repeticiones (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "Suite orquestal n.º 3 BWV 1068, Air"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-air.ly"
+grupos = ["barroco-cantabile"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["continuo"]
+
+[[pieza]]
+id = "bach-brandenburgo1-adagio"
+caracter = "lento"
+tempo_negra = 30                    # Adagio en 3/4, ♪ ≈ 60 (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "Concierto de Brandeburgo n.º 1 BWV 1046, II. Adagio"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-brandenburgo1-adagio.ly"
+grupos = ["barroco-cantabile"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["oboe1", "violino-piccolo"]
+bajo = ["continuo", "fagotto", "violoncello"]
+
+[[pieza]]
+id = "handel-cara-sposa"
+caracter = "lento"
+tempo_negra = 60                    # Largo, ♩ = 60 en la partitura (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "Rinaldo, aria «Cara sposa» (Largo; sin la sección Allegro)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-cara-sposa.ly"
+grupos = ["barroco-cantabile"]
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["voz"]
+bajo = ["cello"]
+compases = "1-81"
+
+[[pieza]]
+id = "vivaldi-rv356-largo"
+caracter = "lento"
+tempo_negra = 40                    # Largo (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "L'estro armonico op. 3 n.º 6 RV 356, II. Largo (original)"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-rv356-lento.ly"
+grupos = ["barroco-cantabile", "vivaldi-lento"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["viola1", "viola2"]          # el bajo calla: las violas son la voz grave
+
+[[pieza]]
+id = "vivaldi-rv356-nachez"
+caracter = "lento"
+tempo_negra = 42                    # ♩ = 40–44 en la partitura (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "RV 356, Largo, arr. Nachéz, violín y piano"
+compositor = "A. Vivaldi"
+ly = "repertorio/largo-vivaldi-nachez.ly"
+grupos = ["barroco-cantabile", "vivaldi-lento"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+
+[[pieza]]
+id = "vivaldi-invierno-largo"
+caracter = "lento"
+tempo_negra = 40                    # Largo (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "L'inverno RV 297, II. Largo"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-invierno-lento.ly"
+grupos = ["barroco-cantabile", "vivaldi-lento"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["solo"]
+bajo = ["cello"]
+
+[[pieza]]
+id = "vivaldi-rv519-largo"
+caracter = "lento"
+tempo_negra = 40                    # Largo (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "L'estro armonico op. 3 n.º 5 RV 519, II. Largo («Solo e cantabile»)"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-rv519-lento.ly"
+grupos = ["barroco-cantabile", "vivaldi-lento"]
+tonalidad = "la mayor"               # empieza en fa sostenido menor y cadencia en la mayor
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["viola1", "viola2"]          # el bajo calla
+
+# --------------------------------------------------------------------------- solo Vivaldi
+
+[[pieza]]
+id = "vivaldi-rv549-largo"
+caracter = "lento"
+tempo_negra = 50                    # Largo e spiccato (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "L'estro armonico op. 3 n.º 1 RV 549, II. Largo e spiccato"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-rv549-lento.ly"
+grupos = ["vivaldi-lento"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["violin1", "violin2"]     # los dos violines solistas
+bajo = ["cello"]
+
+[[pieza]]
+id = "vivaldi-rv578-larghetto"
+caracter = "lento"
+tempo_negra = 60                    # Larghetto (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "L'estro armonico op. 3 n.º 2 RV 578, III. Larghetto"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-rv578-lento.ly"
+grupos = ["vivaldi-lento"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["violin1", "violin2"]
+bajo = ["cello"]
+
+[[pieza]]
+id = "vivaldi-rv310-largo"
+caracter = "lento"
+tempo_negra = 50                    # Largo (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "L'estro armonico op. 3 n.º 3 RV 310, II. Largo"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-rv310-lento.ly"
+grupos = ["vivaldi-lento"]
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+
+[[pieza]]
+id = "vivaldi-primavera-largo"
+caracter = "lento"
+tempo_negra = 45                    # Largo e pianissimo (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "La primavera RV 269, II. Largo e pianissimo sempre"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-primavera-lento.ly"
+grupos = ["vivaldi-lento"]
+tonalidad = "do sostenido menor"
+pulso = "4"
+melodia = ["solo"]
+bajo = ["viola"]                     # el violonchelo calla: la viola («il cane») es el bajo
+
+[[pieza]]
+id = "vivaldi-verano-adagio"
+caracter = "lento"
+tempo_negra = 45                    # Adagio, con ráfagas de Presto (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "L'estate RV 315, II. Adagio e piano – Presto e forte"
+compositor = "A. Vivaldi"
+ly = "repertorio/corpus/vivaldi-verano-lento.ly"
+grupos = ["vivaldi-lento"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["solo"]
+bajo = ["cello"]
+
+# --------------------------------------------------------------------------- Dvořák
+
+[[pieza]]
+id = "dvorak-op75-1"
+caracter = "lento"
+tempo_negra = 100                    # Allegro moderato, ≈ 3 min 15 s (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "4 piezas románticas op. 75, n.º 1, Allegro moderato"
+compositor = "A. Dvořák"
+ly = "repertorio/corpus/dvorak-op75-1.ly"
+grupos = ["dvorak-lirico"]
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["down"]
+
+[[pieza]]
+id = "dvorak-op75-2"
+caracter = "lento"
+tempo_negra = 62                    # Allegro maestoso en 2/4, ≈ 2 min 30 s (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "4 piezas románticas op. 75, n.º 2, Allegro maestoso"
+compositor = "A. Dvořák"
+ly = "repertorio/corpus/dvorak-op75-2.ly"
+grupos = ["dvorak-lirico"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["down"]
+
+[[pieza]]
+id = "dvorak-op75-3"
+caracter = "lento"
+tempo_negra = 94                    # Allegro appassionato, ≈ 2 min (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "4 piezas románticas op. 75, n.º 3, Allegro appassionato"
+compositor = "A. Dvořák"
+ly = "repertorio/corpus/dvorak-op75-3.ly"
+grupos = ["dvorak-lirico"]
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["down"]
+
+[[pieza]]
+id = "dvorak-op75-4"
+caracter = "lento"
+tempo_negra = 45                    # Larghetto en 9/8, ≈ 4 min (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "4 piezas románticas op. 75, n.º 4, Larghetto"
+compositor = "A. Dvořák"
+ly = "repertorio/corpus/dvorak-op75-4.ly"
+grupos = ["dvorak-lirico"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["down"]
+
+[[pieza]]
+id = "dvorak-op96-lento"
+caracter = "lento"
+tempo_negra = 56                    # ♪ = 112 en la partitura (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "Cuarteto de cuerda op. 96 «Americano», II. Lento"
+compositor = "A. Dvořák"
+ly = "repertorio/corpus/dvorak-op96-lento.ly"
+grupos = ["dvorak-lirico"]
+tonalidad = "re menor"
+pulso = "4."
+melodia = ["violin1", "cello"]       # el tema pasa del violín 1 al violonchelo
+bajo = ["cello"]
+
+[[pieza]]
+id = "dvorak-sinf9-largo"
+caracter = "lento"
+tempo_negra = 42                    # Largo, ≈ 12 min (avisos globales: docs/investigacion/calibracion-h9.md)
+titulo = "Sinfonía n.º 9 op. 95 «Del Nuevo Mundo», II. Largo"
+compositor = "A. Dvořák"
+ly = "repertorio/corpus/dvorak-sinf9-largo.ly"
+grupos = ["dvorak-lirico"]
+tonalidad = "re bemol mayor"
+pulso = "4"
+# La voz más aguda de la orquesta (sin metales): corno inglés, flautas, oboe, clarinetes, violín 1.
+melodia = ["corno-ingles", "flautas", "oboe", "clarinetes", "violin1"]
+bajo = ["contrabajo", "cello", "fagotes", "trombones"]
+
+# --------------------------------------------------------------------------- rápidas y brillantes
+#
+# Anclas del tempo rápido (crítico, calibración de los avisos y escuchas a ciegas). Fuentes de
+# Mutopia en repertorio/fuentes/<carpeta>/ (dominio público, salvo Rieding: CC BY 3.0, con su
+# atribución). Los envoltorios toman un fragmento formal completo de 2–4 min cuando el
+# movimiento es largo (\recortarCompases; el comentario «Fragmento» de cada envoltorio dice
+# cuál) y fijan el tempo de la escucha (`tempo`, y en negras por minuto `tempo_negra`).
+# `tipo` es el género (tarantela, rondo, scherzo, moto-perpetuo, danza-hungara, brillante);
+# `caracter` sigue la convención de calibrar_global.py ("rapido"; la Ungarische Melodie, un
+# Allegretto a negra = 76, queda como "moderado" y no entra en ninguno de los dos grupos).
+#
+# Grupos:
+#   rapido-brillante    — todas las de esta sección;
+#   rapido-cuerda-piano — las de violín o violonchelo y piano.
+
+[[pieza]]
+id = "beethoven-kreutzer-presto"
+titulo = "Sonata para violín y piano n.º 9 op. 47 «Kreutzer», III. Presto (exposición)"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-kreutzer-presto.ly"
+grupos = ["rapido-brillante", "rapido-cuerda-piano"]
+tonalidad = "la mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "tarantela"
+tempo = "Presto, negra con puntillo = 160"
+tempo_negra = 240
+fragmento = "c. 1–174: la exposición, sin la 1.ª casilla ni la repetición"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=923 (Breitkopf & Härtel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op30-2-finale"
+titulo = "Sonata para violín y piano n.º 7 op. 30 n.º 2, IV. Finale: Allegro (hasta la reexposición)"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op30-2-finale.ly"
+grupos = ["rapido-brillante", "rapido-cuerda-piano"]
+tonalidad = "do menor"
+pulso = "2"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro, blanca = 124"
+tempo_negra = 248
+fragmento = "c. 1–165 de 328: estribillo, episodio, estribillo (c. 93) y episodio central, hasta la tercera entrada del estribillo (c. 166)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=946 (Breitkopf & Härtel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op69-scherzo"
+titulo = "Sonata para violonchelo y piano n.º 3 op. 69, II. Scherzo: Allegro molto (Scherzo – Trio – Scherzo)"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op69-scherzo.ly"
+grupos = ["rapido-brillante", "rapido-cuerda-piano"]
+tonalidad = "la menor"
+pulso = "2."
+melodia = ["cello"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "scherzo"
+tempo = "Allegro molto, blanca con puntillo = 100"
+tempo_negra = 300
+fragmento = "c. 1–305 de 519 (A 1–109, Trio 110–196, A 197–305); sin la 2.ª vuelta del Trio ni la coda"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=684 (Breitkopf & Härtel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "rieding-op35-allegro"
+titulo = "Concierto en si menor op. 35 para violín y piano, III. Allegro moderato"
+compositor = "O. Rieding"
+ly = "repertorio/corpus/rieding-op35-allegro.ly"
+grupos = ["rapido-brillante", "rapido-cuerda-piano"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "brillante"
+tempo = "Allegro moderato, negra = 120"
+tempo_negra = 120
+fragmento = "la sección final completa (92 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1781 (Bosworth, 1909; tip. Michael Fischer v. Mollard)"
+licencia = "CC BY 3.0 (atribución: Michael Fischer v. Mollard, Mutopia Project)"
+
+[[pieza]]
+id = "mozart-alla-turca"
+titulo = "Sonata para piano K. 331, III. Rondo alla turca: Allegretto"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-alla-turca.ly"
+grupos = ["rapido-brillante"]
+tonalidad = "la menor"                # el estribillo; acaba en la mayor
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegretto, negra = 126"
+tempo_negra = 126
+fragmento = "completo, con las repeticiones (216 c. desplegados)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=108 (IMSLP; tip. Rune Zedeler y Chris Sawer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-patetica-rondo"
+titulo = "Sonata para piano n.º 8 op. 13 «Patética», III. Rondo: Allegro"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-patetica-rondo.ly"
+grupos = ["rapido-brillante"]
+tonalidad = "do menor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro, blanca = 108"
+tempo_negra = 216
+fragmento = "completo (210 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=296 (Berners, 1908, ed. Winterberger; tip. Chris Sawer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op10-2-presto"
+titulo = "Sonata para piano n.º 6 op. 10 n.º 2, III. Presto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op10-2-presto.ly"
+grupos = ["rapido-brillante"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "moto-perpetuo"
+tempo = "Presto, negra = 148"
+tempo_negra = 148
+fragmento = "completo, con las repeticiones (300 c. desplegados)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=994 (Breitkopf & Härtel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op79-vivace"
+titulo = "Sonata para piano n.º 25 op. 79, III. Vivace"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op79-vivace.ly"
+grupos = ["rapido-brillante"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Vivace, negra = 138"
+tempo_negra = 138
+fragmento = "completo, con las repeticiones (133 c. desplegados)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=957 (Breitkopf & Härtel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mendelssohn-scherzo-op16-2"
+titulo = "3 Fantasías o caprichos op. 16, n.º 2, Scherzo: Presto"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/mendelssohn-scherzo-op16-2.ly"
+grupos = ["rapido-brillante"]
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "scherzo"
+tempo = "Presto, negra = 168"
+tempo_negra = 168
+fragmento = "completo (108 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1653 (IMSLP; tip. Andrew C. Norman)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-ungarische"
+titulo = "Ungarische Melodie D 817"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-ungarische.ly"
+grupos = ["rapido-brillante"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "danza-hungara"
+tempo = "Allegretto, negra = 76"
+tempo_negra = 76
+fragmento = "completo (103 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=758 (Neue Schubert-Ausgabe; tip. Felix Braun)"
+licencia = "Dominio público"
+
+# >>> corpus ampliado: sección generada por repertorio/corpus/tuberia.py (no editar a mano)
+#
+# Corpus ampliado (docs/investigacion/corpus-ampliado.md): obras y movimientos completos de
+# Mutopia, con las repeticiones desplegadas. La lista de partida, con el carácter, el tipo y el
+# tempo de cada una, está en repertorio/corpus/ampliado.toml; los envoltorios, en
+# repertorio/corpus/<id>.ly. `tempo_negra`: el metrónomo de la fuente si lo tiene y no se
+# aparta más de 1,4 veces del de ampliado.toml (una interpretación de referencia habitual); si
+# no, este (el campo `tempo` lo explica).
+#
+# Grupos: ampliado-piano, ampliado-cuerda-piano, ampliado-cuarteto, ampliado-cuerda-sola y
+# ampliado-<caracter> (lento, moderado, rapido).
+
+[[pieza]]
+id = "beethoven-op47-1"
+titulo = "Sonata para violín y piano n.º 9 op. 47 «Kreutzer», I. Adagio sostenuto – Presto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op47-1.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto, negra ≈ 264 (referencia habitual; la fuente dice negra = 32, que no se toma)"
+tempo_negra = 264
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (772 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=922 (Breitkopf and Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op30-2-1"
+titulo = "Sonata para violín y piano n.º 7 op. 30 n.º 2, I. Allegro con brio"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op30-2-1.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro con brio, negra = 138 (metrónomo de la fuente)"
+tempo_negra = 138
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (254 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=945 (Breitkopf and Hartel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op69-1"
+titulo = "Sonata para violonchelo y piano n.º 3 op. 69, I. Allegro ma non tanto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op69-1.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-moderado"]
+tonalidad = "la mayor"
+pulso = "2"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Allegro ma non tanto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "violonchelo y piano"
+fragmento = "completo, con las repeticiones desplegadas (371 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=683 (Breitkopf and Hartel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op69-3"
+titulo = "Sonata para violonchelo y piano n.º 3 op. 69, III. Adagio cantabile – Allegro vivace"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op69-3.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro vivace, negra = 164 (metrónomo de la fuente)"
+tempo_negra = 164
+instrumentacion = "violonchelo y piano"
+fragmento = "completo, con las repeticiones desplegadas (277 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=685 (Breitkopf and Hartel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op66"
+titulo = "12 Variaciones sobre «Ein Mädchen oder Weibchen» op. 66, violonchelo y piano"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op66.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-moderado"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Allegretto, negra = 78 (metrónomo de la fuente)"
+tempo_negra = 78
+instrumentacion = "violonchelo y piano"
+fragmento = "completo, sin repeticiones en la fuente (274 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1008 (Breitkopf and Hartel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k379-adagio"
+titulo = "Sonata para violín y piano K. 379, I. Adagio"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k379-adagio.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-lento"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio, negra = 50 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 50
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (82 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=571 (Schirmer, 1906, ed. H. Schradieck; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k379-allegro"
+titulo = "Sonata para violín y piano K. 379, I. Allegro"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k379-allegro.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (286 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=571 (Schirmer, 1906, ed. H. Schradieck; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k379-tema"
+titulo = "Sonata para violín y piano K. 379, II. Tema con variaciones: Andantino cantabile"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k379-tema.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Andantino cantabile, negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (241 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=571 (Schirmer, 1906, ed. H. Schradieck; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k478-1"
+titulo = "Cuarteto con piano n.º 1 K. 478, I. Allegro"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k478-1.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "cuarteto con piano"
+fragmento = "completo, con las repeticiones desplegadas (474 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=499 (Breitkopf & Haertel (1880s); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k478-2"
+titulo = "Cuarteto con piano n.º 1 K. 478, II. Andante"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k478-2.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-lento"]
+tonalidad = "si bemol mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "cuarteto con piano"
+fragmento = "completo, sin repeticiones en la fuente (149 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=499 (Breitkopf & Haertel (1880s); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k478-3"
+titulo = "Cuarteto con piano n.º 1 K. 478, III. Rondo: Allegro moderato"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k478-3.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "2"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Allegro moderato, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "cuarteto con piano"
+fragmento = "completo, sin repeticiones en la fuente (360 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=499 (Breitkopf & Haertel (1880s); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1017-1"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, I. Largo"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1017-1.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-lento"]
+tonalidad = "do menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "siciliana"
+tempo = "Largo, negra = 40 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 40
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (72 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733 (Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX; tip. Ryan Prince)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1017-2"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, II. Allegro"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1017-2.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "fuga"
+tempo = "Allegro, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (109 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733 (Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX; tip. Ryan Prince)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1017-3"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, III. Adagio"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1017-3.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-lento"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio, negra = 50 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 50
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (60 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733 (Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX; tip. Ryan Prince)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1017-4"
+titulo = "Sonata para violín y clave n.º 4 BWV 1017, IV. Allegro"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1017-4.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (236 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733 (Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX; tip. Ryan Prince)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "handel-hwv361-1"
+titulo = "Sonata para violín y bajo continuo HWV 361, I. Andante (bajo realizado)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-hwv361-1.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-lento"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (22 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=652 (Peters Edition - Editor: Hans Sitt (1850-1922); tip. Felix Hammer)"
+licencia = "CC BY-SA 2.5 (atribución: Felix Hammer, Mutopia Project)"
+
+[[pieza]]
+id = "handel-hwv361-2"
+titulo = "Sonata para violín y bajo continuo HWV 361, II. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-hwv361-2.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 126 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 126
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (52 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=652 (Peters Edition - Editor: Hans Sitt (1850-1922); tip. Felix Hammer)"
+licencia = "CC BY-SA 2.5 (atribución: Felix Hammer, Mutopia Project)"
+
+[[pieza]]
+id = "handel-hwv361-4"
+titulo = "Sonata para violín y bajo continuo HWV 361, IV. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-hwv361-4.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "la mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "giga"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (56 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=652 (Peters Edition - Editor: Hans Sitt (1850-1922); tip. Felix Hammer)"
+licencia = "CC BY-SA 2.5 (atribución: Felix Hammer, Mutopia Project)"
+
+[[pieza]]
+id = "handel-hwv370-1"
+titulo = "Sonata para violín y bajo continuo HWV 370, I. Adagio (bajo realizado)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-hwv370-1.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-lento"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio, negra = 56 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 56
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (54 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=654 (Peters Edition - Editor: Hans Sitt (1850-1922); tip. Felix Hammer)"
+licencia = "CC BY-SA 2.5 (atribución: Felix Hammer, Mutopia Project)"
+
+[[pieza]]
+id = "handel-hwv370-2"
+titulo = "Sonata para violín y bajo continuo HWV 370, II. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-hwv370-2.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 126 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 126
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (88 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=654 (Peters Edition - Editor: Hans Sitt (1850-1922); tip. Felix Hammer)"
+licencia = "CC BY-SA 2.5 (atribución: Felix Hammer, Mutopia Project)"
+
+[[pieza]]
+id = "handel-hwv370-3"
+titulo = "Sonata para violín y bajo continuo HWV 370, III. Largo (bajo realizado)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-hwv370-3.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-lento"]
+tonalidad = "fa mayor"
+pulso = "2"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Largo, negra = 46 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 46
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (44 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=654 (Peters Edition - Editor: Hans Sitt (1850-1922); tip. Felix Hammer)"
+licencia = "CC BY-SA 2.5 (atribución: Felix Hammer, Mutopia Project)"
+
+[[pieza]]
+id = "handel-hwv370-4"
+titulo = "Sonata para violín y bajo continuo HWV 370, IV. Allegro (bajo realizado)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/handel-hwv370-4.ly"
+grupos = ["ampliado-cuerda-piano", "ampliado-rapido"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "giga"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (104 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=654 (Peters Edition - Editor: Hans Sitt (1850-1922); tip. Felix Hammer)"
+licencia = "CC BY-SA 2.5 (atribución: Felix Hammer, Mutopia Project)"
+
+[[pieza]]
+id = "mendelssohn-op19-5"
+titulo = "Canciones sin palabras op. 19, n.º 5 (Piano agitato)"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/mendelssohn-op19-5.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa sostenido menor"
+pulso = "2."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "cancion-sin-palabras"
+tempo = "Piano agitato, negra = 150 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 150
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (119 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=989 (Novello, Ewer & Co., ca 1880; tip. Neil Puttock)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mendelssohn-op19-6"
+titulo = "Canciones sin palabras op. 19, n.º 6, Venetianisches Gondellied"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/mendelssohn-op19-6.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Andante sostenuto, negra = 69 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 69
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (46 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1679 (Breitkopf & Härtel, 1874-77; tip. Ryan Prince)"
+licencia = "CC BY 3.0 (atribución: Ryan Prince, Mutopia Project)"
+
+[[pieza]]
+id = "mendelssohn-op30-6"
+titulo = "Canciones sin palabras op. 30, n.º 6, Venetianisches Gondellied"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/mendelssohn-op30-6.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "fa sostenido menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Allegretto tranquillo, negra = 78 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 78
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (77 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1741 (Breitkopf & Härtel, 1874-1877; tip. Ryan Prince)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mendelssohn-op53-5"
+titulo = "Canciones sin palabras op. 53, n.º 5, Volkslied"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/mendelssohn-op53-5.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "cancion-sin-palabras"
+tempo = "Allegro con fuoco, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (83 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=592 (Breitkopf & Hartel, Leipzig; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mendelssohn-op85-1"
+titulo = "Canciones sin palabras op. 85, n.º 1"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/mendelssohn-op85-1.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "cancion-sin-palabras"
+tempo = "Andante espressivo, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (50 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1744 (Breitkopf & Härtel, 1874-1877; tip. Ryan Prince)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mendelssohn-op102-3"
+titulo = "Canciones sin palabras op. 102, n.º 3"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/mendelssohn-op102-3.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "do mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "cancion-sin-palabras"
+tempo = "Presto, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (95 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=589 (Breitkopf & Hartel, Leipzig; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schumann-op15-1"
+titulo = "Kinderszenen op. 15, n.º 1, Von fremden Ländern und Menschen"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op15-1.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 108 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 108
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (44 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=354 (Leichte Stucke, 1900; tip. Ying-Chun Liu)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schumann-op15-2"
+titulo = "Kinderszenen op. 15, n.º 2, Curiose Geschichte"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op15-2.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (40 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=355 (Leichte Stucke, 1900; tip. Ying-Chun Liu)"
+licencia = "CC BY 3.0 (atribución: Ying-Chun Liu, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op15-3"
+titulo = "Kinderszenen op. 15, n.º 3, Hasche-Mann"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op15-3.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=365 (Leichte Stucke, 1900; tip. Ying-Chun Liu)"
+licencia = "CC BY 3.0 (atribución: Ying-Chun Liu, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op15-4"
+titulo = "Kinderszenen op. 15, n.º 4, Bittendes Kind"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op15-4.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "negra = 69 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 69
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (17 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=366 (Leichte Stucke, 1900; tip. Ying-Chun Liu)"
+licencia = "CC BY 3.0 (atribución: Ying-Chun Liu, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op15-5"
+titulo = "Kinderszenen op. 15, n.º 5, Glückes genug"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op15-5.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (24 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=372 (Leichte Stucke, 1900; tip. Ying-Chun Liu)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schumann-op15-6"
+titulo = "Kinderszenen op. 15, n.º 6, Wichtige Begebenheit"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op15-6.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=374 (Leichte Stucke, 1900; tip. Ying-Chun Liu)"
+licencia = "CC BY 3.0 (atribución: Ying-Chun Liu, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op15-7"
+titulo = "Kinderszenen op. 15, n.º 7, Träumerei"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op15-7.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "negra = 100 (metrónomo de la fuente)"
+tempo_negra = 100
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=504 (Leichte Stucke, 1900; tip. Ying-Chun Liu)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schumann-op68-1"
+titulo = "Álbum para la juventud op. 68, n.º 1, Melodie"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-1.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 96 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 96
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (24 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=647 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-2"
+titulo = "Álbum para la juventud op. 68, n.º 2, Soldatenmarsch"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-2.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "marcha"
+tempo = "negra = 126 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 126
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=650 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-3"
+titulo = "Álbum para la juventud op. 68, n.º 3, Trällerliedchen"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-3.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (24 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=651 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 3.0 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-6"
+titulo = "Álbum para la juventud op. 68, n.º 6, Armes Waisenkind"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-6.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "negra ≈ 76 (referencia habitual; la fuente dice negra = 36, que no se toma)"
+tempo_negra = 76
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=687 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-7"
+titulo = "Álbum para la juventud op. 68, n.º 7, Jägerliedchen"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-7.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (56 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=691 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 3.0 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-8"
+titulo = "Álbum para la juventud op. 68, n.º 8, Wilder Reiter"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-8.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "la menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=655 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-10"
+titulo = "Álbum para la juventud op. 68, n.º 10, Fröhlicher Landmann"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-10.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (20 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=659 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-11"
+titulo = "Álbum para la juventud op. 68, n.º 11, Sicilianisch"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-11.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "siciliana"
+tempo = "negra ≈ 92 (referencia habitual; la fuente dice negra = 40, que no se toma)"
+tempo_negra = 92
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (78 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=783 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-12"
+titulo = "Álbum para la juventud op. 68, n.º 12, Knecht Ruprecht"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-12.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "negra = 126 (metrónomo de la fuente)"
+tempo_negra = 126
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (112 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=784 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-16"
+titulo = "Álbum para la juventud op. 68, n.º 16, Erster Verlust"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-16.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "negra ≈ 120 (referencia habitual; la fuente dice negra = 66, que no se toma)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=676 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-18"
+titulo = "Álbum para la juventud op. 68, n.º 18, Schnitterliedchen"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-18.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "do mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-de-caracter"
+tempo = "negra = 104 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 104
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (44 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=663 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op68-26"
+titulo = "Álbum para la juventud op. 68, n.º 26, (sin título, «* * *»)"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op68-26.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (44 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=788 (Peters; tip. Philippe Hézaine)"
+licencia = "CC BY-SA 2.5 (atribución: Philippe Hézaine, Mutopia Project)"
+
+[[pieza]]
+id = "schumann-op28-2"
+titulo = "Tres romanzas op. 28, n.º 2 (Einfach)"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/schumann-op28-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "fa sostenido mayor"
+pulso = "4."
+melodia = ["piano-med"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "romanza"
+tempo = "Einfach, negra ≈ 72 (referencia habitual; la fuente dice negra = 50, que no se toma)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (42 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=314 (Ed. Peters; tip. rune@zedeler.dk)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "grieg-op12-7"
+titulo = "Piezas líricas op. 12, n.º 7, Albumblad"
+compositor = "E. Grieg"
+ly = "repertorio/corpus/grieg-op12-7.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-lirica"
+tempo = "Allegretto e dolce, negra = 112 (metrónomo de la fuente)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (64 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2194 (G. Schirmer, Inc. 1902; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "grieg-op46-2-pf"
+titulo = "Peer Gynt, suite n.º 1 op. 46, n.º 2, La muerte de Aase (piano)"
+compositor = "E. Grieg"
+ly = "repertorio/corpus/grieg-op46-2-pf.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-lirica"
+tempo = "Andante doloroso, negra = 50 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 50
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (45 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=246 (Kunkel Brothers 1891 - Kunkel's Musical Review, May 1893; tip. Deborah Lowrey)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "grieg-op46-4-pf"
+titulo = "Peer Gynt, suite n.º 1 op. 46, n.º 4, En la gruta del rey de la montaña (piano)"
+compositor = "E. Grieg"
+ly = "repertorio/corpus/grieg-op46-4-pf.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "marcha"
+tempo = "Alla marcia e molto marcato, negra = 138 (metrónomo de la fuente)"
+tempo_negra = 138
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (89 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1888 (The University Society, 1918; tip. Coyau)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "grieg-op54-3"
+titulo = "Piezas líricas op. 54, n.º 3, Troldtog"
+compositor = "E. Grieg"
+ly = "repertorio/corpus/grieg-op54-3.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-lirica"
+tempo = "Allegro moderato, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (194 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2014 (C.F. Peters, n.d.(ca.1891); tip. Anonymous)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "grieg-op65-6"
+titulo = "Piezas líricas op. 65, n.º 6, Día de bodas en Troldhaugen"
+compositor = "E. Grieg"
+ly = "repertorio/corpus/grieg-op65-6.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "marcha"
+tempo = "Tempo di marcia un poco vivace, negra = 90 (metrónomo de la fuente)"
+tempo_negra = 90
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (211 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=781 (Schirmer, 1903; tip. David Whipple)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "grieg-op73-7"
+titulo = "Piezas líricas op. 73, n.º 7, Lualåt"
+compositor = "E. Grieg"
+ly = "repertorio/corpus/grieg-op73-7.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "sol menor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "pieza-lirica"
+tempo = "negra = 108 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 108
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (126 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1628 (C.F. Peters, 1907; tip. Ted Stanion)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chaikovski-op37-1"
+titulo = "Las estaciones op. 37a, n.º 1, Enero: Junto al fuego"
+compositor = "P. I. Chaikovski"
+ly = "repertorio/corpus/chaikovski-op37-1.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Moderato semplice, ma espressivo, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (103 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1171 (Rob. Forberg, Leipzig; tip. Till Rettig)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chaikovski-op37-2"
+titulo = "Las estaciones op. 37a, n.º 2, Febrero: Carnaval"
+compositor = "P. I. Chaikovski"
+ly = "repertorio/corpus/chaikovski-op37-2.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "pieza-de-caracter"
+tempo = "Allegro giusto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (181 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1398 (Rob. Forberg, Leipzig; tip. Till Rettig)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chaikovski-op37-8"
+titulo = "Las estaciones op. 37a, n.º 8, Agosto: La siega"
+compositor = "P. I. Chaikovski"
+ly = "repertorio/corpus/chaikovski-op37-8.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "si menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "scherzo"
+tempo = "Allegro vivace, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (198 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=803 (Rob. Forberg, Leipzig; tip. Till Rettig)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chaikovski-op39-1"
+titulo = "Álbum para la juventud op. 39, n.º 1, Oración de la mañana"
+compositor = "P. I. Chaikovski"
+ly = "repertorio/corpus/chaikovski-op39-1.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "coral"
+tempo = "Andante, negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (24 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2032 (Schirmer, 1904; tip. Rem Zolotykh)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chaikovski-op39-5"
+titulo = "Álbum para la juventud op. 39, n.º 5, Marcha de los soldados de madera"
+compositor = "P. I. Chaikovski"
+ly = "repertorio/corpus/chaikovski-op39-5.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "marcha"
+tempo = "Moderato, negra = 140 (metrónomo de la fuente)"
+tempo_negra = 140
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1806 (Schirmer, 1904; tip. Anonymous)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chaikovski-op39-16"
+titulo = "Álbum para la juventud op. 39, n.º 16, Vieja canción francesa"
+compositor = "P. I. Chaikovski"
+ly = "repertorio/corpus/chaikovski-op39-16.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "pieza-de-caracter"
+tempo = "Moderato, negra = 88 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 88
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2080 (Schirmer, 1904; tip. David McNamara)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chaikovski-op59"
+titulo = "Dumka op. 59"
+compositor = "P. I. Chaikovski"
+ly = "repertorio/corpus/chaikovski-op59.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "dumka"
+tempo = "Andantino cantabile, negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (137 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=341 (Unknown; tip. Vassily Checkin)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op6-1"
+titulo = "Mazurca op. 6, n.º 1"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op6-1.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "fa sostenido menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "mazurca"
+tempo = "Mazurka, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (112 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1687 (G. Schirmer, 1894; tip. Ryan Prince)"
+licencia = "CC BY 3.0 (atribución: Ryan Prince, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op33-1"
+titulo = "Mazurca op. 33, n.º 1"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op33-1.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "sol sostenido menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "mazurca"
+tempo = "Mesto, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1682 (G. Schirmer, 1894; tip. Ryan Prince)"
+licencia = "CC BY 3.0 (atribución: Ryan Prince, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op9-1"
+titulo = "Nocturno op. 9, n.º 1"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op9-1.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "si bemol menor"
+pulso = "2."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Larghetto, negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (85 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=582 (Schirmer, 1915, Ed. R. Joseffy; tip. Benjamin D. Esham)"
+licencia = "CC BY-SA 2.5 (atribución: Benjamin D. Esham, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op9-2"
+titulo = "Nocturno op. 9, n.º 2"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op9-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "mi bemol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Andante, corchea = 132 (metrónomo de la fuente)"
+tempo_negra = 66
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (33 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590 (G. Schirmer, New York, 1881; tip. Renato Biolcati Rinaldi)"
+licencia = "CC BY-SA 3.0 (atribución: Renato Biolcati Rinaldi, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op27-2"
+titulo = "Nocturno op. 27, n.º 2"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op27-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "re bemol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Lento sostenuto, negra ≈ 50 (referencia habitual; la fuente dice negra = 75, que no se toma)"
+tempo_negra = 50
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (77 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=486 (Debussy, 1915; tip. Keith OHara)"
+licencia = "CC BY-SA 3.0 (atribución: Keith OHara, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op72-1"
+titulo = "Nocturno op. 72, n.º 1"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op72-1.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "nocturno"
+tempo = "Andante, negra = 69 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 69
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (57 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=509 (Schirmer, 1915; tip. Benjamin D. Esham)"
+licencia = "CC BY-SA 4.0 (atribución: Benjamin D. Esham, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op28-3"
+titulo = "Preludio op. 28, n.º 3"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-3.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "preludio"
+tempo = "Vivace, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (33 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2159 (CFEO, http://www.chopinonline.ac.uk/cfeo/browse/pageview/71890/; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op28-4"
+titulo = "Preludio op. 28, n.º 4"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-4.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "mi menor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "preludio"
+tempo = "Largo, negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (25 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=468 (Peters, 1879; tip. Magnus Lewis-Smith)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op28-6"
+titulo = "Preludio op. 28, n.º 6"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-6.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "preludio"
+tempo = "Lento assai, negra = 66 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 66
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (26 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=469 (Edition Peters; tip. Magnus Lewis-Smith)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op28-7"
+titulo = "Preludio op. 28, n.º 7"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-7.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "mazurca"
+tempo = "Andantino, negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (16 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=470 (Edition Peters; tip. Magnus Lewis-Smith)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op28-15"
+titulo = "Preludio op. 28, n.º 15"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-15.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "re bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "preludio"
+tempo = "Sostenuto, negra = 66 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 66
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (89 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=471 (Edition Peters; tip. Magnus Lewis-Smith)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op28-16"
+titulo = "Preludio op. 28, n.º 16"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-16.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "si bemol menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "preludio"
+tempo = "Presto con fuoco, negra ≈ 216 (referencia habitual; la fuente dice negra = 120, que no se toma)"
+tempo_negra = 216
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (46 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2176 (CFEO, http://www.chopinonline.ac.uk/cfeo/browse/pageview/73657/; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op28-20"
+titulo = "Preludio op. 28, n.º 20"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-20.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "preludio"
+tempo = "Largo, negra = 42 (metrónomo de la fuente)"
+tempo_negra = 42
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (13 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=472 (Edition Peters; tip. Magnus Lewis-Smith)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op28-24"
+titulo = "Preludio op. 28, n.º 24"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op28-24.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "re menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "preludio"
+tempo = "Allegro appassionato, negra con puntillo = 80 (metrónomo de la fuente)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (77 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2221 (CFEO, http://www.chopinonline.ac.uk/cfeo/browse/pageview/73672/; tip. Knute Snortum)"
+licencia = "CC BY-SA 4.0 (atribución: Knute Snortum, Mutopia Project)"
+
+[[pieza]]
+id = "chopin-op64-1"
+titulo = "Vals op. 64, n.º 1 («del minuto»)"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op64-1.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "re bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "vals"
+tempo = "Molto vivace, negra = 216 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 216
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (140 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=483 (Edition Peters; tip. Magnus Lewis-Smith)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op69-2"
+titulo = "Vals op. 69, n.º 2"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op69-2.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "si menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "vals"
+tempo = "Moderato, negra = 152 (metrónomo de la fuente)"
+tempo_negra = 152
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (176 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=511 (Peters, Herrmann Scholtz, 1900a; tip. Roland Goretzki)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op66"
+titulo = "Fantasía-impromptu op. 66"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op66.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "do sostenido menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "impromptu"
+tempo = "Allegro agitato, blanca = 84 (metrónomo de la fuente)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (138 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1693 (Herrmann Scholtz (1845-1918); tip. Guy D. Lederfein)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "chopin-op10-12"
+titulo = "Estudio op. 10, n.º 12 («Revolucionario»)"
+compositor = "F. Chopin"
+ly = "repertorio/corpus/chopin-op10-12.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "estudio"
+tempo = "Allegro con fuoco, negra = 160 (metrónomo de la fuente)"
+tempo_negra = 160
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (84 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=743 (Peters, Herrmann Scholtz, 1900b; tip. Roland Goretzki)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d780-3"
+titulo = "Momento musical op. 94 (D 780), n.º 3"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d780-3.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "fa menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "danza"
+tempo = "Allegro moderato, negra = 80 (metrónomo de la fuente)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (78 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1023 (Sauer & Leidersdorf, Wien, 1827; tip. Claude Chaudron)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d899-1"
+titulo = "Impromptu op. 90 (D 899), n.º 1"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d899-1.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegro molto moderato, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (204 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1192 (Breitkopf & Härtel, 1888; tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d899-2"
+titulo = "Impromptu op. 90 (D 899), n.º 2"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d899-2.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "impromptu"
+tempo = "Allegro, negra = 176 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 176
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (283 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1551 (Breitkopf & Härtel, 1888; tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d899-3"
+titulo = "Impromptu op. 90 (D 899), n.º 3"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d899-3.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "sol bemol mayor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "impromptu"
+tempo = "Andante, negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (86 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1193 (Breitkopf & Härtel, 1888; tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d899-4"
+titulo = "Impromptu op. 90 (D 899), n.º 4"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d899-4.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegretto, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (313 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1552 (Breitkopf & Härtel, 1888; tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d935-1"
+titulo = "Impromptu op. 142 (D 935), n.º 1"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d935-1.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "fa menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegro moderato, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (249 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1194 (Breitkopf & Härtel, 1888; tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d935-2"
+titulo = "Impromptu op. 142 (D 935), n.º 2"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d935-2.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "impromptu"
+tempo = "Allegretto, negra = 96 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 96
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (238 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1195 (Breitkopf & Härtel, 1888; tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d935-3"
+titulo = "Impromptu op. 142 (D 935), n.º 3"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d935-3.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "si bemol mayor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Andante, negra = 80 (metrónomo de la fuente)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (216 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1721 (Breitkopf & Härtel, 1888; tip. Simon Otten)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d935-4"
+titulo = "Impromptu op. 142 (D 935), n.º 4"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d935-4.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "impromptu"
+tempo = "Allegro scherzando, corchea = 190 (metrónomo de la fuente)"
+tempo_negra = 95
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (545 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1689 (Breitkopf & Härtel, 1888; tip. Simon Otten)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-woo59"
+titulo = "Bagatela WoO 59 «Para Elisa»"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-woo59.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "bagatela"
+tempo = "Poco moto, negra = 72 (metrónomo de la fuente)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (124 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931 (Breitkopf & Härtel, 1888; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op2-1-1"
+titulo = "Sonata para piano n.º 1 op. 2 n.º 1, I. Allegro"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op2-1-1.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 190 (metrónomo de la fuente)"
+tempo_negra = 190
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (200 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1211 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op2-1-3"
+titulo = "Sonata para piano n.º 1 op. 2 n.º 1, III. Menuetto: Allegretto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op2-1-3.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "fa menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto, negra = 168 (metrónomo de la fuente)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (187 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1276 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op2-1-4"
+titulo = "Sonata para piano n.º 1 op. 2 n.º 1, IV. Prestissimo"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op2-1-4.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Prestissimo, negra = 180 (metrónomo de la fuente)"
+tempo_negra = 180
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (391 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1277 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op10-2-1"
+titulo = "Sonata para piano n.º 6 op. 10 n.º 2, I. Allegro"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op10-2-1.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra ≈ 152 (referencia habitual; la fuente dice negra = 96, que no se toma)"
+tempo_negra = 152
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (405 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=992 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op13-2"
+titulo = "Sonata para piano n.º 8 op. 13 «Patética», II. Adagio cantabile"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op13-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "la bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio cantabile, negra = 36 (metrónomo de la fuente)"
+tempo_negra = 36
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (73 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295 (Berners, 1908 (edited by A. Winterberger); Peters, 1910; tip. Chris Sawer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op49-1-1"
+titulo = "Sonata para piano n.º 19 op. 49 n.º 1, I. Andante"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op49-1-1.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante, negra ≈ 60 (referencia habitual; la fuente dice negra = 98, que no se toma)"
+tempo_negra = 60
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (143 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=912 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op49-1-2"
+titulo = "Sonata para piano n.º 19 op. 49 n.º 1, II. Rondo: Allegro"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op49-1-2.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro, negra = 124 (metrónomo de la fuente)"
+tempo_negra = 124
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (164 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=913 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op49-2-2"
+titulo = "Sonata para piano n.º 20 op. 49 n.º 2, II. Tempo di Menuetto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op49-2-2.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Tempo di Menuetto, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (120 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=777 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op57-3"
+titulo = "Sonata para piano n.º 23 op. 57 «Appassionata», III. Allegro ma non troppo – Presto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op57-3.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "fa menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro ma non troppo, negra = 134 (metrónomo de la fuente)"
+tempo_negra = 134
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (569 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=937 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op79-1"
+titulo = "Sonata para piano n.º 25 op. 79, I. Presto alla tedesca"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op79-1.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "danza-alemana"
+tempo = "Presto alla tedesca, blanca = 124 (metrónomo de la fuente)"
+tempo_negra = 248
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (372 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=955 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op79-2"
+titulo = "Sonata para piano n.º 25 op. 79, II. Andante"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op79-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Andante, negra = 72 (metrónomo de la fuente)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (34 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=956 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op90-2"
+titulo = "Sonata para piano n.º 27 op. 90, II. Nicht zu geschwind und sehr singbar vorgetragen"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op90-2.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Nicht zu geschwind, negra = 72 (metrónomo de la fuente)"
+tempo_negra = 72
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (290 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=909 (Breitkopf & Härtel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op129"
+titulo = "Rondo a capriccio op. 129 «La furia por el penique perdido»"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op129.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro vivace, negra = 152 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 152
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (473 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=498 (Augener's Edition; tip. Magnus Lewis-Smith)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op31-2-2"
+titulo = "Sonata para piano n.º 17 op. 31 n.º 2 «La tempestad», II. Adagio"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op31-2-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Adagio, negra = 40 (metrónomo de la fuente)"
+tempo_negra = 40
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (103 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1510 (Breitkopf & Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k331-tema"
+titulo = "Sonata para piano K. 331, I. Tema: Andante grazioso"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k331-tema.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "la mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "variaciones"
+tempo = "Andante grazioso, negra = 69 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 69
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (36 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=614 (Breitkopf & Hartel, Leipzig; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k331-menuetto"
+titulo = "Sonata para piano K. 331, II. Menuetto"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k331-menuetto.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Menuetto, negra = 126 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 126
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (248 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=613 (Breitkopf & Hartel, Leipzig; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k545-1"
+titulo = "Sonata para piano K. 545, I. Allegro"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k545-1.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "do mayor"   # (sin deducir: revisar)
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (146 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=998 (IMSLP; tip. Alejandro Sierra)"
+licencia = "CC BY-SA 3.0 (atribución: Alejandro Sierra, Mutopia Project)"
+
+[[pieza]]
+id = "mozart-k545-2"
+titulo = "Sonata para piano K. 545, II. Andante"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k545-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante, negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (106 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1007 (IMSLP; tip. Alejandro Sierra)"
+licencia = "CC BY-SA 3.0 (atribución: Alejandro Sierra, Mutopia Project)"
+
+[[pieza]]
+id = "mozart-k545-3"
+titulo = "Sonata para piano K. 545, III. Rondo: Allegretto"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k545-3.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "do mayor"   # (sin deducir: revisar)
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "rondo"
+tempo = "Allegretto, negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (81 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1027 (IMSLP; tip. Alejandro Sierra)"
+licencia = "CC BY-SA 3.0 (atribución: Alejandro Sierra, Mutopia Project)"
+
+[[pieza]]
+id = "mozart-k457-1"
+titulo = "Sonata para piano K. 457, I. Molto allegro"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k457-1.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Molto allegro, blanca = 84 (metrónomo de la fuente)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (352 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=356 (Schirmer, 1918, and Breitkopf & Härtel, 1878; tip. Will Oram)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k457-3"
+titulo = "Sonata para piano K. 457, III. Allegro assai"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k457-3.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro assai, negra ≈ 200 (referencia habitual; la fuente dice negra = 132, que no se toma)"
+tempo_negra = 200
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (319 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=358 (Schirmer, 1918, and Breitkopf & Härtel, 1878; tip. Will Oram)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k397"
+titulo = "Fantasía en re menor K. 397"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k397.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "re menor"
+pulso = "2"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "fantasia"
+tempo = "Andante – Adagio – Allegretto, negra ≈ 56 (referencia habitual; la fuente dice negra = 80, que no se toma)"
+tempo_negra = 56
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (119 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2034 ('Mozart Album: Zongorára' Budapest: Zeneműkiadó Vállalat, 1951; tip. Andrés Necochea)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-hobxvi27-1"
+titulo = "Sonata para piano Hob. XVI:27, I. Allegro con brio"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-hobxvi27-1.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro con brio, negra = 160 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 160
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (200 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=185 (C. F. Peters, 1880s; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-hobxvi27-2"
+titulo = "Sonata para piano Hob. XVI:27, II. Menuetto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-hobxvi27-2.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Menuetto, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones y el da capo desplegados (174 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=186 (C. F. Peters, 1880s; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-hobxvi27-3"
+titulo = "Sonata para piano Hob. XVI:27, III. Presto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-hobxvi27-3.ly"
+grupos = ["ampliado-piano", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (224 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=187 (C. F. Peters, 1880s; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "brahms-op39-15"
+titulo = "Valses op. 39, n.º 15"
+compositor = "J. Brahms"
+ly = "repertorio/corpus/brahms-op39-15.ly"
+grupos = ["ampliado-piano", "ampliado-moderado"]
+tonalidad = "la bemol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "vals"
+tempo = "negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (44 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=794 (Ed. R. Joseffy; tip. Brian D. Rude)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "brahms-op118-2"
+titulo = "Seis piezas op. 118, n.º 2, Intermezzo"
+compositor = "J. Brahms"
+ly = "repertorio/corpus/brahms-op118-2.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "intermezzo"
+tempo = "Andante teneramente, negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (124 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=535 (N. Simrock, 1892; tip. Aron Fay)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "field-nocturno-h37"
+titulo = "Nocturno H. 37"
+compositor = "J. Field"
+ly = "repertorio/corpus/field-nocturno-h37.ly"
+grupos = ["ampliado-piano", "ampliado-lento"]
+tonalidad = "si bemol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "nocturno"
+tempo = "negra = 66 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 66
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (43 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2137 (Neue Musik-Zeitung, 1889; tip. Alex Schreiber)"
+licencia = "CC BY-SA 4.0 (atribución: Alex Schreiber, Mutopia Project)"
+
+[[pieza]]
+id = "beethoven-op18-4-1"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, I. Allegro ma non tanto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op18-4-1.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro ma non tanto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (296 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=790 (Breitkopf and Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op18-4-2"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, II. Andante scherzoso quasi Allegretto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op18-4-2.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "do mayor"
+pulso = "4."
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "scherzo"
+tempo = "Andante scherzoso quasi Allegretto, negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (343 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=791 (Breitkopf and Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op18-4-3"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, III. Menuetto: Allegretto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op18-4-3.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto, negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (218 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=792 (Breitkopf and Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op18-4-4"
+titulo = "Cuarteto de cuerda op. 18 n.º 4, IV. Allegro – Prestissimo"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op18-4-4.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro, negra ≈ 252 (referencia habitual; la fuente dice negra = 324, que no se toma)"
+tempo_negra = 252
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (279 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=793 (Breitkopf and Hartel (1862-1865); tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "beethoven-op59-3-2"
+titulo = "Cuarteto de cuerda op. 59 n.º 3, II. Andante con moto quasi Allegretto"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/beethoven-op59-3-2.ly"
+grupos = ["ampliado-cuarteto", "ampliado-lento"]
+tonalidad = "la menor"
+pulso = "4."
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante con moto quasi Allegretto, negra = 68 (metrónomo de la fuente)"
+tempo_negra = 68
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (224 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1041 (Breitkopf and Hartel; tip. Stelios Samelis)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k387-1"
+titulo = "Cuarteto de cuerda K. 387, I. Allegro vivace assai"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k387-1.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro vivace assai, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (340 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=245 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k387-2"
+titulo = "Cuarteto de cuerda K. 387, II. Menuetto: Allegretto"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k387-2.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones y el da capo desplegados (387 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=245 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k387-3"
+titulo = "Cuarteto de cuerda K. 387, III. Andante cantabile"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k387-3.ly"
+grupos = ["ampliado-cuarteto", "ampliado-lento"]
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante cantabile, negra = 56 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 56
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, sin repeticiones en la fuente (106 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=245 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k387-4"
+titulo = "Cuarteto de cuerda K. 387, IV. Molto allegro"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k387-4.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "fuga"
+tempo = "Molto allegro, negra = 264 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 264
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (565 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=245 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k421-1"
+titulo = "Cuarteto de cuerda K. 421, I. Allegro moderato"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k421-1.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Allegro moderato, negra = 104 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 104
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (229 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=273 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k421-2"
+titulo = "Cuarteto de cuerda K. 421, II. Andante"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k421-2.ly"
+grupos = ["ampliado-cuarteto", "ampliado-lento"]
+tonalidad = "fa mayor"
+pulso = "4."
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "sonata"
+tempo = "Andante, negra = 56 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 56
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (112 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=273 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k421-3"
+titulo = "Cuarteto de cuerda K. 421, III. Menuetto: Allegretto"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k421-3.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones y el da capo desplegados (165 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=273 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k421-4"
+titulo = "Cuarteto de cuerda K. 421, IV. Allegretto ma non troppo"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k421-4.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "re menor"
+pulso = "4."
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "variaciones"
+tempo = "Allegretto ma non troppo, negra = 92 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 92
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (254 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=273 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-2-1"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», I. Allegro"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-2-1.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (292 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=384 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-2-2"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», II. Andante o più tosto allegretto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-2-2.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "re mayor"
+pulso = "4."
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "sonata"
+tempo = "Andante o più tosto allegretto, negra = 88 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 88
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (81 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=384 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-2-3"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», III. Menuetto: Allegro ma non troppo"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-2-3.ly"
+grupos = ["ampliado-cuarteto", "ampliado-moderado"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro ma non troppo, negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones y el da capo desplegados (195 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=384 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-2-4"
+titulo = "Cuarteto de cuerda op. 76 n.º 2 «Quintas», IV. Finale: Vivace assai"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-2-4.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Vivace assai, negra = 152 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 152
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (287 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=384 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-3-1"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», I. Allegro"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-3-1.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (245 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=385 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-3-2"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», II. Poco adagio, cantabile"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-3-2.ly"
+grupos = ["ampliado-cuarteto", "ampliado-lento"]
+tonalidad = "sol mayor"
+pulso = "2"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "variaciones"
+tempo = "Poco adagio, cantabile, negra = 54 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 54
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, sin repeticiones en la fuente (104 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=385 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-3-3"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», III. Menuetto: Allegro"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-3-3.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "do mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "minueto"
+tempo = "Allegro, negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones y el da capo desplegados (256 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=385 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "haydn-op76-3-4"
+titulo = "Cuarteto de cuerda op. 76 n.º 3 «Emperador», IV. Finale: Presto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/haydn-op76-3-4.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto, negra = 280 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 280
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (260 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=385 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "schubert-d703"
+titulo = "Cuarteto de cuerda n.º 12 D 703 «Quartettsatz»"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/schubert-d703.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "do menor"
+pulso = "4."
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro assai, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (455 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1196 (Breitkopf & Härtel, 1894; tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "mozart-k525-1"
+titulo = "Eine kleine Nachtmusik K. 525, I. Allegro"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/mozart-k525-1.ly"
+grupos = ["ampliado-cuarteto", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Allegro, negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (192 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=900 (http://www.imslp.org/; tip. Anonymous)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1007-1"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Prélude"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1007-1.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "preludio"
+tempo = "negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "violonchelo solo"
+fragmento = "completo, sin repeticiones en la fuente (42 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517 (Schirmer, 1916; tip. Andreas Scherer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1007-2"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Allemande"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1007-2.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "2"
+melodia = ["cello"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "alemanda"
+tempo = "negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "violonchelo solo"
+fragmento = "completo, con las repeticiones desplegadas (64 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517 (Schirmer, 1916; tip. Andreas Scherer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1007-3"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Courante"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1007-3.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "corrente"
+tempo = "negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "violonchelo solo"
+fragmento = "completo, con las repeticiones desplegadas (84 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517 (Schirmer, 1916; tip. Andreas Scherer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1007-4"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Sarabande"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1007-4.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-lento"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "zarabanda"
+tempo = "negra = 54 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 54
+instrumentacion = "violonchelo solo"
+fragmento = "completo, con las repeticiones desplegadas (32 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517 (Schirmer, 1916; tip. Andreas Scherer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1007-5"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Menuet I"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1007-5.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "violonchelo solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517 (Schirmer, 1916; tip. Andreas Scherer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1007-6"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Menuet II"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1007-6.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-moderado"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["cello"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "violonchelo solo"
+fragmento = "completo, con las repeticiones desplegadas (48 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517 (Schirmer, 1916; tip. Andreas Scherer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1007-7"
+titulo = "Suite para violonchelo n.º 1 BWV 1007, Gigue"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1007-7.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-rapido"]
+tonalidad = "sol mayor"
+pulso = "4."
+melodia = ["cello"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "giga"
+tempo = "negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "violonchelo solo"
+fragmento = "completo, con las repeticiones desplegadas (68 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517 (Schirmer, 1916; tip. Andreas Scherer)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "bach-bwv1004-alemanda"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Allemanda"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1004-alemanda.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-moderado"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "moderado"
+tipo = "alemanda"
+tempo = "negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (67 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1423 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1004-zarabanda"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Sarabanda"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1004-zarabanda.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-lento"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "lento"
+tipo = "zarabanda"
+tempo = "negra = 50 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 50
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (52 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1427 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Benjamin D. Esham)"
+licencia = "CC BY-SA 3.0 (atribución: Benjamin D. Esham, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1004-giga"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Giga"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1004-giga.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-rapido"]
+tonalidad = "re menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "rapido"
+tipo = "giga"
+tempo = "negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1428 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Benjamin D. Esham)"
+licencia = "CC BY-SA 3.0 (atribución: Benjamin D. Esham, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1004-chacona"
+titulo = "Partita para violín solo n.º 2 BWV 1004, Ciaccona"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1004-chacona.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-moderado"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "moderado"
+tipo = "chacona"
+tempo = "negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "violín solo"
+fragmento = "completo, sin repeticiones en la fuente (256 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1426 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1006-preludio"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Preludio"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1006-preludio.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-rapido"]
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "rapido"
+tipo = "preludio"
+tempo = "negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "violín solo"
+fragmento = "completo, sin repeticiones en la fuente (138 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1469 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1006-loure"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Loure"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1006-loure.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-lento"]
+tonalidad = "mi mayor"
+pulso = "2."
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "lento"
+tipo = "loure"
+tempo = "negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (51 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1470 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1006-gavota"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Gavotte en rondeau"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1006-gavota.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-moderado"]
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "moderado"
+tipo = "gavota"
+tempo = "negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (110 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1471 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1006-giga"
+titulo = "Partita para violín solo n.º 3 BWV 1006, Gigue"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1006-giga.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-rapido"]
+tonalidad = "mi mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "rapido"
+tipo = "giga"
+tempo = "negra = 168 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 168
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (67 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1475 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1001-siciliano"
+titulo = "Sonata para violín solo n.º 1 BWV 1001, Siciliana"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1001-siciliano.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-lento"]
+tonalidad = "si bemol mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "lento"
+tipo = "siciliana"
+tempo = "negra = 52 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 52
+instrumentacion = "violín solo"
+fragmento = "completo, sin repeticiones en la fuente (20 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1448 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+[[pieza]]
+id = "bach-bwv1001-presto"
+titulo = "Sonata para violín solo n.º 1 BWV 1001, Presto"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/bach-bwv1001-presto.ly"
+grupos = ["ampliado-cuerda-sola", "ampliado-rapido"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["violin"]
+caracter = "rapido"
+tipo = "sonata"
+tempo = "Presto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "violín solo"
+fragmento = "completo, con las repeticiones desplegadas (272 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1439 (Bach-Gesellschaft Edition 1879 Band 27.1; tip. Hajo Dezelski)"
+licencia = "CC BY-SA 3.0 (atribución: Hajo Dezelski, Mutopia Project)"
+
+# <<< fin del corpus ampliado

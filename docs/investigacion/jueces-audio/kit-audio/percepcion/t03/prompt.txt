@@ -1,0 +1,3 @@
+Escucha los dos audios, @s1.mp3 y @s2.mp3 . ¿Son la misma melodía nota por nota («igual») o hay alguna nota distinta («distinto»)?
+
+Responde solo con una línea JSON: {"respuesta": "<una de las opciones>", "como_lo_sabes": "<una frase>", "pude_oir_el_audio": true|false}. Si no puedes oír el audio de verdad, dilo con pude_oir_el_audio = false y no adivines.

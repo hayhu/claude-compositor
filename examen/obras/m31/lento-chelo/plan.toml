@@ -1,0 +1,256 @@
+# Plan · Nocturno en re menor («Sombras junto al fuego») · examen m31, encargo lento-chelo
+# m31 = m29 con la norma del maestro en lo lento (docs/investigacion/repeticion-frente-a-maestros.md): en el regreso,
+# cabeza literal y continuación recompuesta sobre el acompañamiento de A; ecos de compás. El resto, como m29.
+# Validar:  python herramientas/validar_plan.py examen/obras/m31/lento-chelo/plan.toml
+
+[obra]
+titulo = "Nocturno en re menor"
+slug = "lento-chelo"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "nocturno"
+tonalidad = "re menor"
+compas = "6/8"
+tempo = 50
+unidad_tempo = "4."
+anacrusa = false
+duracion_min = 1.76
+compases_totales = 44                # 1,76 min × 50 ÷ 2 = 44 (forma.compases); el encargo pide 36–44
+recurso_firma = "Hemiolia en todas las cadencias principales (c. 17, 26 y 38): el compás de 6/8 se reagrupa en tres negras; la figura del piano sigue en corcheas, agrupadas de dos en dos"
+modo = "autonomo"
+version_metodo = 2                   # m31 (m29: método 2.4 + P1–P5, con la norma del maestro en el regreso)
+nota_metodo = "m31"
+
+[concepto]
+imagen = "Danza de sombras a la luz de una hoguera"
+narrativa = """
+El fuego está bajo y las sombras se mecen en la pared (A): el violonchelo canta una oración de 8 compases que
+sube desde el La y se para en la dominante; el consecuente vuelve a empezar igual, sobre la misma figura del
+piano, y se desvía a la cima guardada y a la primera hemiolia. En B (fa mayor) las sombras bailan: el piano canta
+con anacrusa de puntillo y el violonchelo le contesta miembro a miembro; luego se cambian los papeles. Al cerrar
+en fa, la luz se tuerce a fa menor (el La♭): ese La♭ es el Sol♯ que abre la puerta del regreso. El tema vuelve en
+la tónica, con la figura y el bajo de A: la cabeza es la misma, pero a los dos compases toma otro camino (la
+cabeza en la subdominante, sobre el pedal de Re, y el giro que se secuencia un grado arriba) y sube hasta la
+llamarada (Mi♭5 sobre la napolitana, con todo el piano abierto), que cae a Re5. Las brasas: la cabeza del tema
+sobre el pedal de Re y un plagal.
+"""
+recurso_firma_detalle = "La hemiolia reagrupa el compás de cadencia en 3/4 dentro del 6/8; es la figura propia de la cadencia (P3) y la figura del piano llega a ella reagrupándose, sin pasar a blancas (P1)"
+promesa = "El Sol♯ (♯4̂): voz interior del piano en la introducción (c. 2, 7.ª disminuida sobre el pedal de Re, sin resolver a la dominante); en B se oye como La♭, la luz de fa mayor que se apaga en fa menor (c. 27), y se reescribe Sol♯ para abrir la puerta del regreso (c. 28 → La del c. 29, y el violonchelo La♭3–Sol♯3–La3); en la coda, el semitono Sol♯–La de la voz interior sobre el pedal de tónica, por fin en reposo (tema.promesa)"
+linea_fondo = "Fa4 (3̂) prolongado en la presentación (c. 3–6); la continuación sube por grados la nota meta (Sol4, La4, Si♭4, c. 7–9) y se para en Mi4 (2̂) en la semicadencia frigia (c. 10); en el consecuente, la cima Do5 guardada (c. 15), su eco un grado más abajo (Si♭4, c. 16) y la bajada Sol–Fa–Mi–Re hasta la CAP (c. 17–18); en B, Do (5̂ de fa) y Fa; en A′ la cabeza vuelve a Fa4 (c. 31–32), su secuencia en iv llega ya a Si♭4 (c. 33), el giro sube a Do5 (c. 35) y la continuación La–Si♭–Do (c. 36) lleva a la cima Mi♭5 (c. 37), que cae a Re5: un peldaño por encima de la cima del tema (Do5); en la coda, Fa4–Mi4–Re4, el 2̂–1̂ guardado (mel.linea-fondo, mel.cima)"
+
+[motivo]
+descripcion = "Idea germinal de 2 c.: el La3 que sube una 4.ª y una 3.ª (La–Re–Fa, la tríada de i deletreada una sola vez: el nombre del tema), el Fa4 se queda y cruza la barra, y gira Fa–Mi–Re hasta el Mi4 tenido (2̂, abre hacia V). Su versión en dominante (La–Do♯–Sol, con la 5.ª disminuida Do♯–Sol) gira a Fa. Célula de la continuación: corchea con puntillo, semicorchea y corchea que suben por grados (Fa–Sol–La, c. 7), secuenciada un grado arriba al compás siguiente (Sol–La–Si♭, c. 8: el eco de compás). Derivadas: (1) B: la anacrusa de puntillo que sube y salta una 4.ª (La–Si♭–Do | Fa): el ritmo de la continuación con la célula de la cima del tema (La–Si♭–Do, c. 15); (2) respuesta del violonchelo en B: el giro Fa–Mi–Re–Do; (3) retransición: la cabeza que se rehace (La–Re–Mi, La–Re–Do♯, La–Re–Fa); (4) regreso: la cabeza en iv (Re–Sol–Si♭, c. 33) y el giro secuenciado (Si♭–La–Sol–La → Do–Si♭–La–Si♭, c. 34–35); (5) clímax: La–Si♭–Do (c. 36) y la célula de la cima (Si♭–Do–Mi♭, c. 37); (6) coda: la cabeza y el giro sobre el pedal"
+ritmo = "negra – corchea – negra con puntillo ligada | corchea – corchea – corchea – negra con puntillo"
+
+[climax]
+compas = 37
+descripcion = "Clímax melódico y textural sobre la napolitana (clim.tipo: distinto del armónico del Nocturno de las dos orillas; elegido frente a la cuña con 6.ª aumentada por J2 en los dos órdenes, m29, clima/juicios.md). En A′ el bajo deja el pedal de Re de la cabeza (c. 31–34) y sube Do–Fa (V7/III–III, c. 35–36), baja a Re (VI6) y llega a Sol (napolitana en 6.ª, c. 37) mientras el violonchelo, que ya tocó Do5 en el giro secuenciado (c. 35), sube La–Si♭–Do (c. 36) y rebasa la meta: Mi♭5 (♭2̂), la única vez, ff (c. 37), que cae por semitono a Re5 sobre el 6/4 cadencial (c. 38). Hemiolia Cad64–V–V7 (c. 38, el violonchelo Re5–La4–Do♯5) → CAP (c. 39). En la textura (P4): el abanico de registro (la m.i. en 8.as graves Sol1–Sol2, la m.d. en acordes abiertos hasta Si♭5 en el c. 36 y Sol5 en el 37), más voces (seis) y la figura de corcheas de la m.i. sigue en la cima y en la hemiolia; el predominante se alarga (III–VI6–N6 durante compás y medio). ff solo en el c. 37"
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción (2 c.): la figura y la promesa"
+inicio = 1
+fin = 2
+tonalidad = "re menor"
+cadencia_final = "-"
+tension = 1
+armonia = "i | iv64 viio43/V"
+melodia = "piano"
+textura = "piano solo, tres planos: pedal de Re2 en la m.i. con la figura abierta de corcheas (Re2–La2–Fa3, la 10.ª en la mano); en el centro, la m.d. sostiene La4 y Re4 (notas comunes) y su voz interior sube Sol4–Sol♯4 (la promesa) sin resolver"
+dinamica = "pp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de tónica de 2 c. con la armonía que cambia encima (i–iv64–7.ª disminuida); se mueve la voz interior Sol–Sol♯ de la m.d. (bajo.quietud)"
+
+[[secciones]]
+id = "A1"
+funcion = "exposición del tema, antecedente: oración de 8 (idea básica 2 + su versión en dominante 2 + continuación 4 que fragmenta 1 + 1 + 2: el miembro de 1 c., con puntillo, se secuencia un grado arriba al compás siguiente, c. 7 → 8, y la nota meta sube por grados), semicadencia frigia (iv6–V) con retardo 4–3"
+inicio = 3
+fin = 10
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 3
+armonia = "i | i V65 | V43 | i6 | iv | V7 V65 | VI6 iv6 | V SC:V"
+melodia = "cello"
+textura = "P1, tres planos: (1) el bajo, línea de la m.i. que sube por grados (Re2 que se queda, Do♯2, Mi2, Fa2, Sol2, La2–Do♯2, Re2, y cae Si♭1–La1); (2) el centro, la figura abierta de corcheas de la m.i. con la 10.ª (bajo–5.ª–10.ª, Re2–La2–Fa3), voces reales que conducen por nota común y semitono; (3) la línea: un halo en la m.d. por encima del violonchelo (Re5–La4), en negras con puntillo, que se mueve cuando el violonchelo se queda (c. 3–4, 5–6, 7–8) y lleva el semitono Si♭–La; la m.d. sostiene La4 como nota común en los c. 3–6. La figura llega a la semicadencia (c. 10) sin parar"
+dinamica = "p dolce; oleada a mp en la continuación (c. 7–8), vuelve a p en la semicadencia"
+
+[secciones.bajo]
+salida = "re2"
+meta = "la1"
+grave = "la1"
+tipo = "grados"
+duo = "Re que se queda (c. 3–4, oblicuo: el violonchelo canta encima) y la línea que sube por grados Do♯–Mi–Fa–Sol–La (c. 4–8) en 10.as y 6.as con la nota meta del violonchelo, que también sube (Fa4, Sol4, La4); Do♯–Re (c. 8–9) en 6.as paralelas con el La–Si♭ del violonchelo; Si♭–La, el bajo frigio (iv6–V), con el Re4 del violonchelo ligado sobre La (retardo 4–3, c. 9–10)"
+
+[[secciones]]
+id = "A2"
+funcion = "consecuente del período: la cabeza (los 4 c. de la presentación) vuelve igual y sobre el mismo acompañamiento, y la continuación se recompone: la cima Do5 guardada sobre III–7.ª disminuida de iv (c. 15), su eco un grado más abajo (c. 16, Sol–La–Si♭) y la hemiolia (c. 17) a la CAP (c. 18); miembros 2 + 2 + 1 + 1 + 2 como el antecedente, pero con otra meta; el c. 18 anticipa la figura de B"
+inicio = 11
+fin = 18
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "i | i V65 | V43 | i6 | III viio7/iv | iv | iv6 Cad64 V | CAP:i V7/III"
+melodia = "cello"
+textura = "la figura de A1 sin cambiar (norma del maestro: el acompañamiento se queda y cambia la melodía): la m.i. con la figura abierta de corcheas (bajo–5.ª–10.ª) y el mismo bajo en los c. 11–16; la m.d. conserva su papel de halo por encima del violonchelo y en dos compases contesta con la cabeza (La4–Re5–Fa5, c. 11 y 14) cuando el violonchelo se queda; en los c. 12–13 hace lo de A1. En la cima (c. 15) la m.d. abre (Fa5–Do6, Mi♭5–La5) y la m.i. sigue la figura (Fa2–Do3–La3 | Fa♯2–Do3–Mi♭3). En la hemiolia (c. 17) la figura sigue en corcheas agrupadas de dos en dos, en contrario al canto. El c. 18, segunda mitad: el bajo baja a Do (V7 de fa)"
+dinamica = "p; mp en la continuación; poco rit. en la hemiolia; p en la llegada"
+sorpresa = "La primera hemiolia (c. 17): el compás se oye en tres negras y la cadencia llega con su propia figura"
+cambia = "la melodía, no el acompañamiento: la cabeza literal (c. 11–14 = c. 3–6, melodía, bajo, armonía y figura de la m.i.; la m.d. contesta con la cabeza en los c. 11 y 14) y la continuación recompuesta: otra meta (cima guardada Do5 y su eco un grado más abajo, c. 15–16; hemiolia y CAP en lugar de la semicadencia)"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "sol1"
+tipo = "mixto"
+duo = "el bajo de A1 en los c. 11–14; luego Fa–Fa♯–Sol, cromático hacia el iv (c. 15–16), contrario al canto que baja desde Do5; en la hemiolia Si♭–La–La | Re (iv6–Cad64–V–i), con el violonchelo Sol4–Fa4–Mi4 | Re4 en negras (c. 17–18)"
+
+[[secciones]]
+id = "B"
+funcion = "contraste (forma.b-lento) en la relativa: el piano canta y el violonchelo contesta por miembros (2 + 2), y luego se cambian los papeles (2 + 2 + 1, con la hemiolia y la sombra de fa menor); asimetría: 4 + 5"
+inicio = 19
+fin = 27
+tonalidad = "fa mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I | V7 I | vi IV | ii7 SC:V | I | V7 I | vi IV | ii65 V V7 | CAP:I i"
+melodia = "piano"
+textura = "la textura se da la vuelta (el andamio): la m.d. canta arriba (La4–Sol5) el tema de B con anacrusa de puntillo; la m.i. lleva una figura nueva de semicorcheas en el centro (Fa2–Do3–Fa3–La3), cuya nota grave hace la línea del bajo. P2: el violonchelo canta en su registro de canto (Re3–La4): contesta por miembros (c. 21–22, el giro del tema Re–Mi–Fa | Fa–Mi–Re–Do), toma el tema de B (c. 23–24) mientras la m.d. le hace un halo por encima, y hace un contracanto con el giro del tema cuando el piano contesta (c. 25–26), moviéndose cuando la m.d. se queda; en la hemiolia (c. 26) baja a ser línea de bajo en negras (Sol3–Do4–Si♭3). En el c. 27 el violonchelo hace La3–La♭3: la sombra"
+dinamica = "mp con anima; mf en los c. 23–26; subito p en la sombra (c. 27)"
+sorpresa = "La luz se apaga al cerrar: la CAP en fa mayor (c. 27) se tuerce a fa menor (La♭), y el La♭ será el Sol♯ de la puerta"
+cambia = "repetición dentro de B con intercambio de voces (Stimmtausch): el tema de B pasa del piano al violonchelo y la respuesta del violonchelo al piano; el bajo y la armonía de los c. 19–21 se repiten en los c. 23–25 (rep.inmediata: cambia el portador), y la meta cambia (hemiolia y CAP en lugar de la semicadencia)"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "fa2"
+grave = "sib1"
+tipo = "grados"
+duo = "Fa–Mi–Fa (I–V65–I) bajo la anacrusa de puntillo, Re–Si♭ (vi–IV) bajo la respuesta del violonchelo, Si♭–Do a la semicadencia (c. 22); repetido en los c. 23–25; en la hemiolia Si♭–Do–Do | Fa (c. 26–27), en 10.as con el violonchelo; el Fa baja a La♭1 en la sombra (c. 27, i6 de fa menor)"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición sobre la dominante (forma.retransicion): el La♭ se reescribe Sol♯ (7.ª disminuida de la dominante) y el violonchelo rehace la cabeza del tema (La–Re–Mi, La–Re–Do♯) hasta que entra entera"
+inicio = 28
+fin = 30
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "viio43/V | V | V7"
+melodia = "cello"
+textura = "el bajo Sol♯1 (c. 28) sube a La1 y se queda (pedal de dominante hasta el c. 30; el regreso entra en la tónica, c. 31); encima, la m.d. con la voz interior Sol♯–La–Sib–La (vecino armónico 7.ª disminuida–V sobre la pedal) y la figura de corcheas de A que vuelve en la m.i.; el violonchelo, Sol♯3–La3 y la cabeza que se rehace en dos eslabones (el 3.º es el tema)"
+dinamica = "p, crescendo poco a poco; poco rit. en el c. 30"
+
+[secciones.bajo]
+salida = "re2"
+meta = "la1"
+grave = "la1"
+tipo = "pedal"
+duo = "Sol♯1–La1 (el La♭ de la sombra, reescrito) y pedal de dominante desde el c. 29: el violonchelo se mueve encima (oblicuo); la capa que se mueve es la voz interior cromática de la m.d. (bajo.quietud)"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso del tema (A′) con el clímax, a la manera del maestro lento: entra en la tónica y la cabeza vuelve literal dos compases (c. 31–32, sobre el acompañamiento de A); la continuación se recompone: la cabeza se secuencia en la subdominante sobre el pedal de Re (c. 33, Re–Sol–Si♭: llega a Si♭4 donde A llegaba a Sol4), el giro baja como en A (c. 34) y se secuencia un grado arriba (c. 35, Do–Si♭–La–Si♭, eco de compás); la continuación sube La–Si♭–Do (c. 36) y la célula de la cima la lleva a Mi♭5 (c. 37, napolitana), que cae a Re5 en la hemiolia (c. 38) y la CAP (c. 39); c. 40, descarga del piano"
+inicio = 31
+fin = 40
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "i | i V65 | iv64 | i | V7/III | III VI6 | N6 | Cad64 V V7 | CAP:i | i V7"
+melodia = "cello"
+textura = "el acompañamiento de A se queda: la figura abierta de corcheas en la m.i. y la m.d. con el mismo ritmo y la misma disposición que en los c. 3–8 (halo de dos voces por encima del violonchelo, que se mueve cuando él se queda: Re5–Mi5–Fa5, c. 31; Sol5–Fa5–Sol5, c. 33; Mi5–Fa5–Sol5, c. 34; Mi5–Sol5 tenidos, c. 35); en los c. 31–32 es la de los c. 3–4 nota por nota. P4 en el clímax (c. 36–38): abanico de registro (8.as graves Sol1–Sol2 en la m.i., acordes de la m.d.), seis voces, la figura de corcheas de la m.i. sigue en la cima y en la hemiolia. c. 40: el violonchelo respira y la m.d. canta el giro Fa5–Mi5–Re5–Mi5 (piano.portador)"
+dinamica = "p (c. 31) y crescendo por oleadas; f en el c. 36; ff solo en el c. 37; f en la hemiolia; diminuendo desde el c. 39 a p en el c. 40"
+sorpresa = "A los dos compases el tema toma otro camino: la cabeza se oye en la subdominante, sobre el pedal de Re, y el canto sube un peldaño antes de lo esperado (Si♭4, c. 33)"
+cambia = "la melodía, no el acompañamiento (norma del maestro lento, repeticion-frente-a-maestros.md): cabeza literal 2 c. (c. 31–32 = c. 3–4, también el bajo, la armonía y el piano); continuación recompuesta (c. 33–38: la cabeza en iv, el giro secuenciado, otra meta: el clímax en lugar de la semicadencia); la figura y la disposición del piano de A en los c. 31–36; el bajo de A en los c. 31–32 y su subida (Do–Fa, c. 35–36) donde la melodía nueva la pide"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "sol1"
+tipo = "mixto"
+duo = "pedal de Re (c. 31–34) como en A: el violonchelo canta la cabeza encima (oblicuo), Do♯ bajo la dominante del c. 32 (Do♯–Re resuelve) y el iv64 sobre el pedal (c. 33) con la cabeza en iv; Do2 bajo el giro secuenciado (V7/III, c. 35) y Fa–Re–Sol (III–VI6–N6, c. 36–37) bajo la subida del violonchelo a Mi♭5; La1 en la hemiolia (el Mi♭5 cae a Re5) y Re2 en la CAP"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda (coda.sin-novedades): la cabeza del tema y su giro sobre el pedal de Re; el semitono Sol♯–La en reposo; plagal"
+inicio = 41
+fin = 44
+tonalidad = "re menor"
+cadencia_final = "PL"
+tension = 2
+armonia = "i | i V7 | i viio7 | iv64 PL:i"
+melodia = "cello"
+textura = "pedal de Re2 en la m.i. con la figura abierta de A (la de la introducción); la m.d., voz interior con el semitono Sol♯–La (color de paso) y el Si♭–La del iv64; el violonchelo, la cabeza y el giro, y el 2̂–1̂ (Mi4–Re4) guardado para el final"
+dinamica = "p, morendo a pp; rit. en los dos últimos compases"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de tónica de 4 c.; el violonchelo canta la cabeza encima (oblicuo) y la m.d. mueve la voz interior Sol♯–La y Si♭–La (bajo.quietud)"
+
+# ----------------------------------------------------------------------------
+# MATRIZ DE CONTRASTE (rep.matriz), por material:
+#   material | ritmo melódico            | textura del piano                         | registro vc | tonalidad | dinámica
+#   A (A1, A2, A3, coda) | q e q. | e e e q.  | figura abierta de corcheas + halo / voz interior / acordes abiertos | La3–Si♭4 (Re5 en el clímax) | re menor | p–mp (ff en el clímax)
+#   B        | anacrusa de puntillo e. s e | q.          | m.d. canta; semicorcheas en el centro (m.i.) | Re3–Sol4 (diálogo)          | fa mayor  | mp–mf, subito p
+# Dentro de A1, A2 y A3 la fila no cambia; en A2 y A3 la columna que cambia es la melodía (la continuación se
+# recompone tras la cabeza literal); la figura del piano y el bajo de A se quedan (m31).
+# Materiales: 2 (A y B) + la retransición, que se hace con la cabeza de A (forma.materiales).
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# LICENCIAS (avisos del analizador que se quedan, con su razón)
+# ----------------------------------------------------------------------------
+[[licencias]]
+compas = 6
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (Sol4 ligado y Mi4 sobre i6)"
+justificacion = "Es el diseño del tema (P3): el Sol4 de la versión en dominante cruza la barra como retardo y resuelve en Fa4, con Mi4 de paso; igual en su repetición (c. 14)"
+
+[[licencias]]
+compas = 14
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (Sol4 ligado y Mi4 sobre i6)"
+justificacion = "La cabeza del consecuente es literal (c. 11–14 = c. 3–6): el retardo es el del c. 6"
+
+[[licencias]]
+compas = 7
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (Fa4 y La4 sobre iv)"
+justificacion = "La continuación sube por grados con su célula de puntillo (P3): Fa–Sol–La–Sol sobre el iv, con Fa como 7.ª de paso y La como nota de paso; la nota meta del miembro (Sol4) es del acorde"
+
+[[licencias]]
+compas = 34
+aviso = "armonía"
+regla = "armonía: notas ajenas en el 1.er tiempo (Si♭4 ligado y Sol4 sobre i)"
+justificacion = "El giro de la cabeza en iv (Si♭–La–Sol–La): el Si♭4 cruza la barra desde el iv64 como retardo 6–5 sobre el pedal de Re y resuelve en La4, con Sol4 de paso; es el mismo gesto que el Fa4 ligado de los c. 3–4"
+
+[[licencias]]
+compas = 32
+aviso = "séptima"
+regla = "[séptima] la 7.ª Sol4 del V65 (m.d.) va a Si♭4 (c. 32–33)"
+justificacion = "Los c. 31–32 son la cabeza literal con el piano de A (c. 3–4); del V65 se va al iv64 sobre el pedal de Re (vecino plagal, la cabeza en iv): el Sol se queda en el iv64 en la m.i. (Sol3) y baja a Fa3 en el i del c. 34"
+
+[[licencias]]
+compas = 33
+aviso = "séptima"
+regla = "[séptima] la 7.ª Sol4 del V65 (m.d.) va a Si♭4 (c. 32–33)"
+justificacion = "La del c. 32: el Sol se queda como nota del iv64 (Sol3 en la m.i.) y resuelve a Fa3 en el c. 34"
+
+# Licencias de m31 frente al canon (la norma del maestro lento; docs/investigacion/repeticion-frente-a-maestros.md).
+# Las comprobaciones que nombran no saltan en esta partitura; quedan anotadas para que el examen las vea.
+[[licencias]]
+compas = 31
+aviso = "regreso literal"
+regla = "rep.regreso-literal: ≥ 1 regreso literal de ≥ 8 c."
+justificacion = "A propósito (m31): el regreso trae la cabeza literal 2 c. y recompone la continuación, como el 55–67 % de los maestros lentos y líricos que no tienen ninguna tirada literal de 8 c.; el tema sigue ocupando más del 20 % de la obra"
+
+[[licencias]]
+compas = 31
+aviso = "regreso"
+regla = "bajo.regreso y P5 («melodía literal, bajo nuevo»); rep.inmediata, última frase («si todo repite, cambia la textura»)"
+justificacion = "A propósito (m31): bajo la cabeza literal vuelven el bajo, la armonía y la figura de A (c. 31–32 = c. 3–4; en A2, c. 11–14 = c. 3–6 en la m.i.); lo que cambia es la melodía desde el 3.er compás. El bajo nuevo queda solo donde la melodía nueva lo pide (Do–Fa–Re–Sol, c. 35–37)"

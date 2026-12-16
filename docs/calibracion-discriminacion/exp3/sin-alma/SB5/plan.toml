@@ -1,0 +1,172 @@
+# ============================================================================
+# PLAN SB5 (calibración del discriminador, experimento 3, «sin alma»).
+# Plan armónico, forma, textura y carácter de un fragmento de una pieza real para piano:
+# c. 1–27 de la partitura en texto de la fuente (A – B – A' abreviada), sin quitar nada.
+# No contiene ninguna nota de la melodía: el compositor inventa el tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB5/plan.toml
+#
+# Notas del análisis:
+# - El c. 1 es completo (sin anacrusa), pero en casi todos los compases de A (c. 1, 3, 4, 5, 7)
+#   el acompañamiento calla en el 1.er tiempo y entra en el 2.º: el 1.er tiempo lo ocupa la
+#   melodía sola y el acorde se sobrentiende (el que se indica en el plan es el implícito).
+# - Forma: A (c. 1–10), período de 4 + 6 que modula a la dominante y cierra con CAP en mi mayor;
+#   B (c. 11–21), contraste sobre pedal de mi, secuencia por terceras mayores ascendentes
+#   (mi → la bemol → do), clímax en do mayor y llegada a si mayor (= V/V de la mayor);
+#   A' (c. 22–27), vuelta literal del principio, abreviada: el antecedente (SC en el c. 25) y
+#   los dos primeros compases del consecuente, que acaban en la tónica (CAI, V6–I, c. 27).
+# - Por qué el c. 27: en el original, la vuelta sigue (c. 28–29) sobre una pedal de si que
+#   acaba en V7/V y enlaza con la sección central; no hay cadencia en la tónica hasta mucho
+#   después. El c. 27 es la última llegada a la tónica antes de eso. La obra nueva termina
+#   ahí, en el 3.er tiempo del c. 27, sobre el acorde de tónica.
+# - Ritmo armónico: en A, uno por tiempo (tres por compás), con el 1.er tiempo implícito; en los
+#   compases de respuesta de B (c. 12, 14–21), uno por corchea (seis por compás); «%» mantiene
+#   el anterior.
+# - Bajo implícito (por tiempos en A; por corcheas en B; «–» = el bajo calla):
+#     c. 1–4:   – Re Do# | Si La Sol# – La – | – La# Si | – Si Mi
+#     c. 5–6:   como c. 1–2
+#     c. 7–10:  – Si (tenido) | Si (pedal) | Si – – | (tenor, Fa#) Si Mi
+#     c. 11–14: Mi (pedal, primero en la octava grave) | La Sol# La Sol# Mi – | como c. 11–12
+#     c. 15:    Reb Do Reb Do Lab –
+#     c. 16:    Fa Mi Fa Mi Lab Do
+#     c. 17–18: Fa Sol Fa Sol Lab Do
+#     c. 19:    Fa Do La Re Sol Do
+#     c. 20:    Fa# Si (Sol, tenor) Si Fa# Si
+#     c. 21:    (Sol, tenor) Si (Sol) Si Mi Re#
+#     c. 22–27: como c. 1–6
+# - Registro: la melodía casi siempre en la octava y media por encima del do central; su punto
+#   más agudo, en la cumbre de la frase modulante (c. 9) y en el clímax de B (c. 17–19). El bajo
+#   se mueve en la 2.ª y la 3.ª octavas; nunca graves profundos ni agudos brillantes.
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB5"
+slug = "pieza-sb5"
+plantilla = "piano-solo"
+estilo = "romantico"
+caracter = "pieza de carácter romántica para piano, ensoñada y sencilla, moderada y muy expresiva"
+tonalidad = "la mayor"
+compas = "3/4"
+tempo = 66                           # negra = 66, moderato sencillo pero expresivo
+unidad_tempo = "4"
+anacrusa = false                     # el c. 1 es completo (aunque la m.i. calla en el 1.er tiempo)
+duracion_min = 1.25                  # 27 c. × 3 negras ÷ 66 ≈ 1,2 min
+compases_totales = 27
+recurso_firma = "Coral íntimo a cuatro voces, legato: la melodía en la voz superior de la m.d. con una voz interior tenida por debajo, y en la m.i. un tenor tenido sobre un bajo que se mueve; el acompañamiento calla en el 1.er tiempo y entra en el 2.º, de modo que cada compás empieza con la melodía sola, como un suspiro que flota sobre el pulso"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una ensoñación tranquila y algo melancólica, casi una canción sin palabras"
+narrativa = """
+Pieza de carácter romántica para piano, ensoñada y sencilla: un canto a cuatro voces en el
+registro medio, que respira en cada compás. La primera parte se abre con calma, se detiene en
+la dominante y, al repetirse, se calienta un poco y se desvía hacia la tonalidad de la
+dominante, donde cierra. La parte central nace sobre esa nota tenida en el bajo, con una voz
+de tenor que responde a la melodía; después la armonía se desliza por terceras mayores hacia
+regiones lejanas y llega al único forte de la pieza, que se disuelve en acordes acentuados que
+resuelven uno a uno y conducen, en diminuendo, a la vuelta del principio, que se cierra en voz
+baja sobre la tónica.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 17
+descripcion = "Llegada a do mayor (región lejana, a una 3.ª mayor de la anterior) en forte, el único de la pieza: ii/o65 – I64 alternados por corcheas sobre un bajo que borda Fa–Sol, y sexta aumentada alemana que resuelve directamente en I al final del compás; la melodía en su registro más agudo de la parte central, sobre acordes de tres sonidos de la m.d. Se mantiene dos compases (c. 17–18) y en el c. 19 baja a mf con la aceleración armónica de la cadena de dominantes"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "A, antecedente (c. 1–4): tónica prolongada con el bajo bajando por grados (Re–Do#–Si–La–Sol#–La), giro al ii por su dominante y semicadencia en V7 (precedido de V7/V)"
+inicio = 1
+fin = 4
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 2
+armonia = "I (1.er tiempo implícito: melodía sola) V42 I6 | V64 I V6 % I % | I (implícito) V6/ii ii | ii (implícito) V7/V (con 9.ª de apoyatura) SC:V7 (apoyatura cromática que resuelve en la 5.ª)"
+melodia = "piano"
+textura = "coral a cuatro voces, legato: melodía en la voz superior de la m.d., en el registro medio; voz interior de la m.d. en notas tenidas (negras y blancas) por debajo; m.i. a dos voces, tenor tenido y bajo por negras (corcheas en el c. 2); el acompañamiento calla en el 1.er tiempo de los c. 1, 3 y 4 y entra en el 2.º; en los c. 3–4 la m.i. en acordes de tres sonidos en el 2.º y el 3.er tiempos"
+dinamica = "p; crescendo en los c. 1–2 y diminuendo expresivo al llegar a la semicadencia del c. 4"
+
+[[secciones]]
+id = "A2"
+funcion = "A, consecuente, primera mitad (c. 5–6): los mismos dos compases de partida, misma armonía"
+inicio = 5
+fin = 6
+tonalidad = "la mayor"
+cadencia_final = "-"
+tension = 3
+armonia = "I (implícito) V42 I6 | V64 I V6 % I %"
+melodia = "piano"
+textura = "como al principio: coral a cuatro voces legato, el acompañamiento entra en el 2.º tiempo del c. 5"
+dinamica = "p con un crescendo un poco más largo que el de los c. 1–2"
+
+[[secciones]]
+id = "A3"
+funcion = "A, consecuente, segunda mitad (c. 7–10): desvío hacia la dominante; pedal de si (dominante de mi) con Cad64 – V7 alternados, compás de enlace en el que el acompañamiento calla (c. 9) y cadencia perfecta en mi mayor (c. 10) con retardo 4–3 en una voz interior. El IV de mi (= I de la) hace de pivote"
+inicio = 7
+fin = 10
+tonalidad = "mi mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "IV (implícito: pivote, = I de la) Cad64 (con 6.ª de bordadura) V7 | Cad64 % V7 | Cad64 % % (2.º y 3.er tiempos: la melodía sola) | vii/o43 (= V9 sin fundamental) V CAP:I (retardo 4–3 en el tenor)"
+melodia = "piano"
+textura = "melodía arriba, en la cumbre de la frase (c. 9, lo más agudo de A); bajo tenido en la nota de dominante (pedal), con la voz de tenor de la m.i. en dos corcheas al final de los c. 7 y 8; en el c. 9 todo el acompañamiento calla tras el 1.er tiempo; en el c. 10 la línea pasa a la voz de tenor (m.i.), bajo acordes tenidos de la m.d., hasta la cadencia"
+dinamica = "poco più f en el c. 7 (el punto más sonoro de A); espressivo en el c. 9; diminuendo a la cadencia"
+
+[[secciones]]
+id = "B1"
+funcion = "B, primera frase (c. 11–14): contraste sobre pedal de tónica de mi; compás de pregunta (I – viio7 – I sobre la pedal, con contracanto del tenor) y compás de respuesta (ii65 – I+6 alternados por corcheas y llegada a I con retardo 4–3); el par de compases se repite literalmente (c. 13–14). El mi suena a la vez como tónica local y como dominante de la mayor"
+inicio = 11
+fin = 14
+tonalidad = "mi mayor"
+cadencia_final = "PL"
+tension = 4
+armonia = "I (pedal de tónica) viio7 (sobre la pedal) I (6.ª menor de apoyatura en el tenor, 6–5) | ii65 I+6 ii65 I+6 PL:I (retardo 4–3 en el tenor) % | I (pedal de tónica) viio7 (sobre la pedal) I (6–5 en el tenor) | ii65 I+6 ii65 I+6 PL:I (retardo 4–3) %"
+melodia = "piano"
+textura = "c. 11 y 13: melodía en la voz superior de la m.d. con una voz interior; bajo en la nota de tónica (un toque en la octava grave y luego tenido en la de arriba) y, encima, un contracanto activo del tenor (m.i.) en semicorcheas y corcheas que sube por grados mientras la melodía baja; c. 12 y 14: la m.d. en díadas que se mecen por corcheas en el registro medio, sobre un bajo que borda por semitono y una voz de tenor tenida"
+dinamica = "p, muy tranquilo; la repetición (c. 13–14) igual de quieta"
+
+[[secciones]]
+id = "B2"
+funcion = "B, secuencia y clímax (c. 15–19): el compás de respuesta sube por terceras mayores, sin preparación (c. 15 en la bemol mayor, con el ii semidisminuido prestado del modo menor; c. 16 en do mayor, cerrando con una sexta aumentada alemana que resuelve directamente en I); clímax en forte en do mayor (c. 17–18, el mismo compás dos veces) y, en el c. 19, aceleración armónica con una cadena de dominantes secundarias (V7/ii – V/V – V7 – I) que cadencia en do, el cual pasa a ser el II napolitano (bII) de si"
+inicio = 15
+fin = 19
+tonalidad = "do mayor"
+cadencia_final = "CAI"
+tension = 8
+armonia = "ii/o65/bVI I6/bVI ii/o65/bVI I6/bVI I/bVI (retardo 4–3 en el tenor) % | ii/o65 I6 ii/o65 I6 Al6 (resuelve directamente en I) I | ii/o65 I64 ii/o65 I64 Al6 I (clímax) | ii/o65 I64 ii/o65 I64 Al6 I | ii/o65 I V7/ii (9.ª menor) V/V V7 (9.ª menor) CAI:I (= bII de si)"
+melodia = "piano"
+textura = "c. 15–16: la textura del compás de respuesta (díadas de la m.d. que se mecen por corcheas, bajo que borda y tenor tenido), transportada; c. 17–18: la m.d. alterna un gesto melódico breve con acordes de tres sonidos en el registro medio-agudo, y la m.i. mantiene bajo que borda y tenor tenido; c. 19: un acorde por corchea en las dos manos, díadas y acordes de la m.d. sobre acordes de la m.i., bajando por la cadena de dominantes"
+dinamica = "p, poco cresc. en los c. 15–16; f en el c. 17 (único forte de la pieza), sostenido en el c. 18; mf en el c. 19"
+sorpresa = "Salto de tonalidad por terceras mayores ascendentes (mi → la bemol → do) sin modulación preparada (c. 15–16), con el color del modo menor en el ii semidisminuido y la sexta aumentada que va directamente a la tónica"
+
+[[secciones]]
+id = "B3"
+funcion = "B, enlace (c. 20–21): si mayor, alcanzado desde do como desde una napolitana; V7 (9.ª menor) – I y viio7 – I alternados por corcheas, en acordes acentuados que resuelven en la corchea siguiente; llegada a I6 de si, que es V/V de la mayor y enlaza con la vuelta del principio (el bajo baja por semitono, Re# – Re, hacia el V42 del c. 22)"
+inicio = 20
+fin = 21
+tonalidad = "si mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V7 (9.ª menor) I viio42 I V7 (9.ª menor) I | viio42 I viio42 I V42 SC:I6 (= V/V de la mayor)"
+melodia = "piano"
+textura = "acordes acentuados en apoyatura: el acorde disonante, acentuado, en la 1.ª corchea de cada pareja y su resolución ligada en la 2.ª, alternando con un giro breve de la voz interior de la m.d.; la m.i. en díadas que alternan con la nota de tónica; registro medio"
+dinamica = "mf, diminuendo desde el 3.er tiempo del c. 20 hasta p"
+
+[[secciones]]
+id = "A4"
+funcion = "A', vuelta literal del principio, abreviada (c. 22–27): el antecedente completo con su semicadencia en V7 (c. 25) y los dos primeros compases del consecuente, que acaban sobre la tónica (CAI, V6 – I, en el 3.er tiempo del c. 27). La obra termina ahí, en el acorde de tónica"
+inicio = 22
+fin = 27
+tonalidad = "la mayor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "I (implícito) V42 I6 | V64 I V6 % I % | I (implícito) V6/ii ii | ii (implícito) V7/V (con 9.ª de apoyatura) SC:V7 | I (implícito) V42 I6 | V64 I V6 % CAI:I %"
+melodia = "piano"
+textura = "como en A1 y A2: coral a cuatro voces legato, el acompañamiento entra en el 2.º tiempo de los c. 22, 24, 25 y 26; final sobre el acorde de tónica en posición fundamental, con la 3.ª arriba"
+dinamica = "p con crescendo en los c. 22–23, diminuendo expresivo en el c. 25; p en el c. 26 y un último crescendo breve que se recoge en la tónica final"

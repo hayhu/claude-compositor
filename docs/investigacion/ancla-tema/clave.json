@@ -1,0 +1,66 @@
+{
+ "p01/o1": {
+  "A": "cand-B",
+  "B": "chopin-op6-1"
+ },
+ "p01/o2": {
+  "A": "chopin-op6-1",
+  "B": "cand-B"
+ },
+ "p02/o1": {
+  "A": "cand-A",
+  "B": "chopin-op6-1"
+ },
+ "p02/o2": {
+  "A": "chopin-op6-1",
+  "B": "cand-A"
+ },
+ "p03/o1": {
+  "A": "cand-C",
+  "B": "chopin-op33-1"
+ },
+ "p03/o2": {
+  "A": "chopin-op33-1",
+  "B": "cand-C"
+ },
+ "p04/o1": {
+  "A": "final",
+  "B": "chopin-op6-1"
+ },
+ "p04/o2": {
+  "A": "chopin-op6-1",
+  "B": "final"
+ },
+ "p05/o1": {
+  "A": "cand-C",
+  "B": "chopin-op6-1"
+ },
+ "p05/o2": {
+  "A": "chopin-op6-1",
+  "B": "cand-C"
+ },
+ "p06/o1": {
+  "A": "final",
+  "B": "chopin-op33-1"
+ },
+ "p06/o2": {
+  "A": "chopin-op33-1",
+  "B": "final"
+ },
+ "p07/o1": {
+  "A": "cand-B",
+  "B": "chopin-op33-1"
+ },
+ "p07/o2": {
+  "A": "chopin-op33-1",
+  "B": "cand-B"
+ },
+ "p08/o1": {
+  "A": "cand-A",
+  "B": "chopin-op33-1"
+ },
+ "p08/o2": {
+  "A": "chopin-op33-1",
+  "B": "cand-A"
+ }
+}

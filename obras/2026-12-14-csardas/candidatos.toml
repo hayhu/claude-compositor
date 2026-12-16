@@ -1,0 +1,52 @@
+[comun]
+armonia = "i | i V7 | VI6 iv64 | VII i % %"
+
+[[candidato]]
+id = "c01"
+compases = "1-4"
+nombre = "lombardo + notas largas + giro; X' a la 4.ª"
+
+[[candidato]]
+id = "c02"
+compases = "5-8"
+nombre = "puntillo kuruc, sin lombardo"
+
+[[candidato]]
+id = "c03"
+compases = "9-12"
+nombre = "parlando: notas repetidas"
+
+[[candidato]]
+id = "c04"
+compases = "13-16"
+nombre = "saltos románticos"
+
+[[candidato]]
+id = "c05"
+compases = "17-20"
+nombre = "arpegio (control)"
+
+[[candidato]]
+id = "c06"
+compases = "21-24"
+nombre = "lamento que baja, sin la célula"
+
+[[candidato]]
+id = "c07"
+compases = "25-28"
+nombre = "tresillos fluidos"
+
+[[candidato]]
+id = "c08"
+compases = "29-32"
+nombre = "adornado: notas de adorno, trino, grupetos"
+
+[[candidato]]
+id = "c09"
+compases = "33-36"
+nombre = "a contratiempo"
+
+[[candidato]]
+id = "c10"
+compases = "37-40"
+nombre = "de la cuerda Do a la Sol (X' grave)"

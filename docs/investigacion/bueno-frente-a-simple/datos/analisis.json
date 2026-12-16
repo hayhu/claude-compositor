@@ -1,0 +1,2082 @@
+{
+ "evaluadores": {
+  "A (plegado)": {
+   "aciertos": 9,
+   "n": 32,
+   "p": 0.020061607006937265,
+   "por_par": {
+    "P01": false,
+    "P02": true,
+    "P03": false,
+    "P04": false,
+    "P05": false,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": false,
+    "P22": false,
+    "P23": false,
+    "P24": false,
+    "P25": true,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": true
+   }
+  },
+  "A (plegado, pares del juez)": {
+   "aciertos": 4,
+   "n": 24,
+   "p": 0.001543879508972168,
+   "por_par": {
+    "P01": false,
+    "P02": true,
+    "P03": false,
+    "P04": false,
+    "P05": false,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": false,
+    "P22": false,
+    "P24": false,
+    "P25": true
+   }
+  },
+  "A (desplegado)": {
+   "aciertos": 16,
+   "n": 32,
+   "p": 1.0,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": false,
+    "P04": true,
+    "P05": true,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P23": true,
+    "P24": false,
+    "P25": true,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": true
+   }
+  },
+  "A (desplegado, pares del juez)": {
+   "aciertos": 10,
+   "n": 24,
+   "p": 0.5412561893463135,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": false,
+    "P04": true,
+    "P05": true,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P24": false,
+    "P25": true
+   }
+  },
+  "A* (plegado)": {
+   "aciertos": 9,
+   "n": 32,
+   "p": 0.020061607006937265,
+   "por_par": {
+    "P01": false,
+    "P02": true,
+    "P03": false,
+    "P04": false,
+    "P05": false,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": false,
+    "P22": false,
+    "P23": false,
+    "P24": false,
+    "P25": true,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": true
+   }
+  },
+  "A* (plegado, pares del juez)": {
+   "aciertos": 4,
+   "n": 24,
+   "p": 0.001543879508972168,
+   "por_par": {
+    "P01": false,
+    "P02": true,
+    "P03": false,
+    "P04": false,
+    "P05": false,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": false,
+    "P22": false,
+    "P24": false,
+    "P25": true
+   }
+  },
+  "A* (desplegado)": {
+   "aciertos": 16,
+   "n": 32,
+   "p": 1.0,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": false,
+    "P04": true,
+    "P05": true,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P23": true,
+    "P24": false,
+    "P25": true,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": true
+   }
+  },
+  "A* (desplegado, pares del juez)": {
+   "aciertos": 10,
+   "n": 24,
+   "p": 0.5412561893463135,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": false,
+    "P04": true,
+    "P05": true,
+    "P06": false,
+    "P07": false,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": false,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P24": false,
+    "P25": true
+   }
+  },
+  "B (plegado)": {
+   "aciertos": 15,
+   "n": 32,
+   "p": 0.860050065908581,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": false,
+    "P23": false,
+    "P24": false,
+    "P25": true,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": false
+   }
+  },
+  "B (plegado, pares del juez)": {
+   "aciertos": 11,
+   "n": 24,
+   "p": 0.8388197422027588,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": false,
+    "P24": false,
+    "P25": true
+   }
+  },
+  "B (desplegado)": {
+   "aciertos": 19,
+   "n": 32,
+   "p": 0.37708558747544885,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": true,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P23": true,
+    "P24": false,
+    "P25": true,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": false
+   }
+  },
+  "B (desplegado, pares del juez)": {
+   "aciertos": 14,
+   "n": 24,
+   "p": 0.5412561893463135,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": true,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P24": false,
+    "P25": true
+   }
+  },
+  "B* (plegado)": {
+   "aciertos": 14,
+   "n": 32,
+   "p": 0.5966148958541453,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": false,
+    "P22": false,
+    "P23": true,
+    "P24": false,
+    "P25": false,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": false
+   }
+  },
+  "B* (plegado, pares del juez)": {
+   "aciertos": 9,
+   "n": 24,
+   "p": 0.30745625495910645,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": false,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": false,
+    "P19": false,
+    "P20": false,
+    "P21": false,
+    "P22": false,
+    "P24": false,
+    "P25": false
+   }
+  },
+  "B* (desplegado)": {
+   "aciertos": 20,
+   "n": 32,
+   "p": 0.21532714972272515,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": true,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": true,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P23": true,
+    "P24": false,
+    "P25": true,
+    "P26": true,
+    "P27": false,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": false
+   }
+  },
+  "B* (desplegado, pares del juez)": {
+   "aciertos": 15,
+   "n": 24,
+   "p": 0.30745625495910645,
+   "por_par": {
+    "P01": true,
+    "P02": true,
+    "P03": true,
+    "P04": false,
+    "P05": true,
+    "P06": false,
+    "P07": true,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": true,
+    "P15": true,
+    "P16": true,
+    "P17": true,
+    "P18": true,
+    "P19": false,
+    "P20": false,
+    "P21": true,
+    "P22": true,
+    "P24": false,
+    "P25": true
+   }
+  },
+  "avisos de economía (menos)": {
+   "aciertos": 10,
+   "n": 22,
+   "p": 0.8318119049072266,
+   "por_par": {
+    "P04": false,
+    "P05": false,
+    "P06": false,
+    "P07": false,
+    "P09": false,
+    "P11": true,
+    "P12": false,
+    "P13": false,
+    "P15": true,
+    "P18": true,
+    "P19": true,
+    "P20": false,
+    "P21": true,
+    "P23": true,
+    "P24": true,
+    "P25": false,
+    "P26": false,
+    "P27": false,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": true
+   }
+  },
+  "piano socio % (obra)": {
+   "aciertos": 16,
+   "n": 31,
+   "p": 1.0,
+   "por_par": {
+    "P01": false,
+    "P02": true,
+    "P03": false,
+    "P04": true,
+    "P05": true,
+    "P06": true,
+    "P07": false,
+    "P08": false,
+    "P09": true,
+    "P10": true,
+    "P11": false,
+    "P12": false,
+    "P13": false,
+    "P14": true,
+    "P15": true,
+    "P16": false,
+    "P17": true,
+    "P18": false,
+    "P20": true,
+    "P21": false,
+    "P22": true,
+    "P23": false,
+    "P24": true,
+    "P25": false,
+    "P26": true,
+    "P27": true,
+    "P28": true,
+    "P29": true,
+    "P30": false,
+    "P31": false,
+    "P32": false
+   }
+  },
+  "piano fórmula % (obra, menos)": {
+   "aciertos": 16,
+   "n": 32,
+   "p": 1.0,
+   "por_par": {
+    "P01": false,
+    "P02": false,
+    "P03": false,
+    "P04": true,
+    "P05": true,
+    "P06": true,
+    "P07": false,
+    "P08": false,
+    "P09": true,
+    "P10": false,
+    "P11": false,
+    "P12": false,
+    "P13": true,
+    "P14": false,
+    "P15": true,
+    "P16": false,
+    "P17": true,
+    "P18": true,
+    "P19": true,
+    "P20": true,
+    "P21": true,
+    "P22": false,
+    "P23": false,
+    "P24": false,
+    "P25": false,
+    "P26": true,
+    "P27": true,
+    "P28": true,
+    "P29": true,
+    "P30": true,
+    "P31": false,
+    "P32": false
+   }
+  },
+  "piano socio % (fragmento)": {
+   "aciertos": 13,
+   "n": 29,
+   "p": 0.711071103811264,
+   "por_par": {
+    "P01": false,
+    "P02": false,
+    "P03": false,
+    "P04": true,
+    "P05": true,
+    "P06": true,
+    "P07": false,
+    "P08": false,
+    "P09": true,
+    "P10": true,
+    "P11": false,
+    "P12": false,
+    "P13": false,
+    "P14": true,
+    "P15": true,
+    "P16": false,
+    "P17": true,
+    "P18": false,
+    "P20": false,
+    "P22": true,
+    "P23": false,
+    "P24": false,
+    "P25": false,
+    "P26": true,
+    "P27": true,
+    "P28": true,
+    "P29": true,
+    "P30": false,
+    "P31": false
+   }
+  },
+  "J (todos)": {
+   "aciertos": 33,
+   "n": 48,
+   "p": 0.013283281562245008
+  },
+  "J (sin_reconocer)": {
+   "aciertos": 25,
+   "n": 35,
+   "p": 0.01667384780012071
+  },
+  "J (estricto)": {
+   "aciertos": 17,
+   "n": 26,
+   "p": 0.16863754391670227
+  },
+  "J0 (todos)": {
+   "aciertos": 16,
+   "n": 24,
+   "p": 0.15158963203430176
+  },
+  "J0 (sin_reconocer)": {
+   "aciertos": 15,
+   "n": 20,
+   "p": 0.04138946533203125
+  },
+  "J0 (estricto)": {
+   "aciertos": 14,
+   "n": 18,
+   "p": 0.0308837890625
+  }
+ },
+ "rasgos": [
+  {
+   "rasgo": "mov_directo",
+   "maestro_mayor": 25,
+   "n": 32,
+   "frac": 0.78125,
+   "p": 0.0021024015732109547,
+   "dif_mediana": 0.21455627705627706,
+   "med_maestro": 0.41428571428571426,
+   "med_menor": 0.19251887439945092,
+   "q": 0.19552334630861878
+  },
+  {
+   "rasgo": "entropia_prediccion",
+   "maestro_mayor": 24,
+   "n": 32,
+   "frac": 0.75,
+   "p": 0.0070003666914999485,
+   "dif_mediana": 0.3701324410097122,
+   "med_maestro": 2.798120237090565,
+   "med_menor": 2.5475528332116513,
+   "q": 0.2520318180322647
+  },
+  {
+   "rasgo": "x_h_vocabulario",
+   "maestro_mayor": 22,
+   "n": 29,
+   "frac": 0.7586206896551724,
+   "p": 0.008130058646202087,
+   "dif_mediana": 0.10416666666666667,
+   "med_maestro": 0.5520833333333333,
+   "med_menor": 0.44375,
+   "q": 0.2520318180322647
+  },
+  {
+   "rasgo": "ic_medio",
+   "maestro_mayor": 23,
+   "n": 32,
+   "frac": 0.71875,
+   "p": 0.020061607006937265,
+   "dif_mediana": 0.4589714957608826,
+   "med_maestro": 2.747785616091318,
+   "med_menor": 2.3867407854857277,
+   "q": 0.2803897080011666
+  },
+  {
+   "rasgo": "largas_altura_rel",
+   "maestro_mayor": 9,
+   "n": 32,
+   "frac": 0.28125,
+   "p": 0.020061607006937265,
+   "dif_mediana": -0.08931857764546804,
+   "med_maestro": 0.015289449112978746,
+   "med_menor": 0.053428787507153616,
+   "q": 0.2803897080011666
+  },
+  {
+   "rasgo": "motivo_literal",
+   "maestro_mayor": 9,
+   "n": 32,
+   "frac": 0.28125,
+   "p": 0.020061607006937265,
+   "dif_mediana": -0.15051247771836007,
+   "med_maestro": 0.4137037037037037,
+   "med_menor": 0.62890625,
+   "q": 0.2803897080011666
+  },
+  {
+   "rasgo": "final_duracion",
+   "maestro_mayor": 8,
+   "n": 29,
+   "frac": 0.27586206896551724,
+   "p": 0.0241195447742939,
+   "dif_mediana": -0.21130952380952378,
+   "med_maestro": 0.9375,
+   "med_menor": 0.9583333333333333,
+   "q": 0.2803897080011666
+  },
+  {
+   "rasgo": "nct_bordadura",
+   "maestro_mayor": 8,
+   "n": 29,
+   "frac": 0.27586206896551724,
+   "p": 0.0241195447742939,
+   "dif_mediana": -0.012366621067031465,
+   "med_maestro": 0.002824858757062147,
+   "med_menor": 0.01925925925925926,
+   "q": 0.2803897080011666
+  },
+  {
+   "rasgo": "compas_transportado",
+   "maestro_mayor": 9,
+   "n": 31,
+   "frac": 0.2903225806451613,
+   "p": 0.029449373483657837,
+   "dif_mediana": -0.2833333333333333,
+   "med_maestro": 0.4,
+   "med_menor": 0.7361111111111112,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "ct_fuera_tiempo",
+   "maestro_mayor": 22,
+   "n": 32,
+   "frac": 0.6875,
+   "p": 0.050102459732443094,
+   "dif_mediana": 0.08535882661079097,
+   "med_maestro": 0.6076923076923078,
+   "med_menor": 0.5604774535809018,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "lz_complejidad",
+   "maestro_mayor": 22,
+   "n": 32,
+   "frac": 0.6875,
+   "p": 0.050102459732443094,
+   "dif_mediana": 0.3563847277242025,
+   "med_maestro": 2.8989218054316392,
+   "med_menor": 2.568991085426406,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "lz_contorno",
+   "maestro_mayor": 22,
+   "n": 32,
+   "frac": 0.6875,
+   "p": 0.050102459732443094,
+   "dif_mediana": 0.22825824364815017,
+   "med_maestro": 1.6930124516081473,
+   "med_menor": 1.5127727911349238,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "motivo_variado",
+   "maestro_mayor": 22,
+   "n": 32,
+   "frac": 0.6875,
+   "p": 0.050102459732443094,
+   "dif_mediana": 0.07390540870077779,
+   "med_maestro": 0.30305788132508193,
+   "med_menor": 0.19805372807017543,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "mov_oblicuo",
+   "maestro_mayor": 10,
+   "n": 32,
+   "frac": 0.3125,
+   "p": 0.050102459732443094,
+   "dif_mediana": -0.18890151993600268,
+   "med_maestro": 0.2857142857142857,
+   "med_menor": 0.4602787456445993,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "saltos",
+   "maestro_mayor": 22,
+   "n": 32,
+   "frac": 0.6875,
+   "p": 0.050102459732443094,
+   "dif_mediana": 0.02541764246682282,
+   "med_maestro": 0.3471607367327977,
+   "med_menor": 0.29566929133858266,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "x_densidad_acomp",
+   "maestro_mayor": 22,
+   "n": 32,
+   "frac": 0.6875,
+   "p": 0.050102459732443094,
+   "dif_mediana": 0.5286458333333334,
+   "med_maestro": 2.3276654411764706,
+   "med_menor": 1.8671875,
+   "q": 0.2912205471948255
+  },
+  {
+   "rasgo": "ritmo_compases_distintos",
+   "maestro_mayor": 20,
+   "n": 29,
+   "frac": 0.6896551724137931,
+   "p": 0.06142834573984146,
+   "dif_mediana": 0.058333333333333334,
+   "med_maestro": 0.375,
+   "med_menor": 0.25,
+   "q": 0.3284352620442708
+  },
+  {
+   "rasgo": "nct_anticipacion",
+   "maestro_mayor": 14,
+   "n": 19,
+   "frac": 0.7368421052631579,
+   "p": 0.063568115234375,
+   "dif_mediana": 0.0,
+   "med_maestro": 0.0036496350364963502,
+   "med_menor": 0.0,
+   "q": 0.3284352620442708
+  },
+  {
+   "rasgo": "perfecta_en_fuerte",
+   "maestro_mayor": 10,
+   "n": 31,
+   "frac": 0.3225806451612903,
+   "p": 0.07075554598122835,
+   "dif_mediana": -0.07859848484848483,
+   "med_maestro": 0.25,
+   "med_menor": 0.3798076923076923,
+   "q": 0.3463297776975914
+  },
+  {
+   "rasgo": "x_h_tonica_dominante",
+   "maestro_mayor": 10,
+   "n": 30,
+   "frac": 0.3333333333333333,
+   "p": 0.09873714670538902,
+   "dif_mediana": -0.0659558823529412,
+   "med_maestro": 0.6291666666666667,
+   "med_menor": 0.6510416666666667,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "bajo_notas_por_pulso",
+   "maestro_mayor": 21,
+   "n": 32,
+   "frac": 0.65625,
+   "p": 0.11018416518345475,
+   "dif_mediana": 0.36458333333333337,
+   "med_maestro": 1.4821428571428572,
+   "med_menor": 1.2291666666666667,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "ct_notas",
+   "maestro_mayor": 21,
+   "n": 32,
+   "frac": 0.65625,
+   "p": 0.11018416518345475,
+   "dif_mediana": 0.047453884650068334,
+   "med_maestro": 0.6401323198198199,
+   "med_menor": 0.5901894260672886,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "distancia_mel_bajo",
+   "maestro_mayor": 11,
+   "n": 32,
+   "frac": 0.34375,
+   "p": 0.11018416518345475,
+   "dif_mediana": -0.179248143738156,
+   "med_maestro": 1.3199404761904763,
+   "med_menor": 1.5893341076267904,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "ic_stm",
+   "maestro_mayor": 21,
+   "n": 32,
+   "frac": 0.65625,
+   "p": 0.11018416518345475,
+   "dif_mediana": 0.4755814316935161,
+   "med_maestro": 3.189299922866096,
+   "med_menor": 2.6309678622838284,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "imperfecta_en_tiempo",
+   "maestro_mayor": 21,
+   "n": 32,
+   "frac": 0.65625,
+   "p": 0.11018416518345475,
+   "dif_mediana": 0.0662143345710377,
+   "med_maestro": 0.48032407407407407,
+   "med_menor": 0.3798076923076923,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "relleno_mel_por_bajo",
+   "maestro_mayor": 11,
+   "n": 32,
+   "frac": 0.34375,
+   "p": 0.11018416518345475,
+   "dif_mediana": -0.3248479174300749,
+   "med_maestro": 1.3394687791239517,
+   "med_menor": 1.4862536656891496,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "sincronia_ataques",
+   "maestro_mayor": 21,
+   "n": 32,
+   "frac": 0.65625,
+   "p": 0.11018416518345475,
+   "dif_mediana": 0.06881012491534352,
+   "med_maestro": 0.5355392156862745,
+   "med_menor": 0.45678092399403875,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "zlib_razon",
+   "maestro_mayor": 21,
+   "n": 32,
+   "frac": 0.65625,
+   "p": 0.11018416518345475,
+   "dif_mediana": 0.05419165785682972,
+   "med_maestro": 0.29900805164659805,
+   "med_menor": 0.2758839050131926,
+   "q": 0.36596883435933186
+  },
+  {
+   "rasgo": "ritmo_compas_repetido",
+   "maestro_mayor": 10,
+   "n": 29,
+   "frac": 0.3448275862068966,
+   "p": 0.13604594767093658,
+   "dif_mediana": -0.07291666666666669,
+   "med_maestro": 0.875,
+   "med_menor": 0.9375,
+   "q": 0.43628528046196907
+  },
+  {
+   "rasgo": "recuperacion_salto",
+   "maestro_mayor": 11,
+   "n": 31,
+   "frac": 0.3548387096774194,
+   "p": 0.14961278438568115,
+   "dif_mediana": -0.06493055555555555,
+   "med_maestro": 0.6720430107526881,
+   "med_menor": 0.6938502673796791,
+   "q": 0.44883835315704346
+  },
+  {
+   "rasgo": "x_h_acordes_por_compas",
+   "maestro_mayor": 20,
+   "n": 31,
+   "frac": 0.6451612903225806,
+   "p": 0.14961278438568115,
+   "dif_mediana": 0.28125,
+   "med_maestro": 1.2720588235294117,
+   "med_menor": 1.15625,
+   "q": 0.44883835315704346
+  },
+  {
+   "rasgo": "ambito",
+   "maestro_mayor": 20,
+   "n": 32,
+   "frac": 0.625,
+   "p": 0.21532714972272515,
+   "dif_mediana": 2.5,
+   "med_maestro": 21.0,
+   "med_menor": 20.0,
+   "q": 0.5269848664266694
+  },
+  {
+   "rasgo": "ct_en_tiempo",
+   "maestro_mayor": 20,
+   "n": 32,
+   "frac": 0.625,
+   "p": 0.21532714972272515,
+   "dif_mediana": 0.035122620875796984,
+   "med_maestro": 0.6354895104895104,
+   "med_menor": 0.6151315789473684,
+   "q": 0.5269848664266694
+  },
+  {
+   "rasgo": "disonante_en_tiempo",
+   "maestro_mayor": 12,
+   "n": 32,
+   "frac": 0.375,
+   "p": 0.21532714972272515,
+   "dif_mediana": -0.07635879378837125,
+   "med_maestro": 0.16666666666666666,
+   "med_menor": 0.22708333333333333,
+   "q": 0.5269848664266694
+  },
+  {
+   "rasgo": "eco_ret4",
+   "maestro_mayor": 20,
+   "n": 32,
+   "frac": 0.625,
+   "p": 0.21532714972272515,
+   "dif_mediana": 5.950703832597153,
+   "med_maestro": 44.661854103343465,
+   "med_menor": 39.73684210526316,
+   "q": 0.5269848664266694
+  },
+  {
+   "rasgo": "npvi",
+   "maestro_mayor": 20,
+   "n": 32,
+   "frac": 0.625,
+   "p": 0.21532714972272515,
+   "dif_mediana": 1.86144045654415,
+   "med_maestro": 30.707325786666527,
+   "med_menor": 25.812010646771967,
+   "q": 0.5269848664266694
+  },
+  {
+   "rasgo": "rho_salto_duracion",
+   "maestro_mayor": 12,
+   "n": 32,
+   "frac": 0.375,
+   "p": 0.21532714972272515,
+   "dif_mediana": -0.019645211870179355,
+   "med_maestro": -0.02374391839186516,
+   "med_menor": -0.008117050084490488,
+   "q": 0.5269848664266694
+  },
+  {
+   "rasgo": "x_mel_ambito",
+   "maestro_mayor": 20,
+   "n": 32,
+   "frac": 0.625,
+   "p": 0.21532714972272515,
+   "dif_mediana": 2.0,
+   "med_maestro": 21.0,
+   "med_menor": 20.0,
+   "q": 0.5269848664266694
+  },
+  {
+   "rasgo": "arpegio_frac",
+   "maestro_mayor": 17,
+   "n": 27,
+   "frac": 0.6296296296296297,
+   "p": 0.24778856337070465,
+   "dif_mediana": 0.012316384180790962,
+   "med_maestro": 0.023268398268398268,
+   "med_menor": 0.013379273313048147,
+   "q": 0.5761084098368883
+  },
+  {
+   "rasgo": "eco_tirada",
+   "maestro_mayor": 17,
+   "n": 27,
+   "frac": 0.6296296296296297,
+   "p": 0.24778856337070465,
+   "dif_mediana": 5.0,
+   "med_maestro": 16.0,
+   "med_menor": 8.0,
+   "q": 0.5761084098368883
+  },
+  {
+   "rasgo": "nct_escapada",
+   "maestro_mayor": 18,
+   "n": 29,
+   "frac": 0.6206896551724138,
+   "p": 0.26493089646101,
+   "dif_mediana": 0.007106095815773237,
+   "med_maestro": 0.017151818092717826,
+   "med_menor": 0.01688515246508977,
+   "q": 0.6009408139237543
+  },
+  {
+   "rasgo": "cima_en_centro",
+   "maestro_mayor": 10,
+   "n": 26,
+   "frac": 0.38461538461538464,
+   "p": 0.32693958282470703,
+   "dif_mediana": -0.04166666666666666,
+   "med_maestro": 0.25,
+   "med_menor": 0.3666666666666667,
+   "q": 0.7239376476832798
+  },
+  {
+   "rasgo": "largas_acorde",
+   "maestro_mayor": 12,
+   "n": 30,
+   "frac": 0.4,
+   "p": 0.361594608053565,
+   "dif_mediana": -0.08403361344537813,
+   "med_maestro": 0.7530487804878049,
+   "med_menor": 0.7596153846153846,
+   "q": 0.7306033257336821
+  },
+  {
+   "rasgo": "x_h_septima_o_dism",
+   "maestro_mayor": 18,
+   "n": 30,
+   "frac": 0.6,
+   "p": 0.361594608053565,
+   "dif_mediana": 0.02083333333333326,
+   "med_maestro": 0.8229166666666667,
+   "med_menor": 0.7743055555555556,
+   "q": 0.7306033257336821
+  },
+  {
+   "rasgo": "ct_dur",
+   "maestro_mayor": 19,
+   "n": 32,
+   "frac": 0.59375,
+   "p": 0.37708558747544885,
+   "dif_mediana": 0.022080065755787304,
+   "med_maestro": 0.6562386814351864,
+   "med_menor": 0.645047886895713,
+   "q": 0.7306033257336821
+  },
+  {
+   "rasgo": "eco_nuevo",
+   "maestro_mayor": 13,
+   "n": 32,
+   "frac": 0.40625,
+   "p": 0.37708558747544885,
+   "dif_mediana": -7.056203931203932,
+   "med_maestro": 25.0,
+   "med_menor": 30.625,
+   "q": 0.7306033257336821
+  },
+  {
+   "rasgo": "largas_frac",
+   "maestro_mayor": 13,
+   "n": 32,
+   "frac": 0.40625,
+   "p": 0.37708558747544885,
+   "dif_mediana": -0.00990721959281797,
+   "med_maestro": 0.16298701298701299,
+   "med_menor": 0.15090090090090091,
+   "q": 0.7306033257336821
+  },
+  {
+   "rasgo": "rho_duracion_altura",
+   "maestro_mayor": 13,
+   "n": 32,
+   "frac": 0.40625,
+   "p": 0.37708558747544885,
+   "dif_mediana": -0.06252493300496856,
+   "med_maestro": 0.029950668245939425,
+   "med_menor": 0.0544334600391923,
+   "q": 0.7306033257336821
+  },
+  {
+   "rasgo": "paralelas_perfectas_por_compas",
+   "maestro_mayor": 10,
+   "n": 16,
+   "frac": 0.625,
+   "p": 0.454498291015625,
+   "dif_mediana": 0.0,
+   "med_maestro": 0.0,
+   "med_menor": 0.0,
+   "q": 0.8302086484882066
+  },
+  {
+   "rasgo": "x_bajo_ambito",
+   "maestro_mayor": 17,
+   "n": 29,
+   "frac": 0.5862068965517241,
+   "p": 0.45825831964612007,
+   "dif_mediana": 2.5,
+   "med_maestro": 24.0,
+   "med_menor": 19.5,
+   "q": 0.8302086484882066
+  },
+  {
+   "rasgo": "ct_en_parte_fuerte",
+   "maestro_mayor": 13,
+   "n": 31,
+   "frac": 0.41935483870967744,
+   "p": 0.47312965989112854,
+   "dif_mediana": -0.05330882352941174,
+   "med_maestro": 0.6875,
+   "med_menor": 0.6458333333333333,
+   "q": 0.8302086484882066
+  },
+  {
+   "rasgo": "repeticion_nota",
+   "maestro_mayor": 13,
+   "n": 31,
+   "frac": 0.41935483870967744,
+   "p": 0.47312965989112854,
+   "dif_mediana": -0.02761308458982878,
+   "med_maestro": 0.058604917095483135,
+   "med_menor": 0.09726522187822498,
+   "q": 0.8302086484882066
+  },
+  {
+   "rasgo": "x_bajo_semitonos",
+   "maestro_mayor": 13,
+   "n": 31,
+   "frac": 0.41935483870967744,
+   "p": 0.47312965989112854,
+   "dif_mediana": -0.015364256306728774,
+   "med_maestro": 0.14838836477987422,
+   "med_menor": 0.1657142857142857,
+   "q": 0.8302086484882066
+  },
+  {
+   "rasgo": "nct_paso_acentuada",
+   "maestro_mayor": 12,
+   "n": 28,
+   "frac": 0.42857142857142855,
+   "p": 0.5715881884098053,
+   "dif_mediana": -0.0014592933947772668,
+   "med_maestro": 0.021589851024208566,
+   "med_menor": 0.027598020555767037,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "frase_pulsos",
+   "maestro_mayor": 17,
+   "n": 30,
+   "frac": 0.5666666666666667,
+   "p": 0.584664711728692,
+   "dif_mediana": 1.5000000000000004,
+   "med_maestro": 11.6875,
+   "med_menor": 12.875,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "eco_lit",
+   "maestro_mayor": 18,
+   "n": 32,
+   "frac": 0.5625,
+   "p": 0.5966148958541453,
+   "dif_mediana": 2.0851287175914024,
+   "med_maestro": 52.10549645390071,
+   "med_menor": 48.4375,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "eco_var",
+   "maestro_mayor": 18,
+   "n": 32,
+   "frac": 0.5625,
+   "p": 0.5966148958541453,
+   "dif_mediana": 1.0757396753647015,
+   "med_maestro": 23.958333333333336,
+   "med_menor": 20.0,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "entropia_intervalos",
+   "maestro_mayor": 18,
+   "n": 32,
+   "frac": 0.5625,
+   "p": 0.5966148958541453,
+   "dif_mediana": 0.11193911213159402,
+   "med_maestro": 3.2101622101029097,
+   "med_menor": 3.133447026638451,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "ic_de",
+   "maestro_mayor": 14,
+   "n": 32,
+   "frac": 0.4375,
+   "p": 0.5966148958541453,
+   "dif_mediana": -0.034685309447333834,
+   "med_maestro": 1.955875578784898,
+   "med_menor": 1.9527547336583515,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "intervalo_medio",
+   "maestro_mayor": 14,
+   "n": 32,
+   "frac": 0.4375,
+   "p": 0.5966148958541453,
+   "dif_mediana": -0.09602926541859325,
+   "med_maestro": 2.6791812865497078,
+   "med_menor": 2.695498084291188,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "nct_acentuadas_frac",
+   "maestro_mayor": 18,
+   "n": 32,
+   "frac": 0.5625,
+   "p": 0.5966148958541453,
+   "dif_mediana": 0.014541183877568337,
+   "med_maestro": 0.43543956043956045,
+   "med_menor": 0.4537037037037037,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "posicion_cima_global",
+   "maestro_mayor": 14,
+   "n": 32,
+   "frac": 0.4375,
+   "p": 0.5966148958541453,
+   "dif_mediana": -0.052083333333333315,
+   "med_maestro": 0.41666666666666663,
+   "med_menor": 0.32291666666666663,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "x_cromatismo_textura",
+   "maestro_mayor": 18,
+   "n": 32,
+   "frac": 0.5625,
+   "p": 0.5966148958541453,
+   "dif_mediana": 0.0026365307088345117,
+   "med_maestro": 0.038636686054759534,
+   "med_menor": 0.03373205727411918,
+   "q": 0.8807172272132621
+  },
+  {
+   "rasgo": "disonancia_acentuada_por_compas",
+   "maestro_mayor": 14,
+   "n": 31,
+   "frac": 0.45161290322580644,
+   "p": 0.720100131817162,
+   "dif_mediana": -0.09375,
+   "med_maestro": 0.375,
+   "med_menor": 0.36833333333333335,
+   "q": 0.9848428273381775
+  },
+  {
+   "rasgo": "largas_por_grado",
+   "maestro_mayor": 17,
+   "n": 31,
+   "frac": 0.5483870967741935,
+   "p": 0.720100131817162,
+   "dif_mediana": 0.1566399286987522,
+   "med_maestro": 0.5811688311688312,
+   "med_menor": 0.375,
+   "q": 0.9848428273381775
+  },
+  {
+   "rasgo": "posicion_cima_frase",
+   "maestro_mayor": 14,
+   "n": 31,
+   "frac": 0.45161290322580644,
+   "p": 0.720100131817162,
+   "dif_mediana": -0.051329559919985474,
+   "med_maestro": 0.338260582010582,
+   "med_menor": 0.3498076923076923,
+   "q": 0.9848428273381775
+  },
+  {
+   "rasgo": "x_bajo_por_grados",
+   "maestro_mayor": 14,
+   "n": 31,
+   "frac": 0.45161290322580644,
+   "p": 0.720100131817162,
+   "dif_mediana": -0.03663901458019106,
+   "med_maestro": 0.29677672955974843,
+   "med_menor": 0.3587912087912088,
+   "q": 0.9848428273381775
+  },
+  {
+   "rasgo": "x_h_no_diatonico",
+   "maestro_mayor": 14,
+   "n": 31,
+   "frac": 0.45161290322580644,
+   "p": 0.720100131817162,
+   "dif_mediana": -0.01587301587301587,
+   "med_maestro": 0.11805555555555555,
+   "med_menor": 0.11929824561403508,
+   "q": 0.9848428273381775
+  },
+  {
+   "rasgo": "final_estable_largo",
+   "maestro_mayor": 14,
+   "n": 26,
+   "frac": 0.5384615384615384,
+   "p": 0.8450189828872681,
+   "dif_mediana": 0.0,
+   "med_maestro": 0.225,
+   "med_menor": 0.45,
+   "q": 1.0
+  },
+  {
+   "rasgo": "eco_n6080",
+   "maestro_mayor": 13,
+   "n": 28,
+   "frac": 0.4642857142857143,
+   "p": 0.8505540192127228,
+   "dif_mediana": 0.0,
+   "med_maestro": 20.0,
+   "med_menor": 20.0,
+   "q": 1.0
+  },
+  {
+   "rasgo": "nct_apoyatura",
+   "maestro_mayor": 14,
+   "n": 30,
+   "frac": 0.4666666666666667,
+   "p": 0.855535551905632,
+   "dif_mediana": -0.00030525030525030417,
+   "med_maestro": 0.039351851851851846,
+   "med_menor": 0.046225071225071225,
+   "q": 1.0
+  },
+  {
+   "rasgo": "nct_paso",
+   "maestro_mayor": 14,
+   "n": 30,
+   "frac": 0.4666666666666667,
+   "p": 0.855535551905632,
+   "dif_mediana": -0.00024398178269355308,
+   "med_maestro": 0.07111251580278129,
+   "med_menor": 0.0833976833976834,
+   "q": 1.0
+  },
+  {
+   "rasgo": "cima_repetida",
+   "maestro_mayor": 17,
+   "n": 32,
+   "frac": 0.53125,
+   "p": 0.860050065908581,
+   "dif_mediana": 0.0015334588067097109,
+   "med_maestro": 0.020309278350515464,
+   "med_menor": 0.01925925925925926,
+   "q": 1.0
+  },
+  {
+   "rasgo": "cromatismo",
+   "maestro_mayor": 17,
+   "n": 32,
+   "frac": 0.53125,
+   "p": 0.860050065908581,
+   "dif_mediana": 0.01296296296296296,
+   "med_maestro": 0.06487493987493986,
+   "med_menor": 0.05516364334389097,
+   "q": 1.0
+  },
+  {
+   "rasgo": "eco_tema",
+   "maestro_mayor": 17,
+   "n": 32,
+   "frac": 0.53125,
+   "p": 0.860050065908581,
+   "dif_mediana": 1.6852981029810277,
+   "med_maestro": 34.84848484848485,
+   "med_menor": 35.41666666666667,
+   "q": 1.0
+  },
+  {
+   "rasgo": "grados_conjuntos",
+   "maestro_mayor": 15,
+   "n": 32,
+   "frac": 0.46875,
+   "p": 0.860050065908581,
+   "dif_mediana": -0.02556870818322178,
+   "med_maestro": 0.5474719101123595,
+   "med_menor": 0.5769966523194643,
+   "q": 1.0
+  },
+  {
+   "rasgo": "mov_contrario",
+   "maestro_mayor": 15,
+   "n": 32,
+   "frac": 0.46875,
+   "p": 0.860050065908581,
+   "dif_mediana": -0.0009749173270106604,
+   "med_maestro": 0.281524926686217,
+   "med_menor": 0.2792207792207792,
+   "q": 1.0
+  },
+  {
+   "rasgo": "nct_otra",
+   "maestro_mayor": 15,
+   "n": 32,
+   "frac": 0.46875,
+   "p": 0.860050065908581,
+   "dif_mediana": -0.015250965250965247,
+   "med_maestro": 0.11738208797032326,
+   "med_menor": 0.11821155943293347,
+   "q": 1.0
+  },
+  {
+   "rasgo": "arco_frase",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": -0.02448706390493114,
+   "med_maestro": -4.538706122500817e-05,
+   "med_menor": 0.05060919842685263,
+   "q": 1.0
+  },
+  {
+   "rasgo": "cambios_direccion",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": 0.012125815235824872,
+   "med_maestro": 0.48469387755102045,
+   "med_menor": 0.47829532983782463,
+   "q": 1.0
+  },
+  {
+   "rasgo": "eco_fig",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": -0.1105419272085939,
+   "med_maestro": 1.515432098765432,
+   "med_menor": 1.7458172458172458,
+   "q": 1.0
+  },
+  {
+   "rasgo": "eco_ideas_tir",
+   "maestro_mayor": 15,
+   "n": 29,
+   "frac": 0.5172413793103449,
+   "p": 1.0,
+   "dif_mediana": 0.0,
+   "med_maestro": 1.1642461964038726,
+   "med_menor": 1.1785714285714286,
+   "q": 1.0
+  },
+  {
+   "rasgo": "entropia_duraciones",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": -0.028122476457885237,
+   "med_maestro": 1.0579466569352431,
+   "med_menor": 1.093204653671834,
+   "q": 1.0
+  },
+  {
+   "rasgo": "entropia_grados",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": 0.010808095454621247,
+   "med_maestro": 3.024894067095044,
+   "med_menor": 2.967309123720811,
+   "q": 1.0
+  },
+  {
+   "rasgo": "frases_por_compas",
+   "maestro_mayor": 15,
+   "n": 29,
+   "frac": 0.5172413793103449,
+   "p": 1.0,
+   "dif_mediana": 0.0,
+   "med_maestro": 0.3125,
+   "med_menor": 0.21875,
+   "q": 1.0
+  },
+  {
+   "rasgo": "notas_por_pulso",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": -0.03618421052631582,
+   "med_maestro": 1.6927083333333335,
+   "med_menor": 1.90625,
+   "q": 1.0
+  },
+  {
+   "rasgo": "piano_formula_pct",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": -1.4364767665824019,
+   "med_maestro": 35.845295055821374,
+   "med_menor": 39.477726574500764,
+   "q": 1.0
+  },
+  {
+   "rasgo": "piano_socio_pct",
+   "maestro_mayor": 16,
+   "n": 31,
+   "frac": 0.5161290322580645,
+   "p": 1.0,
+   "dif_mediana": 0.6944444444444446,
+   "med_maestro": 20.402077722200847,
+   "med_menor": 17.708333333333336,
+   "q": 1.0
+  },
+  {
+   "rasgo": "puntillo_frac",
+   "maestro_mayor": 14,
+   "n": 28,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": 0.0,
+   "med_maestro": 0.025098039215686277,
+   "med_menor": 0.01439363005308289,
+   "q": 1.0
+  },
+  {
+   "rasgo": "saltos_grandes",
+   "maestro_mayor": 16,
+   "n": 32,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": -0.006985855443205721,
+   "med_maestro": 0.1760154738878143,
+   "med_menor": 0.16472583380440925,
+   "q": 1.0
+  },
+  {
+   "rasgo": "x_claves_distintas",
+   "maestro_mayor": 11,
+   "n": 22,
+   "frac": 0.5,
+   "p": 1.0,
+   "dif_mediana": 0.0,
+   "med_maestro": 4.0,
+   "med_menor": 3.0,
+   "q": 1.0
+  },
+  {
+   "rasgo": "x_compases_fuera_de_tono",
+   "maestro_mayor": 14,
+   "n": 29,
+   "frac": 0.4827586206896552,
+   "p": 1.0,
+   "dif_mediana": 0.0,
+   "med_maestro": 0.5625,
+   "med_menor": 0.6024305555555556,
+   "q": 1.0
+  },
+  {
+   "rasgo": "x_textura_compas_literal",
+   "maestro_mayor": 15,
+   "n": 29,
+   "frac": 0.5172413793103449,
+   "p": 1.0,
+   "dif_mediana": 0.0,
+   "med_maestro": 0.0625,
+   "med_menor": 0.0625,
+   "q": 1.0
+  }
+ ],
+ "clasificador": {
+  "superficie (71)": {
+   "k=1": {
+    "aciertos": 25,
+    "n": 32,
+    "p": 0.0021024015732109547,
+    "rasgos_mas_elegidos": [
+     [
+      "mov_directo",
+      32
+     ]
+    ]
+   },
+   "k=3": {
+    "aciertos": 27,
+    "n": 32,
+    "p": 0.00011307420209050179,
+    "rasgos_mas_elegidos": [
+     [
+      "mov_directo",
+      32
+     ],
+     [
+      "ic_medio",
+      32
+     ],
+     [
+      "mov_oblicuo",
+      22
+     ],
+     [
+      "entropia_prediccion",
+      9
+     ],
+     [
+      "compas_transportado",
+      1
+     ]
+    ]
+   },
+   "k=5": {
+    "aciertos": 25,
+    "n": 32,
+    "p": 0.0021024015732109547,
+    "rasgos_mas_elegidos": [
+     [
+      "mov_directo",
+      32
+     ],
+     [
+      "ic_medio",
+      32
+     ],
+     [
+      "entropia_prediccion",
+      32
+     ],
+     [
+      "mov_oblicuo",
+      31
+     ],
+     [
+      "compas_transportado",
+      28
+     ],
+     [
+      "ic_stm",
+      2
+     ]
+    ]
+   }
+  },
+  "armonía/forma/textura (extra)": {
+   "k=1": {
+    "aciertos": 22,
+    "n": 32,
+    "p": 0.050102459732443094,
+    "rasgos_mas_elegidos": [
+     [
+      "x_h_vocabulario",
+      32
+     ]
+    ]
+   },
+   "k=3": {
+    "aciertos": 21,
+    "n": 32,
+    "p": 0.11018416518345475,
+    "rasgos_mas_elegidos": [
+     [
+      "x_h_vocabulario",
+      32
+     ],
+     [
+      "x_h_acordes_por_compas",
+      32
+     ],
+     [
+      "x_bajo_ambito",
+      26
+     ],
+     [
+      "x_densidad_acomp",
+      3
+     ],
+     [
+      "x_mel_ambito",
+      1
+     ],
+     [
+      "x_h_septima_o_dism",
+      1
+     ]
+    ]
+   },
+   "k=5": {
+    "aciertos": 20,
+    "n": 32,
+    "p": 0.21532714972272515,
+    "rasgos_mas_elegidos": [
+     [
+      "x_h_vocabulario",
+      32
+     ],
+     [
+      "x_h_acordes_por_compas",
+      32
+     ],
+     [
+      "x_bajo_ambito",
+      32
+     ],
+     [
+      "x_densidad_acomp",
+      28
+     ],
+     [
+      "x_h_septima_o_dism",
+      19
+     ],
+     [
+      "x_mel_ambito",
+      14
+     ]
+    ]
+   }
+  },
+  "economía y piano (obra)": {
+   "k=1": {
+    "aciertos": 16,
+    "n": 32,
+    "p": 1.0,
+    "rasgos_mas_elegidos": [
+     [
+      "eco_tirada",
+      29
+     ],
+     [
+      "eco_nuevo",
+      3
+     ]
+    ]
+   },
+   "k=3": {
+    "aciertos": 20,
+    "n": 32,
+    "p": 0.21532714972272515,
+    "rasgos_mas_elegidos": [
+     [
+      "eco_tirada",
+      32
+     ],
+     [
+      "eco_nuevo",
+      32
+     ],
+     [
+      "eco_ret4",
+      26
+     ],
+     [
+      "eco_var",
+      5
+     ],
+     [
+      "eco_lit",
+      1
+     ]
+    ]
+   },
+   "k=5": {
+    "aciertos": 20,
+    "n": 32,
+    "p": 0.21532714972272515,
+    "rasgos_mas_elegidos": [
+     [
+      "eco_tirada",
+      32
+     ],
+     [
+      "eco_nuevo",
+      32
+     ],
+     [
+      "eco_ret4",
+      32
+     ],
+     [
+      "eco_lit",
+      27
+     ],
+     [
+      "eco_var",
+      22
+     ],
+     [
+      "piano_socio_pct",
+      6
+     ]
+    ]
+   }
+  },
+  "todos": {
+   "k=1": {
+    "aciertos": 25,
+    "n": 32,
+    "p": 0.0021024015732109547,
+    "rasgos_mas_elegidos": [
+     [
+      "mov_directo",
+      32
+     ]
+    ]
+   },
+   "k=3": {
+    "aciertos": 22,
+    "n": 32,
+    "p": 0.050102459732443094,
+    "rasgos_mas_elegidos": [
+     [
+      "mov_directo",
+      32
+     ],
+     [
+      "ic_medio",
+      30
+     ],
+     [
+      "x_h_vocabulario",
+      21
+     ],
+     [
+      "mov_oblicuo",
+      9
+     ],
+     [
+      "entropia_prediccion",
+      4
+     ]
+    ]
+   },
+   "k=5": {
+    "aciertos": 26,
+    "n": 32,
+    "p": 0.0005350527353584766,
+    "rasgos_mas_elegidos": [
+     [
+      "mov_directo",
+      32
+     ],
+     [
+      "ic_medio",
+      32
+     ],
+     [
+      "x_h_vocabulario",
+      32
+     ],
+     [
+      "mov_oblicuo",
+      30
+     ],
+     [
+      "entropia_prediccion",
+      29
+     ],
+     [
+      "compas_transportado",
+      4
+     ]
+    ]
+   }
+  }
+ },
+ "J_por_par": {
+  "P13": 0.5,
+  "P05": 0.0,
+  "P11": 1.0,
+  "P21": 1.0,
+  "P04": 1.0,
+  "P08": 1.0,
+  "P01": 1.0,
+  "P24": 1.0,
+  "P15": 0.0,
+  "P14": 0.5,
+  "P07": 0.0,
+  "P20": 1.0,
+  "P06": 0.5,
+  "P09": 0.5,
+  "P02": 1.0,
+  "P03": 1.0,
+  "P19": 1.0,
+  "P18": 0.5,
+  "P10": 1.0,
+  "P16": 1.0,
+  "P25": 0.5,
+  "P12": 0.5,
+  "P22": 0.0,
+  "P17": 1.0
+ },
+ "corr_J_Aestrella": -0.08920522733607905
+}

@@ -1,0 +1,23 @@
+{"fragmento": "F13", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 2, "tiempo": 1.75, "nivel": "inciso", "razones": ["respiracion"], "confianza": 2, "explicacion": "Tras el grupeto y la caída a do#4 hay un silencio de semicorchea; la anacrusa fa#4 salta a la nota tenida la (segundo inciso, en secuencia del primero)."},
+  {"compas": 4, "tiempo": 2.75, "nivel": "frase", "razones": ["respiracion", "cambio_material"], "confianza": 2, "explicacion": "La primera frase se cierra en re–mi con un silencio; la anacrusa la4 lleva a do#5 y a la nueva idea descendente mi5–re5–do#5 sobre re mayor (cc. 5–8)."},
+  {"compas": 6, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 2, "explicacion": "El c. 6 repite literalmente el motivo de un compás del c. 5."},
+  {"compas": 7, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1, "explicacion": "Tercera vez del motivo, ahora alargado hacia la cadencia."},
+  {"compas": 9, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "nota_larga", "cambio_material"], "confianza": 3, "explicacion": "Cadencia en fa# con nota larga (c. 8); entra una sección nueva en ff sobre pedal de do#."},
+  {"compas": 11, "tiempo": 1, "nivel": "inciso", "razones": ["nota_larga", "repeticion"], "confianza": 3, "explicacion": "Tras el si4 largo del c. 10, vuelve el mismo motivo de dos compases."},
+  {"compas": 13, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "repeticion"], "confianza": 2, "explicacion": "El si4 largo y la llamada en fz (sol#5–fa#5) cierran el bloque de cuatro compases; se repite entero el bloque de los cc. 9–12."},
+  {"compas": 15, "tiempo": 1, "nivel": "inciso", "razones": ["nota_larga", "repeticion"], "confianza": 3, "explicacion": "Otra vez el motivo de dos compases tras el si4 largo."},
+  {"compas": 17, "tiempo": 1, "nivel": "frase", "razones": ["repeticion", "cambio_material"], "confianza": 3, "explicacion": "Tras la bajada cromática del c. 16 vuelve el tema del principio, en f."},
+  {"compas": 18, "tiempo": 1.75, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 2, "explicacion": "Mismo corte que en el c. 2: silencio y anacrusa fa#4 hacia la nota tenida."},
+  {"compas": 20, "tiempo": 2.75, "nivel": "frase", "razones": ["respiracion", "cambio_material"], "confianza": 2, "explicacion": "Silencio y anacrusa la4 a do#5 tenido, que arranca una secuencia descendente nueva (grupeto de tresillo por compás)."},
+  {"compas": 21, "tiempo": 2.75, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 2, "explicacion": "Eslabón de la secuencia: silencio, anacrusa sol#4 y si4 tenido que inicia el grupeto un tono más abajo."},
+  {"compas": 22, "tiempo": 2.75, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 2, "explicacion": "Siguiente eslabón: silencio, anacrusa fa#4 y la4 tenido."},
+  {"compas": 23, "tiempo": 2.75, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 2, "explicacion": "Último eslabón: silencio, anacrusa mi4 a sol4 y grupeto cromático."},
+  {"compas": 24, "tiempo": 3, "nivel": "frase", "razones": ["repeticion"], "confianza": 2, "explicacion": "El fa#4 del t. 3, ligado al c. 25, es ya la primera nota del tema inicial que vuelve (elisión: la secuencia desemboca en la reexposición)."},
+  {"compas": 26, "tiempo": 1.75, "nivel": "inciso", "razones": ["respiracion", "repeticion"], "confianza": 2, "explicacion": "Igual que en los cc. 2 y 18."},
+  {"compas": 28, "tiempo": 2.75, "nivel": "frase", "razones": ["respiracion", "cambio_material"], "confianza": 2, "explicacion": "Igual que en el c. 4: anacrusa a la segunda frase (motivo descendente repetido, ahora en p)."},
+  {"compas": 30, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 2, "explicacion": "Repetición literal del motivo del c. 29."},
+  {"compas": 31, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1, "explicacion": "Tercera vez del motivo, que se alarga hasta la cadencia final en fa# (c. 32)."}
+ ],
+ "comentario": "Vals lento en fa# menor (3/4) en forma A–B–A–transición–A: el tema A son dos frases de cuatro compases (la primera, dos incisos con grupeto de tresillo y salto a nota tenida; la segunda, un motivo de un compás dicho tres veces hasta la cadencia). La sección B, en ff sobre pedal de do#, repite un motivo de dos compases cuatro veces; antes de la última vuelta de A hay una secuencia descendente de cuatro eslabones que desemboca por elisión en el tema. No identifico la obra con seguridad."}

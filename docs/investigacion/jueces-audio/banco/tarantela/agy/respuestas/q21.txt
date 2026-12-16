@@ -1,0 +1,53 @@
+{
+  "descripcion": {
+    "A": "Pieza breve (~02:31) para violín y piano en estilo virtuosístico neorromántico. 1) Forma: abre con un motivo lema incisivo en modo menor (00:00–00:05) seguido de una sección A rápida y ágil (00:05–00:28), transición arpegiada (00:28–00:35), sección B lírica y cantabile (00:35–00:55) y retransición rápida (00:55–00:59). En 01:00–01:02 vuelve el motivo lema y en 01:02 regresa A (A'), pero expandida con desarrollo secuencial más virtuosístico, registro más agudo y mayor densidad hacia el clímax (01:02–01:47). Sigue un episodio contrastante de suspensión dramática (01:47–02:14) y una coda presto vertiginosa (02:14–02:31). 2) Melodía principal: combina el gesto ornamentado inicial y carreras articuladas de semicorcheas; en la exposición alcanza una cima local hacia 00:21–00:23, mientras que la cima absoluta llega en el desarrollo/regreso de A' hacia 01:35–01:38 en una nota muy aguda y sostenida. 3) Bajo y acompañamiento: en A y B el bajo se mueve con dirección armónica funcional clara (no estático) y el acompañamiento cambia según la sección: articulado y rítmico en A (00:05), arpegiado y fluido en B (00:35), denso y acórdico hacia el clímax (01:25–01:38) y transformado en un pulso seco, repetitivo y casi estático en ostinato en 01:47–01:57. 4) Contraste: real entre secciones en ritmo, articulación, textura, registro y modo (paso del menor picado y rápido de A al canto legato y más luminoso/mayor de B en 00:35, al ostinato contenido con lamento sostenido en 01:47–02:14 y a la irrupción presto final en 02:14). 5) Clímax: se prepara desde ~01:22 mediante secuencias ascendentes continuas y carreras cada vez más agudas y densas, culminando en 01:35–01:38 antes de descargarse en pasajes descendentes hasta 01:47 (con una segunda cumbre de tensión contenida en la larga nota tenida del violín entre 02:03 y 02:13). Composición vs. producción: la composición está bien construida y articulada, pero la producción suena claramente a instrumentos virtuales/sampleados (MIDI), con mezcla limpia y equilibrada aunque con un violín de timbre algo sintético, vibrato muy regular en notas largas y una reverberación discreta y algo artificial.",
+    "B": "Es exactamente la misma música que A y, juzgando solo de oído, suena también idéntica en interpretación y producción (mismo tempo, duración aproximada de ~02:31, mismas notas, dinámica, timbres sampleados de violín y piano, balance y sala). Presenta la misma arquitectura: motivo lema inicial (00:00–00:05), sección A rápida en menor con cima local hacia 00:21–00:23 (00:05–00:28), transición arpegiada (00:28–00:35), sección B lírica cantabile con acompañamiento fluido y cima expresiva hacia 00:46–00:50 (00:35–00:55), retorno del motivo lema en 01:00–01:02 y sección A' desarrollada hacia el clímax principal en 01:35–01:38 (preparado con escaladas secuenciales desde ~01:22), episodio contrastante de pulso seco en ostinato (01:47–01:57) con canto lento y nota larga suspendida del violín (01:57–02:14), y coda presto con acordes finales contundentes (02:14–02:31). Al igual que en A, el diseño compositivo es sólido mientras que la realización sonora delata síntesis/muestras con vibrato mecánico."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:05 — Motivo lema incisivo en el violín respondido por el piano; define el carácter en modo menor y reaparece como ancla estructural.",
+      "00:05–00:28 — Exposición de A con carreras ágiles de semicorcheas sobre bajo móvil y funcional; cima local en el agudo hacia 00:21–00:23.",
+      "00:35–00:55 — Sección B contrastante: cambio a modo más luminoso, violín cantabile legato y acompañamiento pianístico arpegiado que alcanza su mayor vuelo hacia 00:46–00:50.",
+      "01:00–01:02 — Regreso reconocible del motivo lema que da paso a una sección A' más desarrollada y virtuosística.",
+      "01:22–01:38 — Preparación mediante secuencias ascendentes continuas hasta el clímax principal en una nota aguda sostenida y tensa (01:35–01:38).",
+      "01:47–02:14 — Ruptura de textura hacia un pulso seco y repetitivo del piano (01:47) sobre el que el violín canta y sostiene una nota larga con gran tensión (01:57–02:13).",
+      "02:14–02:31 — Coda presto de carreras continuas rematada por acordes finales enérgicos y rotundos (02:28–02:31)."
+    ],
+    "B": [
+      "00:00–00:05 — Mismo motivo lema inicial en violín y respuesta del piano, sin cambios perceptibles respecto a A.",
+      "00:05–00:28 — Misma exposición rápida de A en menor con bajo direccional y ascenso al agudo en 00:21–00:23.",
+      "00:35–00:55 — Misma sección B lírica cantabile con acompañamiento fluido y clímax lírico en 00:46–00:50.",
+      "01:00–01:02 — Mismo retorno del motivo lema seguido de la reexposición ampliada y virtuosística.",
+      "01:22–01:38 — Misma escalada secuencial hacia el clímax agudo de 01:35–01:38.",
+      "01:47–02:14 — Mismo episodio de pulso seco en ostinato y larga nota tenida del violín con vibrato muy regular (producción sintética idéntica).",
+      "02:14–02:31 — Misma coda presto y cadencia final en 02:28–02:31."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

@@ -1,0 +1,254 @@
+{
+ "bach-bwv620a-620-christus-der-uns-selig-macht": {
+  "primera": {
+   "mel": 0.7287117731567775,
+   "bajo": 0.6104798678480269,
+   "compases": null,
+   "negras": 100.0
+  },
+  "definitiva": {
+   "mel": 0.6195575523976392,
+   "bajo": 0.7345406862592613,
+   "compases": null,
+   "negras": 100.0
+  }
+ },
+ "bach-bwv630a-630-heut-triumphieret": {
+  "primera": {
+   "mel": 0.799090296793095,
+   "bajo": 0.5303657950417494,
+   "compases": null,
+   "negras": 158.0
+  },
+  "definitiva": {
+   "mel": 0.7933034328684975,
+   "bajo": 0.5733915331255895,
+   "compases": null,
+   "negras": 162.0
+  }
+ },
+ "bach-bwv658a-658-von-gott-will-ich-nicht-lassen": {
+  "primera": {
+   "mel": 0.7764283587465172,
+   "bajo": 1.047825814756477,
+   "compases": null,
+   "negras": 112.5
+  },
+  "definitiva": {
+   "mel": 0.7769739283600771,
+   "bajo": 0.9809380440158632,
+   "compases": null,
+   "negras": 116.5
+  }
+ },
+ "bach-bwv659a-659-nun-komm-der-heiden-heiland": {
+  "primera": {
+   "mel": 0.4438043803104178,
+   "bajo": 0.6637166386178643,
+   "compases": null,
+   "negras": 136.0
+  },
+  "definitiva": {
+   "mel": 0.47342221403531326,
+   "bajo": 0.6662083444681864,
+   "compases": null,
+   "negras": 136.0
+  }
+ },
+ "bach-bwv660a-660-nun-komm-trio": {
+  "primera": {
+   "mel": 0.9171536785270875,
+   "bajo": 1.1803473138576253,
+   "compases": null,
+   "negras": 167.5
+  },
+  "definitiva": {
+   "mel": 0.8929131028785985,
+   "bajo": 1.2064288123159097,
+   "compases": null,
+   "negras": 167.5
+  }
+ },
+ "bach-bwv665a-665-jesus-christus-unser-heiland": {
+  "primera": {
+   "mel": 0.6536634513875812,
+   "bajo": 0.6229143537988194,
+   "compases": null,
+   "negras": 208.0
+  },
+  "definitiva": {
+   "mel": 0.6578042548127797,
+   "bajo": 0.6391441438535813,
+   "compases": null,
+   "negras": 208.0
+  }
+ },
+ "bach-bwv666a-666-jesus-christus-alio-modo": {
+  "primera": {
+   "mel": 0.46784156259197274,
+   "bajo": 0.5358410853561797,
+   "compases": null,
+   "negras": 228.0
+  },
+  "definitiva": {
+   "mel": 0.48203465261085093,
+   "bajo": 0.5105192636366034,
+   "compases": null,
+   "negras": 228.0
+  }
+ },
+ "bach-bwv667b-667-komm-gott-schoepfer": {
+  "primera": {
+   "mel": 0.4696704853314503,
+   "bajo": 0.5472783335998681,
+   "compases": null,
+   "negras": 156.0
+  },
+  "definitiva": {
+   "mel": 0.4053778511636048,
+   "bajo": 0.4770009999637483,
+   "compases": null,
+   "negras": 156.0
+  }
+ },
+ "bach-bwv846a-846-preludio-do": {
+  "primera": {
+   "mel": 1.5048907372360396,
+   "bajo": 1.089062779510675,
+   "compases": null,
+   "negras": 108.0
+  },
+  "definitiva": {
+   "mel": 1.548596115078248,
+   "bajo": 1.0713501553976164,
+   "compases": 35,
+   "negras": 140.0
+  }
+ },
+ "bach-bwv847a-847-preludio-dom": {
+  "primera": {
+   "mel": 1.155234670317762,
+   "bajo": 1.1626720620509046,
+   "compases": null,
+   "negras": 108.0
+  },
+  "definitiva": {
+   "mel": 0.9663156818869991,
+   "bajo": 1.0702214570013928,
+   "compases": 38,
+   "negras": 152.0
+  }
+ },
+ "bach-bwv851a-851-preludio-rem": {
+  "primera": {
+   "mel": 1.2372923089396957,
+   "bajo": 1.285064701678972,
+   "compases": null,
+   "negras": 59.99999999999999
+  },
+  "definitiva": {
+   "mel": 1.1218671919905012,
+   "bajo": 1.3352465471068578,
+   "compases": 26,
+   "negras": 103.99999999999999
+  }
+ },
+ "bach-bwv855a-855-preludio-mim": {
+  "primera": {
+   "mel": 1.7392353419581665,
+   "bajo": 1.7202162192508477,
+   "compases": null,
+   "negras": 92.0
+  },
+  "definitiva": {
+   "mel": 0.9174475614203897,
+   "bajo": 1.6541934112132946,
+   "compases": 41,
+   "negras": 164.0
+  }
+ },
+ "bach-bwv870a-870-preludio-do": {
+  "primera": {
+   "mel": 0.23610513638361855,
+   "bajo": 0.35830255915185594,
+   "compases": 17,
+   "negras": 68.0
+  },
+  "definitiva": {
+   "mel": 0.4940843784064442,
+   "bajo": 0.6541605019409175,
+   "compases": 34,
+   "negras": 136.0
+  }
+ },
+ "bach-bwv872a-872-fuga-dos": {
+  "primera": {
+   "mel": 0.5856792210322074,
+   "bajo": 0.36630839197809784,
+   "compases": 19,
+   "negras": 75.5
+  },
+  "definitiva": {
+   "mel": 0.42837090633971553,
+   "bajo": 0.33059491474268354,
+   "compases": 35,
+   "negras": 139.5
+  }
+ },
+ "bach-bwv872a-872-preludio-dos": {
+  "primera": {
+   "mel": 0.3609280592738835,
+   "bajo": 0.4681900860977178,
+   "compases": 51,
+   "negras": 135.0
+  },
+  "definitiva": {
+   "mel": 1.3893476479010431,
+   "bajo": 1.1228144227280201,
+   "compases": 51,
+   "negras": 135.0
+  }
+ },
+ "bach-bwv875a-875-preludio-rem": {
+  "primera": {
+   "mel": 0.40063421845599234,
+   "bajo": 0.3312225833764063,
+   "compases": null,
+   "negras": 129.0
+  },
+  "definitiva": {
+   "mel": 0.46521727394898865,
+   "bajo": 0.48549152153403746,
+   "compases": 61,
+   "negras": 183.0
+  }
+ },
+ "bach-bwv901-886-fuga-lab": {
+  "primera": {
+   "mel": 0.5584530384660099,
+   "bajo": 0.498491604477638,
+   "compases": 24,
+   "negras": 95.5
+  },
+  "definitiva": {
+   "mel": 0.6788562566198088,
+   "bajo": 0.7189724322627806,
+   "compases": 50,
+   "negras": 199.5
+  }
+ },
+ "bach-bwv902-884-fuga-sol": {
+  "primera": {
+   "mel": 0.6377571339819982,
+   "bajo": 0.7434046817323762,
+   "compases": 60,
+   "negras": 89.75
+  },
+  "definitiva": {
+   "mel": 0.6958379404184997,
+   "bajo": 0.5581665821218276,
+   "compases": 72,
+   "negras": 107.75
+  }
+ }
+}

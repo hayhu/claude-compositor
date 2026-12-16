@@ -1,0 +1,9 @@
+A = variante-a.ly   B = referencia-rondo.ly
+  todas: A -2.63  B -1.48  Δ -1.15  →  B (leve)
+  melodia  Δ -2.51
+  textura  Δ +0.97
+  superficie  Δ -0.71   (A -1.47, B -0.76)
+  bajo        Δ -0.02   (A +0.56, B +0.58)
+  capas       Δ +1.14   (A -0.23, B -1.37)
+  forma       Δ -1.19   (A -1.02, B +0.17)
+  Si las dos versiones difieren en sencillez (repetir, bajo quieto) más que en «sucesos», el modelo acierta la mitad de las veces: que lo decida el juez J2.

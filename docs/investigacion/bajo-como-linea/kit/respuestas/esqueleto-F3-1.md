@@ -1,0 +1,4 @@
+Mejor: A
+Confianza: 4
+Por qué: Con la misma melodía, el bajo de A es una línea con dirección: baja C3–D3–Bb2–A2 (c. 3–4) hasta una semicadencia sobre la mayor (V de re menor) y desde allí sube por cromatismo F#2–G2–F2 | E2–F2–G2 | A2–Bb2–B2 | C3 (c. 5–8), con dominantes secundarias (D7/F#, G7/F, C7/E) que empujan hacia la llegada a do. B, en cambio, salta de fundamental en fundamental y cae muy grave (Bb2–D2 en el c. 2, D2 en el c. 5); además se asienta en la tónica ya en el c. 4 con un débil C7/Bb–F/A, lo que resta tensión a la primera frase. Sus disposiciones son más turbias (F3 sobre el bajo C3 en el c. 1, el E4 rozando el F4 de la melodía en el c. 3) y se estanca en el mismo C7 [E3 Bb3] en los c. 6 y 8; A tiene su propio defecto, un acompañamiento algo alto y apretado en los c. 1–3 (bajo en F3/D3 pegado a la mano derecha).
+¿Reconoces alguna?: ninguna

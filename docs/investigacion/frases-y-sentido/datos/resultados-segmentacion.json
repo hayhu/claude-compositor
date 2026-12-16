@@ -1,0 +1,895 @@
+{
+ "total": {
+  "llm-frase|medio-compas": {
+   "P": 0.75,
+   "R": 0.308,
+   "F1": 0.437,
+   "pred": 92,
+   "verdad": 224,
+   "tp": 69
+  },
+  "llm-frase|negra": {
+   "P": 0.707,
+   "R": 0.29,
+   "F1": 0.411,
+   "pred": 92,
+   "verdad": 224,
+   "tp": 65
+  },
+  "llm-todo|medio-compas": {
+   "P": 0.664,
+   "R": 0.75,
+   "F1": 0.704,
+   "pred": 253,
+   "verdad": 224,
+   "tp": 168
+  },
+  "llm-todo|negra": {
+   "P": 0.621,
+   "R": 0.701,
+   "F1": 0.658,
+   "pred": 253,
+   "verdad": 224,
+   "tp": 157
+  },
+  "lbdm|medio-compas": {
+   "P": 0.513,
+   "R": 0.621,
+   "F1": 0.562,
+   "pred": 271,
+   "verdad": 224,
+   "tp": 139
+  },
+  "lbdm|negra": {
+   "P": 0.48,
+   "R": 0.58,
+   "F1": 0.525,
+   "pred": 271,
+   "verdad": 224,
+   "tp": 130
+  },
+  "grouper|medio-compas": {
+   "P": 0.563,
+   "R": 0.812,
+   "F1": 0.665,
+   "pred": 323,
+   "verdad": 224,
+   "tp": 182
+  },
+  "grouper|negra": {
+   "P": 0.533,
+   "R": 0.768,
+   "F1": 0.629,
+   "pred": 323,
+   "verdad": 224,
+   "tp": 172
+  },
+  "cada-2|medio-compas": {
+   "P": 0.631,
+   "R": 0.732,
+   "F1": 0.678,
+   "pred": 260,
+   "verdad": 224,
+   "tp": 164
+  },
+  "cada-2|negra": {
+   "P": 0.592,
+   "R": 0.688,
+   "F1": 0.636,
+   "pred": 260,
+   "verdad": 224,
+   "tp": 154
+  },
+  "cada-4|medio-compas": {
+   "P": 0.711,
+   "R": 0.384,
+   "F1": 0.499,
+   "pred": 121,
+   "verdad": 224,
+   "tp": 86
+  },
+  "cada-4|negra": {
+   "P": 0.669,
+   "R": 0.362,
+   "F1": 0.47,
+   "pred": 121,
+   "verdad": 224,
+   "tp": 81
+  }
+ },
+ "por_fragmento": {
+  "F01": {
+   "llm-frase": {
+    "pred": 2,
+    "verdad": 4,
+    "f1": 0.667
+   },
+   "llm-todo": {
+    "pred": 6,
+    "verdad": 4,
+    "f1": 0.6
+   },
+   "lbdm": {
+    "pred": 12,
+    "verdad": 4,
+    "f1": 0.5
+   },
+   "grouper": {
+    "pred": 5,
+    "verdad": 4,
+    "f1": 0.667
+   },
+   "cada-2": {
+    "pred": 6,
+    "verdad": 4,
+    "f1": 0.6
+   },
+   "cada-4": {
+    "pred": 3,
+    "verdad": 4,
+    "f1": 0.571
+   }
+  },
+  "F02": {
+   "llm-frase": {
+    "pred": 1,
+    "verdad": 5,
+    "f1": 0.333
+   },
+   "llm-todo": {
+    "pred": 6,
+    "verdad": 5,
+    "f1": 0.545
+   },
+   "lbdm": {
+    "pred": 18,
+    "verdad": 5,
+    "f1": 0.348
+   },
+   "grouper": {
+    "pred": 8,
+    "verdad": 5,
+    "f1": 0.615
+   },
+   "cada-2": {
+    "pred": 12,
+    "verdad": 5,
+    "f1": 0.235
+   },
+   "cada-4": {
+    "pred": 6,
+    "verdad": 5,
+    "f1": 0.364
+   }
+  },
+  "F03": {
+   "llm-frase": {
+    "pred": 1,
+    "verdad": 7,
+    "f1": 0.25
+   },
+   "llm-todo": {
+    "pred": 7,
+    "verdad": 7,
+    "f1": 1.0
+   },
+   "lbdm": {
+    "pred": 7,
+    "verdad": 7,
+    "f1": 1.0
+   },
+   "grouper": {
+    "pred": 6,
+    "verdad": 7,
+    "f1": 0.923
+   },
+   "cada-2": {
+    "pred": 7,
+    "verdad": 7,
+    "f1": 1.0
+   },
+   "cada-4": {
+    "pred": 3,
+    "verdad": 7,
+    "f1": 0.6
+   }
+  },
+  "F04": {
+   "llm-frase": {
+    "pred": 5,
+    "verdad": 12,
+    "f1": 0.353
+   },
+   "llm-todo": {
+    "pred": 14,
+    "verdad": 12,
+    "f1": 0.692
+   },
+   "lbdm": {
+    "pred": 7,
+    "verdad": 12,
+    "f1": 0.526
+   },
+   "grouper": {
+    "pred": 9,
+    "verdad": 12,
+    "f1": 0.476
+   },
+   "cada-2": {
+    "pred": 11,
+    "verdad": 12,
+    "f1": 0.609
+   },
+   "cada-4": {
+    "pred": 5,
+    "verdad": 12,
+    "f1": 0.353
+   }
+  },
+  "F05": {
+   "llm-frase": {
+    "pred": 3,
+    "verdad": 11,
+    "f1": 0.429
+   },
+   "llm-todo": {
+    "pred": 11,
+    "verdad": 11,
+    "f1": 0.727
+   },
+   "lbdm": {
+    "pred": 9,
+    "verdad": 11,
+    "f1": 0.2
+   },
+   "grouper": {
+    "pred": 8,
+    "verdad": 11,
+    "f1": 0.632
+   },
+   "cada-2": {
+    "pred": 11,
+    "verdad": 11,
+    "f1": 0.727
+   },
+   "cada-4": {
+    "pred": 5,
+    "verdad": 11,
+    "f1": 0.625
+   }
+  },
+  "F06": {
+   "llm-frase": {
+    "pred": 2,
+    "verdad": 8,
+    "f1": 0.4
+   },
+   "llm-todo": {
+    "pred": 10,
+    "verdad": 8,
+    "f1": 0.889
+   },
+   "lbdm": {
+    "pred": 16,
+    "verdad": 8,
+    "f1": 0.5
+   },
+   "grouper": {
+    "pred": 10,
+    "verdad": 8,
+    "f1": 0.889
+   },
+   "cada-2": {
+    "pred": 10,
+    "verdad": 8,
+    "f1": 0.889
+   },
+   "cada-4": {
+    "pred": 5,
+    "verdad": 8,
+    "f1": 0.615
+   }
+  },
+  "F07": {
+   "llm-frase": {
+    "pred": 3,
+    "verdad": 7,
+    "f1": 0.6
+   },
+   "llm-todo": {
+    "pred": 7,
+    "verdad": 7,
+    "f1": 1.0
+   },
+   "lbdm": {
+    "pred": 5,
+    "verdad": 7,
+    "f1": 0.667
+   },
+   "grouper": {
+    "pred": 11,
+    "verdad": 7,
+    "f1": 0.778
+   },
+   "cada-2": {
+    "pred": 8,
+    "verdad": 7,
+    "f1": 0.933
+   },
+   "cada-4": {
+    "pred": 4,
+    "verdad": 7,
+    "f1": 0.545
+   }
+  },
+  "F08": {
+   "llm-frase": {
+    "pred": 7,
+    "verdad": 13,
+    "f1": 0.7
+   },
+   "llm-todo": {
+    "pred": 15,
+    "verdad": 13,
+    "f1": 0.929
+   },
+   "lbdm": {
+    "pred": 13,
+    "verdad": 13,
+    "f1": 1.0
+   },
+   "grouper": {
+    "pred": 15,
+    "verdad": 13,
+    "f1": 0.929
+   },
+   "cada-2": {
+    "pred": 15,
+    "verdad": 13,
+    "f1": 0.929
+   },
+   "cada-4": {
+    "pred": 7,
+    "verdad": 13,
+    "f1": 0.7
+   }
+  },
+  "F09": {
+   "llm-frase": {
+    "pred": 5,
+    "verdad": 6,
+    "f1": 0.364
+   },
+   "llm-todo": {
+    "pred": 10,
+    "verdad": 6,
+    "f1": 0.5
+   },
+   "lbdm": {
+    "pred": 12,
+    "verdad": 6,
+    "f1": 0.333
+   },
+   "grouper": {
+    "pred": 12,
+    "verdad": 6,
+    "f1": 0.444
+   },
+   "cada-2": {
+    "pred": 15,
+    "verdad": 6,
+    "f1": 0.476
+   },
+   "cada-4": {
+    "pred": 7,
+    "verdad": 6,
+    "f1": 0.615
+   }
+  },
+  "F10": {
+   "llm-frase": {
+    "pred": 3,
+    "verdad": 6,
+    "f1": 0.444
+   },
+   "llm-todo": {
+    "pred": 7,
+    "verdad": 6,
+    "f1": 0.615
+   },
+   "lbdm": {
+    "pred": 8,
+    "verdad": 6,
+    "f1": 0.286
+   },
+   "grouper": {
+    "pred": 10,
+    "verdad": 6,
+    "f1": 0.25
+   },
+   "cada-2": {
+    "pred": 11,
+    "verdad": 6,
+    "f1": 0.588
+   },
+   "cada-4": {
+    "pred": 5,
+    "verdad": 6,
+    "f1": 0.909
+   }
+  },
+  "F11": {
+   "llm-frase": {
+    "pred": 3,
+    "verdad": 16,
+    "f1": 0.316
+   },
+   "llm-todo": {
+    "pred": 14,
+    "verdad": 16,
+    "f1": 0.933
+   },
+   "lbdm": {
+    "pred": 8,
+    "verdad": 16,
+    "f1": 0.5
+   },
+   "grouper": {
+    "pred": 29,
+    "verdad": 16,
+    "f1": 0.667
+   },
+   "cada-2": {
+    "pred": 15,
+    "verdad": 16,
+    "f1": 0.968
+   },
+   "cada-4": {
+    "pred": 7,
+    "verdad": 16,
+    "f1": 0.609
+   }
+  },
+  "F12": {
+   "llm-frase": {
+    "pred": 4,
+    "verdad": 9,
+    "f1": 0.462
+   },
+   "llm-todo": {
+    "pred": 7,
+    "verdad": 9,
+    "f1": 0.625
+   },
+   "lbdm": {
+    "pred": 14,
+    "verdad": 9,
+    "f1": 0.696
+   },
+   "grouper": {
+    "pred": 12,
+    "verdad": 9,
+    "f1": 0.857
+   },
+   "cada-2": {
+    "pred": 7,
+    "verdad": 9,
+    "f1": 0.625
+   },
+   "cada-4": {
+    "pred": 3,
+    "verdad": 9,
+    "f1": 0.5
+   }
+  },
+  "F13": {
+   "llm-frase": {
+    "pred": 7,
+    "verdad": 18,
+    "f1": 0.4
+   },
+   "llm-todo": {
+    "pred": 19,
+    "verdad": 18,
+    "f1": 0.919
+   },
+   "lbdm": {
+    "pred": 21,
+    "verdad": 18,
+    "f1": 0.564
+   },
+   "grouper": {
+    "pred": 17,
+    "verdad": 18,
+    "f1": 0.8
+   },
+   "cada-2": {
+    "pred": 15,
+    "verdad": 18,
+    "f1": 0.788
+   },
+   "cada-4": {
+    "pred": 7,
+    "verdad": 18,
+    "f1": 0.4
+   }
+  },
+  "F14": {
+   "llm-frase": {
+    "pred": 5,
+    "verdad": 7,
+    "f1": 0.667
+   },
+   "llm-todo": {
+    "pred": 12,
+    "verdad": 7,
+    "f1": 0.421
+   },
+   "lbdm": {
+    "pred": 16,
+    "verdad": 7,
+    "f1": 0.174
+   },
+   "grouper": {
+    "pred": 13,
+    "verdad": 7,
+    "f1": 0.6
+   },
+   "cada-2": {
+    "pred": 13,
+    "verdad": 7,
+    "f1": 0.2
+   },
+   "cada-4": {
+    "pred": 6,
+    "verdad": 7,
+    "f1": 0.308
+   }
+  },
+  "F15": {
+   "llm-frase": {
+    "pred": 7,
+    "verdad": 3,
+    "f1": 0.6
+   },
+   "llm-todo": {
+    "pred": 15,
+    "verdad": 3,
+    "f1": 0.333
+   },
+   "lbdm": {
+    "pred": 6,
+    "verdad": 3,
+    "f1": 0.0
+   },
+   "grouper": {
+    "pred": 30,
+    "verdad": 3,
+    "f1": 0.182
+   },
+   "cada-2": {
+    "pred": 15,
+    "verdad": 3,
+    "f1": 0.333
+   },
+   "cada-4": {
+    "pred": 7,
+    "verdad": 3,
+    "f1": 0.6
+   }
+  },
+  "F16": {
+   "llm-frase": {
+    "pred": 5,
+    "verdad": 8,
+    "f1": 0.769
+   },
+   "llm-todo": {
+    "pred": 10,
+    "verdad": 8,
+    "f1": 0.889
+   },
+   "lbdm": {
+    "pred": 5,
+    "verdad": 8,
+    "f1": 0.308
+   },
+   "grouper": {
+    "pred": 20,
+    "verdad": 8,
+    "f1": 0.571
+   },
+   "cada-2": {
+    "pred": 11,
+    "verdad": 8,
+    "f1": 0.632
+   },
+   "cada-4": {
+    "pred": 5,
+    "verdad": 8,
+    "f1": 0.462
+   }
+  },
+  "F17": {
+   "llm-frase": {
+    "pred": 3,
+    "verdad": 2,
+    "f1": 0.4
+   },
+   "llm-todo": {
+    "pred": 13,
+    "verdad": 2,
+    "f1": 0.267
+   },
+   "lbdm": {
+    "pred": 11,
+    "verdad": 2,
+    "f1": 0.308
+   },
+   "grouper": {
+    "pred": 14,
+    "verdad": 2,
+    "f1": 0.25
+   },
+   "cada-2": {
+    "pred": 7,
+    "verdad": 2,
+    "f1": 0.444
+   },
+   "cada-4": {
+    "pred": 3,
+    "verdad": 2,
+    "f1": 0.4
+   }
+  },
+  "F18": {
+   "llm-frase": {
+    "pred": 4,
+    "verdad": 15,
+    "f1": 0.211
+   },
+   "llm-todo": {
+    "pred": 16,
+    "verdad": 15,
+    "f1": 0.774
+   },
+   "lbdm": {
+    "pred": 10,
+    "verdad": 15,
+    "f1": 0.64
+   },
+   "grouper": {
+    "pred": 15,
+    "verdad": 15,
+    "f1": 0.867
+   },
+   "cada-2": {
+    "pred": 15,
+    "verdad": 15,
+    "f1": 1.0
+   },
+   "cada-4": {
+    "pred": 7,
+    "verdad": 15,
+    "f1": 0.636
+   }
+  },
+  "F19": {
+   "llm-frase": {
+    "pred": 1,
+    "verdad": 6,
+    "f1": 0.0
+   },
+   "llm-todo": {
+    "pred": 7,
+    "verdad": 6,
+    "f1": 0.769
+   },
+   "lbdm": {
+    "pred": 4,
+    "verdad": 6,
+    "f1": 0.8
+   },
+   "grouper": {
+    "pred": 7,
+    "verdad": 6,
+    "f1": 0.769
+   },
+   "cada-2": {
+    "pred": 8,
+    "verdad": 6,
+    "f1": 0.0
+   },
+   "cada-4": {
+    "pred": 4,
+    "verdad": 6,
+    "f1": 0.0
+   }
+  },
+  "F20": {
+   "llm-frase": {
+    "pred": 5,
+    "verdad": 15,
+    "f1": 0.5
+   },
+   "llm-todo": {
+    "pred": 9,
+    "verdad": 15,
+    "f1": 0.75
+   },
+   "lbdm": {
+    "pred": 20,
+    "verdad": 15,
+    "f1": 0.857
+   },
+   "grouper": {
+    "pred": 9,
+    "verdad": 15,
+    "f1": 0.75
+   },
+   "cada-2": {
+    "pred": 9,
+    "verdad": 15,
+    "f1": 0.75
+   },
+   "cada-4": {
+    "pred": 4,
+    "verdad": 15,
+    "f1": 0.421
+   }
+  },
+  "F21": {
+   "llm-frase": {
+    "pred": 5,
+    "verdad": 22,
+    "f1": 0.222
+   },
+   "llm-todo": {
+    "pred": 11,
+    "verdad": 22,
+    "f1": 0.485
+   },
+   "lbdm": {
+    "pred": 20,
+    "verdad": 22,
+    "f1": 0.619
+   },
+   "grouper": {
+    "pred": 28,
+    "verdad": 22,
+    "f1": 0.76
+   },
+   "cada-2": {
+    "pred": 14,
+    "verdad": 22,
+    "f1": 0.556
+   },
+   "cada-4": {
+    "pred": 7,
+    "verdad": 22,
+    "f1": 0.414
+   }
+  },
+  "F22": {
+   "llm-frase": {
+    "pred": 3,
+    "verdad": 7,
+    "f1": 0.6
+   },
+   "llm-todo": {
+    "pred": 7,
+    "verdad": 7,
+    "f1": 0.857
+   },
+   "lbdm": {
+    "pred": 5,
+    "verdad": 7,
+    "f1": 0.833
+   },
+   "grouper": {
+    "pred": 5,
+    "verdad": 7,
+    "f1": 0.833
+   },
+   "cada-2": {
+    "pred": 7,
+    "verdad": 7,
+    "f1": 0.857
+   },
+   "cada-4": {
+    "pred": 3,
+    "verdad": 7,
+    "f1": 0.4
+   }
+  },
+  "F23": {
+   "llm-frase": {
+    "pred": 4,
+    "verdad": 5,
+    "f1": 0.889
+   },
+   "llm-todo": {
+    "pred": 10,
+    "verdad": 5,
+    "f1": 0.667
+   },
+   "lbdm": {
+    "pred": 3,
+    "verdad": 5,
+    "f1": 0.5
+   },
+   "grouper": {
+    "pred": 7,
+    "verdad": 5,
+    "f1": 0.833
+   },
+   "cada-2": {
+    "pred": 7,
+    "verdad": 5,
+    "f1": 0.833
+   },
+   "cada-4": {
+    "pred": 3,
+    "verdad": 5,
+    "f1": 0.25
+   }
+  },
+  "F24": {
+   "llm-frase": {
+    "pred": 4,
+    "verdad": 12,
+    "f1": 0.25
+   },
+   "llm-todo": {
+    "pred": 10,
+    "verdad": 12,
+    "f1": 0.364
+   },
+   "lbdm": {
+    "pred": 21,
+    "verdad": 12,
+    "f1": 0.667
+   },
+   "grouper": {
+    "pred": 23,
+    "verdad": 12,
+    "f1": 0.629
+   },
+   "cada-2": {
+    "pred": 11,
+    "verdad": 12,
+    "f1": 0.696
+   },
+   "cada-4": {
+    "pred": 5,
+    "verdad": 12,
+    "f1": 0.471
+   }
+  }
+ },
+ "errores_llm_todo": {
+  "fp": 85,
+  "fn": 56
+ },
+ "verdad_no_encontrada_por_tipo": {
+  "fraseo": 47,
+  "calderon": 1,
+  "ligadura": 8
+ },
+ "razones_aciertos": {
+  "cambio_material": 54,
+  "cadencia": 57,
+  "repeticion": 101,
+  "nota_larga": 56,
+  "respiracion": 45,
+  "otro": 2
+ },
+ "razones_falsos": {
+  "cambio_material": 25,
+  "repeticion": 45,
+  "cadencia": 15,
+  "nota_larga": 21,
+  "respiracion": 16,
+  "otro": 10
+ }
+}

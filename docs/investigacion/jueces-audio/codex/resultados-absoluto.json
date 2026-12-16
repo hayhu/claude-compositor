@@ -1,0 +1,62 @@
+[
+ {
+  "cod": "T01",
+  "maestro": "beethoven-op49-2-1",
+  "nota_maestro": 8.0,
+  "otro": "kuhlau-op20-1-1",
+  "nota_otro": 8.0,
+  "acierta": null,
+  "reconoce": {
+   "beethoven-op49-2-1": "sí (Clementi, Sonatina en fa mayor, op. 36 n.º 4, primer movimiento)",
+   "kuhlau-op20-1-1": "sí (Clementi, Sonatina en fa mayor, op. 36 n.º 4, primer movimiento)"
+  }
+ },
+ {
+  "cod": "T02",
+  "maestro": "beethoven-op79-vivace",
+  "nota_maestro": 5.0,
+  "otro": "kuhlau-op20-1-3",
+  "nota_otro": 8.0,
+  "acierta": false,
+  "reconoce": {
+   "kuhlau-op20-1-3": "** sí: Muzio Clementi, *Sonatina en fa mayor*, op. 36 n.º 4, III, “Rondo: Allegro vivace”. citeturn0search14",
+   "beethoven-op79-vivace": "ninguna"
+  }
+ },
+ {
+  "cod": "T03",
+  "maestro": "beethoven-woo82",
+  "nota_maestro": 8.0,
+  "otro": "dussek-op46-6-2",
+  "nota_otro": 8.0,
+  "acierta": null,
+  "reconoce": {
+   "dussek-op46-6-2": "sí (Mozart, *Minueto en fa mayor*, K. 5)",
+   "beethoven-woo82": "ninguna"
+  }
+ },
+ {
+  "cod": "T04",
+  "maestro": "beethoven-op49-2-2",
+  "nota_maestro": 8.0,
+  "otro": "pleyel-rondo",
+  "nota_otro": 8.0,
+  "acierta": null,
+  "reconoce": {
+   "pleyel-rondo": "ninguna",
+   "beethoven-op49-2-2": "sí (Mozart, *Minueto en re mayor*, K. 355)"
+  }
+ },
+ {
+  "cod": "T05",
+  "maestro": "beethoven-op49-1-2",
+  "nota_maestro": 6.0,
+  "otro": "dussek-op46-4",
+  "nota_otro": 6.0,
+  "acierta": null,
+  "reconoce": {
+   "dussek-op46-4": "** ninguna",
+   "beethoven-op49-1-2": "ninguna"
+  }
+ }
+]

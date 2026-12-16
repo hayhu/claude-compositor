@@ -1,0 +1,3512 @@
+{
+ "bocetos": "obras/2026-12-14-rondo-brillante/bocetos.ly",
+ "plan": "obras/2026-12-14-rondo-brillante/plan.toml",
+ "armonia": {
+  "c01": "c. 1–8 del plan",
+  "c02": "c. 1–8 del plan",
+  "c03": "c. 1–8 del plan",
+  "c04": "c. 1–8 del plan",
+  "c05": "c. 1–8 del plan",
+  "c06": "c. 1–8 del plan",
+  "c07": "c. 1–8 del plan",
+  "c08": "c. 1–8 del plan",
+  "c09": "c. 1–8 del plan",
+  "c10": "c. 1–8 del plan",
+  "c11": "c. 1–8 del plan"
+ },
+ "grupo_estilo": "dvorak-lirico",
+ "modelos_copia": 69,
+ "umbral_ic_alto": 5.3357415104942625,
+ "anomalias": true,
+ "candidatos": [
+  {
+   "id": "c01",
+   "nombre": "repetidas + salto de 6.ª + suspiro (promesa en el c. 7)",
+   "desde": 1,
+   "hasta": 8,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c01.ly",
+   "errores": [
+    "[longitud] Violín termina antes que el resto: en el compás 8 (las demás partes llegan al 88). Faltan 80.00 compases.",
+    "[longitud] Piano (m.i.) termina antes que el resto: en el compás 8 (las demás partes llegan al 88). Faltan 80.00 compases.",
+    "[longitud] La obra tiene 88 compases y el plan pide 8."
+   ],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "armonía": 2,
+    "sensible": 1,
+    "melodía": 1
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[armonía] c. 4 (I6, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Re4, Si3); el plan pide Do♯–Mi–La.",
+    "[sensible] c. 6 (V65/V, La mayor): sensible duplicada (Re♯3, Re♯5).",
+    "[armonía] c. 8 (V, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Do♯5, La4, Re5); el plan pide Mi–La♭–Si.",
+    "[melodía] Solo el 28 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 43,
+   "ic_medio": 3.0700413728789364,
+   "z_ic": -0.18682881208164884,
+   "ic_stm": 3.701778874945402,
+   "z_stm": 0.3666046748569851,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 1,
+     "pulso": 2.0,
+     "nota": "Fa♯4",
+     "ic": 5.96,
+     "metrica": "pulso"
+    },
+    {
+     "compas": 5,
+     "pulso": 1.0,
+     "nota": "La3",
+     "ic": 6.22,
+     "metrica": "fuerte"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 1.3469191409905976,
+     "abierta": false
+    }
+   ],
+   "terceras": 9.30232558139535,
+   "celulas": 63.41463414634146,
+   "celulas_exactas": 21.951219512195124,
+   "umbrales_tema": {
+    "terceras": 35.447154471544714,
+    "celulas": 21.319444444444443,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 10.204081632653061,
+    "celulas": 27.659574468085108
+   },
+   "ambito": 21,
+   "ambito_txt": "La♭3–Fa5",
+   "culminacion": {
+    "nota": "Fa5",
+    "compas": 7,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.84
+   },
+   "dist_estilo": 0.079,
+   "estilo_fuera": [
+    "% saltos ≥ 4.ª compensados por grado contrario 50,0",
+    "% notas de ½ pulso 36,4",
+    "variedad rítmica (entropía, bits) 0,9"
+   ],
+   "anomalias": [
+    "notas por pulso 2,84 (p100)"
+   ],
+   "pasa": false,
+   "motivos": [
+    "3 error(es)"
+   ],
+   "melodia": [
+    [
+     0.0,
+     0.0625,
+     57
+    ],
+    [
+     0.0625,
+     0.0625,
+     57
+    ],
+    [
+     0.125,
+     0.125,
+     57
+    ],
+    [
+     0.25,
+     0.125,
+     66
+    ],
+    [
+     0.375,
+     0.125,
+     64
+    ],
+    [
+     0.5,
+     0.0625,
+     64
+    ],
+    [
+     0.5625,
+     0.0625,
+     62
+    ],
+    [
+     0.625,
+     0.0625,
+     61
+    ],
+    [
+     0.6875,
+     0.0625,
+     59
+    ],
+    [
+     0.75,
+     0.125,
+     61
+    ],
+    [
+     0.875,
+     0.125,
+     57
+    ],
+    [
+     1.0,
+     0.0625,
+     56
+    ],
+    [
+     1.0625,
+     0.0625,
+     56
+    ],
+    [
+     1.125,
+     0.125,
+     56
+    ],
+    [
+     1.25,
+     0.125,
+     64
+    ],
+    [
+     1.375,
+     0.125,
+     62
+    ],
+    [
+     1.5,
+     0.0625,
+     61
+    ],
+    [
+     1.5625,
+     0.0625,
+     59
+    ],
+    [
+     1.625,
+     0.0625,
+     61
+    ],
+    [
+     1.6875,
+     0.0625,
+     62
+    ],
+    [
+     1.75,
+     0.125,
+     64
+    ],
+    [
+     2.0,
+     0.0625,
+     57
+    ],
+    [
+     2.0625,
+     0.0625,
+     57
+    ],
+    [
+     2.125,
+     0.125,
+     66
+    ],
+    [
+     2.25,
+     0.0625,
+     62
+    ],
+    [
+     2.3125,
+     0.0625,
+     62
+    ],
+    [
+     2.375,
+     0.125,
+     71
+    ],
+    [
+     2.5,
+     0.0625,
+     66
+    ],
+    [
+     2.5625,
+     0.0625,
+     66
+    ],
+    [
+     2.625,
+     0.125,
+     75
+    ],
+    [
+     2.75,
+     0.0625,
+     73
+    ],
+    [
+     2.8125,
+     0.0625,
+     71
+    ],
+    [
+     2.875,
+     0.0625,
+     69
+    ],
+    [
+     2.9375,
+     0.0625,
+     66
+    ],
+    [
+     3.0,
+     0.0625,
+     69
+    ],
+    [
+     3.0625,
+     0.0625,
+     69
+    ],
+    [
+     3.125,
+     0.125,
+     69
+    ],
+    [
+     3.25,
+     0.125,
+     77
+    ],
+    [
+     3.375,
+     0.125,
+     76
+    ],
+    [
+     3.5,
+     0.0625,
+     74
+    ],
+    [
+     3.5625,
+     0.0625,
+     73
+    ],
+    [
+     3.625,
+     0.0625,
+     71
+    ],
+    [
+     3.6875,
+     0.0625,
+     69
+    ],
+    [
+     3.75,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c02",
+   "nombre": "puntillo saltarín",
+   "desde": 9,
+   "hasta": 16,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c02.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 1,
+    "armonía": 1,
+    "ritmo": 1,
+    "melodía": 2
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[armonía] c. 8 (V, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Do♯5, Re5); el plan pide Mi–La♭–Si.",
+    "[ritmo] Poca variedad rítmica en la melodía: 3 ritmos de compás distintos en 8 compases. El más frecuente cubre el 75 % (umbral 35 %) y los tres más frecuentes el 100 % (umbral 65 %): ¾ + ¼ + ½ + ½ negras (6); ¾ + ¼ + ½ + ½ + ¾ + ¼ + ½ + ½ negras (1); ¾ + ¼ + 1 negras (1).",
+    "[melodía] El 32 % de los intervalos de la melodía son 3.as (umbral 25 %; el repertorio ronda el 12–16 %): melodía de arpegio. Más grados conjuntos y notas de paso.",
+    "[melodía] Solo el 6 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 30,
+   "ic_medio": 3.9017853526648762,
+   "z_ic": 1.03368058551031,
+   "ic_stm": 4.48256836932336,
+   "z_stm": 1.2964370100934295,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 2,
+     "pulso": 2.5,
+     "nota": "La3",
+     "ic": 7.22,
+     "metrica": "débil"
+    },
+    {
+     "compas": 6,
+     "pulso": 2.0,
+     "nota": "Mi♭5",
+     "ic": 7.56,
+     "metrica": "pulso"
+    },
+    {
+     "compas": 8,
+     "pulso": 2.5,
+     "nota": "La♭4",
+     "ic": 5.79,
+     "metrica": "débil"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 5.790039088764074,
+     "abierta": true
+    }
+   ],
+   "terceras": 33.333333333333336,
+   "celulas": 50.0,
+   "celulas_exactas": 0.0,
+   "umbrales_tema": {
+    "terceras": 33.333333333333336,
+    "celulas": 16.0,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 32.35294117647059,
+    "celulas": 6.25
+   },
+   "ambito": 20,
+   "ambito_txt": "La♭3–Mi5",
+   "culminacion": {
+    "nota": "Mi5",
+    "compas": 7,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.81
+   },
+   "dist_estilo": 0.098,
+   "estilo_fuera": [
+    "% notas de ½ pulso 45,2",
+    "% saltos ≥ 4.ª compensados por grado contrario 40,0",
+    "% intervalos: nota repetida 0,0"
+   ],
+   "anomalias": [],
+   "pasa": false,
+   "motivos": [
+    "IC STM z +1.30",
+    "cadencia que no cierra (c. 8)"
+   ],
+   "melodia": [
+    [
+     0.0,
+     0.1875,
+     57
+    ],
+    [
+     0.1875,
+     0.0625,
+     61
+    ],
+    [
+     0.25,
+     0.125,
+     64
+    ],
+    [
+     0.375,
+     0.125,
+     66
+    ],
+    [
+     0.5,
+     0.1875,
+     64
+    ],
+    [
+     0.6875,
+     0.0625,
+     62
+    ],
+    [
+     0.75,
+     0.125,
+     61
+    ],
+    [
+     0.875,
+     0.125,
+     57
+    ],
+    [
+     1.0,
+     0.1875,
+     56
+    ],
+    [
+     1.1875,
+     0.0625,
+     59
+    ],
+    [
+     1.25,
+     0.125,
+     64
+    ],
+    [
+     1.375,
+     0.125,
+     62
+    ],
+    [
+     1.5,
+     0.1875,
+     61
+    ],
+    [
+     1.6875,
+     0.0625,
+     62
+    ],
+    [
+     1.75,
+     0.25,
+     64
+    ],
+    [
+     2.0,
+     0.1875,
+     66
+    ],
+    [
+     2.1875,
+     0.0625,
+     69
+    ],
+    [
+     2.25,
+     0.125,
+     74
+    ],
+    [
+     2.375,
+     0.125,
+     69
+    ],
+    [
+     2.5,
+     0.1875,
+     71
+    ],
+    [
+     2.6875,
+     0.0625,
+     69
+    ],
+    [
+     2.75,
+     0.125,
+     75
+    ],
+    [
+     2.875,
+     0.125,
+     66
+    ],
+    [
+     3.0,
+     0.1875,
+     69
+    ],
+    [
+     3.1875,
+     0.0625,
+     73
+    ],
+    [
+     3.25,
+     0.125,
+     76
+    ],
+    [
+     3.375,
+     0.125,
+     73
+    ],
+    [
+     3.5,
+     0.1875,
+     74
+    ],
+    [
+     3.6875,
+     0.0625,
+     73
+    ],
+    [
+     3.75,
+     0.125,
+     71
+    ],
+    [
+     3.875,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c03",
+   "nombre": "síncopas",
+   "desde": 17,
+   "hasta": 24,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c03.ly",
+   "errores": [],
+   "avisos_melodia": [
+    "[arpegio] el 47 % de los intervalos son 3.as: más que el 95 % de los temas de autor a igual longitud (umbral 40 %)"
+   ],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 1,
+    "armonía": 2,
+    "ritmo": 1,
+    "melodía": 2
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[armonía] c. 3 (V43, La mayor): falta la 3.ª del acorde (La♭); suena Mi–Re–Si.",
+    "[ritmo] Poca variedad rítmica en la melodía: 3 ritmos de compás distintos en 8 compases. El más frecuente cubre el 62 % (umbral 35 %) y los tres más frecuentes el 100 % (umbral 65 %): silencio ½ + 1 + ½ negras (5); 1 + 1 negras (2); silencio ½ + 1 + ½ + silencio ½ + 1 + ½ negras (1).",
+    "[melodía] El 41 % de los intervalos de la melodía son 3.as (umbral 25 %; el repertorio ronda el 12–16 %): melodía de arpegio. Más grados conjuntos y notas de paso.",
+    "[melodía] Solo el 0 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[armonía] c. 3 (V43): falta la sensible (La♭): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 15,
+   "ic_medio": 3.6932322767318375,
+   "z_ic": 0.17772190570986707,
+   "ic_stm": 4.560463601188831,
+   "z_stm": 1.2397223027516477,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 5,
+     "pulso": 1.5,
+     "nota": "Fa♯4",
+     "ic": 6.07,
+     "metrica": "débil"
+    },
+    {
+     "compas": 7,
+     "pulso": 1.5,
+     "nota": "Mi5",
+     "ic": 6.22,
+     "metrica": "débil"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 3.650578227198312,
+     "abierta": false
+    }
+   ],
+   "terceras": 46.666666666666664,
+   "celulas": 38.46153846153846,
+   "celulas_exactas": 0.0,
+   "umbrales_tema": {
+    "terceras": 40.0,
+    "celulas": 0.0,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 41.1764705882353,
+    "celulas": 0.0
+   },
+   "ambito": 15,
+   "ambito_txt": "Do♯4–Mi5",
+   "culminacion": {
+    "nota": "Mi5",
+    "compas": 7,
+    "pulso": 1.5,
+    "veces": 1,
+    "posicion": 0.77
+   },
+   "dist_estilo": 0.325,
+   "estilo_fuera": [
+    "% notas a contratiempo que cruzan el pulso 37,5",
+    "% intervalos: 3.ª 46,7",
+    "% notas de 1 pulso 62,5"
+   ],
+   "anomalias": [
+    "contorno global típico (F7) 0,31 (p4)"
+   ],
+   "pasa": false,
+   "motivos": [
+    "oficio de melodía: arpegio",
+    "IC STM z +1.24"
+   ],
+   "melodia": [
+    [
+     0.125,
+     0.25,
+     64
+    ],
+    [
+     0.375,
+     0.125,
+     61
+    ],
+    [
+     0.625,
+     0.25,
+     62
+    ],
+    [
+     0.875,
+     0.125,
+     61
+    ],
+    [
+     1.125,
+     0.25,
+     64
+    ],
+    [
+     1.375,
+     0.125,
+     62
+    ],
+    [
+     1.5,
+     0.25,
+     61
+    ],
+    [
+     1.75,
+     0.25,
+     64
+    ],
+    [
+     2.125,
+     0.25,
+     66
+    ],
+    [
+     2.375,
+     0.125,
+     69
+    ],
+    [
+     2.625,
+     0.25,
+     69
+    ],
+    [
+     2.875,
+     0.125,
+     66
+    ],
+    [
+     3.125,
+     0.25,
+     76
+    ],
+    [
+     3.375,
+     0.125,
+     73
+    ],
+    [
+     3.5,
+     0.25,
+     71
+    ],
+    [
+     3.75,
+     0.25,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c04",
+   "nombre": "golpeteo de semicorcheas repetidas",
+   "desde": 25,
+   "hasta": 32,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c04.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 1,
+    "armonía": 3,
+    "séptima": 1,
+    "ritmo": 1
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[armonía] c. 3 (V43, La mayor): falta la 3.ª del acorde (La♭); suena Mi–Re–Si.",
+    "[séptima] c. 6→7 (V65/V → Cad64): la 7.ª La4 (Violín) va a Do♯5 en vez de bajar por grado.",
+    "[ritmo] Poca variedad rítmica en la melodía: 4 ritmos de compás distintos en 8 compases. El más frecuente cubre el 62 % (umbral 35 %) y los tres más frecuentes el 88 % (umbral 65 %): ¼ + ¼ + ¼ + ¼ + ½ + ½ negras (5); ¼ + ¼ + ¼ + ¼ + ½ + ½ + ¼ + ¼ + ¼ + ¼ + ½ + ½ negras (1); ¼ + ¼ + ¼ + ¼ + 1 negras (1).",
+    "[armonía] c. 2 (V65): falta la 7.ª (Re): el acorde que pide el plan no suena completo.",
+    "[armonía] c. 3 (V43): falta la sensible (La♭): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 42,
+   "ic_medio": 2.4146497616048195,
+   "z_ic": -1.6620408581080885,
+   "ic_stm": 2.5726650982520383,
+   "z_stm": -2.092795399373421,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 1,
+     "pulso": 2.0,
+     "nota": "Mi4",
+     "ic": 7.33,
+     "metrica": "pulso"
+    },
+    {
+     "compas": 5,
+     "pulso": 1.0,
+     "nota": "Fa♯4",
+     "ic": 5.94,
+     "metrica": "fuerte"
+    },
+    {
+     "compas": 7,
+     "pulso": 1.0,
+     "nota": "Do♯5",
+     "ic": 6.84,
+     "metrica": "fuerte"
+    },
+    {
+     "compas": 8,
+     "pulso": 2.0,
+     "nota": "La♭4",
+     "ic": 5.91,
+     "metrica": "pulso"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 5.911454695372184,
+     "abierta": true
+    }
+   ],
+   "terceras": 26.19047619047619,
+   "celulas": 90.0,
+   "celulas_exactas": 52.5,
+   "umbrales_tema": {
+    "terceras": 35.731707317073166,
+    "celulas": 21.319444444444443,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 25.0,
+    "celulas": 58.69565217391305
+   },
+   "ambito": 19,
+   "ambito_txt": "La3–Mi5",
+   "culminacion": {
+    "nota": "Mi5",
+    "compas": 7,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.84
+   },
+   "dist_estilo": 0.093,
+   "estilo_fuera": [
+    "% intervalos: nota repetida 50,0",
+    "% intervalos: 4.ª–6.ª 2,4",
+    "% saltos ≥ 4.ª compensados por grado contrario 0,0"
+   ],
+   "anomalias": [
+    "contorno global típico (F7) 0,11 (p0)",
+    "grados conjuntos 0,21 (p4)",
+    "log DF de los m-types (distintividad) -2,65 (p4)",
+    "notas por pulso 2,77 (p100)"
+   ],
+   "pasa": false,
+   "motivos": [
+    "cadencia que no cierra (c. 8)"
+   ],
+   "melodia": [
+    [
+     0.0,
+     0.0625,
+     61
+    ],
+    [
+     0.0625,
+     0.0625,
+     61
+    ],
+    [
+     0.125,
+     0.0625,
+     61
+    ],
+    [
+     0.1875,
+     0.0625,
+     61
+    ],
+    [
+     0.25,
+     0.125,
+     64
+    ],
+    [
+     0.375,
+     0.125,
+     61
+    ],
+    [
+     0.5,
+     0.0625,
+     59
+    ],
+    [
+     0.5625,
+     0.0625,
+     59
+    ],
+    [
+     0.625,
+     0.0625,
+     59
+    ],
+    [
+     0.6875,
+     0.0625,
+     59
+    ],
+    [
+     0.75,
+     0.125,
+     61
+    ],
+    [
+     0.875,
+     0.125,
+     57
+    ],
+    [
+     1.0,
+     0.0625,
+     62
+    ],
+    [
+     1.0625,
+     0.0625,
+     62
+    ],
+    [
+     1.125,
+     0.0625,
+     62
+    ],
+    [
+     1.1875,
+     0.0625,
+     62
+    ],
+    [
+     1.25,
+     0.125,
+     64
+    ],
+    [
+     1.375,
+     0.125,
+     62
+    ],
+    [
+     1.5,
+     0.0625,
+     61
+    ],
+    [
+     1.5625,
+     0.0625,
+     61
+    ],
+    [
+     1.625,
+     0.0625,
+     61
+    ],
+    [
+     1.6875,
+     0.0625,
+     61
+    ],
+    [
+     1.75,
+     0.25,
+     64
+    ],
+    [
+     2.0,
+     0.0625,
+     66
+    ],
+    [
+     2.0625,
+     0.0625,
+     66
+    ],
+    [
+     2.125,
+     0.0625,
+     66
+    ],
+    [
+     2.1875,
+     0.0625,
+     66
+    ],
+    [
+     2.25,
+     0.125,
+     69
+    ],
+    [
+     2.375,
+     0.125,
+     66
+    ],
+    [
+     2.5,
+     0.0625,
+     69
+    ],
+    [
+     2.5625,
+     0.0625,
+     69
+    ],
+    [
+     2.625,
+     0.0625,
+     69
+    ],
+    [
+     2.6875,
+     0.0625,
+     69
+    ],
+    [
+     2.75,
+     0.125,
+     71
+    ],
+    [
+     2.875,
+     0.125,
+     69
+    ],
+    [
+     3.0,
+     0.0625,
+     73
+    ],
+    [
+     3.0625,
+     0.0625,
+     73
+    ],
+    [
+     3.125,
+     0.0625,
+     73
+    ],
+    [
+     3.1875,
+     0.0625,
+     73
+    ],
+    [
+     3.25,
+     0.125,
+     76
+    ],
+    [
+     3.375,
+     0.125,
+     73
+    ],
+    [
+     3.5,
+     0.25,
+     71
+    ],
+    [
+     3.75,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c05",
+   "nombre": "arpegio (control)",
+   "desde": 33,
+   "hasta": 40,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c05.ly",
+   "errores": [],
+   "avisos_melodia": [
+    "[arpegio] el 48 % de los intervalos son 3.as: más que el 95 % de los temas de autor a igual longitud (umbral 35 %)"
+   ],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 3,
+    "sensible": 2,
+    "armonía": 2,
+    "séptima": 1,
+    "ritmo": 1,
+    "melodía": 2
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8.as paralelas entre Violín y el bajo del piano: La4/La2 → Sol♯4/Sol♯2 (c. 1→2).",
+    "[paralelas] 8.as paralelas entre Violín y el bajo del piano: Re5/Re3 → Re♯5/Re♯3 (c. 5→6).",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[sensible] c. 2 (V65, La mayor): sensible duplicada (Sol♯2, Sol♯4).",
+    "[armonía] c. 2 (I, La mayor): falta la 3.ª del acorde (Do♯); suena La–Mi.",
+    "[sensible] c. 6 (V65/V, La mayor): sensible duplicada (Re♯3, Re♯5).",
+    "[séptima] c. 6→7 (V65/V → Cad64): la 7.ª La4 (Violín) va a Do♯5 en vez de bajar por grado.",
+    "[ritmo] Poca variedad rítmica en la melodía: 3 ritmos de compás distintos en 8 compases. El más frecuente cubre el 75 % (umbral 35 %) y los tres más frecuentes el 100 % (umbral 65 %): ½ + ½ + ½ + ½ negras (6); ½ + ½ + ½ + ½ + ½ + ½ + ½ + ½ negras (1); 1 + ½ negras (1).",
+    "[melodía] El 48 % de los intervalos de la melodía son 3.as (umbral 25 %; el repertorio ronda el 12–16 %): melodía de arpegio. Más grados conjuntos y notas de paso.",
+    "[melodía] Solo el 13 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[armonía] c. 2 (V65): falta la 7.ª (Re): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 29,
+   "ic_medio": 3.7973628281664804,
+   "z_ic": 0.8198009257073112,
+   "ic_stm": 4.176876702714391,
+   "z_stm": 0.6680188217476295,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 3,
+     "pulso": 2.5,
+     "nota": "La♭4",
+     "ic": 5.59,
+     "metrica": "débil"
+    },
+    {
+     "compas": 6,
+     "pulso": 1.0,
+     "nota": "Mi♭5",
+     "ic": 6.22,
+     "metrica": "fuerte"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 4.576512521508174,
+     "abierta": false
+    }
+   ],
+   "terceras": 48.275862068965516,
+   "celulas": 88.88888888888889,
+   "celulas_exactas": 7.407407407407407,
+   "umbrales_tema": {
+    "terceras": 34.56896551724138,
+    "celulas": 16.233333333333334,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 48.484848484848484,
+    "celulas": 12.903225806451612
+   },
+   "ambito": 18,
+   "ambito_txt": "La3–Mi♭5",
+   "culminacion": {
+    "nota": "Mi♭5",
+    "compas": 6,
+    "pulso": 1.0,
+    "veces": 1,
+    "posicion": 0.65
+   },
+   "dist_estilo": 0.372,
+   "estilo_fuera": [
+    "% notas de ½ pulso 96,7",
+    "% intervalos: 3.ª 48,3",
+    "% intervalos: 4.ª–6.ª 34,5"
+   ],
+   "anomalias": [
+    "repetición variada (contorno y ritmo) 0,85 (p97)",
+    "grados conjuntos 0,17 (p4)",
+    "entropía de duraciones 0,21 (p0)",
+    "nPVI de los IOI 2,38 (p1)"
+   ],
+   "pasa": false,
+   "motivos": [
+    "oficio de melodía: arpegio"
+   ],
+   "melodia": [
+    [
+     0.0,
+     0.125,
+     57
+    ],
+    [
+     0.125,
+     0.125,
+     61
+    ],
+    [
+     0.25,
+     0.125,
+     64
+    ],
+    [
+     0.375,
+     0.125,
+     69
+    ],
+    [
+     0.5,
+     0.125,
+     68
+    ],
+    [
+     0.625,
+     0.125,
+     64
+    ],
+    [
+     0.75,
+     0.125,
+     69
+    ],
+    [
+     0.875,
+     0.125,
+     64
+    ],
+    [
+     1.0,
+     0.125,
+     59
+    ],
+    [
+     1.125,
+     0.125,
+     62
+    ],
+    [
+     1.25,
+     0.125,
+     64
+    ],
+    [
+     1.375,
+     0.125,
+     68
+    ],
+    [
+     1.5,
+     0.125,
+     69
+    ],
+    [
+     1.625,
+     0.125,
+     64
+    ],
+    [
+     1.75,
+     0.125,
+     61
+    ],
+    [
+     1.875,
+     0.125,
+     57
+    ],
+    [
+     2.0,
+     0.125,
+     62
+    ],
+    [
+     2.125,
+     0.125,
+     66
+    ],
+    [
+     2.25,
+     0.125,
+     69
+    ],
+    [
+     2.375,
+     0.125,
+     74
+    ],
+    [
+     2.5,
+     0.125,
+     75
+    ],
+    [
+     2.625,
+     0.125,
+     71
+    ],
+    [
+     2.75,
+     0.125,
+     66
+    ],
+    [
+     2.875,
+     0.125,
+     69
+    ],
+    [
+     3.0,
+     0.125,
+     73
+    ],
+    [
+     3.125,
+     0.125,
+     69
+    ],
+    [
+     3.25,
+     0.125,
+     64
+    ],
+    [
+     3.375,
+     0.125,
+     69
+    ],
+    [
+     3.5,
+     0.25,
+     71
+    ],
+    [
+     3.75,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c06",
+   "nombre": "escala que sube y cae",
+   "desde": 41,
+   "hasta": 48,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c06.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 2,
+    "armonía": 6,
+    "sensible": 1,
+    "ritmo": 1,
+    "melodía": 1
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8.as paralelas entre Violín y el bajo del piano: Si3/Si2 → Do♯4/Do♯3 (c. 3→4).",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[armonía] c. 1 (I, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Re4, Si3); el plan pide Do♯–Mi–La.",
+    "[armonía] c. 3 (V43, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Do♯4, La3); el plan pide Re–Mi–La♭–Si.",
+    "[armonía] c. 4 (I6, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Fa♯4, Re4); el plan pide Do♯–Mi–La.",
+    "[armonía] c. 5 (IV, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Si4, Sol♯4); el plan pide Re–Fa♯–La.",
+    "[sensible] c. 6 (V65/V, La mayor): sensible duplicada (Re♯3, Re♯5).",
+    "[armonía] c. 7 (Cad64, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Re5, Si4); el plan pide Do♯–Mi–La.",
+    "[armonía] c. 8 (V, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Fa♯4, La4); el plan pide Mi–La♭–Si.",
+    "[ritmo] Poca variedad rítmica en la melodía: 3 ritmos de compás distintos en 8 compases. El más frecuente cubre el 62 % (umbral 35 %) y los tres más frecuentes el 100 % (umbral 65 %): ¼ + ¼ + ¼ + ¼ + ½ + ½ negras (5); ¼ + ¼ + ¼ + ¼ + 1 negras (2); ¼ + ¼ + ¼ + ¼ + ½ + ½ + ¼ + ¼ + ¼ + ¼ + ½ + ½ negras (1).",
+    "[melodía] Solo el 35 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": true,
+    "coincidencias": [
+     {
+      "modelo": "brahms-vals-10",
+      "celulas6": 1,
+      "celulas9": 0,
+      "intervalos": [
+       [
+        -1,
+        1,
+        2,
+        2,
+        1
+       ]
+      ]
+     }
+    ]
+   },
+   "notas": 45,
+   "ic_medio": 2.723974661602204,
+   "z_ic": -0.9902573644171817,
+   "ic_stm": 3.4288617386959332,
+   "z_stm": -0.15629347727951942,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 2,
+     "pulso": 2.5,
+     "nota": "La3",
+     "ic": 6.37,
+     "metrica": "débil"
+    },
+    {
+     "compas": 7,
+     "pulso": 1.0,
+     "nota": "La4",
+     "ic": 5.57,
+     "metrica": "fuerte"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "Mi4",
+     "ic": 2.195020363777243,
+     "abierta": false
+    }
+   ],
+   "terceras": 17.77777777777778,
+   "celulas": 76.74418604651163,
+   "celulas_exactas": 27.906976744186046,
+   "umbrales_tema": {
+    "terceras": 35.447154471544714,
+    "celulas": 21.319444444444443,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 19.607843137254903,
+    "celulas": 34.69387755102041
+   },
+   "ambito": 19,
+   "ambito_txt": "La♭3–Mi♭5",
+   "culminacion": {
+    "nota": "Mi♭5",
+    "compas": 6,
+    "pulso": 1.75,
+    "veces": 1,
+    "posicion": 0.67
+   },
+   "dist_estilo": 0.088,
+   "estilo_fuera": [
+    "% intervalos: grado conjunto 80,0",
+    "% intervalos: 4.ª–6.ª 0,0",
+    "% intervalos: nota repetida 2,2"
+   ],
+   "anomalias": [
+    "ganancia del STM, 2.ª mitad (F6) -0,17 (p4)",
+    "notas por pulso 2,88 (p100)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.0625,
+     57
+    ],
+    [
+     0.0625,
+     0.0625,
+     59
+    ],
+    [
+     0.125,
+     0.0625,
+     61
+    ],
+    [
+     0.1875,
+     0.0625,
+     62
+    ],
+    [
+     0.25,
+     0.125,
+     64
+    ],
+    [
+     0.375,
+     0.125,
+     61
+    ],
+    [
+     0.5,
+     0.0625,
+     59
+    ],
+    [
+     0.5625,
+     0.0625,
+     61
+    ],
+    [
+     0.625,
+     0.0625,
+     62
+    ],
+    [
+     0.6875,
+     0.0625,
+     64
+    ],
+    [
+     0.75,
+     0.125,
+     61
+    ],
+    [
+     0.875,
+     0.125,
+     57
+    ],
+    [
+     1.0,
+     0.0625,
+     56
+    ],
+    [
+     1.0625,
+     0.0625,
+     57
+    ],
+    [
+     1.125,
+     0.0625,
+     59
+    ],
+    [
+     1.1875,
+     0.0625,
+     61
+    ],
+    [
+     1.25,
+     0.125,
+     62
+    ],
+    [
+     1.375,
+     0.125,
+     59
+    ],
+    [
+     1.5,
+     0.0625,
+     61
+    ],
+    [
+     1.5625,
+     0.0625,
+     62
+    ],
+    [
+     1.625,
+     0.0625,
+     64
+    ],
+    [
+     1.6875,
+     0.0625,
+     66
+    ],
+    [
+     1.75,
+     0.25,
+     64
+    ],
+    [
+     2.0,
+     0.0625,
+     66
+    ],
+    [
+     2.0625,
+     0.0625,
+     68
+    ],
+    [
+     2.125,
+     0.0625,
+     69
+    ],
+    [
+     2.1875,
+     0.0625,
+     71
+    ],
+    [
+     2.25,
+     0.125,
+     69
+    ],
+    [
+     2.375,
+     0.125,
+     66
+    ],
+    [
+     2.5,
+     0.0625,
+     69
+    ],
+    [
+     2.5625,
+     0.0625,
+     71
+    ],
+    [
+     2.625,
+     0.0625,
+     73
+    ],
+    [
+     2.6875,
+     0.0625,
+     75
+    ],
+    [
+     2.75,
+     0.125,
+     71
+    ],
+    [
+     2.875,
+     0.125,
+     69
+    ],
+    [
+     3.0,
+     0.0625,
+     69
+    ],
+    [
+     3.0625,
+     0.0625,
+     71
+    ],
+    [
+     3.125,
+     0.0625,
+     73
+    ],
+    [
+     3.1875,
+     0.0625,
+     74
+    ],
+    [
+     3.25,
+     0.125,
+     73
+    ],
+    [
+     3.375,
+     0.125,
+     69
+    ],
+    [
+     3.5,
+     0.0625,
+     71
+    ],
+    [
+     3.5625,
+     0.0625,
+     69
+    ],
+    [
+     3.625,
+     0.0625,
+     68
+    ],
+    [
+     3.6875,
+     0.0625,
+     66
+    ],
+    [
+     3.75,
+     0.25,
+     64
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c07",
+   "nombre": "trino y bordadura (galante)",
+   "desde": 49,
+   "hasta": 56,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c07.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 5,
+    "sensible": 2,
+    "armonía": 2,
+    "ritmo": 1,
+    "melodía": 2
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8.as paralelas entre Violín y la voz superior del piano: La3/La2 → Si3/Si2 (c. 2→3).",
+    "[paralelas] 8.as paralelas entre Violín y el bajo del piano: La4/La2 → Sol♯4/Sol♯2 (c. 1→2).",
+    "[paralelas] 8.as paralelas entre Violín y el bajo del piano: La3/La2 → Si3/Si2 (c. 2→3).",
+    "[paralelas] 8.as paralelas entre Violín y el bajo del piano: Re5/Re3 → Re♯5/Re♯3 (c. 5→6).",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[sensible] c. 2 (V65, La mayor): sensible duplicada (Sol♯2, Sol♯4).",
+    "[armonía] c. 4 (I6, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Fa♯4, Sol♯4); el plan pide Do♯–Mi–La.",
+    "[sensible] c. 6 (V65/V, La mayor): sensible duplicada (Re♯3, Re♯5).",
+    "[ritmo] Poca variedad rítmica en la melodía: 4 ritmos de compás distintos en 8 compases. El más frecuente cubre el 62 % (umbral 35 %) y los tres más frecuentes el 88 % (umbral 65 %): ½ + ¼ + ¼ + ½ + ½ negras (5); ½ + ¼ + ¼ + ½ + ½ + ½ + ¼ + ¼ + ½ + ½ negras (1); ½ + ¼ + ¼ + 1 negras (1).",
+    "[melodía] El 28 % de los intervalos de la melodía son 3.as (umbral 25 %; el repertorio ronda el 12–16 %): melodía de arpegio. Más grados conjuntos y notas de paso.",
+    "[melodía] Solo el 37 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[armonía] c. 2 (V65): falta la 7.ª (Re): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 35,
+   "ic_medio": 3.2309486351586667,
+   "z_ic": -0.10636956017548167,
+   "ic_stm": 3.723329248662889,
+   "z_stm": 0.13613242732840442,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 3,
+     "pulso": 2.5,
+     "nota": "La♭4",
+     "ic": 5.7,
+     "metrica": "débil"
+    },
+    {
+     "compas": 6,
+     "pulso": 1.0,
+     "nota": "Mi♭5",
+     "ic": 6.11,
+     "metrica": "fuerte"
+    },
+    {
+     "compas": 7,
+     "pulso": 1.0,
+     "nota": "Mi5",
+     "ic": 6.26,
+     "metrica": "fuerte"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 1.9955481950884524,
+     "abierta": false
+    }
+   ],
+   "terceras": 25.714285714285715,
+   "celulas": 78.78787878787878,
+   "celulas_exactas": 33.333333333333336,
+   "umbrales_tema": {
+    "terceras": 34.34375,
+    "celulas": 20.291666666666668,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 27.5,
+    "celulas": 36.8421052631579
+   },
+   "ambito": 19,
+   "ambito_txt": "La3–Mi5",
+   "culminacion": {
+    "nota": "Mi5",
+    "compas": 7,
+    "pulso": 1.0,
+    "veces": 1,
+    "posicion": 0.77
+   },
+   "dist_estilo": 0.145,
+   "estilo_fuera": [
+    "% notas de ½ pulso 55,6",
+    "% saltos ≥ 4.ª compensados por grado contrario 50,0",
+    "% intervalos: nota repetida 0,0"
+   ],
+   "anomalias": [
+    "IC del cierre de frase (F5) 1,80 (p3)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.125,
+     61
+    ],
+    [
+     0.125,
+     0.0625,
+     59
+    ],
+    [
+     0.1875,
+     0.0625,
+     61
+    ],
+    [
+     0.25,
+     0.125,
+     64
+    ],
+    [
+     0.375,
+     0.125,
+     69
+    ],
+    [
+     0.5,
+     0.125,
+     68
+    ],
+    [
+     0.625,
+     0.0625,
+     66
+    ],
+    [
+     0.6875,
+     0.0625,
+     64
+    ],
+    [
+     0.75,
+     0.125,
+     61
+    ],
+    [
+     0.875,
+     0.125,
+     57
+    ],
+    [
+     1.0,
+     0.125,
+     59
+    ],
+    [
+     1.125,
+     0.0625,
+     57
+    ],
+    [
+     1.1875,
+     0.0625,
+     59
+    ],
+    [
+     1.25,
+     0.125,
+     62
+    ],
+    [
+     1.375,
+     0.125,
+     68
+    ],
+    [
+     1.5,
+     0.125,
+     69
+    ],
+    [
+     1.625,
+     0.0625,
+     68
+    ],
+    [
+     1.6875,
+     0.0625,
+     66
+    ],
+    [
+     1.75,
+     0.25,
+     64
+    ],
+    [
+     2.0,
+     0.125,
+     66
+    ],
+    [
+     2.125,
+     0.0625,
+     64
+    ],
+    [
+     2.1875,
+     0.0625,
+     66
+    ],
+    [
+     2.25,
+     0.125,
+     69
+    ],
+    [
+     2.375,
+     0.125,
+     74
+    ],
+    [
+     2.5,
+     0.125,
+     75
+    ],
+    [
+     2.625,
+     0.0625,
+     73
+    ],
+    [
+     2.6875,
+     0.0625,
+     71
+    ],
+    [
+     2.75,
+     0.125,
+     69
+    ],
+    [
+     2.875,
+     0.125,
+     66
+    ],
+    [
+     3.0,
+     0.125,
+     76
+    ],
+    [
+     3.125,
+     0.0625,
+     74
+    ],
+    [
+     3.1875,
+     0.0625,
+     73
+    ],
+    [
+     3.25,
+     0.125,
+     69
+    ],
+    [
+     3.375,
+     0.125,
+     73
+    ],
+    [
+     3.5,
+     0.25,
+     71
+    ],
+    [
+     3.75,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c08",
+   "nombre": "salto de 4.ª y suspiro largo",
+   "desde": 57,
+   "hasta": 64,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c08.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 1,
+    "sensible": 2,
+    "armonía": 5,
+    "séptima": 1,
+    "ritmo": 1,
+    "melodía": 1
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[sensible] c. 2 (V65, La mayor): sensible duplicada (Sol♯2, Sol♯4).",
+    "[armonía] c. 3 (V43, La mayor): falta la 3.ª del acorde (La♭); suena Mi–Si.",
+    "[armonía] c. 6 (V65/V, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Do♯5, Re5); el plan pide Mi♭–Fa♯–La–Si.",
+    "[sensible] c. 2 (V65 → I): la sensible Sol♯4 (Violín) va a Mi4 en vez de subir por semitono.",
+    "[séptima] c. 6→7 (V65/V → Cad64): la 7.ª La4 (Violín) va a Mi4 en vez de bajar por grado.",
+    "[ritmo] Poca variedad rítmica en la melodía: 4 ritmos de compás distintos en 8 compases. El más frecuente cubre el 38 % (umbral 35 %) y los tres más frecuentes el 88 % (umbral 65 %): ½ + ½ + 1 negras (3); ½ + ½ + ½ + ½ negras (2); ½ + ½ + ½ negras (2).",
+    "[melodía] Solo el 15 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[armonía] c. 2 (V65): falta la 7.ª (Re): el acorde que pide el plan no suena completo.",
+    "[armonía] c. 3 (V43): falta la 7.ª (Re): el acorde que pide el plan no suena completo.",
+    "[armonía] c. 3 (V43): falta la sensible (La♭): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 21,
+   "ic_medio": 3.796010086176947,
+   "z_ic": 0.5894312611011084,
+   "ic_stm": 4.431576507070674,
+   "z_stm": 0.8997618127618897,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 3,
+     "pulso": 1.5,
+     "nota": "Si4",
+     "ic": 6.63,
+     "metrica": "débil"
+    },
+    {
+     "compas": 4,
+     "pulso": 2.0,
+     "nota": "Mi4",
+     "ic": 5.43,
+     "metrica": "pulso"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 3.9984789349365424,
+     "abierta": false
+    }
+   ],
+   "terceras": 23.80952380952381,
+   "celulas": 63.1578947368421,
+   "celulas_exactas": 0.0,
+   "umbrales_tema": {
+    "terceras": 36.42857142857142,
+    "celulas": 11.508771929824562,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 24.137931034482758,
+    "celulas": 14.814814814814815
+   },
+   "ambito": 13,
+   "ambito_txt": "Do♯4–Re5",
+   "culminacion": {
+    "nota": "Re5",
+    "compas": 5,
+    "pulso": 1.5,
+    "veces": 1,
+    "posicion": 0.55
+   },
+   "dist_estilo": 0.175,
+   "estilo_fuera": [
+    "% notas de ½ pulso 81,8",
+    "variedad rítmica (entropía, bits) 0,7",
+    "% intervalos: 4.ª–6.ª 28,6"
+   ],
+   "anomalias": [],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.125,
+     64
+    ],
+    [
+     0.125,
+     0.125,
+     69
+    ],
+    [
+     0.25,
+     0.375,
+     69
+    ],
+    [
+     0.625,
+     0.125,
+     68
+    ],
+    [
+     0.75,
+     0.125,
+     64
+    ],
+    [
+     0.875,
+     0.125,
+     61
+    ],
+    [
+     1.0,
+     0.125,
+     64
+    ],
+    [
+     1.125,
+     0.125,
+     71
+    ],
+    [
+     1.25,
+     0.375,
+     71
+    ],
+    [
+     1.625,
+     0.125,
+     69
+    ],
+    [
+     1.75,
+     0.125,
+     64
+    ],
+    [
+     2.0,
+     0.125,
+     66
+    ],
+    [
+     2.125,
+     0.125,
+     74
+    ],
+    [
+     2.25,
+     0.375,
+     74
+    ],
+    [
+     2.625,
+     0.125,
+     73
+    ],
+    [
+     2.75,
+     0.125,
+     71
+    ],
+    [
+     2.875,
+     0.125,
+     69
+    ],
+    [
+     3.0,
+     0.125,
+     64
+    ],
+    [
+     3.125,
+     0.125,
+     69
+    ],
+    [
+     3.25,
+     0.375,
+     73
+    ],
+    [
+     3.625,
+     0.125,
+     71
+    ],
+    [
+     3.75,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c09",
+   "nombre": "entrada en la parte débil",
+   "desde": 65,
+   "hasta": 72,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c09.ly",
+   "errores": [],
+   "avisos_melodia": [
+    "[arpegio] el 42 % de los intervalos son 3.as: más que el 95 % de los temas de autor a igual longitud (umbral 36 %)"
+   ],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 2,
+    "sensible": 1,
+    "séptima": 1,
+    "ritmo": 1,
+    "melodía": 2,
+    "armonía": 2
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8.as paralelas entre Violín y el bajo del piano: La3/La2 → Sol♯3/Sol♯2 (c. 1→2).",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[sensible] c. 2 (V65, La mayor): sensible duplicada (Sol♯2, Sol♯3).",
+    "[séptima] c. 6→7 (V65/V → Cad64): la 7.ª La4 (Violín) va a Do♯5 en vez de bajar por grado.",
+    "[ritmo] Poca variedad rítmica en la melodía: 6 ritmos de compás distintos en 8 compases. El más frecuente cubre el 38 % (umbral 35 %) y los tres más frecuentes el 62 % (umbral 65 %): ½ + ½ + silencio ½ + ¼ + ¼ negras (3); silencio ½ + ¼ + ¼ + ½ + ½ + ½ + silencio ½ + ¼ + ¼ + ½ negras (1); ½ + silencio ½ + ¼ + ¼ + ½ negras (1).",
+    "[melodía] El 37 % de los intervalos de la melodía son 3.as (umbral 25 %; el repertorio ronda el 12–16 %): melodía de arpegio. Más grados conjuntos y notas de paso.",
+    "[melodía] Solo el 7 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[armonía] c. 2 (V65): falta la 7.ª (Re): el acorde que pide el plan no suena completo.",
+    "[armonía] c. 3 (V43): falta la 7.ª (Re): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 27,
+   "ic_medio": 3.500286583055112,
+   "z_ic": 0.13326088815556308,
+   "ic_stm": 4.217960216160834,
+   "z_stm": 0.688127396477853,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 2,
+     "pulso": 2.0,
+     "nota": "Mi4",
+     "ic": 5.82,
+     "metrica": "pulso"
+    },
+    {
+     "compas": 3,
+     "pulso": 1.75,
+     "nota": "Fa♯4",
+     "ic": 5.7,
+     "metrica": "débil"
+    },
+    {
+     "compas": 5,
+     "pulso": 2.5,
+     "nota": "Re5",
+     "ic": 5.35,
+     "metrica": "débil"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 4.301108038643235,
+     "abierta": false
+    }
+   ],
+   "terceras": 42.30769230769231,
+   "celulas": 45.45454545454545,
+   "celulas_exactas": 0.0,
+   "umbrales_tema": {
+    "terceras": 36.041666666666664,
+    "celulas": 16.763636363636365,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 36.666666666666664,
+    "celulas": 7.142857142857143
+   },
+   "ambito": 20,
+   "ambito_txt": "La♭3–Mi5",
+   "culminacion": {
+    "nota": "Mi5",
+    "compas": 7,
+    "pulso": 2.5,
+    "veces": 1,
+    "posicion": 0.9
+   },
+   "dist_estilo": 0.313,
+   "estilo_fuera": [
+    "% saltos ≥ 4.ª compensados por grado contrario 100,0",
+    "% notas de ½ pulso 57,1",
+    "% intervalos: 3.ª 42,3"
+   ],
+   "anomalias": [],
+   "pasa": false,
+   "motivos": [
+    "oficio de melodía: arpegio"
+   ],
+   "melodia": [
+    [
+     0.125,
+     0.0625,
+     64
+    ],
+    [
+     0.1875,
+     0.0625,
+     62
+    ],
+    [
+     0.25,
+     0.125,
+     61
+    ],
+    [
+     0.375,
+     0.125,
+     57
+    ],
+    [
+     0.5,
+     0.125,
+     56
+    ],
+    [
+     0.75,
+     0.0625,
+     64
+    ],
+    [
+     0.8125,
+     0.0625,
+     62
+    ],
+    [
+     0.875,
+     0.125,
+     61
+    ],
+    [
+     1.125,
+     0.0625,
+     64
+    ],
+    [
+     1.1875,
+     0.0625,
+     66
+    ],
+    [
+     1.25,
+     0.125,
+     68
+    ],
+    [
+     1.375,
+     0.125,
+     64
+    ],
+    [
+     1.5,
+     0.125,
+     61
+    ],
+    [
+     1.875,
+     0.125,
+     64
+    ],
+    [
+     2.0,
+     0.125,
+     66
+    ],
+    [
+     2.125,
+     0.125,
+     69
+    ],
+    [
+     2.375,
+     0.0625,
+     74
+    ],
+    [
+     2.4375,
+     0.0625,
+     73
+    ],
+    [
+     2.5,
+     0.125,
+     71
+    ],
+    [
+     2.625,
+     0.125,
+     69
+    ],
+    [
+     2.875,
+     0.0625,
+     66
+    ],
+    [
+     2.9375,
+     0.0625,
+     69
+    ],
+    [
+     3.0,
+     0.125,
+     73
+    ],
+    [
+     3.125,
+     0.125,
+     69
+    ],
+    [
+     3.375,
+     0.0625,
+     76
+    ],
+    [
+     3.4375,
+     0.0625,
+     74
+    ],
+    [
+     3.5,
+     0.125,
+     71
+    ],
+    [
+     3.625,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c10",
+   "nombre": "la célula en disminución, dos veces por compás",
+   "desde": 73,
+   "hasta": 80,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c10.ly",
+   "errores": [
+    "[longitud] Piano (m.i.) termina antes que el resto: en el compás 80 (las demás partes llegan al 88). Faltan 8.00 compases."
+   ],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "comentario de compás": 1,
+    "paralelas": 1,
+    "armonía": 2,
+    "sensible": 2,
+    "melodía": 1
+   },
+   "otros_avisos_txt": [
+    "[comentario de compás] 1 línea con notas sin comentario «% c. N».",
+    "[paralelas] 8 unísonos seguidos entre la voz superior del piano y el bajo del piano: La2/La2 → Sol♯2/Sol♯2 (c. 1→2).",
+    "[armonía] c. 4 (I6, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Re4, Si3); el plan pide Do♯–Mi–La.",
+    "[sensible] c. 6 (V65/V, La mayor): sensible duplicada (Re♯3, Re♯5).",
+    "[sensible] c. 6→7 (V65/V → Cad64): la sensible Re♯4 (Violín) va a La4 en vez de subir por semitono.",
+    "[melodía] Solo el 17 % de las células de 4 notas de la melodía reaparecen (umbral 40 %; Dvořák ≈ 55 %): material siempre nuevo. Haz que una célula propia vuelva transformada.",
+    "[armonía] c. 3 (V43): falta la 7.ª (Re): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": true,
+    "coincidencias": [
+     {
+      "modelo": "bach-air",
+      "celulas6": 1,
+      "celulas9": 0,
+      "intervalos": [
+       [
+        -2,
+        -2,
+        -1,
+        -2,
+        2
+       ]
+      ]
+     },
+     {
+      "modelo": "bach-air",
+      "celulas6": 1,
+      "celulas9": 0,
+      "intervalos": [
+       [
+        -2,
+        -2,
+        -1,
+        -2,
+        2
+       ]
+      ]
+     },
+     {
+      "modelo": "verdi-traviata-valzer",
+      "celulas6": 1,
+      "celulas9": 0,
+      "intervalos": [
+       [
+        -2,
+        -2,
+        -1,
+        -2,
+        2
+       ]
+      ]
+     }
+    ]
+   },
+   "notas": 44,
+   "ic_medio": 3.4783864111260248,
+   "z_ic": 0.8027413111124735,
+   "ic_stm": 3.971899369522353,
+   "z_stm": 1.0427212431571864,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 5,
+     "pulso": 1.0,
+     "nota": "La3",
+     "ic": 6.08,
+     "metrica": "fuerte"
+    },
+    {
+     "compas": 7,
+     "pulso": 1.0,
+     "nota": "La4",
+     "ic": 6.97,
+     "metrica": "fuerte"
+    },
+    {
+     "compas": 7,
+     "pulso": 1.5,
+     "nota": "Fa5",
+     "ic": 5.36,
+     "metrica": "débil"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 5.111125738481197,
+     "abierta": false
+    }
+   ],
+   "terceras": 18.181818181818183,
+   "celulas": 71.42857142857143,
+   "celulas_exactas": 4.761904761904762,
+   "umbrales_tema": {
+    "terceras": 35.17583664208735,
+    "celulas": 21.319444444444443,
+    "temas": 48
+   },
+   "huella_obra": {
+    "terceras": 18.0,
+    "celulas": 16.666666666666668
+   },
+   "ambito": 21,
+   "ambito_txt": "La♭3–Fa5",
+   "culminacion": {
+    "nota": "Fa5",
+    "compas": 7,
+    "pulso": 1.5,
+    "veces": 1,
+    "posicion": 0.81
+   },
+   "dist_estilo": 0.035,
+   "estilo_fuera": [
+    "% intervalos: 4.ª–6.ª 29,5",
+    "variedad rítmica (entropía, bits) 1,0",
+    "% notas ≤ ¼ de pulso 71,1"
+   ],
+   "anomalias": [
+    "notas por pulso 2,90 (p100)",
+    "pendiente entre puntos de giro 11,75 (p96)"
+   ],
+   "pasa": false,
+   "motivos": [
+    "1 error(es)",
+    "IC STM z +1.04"
+   ],
+   "melodia": [
+    [
+     0.0,
+     0.0625,
+     57
+    ],
+    [
+     0.0625,
+     0.0625,
+     57
+    ],
+    [
+     0.125,
+     0.125,
+     66
+    ],
+    [
+     0.25,
+     0.0625,
+     57
+    ],
+    [
+     0.3125,
+     0.0625,
+     57
+    ],
+    [
+     0.375,
+     0.125,
+     66
+    ],
+    [
+     0.5,
+     0.0625,
+     64
+    ],
+    [
+     0.5625,
+     0.0625,
+     62
+    ],
+    [
+     0.625,
+     0.0625,
+     61
+    ],
+    [
+     0.6875,
+     0.0625,
+     59
+    ],
+    [
+     0.75,
+     0.125,
+     61
+    ],
+    [
+     0.875,
+     0.125,
+     57
+    ],
+    [
+     1.0,
+     0.0625,
+     56
+    ],
+    [
+     1.0625,
+     0.0625,
+     56
+    ],
+    [
+     1.125,
+     0.125,
+     64
+    ],
+    [
+     1.25,
+     0.0625,
+     56
+    ],
+    [
+     1.3125,
+     0.0625,
+     56
+    ],
+    [
+     1.375,
+     0.125,
+     64
+    ],
+    [
+     1.5,
+     0.0625,
+     61
+    ],
+    [
+     1.5625,
+     0.0625,
+     59
+    ],
+    [
+     1.625,
+     0.0625,
+     61
+    ],
+    [
+     1.6875,
+     0.0625,
+     62
+    ],
+    [
+     1.75,
+     0.125,
+     64
+    ],
+    [
+     2.0,
+     0.0625,
+     57
+    ],
+    [
+     2.0625,
+     0.0625,
+     57
+    ],
+    [
+     2.125,
+     0.125,
+     66
+    ],
+    [
+     2.25,
+     0.0625,
+     62
+    ],
+    [
+     2.3125,
+     0.0625,
+     62
+    ],
+    [
+     2.375,
+     0.125,
+     71
+    ],
+    [
+     2.5,
+     0.0625,
+     66
+    ],
+    [
+     2.5625,
+     0.0625,
+     66
+    ],
+    [
+     2.625,
+     0.125,
+     75
+    ],
+    [
+     2.75,
+     0.0625,
+     71
+    ],
+    [
+     2.8125,
+     0.0625,
+     69
+    ],
+    [
+     2.875,
+     0.0625,
+     66
+    ],
+    [
+     2.9375,
+     0.0625,
+     63
+    ],
+    [
+     3.0,
+     0.0625,
+     69
+    ],
+    [
+     3.0625,
+     0.0625,
+     69
+    ],
+    [
+     3.125,
+     0.125,
+     77
+    ],
+    [
+     3.25,
+     0.0625,
+     76
+    ],
+    [
+     3.3125,
+     0.0625,
+     74
+    ],
+    [
+     3.375,
+     0.0625,
+     73
+    ],
+    [
+     3.4375,
+     0.0625,
+     69
+    ],
+    [
+     3.5,
+     0.25,
+     71
+    ],
+    [
+     3.75,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  },
+  {
+   "id": "c11",
+   "nombre": "c01 repetido (control del recorte)",
+   "desde": 81,
+   "hasta": 88,
+   "compila": true,
+   "ly": "obras/2026-12-14-rondo-brillante/cuaderno/rondo-brillante-c11.ly",
+   "errores": [],
+   "avisos_melodia": [],
+   "otros_avisos": {
+    "armonía": 12,
+    "sensible": 1
+   },
+   "otros_avisos_txt": [
+    "[armonía] c. 1 (I, La mayor): falta la 3.ª del acorde (Do♯); suena Fa♯–La–Mi.",
+    "[armonía] c. 2 (V65, La mayor): el bajo da Mi4 y el plan pide La♭.",
+    "[armonía] c. 2 (V65, La mayor): falta la 3.ª del acorde (La♭); suena Do♯–Mi–Re–Si.",
+    "[armonía] c. 2 (I, La mayor): el bajo da Do♯4 y el plan pide La.",
+    "[armonía] c. 3 (V43, La mayor): el bajo da Sol♯3 y el plan pide Si.",
+    "[armonía] c. 4 (I6, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Re4, Si3); el plan pide Do♯–Mi–La.",
+    "[armonía] c. 5 (IV, La mayor): el bajo da La3 y el plan pide Re.",
+    "[armonía] c. 6 (V65/V, La mayor): el bajo da Fa♯4 y el plan pide Mi♭.",
+    "[armonía] c. 7 (Cad64, La mayor): el bajo da La4 y el plan pide Mi.",
+    "[armonía] c. 8 (V, La mayor): el bajo da Re5 y el plan pide Mi.",
+    "[armonía] c. 8 (V, La mayor): en el 1.er tiempo suenan notas ajenas al acorde (Do♯5, La4, Re5); el plan pide Mi–La♭–Si.",
+    "[sensible] c. 3→4 (V43 → I6): la sensible Sol♯3 (Violín) va a Do♯4 en vez de subir por semitono.",
+    "[armonía] c. 2 (V65): falta la sensible (La♭): el acorde que pide el plan no suena completo."
+   ],
+   "copia": {
+    "copia": false,
+    "aviso": false,
+    "coincidencias": []
+   },
+   "notas": 43,
+   "ic_medio": 3.0700413728789364,
+   "z_ic": -0.18682881208164884,
+   "ic_stm": 3.701778874945402,
+   "z_stm": 0.3666046748569851,
+   "ref_k": 20,
+   "picos": [
+    {
+     "compas": 1,
+     "pulso": 2.0,
+     "nota": "Fa♯4",
+     "ic": 5.96,
+     "metrica": "pulso"
+    },
+    {
+     "compas": 5,
+     "pulso": 1.0,
+     "nota": "La3",
+     "ic": 6.22,
+     "metrica": "fuerte"
+    }
+   ],
+   "cadencias": [
+    {
+     "compas": 8,
+     "cadencia": "SC:V",
+     "nota": "La♭4",
+     "ic": 1.3469191409905976,
+     "abierta": false
+    }
+   ],
+   "terceras": 9.30232558139535,
+   "celulas": 63.41463414634146,
+   "celulas_exactas": 21.951219512195124,
+   "umbrales_tema": {
+    "terceras": 35.447154471544714,
+    "celulas": 21.319444444444443,
+    "temas": 48
+   },
+   "huella_obra": {},
+   "ambito": 21,
+   "ambito_txt": "La♭3–Fa5",
+   "culminacion": {
+    "nota": "Fa5",
+    "compas": 7,
+    "pulso": 2.0,
+    "veces": 1,
+    "posicion": 0.84
+   },
+   "dist_estilo": 0.079,
+   "estilo_fuera": [
+    "% saltos ≥ 4.ª compensados por grado contrario 50,0",
+    "% notas de ½ pulso 36,4",
+    "variedad rítmica (entropía, bits) 0,9"
+   ],
+   "anomalias": [
+    "notas por pulso 2,84 (p100)"
+   ],
+   "pasa": true,
+   "motivos": [],
+   "melodia": [
+    [
+     0.0,
+     0.0625,
+     57
+    ],
+    [
+     0.0625,
+     0.0625,
+     57
+    ],
+    [
+     0.125,
+     0.125,
+     57
+    ],
+    [
+     0.25,
+     0.125,
+     66
+    ],
+    [
+     0.375,
+     0.125,
+     64
+    ],
+    [
+     0.5,
+     0.0625,
+     64
+    ],
+    [
+     0.5625,
+     0.0625,
+     62
+    ],
+    [
+     0.625,
+     0.0625,
+     61
+    ],
+    [
+     0.6875,
+     0.0625,
+     59
+    ],
+    [
+     0.75,
+     0.125,
+     61
+    ],
+    [
+     0.875,
+     0.125,
+     57
+    ],
+    [
+     1.0,
+     0.0625,
+     56
+    ],
+    [
+     1.0625,
+     0.0625,
+     56
+    ],
+    [
+     1.125,
+     0.125,
+     56
+    ],
+    [
+     1.25,
+     0.125,
+     64
+    ],
+    [
+     1.375,
+     0.125,
+     62
+    ],
+    [
+     1.5,
+     0.0625,
+     61
+    ],
+    [
+     1.5625,
+     0.0625,
+     59
+    ],
+    [
+     1.625,
+     0.0625,
+     61
+    ],
+    [
+     1.6875,
+     0.0625,
+     62
+    ],
+    [
+     1.75,
+     0.125,
+     64
+    ],
+    [
+     2.0,
+     0.0625,
+     57
+    ],
+    [
+     2.0625,
+     0.0625,
+     57
+    ],
+    [
+     2.125,
+     0.125,
+     66
+    ],
+    [
+     2.25,
+     0.0625,
+     62
+    ],
+    [
+     2.3125,
+     0.0625,
+     62
+    ],
+    [
+     2.375,
+     0.125,
+     71
+    ],
+    [
+     2.5,
+     0.0625,
+     66
+    ],
+    [
+     2.5625,
+     0.0625,
+     66
+    ],
+    [
+     2.625,
+     0.125,
+     75
+    ],
+    [
+     2.75,
+     0.0625,
+     73
+    ],
+    [
+     2.8125,
+     0.0625,
+     71
+    ],
+    [
+     2.875,
+     0.0625,
+     69
+    ],
+    [
+     2.9375,
+     0.0625,
+     66
+    ],
+    [
+     3.0,
+     0.0625,
+     69
+    ],
+    [
+     3.0625,
+     0.0625,
+     69
+    ],
+    [
+     3.125,
+     0.125,
+     69
+    ],
+    [
+     3.25,
+     0.125,
+     77
+    ],
+    [
+     3.375,
+     0.125,
+     76
+    ],
+    [
+     3.5,
+     0.0625,
+     74
+    ],
+    [
+     3.5625,
+     0.0625,
+     73
+    ],
+    [
+     3.625,
+     0.0625,
+     71
+    ],
+    [
+     3.6875,
+     0.0625,
+     69
+    ],
+    [
+     3.75,
+     0.125,
+     68
+    ]
+   ],
+   "u": 0.25
+  }
+ ],
+ "distancias": {
+  "c01|c02": {
+   "contorno": 0.075,
+   "ritmo": 0.439,
+   "intervalos": 0.744,
+   "total": 0.419
+  },
+  "c01|c03": {
+   "contorno": 0.164,
+   "ritmo": 0.636,
+   "intervalos": 0.765,
+   "total": 0.522
+  },
+  "c01|c04": {
+   "contorno": 0.087,
+   "ritmo": 0.143,
+   "intervalos": 0.728,
+   "total": 0.319
+  },
+  "c01|c05": {
+   "contorno": 0.239,
+   "ritmo": 0.496,
+   "intervalos": 0.879,
+   "total": 0.538
+  },
+  "c01|c06": {
+   "contorno": 0.179,
+   "ritmo": 0.133,
+   "intervalos": 0.747,
+   "total": 0.353
+  },
+  "c01|c07": {
+   "contorno": 0.151,
+   "ritmo": 0.307,
+   "intervalos": 0.711,
+   "total": 0.39
+  },
+  "c01|c08": {
+   "contorno": 0.223,
+   "ritmo": 0.568,
+   "intervalos": 0.671,
+   "total": 0.487
+  },
+  "c01|c09": {
+   "contorno": 0.196,
+   "ritmo": 0.384,
+   "intervalos": 0.703,
+   "total": 0.427
+  },
+  "c01|c10": {
+   "contorno": 0.084,
+   "ritmo": 0.121,
+   "intervalos": 0.422,
+   "total": 0.209
+  },
+  "c01|c11": {
+   "contorno": 0.0,
+   "ritmo": 0.0,
+   "intervalos": 0.0,
+   "total": 0.0
+  },
+  "c02|c03": {
+   "contorno": 0.112,
+   "ritmo": 0.661,
+   "intervalos": 0.671,
+   "total": 0.482
+  },
+  "c02|c04": {
+   "contorno": 0.09,
+   "ritmo": 0.381,
+   "intervalos": 0.764,
+   "total": 0.412
+  },
+  "c02|c05": {
+   "contorno": 0.205,
+   "ritmo": 0.476,
+   "intervalos": 0.713,
+   "total": 0.464
+  },
+  "c02|c06": {
+   "contorno": 0.09,
+   "ritmo": 0.405,
+   "intervalos": 0.711,
+   "total": 0.402
+  },
+  "c02|c07": {
+   "contorno": 0.112,
+   "ritmo": 0.247,
+   "intervalos": 0.6,
+   "total": 0.32
+  },
+  "c02|c08": {
+   "contorno": 0.198,
+   "ritmo": 0.595,
+   "intervalos": 0.698,
+   "total": 0.497
+  },
+  "c02|c09": {
+   "contorno": 0.156,
+   "ritmo": 0.443,
+   "intervalos": 0.603,
+   "total": 0.401
+  },
+  "c02|c10": {
+   "contorno": 0.098,
+   "ritmo": 0.496,
+   "intervalos": 0.731,
+   "total": 0.441
+  },
+  "c02|c11": {
+   "contorno": 0.075,
+   "ritmo": 0.439,
+   "intervalos": 0.744,
+   "total": 0.419
+  },
+  "c03|c04": {
+   "contorno": 0.061,
+   "ritmo": 0.64,
+   "intervalos": 0.753,
+   "total": 0.485
+  },
+  "c03|c05": {
+   "contorno": 0.276,
+   "ritmo": 0.529,
+   "intervalos": 0.813,
+   "total": 0.539
+  },
+  "c03|c06": {
+   "contorno": 0.115,
+   "ritmo": 0.674,
+   "intervalos": 0.767,
+   "total": 0.518
+  },
+  "c03|c07": {
+   "contorno": 0.153,
+   "ritmo": 0.562,
+   "intervalos": 0.729,
+   "total": 0.481
+  },
+  "c03|c08": {
+   "contorno": 0.357,
+   "ritmo": 0.634,
+   "intervalos": 0.757,
+   "total": 0.583
+  },
+  "c03|c09": {
+   "contorno": 0.106,
+   "ritmo": 0.603,
+   "intervalos": 0.642,
+   "total": 0.45
+  },
+  "c03|c10": {
+   "contorno": 0.122,
+   "ritmo": 0.678,
+   "intervalos": 0.764,
+   "total": 0.521
+  },
+  "c03|c11": {
+   "contorno": 0.164,
+   "ritmo": 0.636,
+   "intervalos": 0.765,
+   "total": 0.522
+  },
+  "c04|c05": {
+   "contorno": 0.29,
+   "ritmo": 0.503,
+   "intervalos": 0.824,
+   "total": 0.539
+  },
+  "c04|c06": {
+   "contorno": 0.116,
+   "ritmo": 0.055,
+   "intervalos": 0.806,
+   "total": 0.326
+  },
+  "c04|c07": {
+   "contorno": 0.172,
+   "ritmo": 0.213,
+   "intervalos": 0.771,
+   "total": 0.385
+  },
+  "c04|c08": {
+   "contorno": 0.285,
+   "ritmo": 0.61,
+   "intervalos": 0.738,
+   "total": 0.544
+  },
+  "c04|c09": {
+   "contorno": 0.113,
+   "ritmo": 0.41,
+   "intervalos": 0.75,
+   "total": 0.424
+  },
+  "c04|c10": {
+   "contorno": 0.123,
+   "ritmo": 0.15,
+   "intervalos": 0.747,
+   "total": 0.34
+  },
+  "c04|c11": {
+   "contorno": 0.087,
+   "ritmo": 0.143,
+   "intervalos": 0.728,
+   "total": 0.319
+  },
+  "c05|c06": {
+   "contorno": 0.242,
+   "ritmo": 0.544,
+   "intervalos": 0.835,
+   "total": 0.54
+  },
+  "c05|c07": {
+   "contorno": 0.109,
+   "ritmo": 0.314,
+   "intervalos": 0.751,
+   "total": 0.391
+  },
+  "c05|c08": {
+   "contorno": 0.24,
+   "ritmo": 0.252,
+   "intervalos": 0.758,
+   "total": 0.417
+  },
+  "c05|c09": {
+   "contorno": 0.271,
+   "ritmo": 0.431,
+   "intervalos": 0.732,
+   "total": 0.478
+  },
+  "c05|c10": {
+   "contorno": 0.238,
+   "ritmo": 0.54,
+   "intervalos": 0.846,
+   "total": 0.541
+  },
+  "c05|c11": {
+   "contorno": 0.239,
+   "ritmo": 0.496,
+   "intervalos": 0.879,
+   "total": 0.538
+  },
+  "c06|c07": {
+   "contorno": 0.12,
+   "ritmo": 0.262,
+   "intervalos": 0.681,
+   "total": 0.354
+  },
+  "c06|c08": {
+   "contorno": 0.271,
+   "ritmo": 0.63,
+   "intervalos": 0.765,
+   "total": 0.556
+  },
+  "c06|c09": {
+   "contorno": 0.163,
+   "ritmo": 0.43,
+   "intervalos": 0.699,
+   "total": 0.431
+  },
+  "c06|c10": {
+   "contorno": 0.17,
+   "ritmo": 0.152,
+   "intervalos": 0.718,
+   "total": 0.346
+  },
+  "c06|c11": {
+   "contorno": 0.179,
+   "ritmo": 0.133,
+   "intervalos": 0.747,
+   "total": 0.353
+  },
+  "c07|c08": {
+   "contorno": 0.244,
+   "ritmo": 0.438,
+   "intervalos": 0.682,
+   "total": 0.455
+  },
+  "c07|c09": {
+   "contorno": 0.226,
+   "ritmo": 0.266,
+   "intervalos": 0.597,
+   "total": 0.363
+  },
+  "c07|c10": {
+   "contorno": 0.149,
+   "ritmo": 0.351,
+   "intervalos": 0.742,
+   "total": 0.414
+  },
+  "c07|c11": {
+   "contorno": 0.151,
+   "ritmo": 0.307,
+   "intervalos": 0.711,
+   "total": 0.39
+  },
+  "c08|c09": {
+   "contorno": 0.267,
+   "ritmo": 0.539,
+   "intervalos": 0.643,
+   "total": 0.483
+  },
+  "c08|c10": {
+   "contorno": 0.251,
+   "ritmo": 0.638,
+   "intervalos": 0.687,
+   "total": 0.525
+  },
+  "c08|c11": {
+   "contorno": 0.223,
+   "ritmo": 0.568,
+   "intervalos": 0.671,
+   "total": 0.487
+  },
+  "c09|c10": {
+   "contorno": 0.188,
+   "ritmo": 0.437,
+   "intervalos": 0.716,
+   "total": 0.447
+  },
+  "c09|c11": {
+   "contorno": 0.196,
+   "ritmo": 0.384,
+   "intervalos": 0.703,
+   "total": 0.427
+  },
+  "c10|c11": {
+   "contorno": 0.084,
+   "ritmo": 0.121,
+   "intervalos": 0.422,
+   "total": 0.209
+  }
+ },
+ "finalistas": [
+  "c06",
+  "c07",
+  "c08"
+ ],
+ "eleccion": "distancia mínima entre ellos 0,35, suma 1,36 (de 4 combinaciones de 4 candidatos válidos)"
+}

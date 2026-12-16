@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B construye su tema con riqueza armónica de nacimiento: el bajo baja por cromatismo bajo la melodía (G–F–E–Eb–D, c. 13–18), y ese color vuelve después en el ♭VI de la coda (c. 80 y 87). Además, el tema regresa con una capa cambiada: el piano canta y el violonchelo acompaña a contratiempo (c. 61–67). Su clímax se prepara con tresillos y seisillos que crecen hasta el trémolo *ff* con el violonchelo en el grave (c. 36–53), y la obra cierra en *ppp* sobre la tónica (c. 86–88). A, en cambio, gasta la bordadura C#6–D6–C#6 hasta agotarla (c. 1, 5, 13, 23, 61, 79, 86…) sobre un acompañamiento mecánico de «oom-pah» (c. 3–10, 80–90) y salta de tempo en tempo: ♩ = 207, luego 156 en c. 121 y 252 en la coda (c. 157), una novedad en el último tramo que suena a efecto y no a desenlace.
+Qué la decide: B tiene armonía con intención y un arco que crece, se calma y cierra; A es un motor de bordadura repetido con cambios de tempo arbitrarios.
+¿Reconoces alguna?: ninguna (B tiene el aire de una romanza para violonchelo de finales del XIX, pero no la identifico)

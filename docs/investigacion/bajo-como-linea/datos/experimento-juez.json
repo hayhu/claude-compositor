@@ -1,0 +1,136 @@
+{
+ "juicios": {
+  "esqueleto-F1-1": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F1-2": {
+   "elige": "EM",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "metodo-F1-1": {
+   "elige": "EC",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "metodo-F1-2": {
+   "elige": "EC",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F2-1": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F2-2": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "metodo-F2-1": {
+   "elige": "ES",
+   "confianza": 2,
+   "reconoce": "ninguna"
+  },
+  "metodo-F2-2": {
+   "elige": "ES",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F3-1": {
+   "elige": "EM",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F3-2": {
+   "elige": "EM",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "metodo-F3-1": {
+   "elige": "EC",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "metodo-F3-2": {
+   "elige": "EC",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F4-1": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F4-2": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "metodo-F4-1": {
+   "elige": "ES",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "metodo-F4-2": {
+   "elige": "ES",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F5-1": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F5-2": {
+   "elige": "EP",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "metodo-F5-1": {
+   "elige": "ES",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "metodo-F5-2": {
+   "elige": "EC",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F6-1": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "esqueleto-F6-2": {
+   "elige": "EP",
+   "confianza": 4,
+   "reconoce": "ninguna"
+  },
+  "metodo-F6-1": {
+   "elige": "ES",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  },
+  "metodo-F6-2": {
+   "elige": "ES",
+   "confianza": 3,
+   "reconoce": "ninguna"
+  }
+ },
+ "resumen": {
+  "esqueleto": {
+   "juicios": 12,
+   "elige_EM": 3,
+   "confianza_media": 3.8333333333333335
+  },
+  "metodo": {
+   "juicios": 12,
+   "elige_EC": 5,
+   "confianza_media": 3.1666666666666665
+  }
+ }
+}

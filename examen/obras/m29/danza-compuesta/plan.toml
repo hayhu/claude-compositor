@@ -1,0 +1,238 @@
+# Plan de «La carta sin enviar», tarantela en sol menor (examen m29, encargo danza-compuesta).
+# Modelo: .claude/skills/compositor/artefactos/plan-rapido.toml. Método 2.4 + P1–P5 (references/concepcion.md).
+# Validar:  python herramientas/validar_plan.py examen/obras/m29/danza-compuesta/plan.toml
+#
+# Cuentas del plan (F3), a mano:
+#   materiales (forma.materiales): a (el tema, con su anacrusa Do♯–Re) y b (el canto de B: la cabeza de a
+#     aumentada al triple, en si♭); la RT y el final son a liquidado. Ningún material que no vuelva.
+#   compases de material ya oído (forma.vuelve): A2 (8), b2 c. 23–24 (2), RT (la cabeza, 3), A3 (10):
+#     23 de 42 (55 %); con la aumentación de B (derivada de a), 35 de 42. Por debajo de los 2/3 de lo rápido en
+#     sentido estricto: en 45 s no cabe más regreso (el andamio, Schumann op. 68/8, tiene un 60 %).
+#   el tema entero: A1 (violín), A2 (piano) y A3 (violín, con otro bajo); su cabeza, en c. 0, 8, 16 (piano),
+#     23 (aumentada), 31–32 (liquidada), 32 y 41–42: ≥ 8 veces (forma.tema-veces).
+#   regresos que menguan (forma.regresos-menguan): A 16 → A3 10 (62 %).
+#   asimetría (forma.asimetria): A cuadrado (8 + 8, primera exposición); B 6 + 6 (frases de 6); RT 4 que
+#     empieza con la 6.ª aumentada prolongada; A3 4 + 2 + 1 + 1 + 2 (cadencia evitada y «one more time»).
+#   densidad (rep.densidad): la unidad de 4 c. (c. 1–4) suena en c. 1, 9 (en el piano) y 33 (otro bajo):
+#     2 veces idéntica en todas las capas como mucho, nunca anidada.
+#   clímax: c. 30 de 42 (71 %), la llegada del 6/4 tras la 6.ª aumentada (clim.sitio, lírico/rápido 60–75 %).
+#   Cad64 solo en las llegadas fuertes; la 6.ª aumentada dos veces (clímax c. 29 y cadencia final c. 41).
+#
+# Matriz de contraste por material (rep.matriz; una fila por material, no cambia dentro de la sección):
+#   | material | ritmo dominante | registro melodía | figura del piano | ritmo armónico | dinámica | carácter |
+#   | a (A1)   | corcheas + ♩♪  | Sol4–Do6 (vl)    | m.i. bajo y acorde quebrado en corcheas (O1), m.d. contracanto | 1–2 por compás | mf–f | agitado |
+#   | a (A2)   | = A1 (piano)   | = A1 (piano m.d.)| vl motor spiccato en arpegios; m.i. galope ♩♪ (O2)            | = A1, c. 12 i–iv | p sub.–mf | eco, ligero |
+#   | b (B)    | ♩. y ♩. ligadas| Si♭4–Re♭6 (vl)   | m.d. contracanto en ♩♪ en el centro (O3, el galope sube a la m.d.), m.i. ♩. | 1 por compás | p dolce → f | tierno, luego se nubla |
+#   | RT       | ♪ y la cima tenida | Mi♭6 (cima) | O4: semicorcheas (capa rápida), acordes en ♪ en el 6/4, pedal de Re en ♪ (O5) | 1 por compás | ff → p | el grito y la duda |
+#   | a (A3)   | = A1           | = A1 (vl)        | m.i. galope de A2 en notas sueltas con el bajo nuevo, m.d. motor de corcheas | 2 por compás | mf → f | resuelto |
+
+[obra]
+titulo = "La carta sin enviar"
+slug = "danza-compuesta"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "tarantela"
+tonalidad = "sol menor"
+compas = "6/8"
+tempo = 112
+unidad_tempo = "4."
+anacrusa = true
+duracion_min = 0.75
+compases_totales = 42                # 0,75 × 112 ÷ 2 = 42 (forma.compases); encargo: 36–44
+recurso_firma = "Ostinato rítmico del piano que se transforma en cada sección: bajo y acorde quebrado en corcheas (A1), galope ♩♪ en la m.i. bajo el tema en el piano (A2), el galope sube a la m.d. como contracanto (B), semicorcheas en la subida al clímax (capa rápida), pedal de Re en corcheas en la RT y, en A3, el galope y el motor de corcheas juntos"
+modo = "autonomo"
+version_metodo = 2                   # proc.version (método 2.4, examen m29)
+
+[concepto]
+imagen = "Una carta que no se llegó a enviar"
+narrativa = """
+La pluma corre: el tema, en corcheas, se atasca en una palabra (gira sobre el Re: Mi♭–Re–Do♯–Re) y cae; al
+repetirse sube por secuencia hasta el Do.
+El piano lo relee en voz baja mientras el violín sigue corriendo debajo. En si♭ mayor, la frase tierna, lenta,
+a quien va dirigida (el giro del tema, Mi♭–Re–Do–Re, al triple de su duración). Al repetirla se nubla: una palabra que se
+tacha (Re♭), y el violín sube con ella mientras el bajo baja; la palabra tachada se reescribe Do♯ y, por fin,
+resuelve en Re: es el grito de la carta (clímax). La duda, sobre la dominante; el tema vuelve con otro bajo, la
+cadencia se evita una vez y la carta se dobla y se guarda: Do♯–Re–Sol.
+"""
+promesa = "El Do♯ de la anacrusa (♯4̂, vecino cromático del Re, sin acorde que lo explique; tema.promesa). Apariciones: la anacrusa del tema (c. 0, 8, 32); en B, reescrito Re♭ (♭3̂ prestado de si♭ menor: la palabra tachada, c. 25–28); en la RT, otra vez Do♯ en la 6.ª alemana y por fin resuelve subiendo a Re (c. 29–30, clímax); en la última cadencia, Do (iv6) → Do♯ (6.ª aumentada) → Re → Sol (c. 40–42)"
+linea_fondo = "Re (5̂) prolongado en A (girado por sus dos vecinos en c. 1 y 3), con la subida por secuencia a Do6 en la continuación; en B, Re (3̂ de si♭) que se oscurece a Re♭; el Re6 del clímax (c. 30); el descenso 2̂–1̂ (La–Sol) guardado para el último compás (mel.linea-fondo, mel.cima)"
+
+[motivo]
+# tema.germinal: anacrusa Do♯–Re y el giro Mi♭–Re–Do♯–Re + caída Do–Si♭–La–Sol. Derivadas: (1) B = el giro
+# aumentado al triple en si♭ (Mi♭ Re | Do Re | Re Do | Si♭ La | Si♭ Fa), con Do natural: el Do♯ vuelve como Re♭; (2) la RT = la anacrusa Do♯–Re liquidada, en
+# imitación; (3) el final = la anacrusa completada en la tónica (Do♯–Re–Sol); (4) el motor del violín en A2 =
+# el giro Re–Mi♭–Re–Do♯–Re; (5) el clímax (c. 30) = el giro en la cima, Re6–Mi♭6–Re6–Do6.
+descripcion = "Anacrusa Do♯–Re (el vecino cromático del 5̂) y el giro Mi♭–Re–Do♯–Re(acento) con la caída Do–Si♭–La–Sol: tres corcheas, negra acentuada y corchea; la idea vuelve sobre V (c. 3) y sube por secuencia en la continuación (Sol5, La5 → Do6; mel.motivo)"
+ritmo = "corchea–corchea | corchea ×3 – negra – corchea"
+
+[climax]
+compas = 30
+descripcion = "Clímax armónico y textural (clim.tipo): el Mi♭7 de si♭ (c. 28, Re♭6 tenido) se reescribe 6.ª alemana de sol menor (c. 29) y el violín agita encima la célula Do♯–Re; llega al 6/4 (c. 30) con el Mi♭6 tenido todo el compás en ff, apoyatura del Re (la cima, ganada por grados Re♭–Do♯–Re–Mi♭); el c. 31 resuelve Mi♭→Re con la idea del tema (c. 3) una 8.ª arriba sobre V (clim.caracter: el motor sigue). Se gana con la cuña (el bajo baja Si♭–La♭–Sol–Mi♭–Re mientras el violín sube Re♭5–Fa–Sol–Si♭–Re♭6, c. 25–30, clim.ganar) y con la capa de semicorcheas del piano (c. 27–29, sup.capa-rapida); el piano abre el abanico (Re1–Re2 en la m.i., acordes de cuatro voces en corcheas en el centro) por debajo de la cima. Elegido con J2 entre tres candidatos (candidatos/climax-a, -b, -c): a y b empataron 1–1; c, que junta la conducción de a y la línea de b, ganó 4–0"
+
+# ----------------------------------------------------------------------------------------------------------------
+[[secciones]]
+id = "A1"
+funcion = "inicio, apretado (laxitud 1): antecedente del tema como oración (P3): presentación 2 + 2 (la idea y su versión sobre V), continuación que sube por secuencia (c. 5–6, el giro en Sol5 y en La5 hasta Do6), cadencial (c. 7) y semicadencia (c. 8); cuadrado (forma.exposicion-cuadrada)"
+inicio = 0
+fin = 8
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 4
+armonia = "V | i | iv64 i | V | i VI | i6 | ii/o65 | VI V | SC:V"
+melodia = "violin"
+textura = "P1 en tres planos: bajo (m.i., Sol que se queda bajo el iv64 vecino en c. 1–2 y línea desde c. 3), centro (m.i.: el acorde quebrado en corcheas, O1) y línea (m.d.: contracanto Sol3–Mi♭4 en negras y corcheas, que se mueve cuando el violín se queda: c. 1, 2, 3, 6); por debajo del violín (piano.registro). La figura llega a la semicadencia (c. 8), donde la m.d. da la anacrusa del piano para A2"
+dinamica = "mf; f en la cima de la continuación (c. 6), mf en la semicadencia"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "re2"
+grave = "re2"
+tipo = "mixto"
+duo = "Sol tenido en c. 1–2 bajo el giro y el iv64 vecino (oblicuo; rasgo 1 del andamio); Re en c. 3 (la idea sobre V); Sol–Mi♭ en c. 4 (contrario con el salto Sol4–Sol5); en la continuación el bajo sube Si♭–Do–Mi♭ (i6–iiø65–VI) con la secuencia de la melodía (10.as) y cae a Re (V); semicadencia sobre Re2"
+
+[[secciones]]
+id = "A2"
+funcion = "consecuente del período (laxitud 1): el piano toma el tema con las mismas alturas y el violín pasa al motor de corcheas (rasgo 2: repetir cambiando el portador); cambia solo la cadencia: CAI en sol con la melodía en Si♭ (3̂), que se queda como tónica de B"
+inicio = 9
+fin = 16
+tonalidad = "sol menor"
+cadencia_final = "CAI"
+tension = 5
+armonia = "i | iv64 i | V7 | i iv | i6 | ii/o65 | VI V7 | CAI:i"
+melodia = "piano"
+textura = "el tema en la voz superior de la m.d. (la misma altura que el violín en A1); el violín, motor de corcheas en spiccato en arpegios (Sol3–Do5), por debajo del tema; la m.i. cambia la figura: galope ♩♪ ♩♪ (O2), bajo y acorde"
+dinamica = "p subito (eco), crescendo en la continuación; mf en la CAI"
+cambia = "la repetición inmediata del período (rep.inmediata): cambia el portador (el piano canta, el violín hace el motor), la figura de la m.i. (O1 → O2), un acorde (c. 12: iv en lugar de VI bajo el Sol5) y la cadencia (CAI en lugar de SC)"
+sorpresa = "El piano toma el tema y el violín se vuelve el motor (cambio de papeles, c. 9)"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "re2"
+tipo = "mixto"
+duo = "el bajo de A1 con el Sol tenido en c. 9–10; en c. 12 Sol–Do (i–iv) en lugar de Sol–Mi♭; cadencia Mi♭–Re–Sol (VI–V7–i)"
+repite_de = "A1"
+
+[[secciones]]
+id = "B"
+funcion = "contraste en si♭ mayor (laxitud 2–3) con su propio pie (forma.b-pie-rapido): el violín canta el giro del tema aumentado al triple (Mi♭–Re | Do–Re), en ♩. y notas que cruzan la barra; dos frases de 6 (3 + 3): la 1.ª acaba en SC (c. 22); la 2.ª repite el comienzo (c. 23–24) y en el sitio conocido (c. 25) se nubla con el Re♭ y sube (cuña) hasta el Mi♭7 (c. 28)"
+inicio = 17
+fin = 28
+tonalidad = "si bemol mayor"
+cadencia_final = "-"
+tension = 6
+armonia = "I | V6 I | vi ii6 | V | I I6 | SC:V | I | V6 I | I i | ii42/bVII | IV6 | V7/bVII"
+melodia = "violin"
+textura = "P1: bajo en ♩. (m.i.), línea por grados; centro y línea a la vez: la m.d. lleva un contracanto en ♩♪ (el galope de A2 hecho línea, O3) en el registro medio (Sol3–La4), que se mueve cuando el violín tiene la nota larga (c. 18, 20, 22, 24); P2 (la cuerda canta en B) se cumple por construcción: canta el violín. Desde c. 27, la m.d. pasa a semicorcheas (O4, capa rápida, sup.capa-rapida) y la m.i. a octavas, hacia el clímax"
+dinamica = "p dolce en c. 17; mp en c. 23; crescendo desde el Re♭ (c. 25) hasta f en c. 28"
+sorpresa = "El Re♭ (c. 25): la frase tierna se nubla a si♭ menor en el sitio donde la 1.ª frase seguía en mayor"
+
+[secciones.bajo]
+salida = "sib2"
+meta = "mib2"
+grave = "mib2"
+tipo = "grados"
+duo = "1.ª frase: Si♭–La–Si♭ (V6–I) y bajada Sol–Mi♭–Fa bajo la subida aumentada del violín (contrario), con el 4–3 sobre V (c. 20); 2.ª frase: el mismo comienzo; en c. 25 el bajo se queda en Si♭ y la melodía baja Re–Do–Re♭ (oblicuo); después la cuña: el bajo Si♭–La♭–Sol–Mi♭ baja mientras el violín sube Re♭5–Fa–Sol–Si♭–Re♭6 (P4)"
+
+[[secciones]]
+id = "RT"
+funcion = "clímax y retransición (laxitud 4): la 6.ª alemana prolongada (el mismo acorde del c. 28, reescrito) resuelve al 6/4 del clímax (c. 30); sobre la pedal de Re, la anacrusa Do♯–Re liquidada en imitación entre el violín y el piano, cada vez más corta (forma.retransicion; rasgo 5)"
+inicio = 29
+fin = 32
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 9
+armonia = "Al6 | Cad64 | V | SC:V"
+melodia = "violin"
+textura = "c. 29: la m.d. en semicorcheas (O4) con la 6.ª alemana en el centro, la m.i. en octavas Mi♭1–Mi♭2, el violín agita Do♯–Re; c. 30: el abanico (m.i. Re1–Re2, m.d. acordes de cuatro voces en corcheas por debajo de la cima) bajo el Mi♭6 tenido; c. 31: la idea del tema en el violín, una 8.ª arriba; la m.d. da el V y la célula Do♯–Re que resuelve en el c. 32; c. 31–32: pedal de Re en corcheas repetidas de la m.i. (O5)"
+dinamica = "f en c. 29 con crescendo; ff en c. 30 (la única vez); diminuendo a p en c. 32"
+cambia = "la idea del tema (Mi♭–Re–Do♯–Re–La) vuelve en la cima, una 8.ª arriba, sobre la dominante (c. 31), y la anacrusa Do♯–Re pasa por el piano (c. 31–32): otra armonía y otro registro"
+
+[secciones.bajo]
+salida = "mib2"
+meta = "re2"
+grave = "re1"
+tipo = "pedal"
+duo = "Mi♭ tenido dos compases (c. 28–29) bajo el Re♭6 y la célula Do♯–Re del violín (oblicuo); Re1–Re2 en el 6/4 y pedal de Re en corcheas (c. 30–32) bajo la cima y la idea del tema (bajo.quietud)"
+
+[[secciones]]
+id = "A3"
+funcion = "regreso del tema (A′ del encargo; laxitud 1–2), abreviado: la presentación con la melodía literal del violín (c. 33–36 = c. 1–4) sobre un bajo nuevo que baja por grados (P5); la continuación y la cadencial de A1; la cadencia se evita (CR, c. 40) y se intenta otra vez con la 6.ª aumentada (c. 41) hasta la CAP con la melodía en Sol (c. 42); 4 + 2 + 1 + 1 + 2"
+inicio = 33
+fin = 42
+tonalidad = "sol menor"
+cadencia_final = "CAP"
+tension = 7
+armonia = "i III64 | iv6 iv | viio42/V V64 | i VI | i6 | ii/o65 | VI V7 | CR:VI iv6 | Al6 Cad64 | V7 CAP:i"
+melodia = "violin"
+textura = "el regreso combina los dos personajes del piano (rep.matriz): la m.i. con el galope ♩♪ de A2 (O2) en notas sueltas sobre el bajo nuevo, la m.d. con el motor de corcheas en el centro (Sol3–Sol4); en c. 41 las semicorcheas del clímax (O4) bajo la 6.ª aumentada; ralentización escrita en c. 42"
+dinamica = "mf; f en la cadencia evitada (c. 40); f–ff en la 6.ª aumentada (c. 41), sin pasar el ff del clímax; el último acorde, f secco"
+cambia = "debajo de la melodía literal del violín, el bajo (Sol3–Fa3–Mi♭3–Do3–Si♭2–La2–Sol2, una escala que baja, P5: otra armonía porque cambia el bajo) y la textura (galope + motor); el final, con la cadencia evitada (forma.md §7, extensión cadencial)"
+sorpresa = "Cadencia rota en el c. 40 (V → VI): el tema no cierra y la cadencia se rehace con la 6.ª aumentada"
+
+[secciones.bajo]
+salida = "sol3"
+meta = "sol2"
+grave = "re2"
+tipo = "grados"
+duo = "c. 33–36: el bajo baja por grados Sol3–Fa3 | Mi♭3–Do3 | Si♭2–La2 | Sol2–Mi♭2 bajo la melodía literal (el iv6, la 7.ª disminuida sobre V con el Do♯ del giro arriba y el V64 de paso); c. 37–39 el bajo de A1 (Si♭–Do–Mi♭–Re); c. 40 Mi♭ (rota) que se queda bajo iv6–Al6 (oblicuo: Do→Do♯ arriba) y Re–Re–Sol en la CAP"
+
+[[licencias]]
+compas = 1
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 2
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 3
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 9
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 10
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 11
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 31
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 33
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 34
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."
+
+[[licencias]]
+compas = 35
+aviso = "armonía"
+regla = "[armonía] notas ajenas al acorde en el 1.er tiempo (el giro del tema)"
+justificacion = "La nota ajena en el 1.er tiempo es la identidad del tema: el giro Mi♭–Re–Do♯–Re (bordaduras de la 5.ª, acentuada la superior) o la caída Do–Si♭–La (de paso sobre el iv64 vecino o el iv6). Vuelve igual en A1, A2 (en el piano) y A3, y una 8.ª arriba en la cima (c. 31)."

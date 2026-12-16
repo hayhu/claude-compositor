@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: En A todo sale de una sola célula (la bordadura cromática con puntillo, c. 3) y se desarrolla: secuencia hasta el mi5 (c. 7–9), iv menor (c. 16), sección central en mi menor con tresillos y octavas del piano (c. 27–54) y un clímax trabajado (c. 49–53); en el retorno (c. 61–68) los papeles se invierten y la coda (c. 75–87) enturbia la tónica con sol menor antes del ppp. B tiene un buen arco tonal (napolitana en c. 77, sexta aumentada y cima en c. 103–105 ff), pero repite hasta la saturación la bordadura do#–re–do# (c. 1, 5, 13, 23, 61, 79, 86, 117, 141…) con una melodía que gira sobre sí misma. El piano de B se queda casi siempre en «bajo–acorde–acorde» (c. 3–10, 80–90, 143–154), el trío (c. 121–140) es más estático que contrastante y la coda cierra con acordes de manual.
+Rasgo global decisivo: economía temática con desarrollo y retorno transformado (A) frente a la repetición del mismo giro sobre acompañamiento de fórmula (B).
+¿Reconoces alguna?: ninguna (B, carácter de tarantela virtuosa a lo Wieniawski o Sarasate).

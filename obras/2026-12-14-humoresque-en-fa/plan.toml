@@ -1,0 +1,257 @@
+# Plan de «Humoresque en fa». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-14-humoresque-en-fa/plan.toml
+# Modo autónomo: cada decisión que habría tomado el usuario lleva su motivo en un comentario.
+
+[obra]
+titulo = "Humoresque en fa"
+slug = "humoresque-en-fa"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "humoresque"
+tonalidad = "fa mayor"
+compas = "2/4"
+tempo = 66                           # Poco lento e grazioso; B, Poco più mosso, ♩ = 76 (encargo.md)
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.7
+compases_totales = 88                # 2,7 × 66 ÷ 2 = 89; B, más rápida, lo compensa con los rit.
+recurso_firma = "Mediante cromática por nota común: el La del violonchelo (3.ª de fa mayor) se queda solo y el piano lo convierte en fundamental de La mayor, dominante de re menor (puente, c. 25–26); vuelve al revés en la retransición (c. 55–56) y es el último guiño de la coda (c. 86–88)"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un eco que responde distinto"
+narrativa = """
+El piano se ríe solo: dos guiños de semicorchea (Sol♯–La, Re♯–Mi) y un silencio, como quien
+pregunta «¿empezamos?» (Intro). El violonchelo canta una cancioncilla mecida: salta una 6.ª y
+hace un guiño cromático a la nota de llegada; la frase se anima, sube en dos peldaños, tropieza
+en un ritmo lombardo y se queda colgada en la dominante, y el piano le contesta con su propia
+versión (A1). En la segunda frase el piano ya no se calla: imita, contesta a otra altura, y una
+sombra del menor (el bajo baja por semitonos) tuerce la cadencia; la frase se equivoca de sitio
+(cadencia rota), se ríe de sí misma y lo vuelve a intentar, «una vez más» (A2). Entonces el
+violonchelo se queda en un La y el piano, por debajo, le cambia el suelo: la misma nota, otra
+respuesta, y ya estamos en re menor (puente). La sección central habla en serio: la célula,
+ensanchada, se vuelve un canto apasionado; el piano lo canta después en octavas; el bajo sube por
+semitonos y todo cae a la cuerda Do del violonchelo, en la 6.ª aumentada, donde el guiño
+cromático del tema (Sol♯–La) es ahora la resolución trágica (B, clímax). Silencio. El violonchelo,
+en *pizzicato* y tímido, intenta volver con la tonada en la tonalidad equivocada (La mayor); el
+piano le corrige sobre el mismo La (retransición). Vuelve el tema, ahora en el piano, con el
+violonchelo punteando (A'1); después el violonchelo lo canta arriba, en la cuerda La, sobre una
+voz interior que sube y baja por semitonos, y la cadencia vuelve a equivocarse, esta vez hacia
+♭VI (A'2). La coda recuerda en mayor el canto de B, liquida la célula en el registro grave y
+cierra en fa. Último guiño: el violonchelo deja sonar el La en armónico, el piano amaga otra vez
+con La mayor… y lo deshace con el iv prestado. Fin en *pizzicato*.
+"""
+
+[motivo]
+# F5: candidato c01 de bocetos.ly (ver tematico.md).
+descripcion = "Salto de 6.ª ascendente en puntillo y bordadura cromática inferior de la nota de llegada: Do4 (corchea con puntillo) – La4 (semicorchea) – Sol♯4 – La4 (corcheas ligadas). La respuesta baja por grados en corcheas picadas (Si♭–La–Sol–Mi)"
+ritmo = "corchea con puntillo, semicorchea | corchea, corchea"
+
+[climax]
+compas = 52                          # 52 / 88 = 59 %: final de B, en la sección de tensión máxima
+# Tipo «grave y oscuro» (enganche.md §4): distinto del de las tres últimas obras (registral agudo).
+descripcion = """
+6.ª alemana sobre Si♭1 (Si♭–Re–Fa–Sol♯), ff. Tras subir por el bajo cromático (c. 44–50) y
+torcerse a VI (c. 51), el violonchelo cae a la cuerda Do y canta en lo más grave la cabeza del tema
+de B (Re2 → Si♭2, negra con puntillo y corchea), con el piano en trémolo por encima y el bajo en
+Si♭1. En el c. 53 (Cad64) la bordadura cromática de la célula (Sol♯2–La2) resuelve la 6.ª
+aumentada en el propio violonchelo. Ejes: dinámica (único ff), densidad (trémolo de semicorcheas),
+armonía (la 6.ª aumentada, único uso) y registro grave (la nota más grave de la melodía en toda la
+obra). Se sostiene dos compases (c. 52–53) y se descarga cantando en el c. 54 hasta el calderón.
+"""
+
+# ----------------------------------------------------------------------------
+# REGISTRO DE LICENCIAS (se completa en F8)
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# SECCIONES. F3 forma, F4 armonía y bajo, F6 textura.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: el piano solo fija el balanceo y anticipa el guiño de la célula (la bordadura cromática Sol♯–La, luego Re♯–Mi); termina en V7, a la espera"
+inicio = 1
+fin = 2
+tonalidad = "fa mayor"
+cadencia_final = "SC"
+tension = 1
+armonia = "I | SC:V7"
+# bajo: F | C
+melodia = "piano"
+textura = "m.i.: bajo en el pulso y acorde a contratiempo, en picado (Fa2–Do3 y Do2–Sol2); m.d.: los guiños en semicorcheas arriba (Sol♯5–La5, Re♯5–Mi5), con silencios"
+dinamica = "p, leggiero"
+
+[[secciones]]
+id = "A1"
+funcion = "tema: oración de 10 (presentación 2 + 2, tónica → dominante; continuación de 6: secuencia de 2 eslabones, el 3.º fragmentado en ritmo lombardo, descenso y semicadencia con expansión de un compás en que el piano contesta)"
+inicio = 3
+fin = 12
+tonalidad = "fa mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | V65 | V43 | I6 | IV | V | vi | ii6 | V65/V | SC:V"
+# bajo: F E G A | Bb C D | Bb B C   (sube por grados hasta el Re; después, cromático Si♭–Si♮–Do)
+# Inversiones: 5 de 10. La V–vi de los c. 8–9 es una deceptiva de paso, dentro de la secuencia.
+melodia = "cello"
+textura = "vc en la cuerda La (Sol3–Re5), dolce grazioso, puntillos ligados de dos en dos y respuestas picadas; piano en la presentación (c. 3–6): bajo en el pulso y díadas a contratiempo por encima del vc (Do5–Fa5); en la continuación (c. 7–10), contracanto de negras en la m.d. que baja (Fa5–Mi5–Re5) mientras el vc sube, y bajo que camina en corcheas; c. 11–12: m.d. tenida con la voz interior cromática y, en el c. 12, el eco de la célula en la versión de dominante (Sol4–Mi5–Re♯5–Mi5) mientras el vc sostiene el Do"
+dinamica = "p dolce; crescendo en la secuencia hasta mf en el c. 9 (la cima, Re5); diminuendo a p en la semicadencia"
+
+[[secciones]]
+id = "A2"
+funcion = "consecuente expandido (4 + 8): la cabeza vuelve con el piano imitándola; el bajo baja por semitonos (Fa–Mi♭–Re–Re♭–Do) con la sombra del menor (iv6); cadencia rota en el c. 19 y «una vez más»: expansión cadencial de 5 compases hasta la CAP del c. 24"
+inicio = 13
+fin = 24
+tonalidad = "fa mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "I | V42/IV | IV6 | iv6 | Cad64 | V7 | CR:vi | ii6 | V65/V | Cad64 | V7 | CAP:I"
+# bajo: F Eb D Db | C C | D | Bb B C C | F   (lamento cromático en mayor; en los c. 20–22 el bajo
+# repite las notas de los c. 10–12 con otro ritmo: el «una vez más» se reconoce)
+melodia = "cello"
+textura = "vc cantabile; el piano imita la célula en los huecos (c. 13 y 15, m.d. arriba, a otra altura) y contesta con la célula invertida en la cadencia rota (c. 19); m.i.: el bajo cromático en negras con puntillo y corchea (otra figura que en A1), m.d. con acordes sincopados en los c. 15–18; en la expansión (c. 20–23), contracanto de la m.d. en notas largas que baja mientras el vc sube a la cadencia; c. 24: el encogimiento de hombros final (La–Sol–Fa y silencio) contestado por el piano"
+dinamica = "p; mp en la sombra del iv6 (c. 16), subito p en la cadencia rota (c. 19); crescendo en la expansión hasta mf (c. 22); p en la CAP"
+sorpresa = "Cadencia rota en el c. 19 (V7 → vi): donde se espera la tónica, el piano contesta con la célula invertida y la frase vuelve a intentarlo («una vez más»)"
+
+[[secciones]]
+id = "Puente"
+funcion = "transición por nota común (recurso firma): el La del vc, sostenido, pasa de 3.ª de fa mayor (III de re menor) a fundamental de La mayor (V); el piano toca la célula y le cambia una sola nota (Do → Do♯)"
+inicio = 25
+fin = 26
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 2
+armonia = "III | SC:V"
+# bajo: F | A
+melodia = "piano"
+textura = "vc: La3 al aire tenido dos compases (sul tasto, con un regulador); piano: la célula en la m.d. (Do5–La5–Sol♯5–La5 y luego Do♯5–La5–Sol♯5–La5), acordes tenidos en la m.i. (Fa2 → La1/La2)"
+dinamica = "pp; regulador < > en el La tenido del vc (pp → mp → mf de B1); poco rit. en el c. 26"
+sorpresa = "La mediante cromática por nota común: el mismo La, otra armonía, y la célula con una nota cambiada"
+
+[[secciones]]
+id = "B1"
+funcion = "contraste: tema de B, la célula en aumentación y en menor (salto de 6.ª en negra con puntillo y corchea; la bordadura Sol♯–La en corcheas); período de 4 + 5: antecedente a la semicadencia; consecuente una 8.ª más agudo, con glissando, expandido a 5 compases"
+inicio = 27
+fin = 35
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 6
+armonia = "i | i6 | ii/o65 | SC:V | VI | V7/iv | iv | Cad64 V7 | CAP:i"
+# bajo: D F G A | Bb D G A | D   (el bajo sube en el antecedente y el consecuente lo repite desde Si♭)
+melodia = "cello"
+textura = "vc con arcos largos, primero en las cuerdas Re y Sol (Re3–Do4), después en la cuerda La (Re4–Do5), con un glissando expresivo en el salto Re4–Si♭4 (c. 31); piano: acordes sincopados en la m.d. (corchea a contratiempo ligada a la parte fuerte) con una voz interior que se mueve por semitonos, y bajo en negras con notas de paso en la m.i."
+dinamica = "mf appassionato; crescendo en el consecuente hasta f (c. 33); mf en la cadencia"
+
+[[secciones]]
+id = "B2"
+funcion = "el piano canta el tema de B, reharmonizado (VI, III), con el vc en contracanto; el consecuente acelera el ritmo armónico y acaba en semicadencia"
+inicio = 36
+fin = 43
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 7
+armonia = "VI | III | iv | V7 | i | V65/iv | iv | SC:V"
+# bajo: Bb F G A | D F# G A
+melodia = "piano"
+textura = "m.d. del piano: el tema de B en octavas (Re4/Re5–Do5/Do6), f espressivo; m.i.: bajo en octavas, en negras o negra con puntillo, sin pasar del La2 (crítica 2: deja libre el registro del vc); vc: contracanto en tresillos de corchea en el registro medio (Re3–Re4), por debajo de la melodía, que se mueve cuando el piano sostiene y con la bordadura cromática como suspiro"
+dinamica = "piano mp–mf; el vc mf espressivo, en primer plano; diminuendo en la semicadencia (c. 43) a mp, para que la subida de B3 empiece desde abajo"
+
+[[secciones]]
+id = "B3"
+funcion = "intensificación y clímax: el bajo sube por semitonos de Re a La (c. 44–50) bajo la célula fragmentada; deceptiva a VI (c. 51), 6.ª alemana en lo grave (clímax, c. 52), Cad64 y V7 con calderón"
+inicio = 44
+fin = 54
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 9
+armonia = "i | ii/o7 | i6 | viio7/iv | iv | viio7/V | V | VI | Al6 | Cad64 | SC:V7"
+# bajo: D E F F# G G# A | Bb Bb A A
+melodia = "cello"
+textura = "vc agitato: la cabeza de B fragmentada (medio compás) y en semicorcheas, subiendo con el bajo hasta Re5 (c. 50); en el c. 51 sostiene el Re5 (blanca, sf y crescendo) y hay una cesura antes de caer a la cuerda Do; c. 48–49: liquidación, la célula dos veces por compás; c. 52–53: el tema de B en lo más grave (Re2–Si♭2–Sol♯2 → La2, la 6.ª aumentada resuelta en el vc; luego Re3–Do♯3–Re3–Fa3); piano: m.i. en octavas que suben por semitonos (Re2/Re3…) y en corcheas seguidas en c. 48–49, m.d. con acordes repetidos en semicorcheas que pasan a semicorcheas seguidas (c. 48–49) por encima del vc; c. 51–53: trémolo de octava de la m.i. (Si♭1/Si♭2, luego La1/La2) y trémolo de la m.d. una 8.ª arriba ([Re5 Fa5]–Sol♯5, luego –La5), para dejar libre la franja Re3–La4 del vc; descarga en dos compases (c. 53–54): el tresillo de mf a mp y Sol♯2–La2 en p con calderón"
+dinamica = "mf (c. 44) → crescendo → f (c. 49) → sf y crescendo en el Re5 tenido (c. 51), ff del vc en el c. 52 (el piano, f); diminuendo desde el c. 53 (rit.) hasta p en el c. 54, calderón"
+sorpresa = "El clímax es grave: donde se espera la cima aguda, el violonchelo cae a la cuerda Do, y la 6.ª aumentada se resuelve con la bordadura cromática de la célula"
+
+[[secciones]]
+id = "Retrans"
+funcion = "retransición con falsas entradas: el vc, en pizz., prueba la célula en La mayor; el piano le corrige con fa mayor sobre el mismo La (la nota común, al revés); otro intento sobre ii6; el vc vuelve al arco con la versión de dominante, glissando hacia la 7.ª y bajada en semicorcheas al tema"
+inicio = 55
+fin = 60
+tonalidad = "fa mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "V/vi | I6 | ii6 | V7 | V7 | SC:V7"
+# bajo: A A Bb C C C   (el La de la bisagra queda en el bajo dos compases)
+melodia = "cello"
+textura = "vc: pizz. tímido (c. 55 y 57), arco en el c. 58, glissando Mi4 → Si♭4 en el c. 59 y escala descendente en semicorcheas en el c. 60; piano: acordes tenidos pp, la célula en fa en la m.d. (c. 56), pedal de Do2 en los c. 58–60 con acordes picados que se espacian"
+dinamica = "pp; p en el arco (c. 58); crescendo poco a poco y rit. en el c. 60"
+sorpresa = "La falsa entrada en La mayor y la corrección del piano"
+
+[[secciones]]
+id = "A'1"
+funcion = "regreso de A transformado (1): el piano canta el tema (cambio de instrumento y de registro), el vc en pizz.; comprimido a 8 (se suprime un eslabón de la secuencia); termina en semicadencia"
+inicio = 61
+fin = 68
+tonalidad = "fa mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | V65 | V43 | I6 | IV | vi | ii6 V65/V | SC:V"
+# bajo: F E G A | Bb D | Bb B | C   (las notas de A1, con otro ritmo: el bajo en negras ligadas y el vc punteando)
+melodia = "piano"
+textura = "m.d. del piano: el tema una 8.ª más agudo (Do5–Re6), con terceras por debajo en las respuestas; m.i.: bajo en negra y acorde en el 2.º pulso; vc pizz. a contratiempo (díadas de 6.ª y 3.ª en la cuerda Re y Sol), como una guitarra; en el c. 68 el vc contesta con arco a la semicadencia"
+dinamica = "p grazioso; mf en la cima del piano (c. 66); p en la semicadencia"
+
+[[secciones]]
+id = "A'2"
+funcion = "regreso de A transformado (2): el vc canta el tema en la cuerda La aguda, reharmonizado: la cabeza de cada compás sube y baja por semitonos (Do–Do♯–Re–Re♭–Do: I, I+, ii6, iv6, Cad64); la cima del vc (Fa5) en el Cad64; cadencia rota a ♭VI (c. 75) y «una vez más» hacia la coda"
+inicio = 69
+fin = 76
+tonalidad = "fa mayor"
+cadencia_final = "CR"
+tension = 5
+armonia = "I | I+ | ii6 | iv6 | Cad64 | V7 | CR:bVI | V7"
+# bajo: F F Bb Db | C C | Db C
+melodia = "cello"
+textura = "vc espressivo en la cuerda La (Fa4–Fa5); piano: m.d. con la célula en eco por encima cuando el vc sostiene y acordes que llevan la voz cromática en el medio; m.i. con el bajo en negra con puntillo y corchea, como en A2; c. 71–72: vuelve la 6.ª de la célula a las cabezas cromáticas; c. 73: Fa5 en blanca sobre todo el Cad64; c. 74: Mi5 y bajada en semicorcheas (4–3 al llegar el V7)"
+dinamica = "mf espressivo; f en la cima (c. 73, Fa5); subito p en la cadencia rota (c. 75)"
+sorpresa = "Cadencia rota a ♭VI (re bemol mayor): el eco de la cadencia rota de A2, que aquí responde distinto"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda sobre pedal de Fa: la célula, en la cuerda Do del vc y en el eco agudo del piano, con la sombra del iv64; recuerdo del tema de B en mayor (c. 82–84); CAP en el c. 86; último guiño: el La en armónico, el amago de La mayor y el iv6 prestado que lo deshace (plagal)"
+inicio = 77
+fin = 88
+tonalidad = "fa mayor"
+cadencia_final = "PL"
+tension = 2
+armonia = "CAP:I | IV64 | I | iv64 | I | IV | I6 | ii65 | V7 | CAP:I | V/vi iv6 | PL:I"
+# bajo: F F F F F | Bb A Bb C F | A Db | F   (pedal de tónica cinco compases)
+melodia = "cello"
+textura = "m.i.: pedal de Fa en octavas (Fa1–Fa2) que late en negras; vc: la célula en la cuerda Do (Fa2–Re3), contestada por la m.d. arriba (Do6–La6) con el guiño; c. 82–85: el tema de B en mayor en el vc (cuerda Sol y Re), la m.d. en terceras que lo acompañan; c. 87: La4 en armónico natural del vc; c. 88: pizz. del vc en Fa y acorde del piano"
+dinamica = "p; pp en el recuerdo de B; rit. en la CAP (c. 86); ppp en el guiño; el pizz. final, p"
+sorpresa = "El último guiño: el amago de La mayor (la bisagra del puente) bajo el La en armónico, que el iv6 prestado (Do♯ = Re♭) deshace hacia la tónica"
+
+# --- Licencias (F8): avisos del analizador que se mantienen a propósito ------------------
+[[licencias]]
+compas = 73
+regla = "Violonchelo por encima del registro cómodo (fa5)"
+justificacion = "La cima del violonchelo, una sola vez en toda la obra, en negra tenuta sobre el Cad64 de A'2; registro normal de la cuerda La (la Humoresque de Dvořák en la versión para chelo sube igual). Reservada para que el regreso de A suene más alto que A1, que no pasa del re5."
+
+[[licencias]]
+compas = 37
+regla = "Armonía: dos notas ajenas en el 1.er tiempo (sol♯4 y sol♯5)"
+justificacion = "Es una sola nota, la bordadura cromática inferior del tema de B (La–Sol♯–La), doblada en octavas por la m.d. al cantar el tema; el analizador cuenta las dos octavas. El mi3 del vc es bordadura del contracanto en tresillos. El acorde (Fa–La–Do) está completo en el bajo y en la 1.ª corchea."
+
+[[licencias]]
+compas = 60
+regla = "Armonía: notas ajenas en el 1.er tiempo (fa4, la4) en el V7"
+justificacion = "Escala descendente de paso Si♭4→Si♭3 en semicorcheas, rit., sobre el pedal de Do: es la bajada que devuelve el tema (la 7.ª Si♭ cae a La3 en el c. 61). Notas de paso en un compás de V7 tenido."
+
+[[licencias]]
+compas = 55
+regla = "Sensible (do♯4, de V/vi) que no sube: va a si♭3"
+justificacion = "Es el chiste de la retransición: el vc, en pizz., arranca en falso en La mayor y el piano le corta (c. 56) con la célula en fa; la sensible queda colgada a propósito y el segundo intento del vc empieza en otro sitio (ii6). La función de La se desmiente, no se resuelve."
+
+[[licencias]]
+compas = 56
+regla = "Sensible del c. 55 sin resolver (segundo compás del aviso)"
+justificacion = "La misma licencia del c. 55: el piano corta la salida en falso del vc con la célula en fa; el silencio del vc en el c. 56 es el chiste."

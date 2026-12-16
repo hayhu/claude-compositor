@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b61-6a18-7d01-8b28-9d44e9be6528"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: A\nConfianza: 4\nPor qué: A presenta una melodía más natural y una forma más cohesionada, especialmente en c. 1–4 y c. 17–24. Su recapitulación y cierre en c. 25–34 son convincentes, mientras que B resulta más mecánica y termina débilmente suspendida en c. 35–37.\n¿Reconoces alguna?: ninguna"}}
+{"type":"turn.completed","usage":{"input_tokens":22043,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":2536,"reasoning_output_tokens":2441}}

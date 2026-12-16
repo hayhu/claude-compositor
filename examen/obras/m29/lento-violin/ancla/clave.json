@@ -1,0 +1,130 @@
+{
+ "p01/o1": {
+  "grupo": "lento-4-4",
+  "A": "m29-c",
+  "B": "k458",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p01/o2": {
+  "grupo": "lento-4-4",
+  "A": "k458",
+  "B": "m29-c",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p02/o1": {
+  "grupo": "lento-4-4",
+  "A": "m29-c",
+  "B": "op76-5",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -3
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p02/o2": {
+  "grupo": "lento-4-4",
+  "A": "op76-5",
+  "B": "m29-c",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -3
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p03/o1": {
+  "grupo": "lento-4-4",
+  "A": "m29-a",
+  "B": "op76-5",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -3
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p03/o2": {
+  "grupo": "lento-4-4",
+  "A": "op76-5",
+  "B": "m29-a",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -3
+   ],
+   "baj": [
+    -1,
+    -3
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p04/o1": {
+  "grupo": "lento-4-4",
+  "A": "m29-a",
+  "B": "k458",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p04/o2": {
+  "grupo": "lento-4-4",
+  "A": "k458",
+  "B": "m29-a",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ }
+}

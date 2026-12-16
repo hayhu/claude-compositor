@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve de carácter caprichoso y virtuosístico para violín y piano (~03:20) con sonido claramente sintetizado/MIDI pero limpio y equilibrado. 1) Forma (A–B–A'–Coda): sección A (00:00–00:59) con exposición del tema juguetón en modo mayor (00:00–00:29, rematada por dos breves gestos entrecortados con pausas en 00:25–00:29) y segunda parte enérgica que arranca con notas agudas repetidas (00:30–00:34), desarrolla frases picadas y saltos ágiles bien articulados (00:35–00:55) y culmina en una escala ascendente hasta una nota aguda sostenida (00:56–00:59). Sección B contrastante (01:00–02:13): episodio lírico en legato (01:00–01:15), pasaje oscuro y cantabile en el registro grave del violín sobre acordes solemnes (01:15–01:32), giro súbito a figuraciones rápidas y brillantes en el agudo (01:32–01:46), retransición rítmica ascendente en spiccato (01:46–02:03) y clímax con descenso dramático hasta una pausa (02:04–02:13). Reexposición A' y Coda (02:15–03:20): vuelve el tema principal (02:15–02:32), pero es interrumpido bruscamente por dobles cuerdas graves a modo de recitativo (02:32–02:41), dos notas agudas aisladas (02:41–02:45) y una cadencia ascendente rápida hasta un agudo sostenido (02:46–02:51); sigue una breve reminiscencia lírica descendente en registro agudo (02:51–03:03) y una coda rápida y brillante con acordes finales rotundos (03:03–03:20). 2) Melodía principal: idea ágil y danzante de articulación picada, saltos vivos y giros rápidos en 00:00–00:25; la cima melódica global llega en el clímax de la sección central (02:04–02:08), con una cumbre brillante secundaria en la cadencia (02:49–02:51). 3) Bajo y acompañamiento: el bajo del piano camina con clara dirección armónica y pulso danzante en A, y el acompañamiento cambia netamente entre secciones: ligero y picado en 00:00–00:55, arpegiado fluido en 01:00–01:15, denso y pausado en 01:15–01:32, motorizado en 01:32–02:03, muy reducido durante la interrupción/cadencia (02:32–02:51), sereno en 02:51–03:03 y enérgico en la coda (03:03–03:20). 4) Contraste: cambio real en ritmo (picado saltarín frente a legato amplio y motor de semicorcheas), registro (brillante medio-agudo frente a cuerda grave en 01:15–01:32 y sobreagudo en 02:04–02:08), modo (mayor luminoso frente a menor sombrío) y textura (diálogo concertante, homofonía densa y pasaje casi a solo). 5) Clímax: en 02:04–02:08 (nota aguda sostenida con vibrato intenso), preparado en dos oleadas crecientes desde 01:32–01:46 y la subida rítmica de 01:46–02:03, con descarga expresiva en 02:08–02:13. Producción: idéntica síntesis limpia y algo seca, con timbre de violín artificial en notas largas.",
+    "B": "Es la misma pieza y con la misma producción sintetizada que A, prácticamente idéntica nota por nota en la exposición inicial (00:00–00:34), toda la sección central (01:00–02:13) y toda la reexposición y coda (02:15–03:20), pero con una variante compositiva muy clara en la segunda mitad de la sección A (00:35–00:55). 1) Forma: idéntica estructura A–B–A'–Coda (tema en 00:00–00:29 con pausas en 00:25–00:29; sección B lírica, grave, brillante y climática en 01:00–02:13; retorno abreviado de A en 02:15–02:32 interrumpido por dobles cuerdas graves en 02:32–02:41, cadencia en 02:46–02:51, reminiscencia en 02:51–03:03 y coda en 03:03–03:20), salvo que en 00:35–00:55 la continuación tras las notas repetidas de 00:30–00:34 cambia de material antes de reenganchar con la misma escala ascendente y nota aguda de 00:56–00:59. 2) Melodía principal: idéntica idea inicial (00:00–00:25) y misma cima global en 02:04–02:08, pero en 00:40–00:47 la línea melódica pierde perfil y cae en una figuración ondulante/arpegiada muy repetitiva y mecánica, seguida de gestos alternantes más reiterativos en 00:48–00:54. 3) Bajo y acompañamiento: mismos cambios y dirección armónica que en A durante casi toda la obra, excepto en 00:40–00:47, donde el acompañamiento y la armonía se vuelven más esquemáticos y estáticos bajo el patrón repetitivo del violín. 4) Contraste: los grandes contrastes estructurales de ritmo, registro, modo y textura entre A, B (01:00–02:13), la interrupción (02:32–02:51) y la coda (03:03–03:20) son idénticos a los de A. 5) Clímax: exactamente el mismo en 02:04–02:08, preparado igual desde 01:32–02:03 y resuelto en 02:08–02:13. Producción: no cambia el sonido respecto a A; misma sala seca, misma mezcla y mismo timbre sintético de violín y piano."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00–00:34 — Idénticas en composición y producción (mismo tema, articulación, tempo, mezcla y timbre sintético).",
+    "00:35–00:40 — El fraseo tras las notas agudas repetidas de 00:30 diverge: A mantiene saltos y frases melódicas ágiles; B simplifica la transición hacia un patrón fijo.",
+    "00:40–00:47 — Diferencia principal (compositiva, no de producción): A desarrolla una línea melódica variada y expresiva con diálogo vivo del piano; B se queda en una figuración ondulante/arpegiada repetitiva y mecánica con menor interés melódico.",
+    "00:48–00:55 — A cierra el pasaje con gestos rítmicos y melódicos más variados; B usa figuras alternantes más reiterativas antes de converger ambas en la misma escala ascendente hacia la nota aguda de 00:56–00:59.",
+    "00:56–03:20 — Idénticas de nuevo en notas, forma, dinámica y producción (toda la sección B, clímax, reexposición, interrupción con dobles cuerdas, cadencia, reminiscencia lírica y coda)."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 3,
+      "contraste": 5,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:29 — Tema principal ingenioso, picado y memorable, rematado con dos pausas expresivas (00:25–00:29).",
+      "00:35–00:55 — Continuación orgánica y variada que conserva el pulso danzante y el fraseo melódico hasta la subida de 00:56–00:59.",
+      "01:15–01:32 — Contraste profundo al bajar al registro grave del violín en modo menor sobre acordes pausados.",
+      "01:32–02:08 — Preparación en dos fases (arpegios agudos y spiccato ascendente) que gana claramente el clímax en la nota aguda sostenida (02:04–02:08).",
+      "02:15–02:51 — Retorno del tema principal transformado por la interrupción dramática de dobles cuerdas graves (02:32–02:41) y la cadencia ascendente (02:46–02:51).",
+      "02:51–03:20 — Reminiscencia lírica serena seguida de coda brillante que mantiene el interés hasta los acordes finales."
+    ],
+    "B": [
+      "00:00–00:29 — Mismo tema principal ágil y memorable que en A.",
+      "00:40–00:47 — Figuración ondulante repetitiva y mecánica que frena el discurso melódico y suena menos integrada que el pasaje equivalente de A.",
+      "00:48–00:55 — Gestos alternantes más reiterativos antes de reincorporarse a la subida compartida de 00:56–00:59.",
+      "01:15–01:32 — Mismo contraste fuerte de registro grave y color menor que en A.",
+      "01:32–02:08 — Misma preparación gradual y mismo clímax bien ganado en 02:04–02:08.",
+      "02:15–03:20 — Misma reexposición con interrupción, cadencia, reminiscencia lírica y coda efectiva."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "vals-3-4-menor",
+  "A": "vals3-f",
+  "B": "mozart-k421-3",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -8,
+    -14
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p01/o2": {
+  "grupo": "vals-3-4-menor",
+  "A": "mozart-k421-3",
+  "B": "vals3-f",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -8,
+    -14
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p02/o1": {
+  "grupo": "vals-3-4-menor",
+  "A": "vals3-f",
+  "B": "gondellied",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p02/o2": {
+  "grupo": "vals-3-4-menor",
+  "A": "gondellied",
+  "B": "vals3-f",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p03/o1": {
+  "grupo": "vals-3-4-menor",
+  "A": "vals3-d",
+  "B": "mozart-k421-3",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -1,
+    -2
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p03/o2": {
+  "grupo": "vals-3-4-menor",
+  "A": "mozart-k421-3",
+  "B": "vals3-d",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -1,
+    -2
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p04/o1": {
+  "grupo": "vals-3-4-menor",
+  "A": "vals3-e",
+  "B": "gondellied",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p04/o2": {
+  "grupo": "vals-3-4-menor",
+  "A": "gondellied",
+  "B": "vals3-e",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p05/o1": {
+  "grupo": "vals-3-4-menor",
+  "A": "vals3-d",
+  "B": "gondellied",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p05/o2": {
+  "grupo": "vals-3-4-menor",
+  "A": "gondellied",
+  "B": "vals3-d",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    5,
+    8
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p06/o1": {
+  "grupo": "vals-3-4-menor",
+  "A": "vals3-e",
+  "B": "mozart-k421-3",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -8,
+    -14
+   ]
+  },
+  "tonalidad": "do menor"
+ },
+ "p06/o2": {
+  "grupo": "vals-3-4-menor",
+  "A": "mozart-k421-3",
+  "B": "vals3-e",
+  "transporte_ancla": {
+   "mel": [
+    -1,
+    -2
+   ],
+   "baj": [
+    -8,
+    -14
+   ]
+  },
+  "tonalidad": "do menor"
+ }
+}

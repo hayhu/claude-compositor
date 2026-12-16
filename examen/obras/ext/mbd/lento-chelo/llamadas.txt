@@ -1,0 +1,422 @@
+> score.clear {}  [23 ms]
+Composition cleared. Ready to start fresh.
+
+> score.set_metadata {"title": "Romanza (music.build)", "tempo": 75, "time_signature": "6/8"}  [26 ms]
+Metadata updated. Title: Romanza (music.build) Tempo: 75 BPM Time signature: 6/8
+
+> instrument.info {"instrument": "cello"}  [32 ms]
+Instrument: Cello
+Family: STRING
+Written range: C2-C6 (MIDI 36-84)
+Comfortable range: C2-E5
+MIDI program: 42
+Transposing: no
+Suggested clef: treble
+Articulations: LEGATO, TENUTO, PORTATO, STACCATO, NORMAL, ACCENT
+
+> instrument.info {"instrument": "piano"}  [27 ms]
+Instrument: Piano
+Family: KEYBOARD
+Written range: A0-C8 (MIDI 21-108)
+Comfortable range: C2-C7
+MIDI program: 0
+Transposing: no
+Suggested clef: treble
+Articulations: TENUTO, STACCATO, NORMAL
+
+> harmony.set_key {"key": "D minor"}  [7 ms]
+Key set to D minor (1 flat).
+
+> harmony.set_bars {"bars": "1:Dm 2:Dm"}  [6 ms]
+Set 2 bar chord(s): bar 1: Dm, bar 2: Dm.
+
+> voice.create {"name": "cello", "notes": "r/dh r/dh"}  [23 ms]
+Created voice 'cello' with 2 events.
+
+> voice.create {"name": "piano_izq", "notes": "D2/e A2/e D3/e F3/e D3/e A2/e D2/e A2/e D3/e F3/e D3/e A2/e"}  [5 ms]
+Created voice 'piano_izq' with 12 events.
+
+> voice.create {"name": "piano_der", "notes": "r/dh r/q A4/e F5/q E5/e"}  [20 ms]
+Created voice 'piano_der' with 5 events.
+
+> voice.measure_count {"voice": "cello"}  [21 ms]
+Voice 'cello' has 2 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [4 ms]
+Voice 'piano_der' has 2 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 2 complete bar(s).
+
+> rules.check {}  [11 ms]
+✓ No violations found.
+
+> form.create_section {"name": "Intro", "measures": 2}  [29 ms]
+Created section 'Intro' with 3 voice(s) over 2 measure(s).
+
+> voice.delete {"name": "cello"}  [3 ms]
+Deleted voice 'cello'.
+
+> voice.delete {"name": "piano_der"}  [3 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [3 ms]
+Deleted voice 'piano_izq'.
+
+> harmony.set_key {"key": "D minor"}  [3 ms]
+Key set to D minor (1 flat).
+
+> harmony.set_bars {"bars": "1:Dm 2:Gm 3:A7 4:Dm 5:Bb 6:Gm 7:A7 8:A 9:Dm 10:Gm 11:C7 12:F 13:Bb 14:Em7b5 15:A7 16:Dm"}  [3 ms]
+Set 16 bar chord(s): bar 1: Dm, bar 2: Gm, bar 3: A7, bar 4: Dm, bar 5: Bbmaj, bar 6: Gm, bar 7: A7, bar 8: Amaj, bar 9: Dm, bar 10: Gm, bar 11: C7, bar 12: Fmaj, bar 13: Bbmaj, bar 14: Em7b5, bar 15: A7, bar 16: Dm.
+
+> voice.create {"name": "tema", "notes": "A3/dq F4/q E4/e D4/q C4/e Bb3/q A3/e Bb3/q A3/e G3/e F3/e E3/e F3/q D3/e A3/dq"}  [3 ms]
+Created voice 'tema' with 15 events.
+
+> motif.save {"voice": "tema", "motif_name": "tema", "start_note": 0}  [5 ms]
+Saved events [0, 15) of 'tema' as motif 'tema' (15 events).
+
+> voice.from_motif {"voice_name": "tema_4j", "motif_name": "tema", "transform": "transpose", "interval": "P4", "direction": "up"}  [8 ms]
+Created voice 'tema_4j' from motif 'tema' (15 events) with transpose.
+
+> voice.slice {"voice": "tema_4j", "start_measure": 1, "end_measure": 3, "target_voice": "secuencia"}  [5 ms]
+Sliced 'tema_4j' measures 1-2 → 'secuencia' (7 events).
+
+> query.voice {"voice": "secuencia"}  [10 ms]
+Voice 'secuencia': 7 events, total duration 3/2
+  D4/dq Bb4/q A4/e | G4/q F4/e Eb4/q D4/e |
+
+> voice.concat {"voice_names": "tema, secuencia", "target_voice": "cello"}  [4 ms]
+Concatenated 2 voices → 'cello' (22 events).
+
+> voice.append {"name": "cello", "notes": "C#4/q E4/e A4/q G4/e F4/q D4/e E4/dq A3/dq F4/q E4/e D4/q C4/e Bb3/q D4/e E4/q G4/e Bb4/q G4/e A4/dq F4/q C4/e F4/q Bb4/e D5/q C5/e Bb4/q G4/e E4/q C#4/e D4/q A4/e G4/q E4/e D4/dq~tie D4/q r/e"}  [8 ms]
+Appended 36 events to voice 'cello'. Total: 58 events.
+
+> voice.delete {"name": "tema"}  [3 ms]
+Deleted voice 'tema'.
+
+> voice.delete {"name": "tema_4j"}  [3 ms]
+Deleted voice 'tema_4j'.
+
+> voice.delete {"name": "secuencia"}  [3 ms]
+Deleted voice 'secuencia'.
+
+> voice.create {"name": "piano_izq", "notes": "D2/e A2/e D3/e F3/e D3/e A2/e Bb1/e G2/e D3/e G3/e D3/e G2/e A1/e E2/e G2/e C#3/e G2/e E2/e D2/e A2/e D3/e F3/e A3/e F3/e Bb1/e F2/e Bb2/e D3/e Bb2/e F2/e G1/e D2/e G2/e Bb2/e G2/e D2/e A1/e E2/e G2/e C#3/e G2/e E2/e A1/e E2/e A2/e C#3/e A2/e E2/e D2/e A2/e D3/e F3/e D3/e A2/e Bb1/e G2/e D3/e G3/e D3/e G2/e C2/e G2/e Bb2/e E3/e Bb2/e G2/e F2/e C3/e F3/e A3/e F3/e C3/e Bb1/e F2/e Bb2/e D3/e Bb2/e F2/e E2/e Bb2/e G3/e A2/e C#3/e G3/e A2/e D3/e F3/e A2/e C#3/e G3/e D2/e A2/e F3/e D3/dq"}  [4 ms]
+Created voice 'piano_izq' with 94 events.
+
+> voice.create {"name": "piano_der", "notes": "D5/dq r/dq r/dh r/dh r/dq F5/q E5/e D5/dq r/dq r/dh r/dh r/dq E5/q G5/e F5/dq <D5 F5>/dq r/dq <Bb4 D5>/dq r/dq <C5 E5>/dq r/dq <A4 C5>/dq r/dq <F5 Bb5>/dq r/dq <E5 G5>/dq r/dq <C#5 G5>/dq r/q A4/e F5/q E5/e"}  [7 ms]
+Created voice 'piano_der' with 32 events.
+
+> harmony.suggest_harmony {"voice": "cello"}  [15 ms]
+Suggested harmony for 'cello': i iv iio i iv iv v i i iv iio III VI iio iv i → Dm, Gm, Edim, Dm, Gm, Gm, Am, Dm, Dm, Gm, Edim, Fmaj, Bbmaj, Edim, Gm, Dm. Progression saved.
+
+> harmony.set_bars {"bars": "1:Dm 2:Gm 3:A7 4:Dm 5:Bb 6:Gm 7:A7 8:A 9:Dm 10:Gm 11:C7 12:F 13:Bb 14:Em7b5 15:A7 16:Dm"}  [3 ms]
+Set 16 bar chord(s): bar 1: Dm, bar 2: Gm, bar 3: A7, bar 4: Dm, bar 5: Bbmaj, bar 6: Gm, bar 7: A7, bar 8: Amaj, bar 9: Dm, bar 10: Gm, bar 11: C7, bar 12: Fmaj, bar 13: Bbmaj, bar 14: Em7b5, bar 15: A7, bar 16: Dm.
+
+> voice.measure_count {"voice": "cello"}  [3 ms]
+Voice 'cello' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [3 ms]
+Voice 'piano_der' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 16 complete bar(s).
+
+> rules.check {}  [6 ms]
+12 violation(s): 0 error(s), 0 warning(s), 12 suggestion(s)
+
+→ voice_leading: Tritone leap at note 15 — consider a different approach (note 15) in 'piano_izq'
+→ voice_leading: Tritone leap at note 16 — consider a different approach (note 16) in 'piano_izq'
+→ voice_leading: Large leap of 19 semitones at note 24 — may be intentional (bass reset, compound melody) (note 24) in 'piano_izq'
+→ voice_leading: Tritone leap at note 39 — consider a different approach (note 39) in 'piano_izq'
+→ voice_leading: Tritone leap at note 40 — consider a different approach (note 40) in 'piano_izq'
+→ voice_leading: Tritone leap at note 63 — consider a different approach (note 63) in 'piano_izq'
+→ voice_leading: Tritone leap at note 64 — consider a different approach (note 64) in 'piano_izq'
+→ voice_leading: Large leap of 14 semitones at note 72 — may be intentional (bass reset, compound melody) (note 72) in 'piano_izq'
+→ voice_leading: Tritone leap at note 79 — consider a different approach (note 79) in 'piano_izq'
+→ voice_leading: Tritone leap at note 83 — consider a different approach (note 83) in 'piano_izq'
+→ voice_leading: Tritone leap at note 89 — consider a different approach (note 89) in 'piano_izq'
+→ voice_leading: Large leap of 17 semitones at note 90 — may be intentional (bass reset, compound melody) (note 90) in 'piano_izq'
+
+> form.create_section {"name": "A", "measures": 16}  [3 ms]
+Created section 'A' with 3 voice(s) over 16 measure(s).
+
+> voice.delete {"name": "cello"}  [2 ms]
+Deleted voice 'cello'.
+
+> voice.delete {"name": "piano_der"}  [2 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [2 ms]
+Deleted voice 'piano_izq'.
+
+> harmony.set_key {"key": "F major"}  [2 ms]
+Key set to F major (1 flat).
+
+> harmony.set_bars {"bars": "1:F 2:C7 3:Dm 4:C 5:F 6:Gm 7:C7 8:F 9:Bb 10:Em7b5 11:A7 12:A7"}  [3 ms]
+Set 12 bar chord(s): bar 1: Fmaj, bar 2: C7, bar 3: Dm, bar 4: Cmaj, bar 5: Fmaj, bar 6: Gm, bar 7: C7, bar 8: Fmaj, bar 9: Bbmaj, bar 10: Em7b5, bar 11: A7, bar 12: A7.
+
+> voice.create {"name": "cello", "notes": "C4/e F4/e A4/e C5/dq Bb4/q A4/e G4/dq F4/e A4/e D5/e C5/q A4/e G4/dq~tie G4/q r/e C4/e F4/e A4/e C5/q Bb4/e Bb4/q A4/e G4/q D4/e E4/q G4/e Bb4/q A4/e A4/dq~tie A4/q r/e D4/e F4/e Bb4/e D5/q C5/e Bb4/q G4/e E4/dq C#4/q E4/e G4/q Bb4/e A4/q E4/e C#4/q A3/e"}  [3 ms]
+Created voice 'cello' with 47 events.
+
+> voice.create {"name": "piano_izq", "notes": "F2/e C3/e A3/e C4/e A3/e C3/e E2/e C3/e G3/e Bb3/e G3/e C3/e D2/e A2/e F3/e A3/e F3/e A2/e C2/e G2/e E3/e G3/e E3/e G2/e A2/e C3/e F3/e C4/e F3/e C3/e G2/e D3/e Bb3/e D4/e Bb3/e D3/e C2/e G2/e E3/e Bb3/e E3/e G2/e F2/e C3/e A3/e F3/e C3/e A2/e Bb1/e F2/e D3/e F3/e D3/e F2/e E2/e Bb2/e D3/e G3/e D3/e Bb2/e A1/e E2/e G2/e C#3/e G2/e E2/e A1/e E2/e A2/e C#3/e E3/e G3/e"}  [3 ms]
+Created voice 'piano_izq' with 72 events.
+
+> voice.create {"name": "piano_der", "notes": "F5/dq r/dq r/dh r/dh r/dq C5/e E5/e G5/e A5/dq r/dq r/dq <D5 G5>/dq r/dq <C5 E5>/dq r/dq F5/e G5/e A5/e Bb5/dq r/dq r/dq <Bb4 D5>/dq r/dq <E5 G5 Bb5>/dq r/dh"}  [3 ms]
+Created voice 'piano_der' with 25 events.
+
+> harmony.suggest_harmony {"voice": "cello"}  [6 ms]
+Suggested harmony for 'cello': I ii I ii I ii viio I IV viio viio iii → Fmaj, Gm, Fmaj, Gm, Fmaj, Gm, Edim, Fmaj, Bbmaj, Edim, Edim, Am. Progression saved.
+
+> harmony.set_key {"key": "F major"}  [3 ms]
+Key set to F major (1 flat).
+
+> harmony.set_bars {"bars": "1:F 2:C7 3:Dm 4:C 5:F 6:Gm 7:C7 8:F 9:Bb 10:Em7b5 11:A7 12:A7"}  [17 ms]
+Set 12 bar chord(s): bar 1: Fmaj, bar 2: C7, bar 3: Dm, bar 4: Cmaj, bar 5: Fmaj, bar 6: Gm, bar 7: C7, bar 8: Fmaj, bar 9: Bbmaj, bar 10: Em7b5, bar 11: A7, bar 12: A7.
+
+> voice.measure_count {"voice": "cello"}  [3 ms]
+Voice 'cello' has 12 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [2 ms]
+Voice 'piano_der' has 12 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 12 complete bar(s).
+
+> rules.check {}  [4 ms]
+7 violation(s): 0 error(s), 0 warning(s), 7 suggestion(s)
+
+→ voice_leading: Large leap of 14 semitones at note 36 — may be intentional (bass reset, compound melody) (note 36) in 'piano_izq'
+→ voice_leading: Tritone leap at note 39 — consider a different approach (note 39) in 'piano_izq'
+→ voice_leading: Tritone leap at note 40 — consider a different approach (note 40) in 'piano_izq'
+→ voice_leading: Tritone leap at note 55 — consider a different approach (note 55) in 'piano_izq'
+→ voice_leading: Large leap of 13 semitones at note 60 — may be intentional (bass reset, compound melody) (note 60) in 'piano_izq'
+→ voice_leading: Tritone leap at note 63 — consider a different approach (note 63) in 'piano_izq'
+→ voice_leading: Tritone leap at note 64 — consider a different approach (note 64) in 'piano_izq'
+
+> form.create_section {"name": "B", "measures": 12}  [3 ms]
+Created section 'B' with 3 voice(s) over 12 measure(s).
+
+> voice.delete {"name": "cello"}  [3 ms]
+Deleted voice 'cello'.
+
+> voice.delete {"name": "piano_der"}  [2 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [3 ms]
+Deleted voice 'piano_izq'.
+
+> harmony.set_key {"key": "D minor"}  [3 ms]
+Key set to D minor (1 flat).
+
+> harmony.set_bars {"bars": "1:Dm 2:Gm 3:A7 4:Dm 5:Bb 6:Gm 7:Em7b5 8:Bb 9:Gm 10:Dm 11:Dm 12:Dm"}  [3 ms]
+Set 12 bar chord(s): bar 1: Dm, bar 2: Gm, bar 3: A7, bar 4: Dm, bar 5: Bbmaj, bar 6: Gm, bar 7: Em7b5, bar 8: Bbmaj, bar 9: Gm, bar 10: Dm, bar 11: Dm, bar 12: Dm.
+
+> voice.from_motif {"voice_name": "piano_der", "motif_name": "tema", "transform": "transpose", "interval": "P8", "direction": "up"}  [3 ms]
+Created voice 'piano_der' from motif 'tema' (15 events) with transpose.
+
+> query.voice {"voice": "piano_der"}  [3 ms]
+Voice 'piano_der': 15 events, total duration 3/1
+  A4/dq F5/q E5/e | D5/q C5/e Bb4/q A4/e | Bb4/q A4/e G4/e F4/e E4/e | F4/q D4/e A4/dq |
+
+> voice.append {"name": "piano_der", "notes": "r/e <D4 F4>/e <D4 F4>/e r/e <D4 F4>/e <D4 F4>/e r/e <Bb3 D4 G4>/e <Bb3 D4 G4>/e r/e <Bb3 D4 G4>/e <Bb3 D4 G4>/e r/e <G3 Bb3 D4>/e <G3 Bb3 D4>/e r/e <G3 C#4 E4>/e <G3 C#4 E4>/e r/e <F4 Bb4>/e <F4 Bb4>/e r/e <F4 Bb4>/e <F4 Bb4>/e r/e <D4 G4>/e <D4 G4>/e r/e <C#4 E4>/e <C#4 G4>/e r/dq F5/q E5/e D5/dq r/dq <D4 F4 A4>/dh"}  [4 ms]
+Appended 36 events to voice 'piano_der'. Total: 51 events.
+
+> voice.create {"name": "cello", "notes": "F3/dq D4/q C4/e Bb3/q A3/e G3/dq E3/q C#3/e A2/dq D3/q F3/e A3/e D4/e F4/e F4/q Bb4/e D5/q C5/e Bb4/q D5/e F5/q E5/e D5/q Bb4/e G4/e E4/e C#4/e D4/dq~tie D4/q F4/e Bb4/q A4/e G4/q E4/e D4/dq~tie D4/q r/e A3/dq F3/q E3/e D3/dq~tie D3/dq"}  [3 ms]
+Created voice 'cello' with 42 events.
+
+> voice.create {"name": "piano_izq", "notes": "D2/e A2/e D3/e F3/e D3/e A2/e Bb1/e G2/e D3/e G3/e D3/e G2/e A1/dq E2/dq D2/dh Bb1/dq F2/dq G1/dq D2/dq E2/dq A1/dq Bb1/dq F2/dq G1/dq A1/dq D2/e A2/e D3/e F3/e D3/e A2/e D2/e A2/e F3/e A2/e F3/e A2/e <D1 D2>/dh"}  [3 ms]
+Created voice 'piano_izq' with 38 events.
+
+> harmony.suggest_harmony {"voice": "cello"}  [4 ms]
+Suggested harmony for 'cello': i iio v i VI VI iv i iio i i i → Dm, Edim, Am, Dm, Bbmaj, Bbmaj, Gm, Dm, Edim, Dm, Dm, Dm. Progression saved.
+
+> harmony.set_key {"key": "D minor"}  [2 ms]
+Key set to D minor (1 flat).
+
+> harmony.set_bars {"bars": "1:Dm 2:Gm 3:A7 4:Dm 5:Bb 6:Gm 7:Em7b5 8:Bb 9:Gm 10:Dm 11:Dm 12:Dm"}  [2 ms]
+Set 12 bar chord(s): bar 1: Dm, bar 2: Gm, bar 3: A7, bar 4: Dm, bar 5: Bbmaj, bar 6: Gm, bar 7: Em7b5, bar 8: Bbmaj, bar 9: Gm, bar 10: Dm, bar 11: Dm, bar 12: Dm.
+
+> voice.measure_count {"voice": "cello"}  [2 ms]
+Voice 'cello' has 12 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [3 ms]
+Voice 'piano_der' has 12 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 12 complete bar(s).
+
+> rules.check {}  [4 ms]
+✓ No violations found.
+
+> form.create_section {"name": "A2", "measures": 12}  [3 ms]
+Created section 'A2' with 3 voice(s) over 12 measure(s).
+
+> voice.delete {"name": "cello"}  [2 ms]
+Deleted voice 'cello'.
+
+> voice.delete {"name": "piano_der"}  [2 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [2 ms]
+Deleted voice 'piano_izq'.
+
+> form.describe {}  [7 ms]
+IntroABA2: Intro(2 bars) → A(16 bars) → B(12 bars) → A2(12 bars)
+Total: 42 measures.
+
+> form.build {}  [9 ms]
+Built score from formal plan: IntroABA2: Intro(2 bars) → A(16 bars) → B(12 bars) → A2(12 bars)
+Total measures: 42
+Assembled 3 part(s). Use score.describe or export.midi to see/export the result.
+
+> score.assign_instrument {"voice": "cello", "instrument": "cello"}  [4 ms]
+Assigned 'cello' to cello (GM program 42, channel 0).
+
+> score.assign_instrument {"voice": "piano_der", "instrument": "piano"}  [2 ms]
+Assigned 'piano_der' to piano (GM program 0, channel 1).
+
+> score.assign_instrument {"voice": "piano_izq", "instrument": "piano"}  [2 ms]
+Assigned 'piano_izq' to piano (GM program 0, channel 2).
+
+> voice.set_dynamics {"voice": "cello", "dynamics": "mp"}  [2 ms]
+Set dynamics for 'cello' to mp (velocity 64).
+
+> voice.set_dynamics {"voice": "piano_der", "dynamics": "p"}  [2 ms]
+Set dynamics for 'piano_der' to p (velocity 49).
+
+> voice.set_dynamics {"voice": "piano_izq", "dynamics": "p"}  [2 ms]
+Set dynamics for 'piano_izq' to p (velocity 49).
+
+> voice.add_expression_curve {"voice": "cello", "start_bar": 3, "end_bar": 15, "from_value": 70, "to_value": 105, "curve": "exponential"}  [5 ms]
+Added exponential expression curve to 'cello': bars 3–15, CC 11 70 → 105.
+
+> voice.add_expression_curve {"voice": "cello", "start_bar": 16, "end_bar": 18, "from_value": 100, "to_value": 75, "curve": "linear"}  [2 ms]
+Added linear expression curve to 'cello': bars 16–18, CC 11 100 → 75.
+
+> voice.add_expression_curve {"voice": "cello", "start_bar": 19, "end_bar": 30, "from_value": 80, "to_value": 100, "curve": "linear"}  [2 ms]
+Added linear expression curve to 'cello': bars 19–30, CC 11 80 → 100.
+
+> voice.add_expression_curve {"voice": "cello", "start_bar": 34, "end_bar": 36, "from_value": 85, "to_value": 125, "curve": "exponential"}  [2 ms]
+Added exponential expression curve to 'cello': bars 34–36, CC 11 85 → 125.
+
+> voice.add_expression_curve {"voice": "cello", "start_bar": 37, "end_bar": 42, "from_value": 110, "to_value": 55, "curve": "linear"}  [2 ms]
+Added linear expression curve to 'cello': bars 37–42, CC 11 110 → 55.
+
+> score.set_tempo_change {"start_bar": 40, "end_bar": 42, "to_bpm": 60, "curve": "exponential"}  [4 ms]
+Added ritardando: bars 40–42 → 60 BPM (exponential curve). Will affect both MIDI playback and LilyPond notation.
+
+> voice.list {}  [6 ms]
+Voices:
+  cello: 42 bars, 149 events, duration 63/2
+  piano_izq: 42 bars, 216 events, duration 63/2
+  piano_der: 42 bars, 113 events, duration 63/2
+
+> rules.check {}  [11 ms]
+20 violation(s): 0 error(s), 0 warning(s), 20 suggestion(s)
+
+→ voice_leading: Tritone leap at note 27 — consider a different approach (note 27) in 'piano_izq'
+→ voice_leading: Tritone leap at note 28 — consider a different approach (note 28) in 'piano_izq'
+→ voice_leading: Large leap of 19 semitones at note 36 — may be intentional (bass reset, compound melody) (note 36) in 'piano_izq'
+→ voice_leading: Tritone leap at note 51 — consider a different approach (note 51) in 'piano_izq'
+→ voice_leading: Tritone leap at note 52 — consider a different approach (note 52) in 'piano_izq'
+→ voice_leading: Tritone leap at note 75 — consider a different approach (note 75) in 'piano_izq'
+→ voice_leading: Tritone leap at note 76 — consider a different approach (note 76) in 'piano_izq'
+→ voice_leading: Large leap of 14 semitones at note 84 — may be intentional (bass reset, compound melody) (note 84) in 'piano_izq'
+→ voice_leading: Tritone leap at note 91 — consider a different approach (note 91) in 'piano_izq'
+→ voice_leading: Tritone leap at note 95 — consider a different approach (note 95) in 'piano_izq'
+→ voice_leading: Tritone leap at note 101 — consider a different approach (note 101) in 'piano_izq'
+→ voice_leading: Large leap of 17 semitones at note 102 — may be intentional (bass reset, compound melody) (note 102) in 'piano_izq'
+→ voice_leading: Large leap of 14 semitones at note 142 — may be intentional (bass reset, compound melody) (note 142) in 'piano_izq'
+→ voice_leading: Tritone leap at note 145 — consider a different approach (note 145) in 'piano_izq'
+→ voice_leading: Tritone leap at note 146 — consider a different approach (note 146) in 'piano_izq'
+→ voice_leading: Tritone leap at note 161 — consider a different approach (note 161) in 'piano_izq'
+→ voice_leading: Large leap of 13 semitones at note 166 — may be intentional (bass reset, compound melody) (note 166) in 'piano_izq'
+→ voice_leading: Tritone leap at note 169 — consider a different approach (note 169) in 'piano_izq'
+→ voice_leading: Tritone leap at note 170 — consider a different approach (note 170) in 'piano_izq'
+→ voice_leading: Large leap of 17 semitones at note 178 — may be intentional (bass reset, compound melody) (note 178) in 'piano_izq'
+
+> rules.check_range {"voice": "cello", "instrument": "cello"}  [3 ms]
+8 violation(s): 0 error(s), 8 warning(s), 0 suggestion(s)
+
+⚠ range: Note D5 is in the extreme register of Cello (note 47) in 'cello'
+⚠ range: Note D5 is in the extreme register of Cello (note 69) in 'cello'
+⚠ range: Note D5 is in the extreme register of Cello (note 94) in 'cello'
+⚠ range: Note D5 is in the extreme register of Cello (note 123) in 'cello'
+⚠ range: Note D5 is in the extreme register of Cello (note 126) in 'cello'
+⚠ range: Note F5 is in the extreme register of Cello (note 127) in 'cello'
+⚠ range: Note E5 is in the extreme register of Cello (note 128) in 'cello'
+⚠ range: Note D5 is in the extreme register of Cello (note 129) in 'cello'
+
+> rules.check_range {"voice": "piano_der", "instrument": "piano"}  [3 ms]
+✓ All notes in 'piano_der' are within Piano range A0-C8.
+
+> rules.check_range {"voice": "piano_izq", "instrument": "piano"}  [3 ms]
+36 violation(s): 0 error(s), 36 warning(s), 0 suggestion(s)
+
+⚠ range: Note D2 is in the extreme register of Piano (note 0) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 6) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 12) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 18) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 24) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 30) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 36) in 'piano_izq'
+⚠ range: Note G1 is in the extreme register of Piano (note 42) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 43) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 47) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 48) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 54) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 60) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 66) in 'piano_izq'
+⚠ range: Note C2 is in the extreme register of Piano (note 72) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 84) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 102) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 118) in 'piano_izq'
+⚠ range: Note C2 is in the extreme register of Piano (note 124) in 'piano_izq'
+⚠ range: Note C2 is in the extreme register of Piano (note 142) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 154) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 166) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 172) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 178) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 184) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 190) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 192) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 193) in 'piano_izq'
+⚠ range: Note G1 is in the extreme register of Piano (note 195) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 196) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 198) in 'piano_izq'
+⚠ range: Note Bb1 is in the extreme register of Piano (note 199) in 'piano_izq'
+⚠ range: Note G1 is in the extreme register of Piano (note 201) in 'piano_izq'
+⚠ range: Note A1 is in the extreme register of Piano (note 202) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 203) in 'piano_izq'
+⚠ range: Note D2 is in the extreme register of Piano (note 209) in 'piano_izq'
+
+> harmony.set_key {"key": "D minor"}  [3 ms]
+Key set to D minor (1 flat).
+
+> score.describe {}  [4 ms]
+Title: Romanza (music.build)
+Tempo: 75 BPM
+Time signature: 6/8
+Key: D minor
+Progression: i iio v i VI VI iv i iio i i i
+Bar chords: 42 bars defined
+Voices (3):
+  cello: 149 events, duration 63/2 [cello] dyn=mp
+  piano_izq: 216 events, duration 63/2 [piano] dyn=p
+  piano_der: 113 events, duration 63/2 [piano] dyn=p
+Motifs (1):
+  tema: 15 events
+
+> form.describe {}  [2 ms]
+IntroABA2: Intro(2 bars) → A(16 bars) → B(12 bars) → A2(12 bars)
+Total: 42 measures.
+
+> export.all {"folder": "mbd_lento_chelo"}  [1489 ms]
+<repo>\tools\externos\music.build-salida\examen\lento-chelo\mbd_lento_chelo.mid
+<repo>\tools\externos\music.build-salida\examen\lento-chelo\mbd_lento_chelo.ly
+
+> export.musicxml {"filename": "mbd_lento_chelo.musicxml"}  [23 ms]
+MusicXML written to: <repo>\tools\externos\music.build-salida\mbd_lento_chelo.musicxml
+[recurso mbd_lento_chelo.musicxml application/vnd.recordare.musicxml+xml]
+
+TOTAL 2.07 s, 99 llamadas

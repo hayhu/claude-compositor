@@ -1,0 +1,386 @@
+[
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-tarantela-S6-sin-sfz\\banco-tarantela-S6-sin-sfz.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "S6-sin-sfz",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q01"
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-tarantela-F1-regresos-literales\\banco-tarantela-F1-regresos-literales.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F1-regresos-literales",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q02"
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F4-b-ritmo-de-a\\banco-tarantela-F4-b-ritmo-de-a.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F4-b-ritmo-de-a"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q03"
+ },
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-tarantela-S6-sin-sfz\\banco-tarantela-S6-sin-sfz.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "S6-sin-sfz",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q04"
+ },
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-S6-sin-sfz\\banco-tarantela-S6-sin-sfz.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S6-sin-sfz"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q05"
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F4-b-ritmo-de-a\\banco-tarantela-F4-b-ritmo-de-a.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F4-b-ritmo-de-a"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q06"
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F1-regresos-literales\\banco-tarantela-F1-regresos-literales.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F1-regresos-literales"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q07"
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-tarantela-F2-climax-plano\\banco-tarantela-F2-climax-plano.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F2-climax-plano",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q08"
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-S1-transporte\\banco-tarantela-S1-transporte.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S1-transporte"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q09"
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-tarantela-F2-climax-plano\\banco-tarantela-F2-climax-plano.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F2-climax-plano",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q10"
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-tarantela-S5-sin-sala\\banco-tarantela-S5-sin-sala.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "S5-sin-sala",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q11"
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F3-bajo-clavado\\banco-tarantela-F3-bajo-clavado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F3-bajo-clavado"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q12"
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-tarantela-F4-b-ritmo-de-a\\banco-tarantela-F4-b-ritmo-de-a.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F4-b-ritmo-de-a",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q13"
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-tarantela-F5-acomp-arpegiado\\banco-tarantela-F5-acomp-arpegiado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F5-acomp-arpegiado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q14"
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "A": "<repo>\\salida\\banco-tarantela-S1-transporte\\banco-tarantela-S1-transporte.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "S1-transporte",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q15"
+ },
+ {
+  "par": "tarantela:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-tarantela-F4-b-ritmo-de-a\\banco-tarantela-F4-b-ritmo-de-a.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F4-b-ritmo-de-a",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q16"
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F1-regresos-literales\\banco-tarantela-F1-regresos-literales.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F1-regresos-literales"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q17"
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F3-bajo-clavado\\banco-tarantela-F3-bajo-clavado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F3-bajo-clavado"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q18"
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F5-acomp-arpegiado\\banco-tarantela-F5-acomp-arpegiado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F5-acomp-arpegiado"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q19"
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-tarantela-F5-acomp-arpegiado\\banco-tarantela-F5-acomp-arpegiado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F5-acomp-arpegiado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q20"
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F2-climax-plano\\banco-tarantela-F2-climax-plano.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F2-climax-plano"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q21"
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-tarantela-S5-sin-sala\\banco-tarantela-S5-sin-sala.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "S5-sin-sala",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q22"
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "A": "<repo>\\salida\\banco-tarantela-S1-transporte\\banco-tarantela-S1-transporte.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "S1-transporte",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q23"
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-S5-sin-sala\\banco-tarantela-S5-sin-sala.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S5-sin-sala"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q24"
+ },
+ {
+  "par": "tarantela:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F5-acomp-arpegiado\\banco-tarantela-F5-acomp-arpegiado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F5-acomp-arpegiado"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q25"
+ },
+ {
+  "par": "tarantela:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-S6-sin-sfz\\banco-tarantela-S6-sin-sfz.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S6-sin-sfz"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q26"
+ },
+ {
+  "par": "tarantela:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-tarantela-F1-regresos-literales\\banco-tarantela-F1-regresos-literales.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F1-regresos-literales",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q27"
+ },
+ {
+  "par": "tarantela:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-F2-climax-plano\\banco-tarantela-F2-climax-plano.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F2-climax-plano"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q28"
+ },
+ {
+  "par": "tarantela:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-S5-sin-sala\\banco-tarantela-S5-sin-sala.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S5-sin-sala"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q29"
+ },
+ {
+  "par": "tarantela:S1-transporte",
+  "A": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-S1-transporte\\banco-tarantela-S1-transporte.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S1-transporte"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q30"
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-tarantela-F3-bajo-clavado\\banco-tarantela-F3-bajo-clavado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F3-bajo-clavado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q31"
+ },
+ {
+  "par": "tarantela:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-tarantela-F3-bajo-clavado\\banco-tarantela-F3-bajo-clavado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-tarantela-original\\banco-tarantela-original.interpretado.mp3",
+  "clave": {
+   "A": "F3-bajo-clavado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q32"
+ }
+]

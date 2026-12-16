@@ -1,0 +1,12 @@
+{
+ "encargo": "lento-chelo",
+ "id": "real:schubert-d772",
+ "compases_cambiados": [
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "cambios": "Cambios: c. 17–20 (solo la voz solista; el piano queda intacto). En la versión original, el solista se limitaba a repetir A3 y Bb3 durante cuatro compases sobre los sextillos del piano. Por eso la sección central no tenía línea cantabile. **c. 17** arpegia el acorde de La mayor (A3–C#4–E4) y desciende por grados, de modo que abre la frase. **c. 18** sube hasta F4 sobre re menor/La. El E4 funciona como apoyatura y la bordadura C#4–D4 conserva el ritmo con puntillo de la versión original. **c. 19** desciende por el acorde de Si♭ con notas de paso (C4) y vuelve a subir hacia D4. Así prepara por grado conjunto el Eb4 siguiente. **c. 20** coloca el punto culminante de la sección en Gb4, coincidiendo con el «<» ya escrito. Mantiene la bordadura original Cb4–Bb3, que ahora llega como cadencia del gesto, y el Bb3 final conduce por semitono al B3 ligado del c. 21, donde el «>» marca la descarga.",
+ "intento": 1
+}

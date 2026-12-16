@@ -1,0 +1,130 @@
+{
+ "p01/o1": {
+  "grupo": "lento44",
+  "A": "cand-b",
+  "B": "handel",
+  "transporte_ancla": {
+   "mel": [
+    4,
+    6
+   ],
+   "baj": [
+    -3,
+    -6
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p01/o2": {
+  "grupo": "lento44",
+  "A": "handel",
+  "B": "cand-b",
+  "transporte_ancla": {
+   "mel": [
+    4,
+    6
+   ],
+   "baj": [
+    -3,
+    -6
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p02/o1": {
+  "grupo": "lento44",
+  "A": "cand-b",
+  "B": "mozart",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p02/o2": {
+  "grupo": "lento44",
+  "A": "mozart",
+  "B": "cand-b",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p03/o1": {
+  "grupo": "lento44",
+  "A": "cand-a",
+  "B": "mozart",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p03/o2": {
+  "grupo": "lento44",
+  "A": "mozart",
+  "B": "cand-a",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p04/o1": {
+  "grupo": "lento44",
+  "A": "cand-a",
+  "B": "handel",
+  "transporte_ancla": {
+   "mel": [
+    4,
+    6
+   ],
+   "baj": [
+    -3,
+    -6
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ },
+ "p04/o2": {
+  "grupo": "lento44",
+  "A": "handel",
+  "B": "cand-a",
+  "transporte_ancla": {
+   "mel": [
+    4,
+    6
+   ],
+   "baj": [
+    -3,
+    -6
+   ]
+  },
+  "tonalidad": "mi bemol mayor"
+ }
+}

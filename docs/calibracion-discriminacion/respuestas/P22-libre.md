@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: A convierte una sola célula (silencio, anacrusa repetida y suspiro descendente de dos notas, c. 1) en una pieza de largo aliento: la va trasladando por una armonía cromática con sentido (sexta napolitana y séptimas disminuidas en c. 9–11 y 15–17; la zona de mi bemol y la bemol en c. 21–22), sube por oleadas a ff en c. 6, c. 11 y c. 17 y reserva la cima, el si bemol 5 en fz, para c. 35. B se queda en un bajo de lamento de manual (c. 1–4 y c. 15) bajo acordes repetidos en corcheas que no cambian; su melodía se diluye en arpegios de relleno (c. 8–9), y a los 17 compases cierra con una tercera de picardía (c. 17) sin haber construido ni clímax ni contraste. A tiene además un retorno con variación (c. 21–23 vuelven en c. 27–29) y una coda de verdad; B repite el comienzo una octava más grave (c. 15–16) sin transformarlo.
+Rasgo global decisivo: forma y arco (economía temática de una célula llevada hasta un clímax reservado y una coda), frente a una secuencia de lamento corta y sin desarrollo.
+¿Reconoces alguna?: ninguna.

@@ -1,0 +1,14 @@
+{
+ "encargo": "lento-chelo",
+ "id": "real:brahms-op7-3",
+ "compases_cambiados": [
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24"
+ ],
+ "cambios": "Cambios: Solo reescribo la línea del solista en los cc. 19–24, el pasaje más débil. Ahí el solista repetía notas del acorde (C#–C#, E–E, A, E–E, C–C, E–E), doblaba al piano y no tenía dirección melódica. El piano queda intacto en todos los compases.",
+ "intento": 1
+}

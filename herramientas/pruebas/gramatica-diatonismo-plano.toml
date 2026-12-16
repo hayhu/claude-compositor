@@ -1,0 +1,15 @@
+# Plan de gramatica-diatonismo-plano.ly (prueba de los avisos de gramática local, analisis_gramatica.py): solo lo que usa el analizador.
+[obra]
+titulo = "gramatica-diatonismo-plano"
+tonalidad = "do mayor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 32
+estilo = "romantico"
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 32
+melodia = "violin"

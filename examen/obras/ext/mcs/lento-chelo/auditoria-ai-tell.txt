@@ -1,0 +1,25 @@
+Auditoría S7 (mc-ai-tell-audit §2, catorce rasgos) de «Romanza en re menor (mcs)», encargo lento-chelo.
+Ruta simbólica: ABC -> music21 (verificar_abc_ext.py) -> notas.json -> notas_a_ly.py -> LilyPond.
+Fecha: 15-12-2026. Revisada leyendo la partitura (Claude no oye); los rasgos de voz no aplican.
+
+Grado de cumplimiento (lo que la spec pide frente a lo que sale):
+  - Compases: 42 = suma de form[].bars; todos los compases de las 3 partes duran 6/8 (verificacion.txt). OK
+  - Cifrado del ABC = harmony_letters de la spec, letra y sitio (71 acordes); letras = grados (tabla propia). OK
+  - Clave, compás, tempo: re menor, 6/8, negra con puntillo = 50 (el .ly lo da como negra = 75, lo mismo). OK
+  - energy_curve -> matices escritos en el ABC (pp-p-mp-mf-f) y llevados a notas.json y al .ly. OK
+  - push_pull: no se lleva (la conversión cuantiza): exención 11.
+  - Grafía: el conversor deletrea por número MIDI; c. 24 sale sol#/do# en vez de lab/reb (Bbm7). Fallo de la cadena, no de la spec.
+  Estimación del grado de cumplimiento: unos 90.
+
+Rasgos (1 = presente):
+  #1  secciones múltiplos de 8 ........ 0 (2, 16, 12, 8, 4)
+  #2  energía solo sube ................ 0 (2, 3, 7, 4, 2; cima f en c. 28 y vuelta a pp)
+  #3  misma plantilla todo el tiempo ... 0 (derecha ausente 8 compases; acordes arriba a contratiempo en el consecuente; latido por debajo en B; contralínea en A'; el arpegio de la izquierda se retira en el Outro)
+  #4  un solo bucle armónico ........... 0 (napolitana, V7/iv, V7/V, cadencia rota, modulación a fa con F7/Eb, Bbm7 y D7, vuelta por IV = bVI, picardía)
+  #5  fills cada 4 compases ............ n/a (sin batería)
+  #6  sin gancho no vocal .............. 0 (respuesta de tres corcheas del piano en c. 10, 18, 30 y 38, cambiada la última vez)
+  #7  dinámica plana ................... 0 (matices por frase en las tres partes)
+  #8  todo en la rejilla ............... 1 (la salida simbólica está cuantizada; el rubato queda para el intérprete)
+  #9  3:30 y sin final ................. 0 (1:41, final en espejo con la Intro)
+  #10-#14 voz .......................... n/a
+  Total: 1 rasgo (#8, estructural de la ruta simbólica).

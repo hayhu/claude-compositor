@@ -1,0 +1,496 @@
+{
+ "PS01": {
+  "codigo": "PS01",
+  "original": "mendelssohn-op30-6",
+  "compases": [
+   3,
+   21
+  ],
+  "n_compases": 19,
+  "anacrusa": 0.0,
+  "tonalidad": "fa sostenido menor",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS02": {
+  "codigo": "PS02",
+  "original": "mozart-k421-3",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "re menor",
+  "pulso": "4",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "moderado"
+ },
+ "PS03": {
+  "codigo": "PS03",
+  "original": "mozart-k421-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "fa mayor",
+  "pulso": "4.",
+  "melodia": [
+   "violin1"
+  ],
+  "bajo": [
+   "cello"
+  ],
+  "caracter": "lento"
+ },
+ "PS04": {
+  "codigo": "PS04",
+  "original": "handel-hwv370-4",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.125,
+  "tonalidad": "fa mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "PS05": {
+  "codigo": "PS05",
+  "original": "haydn-hobxvi27-1",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": 0.125,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "PS06": {
+  "codigo": "PS06",
+  "original": "beethoven-op31-2-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "si bemol mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS07": {
+  "codigo": "PS07",
+  "original": "chopin-op6-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "fa sostenido menor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "PS08": {
+  "codigo": "PS08",
+  "original": "field-nocturno-h37",
+  "compases": [
+   1,
+   12
+  ],
+  "n_compases": 12,
+  "anacrusa": 0.0,
+  "tonalidad": "si bemol mayor",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS09": {
+  "codigo": "PS09",
+  "original": "haydn-hobxvi27-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "PS10": {
+  "codigo": "PS10",
+  "original": "beethoven-op2-1-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "fa menor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "PS11": {
+  "codigo": "PS11",
+  "original": "schumann-op68-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "do mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "PS12": {
+  "codigo": "PS12",
+  "original": "beethoven-op90-2",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": 0.0,
+  "tonalidad": "mi mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "PS13": {
+  "codigo": "PS13",
+  "original": "schubert-d935-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "la bemol mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "PS14": {
+  "codigo": "PS14",
+  "original": "mozart-k331-menuetto",
+  "compases": [
+   1,
+   18
+  ],
+  "n_compases": 18,
+  "anacrusa": 0.0,
+  "tonalidad": "la mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "PS15": {
+  "codigo": "PS15",
+  "original": "beethoven-op2-1-3",
+  "compases": [
+   1,
+   19
+  ],
+  "n_compases": 19,
+  "anacrusa": 0.0,
+  "tonalidad": "fa menor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "moderado"
+ },
+ "PS16": {
+  "codigo": "PS16",
+  "original": "handel-hwv361-1",
+  "compases": [
+   1,
+   20
+  ],
+  "n_compases": 20,
+  "anacrusa": 0.0,
+  "tonalidad": "la mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS17": {
+  "codigo": "PS17",
+  "original": "haydn-hobxvi27-3",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": 0.125,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "PS18": {
+  "codigo": "PS18",
+  "original": "chaikovski-op37-2",
+  "compases": [
+   1,
+   24
+  ],
+  "n_compases": 24,
+  "anacrusa": 0.0,
+  "tonalidad": "re mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "PS19": {
+  "codigo": "PS19",
+  "original": "beethoven-op79-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "PS20": {
+  "codigo": "PS20",
+  "original": "chopin-op72-1",
+  "compases": [
+   2,
+   20
+  ],
+  "n_compases": 19,
+  "anacrusa": 0.0,
+  "tonalidad": "mi menor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS21": {
+  "codigo": "PS21",
+  "original": "beethoven-op79-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "sol menor",
+  "pulso": "4.",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS22": {
+  "codigo": "PS22",
+  "original": "bach-bwv1017-3",
+  "compases": [
+   147,
+   162
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "do menor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS23": {
+  "codigo": "PS23",
+  "original": "handel-hwv361-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "la mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "rapido"
+ },
+ "PS24": {
+  "codigo": "PS24",
+  "original": "chaikovski-op37-1",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.0,
+  "tonalidad": "la mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS25": {
+  "codigo": "PS25",
+  "original": "brahms-op118-2",
+  "compases": [
+   1,
+   16
+  ],
+  "n_compases": 16,
+  "anacrusa": 0.25,
+  "tonalidad": "la mayor",
+  "pulso": "4",
+  "melodia": [
+   "piano-der"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ },
+ "PS26": {
+  "codigo": "PS26",
+  "original": "mozart-k379-adagio",
+  "compases": [
+   9,
+   33
+  ],
+  "n_compases": 25,
+  "anacrusa": 0.0,
+  "tonalidad": "sol mayor",
+  "pulso": "4",
+  "melodia": [
+   "violin"
+  ],
+  "bajo": [
+   "piano-izq"
+  ],
+  "caracter": "lento"
+ }
+}

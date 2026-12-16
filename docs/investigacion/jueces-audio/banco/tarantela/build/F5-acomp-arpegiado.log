@@ -1,0 +1,22 @@
+== banco-tarantela-F5-acomp-arpegiado.ly
+   partitura:    salida\banco-tarantela-F5-acomp-arpegiado\banco-tarantela-F5-acomp-arpegiado.pdf
+   midi:         salida\banco-tarantela-F5-acomp-arpegiado\banco-tarantela-F5-acomp-arpegiado.mid
+   eventos:      salida\banco-tarantela-F5-acomp-arpegiado\banco-tarantela-F5-acomp-arpegiado.eventos.tsv
+   audio:        salida\banco-tarantela-F5-acomp-arpegiado\banco-tarantela-F5-acomp-arpegiado.mp3
+   interpretado: salida\banco-tarantela-F5-acomp-arpegiado\banco-tarantela-F5-acomp-arpegiado.interpretado.mp3
+   sonido:
+   banco-tarantela-F5-acomp-arpegiado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 3.0 s, 137 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 7.5 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 7.6 s, mezcla 8.5 s; solista: melodía − piano +0.3 dB → +3.0 dB a la cuerda; violin: articulaciones: spiccato 392, sustain 198, pizz 40, staccato 7; keyswitches: 80; cambios de arco: 1; mezcla -20.5 LUFS, pico -4.3 dBTP → ganancia +2.5 dB, limitador hasta −0.0 dB → -18.0 LUFS, LRA 6.0 LU, pico -1.8 dBTP
+   banco-tarantela-F5-acomp-arpegiado.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 4.1 s, 141 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 7.4 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 7.5 s, mezcla 8.0 s; solista: melodía − piano +1.6 dB → +3.0 dB a la cuerda; violin: articulaciones: spiccato 387, marcato 100, legato 59, sustain 45, pizz 40, staccato 6; keyswitches: 86; cambios de arco: 1; valles de legato rellenos: 40; mezcla -22.5 LUFS, pico -5.1 dBTP → ganancia +4.5 dB, limitador hasta −0.9 dB → -18.0 LUFS, LRA 8.6 LU, pico -1.5 dBTP
+   interpretación:
+      notas: 2242; frases: 25 (SC1, fin1, SC1, CR1, CAP3, SC2, SC1, CR1, CAP3, SC2, CAP3, fin1, fin1, fin1, fin1, SC2, SC2, SC1, CAP2, fin1, SC2, fin1, CAP2, CAP2, CAP4)
+      fronteras por nivel: 6 de frase, 8 de período, 3 de sección, 1 final; elididas: 7
+      perfiles (desde la sección): Intro danza, T2 normal, Codetta danza, T2r cantabile, Stretta stretta, Coda danza
+      duración: 157.4 s → 159.3 s (×1.012; sin el rit. final ×1.001)
+      melodía sobre el acompañamiento: media +13.1, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −23 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 28
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 122 notas; final de arco en 193
+      notas colgadas: 0
+      techo de la stretta: ♩ = 238 (la partitura llega a ♩ = 252)
+

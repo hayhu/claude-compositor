@@ -1,0 +1,162 @@
+# Examen fijo, encargo «lento-chelo», método m25 (2.4 + avisos de escritura de G1, licencias con mesura,
+# sin panel J2, una ronda de crítica). Modo autónomo.
+
+[obra]
+titulo = "Nocturno en re menor"
+slug = "lento-chelo"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "nocturno"
+tonalidad = "re menor"
+compas = "6/8"
+tempo = 50
+unidad_tempo = "4."
+anacrusa = false
+duracion_min = 1.76
+compases_totales = 44
+recurso_firma = "La célula de bordadura «negra – corchea – negra con puntillo» (La–Si♭–La), que el piano presenta antes con la bordadura «equivocada» Mi♭"
+modo = "autonomo"
+version_metodo = 2
+
+[concepto]
+imagen = "Una barca de noche: el agua mece y una voz canta en la orilla"
+narrativa = """
+El piano mece (introducción) y deja oír la célula con una nota extraña, Mi♭. El violonchelo la canta con su
+bordadura natural (La–Si♭–La): período de 8 + 8. En B la canción pasa al piano, en fa mayor, y el violonchelo le
+contesta con una segunda línea; el Mi♭ vuelve como séptima que lleva a si♭. Una pedal de La devuelve la cabeza al
+violonchelo. El tema regresa con otro bajo, que sube en lugar de bajar, y el Mi♭ se vuelve acorde (napolitana) en
+la cima. La coda resuelve por fin el Mi♭ en Re, sobre la pedal de tónica.
+"""
+promesa = "El Mi♭ (bordadura frigia de la célula, c. 2): séptima de V7/IV en B (c. 23), acorde napolitano y cima del violonchelo en el clímax (c. 36), y Mi♭–Re resuelto en la coda (c. 42)"
+linea_fondo = "La4 prolongado en A (bordadura La–Si♭–La), bajada La–Sol–Fa–Mi a la semicadencia y a Re en el consecuente; Do5 en B (en el piano); la cima Mi♭5 solo en el clímax; el 3–2–1 (Fa–Mi♭–Re) guardado para la coda"
+
+[motivo]
+descripcion = "Bordadura superior en la cuerda La: La4 (negra) – Si♭4 (corchea) – La4 (negra con puntillo); identidad por el ritmo largo-corto-largo y la nota que gira. Derivadas: Sol–La–Fa (c. 4), Fa–Sol–Si♭ (c. 5), la de B en mayor Do–Re–Do (c. 19), Do–Re–Mi♭ (c. 23), la de la retransición en dos octavas (c. 28–29) y la frigia Fa–Mi♭–Re de la coda"
+ritmo = "negra – corchea – negra con puntillo"
+
+[climax]
+compas = 36
+descripcion = "Clímax armónico (clim.tipo) en el regreso: el bajo nuevo sube (Re–Fa–Sol–Si♭–Re–Mi) mientras el tema vuelve literal; en c. 35 el violonchelo se sale del tema (Fa–La–Re5) y en c. 36 la napolitana (Mi♭ mayor sobre Sol) sostiene la cima Mi♭5, el color firma una sola vez (arm.color-lento), ff; la barcarola sigue meciendo en la m.i. (clim.caracter); V7 con el Re5 como apoyatura (c. 37), cadencia rota a VI con el Re5 tenido (c. 38, la rota del tema hecha estructural) y descarga por grados en el ritmo de la célula hasta la CAP (c. 39–40); la coda baja una 8.ª"
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: la figura de barcarola y la célula con Mi♭ (la promesa)"
+inicio = 1
+fin = 2
+tonalidad = "re menor"
+cadencia_final = "-"
+tension = 1
+armonia = "i | i"
+melodia = "piano"
+textura = "m.i.: barcarola de corcheas sobre pedal de Re; m.d.: halo a contratiempo (c. 1) y la célula Re–Mi♭–Re en 4.as (c. 2)"
+dinamica = "pp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de tónica; la m.d. presenta la célula encima"
+
+[[secciones]]
+id = "A"
+funcion = "exposición del tema: período de 8 + 8 (antecedente a SC, consecuente a CAP)"
+inicio = 3
+fin = 18
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "i i6 | iv64 i | VI iv | V V7 | VI i | iv iv6 | i6 viio7/V | SC:V V65 | i i6 | viio7 i | VI iv | V V7 | VI i | iv iv6 | VI V65 | CAP:i"
+melodia = "cello"
+textura = "vc cantabile en la cuerda La (La3–Si♭4); m.i.: barcarola de corcheas (bajo, 5.ª y 10.ª); m.d.: halo de díadas por encima del vc (en el pulso y en la 5.ª corchea, nunca solo a contratiempo), cuya voz superior canta por grados cuando el vc se queda (La–Si♭–La, Sol–La–Sol, Si♭–La…) (piano.voz-interior)"
+dinamica = "p dolce; oleada a mp en c. 8 y c. 16; p en la cadencia"
+cambia = "consecuente (c. 11–18): repite el bloque del antecedente; cambia una sola nota del bajo (Do♯ bajo el Sol del c. 12, viio7) y la cadencia (CAP en lugar de SC) (rep.inmediata)"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "sol1"
+tipo = "mixto"
+duo = "pedal de Re dos compases (la m.d. y el vc se mueven encima); baja a Sol1 y sube por Fa2–Si♭2 a la semicadencia frigia (iv6–V); oblicuo en la pedal, 10.as en c. 5 y 8"
+
+[[secciones]]
+id = "B"
+funcion = "contraste (forma.b-lento) en la relativa: el piano canta y el vc contesta con una segunda línea; oración de 4 + 5"
+inicio = 19
+fin = 27
+tonalidad = "fa mayor"
+cadencia_final = "-"
+tension = 4
+armonia = "I | IV6 IV | IV I6 | SC:V | I V65/IV | IV ii | I6 | V42 | I6 viio7/iii"
+melodia = "piano"
+textura = "contraste por textura y segunda línea: el piano canta en la m.d. (Sol4–Fa5) una línea con su propio pie (notas que cruzan la barra, sin la célula de A); el vc, contracanto propio por debajo (La3–Sol4), en notas largas que se mueven cuando el piano se queda (c. 22, 26, 27) (mel.contracanto); m.i.: bajo en corchea y díada en negra, sin la ola de A"
+dinamica = "mp cantabile; crescendo hacia el Fa5 del c. 27"
+sorpresa = "El Mi♭5 del c. 23 en la melodía del piano: la nota extraña de la introducción, ahora séptima que lleva a si♭"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "sol#2"
+grave = "fa2"
+tipo = "grados"
+duo = "por grados y en 10.as con la melodía del piano (c. 24), Si♭–La bajo el Mi–Fa (c. 26–27) y el Sol♯ cromático que gira hacia re menor"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición: pedal de dominante; el vc liquida la cabeza del tema en dos octavas"
+inicio = 28
+fin = 30
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V | V | V7 V65"
+melodia = "cello"
+textura = "pedal de La en la m.i. (barcarola sobre La); la m.d. baja por grados Fa–Mi–Re–Do♯ (bajo.quietud) mientras el vc liquida la cabeza desde la cuerda Sol (La2, luego La3 y arpegio hasta Mi4)"
+dinamica = "p, crescendo poco a poco"
+
+[secciones.bajo]
+salida = "la1"
+meta = "la1"
+grave = "la1"
+tipo = "pedal"
+duo = "pedal de dominante; el vc sube la cabeza una octava encima: oblicuo"
+
+[[secciones]]
+id = "A2"
+funcion = "regreso interno del tema (rep.regreso) con el clímax: la melodía de A literal en c. 31–34, y debajo otro bajo y otra textura"
+inicio = 31
+fin = 40
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "i i6 | iv VI | i iio6 | V V7 | i6 | N6 | V7 | VI | iv Cad64 | V7 CAP:i"
+melodia = "cello"
+textura = "vc en la cuerda La como en A, appassionato; m.i.: la barcarola, abierta, sobre el bajo nuevo; m.d.: contracanto de notas sueltas en el halo (Re–Fa, Re–Fa–Sol, La–Sol, La–Mi), que en el clímax baja a acordes por debajo del vc (nada por encima de la cima)"
+dinamica = "mf, crescendo; ff en c. 36; diminuendo tras la CAP"
+cambia = "debajo del tema de A, literal en c. 31–34: otro bajo (sube Re–Fa–Sol–Si♭–Re–Mi; en A, pedal de Re y bajada a Sol1), la armonía que sale de él, y la textura (la m.d. pasa de halo de negras a contracanto); en c. 35 la melodía se sale hacia la cima"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "grados"
+duo = "contrario hacia el clímax: el bajo sube por grados y 3.as mientras el vc repite su bajada; Sol2 tenido bajo la napolitana (oblicuo); 6/4 cadencial y CAP"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: pedal de tónica, la célula y la resolución del Mi♭ en Re"
+inicio = 41
+fin = 44
+tonalidad = "re menor"
+cadencia_final = "PL"
+tension = 2
+armonia = "i i6 | i iv64 | iv64 | PL:I"
+melodia = "cello"
+textura = "pedal de Re en la m.i. (barcarola que se apaga); la m.d., voz interior Si♭–La y Sol–Fa♯ del plagal; el vc, una 8.ª abajo (cuerdas Sol y Do), canta la célula y la frigia Fa3–Mi♭3–Re3 y se queda en Re; el halo baja a Re4–La4 (coda.sin-novedades)"
+dinamica = "p, morendo hasta ppp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de tónica; el vc baja Fa–Mi♭–Re encima: oblicuo"

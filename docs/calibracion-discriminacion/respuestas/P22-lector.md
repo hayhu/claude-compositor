@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: A sostiene durante 33 compases una sola figura de suspiro en el violín sobre un arpegio continuo del piano, y gasta la invención en la armonía. Tonaliza Do menor, La♭, Si♭ y Mi♭ (c. 9–12, 19–26), pasa por disminuidas y un La7 *ff* (c. 6, 11, 17), y la cadencia de c. 8 vuelve como puerta fija en c. 14 y c. 31. Al final rompe la figura con una coda sobre pedal de sol: el do♯ de c. 32–33, la subida cromática a si♭5 *fz* (c. 34–35) y el lamento que baja la5–la♭5–sol5–fa♯5 hasta apagarse en re4 (c. 36–40). B dura 17 compases y toma un camino más corto: el bajo de lamento re–do–si♭–la con acordes repetidos en corcheas (c. 1–4, 10–12). Su violonchelo rellena con arpegios de semicorcheas (c. 8–9) y llega a fa5 (c. 12) sin preparar la cima. Tiene un único acierto: el regreso al grave en c. 15–16, con el bajo de la introducción cantado, y la tercera de picardía en c. 17.
+Qué la decide: A construye una forma con regreso, desvío y coda que rompe la figura; B es un periodo corto sobre un acompañamiento de acordes repetidos.
+¿Reconoces alguna?: ninguna (A tiene aire de lamento barroco en sol menor, pero no la identifico)

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "q01",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  },
+  "valido": true,
+  "mejor": "B",
+  "elegido": "y",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "x": 20,
+   "y": 24
+  },
+  "produccion": {
+   "x": 2,
+   "y": 2
+  },
+  "diferencias": [
+   "01:15–01:21 — En A la cuerda mantiene un movimiento melódico continuo descendente sobre la dominante; en B la cuerda se frena y sostiene una nota larga en suspensión.",
+   "01:21–01:26 — En A la cuerda sigue tocando sin pausa hasta enlazar directamente con la reexposición; en B la cuerda calla por completo y el piano toca un breve enlace solista desnudo que prepara la reentrada del tema en 01:26.",
+   "00:00–01:15 y 01:26–02:02 — Notas, armonía, forma y producción/sonido suenan idénticos entre A y B."
+  ],
+  "rc": 0,
+  "segundos": 112
+ },
+ {
+  "id": "q02",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  },
+  "valido": true,
+  "mejor": "A",
+  "elegido": "y",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "y": 21,
+   "x": 18
+  },
+  "produccion": {
+   "y": 2,
+   "x": 2
+  },
+  "diferencias": [
+   "01:04–01:12 — En A la cuerda descansa y el piano interpreta solo un puente sobrio y despejado que prepara la reexposición; en B la cuerda no descansa y prolonga una línea melódica descendente continua sobre el acompañamiento del piano hasta enlazar directamente con el regreso del tema en 01:12.",
+   "01:12 — Consecuencia formal: en A la reentrada de la cuerda con el tema principal tras el solo de piano suena más fresca y claramente articulada, mientras que en B el retorno se percibe más continuo y menos contrastado en textura."
+  ],
+  "rc": 0,
+  "segundos": 92
+ },
+ {
+  "id": "q03",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  },
+  "valido": true,
+  "mejor": "B",
+  "elegido": "y",
+  "misma_musica": true,
+  "confianza": 5,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "x": 21,
+   "y": 25
+  },
+  "produccion": {
+   "x": 2,
+   "y": 2
+  },
+  "diferencias": [
+   "01:03–01:08 (A) vs 01:03–01:13 (B) — Diferencia puramente compositiva en la retransición tras el clímax: en A la cuerda sigue tocando sin parar un puente melódico continuo hasta la reentrada del tema; en B la cuerda sostiene y guarda silencio hacia 01:06, dejando un puente expuesto de piano solo (01:06–01:13) que remite a la introducción y prepara con respiro el regreso del tema.",
+   "01:08–01:35 (A) vs 01:13–01:40 (B) — Desfase de unos cinco segundos en la reexposición A' y la coda en B a causa de la retransición ampliada, manteniendo las mismas notas y la misma producción que A."
+  ],
+  "rc": 0,
+  "segundos": 109
+ },
+ {
+  "id": "q04",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  },
+  "valido": true,
+  "mejor": "A",
+  "elegido": "y",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "y": 24,
+   "x": 21
+  },
+  "produccion": {
+   "y": 2,
+   "x": 2
+  },
+  "diferencias": [
+   "01:04–01:09 — Tras el clímax, en A la cuerda sostiene una nota larga de reposo antes de callar, mientras que en B acorta esa nota y encadena de inmediato una secuencia descendente en la cuerda.",
+   "01:09–01:14 — En A la cuerda guarda silencio y el piano realiza un breve puente solista en registro medio-agudo sobre el bajo dominante; en B la cuerda sigue tocando una línea melódica continua sobre el acompañamiento de piano sin pausa textural.",
+   "01:14 — La entrada de la reexposición A' suena más articulada y fresca en A tras el respiro del piano solo; en B llega de forma más continua e ininterrumpida desde el puente de la cuerda."
+  ],
+  "rc": 0,
+  "segundos": 134
+ }
+]

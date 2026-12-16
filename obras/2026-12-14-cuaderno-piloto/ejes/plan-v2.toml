@@ -1,0 +1,78 @@
+# Experimento de los ejes de riqueza: v2, eje frase.
+# Validar:  python herramientas/validar_plan.py obras/2026-12-14-cuaderno-piloto/ejes/plan-v2.toml
+# Informe:  docs/investigacion/ejes-de-riqueza.md
+
+[obra]
+titulo = "Ejes de riqueza: v2 (frase)"
+slug = "ejes-v2"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "mi bemol mayor"
+compas = "4/4"
+tempo = 66
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 0.67
+compases_totales = 11                # 0,67 × 66 ÷ 4 = 11,1
+recurso_firma = "La célula de notas repetidas de c10, fragmentada, invertida, disminuida y aumentada"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una romanza tranquila de violín, a media voz"
+narrativa = """
+El tema de c10 con la misma armonía sencilla y la misma fórmula de piano, pero en otra sintaxis:
+una oración de 4 + 7. La presentación es la de c10; la continuación fragmenta la célula y acelera
+hasta la cima; la cadencia se evita (I6) y la célula vuelve a empezar «una vez más», y la cadencia
+llega al fin expandida, con la célula aumentada. Es el eje «frase» del experimento.
+"""
+
+[motivo]
+descripcion = "Notas repetidas: negra y dos corcheas en la misma altura, y una negra o una blanca que salta o cae una 3.ª"
+ritmo = "negra, corchea, corchea, negra (negra)"
+
+[climax]
+compas = 6
+descripcion = "Do6 sobre el IV del c. 6, en mf, al final de la fragmentación"
+
+[[secciones]]
+id = "Presentacion"
+funcion = "presentación de una oración: idea básica (2) + repetición una 3.ª más abajo (2)"
+inicio = 1
+fin = 4
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | V6 | vi | SC:V"
+# bajo: Mi♭ Si♭ | Re Si♭ | Do Sol | Si♭ Re
+melodia = "violin"
+textura = "piano: acordes en negras repetidas (m.d.), bajo en blancas (m.i.): la fórmula de c10"
+dinamica = "p (violín), pp (piano)"
+
+[[secciones]]
+id = "Continuacion"
+funcion = "continuación: fragmentación y aceleración hasta la cima; cadencia evitada (I6) en el c. 8"
+inicio = 5
+fin = 8
+tonalidad = "mi bemol mayor"
+cadencia_final = "-"
+tension = 5
+armonia = "I | IV | Cad64 V7 | I6 (cadencia evitada)"
+# bajo: Mi♭ Si♭ | La♭ Mi♭ | Si♭ Si♭ | Sol Si♭
+melodia = "violin"
+textura = "la misma fórmula"
+dinamica = "regulador hacia la cima (c. 6, mf); p súbito en la cadencia evitada"
+
+[[secciones]]
+id = "Cadencial"
+funcion = "una vez más: expansión cadencial, un acorde por compás, con la célula aumentada"
+inicio = 9
+fin = 11
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "ii65 | V7 | CAP:I"
+# bajo: La♭ La♭ | Si♭ Fa | Mi♭
+melodia = "violin"
+textura = "la misma fórmula"
+dinamica = "regulador a mf y p en la cadencia"

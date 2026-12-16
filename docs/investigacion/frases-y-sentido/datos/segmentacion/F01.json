@@ -1,0 +1,16 @@
+{"fragmento": "F01", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 3, "tiempo": 1, "nivel": "inciso", "razones": ["cambio_material"],
+   "confianza": 2, "explicacion": "Los cc. 1-2 son modelo y progresión (do menor, la bemol); en el c. 3 la línea sube por cromatismo y modula hacia sol: segunda semifrase de la primera frase."},
+  {"compas": 5, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "cambio_material"],
+   "confianza": 3, "explicacion": "El c. 4 cierra en sol mayor (semicadencia, dominante); en el c. 5 empieza material nuevo en p y en registro más agudo."},
+  {"compas": 7, "tiempo": 1, "nivel": "inciso", "razones": ["cambio_material"],
+   "confianza": 2, "explicacion": "Tras el descenso cromático de los cc. 5-6 hacia sol, los cc. 7-8 son el gesto cadencial que vuelve a do menor."},
+  {"compas": 9, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "repeticion"],
+   "confianza": 3, "explicacion": "Cadencia perfecta en do menor en el c. 8; los cc. 9-12 repiten nota a nota los cc. 5-8, ahora en pp (eco)."},
+  {"compas": 11, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion", "cambio_material"],
+   "confianza": 2, "explicacion": "Igual que en el c. 7: empieza el gesto cadencial de dos compases."},
+  {"compas": 13, "tiempo": 1, "nivel": "inciso", "razones": ["cadencia", "nota_larga"],
+   "confianza": 1, "explicacion": "Tras la cadencia del c. 12, el acorde de tónica de cuatro tiempos es un apéndice de cierre más que una unidad nueva."}
+ ],
+ "comentario": "Coral en acordes, un compás por gesto, todos con la misma figura de cierre (corchea con puntillo y semicorchea en el t. 4). Frase de 4 compases en ff que acaba en la dominante, frase de 4 en p que cadencia en la tónica y su repetición literal en pp, con acorde final. Parece el Preludio op. 28 n.º 20 en do menor de Chopin."}

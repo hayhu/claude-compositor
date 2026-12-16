@@ -1,0 +1,21 @@
+== banco-rondo-S5-sin-sala.ly
+   partitura:    salida\banco-rondo-S5-sin-sala\banco-rondo-S5-sin-sala.pdf
+   midi:         salida\banco-rondo-S5-sin-sala\banco-rondo-S5-sin-sala.mid
+   eventos:      salida\banco-rondo-S5-sin-sala\banco-rondo-S5-sin-sala.eventos.tsv
+   audio:        salida\banco-rondo-S5-sin-sala\banco-rondo-S5-sin-sala.mp3
+   interpretado: salida\banco-rondo-S5-sin-sala\banco-rondo-S5-sin-sala.interpretado.mp3
+   sonido:
+   banco-rondo-S5-sin-sala.mp3: GeneralUser-GS, SalamanderGrandPiano, SonatinaSymphonicOrchestra; cambios de arco: 0; notas cortas con inicio adelantado: 944; CC1 quitados: 0; render -22.6 LUFS, pico -4.8 dBTP → ganancia +3.3 dB (-19.3 LUFS, pico -1.5 dBTP)
+   banco-rondo-S5-sin-sala.interpretado.mp3: GeneralUser-GS, SalamanderGrandPiano, SonatinaSymphonicOrchestra; cambios de arco: 0; notas cortas con inicio adelantado: 944; CC1 quitados: 818; render -24.9 LUFS, pico -6.6 dBTP → ganancia +5.1 dB (-19.8 LUFS, pico -1.5 dBTP)
+   interpretación:
+      notas: 2355; frases: 26 (SC1, CAI3, SC2, fin1, fin1, CAP3, SC2, SC1, SC2, SC1, CAP3, SC1, fin1, fin1, fin1, fin1, SC2, SC1, SC1, fin1, fin1, CR1, fin1, fin1, CAP2, CAP4)
+      fronteras por nivel: 6 de frase, 5 de período, 3 de sección, 1 final; elididas: 11
+      perfiles (desde la sección): A1 danza, C cantabile, Des danza, Cad rapsodico, Coda stretta
+      duración: 174.2 s → 175.4 s (×1.007; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.1, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −23 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 43
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 113 notas; final de arco en 184
+      notas colgadas: 0
+

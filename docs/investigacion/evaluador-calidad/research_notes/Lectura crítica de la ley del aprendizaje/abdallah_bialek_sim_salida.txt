@@ -1,0 +1,117 @@
+
+===== alfa = 1.0 (nats) =====
+-- N = 64
+  constante (una nota)                   A=    1.31  sumIC=    29.06  eta= 0.045  A/N=0.0204  PIR(post.media)= 0.140
+  repeticion literal M_DET               A=    7.78  sumIC=    89.00  eta= 0.087  A/N=0.1216  PIR(post.media)= 0.271
+  repeticion literal M_MEL               A=    8.05  sumIC=    98.79  eta= 0.081  A/N=0.1257  PIR(post.media)= 0.194
+  motivo+variaciones (transp.+1 nota)    A=   16.94  sumIC=   141.43  eta= 0.120  A/N=0.2647  PIR(post.media)= 0.112
+  M_MEL con ruido p=0.1                  A=   11.34  sumIC=   115.50  eta= 0.098  A/N=0.1772  PIR(post.media)= 0.160
+  M_MEL con ruido p=0.3                  A=   16.59  sumIC=   139.27  eta= 0.119  A/N=0.2593  PIR(post.media)= 0.110
+  M_MEL con ruido p=0.6                  A=   20.06  sumIC=   153.81  eta= 0.130  A/N=0.3135  PIR(post.media)= 0.076
+  iid uniforme 12                        A=   21.87  sumIC=   158.60  eta= 0.138  A/N=0.3417  PIR(post.media)= 0.076
+-- N = 256
+  constante (una nota)                   A=    1.37  sumIC=    43.71  eta= 0.031  A/N=0.0053  PIR(post.media)= 0.116
+  repeticion literal M_DET               A=    9.93  sumIC=   179.49  eta= 0.055  A/N=0.0388  PIR(post.media)= 0.461
+  repeticion literal M_MEL               A=   11.08  sumIC=   257.91  eta= 0.043  A/N=0.0433  PIR(post.media)= 0.338
+  motivo+variaciones (transp.+1 nota)    A=   42.03  sumIC=   505.39  eta= 0.083  A/N=0.1642  PIR(post.media)= 0.272
+  M_MEL con ruido p=0.1                  A=   25.25  sumIC=   363.27  eta= 0.070  A/N=0.0986  PIR(post.media)= 0.309
+  M_MEL con ruido p=0.3                  A=   44.62  sumIC=   512.51  eta= 0.087  A/N=0.1743  PIR(post.media)= 0.209
+  M_MEL con ruido p=0.6                  A=   61.44  sumIC=   621.71  eta= 0.099  A/N=0.2400  PIR(post.media)= 0.106
+  iid uniforme 12                        A=   70.78  sumIC=   658.81  eta= 0.107  A/N=0.2765  PIR(post.media)= 0.091
+-- N = 1024
+  constante (una nota)                   A=    1.38  sumIC=    58.80  eta= 0.023  A/N=0.0013  PIR(post.media)= 0.053
+  repeticion literal M_DET               A=   10.77  sumIC=   290.88  eta= 0.037  A/N=0.0105  PIR(post.media)= 0.290
+  repeticion literal M_MEL               A=   13.51  sumIC=   726.59  eta= 0.019  A/N=0.0132  PIR(post.media)= 0.301
+  motivo+variaciones (transp.+1 nota)    A=   84.41  sumIC=  1823.25  eta= 0.046  A/N=0.0824  PIR(post.media)= 0.381
+  M_MEL con ruido p=0.1                  A=   58.91  sumIC=  1265.19  eta= 0.047  A/N=0.0575  PIR(post.media)= 0.330
+  M_MEL con ruido p=0.3                  A=  100.69  sumIC=  1935.51  eta= 0.052  A/N=0.0983  PIR(post.media)= 0.234
+  M_MEL con ruido p=0.6                  A=  137.61  sumIC=  2457.58  eta= 0.056  A/N=0.1344  PIR(post.media)= 0.087
+  iid uniforme 12                        A=  153.09  sumIC=  2627.18  eta= 0.058  A/N=0.1495  PIR(post.media)= 0.045
+-- N = 4096
+  constante (una nota)                   A=    1.39  sumIC=    74.01  eta= 0.019  A/N=0.0003  PIR(post.media)= 0.018
+  repeticion literal M_DET               A=   11.01  sumIC=   409.96  eta= 0.027  A/N=0.0027  PIR(post.media)= 0.113
+  repeticion literal M_MEL               A=   15.69  sumIC=  2396.49  eta= 0.007  A/N=0.0038  PIR(post.media)= 0.238
+  motivo+variaciones (transp.+1 nota)    A=  144.25  sumIC=  6909.99  eta= 0.021  A/N=0.0352  PIR(post.media)= 0.422
+  M_MEL con ruido p=0.1                  A=  114.60  sumIC=  4749.63  eta= 0.024  A/N=0.0280  PIR(post.media)= 0.311
+  M_MEL con ruido p=0.3                  A=  180.14  sumIC=  7515.37  eta= 0.024  A/N=0.0440  PIR(post.media)= 0.230
+  M_MEL con ruido p=0.6                  A=  225.62  sumIC=  9617.75  eta= 0.023  A/N=0.0551  PIR(post.media)= 0.063
+  iid uniforme 12                        A=  243.79  sumIC= 10343.02  eta= 0.024  A/N=0.0595  PIR(post.media)= 0.014
+
+===== alfa = 0.1 (nats) =====
+-- N = 64
+  constante (una nota)                   A=    1.92  sumIC=     6.90  eta= 0.279  A/N=0.0301  PIR(post.media)= 0.073
+  repeticion literal M_DET               A=   14.93  sumIC=    37.02  eta= 0.403  A/N=0.2333  PIR(post.media)= 0.370
+  repeticion literal M_MEL               A=   17.34  sumIC=    63.58  eta= 0.273  A/N=0.2709  PIR(post.media)= 0.323
+  motivo+variaciones (transp.+1 nota)    A=   58.16  sumIC=   141.47  eta= 0.411  A/N=0.9087  PIR(post.media)= 0.463
+  M_MEL con ruido p=0.1                  A=   33.38  sumIC=    94.75  eta= 0.352  A/N=0.5215  PIR(post.media)= 0.376
+  M_MEL con ruido p=0.3                  A=   58.28  sumIC=   141.62  eta= 0.412  A/N=0.9106  PIR(post.media)= 0.422
+  M_MEL con ruido p=0.6                  A=   82.20  sumIC=   180.16  eta= 0.456  A/N=1.2844  PIR(post.media)= 0.422
+  iid uniforme 12                        A=   90.36  sumIC=   189.39  eta= 0.477  A/N=1.4119  PIR(post.media)= 0.469
+-- N = 256
+  constante (una nota)                   A=    1.93  sumIC=     8.43  eta= 0.229  A/N=0.0075  PIR(post.media)= 0.026
+  repeticion literal M_DET               A=   15.33  sumIC=    49.21  eta= 0.312  A/N=0.0599  PIR(post.media)= 0.160
+  repeticion literal M_MEL               A=   19.67  sumIC=   172.74  eta= 0.114  A/N=0.0768  PIR(post.media)= 0.255
+  motivo+variaciones (transp.+1 nota)    A=  125.48  sumIC=   504.07  eta= 0.249  A/N=0.4902  PIR(post.media)= 0.478
+  M_MEL con ruido p=0.1                  A=   76.55  sumIC=   324.19  eta= 0.236  A/N=0.2990  PIR(post.media)= 0.361
+  M_MEL con ruido p=0.3                  A=  152.56  sumIC=   553.26  eta= 0.276  A/N=0.5960  PIR(post.media)= 0.348
+  M_MEL con ruido p=0.6                  A=  215.68  sumIC=   719.69  eta= 0.300  A/N=0.8425  PIR(post.media)= 0.252
+  iid uniforme 12                        A=  244.62  sumIC=   777.98  eta= 0.314  A/N=0.9556  PIR(post.media)= 0.227
+-- N = 1024
+  constante (una nota)                   A=    1.93  sumIC=     9.96  eta= 0.194  A/N=0.0019  PIR(post.media)= 0.008
+  repeticion literal M_DET               A=   15.43  sumIC=    61.40  eta= 0.251  A/N=0.0151  PIR(post.media)= 0.054
+  repeticion literal M_MEL               A=   21.81  sumIC=   581.30  eta= 0.038  A/N=0.0213  PIR(post.media)= 0.216
+  motivo+variaciones (transp.+1 nota)    A=  221.44  sumIC=  1831.56  eta= 0.121  A/N=0.2163  PIR(post.media)= 0.460
+  M_MEL con ruido p=0.1                  A=  176.79  sumIC=  1249.86  eta= 0.141  A/N=0.1726  PIR(post.media)= 0.330
+  M_MEL con ruido p=0.3                  A=  278.62  sumIC=  2007.95  eta= 0.139  A/N=0.2721  PIR(post.media)= 0.277
+  M_MEL con ruido p=0.6                  A=  361.70  sumIC=  2618.24  eta= 0.138  A/N=0.3532  PIR(post.media)= 0.109
+  iid uniforme 12                        A=  389.74  sumIC=  2820.89  eta= 0.138  A/N=0.3806  PIR(post.media)= 0.060
+-- N = 4096
+  constante (una nota)                   A=    1.93  sumIC=    11.49  eta= 0.168  A/N=0.0005  PIR(post.media)= 0.002
+  repeticion literal M_DET               A=   15.46  sumIC=    73.60  eta= 0.210  A/N=0.0038  PIR(post.media)= 0.017
+  repeticion literal M_MEL               A=   23.91  sumIC=  2187.60  eta= 0.011  A/N=0.0058  PIR(post.media)= 0.201
+  motivo+variaciones (transp.+1 nota)    A=  314.11  sumIC=  6892.92  eta= 0.046  A/N=0.0767  PIR(post.media)= 0.448
+  M_MEL con ruido p=0.1                  A=  282.45  sumIC=  4735.89  eta= 0.060  A/N=0.0690  PIR(post.media)= 0.312
+  M_MEL con ruido p=0.3                  A=  407.61  sumIC=  7631.29  eta= 0.053  A/N=0.0995  PIR(post.media)= 0.241
+  M_MEL con ruido p=0.6                  A=  468.99  sumIC=  9832.46  eta= 0.048  A/N=0.1145  PIR(post.media)= 0.063
+  iid uniforme 12                        A=  488.23  sumIC= 10556.48  eta= 0.046  A/N=0.1192  PIR(post.media)= 0.014
+
+===== Monte Carlo bajo el propio prior (modelo bien especificado) =====
+alfa=1.0 N=64: E[A]=  20.38+-0.04  E[KL(post_N||prior)]=  20.24+-0.05  corr(A,KLfin)=-0.835
+alfa=1.0 N=256: E[A]=  58.44+-0.10  E[KL(post_N||prior)]=  58.79+-0.12  corr(A,KLfin)=-0.850
+alfa=1.0 N=1024: E[A]= 124.30+-0.17  E[KL(post_N||prior)]= 124.22+-0.18  corr(A,KLfin)=-0.838
+alfa=0.1 N=64: E[A]=  40.32+-0.43  E[KL(post_N||prior)]=  40.47+-0.34  corr(A,KLfin)=0.977
+alfa=0.1 N=256: E[A]=  76.92+-0.69  E[KL(post_N||prior)]=  77.06+-0.54  corr(A,KLfin)=0.974
+alfa=0.1 N=1024: E[A]= 121.12+-0.89  E[KL(post_N||prior)]= 121.38+-0.69  corr(A,KLfin)=0.974
+
+===== Pendiente dA/dlnN, iid uniforme, alfa=1 =====
+N 1024->4096: A 153.1 -> 243.9; pendiente = 65.4 (teorica 66)
+N 4096->16384: A 243.7 -> 335.1; pendiente = 65.9 (teorica 66)
+Traceback (most recent call last):
+  File "<scratchpad>\scripts\kl_total.py", line 3, in <module>
+    from sb_lib import recorrer, kl_final, familia, variaciones, M_DET, M_MEL, K
+  File "C:\Users/<usuario>/AppData/Local/Temp/claude/s/065682800099/scratchpad/scripts\sb_lib.py", line 49
+    for alfa in (1.0, 0.1):
+                           ^
+IndentationError: expected an indented block after 'for' statement on line 49
+alfa=1.0
+  N=  256 constante     A(suma de KL por paso)=    1.37   KL(post_N||prior)=   32.96
+  N=  256 rep. M_DET    A(suma de KL por paso)=    9.93   KL(post_N||prior)=  104.91
+  N=  256 rep. M_MEL    A(suma de KL por paso)=   11.08   KL(post_N||prior)=   78.14
+  N=  256 variaciones   A(suma de KL por paso)=   41.90   KL(post_N||prior)=   67.32
+  N=  256 iid uniforme  A(suma de KL por paso)=   70.46   KL(post_N||prior)=   44.17
+  N= 4096 constante     A(suma de KL por paso)=    1.39   KL(post_N||prior)=   63.02
+  N= 4096 rep. M_DET    A(suma de KL por paso)=   11.01   KL(post_N||prior)=  322.97
+  N= 4096 rep. M_MEL    A(suma de KL por paso)=   15.69   KL(post_N||prior)=  214.78
+  N= 4096 variaciones   A(suma de KL por paso)=  143.38   KL(post_N||prior)=  232.31
+  N= 4096 iid uniforme  A(suma de KL por paso)=  243.77   KL(post_N||prior)=  171.40
+alfa=0.1
+  N=  256 constante     A(suma de KL por paso)=    1.93   KL(post_N||prior)=    7.33
+  N=  256 rep. M_DET    A(suma de KL por paso)=   15.33   KL(post_N||prior)=   40.45
+  N=  256 rep. M_MEL    A(suma de KL por paso)=   19.67   KL(post_N||prior)=   33.67
+  N=  256 variaciones   A(suma de KL por paso)=  126.06   KL(post_N||prior)=  102.34
+  N=  256 iid uniforme  A(suma de KL por paso)=  245.08   KL(post_N||prior)=  165.39
+  N= 4096 constante     A(suma de KL por paso)=    1.93   KL(post_N||prior)=   10.39
+  N= 4096 rep. M_DET    A(suma de KL por paso)=   15.46   KL(post_N||prior)=   64.80
+  N= 4096 rep. M_MEL    A(suma de KL por paso)=   23.91   KL(post_N||prior)=   52.24
+  N= 4096 variaciones   A(suma de KL por paso)=  315.31   KL(post_N||prior)=  258.78
+  N= 4096 iid uniforme  A(suma de KL por paso)=  488.19   KL(post_N||prior)=  378.51

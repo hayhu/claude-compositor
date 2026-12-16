@@ -1,0 +1,4 @@
+Mejor: B
+Confianza: 4
+Por qué: En B el bajo es una línea que cambia cada dos tiempos y encadena la armonía por quintas (c. 3–4: A2–D3–C3–G2–C3, que da la–re–sol–do; c. 6–7: A2–F#2–B2, luego G2–A2–B2 hasta la semicadencia), mientras que en A el bajo se queda clavado (E3 6 en el c. 4, E3/D#3 bajo un acorde fijo en el c. 3) y la mano derecha mantiene acordes de seis tiempos. La armonía de B acompaña lo que dice la melodía: el C6 del c. 3 cae sobre [E4 C5] y el G#5 del c. 4 sobre un mi mayor (G#4 sobre E3); en A ese mismo G#5 choca con el G4 del acorde y las corcheas del c. 3 (A–B–C6) suenan seis tiempos contra [D#4 F#4]. A tiene además giros raros en el bajo (A#3 bajo [E4 F#4] en el c. 7, el salto E3–A2–B3 del c. 6), y B solo tiene un roce, el D4 natural contra el D#5 de la melodía al final del c. 7.
+¿Reconoces alguna?: ninguna

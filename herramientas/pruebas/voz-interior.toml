@@ -1,0 +1,16 @@
+# Plan de voz-interior.ly (control de [piano sin voz interior], analisis_voz_interior.py): solo lo que usa el analizador.
+[obra]
+titulo = "voz-interior"
+tonalidad = "do mayor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 16
+estilo = "romantico"
+caracter = "romanza"
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 16
+melodia = "violin"

@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: Hasta c. 42 las dos versiones son la misma música; la diferencia está en lo que hace el piano después. En B el piano trabaja como socio: la mano izquierda imita la célula del violonchelo (c. 51–52), pone un contracanto que suspira encima del tema lento (c. 59–68, do6–si5, si5–sol♯5…) y, en la retransición, se reparte la célula do–re♯–mi entre las dos manos y el violonchelo (c. 83–88). La espera queda hecha con el material del tema, mientras que A rellena c. 87–90 con cuatro compases de acordes [si5 mi6] repetidos. En la coda, B pasa la melodía en La mayor a las octavas graves del piano, bajo el arpegio del violonchelo (c. 110–117: el portador cambia de capa), mientras que A repite la disposición de c. 73–78. A conserva dos virtudes: una bajada más cantada en el clímax (fa5–mi5–re5–do5–si4 sobre fa → fa♯ → mi, c. 95–100) y una peroración cantabile del violonchelo (c. 119–123).
+Qué la decide: la retransición de B, hecha con la célula del tema pasada entre las voces (c. 83–88), frente al pedal de acordes repetidos de A (c. 87–90), y el piano de B, que es socio y no solo acompañante.
+¿Reconoces alguna?: ninguna

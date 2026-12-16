@@ -1,0 +1,25 @@
+entrenamiento
+  miembros_por_compas            M=0.240 P=0.160 M>P=22 M<P= 3 p=0.0000
+  miembros_simetricos            M=0.250 P=0.000 M>P=11 M<P= 2 p=0.0054
+  miembro_medio_compases         M=3.500 P=5.375 M>P= 3 M<P=23 p=0.0000
+  cadencia_en_fuerte             M=0.625 P=0.600 M>P=11 M<P= 7 p=0.1617
+  cadencia_fuerte_o_apoyatura    M=1.000 P=0.750 M>P=10 M<P= 7 p=0.1172
+  semicadencia_en_4_o_6          M=0.000 P=0.000 M>P= 7 M<P= 7 p=0.2726
+  reposos_por_compas             M=0.938 P=1.438 M>P=12 M<P=16 p=0.0627
+validacion
+  miembros_por_compas            M=0.312 P=0.125 M>P= 8 M<P= 0 p=0.0078
+  miembros_simetricos            M=0.167 P=0.000 M>P= 3 M<P= 1 p=0.4983
+  miembro_medio_compases         M=2.300 P=8.250 M>P= 0 M<P= 8 p=0.0078
+  cadencia_en_fuerte             M=0.733 P=0.000 M>P= 4 M<P= 2 p=0.1873
+  cadencia_fuerte_o_apoyatura    M=0.833 P=0.667 M>P= 4 M<P= 3 p=0.4181
+  semicadencia_en_4_o_6          M=0.000 P=0.000 M>P= 0 M<P= 2 p=0.4998
+  reposos_por_compas             M=1.000 P=1.375 M>P= 4 M<P= 5 p=0.2726
+todos
+  miembros_por_compas            M=0.250 P=0.141 M>P=30 M<P= 3 p=0.0000
+  miembros_simetricos            M=0.167 P=0.000 M>P=14 M<P= 3 p=0.0025
+  miembro_medio_compases         M=3.267 P=6.708 M>P= 3 M<P=31 p=0.0000
+  cadencia_en_fuerte             M=0.667 P=0.550 M>P=15 M<P= 9 p=0.0419
+  cadencia_fuerte_o_apoyatura    M=0.917 P=0.708 M>P=14 M<P=10 p=0.0707
+  semicadencia_en_4_o_6          M=0.000 P=0.000 M>P= 7 M<P= 9 p=0.0951
+  reposos_por_compas             M=0.942 P=1.406 M>P=16 M<P=21 p=0.0251
+nuestras: {'miembros_por_compas': 0.229, 'miembros_simetricos': 0.0, 'miembro_medio_compases': 4.042, 'cadencia_en_fuerte': 0.625, 'cadencia_fuerte_o_apoyatura': 0.784, 'semicadencia_en_4_o_6': 0.118, 'reposos_por_compas': 1.219}

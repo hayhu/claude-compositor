@@ -1,0 +1,11 @@
+{
+ "id": "brahms-op39-15",
+ "caracter": "pieza breve para piano solo, movimiento moderado",
+ "compases_cambiados": [
+  "28",
+  "29",
+  "30"
+ ],
+ "cambios": "Cambios: c. 28: el compás ya no repite literalmente el c. 27. Pasa a Re♭ (IV) y luego a Si♭m7 (ii7), con el bajo Db2 → Bb2. La melodía termina en G5, que funciona como sensible hacia el Ab5 del c. 29 y elimina el salto Eb5 → Ab5. c. 29: la cadencia débil (bajo C2–Eb2 y un acorde de Eb7 casi sin raíz) se sustituye por una cadencia completa sobre un pedal de Eb2: I6/4 cadencial → V7 → V7 con Bb2 en el bajo. Además, la voz interior deja de duplicar el Db4 de la mano izquierda, y la séptima Db4 resuelve en el C4 del c. 30. c. 30: el bajo baja a Ab1 y adopta la textura de acompañamiento de la sección A. Así la llegada a la tónica que cierra el A' suena firme y con peso antes de que vuelva la sección B.",
+ "intento": 1
+}

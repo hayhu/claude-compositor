@@ -1,0 +1,248 @@
+# Plan de «Campanas en la nieve», gavota con musette (examen, neoclasico, m29). Método 2.4 con P1–P5.
+# Validar:  python herramientas/validar_plan.py examen/obras/m29/neoclasico/plan.toml
+#
+# Cuentas del plan (F3):
+#   materiales (forma.materiales): a (la gavota, con su célula de campana: dos notas repetidas y el salto de 8.ª),
+#     b (la musette: corcheas ligadas sobre el bordón). La retransición liquida la célula de a; nada queda sin volver.
+#   material ya oído (forma.vuelve): a′ dentro de la gavota (c. 9–16, 8), la musette repetida en el piano (c. 21–22,
+#     2), la retransición con la célula (c. 25–26, 2), A′ (c. 27–34, 8): 20 de 34, ~60 %.
+#   el tema entero: A (con su repetición escrita) y A′ abreviado (forma.tema-veces).
+#   regresos que menguan (forma.regresos-menguan): A 16, A′ 8.
+#   asimetría (forma.asimetria): A cuadrado (primera exposición, 8 + 8); la musette, 4 + 4 + 2 (la RT es la unidad
+#     irregular); A′, 4 + 4 con la cadencia torcida y el plagal dentro del 8.
+#   densidad (rep.densidad): la unidad de 4 c. del tema suena idéntica en todas las capas 2 veces (c. 1–4 y 9–12);
+#     en A′ cambia el bajo.
+#   clímax: c. 23 de 34 (68 %), al final de la musette, textural (clim.tipo: el último fue armónico, la napolitana del
+#     Nocturno). Cad64: ninguno (cad.formula); cadencias torcidas: 2 de 6 (c. 16 y c. 33; cad.neo-torcida).
+
+[obra]
+titulo = "Campanas en la nieve"
+slug = "neoclasico"
+plantilla = "violin-piano"
+estilo = "neoclasico"
+caracter = "gavota"
+tonalidad = "re mayor"
+compas = "4/4"
+tempo = 104                          # encargo; tempo.techo; sin rubato (tempo.neo-sin-rubato): rit. solo en c. 33–34
+unidad_tempo = "4"
+anacrusa = true
+duracion_min = 1.33
+compases_totales = 34                # 1,33 × 104 ÷ 4 ≈ 34,6 (forma.compases); encargo 32–36
+recurso_firma = "iv–I plagal prestado en el final: el Si♭ de sol menor bajo la tónica del violín (c. 33–34)"
+modo = "autonomo"
+version_metodo = 2                   # proc.version (método 2.4, con P1–P5 de references/concepcion.md)
+
+[concepto]
+imagen = "Campanas lejanas en la nieve"
+narrativa = """
+La gavota entra con su célula de campana (dos notas repetidas que saltan a la octava) y baja por grados; en el
+c. 6 una nota se apaga medio tono (Si♭ en el bajo, Fa♮ en el violín), como una campana que la nieve desafina, y la
+frase se repone en la dominante. La repetición escrita es un eco en p que tuerce la cadencia: ♭II7 en lugar de V.
+La musette, en sol mayor, pone el bordón Sol–Re y una melodía de corcheas ligadas; el piano la retoma mientras el
+violín hace de gaita en sus cuerdas al aire, y el violín responde subiendo hasta la cima de la obra, con el bajo que
+se hunde debajo. Una campana de Si♭ abre la retransición, que liquida la célula; la gavota vuelve corta sobre un
+bajo nuevo que sube, se tuerce otra vez y se apaga en el plagal de sol menor.
+"""
+promesa = "El Si♭ (♭6̂) del c. 6 (bajo Si♭–La, violín Fa♮–Mi): vuelve en el c. 14, como nota equivocada en la musette (c. 22), como campana que abre la retransición (c. 25) y en el iv del plagal final (c. 33), que la resuelve (tema.promesa)"
+linea_fondo = "La5 prolongado en la presentación de la gavota (la5–sol5–fa♯5–mi5 baja por grados en las blancas); la cima del tema, Si5 en el c. 4; la de la obra, Mi6, guardada para el c. 23 (mel.cima)"
+
+[motivo]
+descripcion = "La campana: dos negras repetidas en anacrusa y el salto de 8.ª a una blanca en el tiempo fuerte (la4 la4 | la5), que baja por grados; la cabeza se reconoce por el ritmo (mel.motivo). En la continuación se fragmenta a medio compás y se acelera a corcheas (si4 si4 si5, la4 la4 la5)"
+ritmo = "negra negra | blanca negra negra"
+
+[climax]
+compas = 23                          # clim.sitio: final de B (lo lírico); 68 %
+descripcion = "Clímax textural (clim.tipo): el violín sube en corcheas desde la musette de sus cuerdas al aire hasta Mi6 (9.ª de V9) mientras el bajo se hunde Sol2–Do2–Re2–Sol1 en 8.as (cuña, P4); la m.d. pasa a acordes abiertos de tres voces bajo el violín; predominante alargado (ii65 de dos tiempos); la figura de corcheas de la musette sigue en la cima (clim.caracter)"
+
+[[secciones]]
+id = "A"
+funcion = "gavota: período de 8 + 8, cuadrado (forma.exposicion-cuadrada); a′ es la repetición escrita: el mismo bloque en todas las capas (c. 9–14 = c. 1–6) con un cambio, la cadencia torcida (rep.inmediata, cad.neo-torcida)"
+inicio = 0
+fin = 16
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "V | I V6 IV6 IV7 | V % V65 V43 | V65 V | I6 IV | I IV | bVI V | ii6 V | SC:V | I V6 IV6 IV7 | V % V65 V43 | V65 V | I6 IV | I IV | bVI V | ii6 bII7 | CAP:I"
+melodia = "violin"
+textura = "violín détaché corto (picados y tenutos); piano seco a dos voces: m.i. en negras y blancas (el bajo como línea) y, en la m.d., una voz interior propia en el registro medio (Si3–Fa♯4) que se mueve cuando el violín tiene la blanca y se queda cuando el violín anda (piano.socio, P1); en la cadencia torcida, la voz interior en 3.as cromáticas (si/re → si♭/re♭ → la/re)"
+dinamica = "mf; la repetición, eco en p (terrazas); sin reguladores"
+
+[secciones.bajo]
+salida = "re3"
+meta = "re2"
+grave = "re2"
+tipo = "mixto"
+duo = "10.as con el violín en el c. 1 (re–do♯–si bajo la5–sol5–fa♯5); oblicuo bajo las blancas del violín; el bajo sube cuando la melodía baja en c. 4–5 (fa♯–sol, re–sol); el tetracordo si♭–la del c. 6 bajo fa♮–mi; a′ repite el bajo y cambia solo la llegada: sol–mi♭–re (c. 15–16) en 10.as con el violín"
+
+[[secciones]]
+id = "B1"
+funcion = "musette en sol mayor (la subdominante), con su propio pie: corcheas ligadas sobre el bordón (forma.b-pie-rapido); primera frase de 4 c., canta el violín"
+inicio = 17
+fin = 20
+tonalidad = "sol mayor"
+cadencia_final = "-"
+tension = 4
+armonia = "I IV64 | IV64 I | IV64 V7/IV | I"
+melodia = "violin"
+textura = "bordón Sol2–Re3 tenido en la m.i. (bajo.neo-bordon), la única pedal de la obra; m.d. en díadas tenidas que alternan I y IV64 sobre el bordón (Chaikovski op. 39/16) y tocan el Fa♮ del I con 7.ª menor (la nota «equivocada», mixolidia, en la voz interior); al cerrar, una voz suelta Re–Do–Re; violín en corcheas ligadas (portato)"
+dinamica = "p dolce"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol2"
+grave = "sol2"
+tipo = "pedal"
+duo = "bordón (pedal) Sol2–Re3 en c. 17–20 bajo la melodía en corcheas (oblicuo); se mueve la voz interior (bajo.quietud)"
+
+[[secciones]]
+id = "B2"
+funcion = "la musette, otra vez, en diálogo por miembros (P2): canta el piano (c. 21–22) y el violín, que hacía la gaita en sus cuerdas al aire, responde subiendo hasta la cima de la obra (c. 23, clímax)"
+inicio = 21
+fin = 24
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 8
+armonia = "I IV64 | IV64 % i I | ii65 V9 | CAP:I"
+melodia = "piano"
+textura = "el piano canta la frase de la musette en la m.d. (con el Si♭ que se corrige a Si); el violín, gaita en dobles cuerdas Sol3–Re4 (al aire; Sol3–Mi4 bajo el IV64) en negras; el bordón sigue en la m.i. hasta el c. 22; en el c. 23 el violín sube en corcheas a Mi6 sobre acordes abiertos de tres voces de la m.d. y el bajo en 8.as que baja Do2–Re2–Sol1 (cuña, P4); la figura de corcheas sigue en la cima"
+dinamica = "mp en la gaita; crescendo en c. 22; f en el c. 23 (la única f de la obra)"
+sorpresa = "El Si♭ que la melodía del piano toca en el c. 22 (sol menor sobre el bordón de sol mayor) y corrige medio tono enseguida: la campana desafinada de la promesa, en la musette (arm.neo-desvio)"
+
+[secciones.bajo]
+salida = "sol2"
+meta = "sol1"
+grave = "sol1"
+tipo = "mixto"
+duo = "bordón Sol2–Re3 en c. 21–22 bajo el canto del piano; en c. 23–24 la cuña: el bajo en 8.as baja Do2–Re2–Sol1 mientras el violín sube a Mi6 (contrario)"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición (forma.retransicion): la campana de Si♭ (♭VI de re) y la dominante; la célula de la gavota, liquidada en tres eslabones (re4 re4 | re5, mi4 mi4 | mi5, y el tercero roto: la4 la4 que ya es la anacrusa de A′)"
+inicio = 25
+fin = 26
+tonalidad = "re mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "bVI V | SC:V V7"
+melodia = "violin"
+textura = "el acorde de Si♭ tenido en la m.d. con el Si♭ grave en 8.as (la campana) y su vecino de medio tono, La (♭VI–V, el desvío por semitono); la m.d. en blancas por debajo del violín; la m.i. queda en La1 (pedal de dominante breve)"
+dinamica = "p súbito; mf en la anacrusa de A′"
+
+[secciones.bajo]
+salida = "sib1"
+meta = "la1"
+grave = "la1"
+tipo = "pedal"
+duo = "Si♭1–La1 por semitono bajo la célula que sube re–mi–la (contrario); después, pedal de La bajo la liquidación"
+
+[[secciones]]
+id = "A2"
+funcion = "gavota abreviada (forma.regresos-menguan): melodía de a literal en c. 27–31 (rep.regreso-literal) sobre un dúo nuevo (P5, rep.regreso, bajo.regreso); la cadencia se tuerce otra vez (♭II7) y el plagal iv–I cierra (recurso firma, forma.final)"
+inicio = 27
+fin = 34
+tonalidad = "re mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I6 IV7 | V IV6 | V65 I | I6 IV | I6 ii | ii6 bII7 | CAP:I iv | PL:I"
+melodia = "violin"
+textura = "violín como en A; piano: el bajo nuevo en blancas que sube por grados (Fa♯2–Sol3) y una voz interior rehecha, no copiada (P5); la cadencia torcida en 3.as cromáticas, como en a′; el plagal con el Si♭ en la voz interior (La–Si♭–La)"
+dinamica = "mf; p en la cadencia (c. 33); rit. solo en c. 33–34 (tempo.neo-sin-rubato)"
+sorpresa = "La segunda cadencia torcida (c. 32–33) y, después de la tónica, el iv prestado (sol menor) que la apaga (recurso firma)"
+cambia = "debajo de la melodía literal (c. 27–31): el bajo (sube por grados donde en A bajaba; la armonía cambia porque cambia el bajo: I6, IV7, V, IV6, V65, I, I6, IV) y la voz interior; el final: la cadencia torcida y el plagal"
+
+[secciones.bajo]
+salida = "fa#2"
+meta = "re2"
+grave = "re2"
+tipo = "grados"
+duo = "contrario con la melodía en c. 27–30 (el bajo sube Fa♯2–Sol2–La2–Si2–Do♯3–Re3–Fa♯3–Sol3 mientras las blancas del violín bajan la5–mi5–sol5–re5): cada nota estructural del violín consonante con el bajo nuevo o 7.ª preparada (sol5 sobre Do♯3, c. 29); después baja a la llegada torcida sol–mi♭–re y al plagal sol–re"
+
+[[licencias]]
+compas = 6
+regla = "arm.sensible (la sensible del tema baja)"
+aviso = "[sensible]"
+justificacion = "V–ii6 dentro de la frase: el Do♯5 del violín es el paso de la línea que baja (mi5–do♯5 | si4) hacia la semicadencia, no una sensible que resuelva; la tónica no llega ahí"
+
+[[licencias]]
+compas = 7
+regla = "arm.sensible (la sensible del tema baja)"
+aviso = "[sensible]"
+justificacion = "V–ii6 dentro de la frase: el Do♯5 del violín es el paso de la línea que baja (mi5–do♯5 | si4) hacia la semicadencia, no una sensible que resuelva; la tónica no llega ahí"
+
+[[licencias]]
+compas = 14
+regla = "arm.sensible (la sensible del tema baja)"
+aviso = "[sensible]"
+justificacion = "V–ii6 dentro de la frase: el Do♯5 del violín es el paso de la línea que baja (mi5–do♯5 | si4) hacia la semicadencia, no una sensible que resuelva; la tónica no llega ahí"
+
+[[licencias]]
+compas = 15
+regla = "arm.sensible (la sensible del tema baja)"
+aviso = "[sensible]"
+justificacion = "V–ii6 dentro de la frase: el Do♯5 del violín es el paso de la línea que baja (mi5–do♯5 | si4) hacia la semicadencia, no una sensible que resuelva; la tónica no llega ahí"
+
+[[licencias]]
+compas = 15
+regla = "cad.neo-torcida"
+aviso = "[séptima]"
+justificacion = "la cadencia torcida ♭II7–I (neoclasico.md §2; Satie, Tyrolienne turque, c. 19–20 y 60–61): la 7.ª Re♭ del ♭II7 sube medio tono a la tónica, la nota equivocada que se corrige; al cerrar la gavota y la obra, 2 de 6 cadencias"
+
+[[licencias]]
+compas = 16
+regla = "cad.neo-torcida"
+aviso = "[séptima]"
+justificacion = "la cadencia torcida ♭II7–I (neoclasico.md §2; Satie, Tyrolienne turque, c. 19–20 y 60–61): la 7.ª Re♭ del ♭II7 sube medio tono a la tónica, la nota equivocada que se corrige; al cerrar la gavota y la obra, 2 de 6 cadencias"
+
+[[licencias]]
+compas = 32
+regla = "cad.neo-torcida"
+aviso = "[séptima]"
+justificacion = "la cadencia torcida ♭II7–I (neoclasico.md §2; Satie, Tyrolienne turque, c. 19–20 y 60–61): la 7.ª Re♭ del ♭II7 sube medio tono a la tónica, la nota equivocada que se corrige; al cerrar la gavota y la obra, 2 de 6 cadencias"
+
+[[licencias]]
+compas = 33
+regla = "cad.neo-torcida"
+aviso = "[séptima]"
+justificacion = "la cadencia torcida ♭II7–I (neoclasico.md §2; Satie, Tyrolienne turque, c. 19–20 y 60–61): la 7.ª Re♭ del ♭II7 sube medio tono a la tónica, la nota equivocada que se corrige; al cerrar la gavota y la obra, 2 de 6 cadencias"
+
+[[licencias]]
+compas = 21
+regla = "rep.proporciones"
+aviso = "[reexposición nueva]"
+justificacion = "forma de danza con trío (gavota–musette–gavota): el tramo del 60–80 % es la segunda frase de la musette, con el clímax del plan (c. 23), y la retransición. La musette vuelve en c. 21–22 en el piano (P2, diálogo por miembros) mientras el violín hace la gaita, que el analizador lee como melodía; la retransición es la célula de la gavota, liquidada"
+
+[[licencias]]
+compas = 22
+regla = "rep.proporciones"
+aviso = "[reexposición nueva]"
+justificacion = "forma de danza con trío (gavota–musette–gavota): el tramo del 60–80 % es la segunda frase de la musette, con el clímax del plan (c. 23), y la retransición. La musette vuelve en c. 21–22 en el piano (P2, diálogo por miembros) mientras el violín hace la gaita, que el analizador lee como melodía; la retransición es la célula de la gavota, liquidada"
+
+[[licencias]]
+compas = 23
+regla = "rep.proporciones"
+aviso = "[reexposición nueva]"
+justificacion = "forma de danza con trío (gavota–musette–gavota): el tramo del 60–80 % es la segunda frase de la musette, con el clímax del plan (c. 23), y la retransición. La musette vuelve en c. 21–22 en el piano (P2, diálogo por miembros) mientras el violín hace la gaita, que el analizador lee como melodía; la retransición es la célula de la gavota, liquidada"
+
+[[licencias]]
+compas = 24
+regla = "rep.proporciones"
+aviso = "[reexposición nueva]"
+justificacion = "forma de danza con trío (gavota–musette–gavota): el tramo del 60–80 % es la segunda frase de la musette, con el clímax del plan (c. 23), y la retransición. La musette vuelve en c. 21–22 en el piano (P2, diálogo por miembros) mientras el violín hace la gaita, que el analizador lee como melodía; la retransición es la célula de la gavota, liquidada"
+
+[[licencias]]
+compas = 25
+regla = "rep.proporciones"
+aviso = "[reexposición nueva]"
+justificacion = "forma de danza con trío (gavota–musette–gavota): el tramo del 60–80 % es la segunda frase de la musette, con el clímax del plan (c. 23), y la retransición. La musette vuelve en c. 21–22 en el piano (P2, diálogo por miembros) mientras el violín hace la gaita, que el analizador lee como melodía; la retransición es la célula de la gavota, liquidada"
+
+[[licencias]]
+compas = 26
+regla = "rep.proporciones"
+aviso = "[reexposición nueva]"
+justificacion = "forma de danza con trío (gavota–musette–gavota): el tramo del 60–80 % es la segunda frase de la musette, con el clímax del plan (c. 23), y la retransición. La musette vuelve en c. 21–22 en el piano (P2, diálogo por miembros) mientras el violín hace la gaita, que el analizador lee como melodía; la retransición es la célula de la gavota, liquidada"
+
+[[licencias]]
+compas = 27
+regla = "rep.proporciones"
+aviso = "[reexposición nueva]"
+justificacion = "forma de danza con trío (gavota–musette–gavota): el tramo del 60–80 % es la segunda frase de la musette, con el clímax del plan (c. 23), y la retransición. La musette vuelve en c. 21–22 en el piano (P2, diálogo por miembros) mientras el violín hace la gaita, que el analizador lee como melodía; la retransición es la célula de la gavota, liquidada"

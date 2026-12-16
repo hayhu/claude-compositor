@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: El clímax de B es una gesta de verdad: en los c. 11-13 la línea sube cromáticamente (E5 → Eb5 → F5) mientras la armonía se desvía hacia el Eb napolitano, sostiene F5 y Eb5 en el c. 13 y, con el piano callado, cae dos octavas en arpegio hasta C#3, de modo que la cadencia del c. 14 llega ya en el registro grave y conecta con naturalidad con la coda grave (c. 15-17). En A, el f del c. 13 cae sobre un A7 plano y la línea ya está bajando (E5 → D4), así que el punto culminante no se nota; además, en los c. 8-9 el violonchelo se limita a arpegiar el acorde en semicorcheas (F-A-C-A), que suena a figuración de acompañamiento, mientras B hace en esos compases un motivo cantable con salto de octava (A4-A3-A4 Bb A G) que se secuencia. La entrada de A (c. 3-4) es algo más variada que la célula de bordadura de B, pero no compensa la segunda mitad.
+Qué la decide: el clímax de B (c. 12-13), con napolitano, F5 sostenido y caída de dos octavas, frente al f sin cima de A.
+¿Reconoces alguna?: ninguna

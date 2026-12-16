@@ -1,0 +1,619 @@
+{
+ "pares": [
+  {
+   "par": "PS01",
+   "original": "mendelssohn-op30-6",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.5333333333333333,
+    "diatonico": 0.5333333333333333,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS02",
+   "original": "mozart-k421-3",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.6875,
+    "diatonico": 0.6875,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.125,
+    "diatonico": 0.25,
+    "solo_diatonico": 0.125
+   }
+  },
+  {
+   "par": "PS03",
+   "original": "mozart-k421-2",
+   "caracter": "lento",
+   "M": {
+    "exacto": 1.0,
+    "diatonico": 1.0,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.125,
+    "diatonico": 0.125,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS04",
+   "original": "handel-hwv370-4",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS05",
+   "original": "haydn-hobxvi27-1",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.375,
+    "diatonico": 0.375,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.25,
+    "diatonico": 0.16666666666666666,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS06",
+   "original": "beethoven-op31-2-2",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.16666666666666666,
+    "diatonico": 0.16666666666666666,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS07",
+   "original": "chopin-op6-1",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.75,
+    "diatonico": 0.75,
+    "solo_diatonico": 0.0625
+   },
+   "P": {
+    "exacto": 0.2,
+    "diatonico": 0.13333333333333333,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS08",
+   "original": "field-nocturno-h37",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.6666666666666666,
+    "diatonico": 0.6666666666666666,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS09",
+   "original": "haydn-hobxvi27-2",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.625,
+    "diatonico": 0.1875,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS10",
+   "original": "beethoven-op2-1-1",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.2857142857142857,
+    "diatonico": 0.42857142857142855,
+    "solo_diatonico": 0.14285714285714285
+   },
+   "P": {
+    "exacto": 0.125,
+    "diatonico": 0.1875,
+    "solo_diatonico": 0.125
+   }
+  },
+  {
+   "par": "PS11",
+   "original": "schumann-op68-1",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.75,
+    "diatonico": 0.75,
+    "solo_diatonico": 0.0625
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS12",
+   "original": "beethoven-op90-2",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.5,
+    "diatonico": 0.4166666666666667,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.08333333333333333,
+    "solo_diatonico": 0.08333333333333333
+   }
+  },
+  {
+   "par": "PS13",
+   "original": "schubert-d935-2",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.625,
+    "diatonico": 0.625,
+    "solo_diatonico": 0.0625
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS14",
+   "original": "mozart-k331-menuetto",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.125,
+    "diatonico": 0.3125,
+    "solo_diatonico": 0.1875
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS15",
+   "original": "beethoven-op2-1-3",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.631578947368421,
+    "diatonico": 0.7368421052631579,
+    "solo_diatonico": 0.10526315789473684
+   },
+   "P": {
+    "exacto": 0.3333333333333333,
+    "diatonico": 0.6111111111111112,
+    "solo_diatonico": 0.2777777777777778
+   }
+  },
+  {
+   "par": "PS16",
+   "original": "handel-hwv361-1",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.1,
+    "diatonico": 0.1,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS17",
+   "original": "haydn-hobxvi27-3",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.8333333333333334,
+    "diatonico": 0.5833333333333334,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.2608695652173913,
+    "diatonico": 0.30434782608695654,
+    "solo_diatonico": 0.043478260869565216
+   }
+  },
+  {
+   "par": "PS18",
+   "original": "chaikovski-op37-2",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.875,
+    "diatonico": 0.7083333333333334,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.3333333333333333,
+    "diatonico": 0.08333333333333333,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS19",
+   "original": "beethoven-op79-1",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.125,
+    "diatonico": 0.25,
+    "solo_diatonico": 0.125
+   }
+  },
+  {
+   "par": "PS20",
+   "original": "chopin-op72-1",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.10526315789473684,
+    "diatonico": 0.10526315789473684,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.10526315789473684,
+    "diatonico": 0.10526315789473684,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS21",
+   "original": "beethoven-op79-2",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.375,
+    "diatonico": 0.375,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS22",
+   "original": "bach-bwv1017-3",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.5714285714285714,
+    "diatonico": 0.7142857142857143,
+    "solo_diatonico": 0.14285714285714285
+   },
+   "P": {
+    "exacto": 0.13333333333333333,
+    "diatonico": 0.13333333333333333,
+    "solo_diatonico": 0.13333333333333333
+   }
+  },
+  {
+   "par": "PS23",
+   "original": "handel-hwv361-2",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.125,
+    "diatonico": 0.125,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS24",
+   "original": "chaikovski-op37-1",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.6875,
+    "diatonico": 0.625,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.125,
+    "diatonico": 0.125,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PS25",
+   "original": "brahms-op118-2",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.6875,
+    "diatonico": 0.6875,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.125,
+    "solo_diatonico": 0.125
+   }
+  },
+  {
+   "par": "PS26",
+   "original": "mozart-k379-adagio",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.13333333333333333,
+    "diatonico": 0.13333333333333333,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV01",
+   "original": "haydn-op76-2-2",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.4375,
+    "diatonico": 0.4375,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV02",
+   "original": "beethoven-op49-1-1",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.2857142857142857,
+    "diatonico": 0.23809523809523808,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.08695652173913043,
+    "solo_diatonico": 0.08695652173913043
+   }
+  },
+  {
+   "par": "PV03",
+   "original": "schumann-op68-26",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.8571428571428571,
+    "diatonico": 0.7142857142857143,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV04",
+   "original": "beethoven-op59-3-2",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.75,
+    "diatonico": 0.6666666666666666,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV05",
+   "original": "handel-hwv370-1",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV06",
+   "original": "beethoven-op18-4-3",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 0.9333333333333333,
+    "diatonico": 0.9333333333333333,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.5333333333333333,
+    "diatonico": 0.3333333333333333,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV07",
+   "original": "mozart-k387-3",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.125,
+    "diatonico": 0.25,
+    "solo_diatonico": 0.125
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV08",
+   "original": "mozart-k478-2",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.08,
+    "diatonico": 0.2,
+    "solo_diatonico": 0.12
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.125,
+    "solo_diatonico": 0.125
+   }
+  },
+  {
+   "par": "PV09",
+   "original": "handel-hwv361-4",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV10",
+   "original": "mozart-k379-allegro",
+   "caracter": "rapido",
+   "M": {
+    "exacto": 0.5,
+    "diatonico": 0.6666666666666666,
+    "solo_diatonico": 0.16666666666666666
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.13333333333333333,
+    "solo_diatonico": 0.13333333333333333
+   }
+  },
+  {
+   "par": "PV11",
+   "original": "schumann-op68-18",
+   "caracter": "moderado",
+   "M": {
+    "exacto": 1.0,
+    "diatonico": 0.8125,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.125,
+    "diatonico": 0.125,
+    "solo_diatonico": 0.0
+   }
+  },
+  {
+   "par": "PV12",
+   "original": "mendelssohn-op85-1",
+   "caracter": "lento",
+   "M": {
+    "exacto": 0.25,
+    "diatonico": 0.16666666666666666,
+    "solo_diatonico": 0.0
+   },
+   "P": {
+    "exacto": 0.0,
+    "diatonico": 0.0,
+    "solo_diatonico": 0.0
+   }
+  }
+ ],
+ "resumen": {
+  "exacto": {
+   "M>P": 33,
+   "M<P": 1,
+   "p": 4.0745362639427185e-09,
+   "mediana_M": 0.5,
+   "mediana_P": 0.0
+  },
+  "diatonico": {
+   "M>P": 33,
+   "M<P": 1,
+   "p": 4.0745362639427185e-09,
+   "mediana_M": 0.4375,
+   "mediana_P": 0.08333333333333333
+  },
+  "solo_diatonico": {
+   "M>P": 8,
+   "M<P": 8,
+   "p": 1.0,
+   "mediana_M": 0.0,
+   "mediana_P": 0.0
+  }
+ },
+ "maestros_por_caracter": {
+  "lento": {
+   "exacto": 0.4213401552680729,
+   "solo_diatonico": 0.024839219006267062
+  },
+  "rapido": {
+   "exacto": 0.4853558571763385,
+   "solo_diatonico": 0.04006392211483745
+  },
+  "moderado": {
+   "exacto": 0.595455171236314,
+   "solo_diatonico": 0.027734289214228287
+  },
+  "null": {
+   "exacto": 0.5411899313501144,
+   "solo_diatonico": 0.07894736842105263
+  }
+ },
+ "frontera": {
+  "solo_diatonico_bajos": 0.007692307692307693,
+  "solo_diatonico_resto": 0.033627398792949445
+ }
+}

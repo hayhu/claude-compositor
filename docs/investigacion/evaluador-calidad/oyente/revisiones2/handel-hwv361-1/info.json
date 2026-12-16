@@ -1,0 +1,11 @@
+{
+ "id": "handel-hwv361-1",
+ "caracter": "pieza breve para violín y piano, movimiento lento",
+ "compases_cambiados": [
+  "3",
+  "4",
+  "5"
+ ],
+ "cambios": "Cambios: c. 3 (violín): elimino el estancamiento en A4 (1½ tiempo) y el salto aislado F#5–A4. Lo sustituye un arpegio ascendente sobre F#m–B7 (A4–C#5–A5–F#5), que da impulso hacia el c. 4 y evita el unísono con el A4 del piano. c. 4 (violín): sustituyo el zigzag G#4–E5–G#4–F#4–D#5 por una línea en registro medio-agudo (G#5–E5–C#5–F#5–D#5) que contesta al c. 3. Los grados de E y C#m quedan claros y la sensible D#5 resuelve en E5 en el t. 3, por movimiento contrario a la m.d. (F#4→E4), así que no hay octavas paralelas. c. 5 (violín, t. 3–4): elimino los unísonos D5/B4 con la m.d. del piano. En su lugar, F#5–E5 conduce a D5, que funciona como séptima sobre E7/G# y resuelve por grado en C#5 sobre A; no hay quintas ni octavas paralelas con ninguna voz.",
+ "intento": 1
+}

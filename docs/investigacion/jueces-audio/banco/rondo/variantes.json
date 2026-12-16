@@ -1,0 +1,137 @@
+{
+ "F1-regresos-literales": {
+  "lineas": 82,
+  "compases": [
+   61,
+   137
+  ],
+  "n_compases": 28
+ },
+ "F2-climax-plano": {
+  "lineas": 8,
+  "compases": [
+   109,
+   115
+  ],
+  "n_compases": 7,
+  "cima": [
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115
+  ]
+ },
+ "F3-bajo-clavado": {
+  "lineas": 101,
+  "compases": [
+   2,
+   183
+  ],
+  "n_compases": 101
+ },
+ "F4-b-ritmo-de-a": {
+  "lineas": 22,
+  "compases": [
+   31,
+   54
+  ],
+  "n_compases": 22,
+  "detalle": {
+   "portador": [
+    "c. 39 pianoDer",
+    "c. 40 pianoDer",
+    "c. 41 pianoDer",
+    "c. 42 pianoDer"
+   ]
+  }
+ },
+ "F5-acomp-arpegiado": {
+  "lineas": 148,
+  "compases": [
+   1,
+   183
+  ],
+  "n_compases": 116
+ },
+ "S1-transporte": {
+  "lineas": 3,
+  "compases": [],
+  "n_compases": 0
+ },
+ "S2-ligaduras-partidas": {
+  "lineas": 15,
+  "compases": [
+   59,
+   175
+  ],
+  "n_compases": 15
+ },
+ "S3-enarmonia": {
+  "lineas": 137,
+  "compases": [
+   1,
+   182
+  ],
+  "n_compases": 137
+ },
+ "S4-sin-expresion": {
+  "lineas": 405,
+  "compases": [
+   1,
+   183
+  ],
+  "n_compases": 180
+ },
+ "F2-climax-plano+S1-transporte": {
+  "lineas": 11,
+  "compases": [
+   109,
+   115
+  ],
+  "n_compases": 7,
+  "cima": [
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115
+  ]
+ },
+ "F4-b-ritmo-de-a+S3-enarmonia": {
+  "lineas": 142,
+  "compases": [
+   1,
+   182
+  ],
+  "n_compases": 139,
+  "detalle": {
+   "portador": [
+    "c. 39 pianoDer",
+    "c. 40 pianoDer",
+    "c. 41 pianoDer",
+    "c. 42 pianoDer"
+   ]
+  }
+ },
+ "F1-regresos-literales+S1-transporte": {
+  "lineas": 85,
+  "compases": [
+   61,
+   137
+  ],
+  "n_compases": 28
+ },
+ "F3-bajo-clavado+S2-ligaduras-partidas": {
+  "lineas": 116,
+  "compases": [
+   2,
+   183
+  ],
+  "n_compases": 109
+ }
+}

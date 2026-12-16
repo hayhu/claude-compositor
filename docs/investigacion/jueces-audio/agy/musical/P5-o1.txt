@@ -1,0 +1,54 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano (~02:49) en forma ternaria ampliada con coda (Intro–A–Interludio–A'–B–A'' expandida–Interludio–Coda). 1) Forma: introducción de piano (00:00–00:08), exposición del tema principal A en modo menor (00:08–00:36), interludio rítmico de piano solo (00:36–00:44), puente cantabile A' (00:44–00:59), sección central contrastante B (00:59–01:41), reexposición del tema A (01:41–02:06) que en lugar de cerrar como en 00:36 se abre a una expansión climática (02:06–02:22), regreso del interludio de piano (02:23–02:30) y coda recogida del violín hasta la nota final tenida (02:30–02:48). 2) Melodía principal: motivo melancólico en modo menor (00:08–00:22) de notas sostenidas e inflexiones cromáticas cercanas, con respuesta secuencial ascendente (00:22–00:36) cuya cima local llega en 00:31–00:34. 3) Bajo y acompañamiento: el bajo no se queda fijo, sino que camina con clara dirección armónica (incluyendo descensos marcados en 00:36–00:44 y 02:23–02:30); el acompañamiento cambia netamente de acordes secos y pulsados en A (00:00–00:59 y 01:41–02:06) a arpegios fluidos y continuos en B (00:59–01:41). 4) Contraste entre secciones: en 00:59 cambia simultáneamente la tonalidad hacia un ambiente más luminoso/mayor, la textura (arpegios), el fraseo más legato y el registro (con reposición del tema de B en registro más grave y cálido en 01:13–01:26 y ascenso en 01:26–01:36). 5) Clímax: se prepara tras la reexposición con una nota aguda sostenida (02:06) y una figuración rápida ascendente (02:08–02:09) seguida de una frase amplia (02:10–02:15), pero en el punto decisivo (02:16–02:22) la línea del violín quiebra hacia abajo y se mantiene en registro medio-agudo, resolviendo en registro medio en 02:22 y restando altura a la culminación. Producción: mezcla limpia y equilibrada, pero claramente sintética/MIDI (violín con vibrato uniforme y ataques mecánicos; piano seco y poco resonante).",
+    "B": "Misma pieza para violín y piano (~02:49), con idéntica forma, temas, armonía general, acompañamiento y producción sintética que A, salvo por una variante compositiva decisiva en el clímax. 1) Forma: introducción de piano (00:00–00:08), exposición A (00:08–00:36), interludio de piano (00:36–00:44), puente A' (00:44–00:59), sección contrastante B (00:59–01:41), reexposición A'' (01:41–02:06) con expansión climática (02:06–02:22), regreso del interludio de piano (02:23–02:30) y coda final (02:30–02:48). 2) Melodía principal: igual que en A, tema melancólico en menor con inflexiones cromáticas (00:08–00:22) y consecuente ascendente (00:22–00:36, cima local en 00:31–00:34); en el regreso expandido la melodía alcanza su cima absoluta en 02:19–02:20. 3) Bajo y acompañamiento: bajo dirigido y funcional a lo largo de toda la pieza, con líneas descendentes marcadas en los interludios (00:36–00:44, 02:23–02:30) y cambio claro de acompañamiento de acordes rítmicos secos en A a arpegios continuos en B (00:59–01:41). 4) Contraste entre secciones: idéntico al de A, con contraste real de tonalidad, textura, ritmo y registro entre A y B (00:59–01:41), incluyendo el paso al registro grave en 01:13–01:26 y el enlace activo en 01:36–01:41. 5) Clímax: preparado del mismo modo desde 02:06 (nota aguda tenida y giro rápido en 02:08–02:09), pero en 02:16–02:22 el violín, en vez de replegarse al registro medio como en A, salta y asciende al registro agudo alcanzando el punto culminante más alto y brillante de toda la obra en 02:19–02:20 antes de resolver en 02:22. Producción: exactamente la misma realización virtual limpia pero artificial que en A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "02:16–02:22 — Única diferencia clara: en A la línea del violín desciende/se contiene en registro medio-agudo y resuelve abajo en 02:22, desinflando el punto culminante; en B el violín sube al registro agudo y corona la frase en la nota más alta de toda la pieza (02:19–02:20) antes de resolver en 02:22. El resto de la composición (00:00–02:15 y 02:23–02:49) y la producción sonora son idénticas."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:08–00:36 — Exposición clara del tema principal en modo menor sobre pulso acórdico seco del piano, con ascenso secuencial hasta 00:31–00:34 y cadencia definida en 00:36.",
+      "00:36–00:44 — Interludio de piano solo con acordes marcados y bajo descendente que articula la forma.",
+      "00:59–01:41 — Sección B con contraste real: giro tonal más luminoso, piano en arpegios continuos, fraseo amplio, variación al registro grave del violín (01:13–01:26) y enlace de retorno (01:36–01:41).",
+      "01:41–02:06 — Regreso coherente de A en su tonalidad y textura originales, enlazando en 02:06 con la expansión en vez de repetir el cierre de 00:36.",
+      "02:16–02:22 — Tras preparar el clímax (02:06–02:15), el violín baja al registro medio en 02:16–02:18 y cierra contenido en 02:22, dejando la culminación algo truncada.",
+      "02:23–02:48 — Retorno del interludio pianístico y coda sosegada con nota tenida final."
+    ],
+    "B": [
+      "00:08–00:36 — Misma exposición del tema principal reconocible en modo menor, con fraseo bien perfilado y cadencia en 00:36.",
+      "00:59–01:41 — Mismo contraste efectivo en la sección B (tonalidad más cálida, arpegios fluidos, contraste de registro en 01:13–01:26 y retransición en 01:36–01:41).",
+      "01:41–02:15 — Mismo regreso del tema A y preparación climática mediante nota aguda sostenida (02:06) y figuración ascendente (02:08–02:09).",
+      "02:16–02:22 — El violín asciende al registro agudo y alcanza el verdadero apogeo melódico en 02:19–02:20 antes de resolver en 02:22, cumpliendo plenamente la preparación previa.",
+      "02:23–02:48 — El regreso inmediato del interludio de piano (02:23) y la coda recogida del violín (02:30–02:48) cobran mayor fuerza de distensión tras el clímax agudo."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "B",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

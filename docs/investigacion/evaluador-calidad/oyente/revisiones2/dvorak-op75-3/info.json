@@ -1,0 +1,11 @@
+{
+ "id": "dvorak-op75-3",
+ "caracter": "pieza breve para piano, movimiento lento",
+ "compases_cambiados": [
+  "22",
+  "23",
+  "24"
+ ],
+ "cambios": "Cambios: c. 22 (Violín) — sustituyo el Fa5 repetido por F5 2 · G#5 1 · F5 1: la línea dibuja el acorde de séptima disminuida sobre Sol# y deja el Fa natural como sensible cromática que sube a Fa#5 en el c. 23, en lugar de quedarse inmóvil antes del clímax. c. 23 (up) — corrijo los F4 naturales de la segunda mitad (F4 · B4 · F4 … E4 · F4) a F#4: chocaban con el Fa#5 del violín y con el bajo Fa#. Ahora el compás es una cuarta y sexta cadencial limpia de si menor (Re–Fa#–Si sobre Fa#), resolución natural del acorde disminuido de enarmonía común. c. 24 (Violín) — sustituyo las dos blancas de Fa#4, estáticas, por C#5 1 · B4 1 · E5 1 · A#4 ½ · G#4 ½: el violín resuelve la cuarta y sexta (Do#→Si), añade la séptima del dominante (Mi) sobre Fa# mayor y baja por grados (La#–Sol#) hasta el Fa#4 del c. 25. Así la llegada al *f* en si menor queda preparada melódicamente.",
+ "intento": 1
+}

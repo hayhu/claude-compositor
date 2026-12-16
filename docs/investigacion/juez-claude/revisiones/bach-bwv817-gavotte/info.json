@@ -1,0 +1,11 @@
+{
+ "encargo": "neoclasico",
+ "id": "real:bach-bwv817-gavotte",
+ "compases_cambiados": [
+  "6",
+  "7",
+  "8"
+ ],
+ "cambios": "Cambios: c. 6 (solo la voz interior de la m.d., tiempos 3–4: «A4~ 2» → «F#4 2»). Elimina el roce de segunda B4/A4 y la ligadura que ya no tenía destino. Los tiempos 3–4 quedan como un Si menor limpio (ii de La), que prepara la semicadencia. · c. 7 (m.d., ambas voces, y m.i.). La melodía ya no se detiene con un silencio en el tiempo 3: sube por grado de D5 a E5 y desciende con un dibujo que cierra la frase (E5–D5–C#5–B4 | C#5 | B4). La armonía se ordena en una progresión clara: E7/D (tiempo 1), La/C# con resolución de la séptima D3→C#3 (tiempo 2), 6/4 cadencial La/E (tiempo 3) y E7 (tiempo 4). Desaparece el choque A4 contra G#4 del original en el tiempo 4. · c. 8 (m.d., tiempos 1–2: «[A4 A4] 2» → «[C#4 A4] 2»). Sustituye el unísono redundante por un acorde completo de La. La séptima D4 se resuelve en C#4 y la sensible G#4 en A4. La melodía B4→A4 cierra la semicadencia y la anacrusa hacia el c. 9 se mantiene intacta.",
+ "intento": 1
+}

@@ -1,0 +1,595 @@
+# Plan de «Rondó brillante». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-14-rondo-brillante/plan.toml
+
+[obra]
+titulo = "Rondó brillante"
+slug = "rondo-brillante"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "rondo"
+tonalidad = "la mayor"
+compas = "2/4"
+tempo = 132                          # Allegro vivace, ♩ = 132 (caracteres.md §8.2: rondó en 2/4)
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 3.0                  # C a ♩ = 112, cadencia más lenta, stretta a ♩ = 144: ≈ 2 min 40 s
+compases_totales = 183
+recurso_firma = "La promesa del Fa♮ (promissory note): un ♭6 extraño en el estribillo (c. 7, A A A Fa♮ Mi) que se reinterpreta: Mi♯, sensible de fa♯ menor en C (c. 69–84); 3.ª de re menor en el desarrollo; ♭9 en la cima del clímax (c. 112: V♭9 con Fa = viio7 de fa♯ respelado, el pivote del regreso); en la cadencia, Fa–Mi aislado dos veces, como pregunta (c. 144–145); tónica de Fa mayor (♭VI) tras la cadencia; se resuelve en la coda: Fa → Mi en la alemana (c. 157–158) y Fa♯ en la última célula (c. 170). Solo suena en esos puntos estructurales: se quitó de los c. 13, 67 y 125 (crítica 1)"
+modo = "autonomo"
+
+[concepto]
+imagen = "Dos voces que se buscan y no se encuentran… hasta que se encuentran"
+narrativa = """
+El violín empieza solo y en voz baja, en la cuerda Sol, con una célula que se repite y salta (el
+estribillo): una pregunta que sube una 6.ª y suspira. Antes de cerrar la frase, una nota que no
+encaja (el Fa♮) la ensombrece un instante y nadie la explica. El estribillo se repite más arriba, ya
+con el piano, y el piano lo persigue: lo toma en el bajo y lo lleva a Mi mayor, donde el violín se
+pone brillante (B: síncopas y bariolaje). El piano quiere volver antes de tiempo (falsa entrada) y al
+fin, ya en casa, canta el estribillo mientras el violín le hace de sombra. La nota extraña vuelve como
+Mi♯ y abre la puerta a fa♯ menor: un canto en la cuerda Sol que, en el piano y en Re mayor, resulta
+ser el estribillo a doble valor. El desarrollo es la búsqueda: la célula en canon, de re menor hacia
+arriba, hasta que las dos voces se encuentran en octavas sobre la dominante y el Fa♮ se oye en lo más
+alto (clímax). El estribillo vuelve adornado, con bajo de tambor; el violín improvisa una cadencia; el
+estribillo asoma en Fa mayor, la tonalidad de la nota extraña, y el Fa por fin baja a Mi y se vuelve
+Fa♯. Stretta y final en la tónica, con la línea 5–4–3–2–1 cumplida por primera vez.
+"""
+
+[motivo]
+# Idea germinal (Grundgestalt), F5: candidato c01 de bocetos.ly (ver tematico.md).
+descripcion = "Célula X: nota repetida tres veces (dos semicorcheas y corchea, picado) + salto de 6.ª ascendente a una nota ajena que cae por grado a una nota del acorde (gesto armónico: apoyatura 6–5 sobre el acorde). Variantes: 6.ª mayor (estribillo), 6.ª menor = la promesa (c. 7), 7.ª (c. 11, 18), invertida y sincopada (B), aumentada al doble y en menor (C), aumentada y en Re (C2), fragmentada en canon (desarrollo), en Fa (coda)"
+ritmo = "semicorchea semicorchea corchea | corchea – corchea ligadas (♬♪ ♪⁀♪)"
+
+[climax]
+compas = 112                         # 112 / 183 = 61 %
+descripcion = """
+Tipo TEXTURAL (distinto del rítmico de la Tarantela y del armónico de la Humoresque): las dos voces
+que se buscaban, por fin juntas. Tras la subida del desarrollo (la célula en canon, cimas Si5–Do♯6–
+Re6–Mi6 en escalones, la célula subiendo por grados en los c. 107–110), sobre el pedal de Mi, el violín y las dos manos del piano tocan la célula
+aumentada en octavas (cuatro octavas, ff), y la cima es el Fa6 del violín: el ♭9 de la dominante
+(V9 de la menor sobre Mi), la promesa en lo más alto. La cima se sostiene tres compases (c. 112–114, con el
+trémolo de 7.ª disminuida de vuelta en el c. 114) y la descarga baja en octavas por el viio7 (el acorde
+de Mi♯ de C, ahora Fa) en cuatro compases, con diminuendo (c. 116–119), hasta el silencio del c. 121; el
+estribillo vuelve f, adornado, sin hueco. Ejes: textura (unísono tras el canon), registro (Fa6, la
+nota más alta de la obra), dinámica (único ff), armonía (♭9 y viio7) y pedal de dominante.
+"""
+
+# ----------------------------------------------------------------------------
+# PLAN TONAL Y LÍNEA DE FONDO (cambio de método del coordinador, punto 3)
+# ----------------------------------------------------------------------------
+# Recorrido: La (A1) → Mi (T1–B) → La (retransición, A2) → fa♯ (C) → Re (C2) → re menor y si menor
+#   (desarrollo, zona de subdominante) → La (Monte) → pedal de Mi (clímax) → La (A3) → V (cadencia)
+#   → Fa (♭VI, coda) → alemana → La.
+# Línea estructural (voz superior): 5̂ (Mi5) es la nota de cabeza del estribillo (c. 1–2: el salto
+#   cae en Mi). Cada estribillo cierra en 3̂ (CAI: Do♯), nunca en 1̂, hasta la coda.
+#   Subida hacia el clímax, por las cimas de cada sección (escalones que no se superan antes):
+#     A1 Si5 (c. 18) · T1 Do♯6 (c. 21) · B Do♯6 (c. 45) y Re6 (c. 54) · A2 Re6 (c. 59–60, el mismo escalón,
+#     sin pasarlo) · C Fa♯5 (cuerda Sol, escalón grave a propósito) · desarrollo: la célula sube por grados,
+#     Si5 (c. 107) – Do♯6 (c. 108) – Re6 (c. 109) – Mi6 (c. 109–110, la primera vez) · clímax Fa6 (c. 112).
+#   Nada pasa del Re6 antes del c. 109.
+#   Después del clímax nada pasa del Mi6. El descenso 5–4–3–2–1 se cumple solo en la coda:
+#     Mi6 (c. 172, I) – Re6 (c. 173, IV) – Do♯6 (c. 174, Cad64) – Si5 (c. 175, V7) – La5 (c. 176, CAP).
+#
+# MATRIZ DE CONTRASTE (punto 4): ninguna fila repite más de 2 columnas de la anterior.
+# | Sección | Ritmo dominante | Registro del violín | Figura del piano | Ritmo armónico | Dinámica | Carácter |
+# | A1  | ♬♪ picado (célula) | La3–Si5 (Sol → Mi) | bajo picado + acordes a contratiempo, imitación | 1–2/compás | p → f | leggiero, jocoso |
+# | T1  | célula en el bajo, síncopas sf | Do♯6 → Si5 | la célula en la m.i. (octavas) | 1/compás, pedal de Si | f | enérgico |
+# | B   | síncopa ♪♩♪ + semicorcheas | Si4–Re6 (cuerda Mi, bariolaje) | acordes repetidos en corcheas; el tema de B en el tenor | 1/compás | mf → f | brillante |
+# | R1  | semicorcheas que se apagan | Mi5 → Re5 | pedal de Mi, la célula en la m.i. | pedal | f → p | expectante |
+# | A2  | célula en el piano, contracanto en negras | Re5–Re6 | el piano canta (m.d.), m.i. con bajo que camina | 1–2/compás | p dolce → mf | grazioso |
+# | C   | negras y corcheas (célula ×2), tresillos debajo | Mi♯4–Fa♯5 (sul G) | arpegios en tresillos, contracanto de tenor | 1/compás | p | cantabile, dolente |
+# | C2  | tresillos de semicorchea (violín) | La5–Re6 (figuración) | el piano canta el tema de C | 1/compás | p → mp | luminoso |
+# | Des | célula fragmentada en canon, semicorcheas | Re5 → Mi6 → Fa6 | canon con la m.d., Monte, trémolo de pedal, octavas | 1 → 2/compás, pedal | pp → ff | búsqueda, acumulación |
+# | A3  | célula ornamentada (grupetos, trinos) | Do♯5–Mi6 | bajo de jenízaros (apoyaturas arpegiadas) | 2/compás | f | brillante, alla turca |
+# | Cad | libre (dobles cuerdas, escalas) | Sol3–Mi6 | silencio | V | f → p | improvisado |
+# | Coda | célula comprimida, síncopas de B, martillo | Fa4 (♭VI) → Mi6 → La | acordes, octavas, canto en Fa | 1 → 2/compás | pp → ff | brillante, stretta |
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Campos propios de esta obra (caracteres.md §8.3): caracter_seccion, arco, figura_piano.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "estribillo I: período de 8 + 12. Antecedente (oración 2 + 2 + 4: presentación tónica → dominante y continuación que fragmenta la célula y la promesa Fa♮ en el c. 7) → SC; consecuente una 8.ª más arriba, con el bajo de lamento La–Sol♯–Sol–Fa♯–Mi (sin Fa♮: la promesa se guarda), cadencia evitada (V7 → I6, c. 16: «una vez más») y expansión cadencial → CAI (la melodía cierra en Do♯: la línea de fondo queda abierta)"
+inicio = 1
+fin = 20
+tonalidad = "la mayor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "I | V65 I | V43 | I6 | IV | V7/V | Cad64 | SC:V | I | V65 V42/IV | V42/IV | IV6 | ii43 | Cad64 | V7 | I6 | IV | V65/V | Cad64 V7 | CAI:I"
+# bajo: A | G♯ A | B | C♯ | D | D♯ | E | E  (sube, cromático al final)
+#       A | G♯ G | G | F♯ | F♯ | E | E | C♯ | D | D♯ | E | A  (baja por cromatismo: lamento La–Sol♯–Sol–Fa♯–Mi, sin Fa♮)
+sorpresa = "La promesa: en el c. 7, la célula salta a Fa♮ (6.ª menor) sobre el Cad64 en lugar de Fa♯; suena raro y no se explica"
+melodia = "violin"
+textura = "c. 1–8: violín sul G (La3–Re♯5), p, leggiero; el piano casi nada: bajo picado en corcheas y un acorde a contratiempo en la m.d. (registro medio-agudo, La4–Mi5, por encima del violín grave), con huecos. c. 9–20: el violín, una 8.ª arriba (cuerdas La y Mi), mf; el piano entra entero: bajo de lamento en negras y m.d. que imita la cabeza de la célula medio compás después (c. 9, 11) y contracanto que baja cuando el violín sube (c. 17–18)"
+dinamica = "p (c. 1) → mf (c. 9) → crescendo en la expansión (c. 17) → f en la CAI (c. 20)"
+caracter_seccion = "leggiero, jocoso"
+arco = "spiccato (semicorcheas y corcheas picadas) y legato en los suspiros"
+figura_piano = "bajo picado y acorde a contratiempo → bajo de lamento e imitación"
+
+[[secciones]]
+id = "T1"
+funcion = "transición: la célula pasa al bajo del piano (sobre La = IV de Mi y Fa♯ = ii de Mi: dos eslabones a la 3.ª baja, el 2.º cambiado), el violín contesta con síncopas sf y la cola de semicorcheas; V65/V → pedal de Si (4 c.), donde el violín anticipa la síncopa ♪♩♪ del tema de B y liquida la célula"
+inicio = 21
+fin = 30
+tonalidad = "mi mayor"
+cadencia_final = "SC"
+tension = 6
+armonia = "IV | V65/ii | ii | V65/V | V | V7 | V7 | V7 | SC:V7 | %"
+# bajo: A (la célula) | E♯ | F♯ (la célula) | A♯ | B (pedal, c. 25–30)
+melodia = "violin"
+textura = "la célula en la m.i. del piano en octavas (La2/La3, c. 21; Fa♯2/Fa♯3, c. 23), f; la m.d. acordes cortos en la parte débil; el violín, síncopas sf (Do♯6–Si5) y la cola en semicorcheas (c. 22, 24). Pedal de Si (c. 25–30): m.i. Si1–Si2 en corcheas, m.d. acordes repetidos; el violín anticipa la síncopa de B (Si5 corto–largo–corto, c. 27–28) y la deja en el aire"
+dinamica = "f → diminuendo (c. 29) → mf en la entrada de B"
+caracter_seccion = "enérgico"
+arco = "martelé (síncopas) y détaché"
+figura_piano = "la célula en octavas de la m.i."
+
+[[secciones]]
+id = "B"
+funcion = "episodio brillante en Mi (V): tema de B (la célula invertida y sincopada, 4 + 5 = 9 c., CAI elidida); el piano toma el tema de B en el tenor mientras el violín hace bariolaje en semicorcheas con el Mi al aire (c. 39–44); escala a la cima (Re6, c. 46); falsa entrada: el piano empieza el estribillo en Mi, p, y el violín lo interrumpe (c. 47–48); cierre cadencial en Mi y V7/IV que convierte el Mi en dominante de La"
+inicio = 31
+fin = 54
+tonalidad = "mi mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I | V43 | I6 | IV | ii6 | V7/V | Cad64 | V7 | I | V43 | I6 | IV | ii65 | V7 | I6 | V7/V | I | V7 V7/V | IV | ii6 | Cad64 | V7 | CAP:I | V7/IV"
+# bajo: E F♯ G♯ A | A A♯ B B | E F♯ G♯ A | A B | C♯ A♯ | E E | A A | B B | E | E (con Re: V7 de La)
+sorpresa = "Falsa entrada (c. 47–48): el piano arranca el estribillo en Mi, p, demasiado pronto y en otro tono; el violín lo corta con la escala de B y la cadencia sigue"
+melodia = "violin"
+textura = "c. 31–38: violín en las cuerdas La y Mi (Si4–Do♯6), tema sincopado, détaché y martelé; piano en acordes repetidos en corcheas (m.d., Sol♯3–Mi4, por debajo del violín) y bajo en negras que sube por grados. c. 39–44: el piano canta el tema de B en el tenor (m.d. Si3–Mi4, en octavas) y el violín hace bariolaje en semicorcheas con el Mi5 al aire, p; c. 45–46: escala del violín a Re6 en sautillé; c. 47–48: la falsa entrada en la m.d. (Mi4), sola; c. 49–54: cierre con el violín en semicorcheas y el piano en acordes, f"
+dinamica = "mf → p (c. 39, bariolaje) → crescendo a f (c. 46) → p subito (falsa entrada) → f en la CAP (c. 53)"
+caracter_seccion = "brillante"
+arco = "détaché, martelé y bariolaje (spiccato)"
+figura_piano = "acordes repetidos en corcheas; el tema de B en el tenor"
+
+[[secciones]]
+id = "R1"
+funcion = "retransición: pedal de Mi (V de La); la célula en la m.i. del piano, cada vez más grave; el violín liquida las semicorcheas hasta una nota tenida (Re5, la 7.ª) que resuelve en el Do♯ del contracanto de A2; diminuendo"
+inicio = 55
+fin = 60
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 6                          # retransición sobre el pedal de dominante, f: expectativa (crítica 2)
+armonia = "V7 | V7 | Cad64 | V7 | V7 | SC:V7"
+# bajo: E (pedal)
+melodia = "violin"
+textura = "m.i.: pedal de Mi2 en negras con la célula en el tenor (Mi3 Mi3 Mi3 Do♯4 Si3, c. 55 y 57); m.d. acordes tenidos; el violín baja en semicorcheas (c. 55–56), fragmenta la cola (c. 57–58) y se queda en el Re5 tenido (c. 59–60)"
+dinamica = "f → diminuendo → p (c. 60)"
+caracter_seccion = "expectante"
+arco = "détaché → legato"
+figura_piano = "pedal con la célula en el tenor"
+
+[[secciones]]
+id = "A2"
+funcion = "estribillo II, con el piano a cargo: el piano canta el antecedente (reharmonizado: ii65 en el c. 65; sin la promesa, que se guarda para C) y el violín hace un contracanto nuevo por encima; el violín toma el consecuente, que se desvía a fa♯ por V65/vi (el Mi♯ en el bajo: la promesa reinterpretada) → SC en V7/vi. Abreviado: 8 + 4"
+inicio = 61
+fin = 72
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | V65 I | V43 | I6 | ii65 | V7/V | Cad64 | SC:V | V65/vi | vi | V43/vi | SC:V7/vi"
+# bajo: A | G♯ A | B | C♯ | D | D♯ | E | E | E♯ | F♯ | G♯ | C♯   (E–E♯–F♯: la promesa en el bajo)
+melodia = "piano"
+textura = "el piano canta el estribillo en la m.d. (La4–Fa♮5), p dolce, con la m.i. en un bajo que camina en corcheas (no picado); el violín, contracanto en negras y blancas por encima (Do♯6–Re6), que se mueve cuando la célula sostiene. c. 69–72: el violín toma la célula (Do♯5) sobre V65/vi; el piano, acordes en síncopa"
+dinamica = "p dolce → mf (c. 69) → diminuendo (c. 72)"
+caracter_seccion = "grazioso"
+arco = "legato (contracanto) y spiccato en la célula"
+figura_piano = "el piano canta; bajo que camina"
+
+[[secciones]]
+id = "C"
+funcion = "episodio cantabile en fa♯ menor (vi), Poco meno mosso: el tema de C es la célula a doble valor y en menor (Do♯ Do♯ Do♯ → La, 6.ª menor → Sol♯). Período de 5 + 7: antecedente → SC (cae al Mi♯, la promesa como sensible, sin resolver); consecuente con V65/iv, viio7 (Mi♯ Sol♯ Si Re: el acorde que será el pivote) y CAP con Mi♯ → Fa♯ en la melodía"
+inicio = 73
+fin = 84
+tonalidad = "fa# menor"
+cadencia_final = "CAP"
+tension = 2
+armonia = "i | V6 | i | iv6 | SC:V7 | i | i | V7/iv | iv | viio43 | Cad64 V7 | CAP:i"
+# bajo: F♯ | E♯ | F♯ | D | C♯ | F♯ | F♯ | A♯ | B | B (viio7 en 3.ª inversión: B) | C♯ C♯ | F♯
+sorpresa = "La promesa reinterpretada: el Fa♮ del estribillo vuelve escrito Mi♯, como sensible; el antecedente se para en él (c. 77) y el consecuente lo resuelve (c. 84)"
+melodia = "violin"
+textura = "violín dolce, sul G (Mi♯4–Fa♯5), legato, arcos de 2 compases; piano: m.i. en arpegios en tresillos de corchea (3 contra 2 con el violín), con pedal por armonía; la m.d. un contracanto de tenor en notas largas (La3–Re4) que se mueve cuando el violín sostiene"
+dinamica = "p dolce; oleada a mf en el c. 76; p en la SC; mf en el c. 81; p en la CAP"
+caracter_seccion = "cantabile, dolente"
+arco = "legato, arcos largos, sul G"
+figura_piano = "arpegios en tresillos y contracanto de tenor"
+
+[[secciones]]
+id = "C2"
+funcion = "el piano canta el tema de C en Re mayor (VI de fa♯, IV de La): resulta ser el estribillo a doble valor (La La La Fa♯ Mi); el violín lo rodea con tresillos de semicorchea (la técnica del episodio en sol menor del op. 61). 5 + 3: la segunda frase se tuerce a re menor (Fa♮ = la promesa como 3.ª menor) y abre el desarrollo"
+inicio = 85
+fin = 92
+tonalidad = "re mayor"
+cadencia_final = "-"
+tension = 3
+armonia = "I | V65 | I | IV | SC:V7 | I | i | V7"
+# bajo: D | E | D | G | A | D | F | C♯? → (V7 de re menor: A con C♯ en el bajo, c. 92 = V65 de re)
+melodia = "piano"
+textura = "el piano canta en la m.d. (La4–Re5, legato, cantando), la m.i. en arpegios de corchea (otra figura que en C); el violín por encima en tresillos de semicorchea ligeros (La5–Re6), p leggiero, sin doblar el canto"
+dinamica = "p → mp; diminuendo hacia el pp del desarrollo"
+caracter_seccion = "luminoso"
+arco = "spiccato ligero (tresillos) / legato"
+figura_piano = "canto en la m.d. y arpegios de corchea"
+
+[[secciones]]
+id = "Des"
+funcion = "desarrollo y clímax: la célula en canon a medio compás entre el violín y la m.d. (re menor, 4 c.) y en si menor (4 c., el 2.º eslabón cambiado: disminución y sin canon); Monte en La (V65/IV IV | V65/V V) con la cabeza que sube por escalones (Si5–Do♯6–Re6); pedal de Mi (c. 104–120) con la célula que sube por grados sin notas repetidas en bloque (Si5, Do♯6, Re6, Mi6: c. 107–110) y crescendo; clímax textural (c. 111–114): unísono en cuatro octavas (violín, m.d. en octavas, m.i. en Mi1/Mi2), la célula aumentada y la cima Fa6 (♭9 de V) sostenida tres compases; en el c. 114 vuelve el trémolo de 7.ª disminuida; descarga en octavas por el viio7 en 4 compases con diminuendo (c. 116–119) y silencio (c. 121)"
+inicio = 93
+fin = 121
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 9
+armonia = "iv | V65/iv | iv | V7/iv | ii | V65/ii | ii | V7/ii | V65/IV | IV | V65/V | V | V7 | V7 | V7 | Cad64 | V7 | V7 | Cad64 | V9/i (clímax) | V9/i | V9/i | V7 | V9/i | V9/i | viio43 | viio7 | V7 | SC:V7"
+# bajo: D | C♯ | D | A (V7 de re: La en el bajo) | B | A♯ | B | F♯ | C♯ | D | D♯ | E (pedal, c. 104–118)
+# zona de subdominante (re menor = iv, si menor = ii) antes de la dominante; la línea sube por escalones.
+melodia = "violin"
+textura = "c. 93–96: canon a medio compás (violín en Re5, m.d. en Re4) de la célula en re menor, pp, la m.i. en corcheas que caminan; c. 97–100: en si menor, la célula en disminución (semicorcheas) en el violín y acordes en síncopa en el piano; c. 101–103: Monte, la cabeza en el violín (Si5, Do♯6, Re6) contestada por la m.i.; pedal de Mi (c. 104–110): m.i. trémolo medido Mi1–Mi2, m.d. acordes sincopados (V7 y Cad64 alternos), el violín sube la célula por grados hasta el Mi6; c. 111–113: unísono en cuatro octavas, ff: violín, m.d. en octavas (corcheas repetidas en el Fa) y m.i. Mi1/Mi2 en negras marcadas; c. 114–115: el Fa6 sigue sobre el trémolo de 7.ª disminuida (Sol♯–Si / Re–Fa) y baja a Mi6–Re6; c. 116–119: bajada en octavas en negras (violín con la m.d., luego con la m.i.), f → p; c. 120: V7 cortado; c. 121: silencio"
+dinamica = "pp (c. 93) → p → crescendo largo desde el c. 101 → f (c. 107) → ff solo en el clímax (c. 111) → diminuendo repartido en la bajada: f, mf, mp, p (c. 116–119) → silencio"
+caracter_seccion = "búsqueda, acumulación"
+arco = "spiccato → sautillé → martelé en las octavas"
+figura_piano = "canon, Monte, trémolo de pedal, octavas"
+
+[[secciones]]
+id = "A3"
+funcion = "estribillo III, reharmonizado y ornamentado: el violín lo canta adornado (grupetos, trinos, apoyaturas breves) sobre un bajo de jenízaros (acordes quebrados con apoyaturas); reharmonización en los c. 123 (V65/ii → ii) y 127–128; consecuente comprimido (8) que no cierra: SC sobre V, sin calderón, que enlaza directamente con la cadencia del violín"
+inicio = 122
+fin = 137
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 6
+armonia = "I | V7/ii ii6 | V43 | I | IV | V7/V | Cad64 | SC:V | I | V65 I | V42/IV | IV6 | ii6 | Cad64 | V7 | SC:V"
+# bajo: A | A♯ B | G♯ | A | D | D♯ | E | E | A | G♯ A | G | F♯ | D | E | E | E
+melodia = "violin"
+textura = "violín f, brillante, en el registro medio-agudo (Do♯5–Mi6) con ornamentos; piano: m.i. bajo de jenízaros (\\grace arpegiado y golpe picado en corcheas), m.d. acordes cortos en las partes débiles; en el consecuente la m.d. contesta la célula en octavas (imitación a un compás)"
+dinamica = "f → mf en el consecuente → crescendo → f en la SC, que pasa sin pausa a la cadencia"
+caracter_seccion = "brillante, alla turca"
+arco = "spiccato y martelé, con trinos"
+figura_piano = "bajo de jenízaros y acordes a contratiempo"
+
+[[secciones]]
+id = "Cad"
+funcion = "cadencia del violín solo (medida, ad libitum), 12 c.: la célula en la cuerda Sol (c. 138–139); el tema de C en la menor, en 6.as, p, come una memoria (c. 140–143); la promesa Fa5–Mi5 aislada dos veces con calderón breve, como pregunta (c. 144–145); pasaje brillante: la célula en bariolaje sobre las cuerdas La y Mi (el Mi al aire), subiendo por el V7 hasta el Mi6 (c. 146–148), y trino en Si5 (2̂) que se queda sin resolver (c. 149)"
+inicio = 138
+fin = 149
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "Cad64 | Cad64 | V | i | i | i | V9/i | V9/i | V7 | V7 | V7 | SC:V7"
+# bajo: (el violín solo; el piano calla) E implícito
+melodia = "violin"
+textura = "violín solo: la célula en la cuerda Sol (La3), el tema de C en dobles cuerdas (6.as, Sol♯3–La5), Fa–Mi a solas, bariolaje en semicorcheas con el Mi5 al aire (Si4–Mi6), trino en Si5 con calderón; el piano en silencio"
+dinamica = "f → p (memoria) → pp (la pregunta) → p y crescendo en el bariolaje → f → trino"
+caracter_seccion = "improvisado"
+arco = "détaché, dobles cuerdas, trino"
+figura_piano = "silencio"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: el trino resuelve en Fa mayor (CR a ♭VI, la tonalidad de la promesa): el piano canta, pp, el antecedente del estribillo en Fa (8 c.) y el violín lo imita medio compás después y luego le hace contracanto; en el 8.º compás Fa mayor se convierte en alemana (Fa La Do Re♯) y el Fa por fin baja a Mi (Cad64 → V7). Stretta Più mosso (c. 160–167): vuelve B con los papeles cambiados: el violín canta el tema sincopado de B en La (una 5.ª abajo) con 2 c. de bariolaje sobre el La y el Mi al aire, y la m.d. lleva la célula comprimida en octavas: los dos personajes juntos; la promesa resuelta (c. 168–171): la célula con Fa♮, p, sobre iv6, contestada f con Fa♯ sobre IV; descenso 5–4–3–2–1 del violín (Mi6–Re6–Do♯6–Si5–La5, c. 172–176), f con crescendo → CAP; martillos I–V7–I y final en la tónica, ff solo aquí (c. 180–183)"
+inicio = 150
+fin = 183
+tonalidad = "la mayor"
+cadencia_final = "CAP"
+tension = 7
+armonia = "CR:bVI | V65/bVI bVI | V43/bVI | bVI6 | IV/bVI | V7/bIII | bVI64 | Al6 | Cad64 | V7 | I | V43 | I6 | IV | V43/V | Cad64 | V7 | V7 | iv | V7 | IV | V7 | I | IV | Cad64 | V7 | CAP:I | IV6 | V7 | I | IV6 | V7 | I | CAP:I"
+# bajo: F | F | F | F (Al6) | E | E | A | G♯ A | A | B C♯ | D | D♯ | E | E | F | E | D | E | A | D | E | E | A | D | E | A | D | E | A | A
+sorpresa = "Tras la cadencia, la célula en Fa mayor (♭VI) en lugar de La: la tonalidad de la nota extraña; Fa se vuelve alemana y por fin baja a Mi"
+melodia = "violin"
+textura = "c. 150–157: el piano canta el antecedente del estribillo en Fa (m.d., Fa4–Sol5), pp, con la m.i. en acordes tenidos; el violín lo imita medio compás después (c. 150–153) y luego hace un contracanto en blancas y negras (Si♭5–Re6); c. 157, la alemana (el violín Re♯5 → Mi5, c. 158). Stretta (c. 160–167): el violín canta el tema de B en La (Mi4–Mi5, síncopa ♪♩♪) y hace bariolaje sobre el La y el Mi al aire (c. 164–165); la m.d., en clave de Fa, la célula comprimida en octavas (Fa♯2–Fa♯4, por debajo del violín); la m.i., el bajo en la parte fuerte; c. 168–171: la célula con Fa♮ (p) y con Fa♯ (f), en diálogo violín–piano; c. 172–176: el descenso del violín en notas largas acentuadas (Mi6–La5) sobre el piano en octavas y semicorcheas; c. 177–183: martillos, acordes del violín con cuerdas al aire y del piano en las dos manos"
+dinamica = "pp (c. 150) → crescendo desde la alemana (c. 157) → f en la stretta → p subito (c. 168) → f con crescendo en el descenso (c. 172–176) → ff solo en los martillos (c. 180–183)"
+caracter_seccion = "brillante, stretta"
+arco = "spiccato, martelé, acordes"
+figura_piano = "canto en Fa → la célula comprimida en octavas (m.d.) bajo el tema de B del violín → acordes de martillo"
+
+# ----------------------------------------------------------------------------
+# LICENCIAS (F8, revisadas tras las críticas 1 y 2)
+# ----------------------------------------------------------------------------
+
+[[licencias]]
+compas = 4
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 6
+regla = "7.ª de V7/V que no baja"
+justificacion = "el La4 de la m.d. (7.ª de V7/V) se queda tenido en el acorde <La Do♯> del Cad64 del c. 7: resolución por nota común"
+
+[[licencias]]
+compas = 7
+regla = "7.ª de V7/V que no baja"
+justificacion = "continuación del c. 6: el La4 sigue en la voz interior de la m.d."
+
+[[licencias]]
+compas = 8
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 10
+regla = "apoyatura con su resolución en otra voz"
+justificacion = "la m.d. imita la cola Fa♯–Mi del estribillo mientras el violín baja desde el Mi5: fricción de paso en la imitación; el resto del 1.er tiempo es figuración"
+
+[[licencias]]
+compas = 11
+regla = "7.ª duplicada"
+justificacion = "el Sol5 del violín es la nota de paso de la célula (Sol–Fa♯, dentro del c. 11) y el Sol2 es el bajo de lamento, que baja a Fa♯ en el c. 12: llegan al Fa♯ en momentos distintos, sin 8.as"
+
+[[licencias]]
+compas = 12
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 14
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 17
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 20
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 22
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 34
+regla = "apoyatura con su resolución en otra voz"
+justificacion = "anticipación punteada Si–Do♯ del tema de B (su perfil rítmico) sobre IV, con el Do♯ en el acorde de la m.d.: fricción breve y buscada"
+
+[[licencias]]
+compas = 35
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 43
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 44
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 45
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 46
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 47
+regla = "acorde incompleto"
+justificacion = "falsa entrada del estribillo en Mi: el piano solo, a una voz (sorpresa de B)"
+
+[[licencias]]
+compas = 48
+regla = "acorde incompleto y notas ajenas en el 1.er tiempo"
+justificacion = "cola de la falsa entrada (la m.d. sola, Si–La–Sol♯–Fa♯) y reentrada del violín en el 2.º tiempo con la escala Fa♯–Sol♯–La♯–Si, que pone la sensible del V7/V"
+
+[[licencias]]
+compas = 49
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 50
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 51
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 54
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 55
+regla = "notas ajenas y apoyatura en el 1.er tiempo"
+justificacion = "escala descendente del violín en semicorcheas desde el Do♯6 sobre el pedal de dominante de la retransición"
+
+[[licencias]]
+compas = 62
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 64
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 68
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 70
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 72
+regla = "sensible y 7.ª resueltas en otra voz"
+justificacion = "semicadencia con cesura (rit.) entre A2 y C: la sensible Mi♯5 del violín se resuelve en el Fa♯2 del bajo al empezar el c. 73 y la 7.ª Si4 de la m.d. baja al La3 del tenor (c. 73, 2.º tiempo): resolución por transferencia de voz y de registro, porque el violín empieza C abajo, en la cuerda Sol"
+
+[[licencias]]
+compas = 73
+regla = "sensible y 7.ª resueltas en otra voz"
+justificacion = "continuación del c. 72: el Fa♯ (bajo) y el La (m.d.) son las resoluciones"
+
+[[licencias]]
+compas = 94
+regla = "apoyatura con su resolución en otra voz"
+justificacion = "canon a medio compás (violín y m.d.): las disonancias de paso entre las dos entradas son las del canon"
+
+[[licencias]]
+compas = 96
+regla = "sensible duplicada, apoyatura y notas ajenas en el 1.er tiempo"
+justificacion = "canon a medio compás: la m.d. repite en el 2.º tiempo, una 8.ª abajo, la cola del violín (Do♯–Si–La♯–Sol); la sensible doble y el Re5 son los del canon"
+
+[[licencias]]
+compas = 102
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 110
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 111
+regla = "8.as paralelas"
+justificacion = "clímax: unísono en cuatro octavas (violín, m.d. en octavas y m.i. en Mi1/Mi2), como pide el plan: la célula aumentada (La–La–La) sube al Fa6 en octavas a propósito"
+
+[[licencias]]
+compas = 112
+regla = "acorde incompleto y notas ajenas en el 1.er tiempo"
+justificacion = "unísono en cuatro octavas sobre el Mi del bajo: suenan solo Fa y Mi, y el ♭9 se oye desnudo (Fa6/Fa5/Fa4 contra Mi1/Mi2); el V♭9 completo llega con el trémolo de 7.ª disminuida del c. 114"
+
+[[licencias]]
+compas = 113
+regla = "acorde incompleto y notas ajenas en el 1.er tiempo"
+justificacion = "continuación del c. 112: el Fa6 sostenido, en octavas"
+
+[[licencias]]
+compas = 116
+regla = "8.as paralelas, duplicaciones y acorde incompleto"
+justificacion = "bajada en octavas (violín y m.d.) por el V♭9 (Re–Si–Sol♯–Fa) sobre el pedal de Mi, con diminuendo: unísono buscado"
+
+[[licencias]]
+compas = 117
+regla = "8.as paralelas, duplicaciones y acorde incompleto"
+justificacion = "continuación de la bajada en octavas del c. 116"
+
+[[licencias]]
+compas = 118
+regla = "8.as paralelas y acorde incompleto"
+justificacion = "la bajada en octavas pasa al bajo (violín y m.i.): el viio7 respelado (Re–Si–Sol♯–Fa) hacia el silencio del c. 121"
+
+[[licencias]]
+compas = 119
+regla = "8.as paralelas, duplicaciones y acorde incompleto"
+justificacion = "continuación de la bajada en octavas del c. 118"
+
+[[licencias]]
+compas = 120
+regla = "acorde incompleto"
+justificacion = "fin de la bajada: el Fa baja a Mi a la vez en el violín y en el bajo (la promesa como ♭9 que resuelve); la m.d. solo pone Re–Si"
+
+[[licencias]]
+compas = 122
+regla = "8.as paralelas violín–bajo"
+justificacion = "las 8.as Mi–La van del c. 120 al 122 a través de un compás entero de silencio con calderón (c. 121): no se oyen como paralelas"
+
+[[licencias]]
+compas = 127
+regla = "7.ª de V7/V que no baja"
+justificacion = "el La4 de la m.d. (7.ª de V7/V) se queda tenido en el acorde <La Do♯> del Cad64 del c. 128: resolución por nota común, como en los c. 6–7"
+
+[[licencias]]
+compas = 128
+regla = "7.ª de V7/V que no baja"
+justificacion = "continuación del c. 127: el La4 sigue en la voz interior de la m.d."
+
+[[licencias]]
+compas = 129
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 133
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 136
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 139
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "cadencia del violín solo: la cola de la célula en la cuerda Sol (Mi–Re–Do♯–Si), notas de paso"
+
+[[licencias]]
+compas = 142
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "cadencia: el tema de C en la menor, en 6.as; el Re/Si es nota de paso del propio tema (La–Si–Do–Mi)"
+
+[[licencias]]
+compas = 144
+regla = "acorde incompleto"
+justificacion = "cadencia del violín solo: la promesa Fa–Mi aislada y con calderón, como pregunta; el V9 queda implícito a propósito"
+
+[[licencias]]
+compas = 145
+regla = "acorde incompleto"
+justificacion = "la promesa repetida más piano (ver c. 144)"
+
+[[licencias]]
+compas = 149
+regla = "acorde incompleto"
+justificacion = "trino del violín solo al final de la cadencia (el piano calla)"
+
+[[licencias]]
+compas = 151
+regla = "apoyatura con su resolución en otra voz"
+justificacion = "el violín imita al piano medio compás después en Fa: Re–Do contra el Do del piano"
+
+[[licencias]]
+compas = 153
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 161
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "stretta: el tema de B del violín (Sol♯ con puntillo) sobre la célula de la m.d. en Mi, cuyo Do♯ es la apoyatura 6–5 de la célula (Do♯ → Si en el mismo tiempo)"
+
+[[licencias]]
+compas = 163
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "stretta: el Mi4 del violín es la apoyatura del tema de B (Mi–Fa♯, como el Si–Do♯ del c. 34) y el Si–La de la m.d., la cola de la célula sobre Re"
+
+[[licencias]]
+compas = 167
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 169
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 177
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 178
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"
+
+[[licencias]]
+compas = 179
+regla = "notas ajenas al acorde en el 1.er tiempo"
+justificacion = "figuración en semicorcheas dentro del 1.er tiempo (notas de paso, bordaduras y apoyaturas breves de la célula o de la escala); el acorde del plan suena en el bajo y en el resto del compás"

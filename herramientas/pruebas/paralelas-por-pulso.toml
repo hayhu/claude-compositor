@@ -1,0 +1,15 @@
+# Plan de paralelas-por-pulso.ly (prueba de las paralelas de pulso a pulso, analisis_musical.py): solo lo que usa el analizador.
+[obra]
+titulo = "paralelas-por-pulso"
+tonalidad = "re menor"
+compas = "6/8"
+tempo = 50
+unidad_tempo = "4."
+compases_totales = 6
+estilo = "romantico"
+
+[[secciones]]
+id = "A"
+inicio = 1
+fin = 6
+melodia = "cello"

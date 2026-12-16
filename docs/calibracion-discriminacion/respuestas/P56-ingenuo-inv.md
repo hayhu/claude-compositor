@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: En A, el bajo de los c. 3–5 baja por cromatismo como un lamento (D–C#–C–B–Bb–A) bajo una secuencia descendente del violín (Bb5, A5, G5), y eso da a la frase una dirección armónica real; los c. 8–11 responden con una secuencia ascendente (A4, B4, C#5, D5) que lleva con lógica al clímax en f del c. 11 (Bb5). El napolitano (Eb) del c. 13 y la cadencia de los c. 12–14 cierran con peso, y el ritmo varía: puntillos en el c. 7, fusas en los c. 8–11, tresillos en el c. 12. B tiene una melodía cantable y una forma clara con regreso en el c. 15, y el ascenso ligado de los c. 11–13 hasta C5 funciona, pero el piano repite acordes en corcheas casi toda la obra (c. 1–6, 11–12, 15) y la línea del chelo de los c. 5–9 es en buena parte arpegio y fórmula.
+Qué la decide: el bajo cromático y las secuencias de A llevan la música hacia algún sitio; en B, el acompañamiento en acordes repetidos la deja quieta.
+¿Reconoces alguna?: ninguna (A suena a arioso lento barroco, pero no identifico la obra)

@@ -1,0 +1,41 @@
+{
+ "encargo": "neoclasico",
+ "ronda": "anclaje-r2",
+ "version": null,
+ "kit": "examen/neoclasico/anclaje-r2",
+ "carpeta": "tools/kit-examen/a8a86a7f",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "real:poldowski-musette",
+   "B": "real:czerny-op840-8",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "real:czerny-op840-8",
+   "B": "real:poldowski-musette",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "real:poldowski-musette",
+   "B": "real:handel-gavotte-sol",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "real:handel-gavotte-sol",
+   "B": "real:poldowski-musette",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "real:bach-bwv817-gavotte",
+   "B": "real:poldowski-musette",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "real:poldowski-musette",
+   "B": "real:bach-bwv817-gavotte",
+   "orden": 2
+  }
+ }
+}

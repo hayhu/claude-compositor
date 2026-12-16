@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B es un periodo de 8 bien armado (i–iv–V en c. 1–4, vii°7/V y V7 hacia la cadencia perfecta de c. 7–8), pasa al relativo y vuelve a la dominante (c. 9–16), y hace del clímax el tema conocido una octava arriba y en *f* (c. 17–24), con una coda que baja el registro hasta mi2 en *pp* (c. 25–32). En A, la mano derecha del piano va casi siempre un compás por detrás del bajo y de la melodía, así que la armonía choca: Mi menor sobre la en c. 8, Fa♯ sobre si contra el re5 del violín en c. 11 y c. 14, re–fa♯–la♯ en c. 19, La sobre re en c. 21 y c. 26, y una cadencia final que es V sobre el pedal de tónica (c. 30). Además, A repite el mismo arpegio de corcheas sin cambio en los 33 compases y pone su cima (si5, c. 16 y 27) justo con el *f*: la melodía tiene buena forma, pero el oyente la oye sobre una armonía torcida.
+Qué la decide: la coherencia armónica; B es cuadrada y escolar, pero suena bien, y A tiene una armonía que no casa con su propia melodía.
+¿Reconoces alguna?: ninguna

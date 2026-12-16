@@ -1,0 +1,1 @@
+{"respuesta": "mayor", "como_lo_sabes": "Al escuchar el arpegio ascendente y el acorde final se distingue claramente una tercera mayor con una sonoridad brillante y estable propia de una tríada mayor.", "pude_oir_el_audio": true}

@@ -1,0 +1,14 @@
+{
+ "p01/o1": {
+  "A": "examen-lento-chelo@m24:v1",
+  "B": "examen-lento-chelo@m24:r1"
+ },
+ "p01/o2": {
+  "A": "examen-lento-chelo@m24:r1",
+  "B": "examen-lento-chelo@m24:v1"
+ },
+ "p01/o3": {
+  "A": "examen-lento-chelo@m24:v1",
+  "B": "examen-lento-chelo@m24:r1"
+ }
+}

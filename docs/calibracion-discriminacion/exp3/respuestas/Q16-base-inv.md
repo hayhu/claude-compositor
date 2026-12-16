@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: La melodía de A tiene perfil y ritmo propios: los puntillos y los adornos (D5 ¾ · Eb5 ¼ · D5 ½ en c. 1, 3 y 4) y una subida real que pasa por la cromática A5–Ab5 (c. 5–6) hasta un clímax en Bb5 en f (c. 14). La de B se queda en notas largas casi con el mismo molde en cada compás (3 + 1½ + 1½ en c. 1, 3, 5, 6, 7, 11 y 16) y suena más a coral que a canción. La coda de A canta: un F4 tenido sobre terceras cromáticas que bordan sobre el pedal de Bb (c. 19–21). La de B es una escala cromática mecánica en el bajo (D4 con E4…D5, c. 18 y 20) que alterna con un acorde fijo repetido (c. 19 y 21). Además, el bajo de A, que arranca desde Bb1 (c. 1–4), le da al piano una amplitud de registro que la mano izquierda cerrada de B no tiene.
+Qué la decide: la melodía cantable y variada de A, con su clímax, frente a la línea rígida de B y su coda de escala mecánica.
+¿Reconoces alguna?: ninguna (A me suena a una Romanza sin palabras de Mendelssohn en si bemol, pero no sé identificarla)

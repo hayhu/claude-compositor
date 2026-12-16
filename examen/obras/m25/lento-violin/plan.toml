@@ -1,0 +1,173 @@
+# Examen fijo, encargo «lento-violin», método m25 (2.4 + avisos de escritura de G1, licencias con mesura,
+# sin panel J2, una ronda de crítica). Modo autónomo.
+
+[obra]
+titulo = "Romanza en mi bemol"
+slug = "lento-violin"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "romanza"
+tonalidad = "mi bemol mayor"
+compas = "4/4"
+tempo = 66
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.18
+compases_totales = 36
+recurso_firma = "La apoyatura en el 3.er tiempo (Do sobre el acorde de Mi♭, c. 1) y el Do♭ prestado del modo menor"
+modo = "autonomo"
+version_metodo = 2
+
+[concepto]
+imagen = "Una carta leída en voz alta al atardecer: la voz se calienta, se quiebra en lo alto y se calma"
+narrativa = """
+El violín canta una frase de 8 compases que baja con apoyaturas y se queda en la dominante; el piano contesta en
+el silencio. La repetición (a′) cambia el final: el Do♭ prestado (c. 14) oscurece un instante y la frase cierra
+en la tónica. En b el violín pasa a do menor, con notas tenidas que cruzan la barra, y el piano late en corcheas;
+una pedal de Si♭ lo devuelve. En a″ el tema vuelve sobre otro bajo, sube por do menor y fa menor y el Do♭ se hace
+acorde y cima (Do♭6, c. 29). La coda desciende con el Do♭ y se apaga en la tónica.
+"""
+promesa = "El Do♭: color prestado (iv) en el final de a′ (c. 14), acorde y cima del violín en el clímax (c. 29), y iv64 sobre la pedal en la coda (c. 33–34)"
+linea_fondo = "Mi♭5 sostenido en a (con la bordadura Re–Do–Si♭); la cima de a′ en La♭5 de paso; La♭5 en b; la cima Do♭6 solo en a″; la bajada Do♭5–Si♭4–La♭4–Sol4 de la coda"
+
+[motivo]
+descripcion = "Mi♭5 (negra con puntillo) – Re5 (corchea) – Do5 (negra, apoyatura sobre el acorde de tónica) – Si♭4 (negra); identidad por la apoyatura en el 3.er tiempo y el salto de 6.ª Do–La♭ del c. 2"
+ritmo = "negra con puntillo – corchea – negra – negra"
+
+[climax]
+compas = 29
+descripcion = "Clímax en el regreso (a″): el bajo nuevo sube (Sol–La♭–Do–Fa–La♭) y el tema se sale en c. 27 hacia arriba; en c. 29 la cima Do♭6 sobre iv (el color prestado de la promesa), tenida un compás y medio mientras el bajo cambia de sentido debajo (iv → ii/o7 → V7 con 9.ª menor), ff en el Fa del bajo; resuelve Do♭–Si♭–La♭ sobre V7 sin 6/4, cadencia rota a vi (c. 31) y CAP en c. 32"
+
+[[secciones]]
+id = "a"
+funcion = "frase del tema (8 c.), abierta: semicadencia"
+inicio = 1
+fin = 8
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 2
+armonia = "I I6 | IV V43 | I6 IV | ii6 V | I vi | IV V6/V | I64 V | SC:V"
+melodia = "violin"
+textura = "vl cantabile (Sol4–Sol5); m.d.: díadas en negras por debajo del vl con una voz de contralto que sube cuando el vl baja (piano.voz-interior); m.i.: bajo y arpegio de corcheas; el piano contesta en el silencio del c. 8"
+dinamica = "p dolce; mp en c. 5; p en la semicadencia"
+
+[secciones.bajo]
+salida = "mib2"
+meta = "sib1"
+grave = "sib1"
+tipo = "mixto"
+duo = "bajo por grados Mi♭–Sol–La♭–Fa–Sol–La♭ bajo el vl que baja (contrario); Do–La♭–La a la dominante"
+
+[[secciones]]
+id = "a2"
+funcion = "repetición de la frase (a′) con el final cambiado: cierra en la tónica"
+inicio = 9
+fin = 16
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I I6 | IV V43 | I6 IV | ii6 V | I vi | IV iv | I64 V7 | CAP:I V/vi"
+melodia = "violin"
+textura = "como a en c. 9–12; desde c. 13 el vl sube a La♭5 (apoyatura sobre vi) y el Do♭ prestado colorea el c. 14"
+dinamica = "p; crescendo a mf en c. 13–14; p en la cadencia"
+sorpresa = "El Do♭ del c. 14 (iv prestado): la frase se oscurece un instante antes de cerrar"
+cambia = "c. 9–12 repiten a; cambian la segunda mitad (La♭5 apoyatura en c. 13, IV–iv con el Do♭ en c. 14) y la cadencia (CAP en lugar de SC) (rep.inmediata)"
+
+[secciones.bajo]
+salida = "mib2"
+meta = "mib2"
+grave = "sib1"
+tipo = "mixto"
+duo = "como en a; en c. 14 el bajo se queda en La♭ mientras el Do pasa a Do♭ (oblicuo)"
+
+[[secciones]]
+id = "b"
+funcion = "contraste (forma.b-lento) en do menor: notas tenidas que cruzan la barra y corcheas que bajan"
+inicio = 17
+fin = 20
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "i | iv6 V | i VI | ii/o65 V"
+melodia = "piano"
+textura = "cambio de portador: la m.d. canta la cabeza del tema en do menor (Sol4–Fa5); el vl, contracanto en la cuerda Sol (Do4–La♭4) que se mueve cuando el piano se queda; m.i.: arpegio en negras (Do3–La♭2–Sol2), sin el bajo grave"
+dinamica = "mp, crescendo"
+
+[secciones.bajo]
+salida = "do2"
+meta = "sol1"
+grave = "sol1"
+tipo = "grados"
+duo = "Do–La♭–Sol, Do–La♭, Fa–Sol: el bajo baja al Sol cuando el vl sube"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición: de do menor a la dominante de Mi♭ (rota V–VI en do = IV en Mi♭); pedal de Si♭"
+inicio = 21
+fin = 24
+tonalidad = "mi bemol mayor"
+cadencia_final = "SC"
+tension = 6
+armonia = "IV ii6 | V65/V | V | SC:V V7"
+melodia = "violin"
+textura = "la cima de b (La♭5, c. 21); m.d. late en corcheas; pedal de Si♭ en c. 23–24 mientras el vl baja por grados hacia el tema"
+dinamica = "f en c. 21, diminuendo; p en la pedal"
+
+[secciones.bajo]
+salida = "lab1"
+meta = "sib1"
+grave = "lab1"
+tipo = "grados"
+duo = "La♭–La–Si♭ cromático bajo el vl que baja: contrario"
+
+[[secciones]]
+id = "a3"
+funcion = "regreso del tema (a″) con el clímax: la cabeza literal (c. 25–26) sobre otro bajo, y la frase se sale hacia la cima"
+inicio = 25
+fin = 32
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "I6 IV | IV6 V | vi V7/ii | ii ii7 | iv ii/o7 | V7 | vi IV | V7 CAP:I"
+melodia = "violin"
+textura = "m.i.: bajo en 8.as y arpegio; m.d.: díadas con la voz de contralto propia, y acordes por debajo de la cima en c. 29"
+dinamica = "mf, crescendo; ff en c. 29; diminuendo hasta p en la cadencia"
+cambia = "la cabeza de a (c. 25–26) suena literal sobre otro bajo (Sol–La♭–Do–Si♭ en lugar de Mi♭–Sol–La♭–Fa) y otra armonía; desde c. 27 la melodía sube (Mi♭–Fa–Sol–Si♭, La♭–Sol–La♭–Si♭) hasta el Do♭6"
+
+[secciones.bajo]
+salida = "sol1"
+meta = "mib2"
+grave = "sol1"
+tipo = "mixto"
+duo = "sube Sol–La♭–Do y se queda en Do y Fa mientras el vl sube; La♭–Si♭ bajo la cima y la cadencia (I64–V7); Do de la rota"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda sobre la pedal de tónica: el Do♭ vuelve y resuelve"
+inicio = 33
+fin = 36
+tonalidad = "mi bemol mayor"
+cadencia_final = "PL"
+tension = 2
+armonia = "I iv64 | iv64 I | IV64 I | PL:I"
+melodia = "violin"
+textura = "pedal de Mi♭ en la m.i.; la m.d. en blancas con la voz Si♭–Do♭ y La♭–Sol; el vl baja Sol5–La♭5 | Do♭5–Si♭4 | La♭4–Sol4 (coda.sin-novedades)"
+dinamica = "p, morendo hasta pp"
+
+[secciones.bajo]
+salida = "mib2"
+meta = "mib2"
+grave = "mib2"
+tipo = "pedal"
+duo = "pedal de tónica; el vl baja encima: oblicuo"
+
+# Licencias (m25: como máximo 4, cada una con su razón musical)
+[[licencias]]
+compas = 17
+regla = "regreso, regla 9"
+justificacion = "La cabeza del tema vuelve en el piano, en do menor, como centro de la forma (cambio de portador y de modo, mejora 1 de la crítica): es un regreso con otra capa, no una repetición rearmonizada dentro del tema"
+
+[[licencias]]
+compas = 25
+regla = "regreso, regla 9"
+justificacion = "a″: la cabeza literal sobre otro bajo y otra armonía es el regreso del tema que pide la forma a–a′–b–a″"

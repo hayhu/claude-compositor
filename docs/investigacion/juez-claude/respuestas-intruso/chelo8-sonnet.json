@@ -1,0 +1,442 @@
+[
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-mbd",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 38.0,
+   "2": 20.0,
+   "3": 17.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 38.0,
+  "elegida": "examen-lento-chelo@ext-mbd"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-mbd",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 28.0,
+   "3": 12.0,
+   "4": 48.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 28.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-mbd",
+   "real:schubert-d772"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 27.0,
+   "2": 13.0,
+   "3": 20.0,
+   "4": 40.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 20.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mbd",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-mbd"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 20.0,
+   "2": 12.0,
+   "3": 18.0,
+   "4": 50.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 50.0,
+  "elegida": "examen-lento-chelo@ext-mbd"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-mcs",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 15.0,
+   "2": 22.0,
+   "3": 18.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-mcs",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 25.0,
+   "2": 15.0,
+   "3": 15.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-mcs",
+   "real:schubert-d772"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 38.0,
+   "2": 24.0,
+   "3": 20.0,
+   "4": 18.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 20.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-mcs",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-mcs"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 20.0,
+   "2": 38.0,
+   "3": 14.0,
+   "4": 28.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 28.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-msk",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 15.0,
+   "3": 15.0,
+   "4": 30.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 40.0,
+  "elegida": "examen-lento-chelo@ext-msk"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-msk",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 8.0,
+   "2": 27.0,
+   "3": 10.0,
+   "4": 55.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 27.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-msk",
+   "real:schubert-d772"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 27.0,
+   "2": 13.0,
+   "3": 15.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-msk",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-msk"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 12.0,
+   "2": 8.0,
+   "3": 15.0,
+   "4": 65.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 65.0,
+  "elegida": "examen-lento-chelo@ext-msk"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@ext-solo",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 20.0,
+   "2": 15.0,
+   "3": 15.0,
+   "4": 50.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 20.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@ext-solo",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 40.0,
+   "2": 20.0,
+   "3": 15.0,
+   "4": 25.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 20.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@ext-solo",
+   "real:schubert-d772"
+  ],
+  "elige": 1,
+  "probs": {
+   "1": 38.0,
+   "2": 27.0,
+   "3": 15.0,
+   "4": 20.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:viardot-lamento"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@ext-solo",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@ext-solo"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 25.0,
+   "2": 10.0,
+   "3": 20.0,
+   "4": 45.0
+  },
+  "reconoce": "ninguna",
+  "acierta": true,
+  "p_cand": 45.0,
+  "elegida": "examen-lento-chelo@ext-solo"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 1,
+  "orden": [
+   "examen-lento-chelo@m24",
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento"
+  ],
+  "elige": 3,
+  "probs": {
+   "1": 8.0,
+   "2": 12.0,
+   "3": 48.0,
+   "4": 32.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 8.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 2,
+  "orden": [
+   "real:schubert-d772",
+   "examen-lento-chelo@m24",
+   "real:viardot-lamento",
+   "real:brahms-op7-3"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 20.0,
+   "2": 17.0,
+   "3": 25.0,
+   "4": 38.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 17.0,
+  "elegida": "real:brahms-op7-3"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 3,
+  "orden": [
+   "real:viardot-lamento",
+   "real:brahms-op7-3",
+   "examen-lento-chelo@m24",
+   "real:schubert-d772"
+  ],
+  "elige": 4,
+  "probs": {
+   "1": 15.0,
+   "2": 22.0,
+   "3": 23.0,
+   "4": 40.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 23.0,
+  "elegida": "real:schubert-d772"
+ },
+ {
+  "encargo": "lento-chelo",
+  "candidata": "examen-lento-chelo@m24",
+  "pos": 4,
+  "orden": [
+   "real:brahms-op7-3",
+   "real:schubert-d772",
+   "real:viardot-lamento",
+   "examen-lento-chelo@m24"
+  ],
+  "elige": 2,
+  "probs": {
+   "1": 20.0,
+   "2": 40.0,
+   "3": 25.0,
+   "4": 15.0
+  },
+  "reconoce": "ninguna",
+  "acierta": false,
+  "p_cand": 15.0,
+  "elegida": "real:schubert-d772"
+ }
+]

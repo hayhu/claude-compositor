@@ -1,0 +1,300 @@
+# Plan de «Csárdás». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-14-csardas/plan.toml
+
+[obra]
+titulo = "Csárdás"
+slug = "csardas"
+plantilla = "violonchelo-piano"
+estilo = "romantico"
+caracter = "csardas"
+tonalidad = "sol menor"
+compas = "2/4"                       # el friss (c. 17–116); el lassú (c. 1–16) va en 4/4
+tempo = 87                           # PULSO MEDIO para la cuenta del validador: 133 c. × 2 ÷ 3,05 min ≈ 87.
+                                     # Tempos reales: lassú ♩ = 58 (con rubato escrito), friss ♩ = 126 → 176
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 3.05                  # ≈ 3 min (revisión 2): lassú ≈ 68 s, friss ≈ 115 s
+compases_totales = 133
+recurso_firma = "El armónico fantasma de la cuerda Sol: el violonchelo deja sonar el Sol al aire (la tónica) sobre una 5.ª vacía y, en el mismo arco, toca su 5.º armónico natural, Si♮4, la 3.ª mayor que la tonalidad menor niega. Suena tres veces y solo en puntos estructurales: al final del tema del lassú (c. 6, fantasma: el piano lo borra con Si♭ en el c. 7), en la cadencia plagal del Meno mosso (c. 70, como 3.ª de Sol mayor, el IV de Re, con el piano subiendo Si♭3 → Si♮3 debajo) y al abrir la coda (c. 109, ya como 3.ª de la tónica, Sol mayor). Desde ahí el Si♮ entra en la propia célula (Si♭–Do♯–Re pasa a Si–Do♯–Re) y es la 3.ª de la línea de fondo que baja en la coda (Re–Do–Si–La–Sol)"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una oración sin palabras… que termina bailando"
+promesa = "El Si♮ (ver recurso_firma). En sol menor no se toca nunca fuera de sus tres apariciones: no hay V/iv (Sol mayor) en el lassú ni en el friss, la oleada II está en Si♭ y el Meno mosso en Re conserva el Si♭ (mayor armónico). Apariciones: c. 6 (presentación: armónico sobre 5.ª vacía, el I fantasma, sin explicar), c. 70 (transición al regreso: el mismo gesto, ahora IV de Re tras iv = sol menor: el piano sostiene el Si♭3 y lo sube a Si♮3 bajo el armónico, así que el IV se oye con su acorde), c. 109 (coda: la 3.ª de la tónica, con el piano en Sol mayor) y, como resolución, el moto perpetuo del violonchelo con Si♮ (c. 110–125) y el descenso final Re–Do–Si–La–Sol (c. 126–130). Progresión 1–2–3: borrado → con acorde de paso → tónica"
+narrativa = """
+Una canción para escuchar, no para bailar. El violonchelo entra solo, en la cuerda Do y luego en la Sol,
+y encuentra su célula: tres notas que suben por la 2.ª aumentada de la escala gitana (Si♭–Do♯–Re). La
+canta en la cuerda Sol, con el piano respondiendo en sus silencios como un acompañante gitano. Al acabar
+la frase deja vibrar el Sol al aire y, en el mismo arco, lo convierte en su armónico: un Si♮ que sobra,
+una luz mayor que el piano apaga en seguida con Si♭. El piano canta la segunda estrofa; el violonchelo
+sube, rapsódico, hasta lo agudo y, sobre el bordón de Re, acelera la célula hasta que se convierte en
+danza. El friss arranca con el piano de cimbalom y crece en oleadas: la primera en sol menor, la segunda,
+brillante, en Si♭ mayor, que se tuerce a Re mayor (mediante cromática). Allí todo se para: el piano
+el violonchelo canta el tema del lassú en Re, en la cuerda La, sul tasto, con armónicos en las notas largas, y en
+la cadencia el Si♭ se vuelve Si♮ y el fantasma suena otra vez, ahora con acorde. Vuelve sol menor: la
+última oleada acelera, el piano lleva el tema y el violonchelo sube por escalones hasta que, en lo más
+agudo y ff, canta el tema del lassú sobre el motor del friss (clímax). Un frenazo, un silencio y la coda:
+el Si♮ ya es la 3.ª de Sol mayor y entra en la célula; Presto y final cerrado.
+"""
+linea_de_fondo = "5̂ (Re) como nota de cabeza de todo: meta de la célula en el lassú (c. 3), 3.ª de Si♭ en la oleada II, tónica del Meno mosso (la misma altura, tres funciones: es lo que une las tonalidades). Su vecina superior Mi♭ (♭6̂, el suspiro gitano) es la cima del clímax (Mi♭5, c. 97–100, cuatro compases), que cae a Re. El descenso 5̂–4̂–3̂–2̂–1̂ solo se cumple en la coda y pasa por el Si♮: Re5–Do5–Si4–La4–Sol4 (c. 126–130); en el clímax el Mi♭ resuelve en Re sobre el V7 (c. 101–102): el suspiro ♭6̂–5̂, y la liquidación parte de ahí. Antes, cada sección cierra en 5̂, en 7̂ o en 3̂, nunca en 1̂ cantado salvo la CAP del friss I (c. 34), que es un 1̂ grave y breve"
+escalones_registro = "Cimas del violonchelo (notas pisadas): lassú Sol3 (c. 5, cuerda Sol) · lassú II Mi♭3 (c. 9, contracanto grave) · ascenso Sol4 (c. 13, cima del lassú) · cadenza Re4 · friss I La4 (c. 28) · friss II Si♭4 (c. 53) · Meno mosso: canto en la cuerda La hasta Si♭4 (c. 68), sul tasto, con armónicos en las notas largas · friss III: el moto perpetuo sube de Sol3 a Do5 (c. 79–90) · CLÍMAX: Do♯5 (c. 91–92), Re5 cuatro compases (c. 93–96) y Mi♭5 cuatro compases (c. 97–100), la única vez · coda: el moto perpetuo llega a Re5, nada por encima. El Si4 del armónico (c. 6, 68, 97) es un timbre en pp, fuera de la escalera cantada, y queda a una 3.ª mayor del Mi♭5"
+
+[motivo]
+# Idea germinal (Grundgestalt). F5: ver tematico.md.
+descripcion = "Célula X: ♭3̂–♯4̂–5̂ de la escala gitana (Si♭–Do♯–Re): 2.ª aumentada que sube y semitono que resuelve, en ritmo lombardo (semicorchea + corchea con puntillo: el chasquido del verbunkos) y una nota larga en el 5.º grado. Gesto armónico: la nota acentuada (Do♯) es ajena al acorde y resuelve por semitono en una nota del acorde. Su espejo X' (Mi♭–Fa♯–Sol, ♭6̂–7̂–1̂) es la misma forma una 4.ª más arriba (o una 5.ª más abajo: en el violonchelo, la misma digitación en la cuerda Do que X en la cuerda Sol)"
+ritmo = "semicorchea – corchea con puntillo | negra (♬. ♩) en el lassú; en el friss, dos semicorcheas y tres corcheas picadas (la nota larga hecha notas repetidas de cimbalom)"
+
+[climax]
+compas = 97                          # 97 / 133 = 73 %: el Mi♭5 (c. 97–100)
+descripcion = """
+Tipo TEMÁTICO (revisión 2, tras la crítica 2): los dos personajes a la vez. El stretto (c. 79–90) ya no es
+una escalera del violonchelo: el piano entra con la cabeza del friss y sus transposiciones, alternando
+manos y subiendo, cada 2 compases (c. 79, 81), cada compás (c. 83, 84) y cada medio compás (c. 85–88); la
+hemiolia 3+3+2 queda en los c. 79–82. El violonchelo, en moto perpetuo, rompe la secuencia en la 3.ª entrada
+con bariolage sobre el Re al aire (c. 83–88). El accelerando se para en ♩ = 150; cesura (c. 90). El clímax
+es el tema del lassú en AUMENTACIÓN (c. 91–102), subito p: Si♭4, Do♯5, Re5 cuatro compases y Mi♭5 ff
+cuatro compases (c. 97–100), mientras la armonía se mueve debajo: VI → iv7 → V9 (el Mi♭ como 9.ª menor);
+luego Mi♭ → Re sobre el V7, el suspiro ♭6̂–5̂ (c. 101–102). El piano, f, por debajo: la célula del friss en
+la m.d. y el bajo en octavas. Descarga: la liquidación hasta el silencio general (c. 108).
+"""
+
+# ----------------------------------------------------------------------------
+# PLAN TONAL: sol menor (lassú, friss I) → Si♭ mayor (friss II, III) → Re mayor con Si♭ (Meno mosso,
+#   V mayor; mediante cromática de Si♭ por cadencia rota V7 → III) → sol menor (friss III) → Sol mayor
+#   (coda). Re es la nota común de todas (5̂ de sol, 3̂ de Si♭, 1̂ de Re).
+#
+# CADENCIAS (ninguna se repite igual; un solo Cad64, en la última):
+#   c. 6 modal eólica ♭VII–i (CAI) · c. 10 frigia iv6–V (CF) · c. 14–16 semicadencia húngara viio7/V → V
+#   sobre bordón, sin etiqueta · c. 24 semicadencia con bokázó (SC) · c. 31 rota V7 → VI (CR) · c. 34
+#   auténtica V7–i, la única en menor (CAP) · c. 46 auténtica imperfecta en Si♭, la melodía en 3̂ (CAI) ·
+#   c. 58 rota hacia la mediante cromática V7 → III♯ (CR) · c. 63–64 auténtica V–I en Re con la melodía
+#   en armónico (CAP) · c. 70–71 plagal mayor IV–I en Re, con el armónico (PL) · c. 128–130 Cad64–V7–I en Sol (CAP).
+#
+# MATRIZ DE CONTRASTE: ninguna fila repite más de 2 columnas de la anterior.
+# | Sección | Ritmo dominante | Registro de la melodía | Figura del piano | Ritmo armónico | Dinámica | Carácter |
+# | Intro | libre, puntillo + chasquido | Do2–Re3 (vc. cuerda Do → Sol) | acorde arpegiado y respuesta | 1/compás | fp → p | a capriccio |
+# | La    | lombardo + notas largas, rubato | Sol2–Sol3 (vc. sul G) | tárogató: arpegios lentos y respuestas en los silencios | 1–2/compás, bordón | p | hallgató, recogido |
+# | La2   | el mismo, en el piano; contracanto en blancas | Fa♯4–Sol5 (piano) | el piano canta; vc. contracanto grave | 2/compás | p → mp | íntimo |
+# | Lb    | grupos irregulares (5, 6, 7), puntillos | Mi♭2 → Sol4 (vc. de la cuerda Do a la La) | acordes arpegiados en cada pulso, bajo en octavas | 1–2/compás | mf → f | rapsódico |
+# | Cad   | la célula acelerando (♬. → ♬ → tresillos → semicorcheas) | Mi♭3–Re4 | bordón Re–La tenido | pedal | p < mf | improvisado |
+# | F1    | ♬♪♪♪ picado + bokázó | Re3–La4 | cimbalom: trémolo de bordón y notas repetidas con apoyatura | 1/compás | p → f | danza oscura |
+# | F2    | corcheas en dobles cuerdas, bariolaje en semicorcheas | Re3–Si♭4 | esztam: bajo en el 1.º y acorde con apoyatura en el 2.º tiempo; el piano toma el tema en octavas | 1/compás | f → mf → f | brillante |
+# | Meno  | negras y corcheas cantadas, puntillos | Si♭3–Si♭4 (vc. cuerda La, sul tasto, armónicos) | halo agudo de la m.d. y arpegio en el bajo; luego arpegio en la m.d. sobre bajos tenidos | 1/compás | pp → p | suspendido, luminoso |
+# | F3    | ♬♪♪♪ en el piano; moto perpetuo de semicorcheas; el lassú en aumentación | Sol3–Mi♭5 | hemiolia 3+3+2 → cimbalom → trémolo medido entre las manos | 1/compás → pedal de V | mf → p → f → p subito → ff | acumulación |
+# | Coda  | Presto: el tema del friss en el piano y el moto perpetuo en el violonchelo; martillos | Sol2–Re5 | el piano canta en 8.as, bajo en negras; acordes martillo | 1–2/compás | mf → f → ff | jubiloso |
+#
+# PLAN HIPERMÉTRICO (frases no cuadradas): La 4 (2+2) · La2 4 · Lb 4 (1+1+2) · F1 2 + 6 + 10 + 4 ·
+#   F2 8 + 4 + 4 + 4 · Meno 6 + 8 · F3 6 + 12 + 12 + 6 · Coda 1 + 8 + 8 + 5 + 3.
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción a capriccio: el piano pone un acorde arpegiado sobre el bordón Sol–Re y responde con el tetracordo gitano que baja (Sol–Fa♯–Mi♭–Re, X' al revés); el violonchelo entra solo, fp, en la cuerda Do al aire, y descubre la célula en la cuerda Do (Mi♭–Fa♯–Sol, X') y luego en la Sol (Si♭–Do♯ → Re, X), que desemboca en el tema"
+inicio = 1
+fin = 2
+tonalidad = "sol menor"
+cadencia_final = "-"
+tension = 2
+armonia = "i | iv64"
+# bajo: G (bordón G1–D2, arpegiado) | G (el bordón del piano sigue sonando bajo el Do al aire del violonchelo: iv64 sobre el pedal)
+melodia = "violonchelo"
+textura = "c. 1: piano solo: m.i. 5.ª vacía Sol1–Re2 arpegiada, m.d. acorde arpegiado Sol–Si♭–Re y respuesta Sol4–Fa♯4–Mi♭4–Re4 en ritmo lombardo; c. 2: violonchelo solo sobre el bordón (la m.d. calla; la m.i. mantiene la 5.ª Sol1–Re2: el Do del violonchelo suena como iv64 sobre el pedal), cuerda Do → cuerda Sol"
+dinamica = "pp (piano) → fp en la entrada del violonchelo → p"
+caracter_seccion = "a capriccio"
+arco = "détaché largo, portato"
+figura_piano = "acorde arpegiado y respuesta"
+
+[[secciones]]
+id = "La"
+funcion = "tema del lassú (hallgató), 4 compases de 4/4 (2 + 2): la célula X llega a Re (5̂) y baja adornada hasta el Sol al aire, donde el piano responde en el silencio; X' (una 4.ª arriba) sube a Sol3 y cae por la escala hasta la cadencia modal eólica ♭VII–i (sin sensible) en el Sol al aire. Sobre la 5.ª vacía del piano, el violonchelo convierte el Sol en su armónico Si♮4 en el mismo arco: la promesa, sin explicar"
+inicio = 3
+fin = 6
+tonalidad = "sol menor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "i | i V7 | VI6 iv64 | VII CAI:i I %"
+# bajo: G (bordón) | G D | G G (bordón: VI6 y iv64 sobre Sol) | F G G
+sorpresa = "El armónico fantasma (c. 6): el Sol al aire del violonchelo se convierte, en el mismo arco, en Si♮4 sobre una 5.ª vacía del piano; un I mayor que nadie explica y que el piano borra con Si♭ en el c. 7"
+melodia = "violonchelo"
+textura = "violonchelo sul G (Sol2–Sol3), p espressivo, con mordentes, grupetos y portamento; piano: acordes arpegiados lentos (tárogató) sobre el bordón Sol–Re, que callan mientras el violonchelo canta y responden en sus silencios (c. 4, 3.ª y 4.ª partes: Re5–Do♯5–Re5–La4 · Do5–Si♭4); en el c. 6, la cadencia VII–i en la m.d. (Fa–Do · Re–Si♭) y, bajo el armónico, solo el bordón"
+dinamica = "p espressivo; reguladores en cada arco; pp en el armónico"
+caracter_seccion = "hallgató, recogido"
+arco = "legato, portamento, sul G; armónico en el mismo arco"
+figura_piano = "tárogató: arpegios lentos y respuestas en los silencios"
+
+[[secciones]]
+id = "La2"
+funcion = "segunda estrofa: el piano canta el tema dos octavas arriba, como un tárogató, rearmonizado (VII6, VI6, iv6) y con el final cambiado: X' sube a Sol5 y la frase acaba en la cadencia frigia iv6–V (Mi♭ → Re en el bajo), con la sensible arriba. El violonchelo, debajo, hace un contracanto de notas largas que sube por grados (Sol–La–Si♭–Do–Mi♭) y responde con mordentes en los silencios del piano"
+inicio = 7
+fin = 10
+tonalidad = "sol menor"
+cadencia_final = "CF"
+tension = 4
+armonia = "i VII6 | VI6 iv6 | VI iv | iv6 CF:V % %"
+# bajo: G A | G E♭ | E♭ C | E♭ D
+melodia = "piano"
+textura = "piano m.d. canta (Fa♯4–Sol5), legato, con acordes arpegiados en el registro medio; m.i. bajo en notas largas; el violonchelo, contracanto en la cuerda Sol y Do (La2–Mi♭3) en blancas, pp, por debajo del canto"
+dinamica = "p dolce → mp en el c. 9 → p en la cadencia, con calderón"
+caracter_seccion = "íntimo"
+arco = "legato, arcos largos"
+figura_piano = "el piano canta, acordes arpegiados en el medio"
+
+[[secciones]]
+id = "Lb"
+funcion = "ascenso rapsódico del violonchelo, de la cuerda Do a la La: X' en la cuerda Do (Mi♭2), un quintillo que sube por la escala dórica (Mi♮) hacia Do mayor (mediante cromática ♭VI → IV: Mi♭ mayor → Do mayor, nota común Sol), y el Mi♮ que vuelve a Mi♭ (iv6): la luz que se apaga; el seisillo lleva a la cima del lassú (Sol4, calderón) sobre la 7.ª disminuida húngara (Do♯ Mi Sol Si♭) y la bajada por esa disminuida en un seisillo hasta el Re al aire (V)"
+inicio = 11
+fin = 14
+tonalidad = "sol menor"
+cadencia_final = "-"
+tension = 6
+armonia = "VI IV | IV iv6 | iv % % viio7/V | viio65/V V % %"
+# bajo: E♭ C | C E♭ | C C C C♯ | E D D D   (Mi♭–Do–Mi♭–Do–Do♯–Mi–Re: sube al V)
+# F6: la disminuida dura solo la 4.ª parte del c. 13 y la 1.ª del 14 (en 1.ª inversión, para que el Do♯ del
+#   seisillo no se duplique con el bajo); el Re llega en la 2.ª. El c. 11 va en dos mitades: el quintillo
+#   cae en la 2.ª parte de Mi♭ y el Mi♮ llega con el Do mayor, no contra el Mi♭ del piano
+sorpresa = "La mediante cromática Mi♭ mayor → Do mayor (c. 11): el Mi♮ dórico abre la luz un compás y se apaga en Mi♭ (c. 12)"
+melodia = "violonchelo"
+textura = "violonchelo f, de la cuerda Do (Mi♭2) a la La (Sol4), con grupos irregulares escritos (quintillo, seisillos) y portamento en los saltos; piano: acordes arpegiados en cada pulso en el registro medio y bajo en octavas que sube (Mi♭ → Do → Mi♭ → Do♯ → Re)"
+dinamica = "mf → crescendo → f en la cima (c. 13, calderón) → diminuendo en la bajada → p en el Re"
+caracter_seccion = "rapsódico, appassionato"
+arco = "legato, détaché en los grupos, portamento"
+figura_piano = "acordes arpegiados en cada pulso, bajo en octavas"
+
+[[secciones]]
+id = "Cad"
+funcion = "cadenza del violonchelo sobre el bordón de dominante (Re–La, las cuerdas al aire): X' acelera (♬. → ♬♪ → tresillos de semicorchea) y, en el c. 16, la célula X en semicorcheas seguida de Re repetidos: la cabeza del friss, descubierta. Calderón en el Re"
+inicio = 15
+fin = 16
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "V | SC:V7"
+# F7: era V9; con el Mi♭ del violonchelo y el Do del piano sonaba la 7.ª disminuida completa (Fa♯–La–Do–Mi♭)
+#   sobre el bordón de Re: la fórmula de catálogo que el encargo prohíbe. El Mi♭ queda como apoyatura (♭9 melódica)
+# bajo: D (bordón Re1–La1 tenido)
+melodia = "violonchelo"
+textura = "violonchelo solo, ad lib. con accelerando escrito (Mi♭3–Re4); piano: 5.ª vacía Re–La tenida, pp"
+dinamica = "p → crescendo con el accelerando → mf en el Re del calderón"
+caracter_seccion = "improvisado"
+arco = "legato → détaché → spiccato"
+figura_piano = "bordón tenido"
+
+[[secciones]]
+id = "F1"
+funcion = "friss, oleada I, Allegro: el piano arranca con el cimbalom (2 c.); el tema del friss es la célula del lassú en disminución, con la nota larga convertida en notas repetidas (Si♭–Do♯–Re–Re–Re) y su espejo X' una 4.ª arriba; antecedente de 6 c. con semicadencia y bokázó (c. 24); consecuente de 10 c. con dobles cuerdas (Re al aire), cima La4 (c. 28), cadencia rota V7 → VI (c. 31) que alarga la frase y CAP en el c. 34; sin frenazo (revisión 1): la segunda idea del friss, un moto perpetuo de semicorcheas sacado de la cola del lassú (c. 3: Re–Mi♭–Re–Do–Si♭–La), arranca en el c. 35 y lleva sin parar a la oleada II sobre Fa7 (V7 de Si♭): las oleadas I y II son una sola ola de 42 compases"
+inicio = 17
+fin = 38
+tonalidad = "sol menor"
+cadencia_final = "-"
+tension = 5
+armonia = "i | i | i | i6 | VI6 | iv6 | V7 | SC:V | i | i6 | VI6 | iv | viio7/V | V7 | CR:VI | iv6 | V7 | CAP:i | i | i6 | V7/III | V7/III"
+# bajo: G | G | G | B♭ | G | E♭ | D | D | G | B♭ | G | C | C♯ | D | E♭ | E♭ | D | G | G | B♭ | F | F
+sorpresa = "Cadencia rota V7 → VI (c. 31): la frase que iba a cerrar se alarga 3 compases"
+melodia = "violonchelo"
+textura = "c. 17–24: piano cimbalom: m.i. trémolo medido de bordón Sol2–Re3 en semicorcheas, m.d. notas repetidas y acordes cortos con apoyatura (\\acciaccatura) en la parte débil, en el registro medio-agudo (Sol4–Re5, por encima del violonchelo pero sin unísonos); violonchelo spiccato en la cuerda Re y La (Re3–Sol4). c. 25–34: el violonchelo en dobles cuerdas con el Re al aire; el piano cambia: m.i. bajo en corcheas que camina (Sol–Si♭–Do–Do♯–Re), m.d. acordes con apoyatura solo en la 2.ª parte (acento de csárdás). c. 35–38: el violonchelo en moto perpetuo (semicorcheas ligadas, f); el piano sigue con el bajo que anda y el acorde en la 2.ª parte"
+dinamica = "p leggiero (c. 19) → mf (c. 25) → f en la cima (c. 28) → f en el moto perpetuo (c. 35) sin bajar hasta la oleada II"
+caracter_seccion = "danza oscura"
+arco = "spiccato, dobles cuerdas con cuerda al aire, legato en semicorcheas (moto perpetuo)"
+figura_piano = "cimbalom: trémolo de bordón y notas repetidas con apoyatura → bajo que camina y apoyatura en la 2.ª parte"
+
+[[secciones]]
+id = "F2"
+funcion = "friss, oleada II, Più mosso, en Si♭ mayor (III): el tema transformado: las notas repetidas pasan al tiempo fuerte, en 6.as dobles, y la célula al 2.º tiempo, en mayor (Re–Mi♮–Fa: la 2.ª aumentada se hace 2.ª mayor, con el ♯4̂ lidio). Período de 8 con CAI (la melodía en 3̂, c. 46). El piano toma el tema en octavas (c. 47–50) y el violonchelo hace bariolaje con el Re al aire. La célula sube en dos eslabones (IV, V7/vi) a la cima Si♭4 (c. 53), y la frase se tuerce: V7 sostenido con frenazo y cadencia rota a Re mayor (III, mediante cromática, c. 58)"
+inicio = 39
+fin = 58
+tonalidad = "si bemol mayor"
+cadencia_final = "CR"
+tension = 6
+armonia = "I | V43 | I6 | IV6 | ii6 | V65 | V7 | CAI:I | I | V7 | I6 | IV6 | IV | V7/vi | vi | ii6 | V7 | V65 | V7 | CR:III"
+# bajo: B♭ | C | D | G | E♭ | A | F | B♭ | B♭ | F | D | G | E♭ | D | G | E♭ | F | A | F | D
+sorpresa = "Cadencia rota a la mediante cromática (c. 58): el V7 de Si♭ se para y resuelve en Re mayor, la tonalidad del Meno mosso"
+melodia = "violonchelo"
+textura = "c. 39–46: violonchelo en 6.as dobles (corcheas picadas) y la célula en semicorcheas; piano esztam: m.i. bajo en 8.as en cada parte, m.d. acordes a contratiempo (Si♭4–Fa5, por encima del violonchelo), el segundo acentuado y con apoyatura (F7: arriba y no por debajo del Fa4, para no chocar en unísono con las dobles cuerdas). c. 47–50: el piano canta el tema en octavas (m.d., Re4–Fa5) y el violonchelo hace bariolaje en semicorcheas con el Re3 al aire, p. c. 51–54: subida en dos eslabones con el piano en acordes repetidos. c. 55–58: V7 con frenazo (el piano deja de golpear: corcheas → negras) y calderón sobre Re mayor"
+dinamica = "f (c. 39) → p en el bariolaje (c. 47) → crescendo → f en la cima (c. 53) → diminuendo en el frenazo → p en Re mayor (c. 58)"
+caracter_seccion = "brillante"
+arco = "dobles cuerdas picadas, bariolaje, spiccato"
+figura_piano = "esztam (bajo y acorde con apoyatura en la 2.ª parte) → el piano canta en octavas"
+
+[[secciones]]
+id = "Meno"
+funcion = "Meno mosso, quasi lento, en Re mayor (V mayor) con el Si♭ conservado (mayor armónico). Revisión 1: canta el violonchelo, en la cuerda La, sul tasto, con armónicos naturales en las notas largas; el tema del lassú, que en Re cambia de sentido sin cambiar de notas: Si♭–Do♯–Re ya no es ♭3̂–♯4̂–5̂ de sol, sino ♭6̂–7̂–1̂ de Re. 6 + 8: la primera frase cierra en Re (V–I, la melodía en el armónico Re4); la segunda va a Si♭ mayor (♭VI), cima Si♭4, y por sol menor (iv) a Sol mayor (IV): el piano sostiene el Si♭3 y lo sube a Si♮3 mientras el violonchelo deja sonar el Sol al aire y toca el armónico Si4: la promesa, ahora con acorde; plagal IV–I y Re7 que abre el regreso"
+inicio = 59
+fin = 72
+tonalidad = "re mayor"
+cadencia_final = "PL"
+tension = 2
+armonia = "iv64 | I | I6 | iv6 | V | CAP:I | I | I6 | bVI | bVI | iv | IV | PL:I | V7/IV"
+# bajo: D | D | F♯ | B♭ | A | D | D | F♯ | B♭ | B♭ | G | G | D | D
+sorpresa = "iv → IV en el c. 69–70: el Si♭3 del piano sube a Si♮3 por semitono bajo el armónico Si4 del violonchelo"
+melodia = "violonchelo"
+textura = "violonchelo en la cuerda La, sul tasto, pp, armónicos en las notas largas (La4, Re4; Si4 solo en el c. 70); piano sin «um-pa»: c. 59–64, m.d. contracanto en negras, una 8.ª por encima del canto (Fa♯5–Si♭5), y m.i. arpegio que sube desde el bajo (corchea, corchea, negra); c. 65–68, la m.d. sigue con un contracanto por encima (Re5–Sol5) y la m.i. tiene bajos de blanca; c. 69–72, acordes tenidos en el registro medio (el Si♭3 → Si♮3)"
+dinamica = "pp → p en la segunda frase → pp en el armónico (c. 70) → crescendo en el c. 72 hacia el Tempo I"
+caracter_seccion = "suspendido, luminoso"
+arco = "legato sul tasto, armónicos naturales"
+figura_piano = "halo agudo y arpegio en el bajo → arpegio agudo sobre bajos tenidos"
+
+[[secciones]]
+id = "F3"
+funcion = "friss, oleada III, Tempo I → accelerando hasta ♩ = 150: el tema vuelve en el piano (m.d. en octavas) con el violonchelo en bariolage sobre las cuerdas al aire; stretto (c. 79–90): el violonchelo en moto perpetuo y el piano con la cabeza del friss en entradas cada vez más juntas (2 compases, 1, medio), alternando manos y subiendo; el violonchelo rompe la secuencia en la 3.ª entrada con bariolage sobre el Re al aire; cesura (c. 90); CLÍMAX (c. 91–102): el tema del lassú en aumentación, subito p y crescendo al Mi♭5 ff, cuatro compases (c. 97–100), con la armonía moviéndose debajo (VI → iv7 → V9) y la resolución Mi♭ → Re sobre el V7; descarga: la célula se liquida hasta el silencio general del c. 108"
+inicio = 73
+fin = 108
+tonalidad = "sol menor"
+cadencia_final = "SC"
+tension = 9
+armonia = "i | i6 | VI6 | iv | V65 | i | i6 | i | iv | iv | III6 | VI | i | V | V | V | V7 | V7 | i | viio43/V | V6 | i | III6 | i6 | VI | VI | iv7 | V9 | V7 | V7 | i | i6 | i | iv | V7 | SC:V7"
+# bajo: G | B♭ | G | C | F♯ | G | B♭ | G | C | C | D | E♭ | G | D | D | D | D | D | G | G | F♯ | G | D | B♭ | E♭ | E♭ | C | D | D | D | G | B♭ | G | C | D | D
+melodia = "violonchelo"
+textura = "c. 73–78: el piano canta el tema en octavas (m.d.), mf, con la m.i. en corcheas; el violonchelo, bariolage con la cuerda al aire. c. 79–82: moto perpetuo del violonchelo, p; piano: hemiolia 3+3+2 en 8.as (sin acordes) y la cabeza del friss en la m.i. (c. 79) y en la m.d. (c. 81). c. 83–88: el violonchelo en bariolage sobre el Re y el La al aire; el piano, la cabeza en entradas alternas cada compás (c. 83 m.i., c. 84 m.d.) y cada medio compás (c. 85–88), subiendo. c. 89–90: pedal de dominante; cesura. c. 91–102: clímax: violonchelo en notas largas (Si♭4–Mi♭5), sul A; piano, por debajo: contracanto en octavas en la m.d. hecho con la célula del friss (Si♭2–Si♭4) y el bajo en octavas en corcheas; en el Mi♭5 los dos ff. c. 103–108: liquidación; silencio general con calderón"
+dinamica = "mf (c. 73) → p (c. 79) → crescendo largo → f (c. 90) → cesura → subito p (c. 91) → crescendo → ff en el Mi♭5 (c. 97; también el piano) → f (c. 103) → diminuendo → p → silencio"
+caracter_seccion = "acumulación"
+arco = "bariolage, legato en semicorcheas, sostenuto en la cuerda La"
+figura_piano = "el piano canta en octavas → cabeza del friss en entradas cada vez más juntas → contracanto en octavas con la célula, bajo el lassú aumentado"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda, Presto con stringendo (♩ = 176 → 192): tras el silencio, el armónico Si4 por 3.ª vez, ahora la 3.ª de la tónica (c. 109); la carrera final (c. 110–125): el violonchelo en moto perpetuo en las cuerdas Re y La (Sol3–Re5), f → ff, con el Si♮ dentro; el tema del friss en mayor en la m.i., en octavas; la m.d., acordes cortos de címbalo por encima del Si4; la última sombra (X' sobre Mi♭, c. 118–119) y el pedal de dominante (c. 122–125)"
+inicio = 109
+fin = 125
+tonalidad = "sol mayor"
+cadencia_final = "-"
+tension = 7
+armonia = "I | I6 | vi | IV6 | ii | V7 | I6 | vi | ii | bVI | bVI | IV6 | ii6 | V | V | V7 | V7"
+# bajo: G | B | E | E | A | D | B | E | A | E♭ | E♭ | E | C | D | D | D | D
+sorpresa = "El armónico fantasma, por fin con su acorde: Sol mayor (c. 109)"
+melodia = "violonchelo"
+textura = "c. 109: acorde de Sol mayor arpegiado y el armónico Si4 con calderón; c. 110–125: violonchelo en semicorcheas (Sol3–Re5), f; c. 110–117: m.i. el tema del friss en mayor, en octavas (La1–Re4), y la m.d. calla; c. 118–121: la m.i. da la cabeza X' y la m.d. responde con acordes cortos de címbalo (Si♭4–Mi♭5); c. 122–125: pedal de dominante en corcheas en la m.i. y acordes secos en la m.d."
+dinamica = "sf → p (c. 109) → f (c. 110) → crescendo (c. 120) → ff (c. 126)"
+caracter_seccion = "jubiloso, vertiginoso"
+arco = "legato en semicorcheas, cuerdas Re y La"
+figura_piano = "el tema en la m.i. (la m.d. calla); luego cabeza en la m.i. y címbalo corto en la m.d."
+
+[[secciones]]
+id = "Final"
+funcion = "el descenso 5̂–4̂–3̂–2̂–1̂ (Re–Do–Si–La–Sol, c. 126–130) lo canta el piano en octavas mientras el violonchelo sigue en semicorcheas, con el único Cad64 de la obra y CAP (la 7.ª del V7 resuelve en el violonchelo, Do5 → Si4); martillos ff con acordes del violonchelo sobre cuerdas al aire (Sol–Re–Si)"
+inicio = 126
+fin = 133
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 8
+armonia = "I6 | IV | Cad64 | V7 | CAP:I | V7 | I | I"
+# bajo: B | C | D | D | G | D | G | G
+melodia = "piano"
+textura = "c. 126–130: m.d. el descenso en octavas (Re6–Sol5), m.i. bajo en negras, violonchelo en semicorcheas debajo, ff; c. 131–133: martillos: acordes arpegiados del violonchelo con las cuerdas al aire y acordes del piano en las dos manos, ff"
+dinamica = "ff"
+caracter_seccion = "jubiloso"
+arco = "legato en semicorcheas; martellato, acordes"
+figura_piano = "el descenso en octavas; acordes martillo"
+
+[[licencias]]
+compas = 3
+regla = "nota ajena acentuada (apoyatura) sobre el bordón"
+justificacion = "Es la cabeza de la célula: el Do♯ lombardo del verbunkos cae en el tiempo, sobre la 5.ª vacía Sol–Re del piano, y resuelve en Re. El roce con el bordón es el color del género (el hallgató sobre el bordón del címbalo); sin él, la célula pierde su chasquido."
+
+[[licencias]]
+compas = 5
+regla = "nota ajena acentuada (apoyatura) sobre el bordón"
+justificacion = "Es la misma célula una 4.ª arriba (X': Mi♭–Fa♯–Sol): el Fa♯ cae sobre el bordón Sol del piano y resuelve en Sol. Mismo motivo que el c. 3: la apoyatura sobre la 5.ª vacía es el gesto del verbunkos."
+
+[[licencias]]
+compas = 59
+regla = "nota ajena acentuada (apoyatura) sobre el pedal"
+justificacion = "El tema del lassú en Re: el Do♯ de la célula cae sobre el pedal de Re del piano (iv64). Es la reinterpretación de la misma célula (♭6̂–7̂–1̂ de Re) y conserva su roce, que es lo que la hace reconocible."

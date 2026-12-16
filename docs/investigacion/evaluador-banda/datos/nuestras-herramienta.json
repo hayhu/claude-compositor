@@ -1,0 +1,292 @@
+{
+ "arioso-en-re": {
+  "resumen": {
+   "familias": {
+    "superficie": 1.53,
+    "bajo": 0.16,
+    "capas": 0.15,
+    "forma": 1.59
+   },
+   "ajustes": {
+    "melodia": 3.27,
+    "textura": 0.31,
+    "todas": 3.42
+   },
+   "lado": {
+    "superficie": "llm",
+    "bajo": "menor",
+    "capas": "menor",
+    "forma": "menor"
+   },
+   "clases": {
+    "maestro": 1,
+    "menor": 0,
+    "llm": 0
+   }
+  },
+  "plegados": 0,
+  "tramos": 1,
+  "z_estudio": 3.4236053620790825
+ },
+ "intermezzo-primera-luz": {
+  "resumen": {
+   "familias": {
+    "superficie": -1.19,
+    "bajo": -0.75,
+    "capas": -0.45,
+    "forma": 0.49
+   },
+   "ajustes": {
+    "melodia": -1.44,
+    "textura": -1.19,
+    "todas": -1.89
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "menor"
+   },
+   "clases": {
+    "maestro": 0,
+    "menor": 1,
+    "llm": 1
+   }
+  },
+  "plegados": 0,
+  "tramos": 2,
+  "z_estudio": -1.8877233578489634
+ },
+ "lamento-camino-alto": {
+  "resumen": {
+   "familias": {
+    "superficie": -0.13,
+    "bajo": -1.53,
+    "capas": -1.81,
+    "forma": 0.95
+   },
+   "ajustes": {
+    "melodia": -0.72,
+    "textura": -3.33,
+    "todas": -2.53
+   },
+   "lado": {
+    "superficie": "llm",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "menor"
+   },
+   "clases": {
+    "maestro": 0,
+    "menor": 0,
+    "llm": 2
+   }
+  },
+  "plegados": 0,
+  "tramos": 2,
+  "z_estudio": -2.527081901871158
+ },
+ "largo-en-do": {
+  "resumen": {
+   "familias": {
+    "superficie": 0.29,
+    "bajo": -0.86,
+    "capas": -0.37,
+    "forma": 0.42
+   },
+   "ajustes": {
+    "melodia": -0.15,
+    "textura": -1.23,
+    "todas": -0.52
+   },
+   "lado": {
+    "superficie": "llm",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 1,
+    "menor": 0,
+    "llm": 0
+   }
+  },
+  "plegados": 0,
+  "tramos": 1,
+  "z_estudio": null
+ },
+ "romanza-en-sol": {
+  "resumen": {
+   "familias": {
+    "superficie": -0.45,
+    "bajo": -1.53,
+    "capas": -0.69,
+    "forma": 0.09
+   },
+   "ajustes": {
+    "melodia": -1.89,
+    "textura": -2.21,
+    "todas": -2.58
+   },
+   "lado": {
+    "superficie": "llm",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 0,
+    "menor": 0,
+    "llm": 2
+   }
+  },
+  "plegados": 0,
+  "tramos": 2,
+  "z_estudio": -2.576753234478623
+ },
+ "romanza-en-vela": {
+  "resumen": {
+   "familias": {
+    "superficie": -0.41,
+    "bajo": -1.13,
+    "capas": -0.49,
+    "forma": 0.6
+   },
+   "ajustes": {
+    "melodia": -1.19,
+    "textura": -1.62,
+    "todas": -1.85
+   },
+   "lado": {
+    "superficie": "llm",
+    "bajo": "menor",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 0,
+    "menor": 2,
+    "llm": 1
+   }
+  },
+  "plegados": 0,
+  "tramos": 3,
+  "z_estudio": -1.5509855492864315
+ },
+ "humoresque-en-fa": {
+  "resumen": {
+   "familias": {
+    "superficie": -0.25,
+    "bajo": -0.45,
+    "capas": -0.69,
+    "forma": -0.6
+   },
+   "ajustes": {
+    "melodia": 0.02,
+    "textura": -1.14,
+    "todas": -0.81
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "menor",
+    "capas": "menor",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 3,
+    "menor": 0,
+    "llm": 0
+   }
+  },
+  "plegados": 0,
+  "tramos": 3,
+  "z_estudio": -1.1674723504248496
+ },
+ "rondo-brillante": {
+  "resumen": {
+   "familias": {
+    "superficie": -0.13,
+    "bajo": -0.79,
+    "capas": -1.42,
+    "forma": 0.17
+   },
+   "ajustes": {
+    "melodia": -0.91,
+    "textura": -2.18,
+    "todas": -2.41
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 3,
+    "menor": 0,
+    "llm": 4
+   }
+  },
+  "plegados": 0,
+  "tramos": 7,
+  "z_estudio": -2.6338474969317396
+ },
+ "tarantela-en-mi": {
+  "resumen": {
+   "familias": {
+    "superficie": -0.25,
+    "bajo": -1.78,
+    "capas": -1.65,
+    "forma": -0.03
+   },
+   "ajustes": {
+    "melodia": -1.68,
+    "textura": -3.14,
+    "todas": -3.26
+   },
+   "lado": {
+    "superficie": "menor",
+    "bajo": "llm",
+    "capas": "llm",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 1,
+    "menor": 3,
+    "llm": 5
+   }
+  },
+  "plegados": 0,
+  "tramos": 9,
+  "z_estudio": -3.587994247306701
+ },
+ "csardas": {
+  "resumen": {
+   "familias": {
+    "superficie": -0.38,
+    "bajo": -0.2,
+    "capas": -0.3,
+    "forma": -0.74
+   },
+   "ajustes": {
+    "melodia": -1.0,
+    "textura": -0.39,
+    "todas": -1.86
+   },
+   "lado": {
+    "superficie": "llm",
+    "bajo": "menor",
+    "capas": "menor",
+    "forma": "llm"
+   },
+   "clases": {
+    "maestro": 4,
+    "menor": 0,
+    "llm": 1
+   }
+  },
+  "plegados": 0,
+  "tramos": 5,
+  "z_estudio": -1.9443553151018012
+ }
+}

@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B tiene un tema que se canta y se recuerda (c. 3: la3 tenido, suspiro si♭–la, bajada a mi3). Vuelve una tercera arriba en sol menor (c. 10) y, al final, literal pero con el bajo una octava más grave (c. 15–16, si♭1–la1 guardados para el cierre), con la tercera de picardía en c. 17. Su cima está bien construida: la subida con notas ligadas sobre el pedal de la (c. 11–12) desemboca en la napolitana *f* en sexta (c. 13, hacia el 76 %), y el piano calla mientras el violonchelo baja solo por la disminuida hasta la cadencia (c. 13–14). A tiene buenos detalles (el bajo cromático que sube la2–si♭1 en c. 8–11 hasta el *f* de c. 11, el *pp* súbito de c. 12 y el mi♭ de c. 13, que tuerce la figura de c. 7), pero es casi todo figuración en semicorcheas y fusas, en secuencias mecánicas de tres y cuatro eslabones (c. 3–5, c. 8–11), y no tiene una melodía que vuelva. Además, cierra con la misma fórmula de c. 6 (c. 14).
+Qué la decide: B tiene un tema cantable que vuelve con otra capa y llega a una cima ganada; A es figuración en secuencia sin una línea que recordar.
+¿Reconoces alguna?: ninguna

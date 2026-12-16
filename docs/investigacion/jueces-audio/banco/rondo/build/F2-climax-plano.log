@@ -1,0 +1,21 @@
+== banco-rondo-F2-climax-plano.ly
+   partitura:    salida\banco-rondo-F2-climax-plano\banco-rondo-F2-climax-plano.pdf
+   midi:         salida\banco-rondo-F2-climax-plano\banco-rondo-F2-climax-plano.mid
+   eventos:      salida\banco-rondo-F2-climax-plano\banco-rondo-F2-climax-plano.eventos.tsv
+   audio:        salida\banco-rondo-F2-climax-plano\banco-rondo-F2-climax-plano.mp3
+   interpretado: salida\banco-rondo-F2-climax-plano\banco-rondo-F2-climax-plano.interpretado.mp3
+   sonido:
+   banco-rondo-F2-climax-plano.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 2.9 s, 128 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 6.8 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 7.0 s, mezcla 6.2 s; solista: melodía − piano -2.1 dB → +3.0 dB a la cuerda; violin: articulaciones: sustain 732, spiccato 202, staccato 12; keyswitches: 150; cambios de arco: 0; mezcla -21.2 LUFS, pico -2.8 dBTP → ganancia +3.2 dB, limitador hasta −1.9 dB → -18.0 LUFS, LRA 7.1 LU, pico -1.5 dBTP
+   banco-rondo-F2-climax-plano.interpretado.mp3: sala por convolución (Jack Lyons, jack_lyons_lp2_estereo_48k.wav); pistas: violin (sfizz 4.3 s, 130 MiB; pan -0.20, sala -7 dB, C80 +9.7 dB), piano (FluidSynth 6.8 s, 1245 MiB; pan +0.10, sala -4 dB, C80 +7.6 dB); render 6.9 s, mezcla 6.5 s; solista: melodía − piano +0.7 dB → +3.0 dB a la cuerda; violin: articulaciones: legato 677, spiccato 201, sustain 48, staccato 10, marcato 10; keyswitches: 172; cambios de arco: 0; valles de legato rellenos: 506; mezcla -22.5 LUFS, pico -5.1 dBTP → ganancia +4.5 dB, limitador hasta −0.9 dB → -18.0 LUFS, LRA 9.4 LU, pico -1.5 dBTP
+   interpretación:
+      notas: 2355; frases: 26 (SC1, CAI3, SC2, fin1, fin1, CAP3, SC2, SC1, SC2, SC1, CAP3, SC1, fin1, fin1, fin1, fin1, SC2, SC1, SC1, fin1, fin1, CR1, fin1, fin1, CAP2, CAP4)
+      fronteras por nivel: 6 de frase, 5 de período, 3 de sección, 1 final; elididas: 11
+      perfiles (desde la sección): A1 danza, C cantabile, Des danza, Cad rapsodico, Coda stretta
+      duración: 174.2 s → 175.4 s (×1.007; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.2, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −22 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 43
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 113 notas; final de arco en 184
+      notas colgadas: 0
+

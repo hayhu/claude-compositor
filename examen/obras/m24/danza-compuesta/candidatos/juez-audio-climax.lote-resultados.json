@@ -1,0 +1,108 @@
+[
+ {
+  "id": "q01",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  },
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "x": 24,
+   "y": 24
+  },
+  "produccion": {
+   "x": 3,
+   "y": 3
+  },
+  "diferencias": [
+   "00:00–01:02 — No se perciben diferencias audibles claras entre A y B ni en la composición (notas, ritmo, forma, tiempos) ni en la producción (timbre, reverberación, mezcla); ambas grabaciones suenan prácticamente idénticas de oído."
+  ],
+  "rc": 0,
+  "segundos": 107
+ },
+ {
+  "id": "q02",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  },
+  "valido": true,
+  "mejor": "A",
+  "elegido": "y",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "y": 26,
+   "x": 21
+  },
+  "produccion": {
+   "y": 3,
+   "x": 3
+  },
+  "diferencias": [
+   "00:00–00:55 — Misma composición nota por nota y misma producción/mezcla en ambas grabaciones (A, puente de piano, B lírica, retransición y retorno A').",
+   "00:56–01:01 — Cambio compositivo en el clímax/coda: tras la misma escala ascendente (00:54–00:55), A alcanza el registro más agudo retomando con brillo el motivo rítmico rápido del inicio y cascadas ágiles hacia el final; B frena el impulso con notas más largas y sostenidas en descenso más lineal y menos brillante.",
+   "01:01–01:05 — Ambas vuelven a coincidir en la misma figura rítmica cadencial de cierre en sol menor."
+  ],
+  "rc": 0,
+  "segundos": 130
+ },
+ {
+  "id": "q03",
+  "clave": {
+   "A": "x",
+   "B": "y"
+  },
+  "valido": true,
+  "mejor": "A",
+  "elegido": "x",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "x": 24,
+   "y": 23
+  },
+  "produccion": {
+   "x": 3,
+   "y": 3
+  },
+  "diferencias": [
+   "00:00–00:44 — Prácticamente idénticas en notas, forma, ritmo, dinámica y producción (misma música y mismo sonido de violín y piano).",
+   "00:45–00:48 — Diferencia compositiva en el clímax: en A el violín alcanza la cima aguda y la sostiene con valores más largos y un descenso amplio/cantabile; en B ataca el mismo registro culminante con notas repetidas rápidas y una bajada escalística/ornamental más densa y apresurada.",
+   "00:48–00:51 — Ambas vuelven a coincidir en el gesto rítmico cadencial y el acorde final en tónica."
+  ],
+  "rc": 0,
+  "segundos": 102
+ },
+ {
+  "id": "q04",
+  "clave": {
+   "A": "y",
+   "B": "x"
+  },
+  "valido": true,
+  "mejor": "iguales",
+  "elegido": "iguales",
+  "misma_musica": true,
+  "confianza": 4,
+  "reconoce": "ninguna",
+  "suma_composicion": {
+   "y": 24,
+   "x": 24
+  },
+  "produccion": {
+   "y": 3,
+   "x": 3
+  },
+  "diferencias": [],
+  "rc": 0,
+  "segundos": 86
+ }
+]

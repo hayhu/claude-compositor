@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A construye el discurso como un diálogo real: el giro de bordaduras pasa del violín (c. 7-9) al piano (c. 15-17), el tema en arpegio de notas repetidas del violín (c. 62-77) vuelve íntegro en el piano mientras el violín toma el acompañamiento (c. 78-93), y el martilleo en octavas de si con silencios cruzados entre los dos instrumentos (c. 53-61) produce un efecto rítmico de verdadero scherzo. B tiene un arco dramático más claro (crescendo hasta el do#7 de c. 104, trío más lento en c. 121, stretta en c. 157), pero satura el motivo do#-re-do# (c. 1, 5, 13, 23, 61, 79, 86, 117, 141, 152) y deja casi siempre al piano en acordes a contratiempo (c. 3-10, 17-22, 80-90, 143-150). Los compases estáticos de A (c. 96-99, 102-108, 158-165) pesan, pero a ♩ = 240, con un compás por pulso, funcionan como tensión acumulada, mientras que en B la repetición es de fórmula y no de energía.
+Qué la decide: la invención textural y el intercambio de papeles de A frente a la uniformidad de la textura y del motivo en B.
+¿Reconoces alguna?: ninguna con seguridad (A suena a scherzo beethoveniano para violín y piano, sin poder decir cuál)

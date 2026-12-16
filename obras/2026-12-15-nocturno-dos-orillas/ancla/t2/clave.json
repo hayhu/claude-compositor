@@ -1,0 +1,66 @@
+{
+ "p01/o1": {
+  "grupo": "lento-6-8",
+  "A": "noc-b2",
+  "B": "siciliano",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -3
+   ],
+   "baj": [
+    -9,
+    -15
+   ]
+  },
+  "tonalidad": "fa sostenido menor"
+ },
+ "p01/o2": {
+  "grupo": "lento-6-8",
+  "A": "siciliano",
+  "B": "noc-b2",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -3
+   ],
+   "baj": [
+    -9,
+    -15
+   ]
+  },
+  "tonalidad": "fa sostenido menor"
+ },
+ "p02/o1": {
+  "grupo": "lento-6-8",
+  "A": "noc-b2",
+  "B": "noc-b",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "fa sostenido menor"
+ },
+ "p02/o2": {
+  "grupo": "lento-6-8",
+  "A": "noc-b",
+  "B": "noc-b2",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "fa sostenido menor"
+ }
+}

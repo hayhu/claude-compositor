@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: En A el violonchelo canta de verdad en su registro agudo desde la entrada (c. 3-4: A4-D5-Bb4, el salto a E5), y la pieza tiene un solo arco claro: la cima en F5 sobre nota larga en el c. 12, la bajada sobre el pedal de La en el c. 13 y una coda en el c. 15-16 que retoma el gesto inicial dos octavas más abajo hasta el Re mayor final. En B la línea está hecha casi toda de arpegios y apoyaturas en secuencia (c. 5-9), y del c. 10 al 13 sube por una escalera mecánica de notas ligadas con el mismo ritmo (D4, F4, A4, C5) sobre dos compases de piano idénticos (c. 11-12). Además, el piano de B va por encima del violonchelo (c. 8-10, hasta Bb5) y le quita el primer plano. A tiene su punto débil en los arpegios de estudio de los c. 8-9, y el giro napolitano de B en el c. 13 (Eb, descenso hasta C#3) es el mejor momento de las dos partituras, pero llega demasiado tarde para salvar el conjunto.
+Qué la decide: la melodía de A canta y llega a su cima en el sitio justo; la de B es arpegio y secuencia por debajo del piano.
+¿Reconoces alguna?: ninguna

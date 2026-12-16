@@ -1,0 +1,37 @@
+# Ancla del tema (F5, eleg.ancla): candidatos A y B (el C se descartó por mel.salto) frente a dos reales lentos 4/4
+semilla = 20261216
+
+[[tema]]
+id = "cand-a"
+ly = "examen/obras/m28/lento-violin/bocetos.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "mi bemol mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "cand-b"
+ly = "examen/obras/m28/lento-violin/bocetos.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "mi bemol mayor"
+tramos = [[17, 32]]
+
+[[tema]]
+id = "handel"
+corpus = "handel-hwv361-1"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "mozart"
+corpus = "ancla-mozart-k458-3"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "lento44"
+compas = "4/4"
+pulso = "4"
+compases = 16
+pruebas = ["cand-a", "cand-b"]
+anclas = ["handel", "mozart"]
+encargo = "Dos temas lentos y cantables (Andante, romanza), 16 compases cada uno. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

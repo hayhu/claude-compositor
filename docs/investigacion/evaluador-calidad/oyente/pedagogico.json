@@ -1,0 +1,749 @@
+[
+ {
+  "id": "burgmuller-op100-1",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.8085438920635514,
+  "ic": 2.5634704974439746,
+  "pir_h2": 0.13552054836376712,
+  "n": 241
+ },
+ {
+  "id": "burgmuller-op100-2",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.9700299407634106,
+  "ic": 2.5067460156076193,
+  "pir_h2": 0.41788163933463024,
+  "n": 174
+ },
+ {
+  "id": "burgmuller-op100-3",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.629477020790659,
+  "ic": 2.959581198684522,
+  "pir_h2": 0.24024118589496313,
+  "n": 148
+ },
+ {
+  "id": "burgmuller-op100-4",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.6585886878947624,
+  "ic": 1.9520617481233633,
+  "pir_h2": 0.15911220818845737,
+  "n": 273
+ },
+ {
+  "id": "burgmuller-op100-5",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.7061961336664879,
+  "ic": 2.155454718696594,
+  "pir_h2": 0.08896285489208906,
+  "n": 244
+ },
+ {
+  "id": "burgmuller-op100-6",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.46854164169234297,
+  "ic": 2.4886824253665414,
+  "pir_h2": 0.04604486256414703,
+  "n": 248
+ },
+ {
+  "id": "burgmuller-op100-7",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.6757938822114176,
+  "ic": 3.0127170648806523,
+  "pir_h2": 0.14849586710281362,
+  "n": 338
+ },
+ {
+  "id": "burgmuller-op100-8",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.6229248904197756,
+  "ic": 2.0275483008795616,
+  "pir_h2": 0.03099974532056867,
+  "n": 316
+ },
+ {
+  "id": "burgmuller-op100-9",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.570131810395192,
+  "ic": 2.425935994976227,
+  "pir_h2": 0.4463782277051999,
+  "n": 224
+ },
+ {
+  "id": "burgmuller-op100-10",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.7503770839650779,
+  "ic": 2.434263919774689,
+  "pir_h2": -0.024635118283346788,
+  "n": 311
+ },
+ {
+  "id": "burgmuller-op100-11",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.9988617147882163,
+  "ic": 3.007672640695543,
+  "pir_h2": 0.2667214820793154,
+  "n": 179
+ },
+ {
+  "id": "burgmuller-op100-12",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.652655597255112,
+  "ic": 2.3309592337933354,
+  "pir_h2": 0.13408331293755527,
+  "n": 332
+ },
+ {
+  "id": "burgmuller-op100-13",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.7130012494755352,
+  "ic": 2.8592061311611885,
+  "pir_h2": 0.21936164679354134,
+  "n": 285
+ },
+ {
+  "id": "burgmuller-op100-14",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.921236337903411,
+  "ic": 2.7285216600643123,
+  "pir_h2": 0.24455634682912614,
+  "n": 383
+ },
+ {
+  "id": "burgmuller-op100-15",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.7608715302079024,
+  "ic": 2.4189457542051054,
+  "pir_h2": -0.07254713038721666,
+  "n": 244
+ },
+ {
+  "id": "burgmuller-op100-16",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 1.1125676869362833,
+  "ic": 2.9630676727698924,
+  "pir_h2": 0.16745348145046943,
+  "n": 198
+ },
+ {
+  "id": "burgmuller-op100-17",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.9086059831343622,
+  "ic": 2.7594403015095317,
+  "pir_h2": 0.3856025554243672,
+  "n": 222
+ },
+ {
+  "id": "burgmuller-op100-18",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.8323576232122534,
+  "ic": 2.4069499745526346,
+  "pir_h2": 0.3187589308039497,
+  "n": 262
+ },
+ {
+  "id": "czerny-op840-1",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 1.0297446840266296,
+  "ic": 2.666999912080831,
+  "pir_h2": 0.2515917139388205,
+  "n": 334
+ },
+ {
+  "id": "czerny-op840-2",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.8210494106439931,
+  "ic": 2.439435239656514,
+  "pir_h2": 0.059628850816016744,
+  "n": 529
+ },
+ {
+  "id": "czerny-op840-3",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 1.0793018598215582,
+  "ic": 2.8638958041746028,
+  "pir_h2": 0.13751233674801971,
+  "n": 385
+ },
+ {
+  "id": "czerny-op840-4",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 1.043549441648747,
+  "ic": 2.8348768777379942,
+  "pir_h2": 0.16599163548575344,
+  "n": 453
+ },
+ {
+  "id": "czerny-op840-5",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.6435136714983731,
+  "ic": 2.179308266400073,
+  "pir_h2": 0.03987642119263006,
+  "n": 804
+ },
+ {
+  "id": "czerny-op840-6",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 1.0346351487246905,
+  "ic": 2.7573264638756214,
+  "pir_h2": 0.17494697300535966,
+  "n": 463
+ },
+ {
+  "id": "czerny-op840-7",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.8639182270789253,
+  "ic": 2.6755917936528553,
+  "pir_h2": 0.09425522079993462,
+  "n": 535
+ },
+ {
+  "id": "czerny-op840-8",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.5888851591062022,
+  "ic": 1.876725178737923,
+  "pir_h2": 0.23767633241792013,
+  "n": 300
+ },
+ {
+  "id": "czerny-op840-9",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.8797703472482847,
+  "ic": 2.442197363852731,
+  "pir_h2": 0.24085056312048558,
+  "n": 497
+ },
+ {
+  "id": "czerny-op840-10",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.9240355868714433,
+  "ic": 2.8267384930825736,
+  "pir_h2": -0.024525953158330265,
+  "n": 590
+ },
+ {
+  "id": "kuhlau-op20-1-1",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.6082502682829829,
+  "ic": 2.17442229441292,
+  "pir_h2": 0.15083038002687396,
+  "n": 850
+ },
+ {
+  "id": "kuhlau-op20-1-2",
+  "nivel": "menor",
+  "caracter": "lento",
+  "pir_simple": 0.8155714410416504,
+  "ic": 2.677480256785768,
+  "pir_h2": 0.14425694315094567,
+  "n": 164
+ },
+ {
+  "id": "kuhlau-op20-1-3",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.43971900297487737,
+  "ic": 1.8657110890520636,
+  "pir_h2": 0.08468463728586237,
+  "n": 906
+ },
+ {
+  "id": "clementi-op36",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.8060664631041312,
+  "ic": 2.5508991074603586,
+  "pir_h2": -0.07194872658626784,
+  "n": 441
+ },
+ {
+  "id": "dussek-op46-1",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.7928838464359282,
+  "ic": 2.3313075804630627,
+  "pir_h2": 0.17915417622910726,
+  "n": 1019
+ },
+ {
+  "id": "dussek-op46-2",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.5835156284930224,
+  "ic": 2.309813299630485,
+  "pir_h2": -0.027221756666225817,
+  "n": 1408
+ },
+ {
+  "id": "dussek-op46-3",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.8816619167908825,
+  "ic": 2.514399551129385,
+  "pir_h2": 0.16464591947986995,
+  "n": 903
+ },
+ {
+  "id": "dussek-op46-4",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.9409312152252599,
+  "ic": 2.695982769386502,
+  "pir_h2": 0.12009080284497294,
+  "n": 858
+ },
+ {
+  "id": "dussek-op46-5",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.7771587498851545,
+  "ic": 2.327887308708538,
+  "pir_h2": 0.18627192066165857,
+  "n": 883
+ },
+ {
+  "id": "dussek-op46-6",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.5319255570406062,
+  "ic": 1.937293135126264,
+  "pir_h2": 0.10056111476903265,
+  "n": 1315
+ },
+ {
+  "id": "vanhal-op42-1",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.8234762904913036,
+  "ic": 2.358178438131548,
+  "pir_h2": 0.40364595949178467,
+  "n": 255
+ },
+ {
+  "id": "pleyel-rondo",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.8832269333356133,
+  "ic": 2.318688520943971,
+  "pir_h2": 0.27722090962532375,
+  "n": 251
+ },
+ {
+  "id": "streabbog-etoiles-1",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.8037125740492997,
+  "ic": 2.0481639038836574,
+  "pir_h2": 0.22011230684428634,
+  "n": 226
+ },
+ {
+  "id": "behr-in-may",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.7397960326288603,
+  "ic": 2.614965801841713,
+  "pir_h2": 0.38672385593455705,
+  "n": 71
+ },
+ {
+  "id": "muller-siciliano",
+  "nivel": "menor",
+  "caracter": "lento",
+  "pir_simple": 0.5152884549954768,
+  "ic": 2.4820166243150745,
+  "pir_h2": 0.29862935780592303,
+  "n": 131
+ },
+ {
+  "id": "smallwood-harebell",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.9334198682740955,
+  "ic": 2.586055808376772,
+  "pir_h2": 0.43259053210892345,
+  "n": 167
+ },
+ {
+  "id": "blumenthal-deux-anges",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.45495665269433944,
+  "ic": 2.6605410708250914,
+  "pir_h2": 0.3095699364035094,
+  "n": 423
+ },
+ {
+  "id": "laub-op7",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.7241199568377119,
+  "ic": 2.7158938247905025,
+  "pir_h2": 0.37962225716605374,
+  "n": 340
+ },
+ {
+  "id": "petzold-anh114",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.9513562901396644,
+  "ic": 2.5553004629626823,
+  "pir_h2": 0.13776401373075856,
+  "n": 249
+ },
+ {
+  "id": "petzold-anh115",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 1.0701535265459352,
+  "ic": 2.7798326096316366,
+  "pir_h2": 0.035129530712326315,
+  "n": 225
+ },
+ {
+  "id": "schumann-op68-4",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.5228725680494916,
+  "ic": 2.7565721339828824,
+  "pir_h2": 0.38338222485373363,
+  "n": 63
+ },
+ {
+  "id": "schumann-op68-5",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.8015642623424607,
+  "ic": 2.3525405566954642,
+  "pir_h2": 0.312313994764231,
+  "n": 89
+ },
+ {
+  "id": "schumann-op68-9",
+  "nivel": "maestro",
+  "caracter": "lento",
+  "pir_simple": 1.0144016425744753,
+  "ic": 2.959077517706268,
+  "pir_h2": 0.3741912318621244,
+  "n": 120
+ },
+ {
+  "id": "schumann-op68-13",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 1.0127289290455737,
+  "ic": 2.847504584758752,
+  "pir_h2": 0.259536445209206,
+  "n": 361
+ },
+ {
+  "id": "schumann-op68-14",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 1.2005988054668126,
+  "ic": 3.3109374174436748,
+  "pir_h2": 0.20994619113730886,
+  "n": 335
+ },
+ {
+  "id": "schumann-op68-25",
+  "nivel": "maestro",
+  "caracter": "rapido",
+  "pir_simple": 1.0754594212190016,
+  "ic": 2.932700933353223,
+  "pir_h2": 0.0784223946339238,
+  "n": 335
+ },
+ {
+  "id": "schumann-op68-32",
+  "nivel": "maestro",
+  "caracter": "lento",
+  "pir_simple": 1.2839383466477783,
+  "ic": 3.6089192327710506,
+  "pir_h2": 0.14972556045143848,
+  "n": 397
+ },
+ {
+  "id": "schumann-op68-36",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.6220682035004771,
+  "ic": 1.9266156695588466,
+  "pir_h2": 0.10385549282086075,
+  "n": 293
+ },
+ {
+  "id": "schumann-op124-16",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.9873583480830191,
+  "ic": 2.9713696382460357,
+  "pir_h2": 0.31673892680320376,
+  "n": 410
+ },
+ {
+  "id": "mozart-k2",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 1.1283440393082884,
+  "ic": 3.0720904218017444,
+  "pir_h2": 0.6046378857029048,
+  "n": 113
+ },
+ {
+  "id": "haydn-hobxvi28-1",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.6182913902427842,
+  "ic": 2.400710644480501,
+  "pir_h2": 0.2288938611719907,
+  "n": 1198
+ },
+ {
+  "id": "haydn-hobxvi28-2",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.7185083352862742,
+  "ic": 2.6005902986800242,
+  "pir_h2": -0.0037670609214369966,
+  "n": 672
+ },
+ {
+  "id": "haydn-hobxvi28-3",
+  "nivel": "maestro",
+  "caracter": "rapido",
+  "pir_simple": 0.7962580384023711,
+  "ic": 2.626429552528366,
+  "pir_h2": 0.26376537473719974,
+  "n": 937
+ },
+ {
+  "id": "beethoven-op49-2-1",
+  "nivel": "maestro",
+  "caracter": "rapido",
+  "pir_simple": 0.5420598690528059,
+  "ic": 2.2203820956254887,
+  "pir_h2": 0.18404118007390755,
+  "n": 1089
+ },
+ {
+  "id": "beethoven-op10-2-2",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.8395839333195873,
+  "ic": 2.525167307803918,
+  "pir_h2": 0.7990073406378635,
+  "n": 512
+ },
+ {
+  "id": "beethoven-woo82",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 1.020442875827073,
+  "ic": 2.512830309917437,
+  "pir_h2": 0.37543180818089994,
+  "n": 490
+ },
+ {
+  "id": "beethoven-woo55",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.3029228468042658,
+  "ic": 2.8093865246313725,
+  "pir_h2": 0.17943718834107864,
+  "n": 470
+ },
+ {
+  "id": "brahms-op39-10",
+  "nivel": "maestro",
+  "caracter": "rapido",
+  "pir_simple": 0.9010998898525128,
+  "ic": 2.4071674405397476,
+  "pir_h2": 0.22109490801228446,
+  "n": 144
+ },
+ {
+  "id": "bach-bwv772",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.1730815336642498,
+  "ic": 2.3957753057515165,
+  "pir_h2": 0.18197432059272847,
+  "n": 237
+ },
+ {
+  "id": "bach-bwv775",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.1754606543179044,
+  "ic": 2.663730303021741,
+  "pir_h2": 0.14006340022422367,
+  "n": 242
+ },
+ {
+  "id": "bach-bwv779",
+  "nivel": "maestro",
+  "caracter": "rapido",
+  "pir_simple": 0.5401020092592528,
+  "ic": 2.6681483841257156,
+  "pir_h2": 0.19900237969291218,
+  "n": 294
+ },
+ {
+  "id": "bach-bwv784",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.31836742521881434,
+  "ic": 2.788940973749335,
+  "pir_h2": 0.32389356046604245,
+  "n": 298
+ },
+ {
+  "id": "bach-bwv924",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.34071760077189794,
+  "ic": 3.0905416096583798,
+  "pir_h2": 0.22950449157112995,
+  "n": 221
+ },
+ {
+  "id": "chopin-op28-9",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.4833426708833108,
+  "ic": 2.6426038461853585,
+  "pir_h2": 0.5034795923604748,
+  "n": 155
+ },
+ {
+  "id": "chopin-op28-17",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.6477681827243543,
+  "ic": 3.0667582425992395,
+  "pir_h2": 0.488537994058147,
+  "n": 498
+ },
+ {
+  "id": "chopin-op28-23",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.5082447935396315,
+  "ic": 2.5555760441560826,
+  "pir_h2": 0.6999882108078916,
+  "n": 333
+ },
+ {
+  "id": "bach-bwv816-gavotte",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.9708983306091988,
+  "ic": 2.619477994074179,
+  "pir_h2": 0.10273188662691779,
+  "n": 255
+ },
+ {
+  "id": "bach-bwv816-bourree",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 1.3118799181029919,
+  "ic": 3.299747651473481,
+  "pir_h2": 0.15906760650737917,
+  "n": 332
+ },
+ {
+  "id": "bach-bwv816-loure",
+  "nivel": "maestro",
+  "caracter": "lento",
+  "pir_simple": 1.4169347617546393,
+  "ic": 3.3100868947016036,
+  "pir_h2": 0.12492465442196699,
+  "n": 222
+ },
+ {
+  "id": "bach-bwv817-menuet",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 0.8911415787843094,
+  "ic": 2.579002753269177,
+  "pir_h2": 0.08022279240779451,
+  "n": 221
+ },
+ {
+  "id": "bach-bwv817-polonaise",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 1.1282899984328416,
+  "ic": 2.7522812910616796,
+  "pir_h2": 0.14540306059133373,
+  "n": 277
+ },
+ {
+  "id": "bach-bwv817-gavotte",
+  "nivel": "maestro",
+  "caracter": "moderado",
+  "pir_simple": 1.3001668790988579,
+  "ic": 3.0797215609533617,
+  "pir_h2": 0.14539739829022044,
+  "n": 207
+ },
+ {
+  "id": "clementi-op36-2",
+  "nivel": "menor",
+  "caracter": "lento",
+  "pir_simple": 0.18324382694492541,
+  "ic": 2.9600953714476903,
+  "pir_h2": 0.18324382694492541,
+  "n": 146
+ },
+ {
+  "id": "clementi-op36-3",
+  "nivel": "menor",
+  "caracter": "rapido",
+  "pir_simple": 0.727260302357477,
+  "ic": 2.2615205772862255,
+  "pir_h2": 0.3570501074194162,
+  "n": 258
+ },
+ {
+  "id": "dussek-op46-6-2",
+  "nivel": "menor",
+  "caracter": "moderado",
+  "pir_simple": 0.9040679904539463,
+  "ic": 2.5479903344705512,
+  "pir_h2": 0.2337050205616926,
+  "n": 161
+ }
+]

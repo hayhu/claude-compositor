@@ -1,0 +1,120 @@
+# ============================================================================
+# PLAN DE LA PIEZA SB2 (calibración de discriminación, exp. 3, «sin alma»).
+# Plan armónico, formal y de textura sacado de un fragmento de una obra real de repertorio:
+# la primera parte de una danza en 3/4 para piano, hasta su cadencia (18 compases, sin la
+# repetición). No contiene ninguna nota de la melodía: el compositor inventa el tema, sus
+# ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB2/plan.toml
+#
+# Notas del análisis:
+# - El c. 1 es completo (sin anacrusa) y no hay introducción.
+# - Primera parte de una forma binaria: un período de la tónica que se alarga a 10 compases
+#   (2 + 2 + 6) y cierra en la tónica con una cadencia débil; después, sin transición, la
+#   dominante se afirma como tónica nueva (mi mayor) y la parte cierra con cadencia perfecta
+#   en ella (c. 18).
+# - Ritmo armónico: un acorde por compás como norma; en los compases de cadencia y en el
+#   bloque brillante en mi (c. 12 y 14), uno por tiempo o incluso uno por corchea (6
+#   posiciones por compás; «%» mantiene el acorde anterior).
+# - En los compases en que la m.i. calla (c. 3, t. 1–2; c. 5; c. 15, t. 2–3; c. 16), la
+#   armonía está implícita en la m.d. sola; se da la que se sobrentiende.
+# - Dinámica en terrazas, con cambios bruscos de f a p (sin reguladores largos).
+#
+# Bajo implícito (lo más grave de la m.i.; «—» = la m.i. calla):
+#   c. 1–4:   La (en octavas, con la m.d. al unísono) Mi | Do# La | — La | Si Mi
+#   c. 5–10:  — | Mi (pedal) | Mi (pedal) | Re | Re | Re La
+#   c. 11–14: Mi | Re# Mi Fa# Si Do# Re# (corcheas) | Mi | Re# Mi Fa# Si Do# Re#
+#   c. 15–18: Mi — | — | La Si (blanca) | Mi
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB2"
+slug = "pieza-sb2"
+plantilla = "piano-solo"
+estilo = "clasico"
+caracter = "danza cortesana en 3/4, elegante y luminosa, con contrastes de f y p"
+tonalidad = "la mayor"
+compas = "3/4"
+tempo = 120                          # negra = 120 (moderato de danza); la fuente no da tempo
+unidad_tempo = "4"
+anacrusa = false                     # el c. 1 es completo; sin introducción
+duracion_min = 0.45                  # 18 compases × 3 negras ÷ 120
+compases_totales = 18
+recurso_firma = "Dinámica en terrazas (f y p alternados de frase en frase) y contraste de texturas: unísono en octavas de las dos manos, melodía sola sin acompañamiento, acorde quebrado de la m.i. y pasajes brillantes de la m.d. en solitario"
+modo = "autonomo"
+
+[concepto]
+imagen = "Un salón iluminado: una reverencia firme, una respuesta amable y un despliegue de brillo final"
+narrativa = """
+Danza en 3/4 de estilo clásico, para piano, elegante y de porte cortesano. Empieza con un gesto
+firme en forte, las dos manos al unísono, al que responde una frase en piano, más ligera, que se
+queda abierta en la dominante. La continuación se alarga con fragmentos breves en progresión, con
+un súbito forte coloreado por una sombra del modo menor, y cierra la idea en la tónica con
+suavidad. Entonces la dominante se afirma sin rodeos como tónica nueva: un bloque brillante en
+forte, con la m.d. en el agudo y el bajo caminando por corcheas, sube hasta la nota más aguda
+de la pieza y desemboca, ya en piano, en una cadencia perfecta limpia en la tonalidad nueva.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 16
+descripcion = "Cima del pasaje brillante en mi mayor: dominante (V7 de mi) implícita, la m.d. sola sin acompañamiento, en forte sostenido desde el c. 11, alcanza la nota más aguda de todo el fragmento (agudo del piano, una octava por encima del registro de la melodía al principio) y desde ahí se vuelca hacia la cadencia; justo después, súbito p y cadencia perfecta en mi (c. 17–18)"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "período, frase de presentación (c. 1–4): dos incisos de 2 compases; el primero, en forte y al unísono, afirma la tónica y se cierra en ella; el segundo, en piano, la abre hacia la dominante pasando por vi6 y la dominante de la dominante: semicadencia en el c. 4"
+inicio = 1
+fin = 4
+tonalidad = "la mayor"
+cadencia_final = "SC"
+tension = 2
+armonia = "I % V (unísono en octavas) | I6 I % | I % vi6 | V7/V SC:V % (cromatismo de paso al final)"
+melodia = "piano"
+textura = "c. 1–2: unísono en octavas de las dos manos (m.i. en octavas graves, m.d. en el registro medio), sin acordes, con un silencio en el último tiempo del c. 2; c. 3–4: la melodía de la m.d. en el registro medio-agudo, al principio sola; la m.i. entra con acordes de dos notas en el registro medio, uno por tiempo, solo en los tiempos que sostienen la armonía; textura clara, muy ligera"
+dinamica = "f en el c. 1; súbito p en el c. 3"
+
+[[secciones]]
+id = "A2"
+funcion = "período, frase de continuación ampliada (c. 5–10, 6 compases): prolongación de la dominante, primero con la m.d. sola y luego sobre un pedal de mi; progresión de fragmentos de un compás (V7 – I64 – ii6) que lleva a la predominante; cadencia en la tónica en el c. 10 con la dominante invertida (V42 → I), por eso imperfecta: cierra la idea sin rotundidad y deja sitio a lo que sigue"
+inicio = 5
+fin = 10
+tonalidad = "la mayor"
+cadencia_final = "CAI"
+tension = 4
+armonia = "V7 (implícito: m.d. sola) | V7 | I64 (sobre el pedal de dominante) | ii6 (con una bordadura cromática del modo menor) | ii6 % % | V42 % CAI:I %"
+melodia = "piano"
+textura = "c. 5: la m.d. sola, sin acompañamiento, con un acento al empezar; c. 6–8: la m.i. pasa a acorde quebrado continuo de corcheas en el registro medio-grave (bajo y alternancia de dos notas interiores), la m.d. por encima en el registro medio, en fragmentos breves de un compás que se responden en progresión; c. 9–10: la m.i. se reduce a un bajo y un acorde de dos notas en el registro medio, para dejar respirar la cadencia; final en silencio en el último tiempo"
+dinamica = "p con acento en el c. 5; súbito f en el c. 8 (el color del modo menor); súbito p en el c. 9 hasta la cadencia"
+sorpresa = "En el c. 8, en forte súbito, una bordadura cromática prestada del modo menor ensombrece por un instante la predominante"
+
+[[secciones]]
+id = "B1"
+funcion = "afirmación de la dominante como tónica nueva (c. 11–14), sin transición: la tónica de mi entra directamente tras la cadencia en la (el acorde de mi es pivote: V de la = I de mi) y se confirma con su propia sensible; bloque de dos compases (I | progresión rápida V65 – I – ii7 – V – IV6 – V65) que se repite tal cual"
+inicio = 11
+fin = 14
+tonalidad = "mi mayor"
+cadencia_final = "-"
+tension = 6
+armonia = "I (pivote: = V de la) | V65 I ii7 V IV6 V65 | I | V65 I ii7 V IV6 V65"
+melodia = "piano"
+textura = "m.d. en el registro agudo, brillante: en los compases de tónica (c. 11 y 13), notas largas tenidas en el agudo sobre el acorde quebrado de la m.i.; en los de progresión (c. 12 y 14), figuración rápida y continua; m.i.: en los c. 11 y 13 acorde quebrado de corcheas de ida y vuelta en el registro medio-grave; en los c. 12 y 14 un bajo que camina por corcheas, una nota por acorde, y pasa por el grave"
+dinamica = "f brillante, sostenido"
+
+[[secciones]]
+id = "B2"
+funcion = "pasaje brillante y cadencia (c. 15–18): la m.d. sola despliega la escala de la tonalidad nueva hasta la cima del fragmento (c. 16, clímax) y desciende; cadencia perfecta en mi (ii6 – Cad64 – V7 – I) en piano, que cierra la primera parte de la danza"
+inicio = 15
+fin = 18
+tonalidad = "mi mayor"
+cadencia_final = "CAP"
+tension = 8
+armonia = "I % V7 | V7 (implícito: m.d. sola; clímax) % % | ii6 Cad64 V7 | CAP:I % %"
+melodia = "piano"
+textura = "c. 15: un bajo de tónica en el primer tiempo y después la m.d. sola; c. 16: la m.d. sola, sin acompañamiento, en figuración rápida continua que llega al agudo extremo del fragmento y vuelve; c. 17–18: la m.i. vuelve con bajo y una voz interior (dos voces) en el registro medio y la m.d. en el registro medio-agudo, en textura cadencial a tres o cuatro voces; acorde final breve seguido de silencio"
+dinamica = "f en los c. 15–16; súbito p en la cadencia (c. 17–18)"

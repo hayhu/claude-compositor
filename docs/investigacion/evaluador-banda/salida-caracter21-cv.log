@@ -1,0 +1,31 @@
+global/G         nota 0.788  AUC M–m 0.721 (mismo car. 0.686; tex 0.650)  M–Lmel 0.940  M–Lac 0.910  pares m [9, 18]  L [54, 56]  sondas [219, 220]  3cl 0.749/0.652  fam sup 0.66 baj 0.58 cap 0.67 for 0.68
+caracter/Ge      nota 0.789  AUC M–m 0.685 (mismo car. 0.687; tex 0.621)  M–Lmel 0.943  M–Lac 0.916  pares m [8, 18]  L [54, 56]  sondas [218, 220]  3cl 0.749/0.652  fam sup 0.62 baj 0.58 cap 0.63 for 0.66
+caracter/C       nota 0.763  AUC M–m 0.634 (mismo car. 0.638; tex 0.552)  M–Lmel 0.930  M–Lac 0.890  pares m [9, 18]  L [55, 56]  sondas [215, 220]  3cl 0.725/0.631  fam sup 0.60 baj 0.50 cap 0.58 for 0.65
+caracter/Cs      nota 0.772  AUC M–m 0.667 (mismo car. 0.664; tex 0.596)  M–Lmel 0.936  M–Lac 0.903  pares m [9, 18]  L [55, 56]  sondas [214, 220]  3cl 0.722/0.634  fam sup 0.61 baj 0.54 cap 0.63 for 0.65
+caracter/Cd      nota 0.750  AUC M–m 0.594 (mismo car. 0.582; tex 0.541)  M–Lmel 0.931  M–Lac 0.894  pares m [7, 18]  L [55, 56]  sondas [214, 220]  3cl 0.700/0.642  fam sup 0.58 baj 0.49 cap 0.58 for 0.61
+caracter/Gd      nota 0.767  AUC M–m 0.613 (mismo car. 0.617; tex 0.562)  M–Lmel 0.948  M–Lac 0.915  pares m [7, 18]  L [55, 56]  sondas [217, 220]  3cl 0.710/0.647  fam sup 0.59 baj 0.52 cap 0.59 for 0.62
+caracter/S       nota 0.737  AUC M–m 0.571 (mismo car. 0.572; tex 0.539)  M–Lmel 0.934  M–Lac 0.890  pares m [7, 18]  L [55, 56]  sondas [212, 220]  3cl 0.681/0.611  fam sup 0.53 baj 0.48 cap 0.58 for 0.59
+rapido/Ge        nota 0.787  AUC M–m 0.721 (mismo car. 0.684; tex 0.650)  M–Lmel 0.940  M–Lac 0.911  pares m [9, 18]  L [54, 56]  sondas [219, 220]  3cl 0.749/0.652  fam sup 0.66 baj 0.58 cap 0.67 for 0.67
+rapido/C         nota 0.785  AUC M–m 0.720 (mismo car. 0.684; tex 0.634)  M–Lmel 0.935  M–Lac 0.908  pares m [11, 18]  L [55, 56]  sondas [217, 220]  3cl 0.759/0.639  fam sup 0.64 baj 0.56 cap 0.67 for 0.69
+rapido/Cs        nota 0.792  AUC M–m 0.725 (mismo car. 0.690; tex 0.644)  M–Lmel 0.933  M–Lac 0.910  pares m [11, 18]  L [55, 56]  sondas [216, 220]  3cl 0.767/0.659  fam sup 0.65 baj 0.57 cap 0.67 for 0.69
+rapido/Cd        nota 0.764  AUC M–m 0.681 (mismo car. 0.645; tex 0.602)  M–Lmel 0.935  M–Lac 0.904  pares m [10, 18]  L [55, 56]  sondas [219, 220]  3cl 0.709/0.627  fam sup 0.63 baj 0.54 cap 0.63 for 0.66
+rapido/Gd        nota 0.765  AUC M–m 0.674 (mismo car. 0.643; tex 0.608)  M–Lmel 0.938  M–Lac 0.908  pares m [8, 18]  L [55, 56]  sondas [219, 220]  3cl 0.701/0.634  fam sup 0.64 baj 0.55 cap 0.63 for 0.65
+rapido/S         nota 0.753  AUC M–m 0.651 (mismo car. 0.607; tex 0.592)  M–Lmel 0.931  M–Lac 0.903  pares m [9, 18]  L [55, 56]  sondas [215, 220]  3cl 0.708/0.614  fam sup 0.59 baj 0.54 cap 0.62 for 0.64
+lento/Ge         nota 0.789  AUC M–m 0.696 (mismo car. 0.687; tex 0.636)  M–Lmel 0.943  M–Lac 0.912  pares m [8, 18]  L [55, 56]  sondas [218, 220]  3cl 0.749/0.652  fam sup 0.63 baj 0.59 cap 0.64 for 0.66
+lento/C          nota 0.767  AUC M–m 0.684 (mismo car. 0.662; tex 0.626)  M–Lmel 0.924  M–Lac 0.891  pares m [8, 18]  L [53, 56]  sondas [215, 220]  3cl 0.712/0.647  fam sup 0.62 baj 0.57 cap 0.64 for 0.65
+lento/Cs         nota 0.773  AUC M–m 0.693 (mismo car. 0.675; tex 0.637)  M–Lmel 0.932  M–Lac 0.895  pares m [10, 18]  L [55, 56]  sondas [215, 220]  3cl 0.710/0.654  fam sup 0.62 baj 0.57 cap 0.65 for 0.66
+lento/Cd         nota 0.782  AUC M–m 0.683 (mismo car. 0.663; tex 0.627)  M–Lmel 0.933  M–Lac 0.892  pares m [8, 18]  L [54, 56]  sondas [215, 220]  3cl 0.757/0.667  fam sup 0.61 baj 0.56 cap 0.65 for 0.66
+lento/Gd         nota 0.792  AUC M–m 0.684 (mismo car. 0.674; tex 0.625)  M–Lmel 0.949  M–Lac 0.910  pares m [8, 18]  L [54, 56]  sondas [217, 220]  3cl 0.767/0.661  fam sup 0.62 baj 0.57 cap 0.64 for 0.66
+lento/S          nota 0.772  AUC M–m 0.677 (mismo car. 0.657; tex 0.629)  M–Lmel 0.930  M–Lac 0.896  pares m [7, 18]  L [54, 56]  sondas [214, 220]  3cl 0.730/0.649  fam sup 0.60 baj 0.58 cap 0.63 for 0.67
+metro/Ge         nota 0.786  AUC M–m 0.722 (mismo car. 0.684; tex 0.653)  M–Lmel 0.933  M–Lac 0.914  pares m [9, 18]  L [54, 56]  sondas [218, 220]  3cl 0.749/0.652  fam sup 0.65 baj 0.58 cap 0.67 for 0.67
+metro/C          nota 0.788  AUC M–m 0.723 (mismo car. 0.685; tex 0.650)  M–Lmel 0.933  M–Lac 0.904  pares m [9, 18]  L [52, 56]  sondas [215, 220]  3cl 0.754/0.666  fam sup 0.65 baj 0.59 cap 0.67 for 0.68
+metro/Cs         nota 0.788  AUC M–m 0.727 (mismo car. 0.690; tex 0.656)  M–Lmel 0.936  M–Lac 0.912  pares m [9, 18]  L [53, 56]  sondas [215, 220]  3cl 0.744/0.657  fam sup 0.66 baj 0.59 cap 0.66 for 0.67
+metro/Cd         nota 0.788  AUC M–m 0.719 (mismo car. 0.678; tex 0.651)  M–Lmel 0.930  M–Lac 0.902  pares m [9, 18]  L [53, 56]  sondas [215, 220]  3cl 0.749/0.679  fam sup 0.65 baj 0.59 cap 0.67 for 0.67
+metro/Gd         nota 0.785  AUC M–m 0.718 (mismo car. 0.681; tex 0.649)  M–Lmel 0.931  M–Lac 0.909  pares m [9, 18]  L [54, 56]  sondas [219, 220]  3cl 0.734/0.672  fam sup 0.66 baj 0.59 cap 0.66 for 0.67
+metro/S          nota 0.778  AUC M–m 0.705 (mismo car. 0.675; tex 0.636)  M–Lmel 0.918  M–Lac 0.884  pares m [9, 18]  L [52, 56]  sondas [213, 220]  3cl 0.750/0.661  fam sup 0.66 baj 0.57 cap 0.66 for 0.66
+rasgos fuera de P10–P90 de su grupo (maestros, CV), global   : media 27.5, mediana 26 de 149
+rasgos fuera de P10–P90 de su grupo (maestros, CV), caracter : media 31.7, mediana 30 de 149
+rasgos fuera de P10–P90 de su grupo (maestros, CV), rapido   : media 29.6, mediana 29 de 149
+rasgos fuera de P10–P90 de su grupo (maestros, CV), lento    : media 29.8, mediana 28 de 149
+rasgos fuera de P10–P90 de su grupo (maestros, CV), metro    : media 29.4, mediana 28 de 149
+elegido: lento/Gd (nota 0.792; v2 0.788)

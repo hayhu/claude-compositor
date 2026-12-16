@@ -1,0 +1,18 @@
+{"fragmento": "F10", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 5, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion", "cadencia"], "confianza": 2,
+   "explicacion": "Tras la semicadencia sobre do#7 del c. 4 vuelve la cabeza del tema (salto ascendente y bajada por grados) una sexta más aguda: segunda semifrase."},
+  {"compas": 8, "tiempo": 3.5, "nivel": "frase", "razones": ["cadencia", "nota_larga", "respiracion", "cambio_material"], "confianza": 3,
+   "explicacion": "Semicadencia en do# con la m.i. en silencio; el do#5 a contratiempo, ligado, abre el coral en fa# mayor pp, en acordes."},
+  {"compas": 11, "tiempo": 1, "nivel": "inciso", "razones": ["otro"], "confianza": 1,
+   "explicacion": "La melodía del coral (do#-fa#-mi#-re# / do#-fa#-mi#) pasa a su segundo miembro, que baja hacia el giro enarmónico (do / fa mayor) del c. 12."},
+  {"compas": 12, "tiempo": 2, "nivel": "frase", "razones": ["nota_larga", "repeticion"], "confianza": 2,
+   "explicacion": "Tras el acorde de fa, el do#5 largo, ligado al c. 13, es la nota inicial de la repetición del coral, igual que el do#5 ligado del c. 8."},
+  {"compas": 15, "tiempo": 1, "nivel": "inciso", "razones": ["otro"], "confianza": 1,
+   "explicacion": "Segundo miembro de la repetición, reharmonizado hacia sol#, que cierra sobre do#."},
+  {"compas": 16, "tiempo": 3.5, "nivel": "frase", "razones": ["cadencia", "respiracion", "cambio_material"], "confianza": 3,
+   "explicacion": "Semicadencia en do# con silencio en la m.i.; el do#4 a contratiempo inicia la vuelta del tema de fa# menor, ahora en arpegio ascendente."},
+  {"compas": 21, "tiempo": 1, "nivel": "inciso", "razones": ["cambio_material", "otro"], "confianza": 2,
+   "explicacion": "En f, salto de octava do#5-do#6 y bajada por grados: es el segundo miembro del tema (como en el c. 5), en su versión culminante."}
+ ],
+ "comentario": "Periodo en fa# menor (4+4) sobre tresillos, un coral en fa# mayor pp de dos frases de 4 compases que empiezan con un do# ligado a contratiempo, y la vuelta del tema de fa# menor, invertido al principio y que culmina en f. Las frases se encadenan por anacrusas ligadas tras semicadencias en do#. Parece continuación del fragmento de Brahms (op. 118 n.º 2, sección central); segmentado sobre lo leído."}

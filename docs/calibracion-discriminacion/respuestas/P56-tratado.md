@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A tiene un arco completo en solo 17 compases. Expone el tema de suspiro (c. 3–4) y lo vuelve a citar sobre sol menor (c. 10). Una secuencia ascendente de notas ligadas (c. 11–12) prepara el clímax de c. 13: la cima Do5 sobre el Mi♭ napolitano, con la caída de casi dos octavas hasta Do#3. Después el tema regresa literal en la tónica (c. 15) y cierra con tercera de picardía (c. 17). B es una cadena barroca de secuencias bien armonizada, con bajo de lamento en c. 3–5 y piano más variado que el de A, cuyos acordes repetidos en corcheas resultan algo mecánicos. Pero su secuencia de c. 8–11 repite cuatro veces el mismo molde, las indicaciones dinámicas cambian cada medio compás sin necesidad y la misma fórmula cadencial (Fa5–Mi5–Re5–Do#5–Re5) cierra tres veces (c. 6, 12 y 14), así que el final no pesa más que lo anterior.
+Qué la decide: A tiene forma (tema, subida preparada, clímax y regreso literal en la tónica); B es una sucesión de secuencias con la cadencia repetida.
+¿Reconoces alguna?: ninguna (B suena a un largo barroco de Fortspinnung, al estilo Vivaldi o Bach, pero no identifico la obra)

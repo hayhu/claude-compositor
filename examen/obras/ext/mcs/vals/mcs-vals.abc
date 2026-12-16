@@ -1,0 +1,40 @@
+X:1
+T:Vals en la menor (mcs, vals)
+C:music-composition-skills (mc-workflow S0-S7)
+M:3/4
+L:1/8
+Q:1/4=144
+K:Am
+V:1 clef=treble name="Violin" snm="Vl."
+% A (c. 1-16): periodo; antecedente a semicadencia (c. 8), consecuente a cadencia perfecta (c. 16)
+!mp!e4 ^d2 | e2 a2 g2 | f4 e2 | d4 B2 | c2 e2 a2 | a2 g2 f2 | ^f2 e2 ^d2 | e6 |
+!mf!e4 ^d2 | e2 c'2 b2 | a4 f2 | d4 e2 | a2 g2 f2 | f2 e2 d2 | c4 B2 | A2 z4 |
+% B (c. 17-32) en do mayor: corta-larga (inversion ritmica), cuerda Sol, secuencia; vuelta por Fm -> E7 (lab = sol#)
+!p!G2 c4 | d2 e4 | f2 e2 d2 | B6 | A2 d4 | e2 f4 | g2 f2 e2 | d6 |
+!mp!G2 c4 | e2 g4 | !mf!a2 c'4 | c'2 _a4 | !f!^g4 f2 | e4 d2 | !mf!B2 ^G2 E2 | z6 |
+% A' (c. 33-42): recap dinamico, cima mi6 en c. 34; cadencia rota en c. 41
+!f!e4 ^d2 | e2 e'2 d'2 | d'4 c'2 | a4 ^g2 | !mf!a2 e2 c2 | c2 a2 f2 | f2 e2 d2 | !mp!c4 B2 | A2 c2 d2 | e2 c2 B2 |
+% Outro (c. 43-46)
+!p!A2 c2 e2 | f4 e2 | d4 c2 | !pp!A2 z4 |]
+V:2 clef=treble name="Piano" snm="Pno."
+% A: la derecha hace el «pah-pah» en 2 y 3; gancho = escala cromatica de enlace (c. 8)
+!mp!z2 [A,CE]2 [A,CE]2 | z2 [A,CE]2 [A,CE]2 | z2 [A,DF]2 [A,DF]2 | z2 [A,DF]2 [^G,DE]2 | z2 [A,CE]2 [A,CE]2 | z2 [A,CF]2 [A,DF]2 | z2 [A,^D^F]2 [A,^D^F]2 | z2 C ^C D ^D |
+!mf!z2 [A,CE]2 [A,CE]2 | z2 [A,CE]2 [A,CE]2 | z2 [A,DF]2 [A,DF]2 | z2 [A,DF]2 [^G,DE]2 | z2 [A,CF]2 [A,CF]2 | z2 [A,DF]2 [A,DF]2 | z2 [A,CE]2 [^G,DE]2 | z2 [A,CE]2 [B,DF]2 |
+% B: la derecha calla 7 compases (sustraccion); gancho en c. 24; entra en c. 26; hemiolia en c. 29-30
+z6 | z6 | z6 | z6 | z6 | z6 | z6 | !p!z2 E F ^F G |
+z6 | !mp!z2 [EG_B]2 [EG_B]2 | !mf!z2 [FAc]2 [FAc]2 | z2 [F_Ac]2 [F_Ac]2 | !f![^GBd]4 [^GBd]2 | z2 [^GBd]4 | z6 | z2 [Cc] [^C^c] [Dd] [^D^d] |
+% A'
+!f!z2 [A,CEA]2 [A,CEA]2 | z2 [A,CEA]2 [A,CEA]2 | z2 [A,DFA]2 [A,DFA]2 | z2 [A,DFA]2 [^G,DE^G]2 | !mf!z2 [A,CE]2 [A,CE]2 | z2 [A,CF]2 [A,DF]2 | z2 [A,DF]2 [A,DF]2 | !mp!z2 [A,CE]2 [^G,DE]2 | z2 [A,CF]2 [A,CF]2 | z2 [A,CE]2 [^G,DE]2 |
+% Outro: se adelgaza
+!p!z2 [A,CE]2 z2 | z2 [A,DF]2 [A,CE]2 | z2 [A,DF]2 [A,CE]2 | !pp![A,CEA]2 z4 |]
+V:3 clef=bass name="Piano izq."
+% A: bajo en la parte 1, fundamental y quinta alternadas
+!mp!"Am"A,,2 z4 | "Am"E,,2 z4 | "Dm"D,,2 z4 | "Dm"D,,2 z2 "E7"z2 | "Am"A,,2 z4 | "F"F,,2 z2 "Dm"z2 | "B7"B,,2 z4 | "E"E,,2 z4 |
+!mf!"Am"A,,2 z4 | "Am"E,,2 z4 | "Dm"D,,2 z4 | "Dm"D,,2 z2 "E7"z2 | "F"F,,2 z4 | "Bm7b5"B,,2 z4 | "Am/E"E,,2 z2 "E7"z2 | "Am"A,,2 z2 "G7"z2 |
+% B: la izquierda hace sola el vals entero (bajo + acordes)
+!p!"C"C,,2 [E,G,C]2 [E,G,C]2 | "C"G,,2 [E,G,C]2 [E,G,C]2 | "G7"G,,2 [F,B,D]2 [F,B,D]2 | "G7"D,,2 [F,B,D]2 [F,B,D]2 | "Dm7"D,,2 [F,A,C]2 [F,A,C]2 | "G7"G,,2 [F,B,D]2 [F,B,D]2 | "C/E"E,,2 [G,C]2 [G,C]2 | "G7"G,,2 [F,B,D]2 [F,B,D]2 |
+!mp!"C"C,,2 [E,G,C]2 [E,G,C]2 | "C7"C,,2 [E,G,_B,]2 [E,G,_B,]2 | !mf!"F"F,,2 [F,A,C]2 [F,A,C]2 | "Fm"F,,2 [F,_A,C]2 [F,_A,C]2 | !f!"E7"[E,,E,]4 [E,,E,]2 | "E7"z2 [E,,E,]4 | !mf!"E7"E,,2 [^G,B,D]2 [^G,B,D]2 | "E7"E,,2 z4 |
+% A': bajo en octavas
+!f!"Am"[A,,,A,,]2 z4 | "Am"[E,,,E,,]2 z4 | "Dm"[D,,,D,,]2 z4 | "Dm"[D,,,D,,]2 z2 "E7"z2 | !mf!"Am"A,,2 z4 | "F"F,,2 z2 "Dm"z2 | "Bm7b5"B,,2 z4 | !mp!"Am/E"E,,2 z2 "E7"z2 | "F"F,,2 z4 | "Am/E"E,,2 z2 "E7"z2 |
+% Outro: pedal de la
+!p!"Am"A,,2 z4 | "Dm/A"A,,2 z2 "Am"z2 | "Dm/A"A,,2 z2 "Am"z2 | !pp!"Am"[A,,,A,,]2 z4 |]

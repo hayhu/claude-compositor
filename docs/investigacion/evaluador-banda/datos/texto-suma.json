@@ -1,0 +1,2903 @@
+{
+ "resumen": {
+  "antes": {
+   "compases": 32578,
+   "no_suman": 6294,
+   "pct": 19.32
+  },
+  "ahora": {
+   "compases": 32578,
+   "no_suman": 4,
+   "pct": 0.01
+  }
+ },
+ "peores_ahora": [
+  [
+   "haydn-hobxvi28-2",
+   {
+    "antes": [
+     123,
+     30
+    ],
+    "ahora": [
+     123,
+     3
+    ]
+   }
+  ],
+  [
+   "beethoven-woo59",
+   {
+    "antes": [
+     122,
+     1
+    ],
+    "ahora": [
+     122,
+     1
+    ]
+   }
+  ],
+  [
+   "arioso-bach",
+   {
+    "antes": [
+     18,
+     7
+    ],
+    "ahora": [
+     18,
+     0
+    ]
+   }
+  ],
+  [
+   "bach-air",
+   {
+    "antes": [
+     34,
+     0
+    ],
+    "ahora": [
+     34,
+     0
+    ]
+   }
+  ],
+  [
+   "bach-brandenburgo1-adagio",
+   {
+    "antes": [
+     37,
+     0
+    ],
+    "ahora": [
+     37,
+     0
+    ]
+   }
+  ],
+  [
+   "handel-cara-sposa",
+   {
+    "antes": [
+     88,
+     1
+    ],
+    "ahora": [
+     88,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-rv356-largo",
+   {
+    "antes": [
+     12,
+     0
+    ],
+    "ahora": [
+     12,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-rv356-nachez",
+   {
+    "antes": [
+     12,
+     2
+    ],
+    "ahora": [
+     12,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-invierno-largo",
+   {
+    "antes": [
+     16,
+     0
+    ],
+    "ahora": [
+     16,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-rv519-largo",
+   {
+    "antes": [
+     10,
+     0
+    ],
+    "ahora": [
+     10,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-rv549-largo",
+   {
+    "antes": [
+     41,
+     0
+    ],
+    "ahora": [
+     41,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-rv578-larghetto",
+   {
+    "antes": [
+     46,
+     0
+    ],
+    "ahora": [
+     46,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-rv310-largo",
+   {
+    "antes": [
+     30,
+     0
+    ],
+    "ahora": [
+     30,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-primavera-largo",
+   {
+    "antes": [
+     37,
+     0
+    ],
+    "ahora": [
+     37,
+     0
+    ]
+   }
+  ],
+  [
+   "vivaldi-verano-adagio",
+   {
+    "antes": [
+     20,
+     0
+    ],
+    "ahora": [
+     20,
+     0
+    ]
+   }
+  ]
+ ],
+ "por_pieza": {
+  "arioso-bach": {
+   "antes": [
+    18,
+    7
+   ],
+   "ahora": [
+    18,
+    0
+   ]
+  },
+  "bach-air": {
+   "antes": [
+    34,
+    0
+   ],
+   "ahora": [
+    34,
+    0
+   ]
+  },
+  "bach-brandenburgo1-adagio": {
+   "antes": [
+    37,
+    0
+   ],
+   "ahora": [
+    37,
+    0
+   ]
+  },
+  "handel-cara-sposa": {
+   "antes": [
+    88,
+    1
+   ],
+   "ahora": [
+    88,
+    0
+   ]
+  },
+  "vivaldi-rv356-largo": {
+   "antes": [
+    12,
+    0
+   ],
+   "ahora": [
+    12,
+    0
+   ]
+  },
+  "vivaldi-rv356-nachez": {
+   "antes": [
+    12,
+    2
+   ],
+   "ahora": [
+    12,
+    0
+   ]
+  },
+  "vivaldi-invierno-largo": {
+   "antes": [
+    16,
+    0
+   ],
+   "ahora": [
+    16,
+    0
+   ]
+  },
+  "vivaldi-rv519-largo": {
+   "antes": [
+    10,
+    0
+   ],
+   "ahora": [
+    10,
+    0
+   ]
+  },
+  "vivaldi-rv549-largo": {
+   "antes": [
+    41,
+    0
+   ],
+   "ahora": [
+    41,
+    0
+   ]
+  },
+  "vivaldi-rv578-larghetto": {
+   "antes": [
+    46,
+    0
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "vivaldi-rv310-largo": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "vivaldi-primavera-largo": {
+   "antes": [
+    37,
+    0
+   ],
+   "ahora": [
+    37,
+    0
+   ]
+  },
+  "vivaldi-verano-adagio": {
+   "antes": [
+    20,
+    0
+   ],
+   "ahora": [
+    20,
+    0
+   ]
+  },
+  "dvorak-op75-1": {
+   "antes": [
+    78,
+    47
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "dvorak-op75-2": {
+   "antes": [
+    75,
+    7
+   ],
+   "ahora": [
+    75,
+    0
+   ]
+  },
+  "dvorak-op75-3": {
+   "antes": [
+    45,
+    22
+   ],
+   "ahora": [
+    45,
+    0
+   ]
+  },
+  "dvorak-op75-4": {
+   "antes": [
+    38,
+    32
+   ],
+   "ahora": [
+    38,
+    0
+   ]
+  },
+  "dvorak-op96-lento": {
+   "antes": [
+    95,
+    2
+   ],
+   "ahora": [
+    95,
+    0
+   ]
+  },
+  "dvorak-sinf9-largo": {
+   "antes": [
+    125,
+    36
+   ],
+   "ahora": [
+    125,
+    0
+   ]
+  },
+  "beethoven-kreutzer-presto": {
+   "antes": [
+    172,
+    1
+   ],
+   "ahora": [
+    172,
+    0
+   ]
+  },
+  "beethoven-op30-2-finale": {
+   "antes": [
+    163,
+    11
+   ],
+   "ahora": [
+    163,
+    0
+   ]
+  },
+  "beethoven-op69-scherzo": {
+   "antes": [
+    303,
+    0
+   ],
+   "ahora": [
+    303,
+    0
+   ]
+  },
+  "rieding-op35-allegro": {
+   "antes": [
+    90,
+    2
+   ],
+   "ahora": [
+    90,
+    0
+   ]
+  },
+  "mozart-alla-turca": {
+   "antes": [
+    214,
+    20
+   ],
+   "ahora": [
+    214,
+    0
+   ]
+  },
+  "beethoven-patetica-rondo": {
+   "antes": [
+    208,
+    22
+   ],
+   "ahora": [
+    208,
+    0
+   ]
+  },
+  "beethoven-op10-2-presto": {
+   "antes": [
+    298,
+    96
+   ],
+   "ahora": [
+    298,
+    0
+   ]
+  },
+  "beethoven-op79-vivace": {
+   "antes": [
+    131,
+    9
+   ],
+   "ahora": [
+    131,
+    0
+   ]
+  },
+  "mendelssohn-scherzo-op16-2": {
+   "antes": [
+    106,
+    13
+   ],
+   "ahora": [
+    106,
+    0
+   ]
+  },
+  "schubert-ungarische": {
+   "antes": [
+    125,
+    13
+   ],
+   "ahora": [
+    125,
+    0
+   ]
+  },
+  "beethoven-op47-1": {
+   "antes": [
+    770,
+    36
+   ],
+   "ahora": [
+    770,
+    0
+   ]
+  },
+  "beethoven-op30-2-1": {
+   "antes": [
+    252,
+    17
+   ],
+   "ahora": [
+    252,
+    0
+   ]
+  },
+  "beethoven-op69-1": {
+   "antes": [
+    369,
+    88
+   ],
+   "ahora": [
+    369,
+    0
+   ]
+  },
+  "beethoven-op69-3": {
+   "antes": [
+    275,
+    19
+   ],
+   "ahora": [
+    275,
+    0
+   ]
+  },
+  "beethoven-op66": {
+   "antes": [
+    272,
+    101
+   ],
+   "ahora": [
+    272,
+    0
+   ]
+  },
+  "mozart-k379-adagio": {
+   "antes": [
+    80,
+    19
+   ],
+   "ahora": [
+    80,
+    0
+   ]
+  },
+  "mozart-k379-allegro": {
+   "antes": [
+    284,
+    16
+   ],
+   "ahora": [
+    284,
+    0
+   ]
+  },
+  "mozart-k379-tema": {
+   "antes": [
+    239,
+    54
+   ],
+   "ahora": [
+    239,
+    0
+   ]
+  },
+  "mozart-k478-1": {
+   "antes": [
+    472,
+    36
+   ],
+   "ahora": [
+    472,
+    0
+   ]
+  },
+  "mozart-k478-2": {
+   "antes": [
+    147,
+    26
+   ],
+   "ahora": [
+    147,
+    0
+   ]
+  },
+  "mozart-k478-3": {
+   "antes": [
+    358,
+    43
+   ],
+   "ahora": [
+    358,
+    0
+   ]
+  },
+  "bach-bwv1017-1": {
+   "antes": [
+    70,
+    1
+   ],
+   "ahora": [
+    70,
+    0
+   ]
+  },
+  "bach-bwv1017-2": {
+   "antes": [
+    107,
+    4
+   ],
+   "ahora": [
+    107,
+    0
+   ]
+  },
+  "bach-bwv1017-3": {
+   "antes": [
+    58,
+    0
+   ],
+   "ahora": [
+    58,
+    0
+   ]
+  },
+  "bach-bwv1017-4": {
+   "antes": [
+    234,
+    0
+   ],
+   "ahora": [
+    234,
+    0
+   ]
+  },
+  "handel-hwv361-1": {
+   "antes": [
+    20,
+    19
+   ],
+   "ahora": [
+    20,
+    0
+   ]
+  },
+  "handel-hwv361-2": {
+   "antes": [
+    50,
+    41
+   ],
+   "ahora": [
+    50,
+    0
+   ]
+  },
+  "handel-hwv361-4": {
+   "antes": [
+    54,
+    42
+   ],
+   "ahora": [
+    54,
+    0
+   ]
+  },
+  "handel-hwv370-1": {
+   "antes": [
+    52,
+    41
+   ],
+   "ahora": [
+    52,
+    0
+   ]
+  },
+  "handel-hwv370-2": {
+   "antes": [
+    86,
+    65
+   ],
+   "ahora": [
+    86,
+    0
+   ]
+  },
+  "handel-hwv370-3": {
+   "antes": [
+    42,
+    37
+   ],
+   "ahora": [
+    42,
+    0
+   ]
+  },
+  "handel-hwv370-4": {
+   "antes": [
+    102,
+    91
+   ],
+   "ahora": [
+    102,
+    0
+   ]
+  },
+  "mendelssohn-op19-5": {
+   "antes": [
+    117,
+    62
+   ],
+   "ahora": [
+    117,
+    0
+   ]
+  },
+  "mendelssohn-op19-6": {
+   "antes": [
+    44,
+    24
+   ],
+   "ahora": [
+    44,
+    0
+   ]
+  },
+  "mendelssohn-op30-6": {
+   "antes": [
+    75,
+    9
+   ],
+   "ahora": [
+    75,
+    0
+   ]
+  },
+  "mendelssohn-op53-5": {
+   "antes": [
+    81,
+    22
+   ],
+   "ahora": [
+    81,
+    0
+   ]
+  },
+  "mendelssohn-op85-1": {
+   "antes": [
+    48,
+    48
+   ],
+   "ahora": [
+    48,
+    0
+   ]
+  },
+  "mendelssohn-op102-3": {
+   "antes": [
+    93,
+    0
+   ],
+   "ahora": [
+    93,
+    0
+   ]
+  },
+  "schumann-op15-1": {
+   "antes": [
+    42,
+    42
+   ],
+   "ahora": [
+    42,
+    0
+   ]
+  },
+  "schumann-op15-2": {
+   "antes": [
+    38,
+    22
+   ],
+   "ahora": [
+    38,
+    0
+   ]
+  },
+  "schumann-op15-3": {
+   "antes": [
+    30,
+    22
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "schumann-op15-4": {
+   "antes": [
+    15,
+    15
+   ],
+   "ahora": [
+    15,
+    0
+   ]
+  },
+  "schumann-op15-5": {
+   "antes": [
+    22,
+    11
+   ],
+   "ahora": [
+    22,
+    0
+   ]
+  },
+  "schumann-op15-6": {
+   "antes": [
+    30,
+    4
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "schumann-op15-7": {
+   "antes": [
+    30,
+    30
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "schumann-op68-1": {
+   "antes": [
+    22,
+    2
+   ],
+   "ahora": [
+    22,
+    0
+   ]
+  },
+  "schumann-op68-2": {
+   "antes": [
+    46,
+    0
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "schumann-op68-3": {
+   "antes": [
+    22,
+    0
+   ],
+   "ahora": [
+    22,
+    0
+   ]
+  },
+  "schumann-op68-6": {
+   "antes": [
+    30,
+    10
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "schumann-op68-7": {
+   "antes": [
+    54,
+    2
+   ],
+   "ahora": [
+    54,
+    0
+   ]
+  },
+  "schumann-op68-8": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "schumann-op68-10": {
+   "antes": [
+    18,
+    8
+   ],
+   "ahora": [
+    18,
+    0
+   ]
+  },
+  "schumann-op68-11": {
+   "antes": [
+    76,
+    19
+   ],
+   "ahora": [
+    76,
+    0
+   ]
+  },
+  "schumann-op68-12": {
+   "antes": [
+    110,
+    8
+   ],
+   "ahora": [
+    110,
+    0
+   ]
+  },
+  "schumann-op68-16": {
+   "antes": [
+    46,
+    8
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "schumann-op68-18": {
+   "antes": [
+    42,
+    27
+   ],
+   "ahora": [
+    42,
+    0
+   ]
+  },
+  "schumann-op68-26": {
+   "antes": [
+    42,
+    34
+   ],
+   "ahora": [
+    42,
+    0
+   ]
+  },
+  "schumann-op28-2": {
+   "antes": [
+    40,
+    38
+   ],
+   "ahora": [
+    40,
+    0
+   ]
+  },
+  "grieg-op12-7": {
+   "antes": [
+    62,
+    20
+   ],
+   "ahora": [
+    62,
+    0
+   ]
+  },
+  "grieg-op46-2-pf": {
+   "antes": [
+    43,
+    30
+   ],
+   "ahora": [
+    43,
+    0
+   ]
+  },
+  "grieg-op46-4-pf": {
+   "antes": [
+    87,
+    26
+   ],
+   "ahora": [
+    87,
+    0
+   ]
+  },
+  "grieg-op54-3": {
+   "antes": [
+    192,
+    42
+   ],
+   "ahora": [
+    192,
+    0
+   ]
+  },
+  "grieg-op65-6": {
+   "antes": [
+    209,
+    129
+   ],
+   "ahora": [
+    209,
+    0
+   ]
+  },
+  "grieg-op73-7": {
+   "antes": [
+    124,
+    95
+   ],
+   "ahora": [
+    124,
+    0
+   ]
+  },
+  "chaikovski-op37-1": {
+   "antes": [
+    101,
+    93
+   ],
+   "ahora": [
+    101,
+    0
+   ]
+  },
+  "chaikovski-op37-2": {
+   "antes": [
+    179,
+    112
+   ],
+   "ahora": [
+    179,
+    0
+   ]
+  },
+  "chaikovski-op37-8": {
+   "antes": [
+    196,
+    133
+   ],
+   "ahora": [
+    196,
+    0
+   ]
+  },
+  "chaikovski-op39-1": {
+   "antes": [
+    22,
+    15
+   ],
+   "ahora": [
+    22,
+    0
+   ]
+  },
+  "chaikovski-op39-5": {
+   "antes": [
+    46,
+    0
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "chaikovski-op39-16": {
+   "antes": [
+    30,
+    14
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "chaikovski-op59": {
+   "antes": [
+    135,
+    68
+   ],
+   "ahora": [
+    135,
+    0
+   ]
+  },
+  "chopin-op6-1": {
+   "antes": [
+    110,
+    102
+   ],
+   "ahora": [
+    110,
+    0
+   ]
+  },
+  "chopin-op33-1": {
+   "antes": [
+    46,
+    20
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "chopin-op9-1": {
+   "antes": [
+    83,
+    7
+   ],
+   "ahora": [
+    83,
+    0
+   ]
+  },
+  "chopin-op9-2": {
+   "antes": [
+    31,
+    2
+   ],
+   "ahora": [
+    31,
+    0
+   ]
+  },
+  "chopin-op27-2": {
+   "antes": [
+    75,
+    16
+   ],
+   "ahora": [
+    75,
+    0
+   ]
+  },
+  "chopin-op72-1": {
+   "antes": [
+    55,
+    25
+   ],
+   "ahora": [
+    55,
+    0
+   ]
+  },
+  "chopin-op28-3": {
+   "antes": [
+    31,
+    11
+   ],
+   "ahora": [
+    31,
+    0
+   ]
+  },
+  "chopin-op28-4": {
+   "antes": [
+    23,
+    0
+   ],
+   "ahora": [
+    23,
+    0
+   ]
+  },
+  "chopin-op28-6": {
+   "antes": [
+    24,
+    23
+   ],
+   "ahora": [
+    24,
+    0
+   ]
+  },
+  "chopin-op28-7": {
+   "antes": [
+    14,
+    4
+   ],
+   "ahora": [
+    14,
+    0
+   ]
+  },
+  "chopin-op28-15": {
+   "antes": [
+    87,
+    57
+   ],
+   "ahora": [
+    87,
+    0
+   ]
+  },
+  "chopin-op28-16": {
+   "antes": [
+    44,
+    2
+   ],
+   "ahora": [
+    44,
+    0
+   ]
+  },
+  "chopin-op28-20": {
+   "antes": [
+    11,
+    9
+   ],
+   "ahora": [
+    11,
+    0
+   ]
+  },
+  "chopin-op28-24": {
+   "antes": [
+    75,
+    7
+   ],
+   "ahora": [
+    75,
+    0
+   ]
+  },
+  "chopin-op64-1": {
+   "antes": [
+    138,
+    20
+   ],
+   "ahora": [
+    138,
+    0
+   ]
+  },
+  "chopin-op69-2": {
+   "antes": [
+    174,
+    10
+   ],
+   "ahora": [
+    174,
+    0
+   ]
+  },
+  "chopin-op66": {
+   "antes": [
+    136,
+    4
+   ],
+   "ahora": [
+    136,
+    0
+   ]
+  },
+  "chopin-op10-12": {
+   "antes": [
+    82,
+    16
+   ],
+   "ahora": [
+    82,
+    0
+   ]
+  },
+  "schubert-d780-3": {
+   "antes": [
+    76,
+    27
+   ],
+   "ahora": [
+    76,
+    0
+   ]
+  },
+  "schubert-d899-1": {
+   "antes": [
+    202,
+    40
+   ],
+   "ahora": [
+    202,
+    0
+   ]
+  },
+  "schubert-d899-2": {
+   "antes": [
+    281,
+    223
+   ],
+   "ahora": [
+    281,
+    0
+   ]
+  },
+  "schubert-d899-3": {
+   "antes": [
+    84,
+    81
+   ],
+   "ahora": [
+    84,
+    0
+   ]
+  },
+  "schubert-d899-4": {
+   "antes": [
+    311,
+    144
+   ],
+   "ahora": [
+    311,
+    0
+   ]
+  },
+  "schubert-d935-1": {
+   "antes": [
+    247,
+    159
+   ],
+   "ahora": [
+    247,
+    0
+   ]
+  },
+  "schubert-d935-2": {
+   "antes": [
+    236,
+    145
+   ],
+   "ahora": [
+    236,
+    0
+   ]
+  },
+  "schubert-d935-3": {
+   "antes": [
+    214,
+    113
+   ],
+   "ahora": [
+    214,
+    0
+   ]
+  },
+  "schubert-d935-4": {
+   "antes": [
+    543,
+    42
+   ],
+   "ahora": [
+    543,
+    0
+   ]
+  },
+  "beethoven-woo59": {
+   "antes": [
+    122,
+    1
+   ],
+   "ahora": [
+    122,
+    1
+   ]
+  },
+  "beethoven-op2-1-1": {
+   "antes": [
+    198,
+    36
+   ],
+   "ahora": [
+    198,
+    0
+   ]
+  },
+  "beethoven-op2-1-3": {
+   "antes": [
+    185,
+    32
+   ],
+   "ahora": [
+    185,
+    0
+   ]
+  },
+  "beethoven-op2-1-4": {
+   "antes": [
+    389,
+    110
+   ],
+   "ahora": [
+    389,
+    0
+   ]
+  },
+  "beethoven-op10-2-1": {
+   "antes": [
+    403,
+    50
+   ],
+   "ahora": [
+    403,
+    0
+   ]
+  },
+  "beethoven-op13-2": {
+   "antes": [
+    71,
+    55
+   ],
+   "ahora": [
+    71,
+    0
+   ]
+  },
+  "beethoven-op49-1-1": {
+   "antes": [
+    141,
+    5
+   ],
+   "ahora": [
+    141,
+    0
+   ]
+  },
+  "beethoven-op49-1-2": {
+   "antes": [
+    162,
+    31
+   ],
+   "ahora": [
+    162,
+    0
+   ]
+  },
+  "beethoven-op49-2-2": {
+   "antes": [
+    118,
+    4
+   ],
+   "ahora": [
+    118,
+    0
+   ]
+  },
+  "beethoven-op57-3": {
+   "antes": [
+    567,
+    70
+   ],
+   "ahora": [
+    567,
+    0
+   ]
+  },
+  "beethoven-op79-1": {
+   "antes": [
+    370,
+    8
+   ],
+   "ahora": [
+    370,
+    0
+   ]
+  },
+  "beethoven-op79-2": {
+   "antes": [
+    32,
+    3
+   ],
+   "ahora": [
+    32,
+    0
+   ]
+  },
+  "beethoven-op90-2": {
+   "antes": [
+    288,
+    69
+   ],
+   "ahora": [
+    288,
+    0
+   ]
+  },
+  "beethoven-op129": {
+   "antes": [
+    468,
+    65
+   ],
+   "ahora": [
+    468,
+    0
+   ]
+  },
+  "beethoven-op31-2-2": {
+   "antes": [
+    101,
+    62
+   ],
+   "ahora": [
+    101,
+    0
+   ]
+  },
+  "mozart-k331-tema": {
+   "antes": [
+    34,
+    16
+   ],
+   "ahora": [
+    34,
+    0
+   ]
+  },
+  "mozart-k331-menuetto": {
+   "antes": [
+    246,
+    74
+   ],
+   "ahora": [
+    246,
+    0
+   ]
+  },
+  "mozart-k545-1": {
+   "antes": [
+    144,
+    0
+   ],
+   "ahora": [
+    144,
+    0
+   ]
+  },
+  "mozart-k545-2": {
+   "antes": [
+    104,
+    0
+   ],
+   "ahora": [
+    104,
+    0
+   ]
+  },
+  "mozart-k545-3": {
+   "antes": [
+    79,
+    4
+   ],
+   "ahora": [
+    79,
+    0
+   ]
+  },
+  "mozart-k457-1": {
+   "antes": [
+    350,
+    38
+   ],
+   "ahora": [
+    350,
+    0
+   ]
+  },
+  "mozart-k457-3": {
+   "antes": [
+    317,
+    39
+   ],
+   "ahora": [
+    317,
+    0
+   ]
+  },
+  "mozart-k397": {
+   "antes": [
+    117,
+    49
+   ],
+   "ahora": [
+    117,
+    0
+   ]
+  },
+  "haydn-hobxvi27-1": {
+   "antes": [
+    198,
+    0
+   ],
+   "ahora": [
+    198,
+    0
+   ]
+  },
+  "haydn-hobxvi27-2": {
+   "antes": [
+    172,
+    28
+   ],
+   "ahora": [
+    172,
+    0
+   ]
+  },
+  "haydn-hobxvi27-3": {
+   "antes": [
+    222,
+    7
+   ],
+   "ahora": [
+    222,
+    0
+   ]
+  },
+  "brahms-op39-15": {
+   "antes": [
+    42,
+    10
+   ],
+   "ahora": [
+    42,
+    0
+   ]
+  },
+  "brahms-op118-2": {
+   "antes": [
+    122,
+    90
+   ],
+   "ahora": [
+    122,
+    0
+   ]
+  },
+  "field-nocturno-h37": {
+   "antes": [
+    41,
+    2
+   ],
+   "ahora": [
+    41,
+    0
+   ]
+  },
+  "beethoven-op18-4-1": {
+   "antes": [
+    294,
+    1
+   ],
+   "ahora": [
+    294,
+    0
+   ]
+  },
+  "beethoven-op18-4-2": {
+   "antes": [
+    341,
+    17
+   ],
+   "ahora": [
+    341,
+    0
+   ]
+  },
+  "beethoven-op18-4-3": {
+   "antes": [
+    216,
+    7
+   ],
+   "ahora": [
+    216,
+    0
+   ]
+  },
+  "beethoven-op18-4-4": {
+   "antes": [
+    277,
+    1
+   ],
+   "ahora": [
+    277,
+    0
+   ]
+  },
+  "beethoven-op59-3-2": {
+   "antes": [
+    222,
+    8
+   ],
+   "ahora": [
+    222,
+    0
+   ]
+  },
+  "mozart-k387-1": {
+   "antes": [
+    338,
+    6
+   ],
+   "ahora": [
+    338,
+    0
+   ]
+  },
+  "mozart-k387-2": {
+   "antes": [
+    385,
+    0
+   ],
+   "ahora": [
+    385,
+    0
+   ]
+  },
+  "mozart-k387-3": {
+   "antes": [
+    104,
+    3
+   ],
+   "ahora": [
+    104,
+    0
+   ]
+  },
+  "mozart-k387-4": {
+   "antes": [
+    563,
+    1
+   ],
+   "ahora": [
+    563,
+    0
+   ]
+  },
+  "mozart-k421-1": {
+   "antes": [
+    227,
+    0
+   ],
+   "ahora": [
+    227,
+    0
+   ]
+  },
+  "mozart-k421-2": {
+   "antes": [
+    110,
+    3
+   ],
+   "ahora": [
+    110,
+    0
+   ]
+  },
+  "mozart-k421-3": {
+   "antes": [
+    163,
+    0
+   ],
+   "ahora": [
+    163,
+    0
+   ]
+  },
+  "mozart-k421-4": {
+   "antes": [
+    252,
+    0
+   ],
+   "ahora": [
+    252,
+    0
+   ]
+  },
+  "haydn-op76-2-1": {
+   "antes": [
+    290,
+    6
+   ],
+   "ahora": [
+    290,
+    0
+   ]
+  },
+  "haydn-op76-2-2": {
+   "antes": [
+    79,
+    1
+   ],
+   "ahora": [
+    79,
+    0
+   ]
+  },
+  "haydn-op76-2-3": {
+   "antes": [
+    193,
+    0
+   ],
+   "ahora": [
+    193,
+    0
+   ]
+  },
+  "haydn-op76-2-4": {
+   "antes": [
+    285,
+    101
+   ],
+   "ahora": [
+    285,
+    0
+   ]
+  },
+  "haydn-op76-3-1": {
+   "antes": [
+    243,
+    116
+   ],
+   "ahora": [
+    243,
+    0
+   ]
+  },
+  "haydn-op76-3-2": {
+   "antes": [
+    102,
+    0
+   ],
+   "ahora": [
+    102,
+    0
+   ]
+  },
+  "haydn-op76-3-3": {
+   "antes": [
+    254,
+    0
+   ],
+   "ahora": [
+    254,
+    0
+   ]
+  },
+  "haydn-op76-3-4": {
+   "antes": [
+    258,
+    2
+   ],
+   "ahora": [
+    258,
+    0
+   ]
+  },
+  "schubert-d703": {
+   "antes": [
+    453,
+    0
+   ],
+   "ahora": [
+    453,
+    0
+   ]
+  },
+  "mozart-k525-1": {
+   "antes": [
+    190,
+    0
+   ],
+   "ahora": [
+    190,
+    0
+   ]
+  },
+  "bach-bwv1007-1": {
+   "antes": [
+    40,
+    0
+   ],
+   "ahora": [
+    40,
+    0
+   ]
+  },
+  "bach-bwv1007-2": {
+   "antes": [
+    62,
+    2
+   ],
+   "ahora": [
+    62,
+    0
+   ]
+  },
+  "bach-bwv1007-3": {
+   "antes": [
+    82,
+    0
+   ],
+   "ahora": [
+    82,
+    0
+   ]
+  },
+  "bach-bwv1007-4": {
+   "antes": [
+    30,
+    7
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "bach-bwv1007-5": {
+   "antes": [
+    46,
+    0
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "bach-bwv1007-6": {
+   "antes": [
+    46,
+    0
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "bach-bwv1007-7": {
+   "antes": [
+    66,
+    0
+   ],
+   "ahora": [
+    66,
+    0
+   ]
+  },
+  "bach-bwv1004-alemanda": {
+   "antes": [
+    65,
+    6
+   ],
+   "ahora": [
+    65,
+    0
+   ]
+  },
+  "bach-bwv1004-zarabanda": {
+   "antes": [
+    50,
+    18
+   ],
+   "ahora": [
+    50,
+    0
+   ]
+  },
+  "bach-bwv1004-giga": {
+   "antes": [
+    78,
+    0
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "bach-bwv1004-chacona": {
+   "antes": [
+    254,
+    96
+   ],
+   "ahora": [
+    254,
+    0
+   ]
+  },
+  "bach-bwv1006-preludio": {
+   "antes": [
+    136,
+    1
+   ],
+   "ahora": [
+    136,
+    0
+   ]
+  },
+  "bach-bwv1006-loure": {
+   "antes": [
+    49,
+    45
+   ],
+   "ahora": [
+    49,
+    0
+   ]
+  },
+  "bach-bwv1006-gavota": {
+   "antes": [
+    108,
+    24
+   ],
+   "ahora": [
+    108,
+    0
+   ]
+  },
+  "bach-bwv1006-giga": {
+   "antes": [
+    65,
+    6
+   ],
+   "ahora": [
+    65,
+    0
+   ]
+  },
+  "bach-bwv1001-siciliano": {
+   "antes": [
+    18,
+    17
+   ],
+   "ahora": [
+    18,
+    0
+   ]
+  },
+  "bach-bwv1001-presto": {
+   "antes": [
+    270,
+    0
+   ],
+   "ahora": [
+    270,
+    0
+   ]
+  },
+  "burgmuller-op100-1": {
+   "antes": [
+    36,
+    2
+   ],
+   "ahora": [
+    36,
+    0
+   ]
+  },
+  "burgmuller-op100-2": {
+   "antes": [
+    53,
+    0
+   ],
+   "ahora": [
+    53,
+    0
+   ]
+  },
+  "burgmuller-op100-3": {
+   "antes": [
+    35,
+    5
+   ],
+   "ahora": [
+    35,
+    0
+   ]
+  },
+  "burgmuller-op100-4": {
+   "antes": [
+    52,
+    0
+   ],
+   "ahora": [
+    52,
+    0
+   ]
+  },
+  "burgmuller-op100-5": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "burgmuller-op100-6": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "burgmuller-op100-7": {
+   "antes": [
+    30,
+    14
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "burgmuller-op100-8": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "burgmuller-op100-9": {
+   "antes": [
+    62,
+    0
+   ],
+   "ahora": [
+    62,
+    0
+   ]
+  },
+  "burgmuller-op100-10": {
+   "antes": [
+    46,
+    0
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "burgmuller-op100-11": {
+   "antes": [
+    43,
+    0
+   ],
+   "ahora": [
+    43,
+    0
+   ]
+  },
+  "burgmuller-op100-12": {
+   "antes": [
+    39,
+    0
+   ],
+   "ahora": [
+    39,
+    0
+   ]
+  },
+  "burgmuller-op100-13": {
+   "antes": [
+    40,
+    12
+   ],
+   "ahora": [
+    40,
+    0
+   ]
+  },
+  "burgmuller-op100-14": {
+   "antes": [
+    94,
+    28
+   ],
+   "ahora": [
+    94,
+    0
+   ]
+  },
+  "burgmuller-op100-15": {
+   "antes": [
+    110,
+    0
+   ],
+   "ahora": [
+    110,
+    0
+   ]
+  },
+  "burgmuller-op100-16": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "burgmuller-op100-17": {
+   "antes": [
+    56,
+    3
+   ],
+   "ahora": [
+    56,
+    0
+   ]
+  },
+  "burgmuller-op100-18": {
+   "antes": [
+    44,
+    0
+   ],
+   "ahora": [
+    44,
+    0
+   ]
+  },
+  "czerny-op840-1": {
+   "antes": [
+    79,
+    34
+   ],
+   "ahora": [
+    79,
+    0
+   ]
+  },
+  "czerny-op840-2": {
+   "antes": [
+    78,
+    41
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "czerny-op840-3": {
+   "antes": [
+    126,
+    68
+   ],
+   "ahora": [
+    126,
+    0
+   ]
+  },
+  "czerny-op840-4": {
+   "antes": [
+    159,
+    91
+   ],
+   "ahora": [
+    159,
+    0
+   ]
+  },
+  "czerny-op840-5": {
+   "antes": [
+    102,
+    38
+   ],
+   "ahora": [
+    102,
+    0
+   ]
+  },
+  "czerny-op840-6": {
+   "antes": [
+    78,
+    35
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "czerny-op840-7": {
+   "antes": [
+    127,
+    46
+   ],
+   "ahora": [
+    127,
+    0
+   ]
+  },
+  "czerny-op840-8": {
+   "antes": [
+    70,
+    6
+   ],
+   "ahora": [
+    70,
+    0
+   ]
+  },
+  "czerny-op840-9": {
+   "antes": [
+    118,
+    24
+   ],
+   "ahora": [
+    118,
+    0
+   ]
+  },
+  "czerny-op840-10": {
+   "antes": [
+    78,
+    25
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "kuhlau-op20-1-1": {
+   "antes": [
+    109,
+    0
+   ],
+   "ahora": [
+    109,
+    0
+   ]
+  },
+  "kuhlau-op20-1-2": {
+   "antes": [
+    22,
+    1
+   ],
+   "ahora": [
+    22,
+    0
+   ]
+  },
+  "kuhlau-op20-1-3": {
+   "antes": [
+    155,
+    0
+   ],
+   "ahora": [
+    155,
+    0
+   ]
+  },
+  "clementi-op36": {
+   "antes": [
+    74,
+    0
+   ],
+   "ahora": [
+    74,
+    0
+   ]
+  },
+  "dussek-op46-1": {
+   "antes": [
+    124,
+    0
+   ],
+   "ahora": [
+    124,
+    0
+   ]
+  },
+  "dussek-op46-2": {
+   "antes": [
+    164,
+    0
+   ],
+   "ahora": [
+    164,
+    0
+   ]
+  },
+  "dussek-op46-3": {
+   "antes": [
+    152,
+    0
+   ],
+   "ahora": [
+    152,
+    0
+   ]
+  },
+  "dussek-op46-4": {
+   "antes": [
+    216,
+    0
+   ],
+   "ahora": [
+    216,
+    0
+   ]
+  },
+  "dussek-op46-5": {
+   "antes": [
+    184,
+    1
+   ],
+   "ahora": [
+    184,
+    0
+   ]
+  },
+  "dussek-op46-6": {
+   "antes": [
+    178,
+    2
+   ],
+   "ahora": [
+    178,
+    0
+   ]
+  },
+  "vanhal-op42-1": {
+   "antes": [
+    78,
+    19
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "pleyel-rondo": {
+   "antes": [
+    78,
+    0
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "streabbog-etoiles-1": {
+   "antes": [
+    126,
+    0
+   ],
+   "ahora": [
+    126,
+    0
+   ]
+  },
+  "behr-in-may": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "muller-siciliano": {
+   "antes": [
+    28,
+    6
+   ],
+   "ahora": [
+    28,
+    0
+   ]
+  },
+  "smallwood-harebell": {
+   "antes": [
+    78,
+    0
+   ],
+   "ahora": [
+    78,
+    0
+   ]
+  },
+  "blumenthal-deux-anges": {
+   "antes": [
+    62,
+    14
+   ],
+   "ahora": [
+    62,
+    0
+   ]
+  },
+  "laub-op7": {
+   "antes": [
+    110,
+    2
+   ],
+   "ahora": [
+    110,
+    0
+   ]
+  },
+  "petzold-anh114": {
+   "antes": [
+    62,
+    6
+   ],
+   "ahora": [
+    62,
+    0
+   ]
+  },
+  "petzold-anh115": {
+   "antes": [
+    62,
+    0
+   ],
+   "ahora": [
+    62,
+    0
+   ]
+  },
+  "schumann-op68-4": {
+   "antes": [
+    30,
+    5
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "schumann-op68-5": {
+   "antes": [
+    22,
+    2
+   ],
+   "ahora": [
+    22,
+    0
+   ]
+  },
+  "schumann-op68-9": {
+   "antes": [
+    22,
+    3
+   ],
+   "ahora": [
+    22,
+    0
+   ]
+  },
+  "schumann-op68-13": {
+   "antes": [
+    50,
+    24
+   ],
+   "ahora": [
+    50,
+    0
+   ]
+  },
+  "schumann-op68-14": {
+   "antes": [
+    94,
+    73
+   ],
+   "ahora": [
+    94,
+    0
+   ]
+  },
+  "schumann-op68-25": {
+   "antes": [
+    60,
+    10
+   ],
+   "ahora": [
+    60,
+    0
+   ]
+  },
+  "schumann-op68-32": {
+   "antes": [
+    52,
+    52
+   ],
+   "ahora": [
+    52,
+    0
+   ]
+  },
+  "schumann-op68-36": {
+   "antes": [
+    56,
+    0
+   ],
+   "ahora": [
+    56,
+    0
+   ]
+  },
+  "schumann-op124-16": {
+   "antes": [
+    97,
+    80
+   ],
+   "ahora": [
+    97,
+    0
+   ]
+  },
+  "mozart-k2": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "haydn-hobxvi28-1": {
+   "antes": [
+    191,
+    43
+   ],
+   "ahora": [
+    191,
+    0
+   ]
+  },
+  "haydn-hobxvi28-2": {
+   "antes": [
+    123,
+    30
+   ],
+   "ahora": [
+    123,
+    3
+   ]
+  },
+  "haydn-hobxvi28-3": {
+   "antes": [
+    246,
+    12
+   ],
+   "ahora": [
+    246,
+    0
+   ]
+  },
+  "beethoven-op49-2-1": {
+   "antes": [
+    172,
+    5
+   ],
+   "ahora": [
+    172,
+    0
+   ]
+  },
+  "beethoven-op10-2-2": {
+   "antes": [
+    206,
+    34
+   ],
+   "ahora": [
+    206,
+    0
+   ]
+  },
+  "beethoven-woo82": {
+   "antes": [
+    154,
+    53
+   ],
+   "ahora": [
+    154,
+    0
+   ]
+  },
+  "beethoven-woo55": {
+   "antes": [
+    46,
+    36
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "brahms-op39-10": {
+   "antes": [
+    30,
+    0
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "bach-bwv772": {
+   "antes": [
+    20,
+    0
+   ],
+   "ahora": [
+    20,
+    0
+   ]
+  },
+  "bach-bwv775": {
+   "antes": [
+    50,
+    0
+   ],
+   "ahora": [
+    50,
+    0
+   ]
+  },
+  "bach-bwv779": {
+   "antes": [
+    32,
+    0
+   ],
+   "ahora": [
+    32,
+    0
+   ]
+  },
+  "bach-bwv784": {
+   "antes": [
+    23,
+    0
+   ],
+   "ahora": [
+    23,
+    0
+   ]
+  },
+  "bach-bwv924": {
+   "antes": [
+    16,
+    3
+   ],
+   "ahora": [
+    16,
+    0
+   ]
+  },
+  "chopin-op28-9": {
+   "antes": [
+    10,
+    10
+   ],
+   "ahora": [
+    10,
+    0
+   ]
+  },
+  "chopin-op28-17": {
+   "antes": [
+    88,
+    56
+   ],
+   "ahora": [
+    88,
+    0
+   ]
+  },
+  "chopin-op28-23": {
+   "antes": [
+    20,
+    5
+   ],
+   "ahora": [
+    20,
+    0
+   ]
+  },
+  "bach-bwv816-gavotte": {
+   "antes": [
+    46,
+    22
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "bach-bwv816-bourree": {
+   "antes": [
+    58,
+    0
+   ],
+   "ahora": [
+    58,
+    0
+   ]
+  },
+  "bach-bwv816-loure": {
+   "antes": [
+    30,
+    25
+   ],
+   "ahora": [
+    30,
+    0
+   ]
+  },
+  "bach-bwv817-menuet": {
+   "antes": [
+    46,
+    3
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "bach-bwv817-polonaise": {
+   "antes": [
+    46,
+    0
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  },
+  "bach-bwv817-gavotte": {
+   "antes": [
+    38,
+    34
+   ],
+   "ahora": [
+    38,
+    0
+   ]
+  },
+  "clementi-op36-2": {
+   "antes": [
+    24,
+    0
+   ],
+   "ahora": [
+    24,
+    0
+   ]
+  },
+  "clementi-op36-3": {
+   "antes": [
+    68,
+    0
+   ],
+   "ahora": [
+    68,
+    0
+   ]
+  },
+  "dussek-op46-6-2": {
+   "antes": [
+    46,
+    6
+   ],
+   "ahora": [
+    46,
+    0
+   ]
+  }
+ }
+}

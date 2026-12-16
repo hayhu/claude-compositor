@@ -1,0 +1,22 @@
+prueba apartada (sin lentos): 26 maestros, 6 menores; AUC 0.635 · rápido 0.458 [12, 2] · moderado 0.679 [14, 4]
+  z maestros: mediana +0.63; menores: mediana -0.19; maestros lentos (fuera de ámbito): mediana -0.40
+  menor smallwood-harebell           z -1.76  repetitivo
+  menor clementi-op36-3              z -0.29  en banda
+  menor blumenthal-deux-anges        z -0.25  en banda
+  menor petzold-anh115               z -0.13  en banda
+  menor petzold-anh114               z +0.45  sin identidad
+  menor clementi-op36                z +2.39  en banda
+  sonda bucle8    maestro  bajan 26/26  Δz -17.35  lado 26  < P10 26
+  sonda bucle8    menor    bajan 6/6  Δz -4.06  lado 6  < P10 6
+  sonda todo      maestro  bajan 25/26  Δz -7.62  lado 26  < P10 25
+  sonda todo      menor    bajan 4/6  Δz -4.12  lado 6  < P10 4
+  sonda sin       maestro  bajan 23/26  Δz -2.22  lado 25  < P10 23
+  sonda sin       menor    bajan 5/6  Δz -1.63  lado 6  < P10 5
+  sonda bmel      maestro  bajan 26/26  Δz -17.72  lado 24  < P10 24
+  sonda bmel      menor    bajan 6/6  Δz -6.35  lado 6  < P10 6
+  sonda doble     maestro  bajan 15/26  Δz -0.56  lado 16  < P10 4
+  sonda doble     menor    bajan 1/6  Δz +0.59  lado 5  < P10 0
+  sonda secuencia maestro  bajan 25/26  Δz -4.72  lado 12  < P10 21
+  sonda secuencia menor    bajan 6/6  Δz -16.71  lado 0  < P10 6
+  sonda baraja    maestro  bajan 15/26  Δz -0.23  lado None  < P10 3
+  sonda baraja    menor    bajan 3/6  Δz -0.60  lado None  < P10 1

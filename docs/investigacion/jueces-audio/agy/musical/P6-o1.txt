@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano (~02:08) en forma ternaria A–B–A' con introducción de piano. 1) Forma: introducción de piano solo (00:00–00:08); sección A (00:08–00:55) con dos frases del tema principal en el violín (00:08–00:20 y 00:20–00:32), un interludio de piano solo con acordes marcados (00:32–00:40) y una continuación/remate del violín (00:40–00:55); sección central B contrastante (00:55–01:44); regreso abreviado de A (01:45–02:08) en la misma tonalidad y textura original, sin variación sustancial ni coda, cerrando de manera algo abrupta al finalizar la segunda frase. 2) Melodía principal: en 00:08 el violín expone una idea melancólica de aire de danza lenta/pieza de salón construida sobre giros expresivos alrededor de notas pivote; su cima dentro de A llega en 00:47–00:51, y la cima global de la pieza aparece al final de B en 01:35–01:40. 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara (no se queda en pedal fijo) y el acompañamiento cambia entre secciones: patrón rítmico articulado en A (00:00–00:32, 00:40–00:55, 01:45–02:08), acordes en bloque marcados en el interludio (00:32–00:40) y arpegios fluidos y ligados en B (00:55–01:40). 4) Contraste: real y estructural a partir de 00:55 (cambio de textura de acordes destacados a arpegios, cambio de color armónico/tonal, frases más largas y contraste interno de registro cuando el violín desciende a su registro grave en 01:12–01:17 antes de subir al agudo). 5) Clímax: situado en 01:35–01:40 y bien preparado desde el descenso al registro grave (01:12), seguido de un ascenso progresivo de tensión (01:17–01:34) y resuelto por un pasaje rápido de enlace en el violín (01:40–01:44) hacia el retorno de A. Separando composición y producción: la composición está bien estructurada y tiene ideas claras, mientras que la producción suena claramente a síntesis/librería MIDI (violín con timbre algo artificial y vibrato uniforme, piano seco y dinámica plana, aunque mezcla limpia y equilibrada). Suena idéntica a la grabación B tanto en composición como en producción.",
+    "B": "Es la misma música y suena como la misma grabación exacta que A (~02:08), sin diferencias perceptibles en notas, ritmo, armonía, forma ni sonido. 1) Forma: introducción de piano (00:00–00:08), sección A (00:08–00:55) con dos frases del violín (00:08–00:32), interludio de piano con acordes en bloque (00:32–00:40) y cierre de A (00:40–00:55); sección B más lírica (00:55–01:44); regreso conciso y casi literal de A (01:45–02:08) con final algo brusco. 2) Melodía principal: el mismo motivo melancólico y cantabile del violín desde 00:08, con pico local en 00:47–00:51 y cima principal en 01:35–01:40. 3) Bajo y acompañamiento: bajo con movimiento armónico dirigido y acompañamiento cambiante entre el pulso rítmico articulado de A, los acordes marcados del interludio (00:32–00:40) y los arpegios continuos de B (00:55–01:40). 4) Contraste: cambio claro de textura, armonía, fraseo y registro entre A y B (00:55), incluyendo el paso al registro grave del violín en 01:12–01:17. 5) Clímax: en 01:35–01:40, preparado por el ascenso desde 01:12–01:34 y enlazado al retorno de A por el pasaje escalístico rápido de 01:40–01:44. En producción presenta exactamente el mismo timbre sintético/MIDI de violín y piano, el mismo espacio acústico seco y el mismo balance que A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:08 — Introducción de piano solo con patrón rítmico marcado en modo menor y bajo con movimiento armónico.",
+      "00:08–00:32 — Entrada del violín con el tema principal en dos frases melancólicas y reconocibles.",
+      "00:32–00:40 — Interludio de piano solo con acordes en bloque destacados que articulan la sección A.",
+      "00:40–00:55 — Continuación del violín que alcanza un pico local en 00:47–00:51 y cadencia para abrir paso a B.",
+      "00:55–01:12 — Contraste real de sección B: nota larga del violín y melodía cantabile sobre arpegios fluidos del piano.",
+      "01:12–01:24 — Cambio de registro del violín hacia su zona grave y oscura (01:12–01:17) antes de iniciar el ascenso.",
+      "01:24–01:40 — Preparación progresiva y llegada al clímax principal en el registro agudo (01:35–01:40).",
+      "01:40–01:44 — Pasaje rápido de enlace en el violín que prepara limpiamente la reexposición.",
+      "01:45–02:08 — Regreso del tema A en la tonalidad y textura originales, concluyendo de forma concisa y algo abrupta; sonoridad MIDI/muestreada seca durante toda la pista."
+    ],
+    "B": [
+      "00:00–00:08 — Idéntica introducción de piano solo en tiempo, notas, timbre y mezcla que A.",
+      "00:08–00:32 — Misma entrada y doble frase del tema principal en el violín con idéntico vibrato sintético.",
+      "00:32–00:40 — Mismo interludio de acordes en bloque en el piano.",
+      "00:40–00:55 — Misma continuación del violín con cima local en 00:47–00:51.",
+      "00:55–01:12 — Mismo cambio de textura a arpegios de piano y melodía lírica de violín.",
+      "01:12–01:24 — Mismo descenso al registro grave del violín (01:12–01:17) seguido de subida.",
+      "01:24–01:40 — Mismo impulso ascendente hasta el clímax en 01:35–01:40.",
+      "01:40–01:44 — Mismo pasaje rápido de transición hacia la reexposición.",
+      "01:45–02:08 — Mismo retorno abreviado de A y cierre en ~02:08, sin diferencias audibles respecto a A."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

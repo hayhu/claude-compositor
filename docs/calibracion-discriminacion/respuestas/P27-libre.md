@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 2
+Por qué: A y B son iguales nota por nota en los c. 1-58 (B solo cambia la textura de los c. 51-54), así que la decisión depende de las secciones reescritas. En los c. 59-68 de A el piano lleva un contracanto agudo en blancas y luego ecos, mientras que B se queda en díadas y arpegios planos; en los c. 79-88 de A la cabeza cromática del tema pasa del bajo a la m.d. y al violonchelo en estrecho, en los c. 91-96 el piano canta el motivo en octavas bajo el pedal del violonchelo y en los c. 110-117 el tema vuelve en la mayor en las octavas del bajo; B sustituye todo esto por una secuencia ascendente sobre hemiolias (c. 79-86), un pedal vacío en el agudo (c. 87-90) y corcheas repetidas (c. 96-100). B tiene a favor un clímax mejor perfilado (c. 95-100, frente a los ocho compases de E5 y F5 tenidos de A en los c. 93-100) y un final más compacto con una cadencia cantabile (c. 119-123), pero A tiene más trabajo motívico y un piano más socio del violonchelo, y cierra en ff (c. 126-133).
+Rasgo global decisivo: economía temática y textura del piano.
+¿Reconoces alguna?: ninguna (estilo de rapsodia a la húngara para violonchelo, tipo Popper).

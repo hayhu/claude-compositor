@@ -1,0 +1,164 @@
+{
+ "entrenamiento": {
+  "miembros_por_compas": {
+   "med_M": 0.24,
+   "med_P": 0.16,
+   "M>P": 22,
+   "M<P": 3,
+   "p": 4.999750012499375e-05
+  },
+  "miembros_simetricos": {
+   "med_M": 0.25,
+   "med_P": 0.0,
+   "M>P": 11,
+   "M<P": 2,
+   "p": 0.005399730013499325
+  },
+  "miembro_medio_compases": {
+   "med_M": 3.5,
+   "med_P": 5.375,
+   "M>P": 3,
+   "M<P": 23,
+   "p": 4.999750012499375e-05
+  },
+  "cadencia_en_fuerte": {
+   "med_M": 0.625,
+   "med_P": 0.6,
+   "M>P": 11,
+   "M<P": 7,
+   "p": 0.16174191290435477
+  },
+  "cadencia_fuerte_o_apoyatura": {
+   "med_M": 1.0,
+   "med_P": 0.75,
+   "M>P": 10,
+   "M<P": 7,
+   "p": 0.11724413779311034
+  },
+  "semicadencia_en_4_o_6": {
+   "med_M": 0.0,
+   "med_P": 0.0,
+   "M>P": 7,
+   "M<P": 7,
+   "p": 0.2725863706814659
+  },
+  "reposos_por_compas": {
+   "med_M": 0.9375,
+   "med_P": 1.4375,
+   "M>P": 12,
+   "M<P": 16,
+   "p": 0.06274686265686716
+  }
+ },
+ "validacion": {
+  "miembros_por_compas": {
+   "med_M": 0.3125,
+   "med_P": 0.125,
+   "M>P": 8,
+   "M<P": 0,
+   "p": 0.007849607519624019
+  },
+  "miembros_simetricos": {
+   "med_M": 0.16666666666666666,
+   "med_P": 0.0,
+   "M>P": 3,
+   "M<P": 1,
+   "p": 0.4983250837458127
+  },
+  "miembro_medio_compases": {
+   "med_M": 2.3,
+   "med_P": 8.25,
+   "M>P": 0,
+   "M<P": 8,
+   "p": 0.007849607519624019
+  },
+  "cadencia_en_fuerte": {
+   "med_M": 0.7333333333333333,
+   "med_P": 0.0,
+   "M>P": 4,
+   "M<P": 2,
+   "p": 0.18729063546822658
+  },
+  "cadencia_fuerte_o_apoyatura": {
+   "med_M": 0.8333333333333334,
+   "med_P": 0.6666666666666666,
+   "M>P": 4,
+   "M<P": 3,
+   "p": 0.41812909354532274
+  },
+  "semicadencia_en_4_o_6": {
+   "med_M": 0.0,
+   "med_P": 0.0,
+   "M>P": 0,
+   "M<P": 2,
+   "p": 0.4997750112494375
+  },
+  "reposos_por_compas": {
+   "med_M": 1.0,
+   "med_P": 1.375,
+   "M>P": 4,
+   "M<P": 5,
+   "p": 0.2726363681815909
+  }
+ },
+ "todos": {
+  "miembros_por_compas": {
+   "med_M": 0.25,
+   "med_P": 0.14144736842105263,
+   "M>P": 30,
+   "M<P": 3,
+   "p": 4.999750012499375e-05
+  },
+  "miembros_simetricos": {
+   "med_M": 0.16666666666666666,
+   "med_P": 0.0,
+   "M>P": 14,
+   "M<P": 3,
+   "p": 0.0025498725063746812
+  },
+  "miembro_medio_compases": {
+   "med_M": 3.2666666666666666,
+   "med_P": 6.708333333333334,
+   "M>P": 3,
+   "M<P": 31,
+   "p": 4.999750012499375e-05
+  },
+  "cadencia_en_fuerte": {
+   "med_M": 0.6666666666666666,
+   "med_P": 0.55,
+   "M>P": 15,
+   "M<P": 9,
+   "p": 0.04189790510474476
+  },
+  "cadencia_fuerte_o_apoyatura": {
+   "med_M": 0.9166666666666667,
+   "med_P": 0.7083333333333333,
+   "M>P": 14,
+   "M<P": 10,
+   "p": 0.07074646267686616
+  },
+  "semicadencia_en_4_o_6": {
+   "med_M": 0.0,
+   "med_P": 0.0,
+   "M>P": 7,
+   "M<P": 9,
+   "p": 0.09509524523773812
+  },
+  "reposos_por_compas": {
+   "med_M": 0.9424342105263157,
+   "med_P": 1.40625,
+   "M>P": 16,
+   "M<P": 21,
+   "p": 0.025098745062746862
+  }
+ },
+ "nuestras_mediana": {
+  "miembros_por_compas": 0.22916666666666669,
+  "miembros_simetricos": 0.0,
+  "miembro_medio_compases": 4.041666666666666,
+  "cadencia_en_fuerte": 0.625,
+  "cadencia_fuerte_o_apoyatura": 0.7840909090909092,
+  "semicadencia_en_4_o_6": 0.11805555555555555,
+  "reposos_por_compas": 1.21875
+ }
+}

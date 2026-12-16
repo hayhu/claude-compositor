@@ -1,0 +1,153 @@
+# Examen fijo de encargos (H2.4 de docs/investigacion/revision-experta-sistema.md).
+#
+# Seis encargos cortos y FIJOS. Cada versión del método los vuelve a componer todos, con estos datos y sin sortear
+# nada: ni la tonalidad, ni el compás, ni el tempo, ni la forma. Lo único libre es la música.
+# Las obras del examen se registran en examen/obras.toml; las referencias reales, en examen/referencias.toml.
+# Uso y regla de aceptación: examen/README.md. Herramienta: herramientas/examen.py.
+#
+# Campos:
+#   id               nombre corto (va en los ids del registro: examen-<id>@<versión>)
+#   titulo           cómo se llama el encargo en los informes
+#   caracter         lento | moderado | rapido (el de calibracion-caracter y el intérprete)
+#   estilo           el de plan.toml (romantico, neoclasico…)
+#   plantilla        la de .claude/skills/compositor/plantillas/
+#   tonalidad, compas, tempo, unidad_tempo, anacrusa
+#   compases         longitud objetivo; compases_min / compases_max: el margen aceptado (32–48 c.)
+#   forma            la forma pedida (fija: no la elige el compositor)
+#   encargo          el texto que recibe el compositor (F0), completo
+#   juez             cómo se describe el carácter a los jueces J2 (sin instrumento ni autor: las referencias
+#                    pueden ser de otra plantilla; ver referencias.toml)
+
+[[encargo]]
+id = "lento-chelo"
+titulo = "Lento cantabile para violonchelo y piano"
+caracter = "lento"
+estilo = "romantico"
+plantilla = "violonchelo-piano"
+tonalidad = "re menor"
+compas = "6/8"
+tempo = 50
+unidad_tempo = "4."
+anacrusa = false
+compases = 40
+compases_min = 36
+compases_max = 44
+forma = "A (16) – B breve en la relativa o la subdominante (12) – A′ variado (8–12) con cierre en la tónica; sin introducción de más de 2 c."
+encargo = """
+Lento cantabile (nocturno o romanza) para violonchelo y piano, en re menor, 6/8, ♩. = 50, de 36 a 44 compases.
+Forma ternaria breve: A de 16 c., B de unos 12 c. en la relativa o en la subdominante, y A′ variado que cierra en la
+tónica. El violonchelo canta; el piano acompaña y dialoga. Estilo romántico. Sin introducción de más de 2 compases.
+"""
+juez = "una pieza lenta y cantable (nocturno o romanza): una melodía larga con acompañamiento de piano"
+
+[[encargo]]
+id = "vals"
+titulo = "Vals para violín y piano"
+caracter = "moderado"
+estilo = "romantico"
+plantilla = "violin-piano"
+tonalidad = "la menor"
+compas = "3/4"
+tempo = 144
+unidad_tempo = "4"
+anacrusa = false
+compases = 48
+compases_min = 40
+compases_max = 48
+forma = "A (16) – B en la relativa mayor (16) – A′ (16) con coda breve dentro de los 48 c."
+encargo = """
+Vals (Tempo di valse) para violín y piano, en la menor, 3/4, ♩ = 144, de 40 a 48 compases. Forma A–B–A′: A de
+16 c., B de 16 c. en do mayor, A′ de 16 c. (puede acortarse con una coda breve). El violín canta; el piano lleva el
+vals (bajo en el primer tiempo y acordes, o algo mejor). Estilo romántico, de salón de concierto.
+"""
+juez = "un vals (Tempo di valse) de carácter romántico"
+
+[[encargo]]
+id = "rapido-brillante"
+titulo = "Allegro brillante para violín y piano"
+caracter = "rapido"
+estilo = "romantico"
+plantilla = "violin-piano"
+tonalidad = "la mayor"
+compas = "2/4"
+tempo = 132
+unidad_tempo = "4"
+anacrusa = false
+compases = 48
+compases_min = 40
+compases_max = 48
+forma = "Estribillo (16) – copla en la dominante o la relativa (16) – estribillo (16), como el principio de un rondó"
+encargo = """
+Allegro brillante para violín y piano, en la mayor, 2/4, ♩ = 132, de 40 a 48 compases. La primera página de un
+rondó: estribillo de 16 c., copla de 16 c. en mi mayor o en fa♯ menor, y vuelta del estribillo (16 c.) que cierra en
+la tónica. Brillo de violín (cuerdas cruzadas, staccato, escalas) con un tema que se pueda cantar. Estilo romántico
+temprano.
+"""
+juez = "una pieza rápida y brillante (Allegro, el principio de un rondó o de un final)"
+
+[[encargo]]
+id = "danza-compuesta"
+titulo = "Danza en compás compuesto (giga o tarantela) para violín y piano"
+caracter = "rapido"
+estilo = "romantico"
+plantilla = "violin-piano"
+tonalidad = "sol menor"
+compas = "6/8"
+tempo = 112
+unidad_tempo = "4."
+anacrusa = true
+compases = 40
+compases_min = 36
+compases_max = 44
+forma = "A (16, en dos frases de 8) – B en si♭ mayor (12–16) – A′ (8–12) que cierra en la tónica"
+encargo = """
+Danza rápida en compás compuesto (giga o tarantela) para violín y piano, en sol menor, 6/8, ♩. = 112, con
+anacrusa, de 36 a 44 compases. A de 16 c. (dos frases de 8), B de 12 a 16 c. en si♭ mayor y A′ de 8 a 12 c. que
+cierra en la tónica. Motor de corcheas, pero con un tema reconocible. Estilo romántico.
+"""
+juez = "una danza rápida en compás compuesto (giga o tarantela)"
+
+[[encargo]]
+id = "lento-violin"
+titulo = "Andante cantabile para violín y piano"
+caracter = "lento"
+estilo = "romantico"
+plantilla = "violin-piano"
+tonalidad = "mi bemol mayor"
+compas = "4/4"
+tempo = 66
+unidad_tempo = "4"
+anacrusa = false
+compases = 32
+compases_min = 32
+compases_max = 36
+forma = "a (8) – a′ (8) – b (8) – a″ (8): forma de canción, con cierre en la tónica"
+encargo = """
+Andante cantabile (romanza) para violín y piano, en mi♭ mayor, 4/4, ♩ = 66, de 32 a 36 compases. Forma de
+canción a–a′–b–a″ (8 + 8 + 8 + 8 c.), con la cima en b o en a″ y cierre en la tónica. El violín canta; el piano
+acompaña con una voz interior viva. Estilo romántico.
+"""
+juez = "una pieza lenta o moderada y cantable (Andante, romanza)"
+
+[[encargo]]
+id = "neoclasico"
+titulo = "Gavota neoclásica para violín y piano"
+caracter = "moderado"
+estilo = "neoclasico"
+plantilla = "violin-piano"
+tonalidad = "re mayor"
+compas = "4/4"
+tempo = 104
+unidad_tempo = "4"
+anacrusa = true
+compases = 32
+compases_min = 32
+compases_max = 36
+forma = "Gavota (16, repetición escrita con un cambio) – musette o segunda gavota en re menor o sol mayor (8–12) – gavota abreviada (8)"
+encargo = """
+Gavota neoclásica (Allegretto) para violín y piano, en re mayor, 4/4 con anacrusa de medio compás, ♩ = 104, de
+32 a 36 compases. Gavota de 16 c., una musette o segunda gavota de 8 a 12 c. (en re menor o en sol mayor) y la
+gavota abreviada (8 c.). Neoclásica: la danza barroca con armonía del siglo XX (desvíos por semitono, séptimas y
+novenas sin resolver, cadencias que se tuercen y vuelven), texturas secas y claras, sin rubato romántico.
+"""
+juez = "una gavota (danza de corte en 4/4 con anacrusa de medio compás), de lenguaje clásico o neoclásico"

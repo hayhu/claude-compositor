@@ -1,0 +1,10 @@
+Intro	1	4	V7 | V7 | V7 | V7
+A1	5	20	i | V65 | i42 | viio65/V | VI | Al6 | Cad64 V | SC:V | i | ii/o7 | i6 | V6/iv | iv | viio7/V | Cad64 V7 | CAP:i
+A2	21	28	I | V65 | V42/IV | IV6 | ii6 | I6 | V7 | CAP:I
+TR	29	34	iv | N6 | V | V7 | V | V
+B1	35	42	I | I6 | V7/V | V7 | IV6 | ii | V7 | SC:V
+B2	43	50	I6 | I6 | V/V | V7 | I6 | ii6 | V7 | CAP:I
+B3	51	57	vi6 | vi | V7/vi | V7/vi | IV | iv | I
+RT	58	64	V7/iv | iv | V7 | V7 | V7 | V7 | SC:V7
+Aprima	65	78	i | V65 | i42 | viio7/V | VI | Al6 | Cad64 V7 | SC:V7 | i | V6/iv | viio7/V | V7 | CR:VI | Fr6
+Coda	79	100	I | I6 | V7/V | V7 | vi | IV7 ii7 | V7 | CAP:I | I | V65 | V42/IV | IV6 | iv6 | V7 | I | vi | IV6 | iv6 | V7 | CAI:I | I | I

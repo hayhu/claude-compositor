@@ -1,0 +1,14 @@
+{
+ "id": "bach-bwv816-loure",
+ "caracter": "pieza breve para piano solo, movimiento lento",
+ "compases_cambiados": [
+  "21",
+  "22",
+  "23",
+  "29",
+  "30",
+  "31"
+ ],
+ "cambios": "Cambios: c. 21 y 29: sustituyo la textura enredada, que tenía ligaduras rotas (C5~ que no continuaba) y un bajo en semicorcheas sin dirección, por la célula rítmica del tema (♩. ♪ ♩) sobre una progresión clara D7 → G/B. El bajo avanza por movimiento contrario y desaparecen las octavas paralelas. c. 22 y 30: elimino el C4 que sonaba en el bajo bajo A5, el B4~ ligado a un C5 y el bajo cromático confuso. En su lugar coloco el clímax melódico (A5) sobre C, que desemboca en B7 con D#5 como sensible hacia mi menor y una voz interior con la séptima A4. c. 23 y 31: limpio la escala atropellada de semicorcheas y las dos voces superpuestas del bajo para formar una cadencia nítida Em → D7 → G (c. 24/32). La melodía sube a G5 y desciende por C5–B4–A4 hasta resolver en G4, y el bajo evita las octavas directas.",
+ "intento": 1
+}

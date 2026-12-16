@@ -1,0 +1,44 @@
+{
+ "todos": {
+  "n_rasgos": 60,
+  "precision": 0.9666666666666667,
+  "p": 0.009900990099009901,
+  "nula_p95": 0.7016666666666665
+ },
+ "sin estimador de acordes": {
+  "n_rasgos": 34,
+  "precision": 1.0,
+  "p": 0.009900990099009901,
+  "nula_p95": 0.7
+ },
+ "sin registro": {
+  "n_rasgos": 54,
+  "precision": 0.9333333333333333,
+  "p": 0.009900990099009901,
+  "nula_p95": 0.7
+ },
+ "sin estimador ni registro": {
+  "n_rasgos": 28,
+  "precision": 0.9666666666666667,
+  "p": 0.009900990099009901,
+  "nula_p95": 0.7333333333333333
+ },
+ "sin acomp_repite_con_melodia": {
+  "n_rasgos": 59,
+  "precision": 0.9666666666666667,
+  "p": 0.009900990099009901,
+  "nula_p95": 0.7
+ },
+ "sin estimador, registro ni repetición": {
+  "n_rasgos": 27,
+  "precision": 0.8666666666666667,
+  "p": 0.0297029702970297,
+  "nula_p95": 0.6683333333333332
+ },
+ "solo con estimador (armonía)": {
+  "n_rasgos": 26,
+  "precision": 0.9333333333333333,
+  "p": 0.009900990099009901,
+  "nula_p95": 0.6333333333333333
+ }
+}

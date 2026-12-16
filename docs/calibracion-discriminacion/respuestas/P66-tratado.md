@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A nace de una célula clara y cantable, el suspiro en secuencia de los c. 3–4 (La–Si♭–La–Sol–Fa–Mi, y un grado más abajo), y la recupera en el c. 15 para cerrar, así que la pieza se oye como una unidad. B abre con un gesto lírico bonito en buen registro (c. 3–4, La4–Re5–Si♭4 y el salto a Mi5), pero no vuelve a él: su c. 15 trae otro material, y los c. 8–9 son dos compases de arpegio en semicorcheas, de estudio, sin línea. En A el clímax se prepara con una subida por grados de notas largas con grupeto (c. 10–12: Re, Fa, Sol, La, Si♭, hasta Do5) y estalla en el c. 13 sobre el acorde napolitano (Mi♭), con una cascada descendente que es la primera novedad armónica de la obra; el pico de B en el c. 12 (Fa5) llega con menos preparación y menos sorpresa.
+Qué la decide: la economía de A (una célula que vuelve y un clímax construido por secuencia y con color napolitano) frente a la figuración de estudio y el material que no vuelve en B, aunque B cante en mejor registro y A deje a menudo el violonchelo grave por debajo de los acordes del piano.
+¿Reconoces alguna?: ninguna

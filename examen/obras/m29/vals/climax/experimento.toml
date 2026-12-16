@@ -1,0 +1,29 @@
+# F6: dos clímax con el mismo antes y después (elegir-versiones.md §5), c. 23–34 de la obra con su textura.
+# A: la cuña sube por grados (La5–Do6–Re♯6) y la cima Mi6 dura un pulso (c. 29).
+# B: la célula del tema salta a la 8.ª hasta Re♯6 (c. 28) y la cima Mi6 se tiene un compás entero (c. 29).
+semilla = 29482
+
+[[tema]]
+id = "climax-a"
+ly = "examen/obras/m29/vals/candidatos/m29vals-climax-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[23, 34]]
+
+[[tema]]
+id = "climax-b"
+ly = "examen/obras/m29/vals/candidatos/m29vals-climax-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[23, 34]]
+
+[[grupo]]
+id = "climax"
+compas = "3/4"
+pulso = "4"
+compases = 12
+pruebas = ["climax-a"]
+anclas = ["climax-b"]
+encargo = "Vals (Tempo di valse) en 3/4 para violín y piano: el final de la parte central (en do mayor), con el violín, y la subida al clímax, hasta el regreso del tema en la menor. Juzga el clímax: si la cima se gana, dónde cae y cómo se sale de ella hacia el regreso."

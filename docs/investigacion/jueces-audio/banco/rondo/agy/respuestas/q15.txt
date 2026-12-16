@@ -1,0 +1,60 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve y brillante para violín y piano (~2:10) de carácter danzable y virtuosístico. 1) Forma: estructura compacta tipo rondó/ternaria ampliada: tema principal A (0:00–0:20), segunda sección enérgica B con pasajes de agilidad (0:20–0:42), transición fluida (0:42–0:50), episodio lírico contrastante C (0:50–1:02), puente arpegiado de impulso (1:02–1:10) y ascenso al clímax (1:10–1:27), reexposición abreviada del tema principal A' (1:28–1:40), breve cadencia de violín solo (1:40–1:51) y coda (1:51–2:10); al volver en 1:28, el tema llega más condensado y desemboca directamente en la cadencia y un breve recuerdo lírico antes del remate. 2) Melodía principal: idea ágil y chispeante con adornos rápidos, saltos ligeros y remates en staccato (0:19–0:20); alcanza cimas locales en 0:11–0:13 y 0:40–0:42, y su gran cima en la nota aguda sostenida del clímax (1:21–1:25), replicada por un pico virtuosístico al final de la cadencia (1:49–1:51). 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara (nunca queda estático) y el acompañamiento cambia por secciones: acordes rítmicos vivos en A y B, pulso armónico más sostenido y fluido en el episodio lírico (0:50–1:02), empuje direccional en el ascenso al clímax (1:10–1:27), silencio completo del piano durante las dobles cuerdas del violín (1:40–1:51) y reentrada plena en la coda. 4) Contraste: cambio real de ritmo, registro, color tonal y textura entre la danza ágil y aguda de los extremos, el canto legato más cálido y sombreado de menor en registro medio-grave (0:50–1:02) y el solo sin acompañamiento (1:40–1:51). 5) Clímax: en 1:21–1:25, bien preparado tras el reposo lírico mediante arpegios crecientes (1:02–1:10) y secuencias ascendentes de tensión (1:10–1:21). Producción aparte: mezcla clara y equilibrada, pero con timbre marcadamente sintético/muestreado en violín y piano, sala seca y agudos del violín algo punzantes.",
+    "B": "Es exactamente la misma composición para violín y piano, pero sonando aproximadamente un tono más grave y a un tempo ligeramente más pausado (~2:22), lo que desplaza gradualmente todas las entradas. 1) Forma: idéntica arquitectura: tema principal A (0:00–0:22), segunda sección enérgica B (0:22–0:46), transición (0:46–0:54), episodio lírico C (0:54–1:07), puente de arpegios (1:07–1:16), ascenso y clímax (1:16–1:34), reexposición condensada del tema A' (1:35–1:48), cadencia de violín solo (1:48–2:00) y coda con breve recuerdo cantabile y remate rápido (2:00–2:22). 2) Melodía principal: exactamente las mismas notas, giros ornamentales y articulaciones que en A, con cimas locales en 0:12–0:14 y 0:43–0:46, gran cima sostenida en 1:28–1:32 y pico agudo de la cadencia en 1:58–2:00. 3) Bajo y acompañamiento: mismo bajo direccional y mismos cambios de textura pianística (acordes rítmicos vivos, acompañamiento pulsado en el episodio cantabile, empuje armónico hacia el clímax y retirada del piano en 1:48–2:00). 4) Contraste: idéntico contraste de ritmo, registro, color armónico y textura entre secciones; al sonar más grave y un poco más holgado, el episodio lírico (0:54–1:07) y las dobles cuerdas (1:48–1:55) ganan algo de cuerpo en el registro medio. 5) Clímax: en 1:28–1:32, preparado con los mismos arpegios rápidos (1:07–1:16) y secuencias ascendentes (1:16–1:28). Producción aparte: comparte el mismo carácter digital/muestreado y la mezcla limpia de A, pero la afinación más grave suaviza la estridencia en el registro agudo del violín y da un timbre algo más cálido y redondo."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "0:00 — B suena aproximadamente un tono más grave que A desde el ataque inicial y avanza a un tempo ligeramente más pausado",
+    "0:20 (A) vs 0:22 (B) — Mismo cierre en staccato del tema principal, desfasado por el tempo más contenido de B",
+    "0:50–1:02 (A) vs 0:54–1:07 (B) — En el episodio lírico, B presenta un timbre de violín y piano algo más cálido y menos brillante que A",
+    "1:21–1:25 (A) vs 1:28–1:32 (B) — En la nota aguda sostenida del clímax, A resulta más afilada/penetrante en el agudo mientras B suena más redondeada",
+    "1:40–1:51 (A) vs 1:48–2:00 (B) — Misma cadencia de violín solo con dobles cuerdas y arpegios ascendentes, desplazada unos 8–9 segundos más tarde en B",
+    "2:10 (A) vs 2:22 (B) — Acordes finales idénticos, confirmando una duración mayor en B debido a la velocidad ligeramente menor"
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "0:00–0:20 — Exposición del motivo danzable principal con giros ágiles, cima breve en 0:11–0:13 y cierre staccato bien perfilado",
+      "0:28–0:42 — Pasaje oscilante rápido y corridas virtuosísticas que amplían la energía inicial sin repetirse mecánicamente",
+      "0:50–1:02 — Episodio cantabile en registro medio-grave con cambio real de textura, ritmo y color armónico más sombreado",
+      "1:02–1:25 — Preparación graduada del clímax: puente arpegiado y secuencias ascendentes que desembocan en el agudo sostenido (1:21–1:25)",
+      "1:28–1:51 — Reexposición condensada del tema seguida de cadencia de violín solo con dobles cuerdas (1:40–1:46) y ascenso arpegiado",
+      "1:51–2:10 — Breve síntesis lírica con el piano antes del remate virtuosístico y los acordes finales"
+    ],
+    "B": [
+      "0:00–0:22 — Mismo tema principal aproximadamente un tono más grave y algo más reposado, con idénticos giros y cierre staccato",
+      "0:30–0:46 — Mismos pasajes oscilantes y escalas virtuosísticas conduciendo a la cadencia",
+      "0:54–1:07 — Mismo episodio lírico cantabile en registro medio-grave sobre acordes pulsados del piano",
+      "1:07–1:32 — Misma acumulación mediante arpegios y secuencias ascendentes hasta la nota aguda sostenida del clímax (1:28–1:32)",
+      "1:35–2:00 — Misma reexposición breve del tema y cadencia de violín solo en dobles cuerdas (1:48–1:55) con subida arpegiada",
+      "2:00–2:22 — Misma reentrada lírica del piano y coda brillante con idénticos acordes conclusivos"
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

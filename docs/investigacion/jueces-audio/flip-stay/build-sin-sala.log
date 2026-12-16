@@ -1,0 +1,19 @@
+== vals3-S5-sin-sala.ly
+   partitura:    salida\vals3-S5-sin-sala\vals3-S5-sin-sala.pdf
+   midi:         salida\vals3-S5-sin-sala\vals3-S5-sin-sala.mid
+   eventos:      salida\vals3-S5-sin-sala\vals3-S5-sin-sala.eventos.tsv
+   audio:        salida\vals3-S5-sin-sala\vals3-S5-sin-sala.mp3
+   interpretado: salida\vals3-S5-sin-sala\vals3-S5-sin-sala.interpretado.mp3
+   sonido:
+   vals3-S5-sin-sala.mp3: GeneralUser-GS, SalamanderGrandPiano, SonatinaSymphonicOrchestra; cambios de arco: 0; notas cortas con inicio adelantado: 213; CC1 quitados: 0; render -23.3 LUFS, pico -9.2 dBTP → ganancia +5.3 dB (-18.0 LUFS, pico -3.9 dBTP)
+   vals3-S5-sin-sala.interpretado.mp3: GeneralUser-GS, SalamanderGrandPiano, SonatinaSymphonicOrchestra; cambios de arco: 0; notas cortas con inicio adelantado: 211; CC1 quitados: 1338; render -26.2 LUFS, pico -9.9 dBTP → ganancia +8.2 dB (-18.0 LUFS, pico -1.7 dBTP)
+   interpretación:
+      notas: 841; frases: 25 (SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC, CAI, SC)
+      duración: 125.7 s → 126.0 s (×1.002; sin el rit. final ×1.000)
+      melodía sobre el acompañamiento: media +12.4, mín +8, 100% de las notas entre +8 y +15
+      acompañamiento recogido en forte y en la figuración densa: hasta −11 (el margen de la melodía se mide antes)
+      salto máximo de velocidad entre notas seguidas de la melodía: 19
+      melodía frente al piano: -10 ms; pedal: el de la partitura, sincopado
+      cuerda: 0 portamentos; vibrato por CC21 en 156 notas; final de arco en 85
+      notas colgadas: 0
+      aviso: sin plan: frases de 4 compases y la cuerda como melodía

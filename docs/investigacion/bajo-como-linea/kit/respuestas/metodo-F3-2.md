@@ -1,0 +1,4 @@
+Mejor: B
+Confianza: 3
+Por qué: En B el bajo es una línea con dirección y en un registro claro (D2–D3): baja por grados D3–C#3–B2–A2 en los c. 1–2, contra el giro ascendente de la melodía hacia G4, y en la segunda frase sube D2–E2–F#2 (c. 5–6) y D2–F#2–G#2–A2 (c. 7–8), de modo que el E/G# lleva por grado a la semicadencia. A cambia de bajo en casi cada pulso (c. 1, 3, 5, 7) dentro de una cuerda grave muy baja (A1, F#1, E1 en los c. 6–7), con acordes cerrados de la m.d. en B2–D3 (c. 5–6) que embarran, y una segunda frase a saltos (B1–G2–E2, D2–B1–E1) sin meta; su armonía es más limpia, pero suena a tres golpes por compás. B no es perfecto: en el c. 2 el F#3 interior choca con el G4 de la melodía, y el c. 6 tiene un racimo raro (G3–A3 sobre E2, y luego C#4 contra D3), así que la preferencia es clara pero discutible.
+¿Reconoces alguna?: ninguna

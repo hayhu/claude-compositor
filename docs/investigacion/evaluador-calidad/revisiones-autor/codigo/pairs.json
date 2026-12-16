@@ -1,0 +1,246 @@
+[
+ {
+  "id": "bach-bwv846a-846-preludio-do",
+  "early": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0846a",
+  "final": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0846",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "1",
+   "35"
+  ]
+ },
+ {
+  "id": "bach-bwv847a-847-preludio-dom",
+  "early": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0847a",
+  "final": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0847",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "1",
+   "38"
+  ]
+ },
+ {
+  "id": "bach-bwv851a-851-preludio-rem",
+  "early": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0851a",
+  "final": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0851",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "1",
+   "26"
+  ]
+ },
+ {
+  "id": "bach-bwv855a-855-preludio-mim",
+  "early": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0855a",
+  "final": "10-Klavierwerke/09-Wohltemperiertes_Klavier_I/BWV_0855",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "1",
+   "41"
+  ]
+ },
+ {
+  "id": "bach-bwv870a-870-preludio-do",
+  "early": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0870a",
+  "final": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0870",
+  "er": [
+   "1",
+   "17"
+  ],
+  "fr": [
+   "1",
+   "34"
+  ],
+  "inter": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0870b",
+  "ir": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv872a-872-preludio-dos",
+  "early": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0872a",
+  "final": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0872",
+  "er": [
+   "1",
+   "51"
+  ],
+  "fr": [
+   "1",
+   "51"
+  ]
+ },
+ {
+  "id": "bach-bwv872a-872-fuga-dos",
+  "early": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0872a",
+  "final": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0872",
+  "er": [
+   "52",
+   "70"
+  ],
+  "fr": [
+   "52",
+   "86"
+  ]
+ },
+ {
+  "id": "bach-bwv875a-875-preludio-rem",
+  "early": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0875a",
+  "final": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0875",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "1",
+   "61"
+  ]
+ },
+ {
+  "id": "bach-bwv902-884-fuga-sol",
+  "early": "10-Klavierwerke/11-Praeludien_Fugen/BWV_0902",
+  "final": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0884",
+  "er": [
+   "57",
+   "116"
+  ],
+  "fr": [
+   "49",
+   "120"
+  ]
+ },
+ {
+  "id": "bach-bwv901-886-fuga-lab",
+  "early": "10-Klavierwerke/11-Praeludien_Fugen/BWV_0901",
+  "final": "10-Klavierwerke/10-Wohltemperiertes_Klavier_II/BWV_0886",
+  "er": [
+   "18",
+   "41"
+  ],
+  "fr": [
+   "78",
+   "127"
+  ]
+ },
+ {
+  "id": "bach-bwv620a-620-christus-der-uns-selig-macht",
+  "early": "09-Orgelwerke/14-Orgelbuechlein/BWV_0620a",
+  "final": "09-Orgelwerke/14-Orgelbuechlein/BWV_0620",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv630a-630-heut-triumphieret",
+  "early": "09-Orgelwerke/14-Orgelbuechlein/BWV_0630a",
+  "final": "09-Orgelwerke/14-Orgelbuechlein/BWV_0630",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv658a-658-von-gott-will-ich-nicht-lassen",
+  "early": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0658a",
+  "final": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0658",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv659a-659-nun-komm-der-heiden-heiland",
+  "early": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0659a",
+  "final": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0659",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv660a-660-nun-komm-trio",
+  "early": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0660a",
+  "final": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0660",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv665a-665-jesus-christus-unser-heiland",
+  "early": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0665a",
+  "final": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0665",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv666a-666-jesus-christus-alio-modo",
+  "early": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0666a",
+  "final": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0666",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ]
+ },
+ {
+  "id": "bach-bwv667b-667-komm-gott-schoepfer",
+  "early": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0667b",
+  "final": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0667",
+  "er": [
+   "-",
+   "-"
+  ],
+  "fr": [
+   "-",
+   "-"
+  ],
+  "inter": "09-Orgelwerke/16-Leipziger_Choraele/BWV_0667a",
+  "ir": [
+   "-",
+   "-"
+  ]
+ }
+]

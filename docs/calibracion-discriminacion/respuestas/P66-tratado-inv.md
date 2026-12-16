@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B saca casi todo de dos células: el suspiro descendente de los c. 3–4, presentado y luego secuenciado un grado abajo, y el arpegio con apoyatura (F4–E4) de los c. 5–6, que vuelve en los c. 8–9. En A, en cambio, los c. 5–6 son adorno en semicorcheas y los c. 8–9 son arpegios de acompañamiento en *f* sin melodía. El clímax de B está mejor preparado: una cadena ascendente con ligaduras (D4–F4–A4, c. 10–12) sobre un pedal de dominante del piano, que llega a la napolitana en *f* del c. 13 y cae dos octavas hasta la cadencia del c. 14. Además, en el c. 15 vuelve la cabeza del tema (A3–Bb3–A3–G3) sobre la introducción literal. A tiene a su favor el registro de tenor del violonchelo (c. 3–4, cima F5 en el c. 12), más cantable que el registro grave y oscuro de B, pero su coda en el grave (c. 15–16) es material nuevo y no un recuerdo del tema.
+Qué la decide: la economía motívica de B y su clímax, preparado con pedal de dominante y napolitana, pesan más que el registro más cantable de A.
+¿Reconoces alguna?: ninguna

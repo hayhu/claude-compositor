@@ -1,0 +1,313 @@
+# Plan de «Tarantela en mi menor». Modelo completo y comentado: .claude/skills/compositor/artefactos/plan.toml
+# Validar:  python herramientas/validar_plan.py obras/2026-12-14-tarantela-en-mi/plan.toml
+
+[obra]
+titulo = "Tarantela en mi menor"
+slug = "tarantela-en-mi"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "tarantela"
+tonalidad = "mi menor"
+compas = "6/8"
+tempo = 138                          # Presto, ♩. = 138 (caracteres.md §2: 132–168)
+unidad_tempo = "4."
+anacrusa = false
+duracion_min = 2.55                  # real ≈ 2 min 35 s: 2.º tema de la reexposición Meno mosso (♩. = 104),
+                                     # parada Adagio (3 c.) y stretta más rápida (♩. = 152 → 168)
+compases_totales = 170               # 2,55 × 138 ÷ 2 ≈ 176 a tempo fijo; el Meno mosso y la stretta se compensan
+recurso_firma = "Sección en pizzicato con el piano llevando el canto: el 2.º tema vuelve en mi mayor, Meno mosso; el piano lo canta y el violín lo acompaña en pizzicato (c. 121–130), hasta que retoma el arco en 6.as (c. 131)"
+modo = "autonomo"
+
+[concepto]
+imagen = "Despedida en un andén"
+narrativa = """
+Un grito del violín solo (el lema, f) y el andén se pone en marcha: el piano echa a andar el paso de
+tarantela y el violín entra con la célula, nerviosa, saltada (tema 1). La prisa crece: el motor de
+corcheas pasa de un instrumento a otro (transición) y, en sol mayor, el violín canta en la cuerda
+Sol, legato, como un abrazo en medio del gentío (tema 2); la cadencia se tuerce a mi bemol, la sombra
+de lo que viene. El desarrollo es la cuenta atrás: la célula en canon, una escalera cromática que
+sube, la napolitana que abre un pedal de dominante largo, una oleada y, en el clímax, el compás se
+rompe (hemiolia sobre la 6.ª alemana): el silbato. El tema vuelve en el piano, con el violín corriendo
+alrededor. La despedida es el 2.º tema en mi mayor, más lento: el piano canta y el violín acompaña en
+pizzicato. El mayor se oscurece en una parada Adagio (la última mirada) y el tren arranca: stretta,
+accelerando, coda de martillo en mi menor.
+"""
+
+[motivo]
+# F5: candidato c11 de bocetos.ly (ver tematico.md).
+descripcion = "Bordadura superior de semitono 5–♭6–5 (Si–Do–Si) en tres negras acentuadas que cruzan el 6/8 (hemiolia), respondida por la misma bordadura en disminución, en corcheas (x, x+1, x), y un salto"
+ritmo = "negra – negra – negra (3/4 dentro del 6/8) | corchea ×6 en dos grupos de bordadura"
+
+[climax]
+compas = 102                         # 102 / 170 = 60 %
+descripcion = """
+Tipo RÍTMICO (con textura de octavas), distinto de los dos últimos del catálogo, que fueron
+registrales. Tras el pedal de Si (c. 80–91), la oleada final (c. 92–97) cae en una cadencia evitada
+a VI (c. 98) cuyo Do grave se queda como pedal: VI → iv6 → Al6, con la voz interior Sol–La–La♯. En el
+c. 102 llega la 6.ª alemana en ff y el 6/8 se rompe: dos compases en negras (3/4 dentro del 6/8), el
+violín y el piano en octavas, acentuando la cabeza de la célula; trémolo medido en la m.i. El La♯ sube
+a Si en el Cad64 (c. 104, la nota más aguda del violín en la obra, Si6), que sigue en hemiolia; el V7
+(c. 106–108) liquida la célula en una bajada en sautillé hasta la reexposición (c. 109), que entra
+en f, sin hueco.
+"""
+
+# ----------------------------------------------------------------------------
+# SECCIONES. F3 forma, F4 armonía y bajo, F6 textura. Modo autónomo: sin pausas.
+# Campos propios de esta obra (caracteres.md §8.3): «caracter_seccion», «arco» y «figura_piano».
+# Dos secciones seguidas no comparten las tres.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción: lema f del violín solo sobre dos acordes secos del piano (i y V7, la cabeza de la célula, con calderón en V) y el piano echa a andar el paso de tarantela, pp, con la célula en el tenor"
+inicio = 1
+fin = 4
+tonalidad = "mi menor"
+cadencia_final = "-"
+tension = 3
+armonia = "i | SC:V | i | V65"
+# bajo: (unísono) E… → B (calderón) | E | D♯   (el V65 lleva al tema)
+melodia = "violin"
+textura = "c. 1–2: lema f del violín solo (la cabeza Si–Do–Si en negras y su respuesta en corcheas, que cae a Re♯ con calderón); el piano solo puntúa: acorde de i en el c. 1 y V7 sin la sensible en el c. 2, con calderón (F7: el unísono en octavas daba 8.as paralelas y la sensible duplicada). c. 3–4: piano solo, pp: el paso de tarantela (Mi2 en las partes 1 y 4, quinta en la parte débil; acordes cortos de la m.d. Sol3–Mi4 en las corcheas 2–3 y 5–6); en el c. 4, la cabeza Si–Do–Si en el tenor de la m.i., que anuncia la entrada del violín"
+dinamica = "f (lema, calderón; el ff se reserva para el clímax) → pp subito (c. 3)"
+arco = "martelé en el lema"
+figura_piano = "octavas al unísono → paso de tarantela"
+
+[[secciones]]
+id = "T1"
+funcion = "tema 1: oración de 8 (presentación 2 + 2 tónica → dominante; continuación que fragmenta en medios compases y acelera, SC) + oración de 12 (presentación; continuación con secuencia de 3 eslabones sobre un bajo cromático que sube; cadencia evitada (CR) y expansión cadencial de 4: 4 + 4 + 4 → CAP). El c. 24 se elide con la transición"
+inicio = 5
+fin = 24
+tonalidad = "mi menor"
+cadencia_final = "CAP"
+tension = 4
+armonia = "i | V65 | V7 | i | V65/iv | iv | viio7/V V | SC:V | i | V65 | V7 | i6 | V65/III III | V65/iv iv | V65/V V | V7 | CR:VI | iv | Cad64 V7 | CAP:i"
+# bajo: E D♯ B E | G♯ A | A♯–B B | E D♯ B G | F♯–G G♯–A A♯–B | B | C | A | B B | E
+#       (antecedente: el bajo baja a la sensible y vuelve; consecuente: F♯ G G♯ A A♯ B, cromático
+#        que sube, y la cadencia rota en Do). Sin 2.as aumentadas ni tritonos sin resolver.
+sorpresa = "Cadencia rota (c. 21): donde se espera la CAP, VI en Do; la expansión de 4 compases la repite y cierra"
+melodia = "violin"
+textura = "violín en las cuerdas La y Mi (Fa♯4–Sol6): la cabeza en negras martelé y las corcheas en spiccato. Piano, antecedente (c. 5–12): el paso de tarantela con el bajo como línea (fundamental y 5.ª, el V65 con el Re♯ en el bajo), acordes cortos por debajo del violín; c. 8, el bajo camina en corcheas; c. 12, la figura se para (bajo solo, en octava) y la m.d. responde la cabeza en corcheas. Consecuente (c. 13–24): la m.d. imita la cabeza un compás después en el registro medio (c. 14), contracanto por encima del violín cuando este baja a la cuerda Sol (c. 15); m.i. en galope (negra–corchea) con notas de paso; secuencia c. 17–19 con acordes en cada medio compás; c. 21 (CR), acorde tenido en p; c. 23, la cabeza del violín sobre el Cad64"
+dinamica = "p (spiccato); crescendo c. 9–11 a mf; p subito en el consecuente (c. 13); crescendo en la secuencia (c. 17–19) a f (c. 20); p subito en la CR (c. 21); crescendo a f en la CAP (c. 24)"
+arco = "spiccato (corcheas) y martelé (negras de la cabeza)"
+figura_piano = "paso de tarantela variado → imitación y galope"
+
+[[secciones]]
+id = "Trans"
+funcion = "transición: el motor de corcheas pasa al piano sobre un pedal de Mi (la célula en la m.d., el violín corre); pivote vi de sol = i de mi; IV → V65/V → pedal de Re (4 c.) que liquida la célula y anticipa la figura legato del tema 2"
+inicio = 25
+fin = 34
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "vi | ii64 | vi | ii64 | IV | V65/V | V | Cad64 | V7 | SC:V7"
+# bajo: E (pedal, 4 c.) | C C♯ | D (pedal, 4 c.)
+melodia = "violin"
+textura = "el motor pasa al piano: la m.d. toca la cabeza (negras) y su respuesta en corcheas sobre el pedal de Mi (m.i. Mi2–Mi3 en negras con puntillo, con la 5.ª en la parte débil); el violín, en détaché, corre en corcheas por las cuerdas La y Mi (bariolaje con el Mi al aire) y contesta con la cabeza un compás después. c. 29–30: IV → V65/V; c. 31–34, pedal de Re: el violín liquida la célula en notas largas y la m.i. empieza los arpegios legato del tema 2 (anticipación)"
+dinamica = "f → diminuendo desde el c. 31 hasta p en el c. 34"
+arco = "détaché y bariolaje"
+figura_piano = "la célula en la m.d. sobre pedal; arpegio legato que anticipa el tema 2"
+
+[[secciones]]
+id = "T2"
+funcion = "tema 2 (cantabile, en tempo): período de 7 + 13. Antecedente de 7 (frase de 7 compases: idea 2 + 2 y bajo que sube G A B C C♯ D) → SC. Consecuente que empieza igual, se tuerce con la mixtura (iv6), evita la CAP con ♭VI (CR) y la consigue en una expansión de 5"
+inicio = 35
+fin = 54
+tonalidad = "sol mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | V43 | I6 | IV | V65/V | Cad64 | SC:V | I | V43 | I6 | IV | iv6 | Cad64 | V7 | CR:bVI | ii65 | V65/V | Cad64 | V7 | CAP:I"
+# bajo: G A B C C♯ D D | G A B C E♭ D D | E♭ C C♯ D D G
+sorpresa = "Cadencia rota a ♭VI (mi bemol mayor, c. 49), subito p: la sombra de la despedida"
+melodia = "violin"
+textura = "violín legato, dolce cantabile (crítica 2: la cabeza del tema 1 hecha consonante, Si–Do–Si–La en negra–corchea, y una subida Sol–Si–Re–Mi que anticipa el Mi5): antecedente en Sol4–Mi5, sul G (con el retardo Si→La sobre el V43, c. 36); consecuente una 8.ª más alto (Sol5–Mi6, cuerda Mi). Piano: m.i. en arpegios legato de corcheas (bajo, 5.ª, 10.ª: Sol2–Si3), con pedal por armonía; m.d. contracanto en notas largas por debajo del violín (Re4–Si4) en el antecedente; en el consecuente, la m.d. canta la cabeza del tema 2 una 8.ª por debajo del violín (c. 42–44), en imitación. c. 49 (♭VI), acorde de mi bemol tenido en pp"
+dinamica = "p dolce; mf en el consecuente (c. 42); diminuendo y p subito en la CR (c. 49); crescendo a mf en la CAP (c. 54)"
+arco = "legato, arcos largos (de 1 a 2 compases: ≈ 1,7 s)"
+figura_piano = "arpegios legato de corcheas y contracanto"
+
+[[secciones]]
+id = "Codetta"
+funcion = "codetta: la célula del tema 1 en sol mayor, en spiccato, con imitación del piano; el lema vuelve en el violín, f, y se tuerce: de vi (mi menor) a V/ii (mi mayor, calderón), que abre el desarrollo en la menor"
+inicio = 55
+fin = 62
+tonalidad = "sol mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "I | V65 | I | V7/IV IV | ii6 V7 | I | vi | SC:V/ii"
+# bajo: G F♯ G | G C | C D | G | (unísono) E … G♯ (calderón)
+melodia = "violin"
+textura = "la cabeza del tema 1 en sol mayor (Si–Do–Si, ahora 3.ª–4.ª–3.ª), en spiccato, y la m.d. del piano que la imita medio compás después en la 8.ª baja; m.i. con el bajo en negra–corchea y saltos de 8.ª (bajo de tarantela «galopando»). c. 61–62: el lema en el violín, f, sobre los acordes secos del piano (vi y V/ii sin la sensible): de mi menor a mi mayor (Sol♯ con calderón). F7: sin octavas, por las 8.as paralelas"
+dinamica = "mf → crescendo → f en el lema (c. 61; el ff se reserva para el clímax); calderón"
+arco = "spiccato → martelé en el lema"
+figura_piano = "acordes en la parte, imitación en la m.d. → octavas al unísono"
+
+[[secciones]]
+id = "D1"
+funcion = "desarrollo 1: la célula en canon a un compás entre el violín y la m.d. del piano, en la menor; el bajo camina en corcheas. Presentación 4 + continuación 5 que modula a do mayor por VI = IV"
+inicio = 63
+fin = 71
+tonalidad = "la menor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "i | V65 | V7 | i6 | V65/iv | iv | VI | V7/III | CAP:III"
+# bajo: A G♯ E C | C♯ D | F G | C
+melodia = "violin"
+textura = "canon a un compás: el violín presenta la cabeza y su continuación (spiccato), la m.d. del piano la imita un compás después una 8.ª más grave; la m.i. camina en corcheas (bajo de paso, sin acordes): textura de dos voces más bajo, sin paso de tarantela"
+dinamica = "p misterioso; crescendo a mf en la cadencia a do mayor (c. 71)"
+arco = "spiccato"
+figura_piano = "contrapunto: canon en la m.d. y bajo que camina"
+
+[[secciones]]
+id = "D2"
+funcion = "desarrollo 2: secuencia de 3 eslabones de 2 compases (la cabeza de la célula, fragmentada, en diálogo violín–piano) sobre un bajo cromático que sube Do–Do♯–Re–Re♯–Mi–Mi–Fa"
+inicio = 72
+fin = 77
+tonalidad = "do mayor"
+cadencia_final = "-"
+tension = 6
+armonia = "V65/ii | ii | V65/iii | iii | V65/IV | IV"
+# bajo: C♯ D | D♯ E | E F   (el Fa, IV de do, se reinterpreta como napolitana de mi en el c. 78)
+melodia = "violin"
+textura = "secuencia en diálogo: en el primer compás de cada eslabón el violín toca la bordadura en corcheas (sautillé, en la cuerda Mi), en el segundo la m.d. del piano contesta con la cabeza en negras (hemiolia); m.i. sobre el bajo cromático que sube (Do♯–Re–Re♯–Mi–Mi–Fa), en negras con puntillo: nota sola en los V65 (el bajo es la sensible y no se dobla) y octavas en los acordes de llegada"
+dinamica = "mf → crescendo por eslabones → f en el c. 77"
+arco = "sautillé"
+figura_piano = "octavas en el bajo y la cabeza en la m.d. (diálogo)"
+
+[[secciones]]
+id = "D3"
+funcion = "retransición y clímax: la napolitana (Fa de do = ♭II de mi) abre un pedal de dominante de 12 compases (dos oleadas, la 2.ª tras un subito p); oleada final que se rompe en una cadencia evitada a VI (c. 98) con el Do como pedal; clímax en la 6.ª alemana con hemiolia (c. 102–105) y liquidación en el V7 (c. 106–108)"
+inicio = 78
+fin = 108
+tonalidad = "mi menor"
+cadencia_final = "SC"
+tension = 9
+armonia = "N6 | Cad64 | V7 | V9 | V7 | Cad64 | V7 | V9 | V7 | Cad64 | V7 | V9 | V7 | V7 | i6 | V65/iv | iv | iv6 | V65/V | V | VI | VI | iv6 | iv6 | Al6 (clímax) | Al6 | Cad64 | Cad64 | V7 | V7 | V7"
+# bajo: A (N6) | B (pedal, c. 79–91) | E G♯ A C A♯ B | C (pedal, c. 98–103: VI → iv6 → Al6) | B B | B B B
+sorpresa = "La oleada final no llega a la tónica: cadencia evitada a VI (c. 98) y el Do del bajo se queda como pedal hasta la 6.ª alemana"
+melodia = "violin"
+textura = "c. 78–79: la napolitana y el Cad64 en acordes llenos, f. Pedal de Si (c. 80–91): m.i. en corcheas repetidas Si1–Si2 (tamburo), m.d. acordes sincopados en el registro medio; el violín fragmenta la cabeza en dos oleadas: la 1.ª en el registro medio, p (c. 80–85, Do5–Sol5), la 2.ª en el agudo (c. 86–91); crítica 2: así la cima sube más. c. 92–97: oleada final, violín en corcheas sautillé que suben; piano en acordes en la parte y bajo Sol–Sol♯–La–Do–La♯–Si (crítica 1: el i6, mf, no gasta la tensión como una falsa reexposición). c. 98–101: VI → iv6 sobre el pedal de Do; el violín, una 8.ª abajo (Mi4–Sol5), en 6.as (dobles cuerdas) y corcheas; la m.d., en corcheas por encima, y el c. 102 entra con el salto Sol5→Mi6. c. 102–105, clímax: hemiolia grande en blancas a través de dos compases (Mi6–Sol6–La♯6), el violín y la m.d. en octavas; Si6 ligado dos compases (c. 104–105) mientras la m.d. canta la cabeza Si–Do–Si en octavas (c. 105) y la m.d. en octavas, y trémolo medido (semicorcheas) en la m.i. sobre Do y Si. c. 106–108: la célula liquidada en una bajada en sautillé del violín; el piano, octavas en el bajo"
+dinamica = "f (N6) → p subito en el pedal (c. 80) → crescendo a mf (c. 85) → p subito (c. 86) → crescendo a f (c. 91) → f → crescendo → ff en el clímax (c. 102) → f en la bajada (c. 106)"
+arco = "sautillé, dobles cuerdas (6.as) y martelé en la hemiolia"
+figura_piano = "tamburo de pedal, acordes sincopados, trémolo medido y octavas"
+
+[[secciones]]
+id = "T1r"
+funcion = "reexposición del tema 1, comprimida (8 + 4) y con los papeles cambiados: el piano canta el tema en octavas y el violín lo rodea en corcheas; reharmonizada (V42/iv → iv6 en el c. 113; i6 → VI → ii/o65 en la continuación) y en SC, que deja la puerta abierta al mayor"
+inicio = 109
+fin = 120
+tonalidad = "mi menor"
+cadencia_final = "SC"
+tension = 7
+armonia = "i | V65 | V7 | i | V42/iv | iv6 | viio7/V V | V | i6 | VI | ii/o65 | SC:V"
+# bajo: E D♯ B E | D C | A♯–B B | G C A B
+melodia = "piano"
+textura = "los papeles se cambian: el piano canta el tema en la m.d. (Si3/Si4: la 8.ª en la primera nota de cada compás, para que el violín quede por encima), f, con la m.i. en octavas sobre el bajo (en negras con puntillo, no en el paso de tarantela); el violín lo rodea en corcheas (spiccato y bariolaje con el Mi al aire) por encima, sin doblarlo. c. 117–120 (continuación reharmonizada): el violín recupera la cabeza en la SC"
+dinamica = "piano f (la descarga del clímax, sin hueco; el tema doblado a la 8.ª baja en todas sus notas), violín p hasta el c. 113 y mf después (crítica 2: que se oiga el tema) → diminuendo desde el c. 117 hasta p en el c. 120"
+arco = "spiccato y bariolaje"
+figura_piano = "el tema en octavas de la m.d. y octavas en el bajo"
+
+[[secciones]]
+id = "T2r"
+funcion = "tema 2 en mi mayor, Meno mosso (la despedida): el piano canta y el violín en pizzicato (recurso firma); en el c. 131 el violín retoma el arco con 6.as. Antecedente de 7 → SC; consecuente comprimido de 10 (empieza en el I6) con mixtura y CR → CAP"
+inicio = 121
+fin = 137
+tonalidad = "mi mayor"
+cadencia_final = "-"
+tension = 2
+armonia = "I | V43 | I6 | IV | V65/V | Cad64 | SC:V | I6 | IV | ii6 | Cad64 | V7 | CAP:I | V43 | I6 | V7/IV | IV"
+# bajo: E F♯ G♯ A A♯ B B | G♯ A C B B | C A B B E
+sorpresa = "Sin cadencia rota (crítica 1: era la quinta CR de la obra): la CAP llega directa (c. 133) y el violín, ya con arco, repite la cabeza del tema 2 sobre V7/IV → IV; el Re–Do♯ de esos acordes baja a Do en el iv6 del Adagio, que queda como el único oscurecimiento"
+melodia = "piano"
+textura = "Meno mosso. El piano canta el tema 2 en mi mayor en la m.d. (Sol♯4–Do♯5 en el antecedente; una 8.ª más alto en el consecuente), con la m.i. en arpegios legato; el violín acompaña en pizzicato con dobles cuerdas cortas en las corcheas 2 y 5 (como una guitarra) hasta el c. 130. En el c. 131 (Cad64) el violín vuelve al arco con 6.as por encima del canto del piano, que baja una 8.ª (Sol♯4–Si4) para no coincidir en unísono con la voz grave de las 6.as (crítica 1); tras la CAP (c. 133), el violín solo canta la cabeza del tema 2 (c. 133–137)"
+dinamica = "p dolce; mp en el consecuente; p en la CAP (c. 133); diminuendo hasta pp en el c. 137"
+arco = "pizzicato → arco legato con 6.as"
+figura_piano = "canto en la m.d. y arpegios legato en la m.i."
+
+[[secciones]]
+id = "Adagio"
+funcion = "parada Adagio (la última mirada): el mayor se oscurece en iv6 y el violín recuerda la célula aumentada, sola, sobre V7 con calderón"
+inicio = 138
+fin = 140
+tonalidad = "mi menor"
+cadencia_final = "SC"
+tension = 1
+armonia = "iv6 | V7 | SC:V7"
+# bajo: C | B | B
+melodia = "violin"
+textura = "piano: el iv6 tenido, pp, y el V7 con calderón; el violín, solo, recuerda la célula aumentada y liquidada en la cuerda La: Do5 sobre el iv6, ligado al V7 (9.ª preparada) y resuelto en Si4 con el calderón (crítica 2: el Si sobre el iv6 era una 9.ª sin preparar de 4,5 s)"
+dinamica = "pp; calderón"
+arco = "legato, sul tasto"
+figura_piano = "acordes tenidos"
+
+[[secciones]]
+id = "Stretta"
+funcion = "stretta, Più presto con accelerando: la cabeza del tema 1 en f y luego comprimida a medio compás; ritmo armónico de 2 por compás; el V7 del c. 151 se corta en la primera parte y queda medio compás de silencio general; la cabeza vuelve p subito sobre i6 (c. 152) y crece hasta la coda"
+inicio = 141
+fin = 156
+tonalidad = "mi menor"
+cadencia_final = "-"
+tension = 7
+armonia = "i | V65 | V7 | i | V65/iv iv | V65/V V | V65/iv iv | V65/V V | i6 iv | i6 iv | V7 | i6 | iv6 | ii/o65 | Cad64 | V7"
+# bajo: E D♯ B E | G♯ A A♯ B | G♯ A A♯ B | G A G A | B B | C | C | A | B | B
+melodia = "violin"
+textura = "Più presto con accelerando: el violín empieza en la cuerda Sol (Si3–Do4–Si3, c. 141) y sube una 8.ª cada dos compases; la cabeza f en martelé y después la bordadura en corcheas sautillé, comprimida a medio compás; piano: m.i. en octavas en cada parte, m.d. acordes llenos en las corcheas débiles (el paso de tarantela, ahora en f y con 2 acordes por compás desde el c. 145); c. 152 (CR), p subito y crescendo"
+dinamica = "f (F7: en ff el punto más tenso medido caía en la stretta, c. 145, y no en el clímax) → p subito tras el silencio general (c. 152) → crescendo a f (c. 156)"
+arco = "martelé y sautillé"
+figura_piano = "paso de tarantela lleno, octavas"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda de martillo: CAP y pedal de tónica con iv64 (la célula liquidada a dos notas, en diálogo), N6 → viio7/V → Cad64 → V7 → CAP; cadencias repetidas i–V7 con acordes ff del violín"
+inicio = 157
+fin = 170
+tonalidad = "mi menor"
+cadencia_final = "CAP"
+tension = 7
+armonia = "CAP:i | iv64 | i | iv64 | i | N6 | viio7/V | Cad64 | V7 | CAP:i | V7 | i | V7 | CAP:i"
+# bajo: E (pedal, c. 157–161) | C A B B | E | B E B E
+melodia = "violin"
+textura = "pedal de Mi (c. 157–161) con iv64: la bordadura liquidada a dos notas (Si–Do) en diálogo entre el violín y la m.d. del piano; N6 → viio7/V → Cad64 → V7 (crítica 1: en lugar de repetir VI–iiø65) con el violín en una escala en sautillé; c. 166–170, cadencias de martillo i–V7–i con acordes del violín (Sol3–Mi4–Si4–Mi5, con cuerdas al aire) y acordes del piano en las dos manos; el último, el Mi al unísono en octavas"
+dinamica = "f (crítica 1: las cotas tras el clímax deben quedar por debajo de él) → ff solo en las cadencias de martillo (c. 166–170); último acorde ff con calderón"
+arco = "sautillé, acordes de 3–4 notas"
+figura_piano = "pedal y diálogo → acordes de martillo"
+
+# ----------------------------------------------------------------------------
+# REGISTRO DE LICENCIAS: cada regla rota a propósito (conduccion-voces.md §3).
+# ----------------------------------------------------------------------------
+
+[[licencias]]
+compas = 102
+regla = "8.as paralelas entre el violín y la voz superior del piano (c. 102–104)"
+justificacion = "plan del clímax: la m.d. dobla la hemiolia del violín (Mi–Sol–La♯, La♯, Si) una 8.ª grave para que la cima suene por encima del trémolo de la m.i.; es una duplicación de refuerzo, no dos voces, como los unísonos de las tarantelas de Wieniawski y Squire"
+
+[[licencias]]
+compas = 62
+regla = "la sensible (Sol♯5, violín) no sube por semitono"
+justificacion = "la semicadencia en V/ii se corta con un calderón y el desarrollo empieza a tempo, p, con la célula en Mi (5.º de la menor); el La lo da el bajo en el c. 63. La sensible queda en el aire a propósito: es la pregunta con la que se abre el desarrollo"
+
+[[licencias]]
+compas = 169
+regla = "8.as paralelas en la cadencia de martillo (Si4/Si1 → Mi5/Mi2, c. 169–170)"
+justificacion = "las voces convergen en el unísono final (Mi en octavas en violín y piano); las 8.as son la consecuencia del unísono, como en los finales en octavas del repertorio de virtuosismo"
+
+[[licencias]]
+compas = 170
+regla = "acorde final sin 3.ª (Mi al unísono)"
+justificacion = "plan: el último golpe es el Mi solo en octavas, un martillo; la 3.ª (Sol) ya ha sonado en los acordes de i de los c. 166 y 168"
+
+# Los avisos abarcan varios compases: las licencias de los c. 62 y 102 se extienden a los
+# compases en los que siguen (misma regla, misma justificación).
+[[licencias]]
+compas = 63
+regla = "la sensible del c. 62 no resuelve en el violín (continuación de la licencia del c. 62)"
+justificacion = "véase el c. 62: tras el calderón el La lo da el bajo"
+
+[[licencias]]
+compas = 103
+regla = "8.as paralelas violín–m.d. (continuación de la licencia del c. 102)"
+justificacion = "véase el c. 102: duplicación de refuerzo de la hemiolia del clímax"
+
+[[licencias]]
+compas = 104
+regla = "8.as paralelas violín–m.d. (continuación de la licencia del c. 102)"
+justificacion = "véase el c. 102: la llegada al Si6 (Cad64), doblada en la m.d."

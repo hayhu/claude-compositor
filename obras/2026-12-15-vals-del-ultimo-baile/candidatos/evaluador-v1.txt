@@ -1,0 +1,116 @@
+Evaluador de banda: vals-del-ultimo-baile.ly  (6 tramos)
+  todas  z = -1.92   melodía -0.92   textura -1.90   (0 = maestro típico; P10–P90 de los maestros de la prueba: −2,9 a +3,0; mediana del menor −1,4)
+  clase por tramo: maestro 4, menor 1, llm 1
+  plegados (segundas vueltas literales, fuera de la medida): 0 compases
+  por familia (mediana de los tramos):
+    superficie  z -0.40   en banda
+    bajo        z -1.29   hacia el menor (repite, quieto, llano)
+    capas       z -0.60   hacia el menor (repite, quieto, llano)
+    forma       z +0.73   en banda
+
+  c. 5–20: todas -2.89 (menor)
+    superficie  z -1.25  lado menor
+      · rho_salto_duracion = 0.47, por encima de la banda de los maestros [-0.282 – 0.292], hacia el menor
+      · nct_bordadura = 0.128, por encima de la banda de los maestros [0 – 0.093], hacia el llm
+      · largas_frac = 0.489, por encima de la banda de los maestros [0.012 – 0.356], hacia el llm
+      · arco_frase = -0.406, por debajo de la banda de los maestros [-0.274 – 0.419], hacia el llm
+    bajo        z -1.31  lado menor
+      · superficie_ataques = 3, por debajo de la banda de los maestros [3.15 – 9.91], hacia el menor
+    capas       z -0.64  lado menor
+      · h_no_diatonico = 0, por debajo de la banda de los maestros [0.031 – 0.333], hacia el menor
+      · ac_espacio_sobre_bajo = 4.67, por debajo de la banda de los maestros [5.29 – 15.2], hacia el menor
+      · ac_hueco_medio = 18, por encima de la banda de los maestros [3.43 – 17.4], hacia el menor
+      · ac_voc_primarios = 0.812, por encima de la banda de los maestros [0.37 – 0.8], hacia el menor
+    forma       z +0.31  lado menor
+      · eco_tirada = 0.312, por encima de la banda de los maestros [0 – 0.2]
+      · eco_retorno4 = 0.312, por encima de la banda de los maestros [0 – 0.211]
+      · eco_transportado = 0.25, por encima de la banda de los maestros [0 – 0.208], hacia el menor
+
+  c. 21–36: todas -3.72 (llm)
+    superficie  z -1.94  lado llm
+      · nct_bordadura = 0.163, por encima de la banda de los maestros [0 – 0.093], hacia el llm
+      · final_duracion = 2.67, por encima de la banda de los maestros [0.25 – 2], hacia el llm
+      · largas_frac = 0.442, por encima de la banda de los maestros [0.012 – 0.356], hacia el llm
+      · ic_de = 1.61, por debajo de la banda de los maestros [1.73 – 2.37], hacia el llm
+    bajo        z -1.28  lado menor
+      · superficie_ataques = 2.77, por debajo de la banda de los maestros [3.15 – 9.91], hacia el menor
+    capas       z -0.57  lado menor
+      · ac_hueco_de = 13.5, por encima de la banda de los maestros [2.72 – 9.46], hacia el menor
+      · ac_voc_tonica = 0, por debajo de la banda de los maestros [0.167 – 0.5], hacia el llm
+      · h_tonica_dominante = 0.25, por debajo de la banda de los maestros [0.375 – 0.775], hacia el llm
+      · ac_bajo_grados = 0, por debajo de la banda de los maestros [0.059 – 0.562], hacia el llm
+    forma       z +0.07  lado llm
+
+  c. 37–52: todas +1.18 (maestro)
+    superficie  z +0.29  lado llm
+      · cromatismo = 0.556, por encima de la banda de los maestros [0.02 – 0.159], hacia el menor
+      · rho_duracion_altura = 0.451, por encima de la banda de los maestros [-0.25 – 0.259], hacia el llm
+      · largas_altura_rel = 0.406, por encima de la banda de los maestros [-0.267 – 0.233], hacia el menor
+      · zlib_razon = 0.438, por encima de la banda de los maestros [0.21 – 0.401], hacia el llm
+    bajo        z +0.05  lado menor
+      · crom_por_pulso = 0.917, por encima de la banda de los maestros [0 – 0.521], hacia el llm
+      · superficie_ataques = 2.79, por debajo de la banda de los maestros [3.15 – 9.91], hacia el menor
+      · reparto = 0.272, por encima de la banda de los maestros [0.064 – 0.267], hacia el llm
+    capas       z -0.04  lado menor
+      · cromatismo_textura = 0.522, por encima de la banda de los maestros [0.012 – 0.116], hacia el llm
+      · ac_acomp_cromatico = 0.505, por encima de la banda de los maestros [0.003 – 0.123], hacia el menor
+      · ac_voc_cromaticos = 0.792, por encima de la banda de los maestros [0 – 0.167], hacia el llm
+      · h_no_diatonico = 0.958, por encima de la banda de los maestros [0.031 – 0.333], hacia el llm
+    forma       z +0.88  lado llm
+      · cima_pos = 0.042, por debajo de la banda de los maestros [0.121 – 0.896], hacia el llm
+
+  c. 53–68: todas +0.40 (maestro)
+    superficie  z +0.60  lado menor
+      · cromatismo = 0.234, por encima de la banda de los maestros [0.02 – 0.159], hacia el menor
+      · recuperacion_salto = 0, por debajo de la banda de los maestros [0.333 – 1], hacia el llm
+      · nct_bordadura = 0.128, por encima de la banda de los maestros [0 – 0.093], hacia el llm
+      · largas_frac = 0.489, por encima de la banda de los maestros [0.012 – 0.356], hacia el llm
+    bajo        z -1.34  lado menor
+      · bl_m_oblicuo = 0.677, por encima de la banda de los maestros [0.09 – 0.653], hacia el menor
+      · estructura = 0.365, por debajo de la banda de los maestros [0.394 – 1.63], hacia el menor
+      · bl_estructura = 0.365, por debajo de la banda de los maestros [0.394 – 1.63], hacia el menor
+    capas       z -0.42  lado llm
+      · ac_voc_cromaticos = 0.25, por encima de la banda de los maestros [0 – 0.167], hacia el llm
+      · ac_voc_septimas = 0.625, por encima de la banda de los maestros [0.094 – 0.521], hacia el menor
+      · cromatismo_textura = 0.132, por encima de la banda de los maestros [0.012 – 0.116], hacia el llm
+      · ac_hueco_de = 10.2, por encima de la banda de los maestros [2.72 – 9.46], hacia el menor
+    forma       z +1.55  lado llm
+      · eco_transportado = 0.312, por encima de la banda de los maestros [0 – 0.208], hacia el menor
+      · eco_ritmo = 0, por debajo de la banda de los maestros [0.05 – 0.312]
+      · cima_pos = 0.042, por debajo de la banda de los maestros [0.121 – 0.896], hacia el llm
+
+  c. 69–84: todas -1.77 (maestro)
+    superficie  z -0.55  lado llm
+      · recuperacion_salto = 0, por debajo de la banda de los maestros [0.333 – 1], hacia el llm
+      · rho_duracion_altura = 0.48, por encima de la banda de los maestros [-0.25 – 0.259], hacia el llm
+      · final_duracion = 2.5, por encima de la banda de los maestros [0.25 – 2], hacia el llm
+      · grados_conjuntos = 0.853, por encima de la banda de los maestros [0.2 – 0.736], hacia el llm
+    bajo        z -1.44  lado menor
+      · bajo_por_grados = 0.032, por debajo de la banda de los maestros [0.035 – 0.652], hacia el llm
+    capas       z -0.78  lado llm
+      · ac_hueco_de = 10.9, por encima de la banda de los maestros [2.72 – 9.46], hacia el menor
+      · ac_acomp_bajo_a_melodia = 27.4, por encima de la banda de los maestros [12.7 – 25.6], hacia el llm
+      · ac_voc_cromaticos = 0.188, por encima de la banda de los maestros [0 – 0.167], hacia el llm
+      · ac_cad_rota = 0.125, por encima de la banda de los maestros [0 – 0]
+    forma       z +0.99  lado llm
+
+  c. 85–100: todas -2.06 (maestro)
+    superficie  z -0.24  lado menor
+      · rho_duracion_altura = 0.639, por encima de la banda de los maestros [-0.25 – 0.259], hacia el llm
+      · largas_altura_rel = 0.343, por encima de la banda de los maestros [-0.267 – 0.233], hacia el menor
+      · ic_de = 1.58, por debajo de la banda de los maestros [1.73 – 2.37], hacia el llm
+      · cima_repetida = 0.06, por encima de la banda de los maestros [0.007 – 0.052], hacia el menor
+    bajo        z -1.19  lado llm
+      · perfecta_en_fuerte = 0.833, por encima de la banda de los maestros [0.077 – 0.643], hacia el llm
+      · imperfectas = 0.225, por debajo de la banda de los maestros [0.261 – 0.719], hacia el menor
+      · imperfecta_en_tiempo = 0.225, por debajo de la banda de los maestros [0.257 – 0.719], hacia el menor
+    capas       z -1.21  lado llm
+      · ac_voc_cromaticos = 0.312, por encima de la banda de los maestros [0 – 0.167], hacia el llm
+      · ac_voc_dom_secundarias = 0.438, por encima de la banda de los maestros [0 – 0.25], hacia el llm
+      · h_no_diatonico = 0.5, por encima de la banda de los maestros [0.031 – 0.333], hacia el llm
+      · cromatismo_textura = 0.156, por encima de la banda de los maestros [0.012 – 0.116], hacia el llm
+    forma       z +0.58  lado llm
+      · eco_transportado = 0.25, por encima de la banda de los maestros [0 – 0.208], hacia el menor
+      · cima_pos = 0, por debajo de la banda de los maestros [0.121 – 0.896], hacia el llm
+
+  Diagnóstico, no objetivo: frente al LLM es fiable; frente al compositor menor, débil (ver el docstring).

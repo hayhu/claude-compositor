@@ -1,0 +1,34 @@
+{
+ "p01/o1": {
+  "grupo": "particellas",
+  "A": "particella-a",
+  "B": "particella-b",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "la menor"
+ },
+ "p01/o2": {
+  "grupo": "particellas",
+  "A": "particella-b",
+  "B": "particella-a",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "la menor"
+ }
+}

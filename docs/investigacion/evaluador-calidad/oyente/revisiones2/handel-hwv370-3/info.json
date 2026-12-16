@@ -1,0 +1,12 @@
+{
+ "id": "handel-hwv370-3",
+ "caracter": "pieza breve para violín y piano, movimiento lento",
+ "compases_cambiados": [
+  "5",
+  "13",
+  "29",
+  "43"
+ ],
+ "cambios": "Cambios: c. 5 y c. 13 (violín): sustituyo el salto inicial a C5 y el vaivén de octava D5–D4–D5 por una línea descendente por grados, A5–G5–F5–Eb5–D5–C#5–D5, con bordadura Eb5–D5–C5 que resuelve en el Bb4 del compás siguiente. El A5 inicial enlaza con el final del c. 4 y es nota del acorde semidisminuido (A–C–Eb–G). La Eb5 conserva el color de novena menor sobre el dominante en re. c. 29 y c. 43 (violín): el violín ya no dobla al unísono la voz superior del piano (F4–E4). Ahora conduce G4→A4–F4 (notas del acorde de re menor) y D5–B4 sobre el bajo G#2, lo que deja clara la función de séptima disminuida/E7 antes de la cuarta suspendida sobre la, y llega por grado a la D5 del acorde triple.",
+ "intento": 1
+}

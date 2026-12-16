@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: En B el violonchelo canta una línea de verdad, con notas largas que se tienden y luego bajan por grados (si♭4 tenido y la bajada, c. 2–5). Esa línea va subiendo hasta una cima ganada en do5–re5 (c. 8) y llega a mi♭5 en el medio, en *mf* (c. 18–19). En A, en cambio, el tema es un arpegio de sol menor (c. 2, 6, 14) seguido de una celdilla con puntillo que se repite (re–do–mi, c. 4 y 12), casi siempre en el registro medio y doblada por el piano (c. 2–3). En B, cuando el piano toma la melodía, el portador cambia de verdad: lo hace dos octavas arriba mientras el violonchelo hace el bajo (c. 10–11), y el medio se dice dos veces, la segunda una octava abajo y en *pp*, como un eco (c. 18–21 frente a 22–25). En A, ese medio es la misma unidad de dos compases cuatro veces, en el mismo registro y casi con las mismas notas (c. 18–25).
+Qué la decide: B tiene una melodía cantable que traza un arco, y en ella el registro y el portador marcan la forma; A se queda en arpegios y fórmulas repetidas.
+¿Reconoces alguna?: ninguna

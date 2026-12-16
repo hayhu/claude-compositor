@@ -1,0 +1,348 @@
+# Obras del examen de encargos: una [[obra]] por versión del método y encargo.
+#
+#   version   versión del método que la compuso (m23 = método 2.3; humo = prueba de humo, no cuenta)
+#   encargo   id de examen/encargos.toml
+#   ly        la partitura (las del examen van en examen/obras/<version>/<encargo>/<encargo>.ly; la de humo apunta
+#             a una obra de obras/, que solo se lee)
+#   compases  el fragmento que se juzga (todo, si falta). Tramos: "1-18,42-65"
+#   tonalidad la de la partitura (para transportar a la del encargo, si no coincide)
+#   cuenta    false: no entra en la regla de aceptación (la prueba de humo)
+#   orden     posición de la versión en la historia del método (la regla compara cada versión con la anterior)
+
+[[obra]]
+version = "humo"
+encargo = "lento-chelo"
+ly = "obras/2026-12-15-nocturno-dos-orillas/nocturno-dos-orillas-v2.ly"
+compases = "1-18,42-65"
+tonalidad = "fa# menor"
+cuenta = false
+orden = 0
+nota = """
+Prueba de humo de la tubería: el Nocturno de las dos orillas v2 (método 2.3), recortado a 42 c. (A1 y A′ con la
+coda; sin la transición, B ni el recitativo). No es una obra del examen: no responde al encargo (fa♯ menor, 64 c.)
+y no entra en la regla de aceptación.
+"""
+
+[[obra]]
+version = "m24"
+encargo = "lento-chelo"
+ly = "examen/obras/m24/lento-chelo/lento-chelo.ly"
+orden = 1
+nota = "Línea base: método 2.4 (canon), modo autónomo, 15-12-2026. Fricciones del método en examen/obras/m24/notas-metodo.md."
+
+[[obra]]
+version = "m24"
+encargo = "vals"
+ly = "examen/obras/m24/vals/vals.ly"
+orden = 1
+nota = "Línea base: método 2.4 (canon), modo autónomo, 15-12-2026. Fricciones del método en examen/obras/m24/notas-metodo.md."
+
+[[obra]]
+version = "m24"
+encargo = "rapido-brillante"
+ly = "examen/obras/m24/rapido-brillante/rapido-brillante.ly"
+orden = 1
+nota = "Línea base: método 2.4 (canon), modo autónomo, 15-12-2026. Fricciones del método en examen/obras/m24/notas-metodo.md."
+
+[[obra]]
+version = "m24"
+encargo = "danza-compuesta"
+ly = "examen/obras/m24/danza-compuesta/danza-compuesta.ly"
+orden = 1
+nota = "Línea base: método 2.4 (canon), modo autónomo, 15-12-2026. Fricciones del método en examen/obras/m24/notas-metodo.md."
+
+[[obra]]
+version = "m24"
+encargo = "lento-violin"
+ly = "examen/obras/m24/lento-violin/lento-violin.ly"
+orden = 1
+nota = "Línea base: método 2.4 (canon), modo autónomo, 15-12-2026. Fricciones del método en examen/obras/m24/notas-metodo.md."
+
+[[obra]]
+version = "m24"
+encargo = "neoclasico"
+ly = "examen/obras/m24/neoclasico/neoclasico.ly"
+orden = 1
+nota = "Línea base: método 2.4 (canon), modo autónomo, 15-12-2026. Fricciones del método en examen/obras/m24/notas-metodo.md."
+
+# --- Sistemas externos (docs/investigacion/repos-externos/comparacion.md) -------------------------------------
+# No son versiones del método: cuenta = false (no entran en la regla) y orden = 1.5 (su «anterior» es m24, para
+# juzgarlas frente a ella). Se juzgan con `montar <version> --rivales anterior,<maestro>,<menor>`.
+
+[[obra]]
+version = "ext-solo"
+encargo = "lento-chelo"
+ly = "examen/obras/ext/solo/lento-chelo/solo-lento-chelo.ly"
+cuenta = false
+orden = 1.5
+nota = "Control: Claude sin skill ni herramientas, una pasada y una revisión (15-12-2026)."
+
+[[obra]]
+version = "ext-solo"
+encargo = "vals"
+ly = "examen/obras/ext/solo/vals/solo-vals.ly"
+cuenta = false
+orden = 1.5
+nota = "Control: Claude sin skill ni herramientas, una pasada y una revisión (15-12-2026)."
+
+[[obra]]
+version = "ext-solo"
+encargo = "rapido-brillante"
+ly = "examen/obras/ext/solo/rapido-brillante/solo-rapido-brillante.ly"
+cuenta = false
+orden = 1.5
+nota = "Control: Claude sin skill ni herramientas, una pasada y una revisión (15-12-2026)."
+
+[[obra]]
+version = "ext-mbd"
+encargo = "lento-chelo"
+ly = "examen/obras/ext/mbd/lento-chelo/mbd-lento-chelo.ly"
+cuenta = false
+orden = 1.5
+nota = "music.build (github.com/deer/music.build, commit 5a78321): Claude compone por sus herramientas MCP; convertido con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-mbd"
+encargo = "vals"
+ly = "examen/obras/ext/mbd/vals/mbd-vals.ly"
+cuenta = false
+orden = 1.5
+nota = "music.build (github.com/deer/music.build, commit 5a78321): Claude compone por sus herramientas MCP; convertido con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-mbd"
+encargo = "rapido-brillante"
+ly = "examen/obras/ext/mbd/rapido-brillante/mbd-rapido-brillante.ly"
+cuenta = false
+orden = 1.5
+nota = "music.build (github.com/deer/music.build, commit 5a78321): Claude compone por sus herramientas MCP; convertido con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-msk"
+encargo = "lento-chelo"
+ly = "examen/obras/ext/msk/lento-chelo/msk-lento-chelo.ly"
+cuenta = false
+orden = 1.5
+nota = "music-skill (github.com/owoevan-dev/music-skill, commit 3c62360): su flujo completo, con review y rondas; notas de song.json convertidas con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-msk"
+encargo = "vals"
+ly = "examen/obras/ext/msk/vals/msk-vals.ly"
+cuenta = false
+orden = 1.5
+nota = "music-skill (github.com/owoevan-dev/music-skill, commit 3c62360): su flujo completo, con review y rondas; notas de song.json convertidas con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-msk"
+encargo = "rapido-brillante"
+ly = "examen/obras/ext/msk/rapido-brillante/msk-rapido-brillante.ly"
+cuenta = false
+orden = 1.5
+nota = "music-skill (github.com/owoevan-dev/music-skill, commit 3c62360): su flujo completo, con review y rondas; notas de song.json convertidas con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-mcs"
+encargo = "lento-chelo"
+ly = "examen/obras/ext/mcs/lento-chelo/mcs-lento-chelo.ly"
+cuenta = false
+orden = 1.5
+nota = "music-composition-skills (github.com/jtydhr88/music-composition-skills, commit e283141): sus skills S0–S7 cargadas por orden, ARR-SPEC y ABC escrito a mano; convertido a MIDI con music21 y a LilyPond con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-mcs"
+encargo = "vals"
+ly = "examen/obras/ext/mcs/vals/mcs-vals.ly"
+cuenta = false
+orden = 1.5
+nota = "music-composition-skills (github.com/jtydhr88/music-composition-skills, commit e283141): sus skills S0–S7 cargadas por orden, ARR-SPEC y ABC escrito a mano; convertido a MIDI con music21 y a LilyPond con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "ext-mcs"
+encargo = "rapido-brillante"
+ly = "examen/obras/ext/mcs/rapido-brillante/mcs-rapido-brillante.ly"
+cuenta = false
+orden = 1.5
+nota = "music-composition-skills (github.com/jtydhr88/music-composition-skills, commit e283141): sus skills S0–S7 cargadas por orden, ARR-SPEC y ABC escrito a mano; convertido a MIDI con music21 y a LilyPond con herramientas/notas_a_ly.py (15-12-2026)."
+
+[[obra]]
+version = "m25"
+encargo = "lento-chelo"
+ly = "examen/obras/m25/lento-chelo/lento-chelo.ly"
+orden = 2
+cuenta = false   # rechazada (m24 gana a m25 con G1): la anterior de m26 es m24
+nota = "Método m25 (15-12-2026): avisos de escritura de G1 (choque de manos y grave cerrado no licenciables), ≤ 4 licencias, sin panel J2, una ronda de crítica."
+
+[[obra]]
+version = "m25"
+encargo = "lento-violin"
+ly = "examen/obras/m25/lento-violin/lento-violin.ly"
+orden = 2
+cuenta = false   # rechazada (m24 gana a m25 con G1): la anterior de m26 es m24
+nota = "Método m25 (15-12-2026): avisos de escritura de G1 (choque de manos y grave cerrado no licenciables), ≤ 4 licencias, sin panel J2, una ronda de crítica."
+
+[[obra]]
+version = "m26"
+encargo = "lento-chelo"
+ly = "examen/obras/m26/lento-chelo/lento-chelo.ly"
+orden = 3
+nota = "Método m26 (16-12-2026): m24 revisada en F9 con el crítico G1 (Gemini, a ciegas frente a una obra del corpus fuera del examen), 2 rondas, solo correcciones locales; avisos de escritura de m25."
+
+[[obra]]
+version = "m26"
+encargo = "lento-violin"
+ly = "examen/obras/m26/lento-violin/lento-violin.ly"
+orden = 3
+nota = "Método m26 (16-12-2026): m24 revisada en F9 con el crítico G1 (Gemini, a ciegas frente a una obra del corpus fuera del examen), 2 rondas, solo correcciones locales; avisos de escritura de m25."
+
+[[obra]]
+version = "m27"
+encargo = "lento-chelo"
+ly = "examen/obras/m27/lento-chelo/lento-chelo.ly"
+orden = 4
+nota = "Método m27 (16-12-2026): m26 + repetición con la misma melodía, bajo y armonía pero otra textura del piano (contracanto), y la cuerda con línea cantable en B; una ronda del crítico G1."
+
+[[obra]]
+version = "m27"
+encargo = "lento-violin"
+ly = "examen/obras/m27/lento-violin/lento-violin.ly"
+orden = 4
+nota = "Método m27 (16-12-2026): m26 + repetición con la misma melodía, bajo y armonía pero otra textura del piano (contracanto), frases con elisión o extensión dentro de los bloques de 8; una ronda del crítico G1."
+
+[[obra]]
+version = "m28"
+encargo = "lento-chelo"
+ly = "examen/obras/m28/lento-chelo/lento-chelo.ly"
+orden = 5
+nota = "Método m28 (16-12-2026): obra nueva desde cero con el método actual (2.4 + crítico G1 en F9, 2 rondas, y rep.inmediata con textura), sin ver m24–m27. Mide lo que el método compone de base."
+
+[[obra]]
+version = "m28"
+encargo = "lento-violin"
+ly = "examen/obras/m28/lento-violin/lento-violin.ly"
+orden = 5
+nota = "Método m28 (16-12-2026): obra nueva desde cero con el método actual (2.4 + crítico G1 en F9, 2 rondas, y rep.inmediata con textura), sin ver m24–m27. Mide lo que el método compone de base."
+
+[[obra]]
+version = "m29"
+encargo = "lento-chelo"
+ly = "examen/obras/m29/lento-chelo/lento-chelo.ly"
+orden = 6
+nota = "Método m29 (16-12-2026): como m28 (desde cero, crítico G1 en F9, 2 rondas) más las propuestas de concepción P1–P5 de docs/investigacion/defectos-recurrentes-g1.md §4."
+
+[[obra]]
+version = "m29"
+encargo = "lento-violin"
+ly = "examen/obras/m29/lento-violin/lento-violin.ly"
+orden = 6
+nota = "Método m29 (16-12-2026): como m28 (desde cero, crítico G1 en F9, 2 rondas) más las propuestas de concepción P1–P5 de docs/investigacion/defectos-recurrentes-g1.md §4."
+
+[[obra]]
+version = "m30"
+encargo = "lento-chelo"
+ly = "examen/obras/m30/lento-chelo/lento-chelo.ly"
+orden = 7
+nota = "Método m30 (16-12-2026): m29 con el regreso transformado (cabeza literal en la tónica, la melodía cambia en el sitio conocido, 30–60 %), contra la cifra de rep.regreso-literal; sin rondas de G1."
+
+[[obra]]
+version = "m30"
+encargo = "lento-violin"
+ly = "examen/obras/m30/lento-violin/lento-violin.ly"
+orden = 7
+nota = "Método m30 (16-12-2026): m29 con el regreso transformado (cabeza literal en la tónica, la melodía cambia en el sitio conocido, 30–60 %), contra la cifra de rep.regreso-literal; sin rondas de G1."
+
+[[obra]]
+version = "m31"
+encargo = "lento-chelo"
+ly = "examen/obras/m31/lento-chelo/lento-chelo.ly"
+orden = 8
+nota = "Método m31 (16-12-2026): m29 con la norma del maestro en lo lento (docs/investigacion/repeticion-frente-a-maestros.md): 2.ª frase y regreso con la cabeza literal y la continuación recompuesta, sobre el acompañamiento de la primera vez, y ecos cortos; sin rondas de G1."
+
+[[obra]]
+version = "m31"
+encargo = "lento-violin"
+ly = "examen/obras/m31/lento-violin/lento-violin.ly"
+orden = 8
+nota = "Método m31 (16-12-2026): m29 con la norma del maestro en lo lento (docs/investigacion/repeticion-frente-a-maestros.md): 2.ª frase y regreso con la cabeza literal y la continuación recompuesta, sobre el acompañamiento de la primera vez, y ecos cortos; sin rondas de G1."
+
+[[obra]]
+version = "m29"
+encargo = "vals"
+ly = "examen/obras/m29/vals/vals.ly"
+orden = 6
+nota = "Método m29 desde cero (16-12-2026): método 2.4 + P1–P5, J2 local para elegir; F9 (dos rondas del crítico G1) pendiente de cuota. Prueba de generalidad fuera de lo lento."
+
+[[obra]]
+version = "m29"
+encargo = "rapido-brillante"
+ly = "examen/obras/m29/rapido-brillante/rapido-brillante.ly"
+orden = 6
+nota = "Método m29 desde cero (16-12-2026): método 2.4 + P1–P5, J2 local para elegir; F9 (dos rondas del crítico G1) pendiente de cuota. Prueba de generalidad fuera de lo lento."
+
+[[obra]]
+version = "m29"
+encargo = "danza-compuesta"
+ly = "examen/obras/m29/danza-compuesta/danza-compuesta.ly"
+orden = 6
+nota = "Método m29 desde cero (16-12-2026): método 2.4 + P1–P5, J2 local para elegir; F9 (dos rondas del crítico G1) pendiente de cuota. Prueba de generalidad fuera de lo lento."
+
+[[obra]]
+version = "m29"
+encargo = "neoclasico"
+ly = "examen/obras/m29/neoclasico/neoclasico.ly"
+orden = 6
+nota = "Método m29 desde cero (16-12-2026): método 2.4 + P1–P5, J2 local para elegir; F9 (dos rondas del crítico G1) pendiente de cuota. Prueba de generalidad fuera de lo lento."
+
+[[obra]]
+version = "m31b"
+encargo = "lento-chelo"
+ly = "examen/obras/m31b/lento-chelo/lento-chelo.ly"
+orden = 9
+nota = "Experimento factorial (16-12-2026): la melodía de m31 con el piano de m29 (docs/investigacion/que-predice-g1.md §6); separa las dos mitades de m31."
+
+[[obra]]
+version = "m31b"
+encargo = "lento-violin"
+ly = "examen/obras/m31b/lento-violin/lento-violin.ly"
+orden = 9
+nota = "Experimento factorial (16-12-2026): la melodía de m31 con el piano de m29 (docs/investigacion/que-predice-g1.md §6); separa las dos mitades de m31."
+
+[[obra]]
+version = "m32"
+encargo = "lento-chelo"
+ly = "examen/obras/m32/lento-chelo/lento-chelo.ly"
+orden = 10
+cuenta = false   # experimento de un factor frente a m29, no versión del método
+nota = "Experimento (16-12-2026): m29 + una pasada de disminución en la melodía del solista (docs/investigacion/disminucion-y-economia.md §2.7), con las notas del pulso iguales al 100 %."
+
+[[obra]]
+version = "m32"
+encargo = "lento-violin"
+ly = "examen/obras/m32/lento-violin/lento-violin.ly"
+orden = 10
+cuenta = false   # experimento de un factor frente a m29, no versión del método
+nota = "Experimento (16-12-2026): m29 + una pasada de disminución en la melodía del solista (docs/investigacion/disminucion-y-economia.md §2.7), con las notas del pulso iguales al 100 %."
+
+[[obra]]
+version = "m32b"
+encargo = "lento-violin"
+ly = "examen/obras/m32b/lento-violin/lento-violin.ly"
+orden = 11
+cuenta = false   # experimento: m32 con la disminución dosificada (oyente: «demasiados adornos»)
+nota = "m29 + disminución controlada: notas cortas 22 % (P40), sin grupetos de 3–4 notas, una sola fioritura (c. 19)."
+
+[[obra]]
+version = "m32b"
+encargo = "lento-chelo"
+ly = "examen/obras/m32b/lento-chelo/lento-chelo.ly"
+orden = 11
+cuenta = false   # experimento: m32 con la disminución dosificada (oyente: «si se controlan, quedará muy bien»)
+nota = "m29 + disminución controlada: notas cortas 22 % (P40), sin figuras que giren (salvo la fioritura del c. 36), 2–3–4 grupos por vuelta."
+
+[[obra]]
+version = "m32"
+encargo = "vals"
+ly = "examen/obras/m32/vals/vals.ly"
+orden = 10
+cuenta = false   # experimento de un factor frente a m29
+nota = "Experimento (16-12-2026): m29 con la melodía reescrita en economía de figuras (3 figuras que vuelven cerca; docs/investigacion/disminucion-y-economia.md §3.6). Melodía elegida con ayuda de una búsqueda local sobre las medidas: riesgo de componer para la cifra."

@@ -1,0 +1,130 @@
+{
+ "p01/o1": {
+  "grupo": "rapido-6-8",
+  "A": "dan-d",
+  "B": "agosto",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p01/o2": {
+  "grupo": "rapido-6-8",
+  "A": "agosto",
+  "B": "dan-d",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p02/o1": {
+  "grupo": "rapido-6-8",
+  "A": "dan-e",
+  "B": "agosto",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p02/o2": {
+  "grupo": "rapido-6-8",
+  "A": "agosto",
+  "B": "dan-e",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p03/o1": {
+  "grupo": "rapido-6-8",
+  "A": "dan-d",
+  "B": "marinari",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p03/o2": {
+  "grupo": "rapido-6-8",
+  "A": "marinari",
+  "B": "dan-d",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p04/o1": {
+  "grupo": "rapido-6-8",
+  "A": "dan-e",
+  "B": "marinari",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p04/o2": {
+  "grupo": "rapido-6-8",
+  "A": "marinari",
+  "B": "dan-e",
+  "transporte_ancla": {
+   "mel": [
+    0,
+    0
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ }
+}

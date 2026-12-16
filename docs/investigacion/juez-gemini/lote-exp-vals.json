@@ -1,0 +1,122 @@
+[
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p01/o1",
+  "orden": 1,
+  "A": "examen-vals@m32",
+  "B": "examen-vals@m29",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p01\\o1",
+  "normalizado": true,
+  "q": "q01"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p01/o2",
+  "orden": 2,
+  "A": "examen-vals@m29",
+  "B": "examen-vals@m32",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p01\\o2",
+  "normalizado": true,
+  "q": "q02"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p02/o1",
+  "orden": 1,
+  "A": "examen-vals@m32",
+  "B": "real:streabbog-etoiles-1",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p02\\o1",
+  "normalizado": true,
+  "q": "q03"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p02/o2",
+  "orden": 2,
+  "A": "real:streabbog-etoiles-1",
+  "B": "examen-vals@m32",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p02\\o2",
+  "normalizado": true,
+  "q": "q04"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p03/o1",
+  "orden": 1,
+  "A": "examen-vals@m32",
+  "B": "real:zemlinsky-op6-1",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p03\\o1",
+  "normalizado": true,
+  "q": "q05"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p03/o2",
+  "orden": 2,
+  "A": "real:zemlinsky-op6-1",
+  "B": "examen-vals@m32",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p03\\o2",
+  "normalizado": true,
+  "q": "q06"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p04/o1",
+  "orden": 1,
+  "A": "real:zemlinsky-op6-3",
+  "B": "examen-vals@m32",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p04\\o1",
+  "normalizado": true,
+  "q": "q07"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p04/o2",
+  "orden": 2,
+  "A": "examen-vals@m32",
+  "B": "real:zemlinsky-op6-3",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p04\\o2",
+  "normalizado": true,
+  "q": "q08"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p05/o1",
+  "orden": 1,
+  "A": "real:brahms-op48-1",
+  "B": "examen-vals@m32",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p05\\o1",
+  "normalizado": true,
+  "q": "q09"
+ },
+ {
+  "encargo": "vals",
+  "ronda": "m32-r1",
+  "kit": "examen/vals/m32-r1",
+  "par": "p05/o2",
+  "orden": 2,
+  "A": "examen-vals@m32",
+  "B": "real:brahms-op48-1",
+  "src": "<repo>\\tools\\kit-examen\\232f4075\\p05\\o2",
+  "normalizado": true,
+  "q": "q10"
+ }
+]

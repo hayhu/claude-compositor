@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b3f-e6ef-7063-82f5-f6f2bfeb9347"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: A\nConfianza: 5\nPor qué: A desarrolla una melodía amplia y expresiva, con buen arco formal (c. 2, c. 17 y c. 27–34). B repite bloques casi idénticos y resulta mecánica (c. 1–16 y c. 21–26).\n¿Reconoces alguna?: «Romance n.º 2 en fa mayor», op. 50, de Beethoven (A)"}}
+{"type":"turn.completed","usage":{"input_tokens":20273,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":5283,"reasoning_output_tokens":5178}}

@@ -1,0 +1,148 @@
+{
+ "menor": {
+  "juicios": 20,
+  "acierta_todos": [
+   11,
+   20
+  ],
+  "acierta_sin_reconocer": [
+   8,
+   13
+  ],
+  "acuerdo_j2": [
+   8,
+   20
+  ],
+  "acuerdo_j2_sin_reconocer": [
+   6,
+   13
+  ],
+  "elige_A": [
+   19,
+   20
+  ],
+  "pares_coherentes": [
+   1,
+   10
+  ],
+  "reconoce_obra": [
+   7,
+   20
+  ],
+  "confianza_media": 4.05
+ },
+ "llm": {
+  "juicios": 8,
+  "acierta_todos": [
+   5,
+   8
+  ],
+  "acierta_sin_reconocer": [
+   4,
+   7
+  ],
+  "acuerdo_j2": [
+   5,
+   8
+  ],
+  "acuerdo_j2_sin_reconocer": [
+   4,
+   7
+  ],
+  "elige_A": [
+   5,
+   8
+  ],
+  "pares_coherentes": [
+   3,
+   4
+  ],
+  "reconoce_obra": [
+   1,
+   8
+  ],
+  "confianza_media": 4.12
+ },
+ "ancla": {
+  "juicios": 12,
+  "acierta_todos": [
+   0,
+   2
+  ],
+  "acierta_sin_reconocer": [
+   0,
+   1
+  ],
+  "acuerdo_j2": [
+   5,
+   12
+  ],
+  "acuerdo_j2_sin_reconocer": [
+   4,
+   9
+  ],
+  "elige_A": [
+   9,
+   12
+  ],
+  "pares_coherentes": [
+   3,
+   6
+  ],
+  "reconoce_obra": [
+   3,
+   12
+  ],
+  "confianza_media": 4.17
+ },
+ "global": {
+  "elige_A": [
+   33,
+   40
+  ],
+  "acuerdo_j2": [
+   18,
+   40
+  ]
+ }
+}
+T01-o1 A 4 beethoven-op49-2-1 ok J2=beethoven-op49-2-1 REC:A (me recuerda a una sonatina de Clementi, probablemente la 
+T01-o2 A 4 kuhlau-op20-1-1 MAL J2=beethoven-op49-2-1 REC:A (probablemente la Sonatina en fa mayor, op. 36 n.º 4, de C
+T02-o1 A 4 kuhlau-op20-1-3 MAL J2=beethoven-op79-vivace REC:A — parece la Sonatina op. 36 n.º 4 de Clementi, tercer movi
+T02-o2 A 4 beethoven-op79-vivace ok J2=beethoven-op79-vivace 
+T03-o1 A 4 dussek-op46-6-2 MAL J2=beethoven-woo82 
+T03-o2 A 4 beethoven-woo82 ok J2=dussek-op46-6-2 REC:A (el *Minueto en fa mayor*, K. 5, de Mozart)
+T04-o1 A 4 pleyel-rondo MAL J2=beethoven-op49-2-2 
+T04-o2 A 4 beethoven-op49-2-2 ok J2=pleyel-rondo 
+T05-o1 B 4 beethoven-op49-1-2 ok J2=dussek-op46-4 
+T05-o2 A 4 beethoven-op49-1-2 ok J2=dussek-op46-4 
+T06-o1 A 4 dussek-op46-2 MAL J2=beethoven-op10-2-1 
+T06-o2 A 4 beethoven-op10-2-1 ok J2=beethoven-op10-2-1 
+T07-o1 A 4 beethoven-op90-2 ok J2=beethoven-op90-2 
+T07-o2 A 4 dussek-op46-3 MAL J2=dussek-op46-3 
+T08-o1 A 4 dussek-op46-6 MAL J2=brahms-op39-10 
+T08-o2 A 4 brahms-op39-10 ok J2=brahms-op39-10 
+T09-o1 A 4 behr-in-may MAL J2=grieg-op12-7 REC:A (Chopin, Preludio en la mayor, op. 28 n.º 7)
+T09-o2 A 5 grieg-op12-7 ok J2=grieg-op12-7 
+T10-o1 A 4 dussek-op46-5 MAL J2=beethoven-op79-1 REC:A — probablemente el Allegro de la Sonata en sol mayor K. 28
+T10-o2 A 4 beethoven-op79-1 ok J2=beethoven-op79-1 REC:A (me parece el comienzo del primer movimiento de la Sonata 
+L02-o1 A 4 beethoven-op90-2 ok J2=beethoven-op90-2 
+L02-o2 B 4 beethoven-op90-2 ok J2=beethoven-op90-2 
+L03-o1 A 5 beethoven-op49-1-1 ok J2=beethoven-op49-1-1 REC:A — Beethoven, Sonata op. 49 n.º 1, primer movimiento, Andan
+L03-o2 A 4 PV02 MAL J2=beethoven-op49-1-1 
+L04-o1 B 4 beethoven-op59-3-2 ok J2=beethoven-op59-3-2 
+L04-o2 A 4 beethoven-op59-3-2 ok J2=beethoven-op59-3-2 
+L07-o1 A 4 AC20 MAL J2=beethoven-op13-2 
+L07-o2 B 4 AC20 MAL J2=beethoven-op13-2 
+p01-o1 A 4 rondo — J2=rondo REC:A — el estribillo corresponde al Rondó en re mayor K. 485 de
+p01-o2 A 5 mozart-k428-4 — J2=rondo REC:A (probablemente el Rondó en la mayor, K. 386, de Mozart).
+p07-o1 A 4 tarantela — J2=chaikovski-op37-8 
+p07-o2 A 4 chaikovski-op37-8 — J2=chaikovski-op37-8 
+p09-o1 A 4 tarantela — J2=tarantela 
+p09-o2 A 4 schumann-op68-36 — J2=tarantela 
+p11-o1 A 5 h0-lb02 MAL J2=gondellied REC:A (Chopin, *Vals en la menor*, B.150)
+p11-o2 B 4 h0-lb02 MAL J2=gondellied 
+p02-o1 B 4 mozart-k458-4 — J2=haydn-hobxvi27-3 
+p02-o2 A 4 mozart-k458-4 — J2=haydn-hobxvi27-3 
+p12-o1 B 4 mozart-k464-2 — J2=mozart-k464-2 
+p12-o2 A 4 mozart-k464-2 — J2=mozart-k464-2 

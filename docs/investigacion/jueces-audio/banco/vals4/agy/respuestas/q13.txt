@@ -1,0 +1,56 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano (~1:40) con la misma producción virtual/limpia que B (timbre de violín con vibrato uniforme y piano digital equilibrado, algo seco). 1) Forma: introducción de piano solo en modo menor (0:00–0:04); sección A1 en menor en dos frases (0:04–0:11 y 0:11–0:18); interludio en pizzicato del violín (0:18–0:25); transición con arco que modula y suspende en una nota larga (0:25–0:31); sección B contrastante y lírica en modo mayor en dos semifrases (0:31–0:39 y 0:39–0:47); retransición tensa en menor (0:47–0:53); retorno A2 (0:53–1:07), donde la segunda frase evita cerrar abajo como en 0:18 y enlaza mediante una escala ascendente rápida (1:06–1:07) con una sección C luminosa en modo mayor (1:07–1:24); coda (1:24–1:40) con acordes rítmicos del piano (1:24–1:28), floreo descendente del violín (1:28–1:31), cita exacta del motivo inicial del piano (1:31–1:34) y resolución final larga del violín sobre acorde mayor (1:34–1:40). 2) Melodía principal: motivo oscilante y expresivo en menor (0:04–0:18) cuya cima local llega en 0:15–0:16 antes de descender; en B (0:31–0:47) canta con giros rápidos y sinuosos que enlazan las notas tenidas (cimas en 0:35–0:36 y 0:41–0:42); en C (1:07–1:24) se expande en el agudo hasta la cima global en 1:17–1:18. 3) Bajo y acompañamiento: el bajo se mueve con dirección clara (línea descendente cromática/por grados en A1, pizzicato y A2) y el acompañamiento cambia de textura entre acordes rítmicos marcados (A1/A2), diálogo ligero (0:18–0:25), arpegios ligados y fluidos (0:31–0:47), acordes percusivos tensos (0:47–0:53) y acordes amplios sostenidos (1:07–1:24). 4) Contraste: real y bien trazado en modo, ritmo, registro y textura (menor rítmico -> pizzicato ligero -> mayor cantabile con giros fluidos -> tensión menor -> apoteosis mayor aguda -> coda cíclica). 5) Clímax: en 1:17–1:18 dentro de la sección C en mayor, muy bien preparado por la retransición (0:47–0:53), la escala ascendente que transforma el cierre de A2 (1:06–1:07) y dos arcos ascendentes consecutivos (1:07–1:14 y 1:14–1:18). Composición vs. producción: la composición está bien construida y tiene verdadero impulso expresivo; la producción es limpia pero suena a muestra/MIDI con dinámica y vibrato algo mecánicos.",
+    "B": "Es la misma pieza y exactamente la misma producción/sonido que A (mismo violín y piano muestreados, mezcla y duración ~1:40), idéntica nota por nota en 0:00–0:31 y en 0:47–1:40, pero con una simplificación compositiva clara en la melodía del violín durante la sección central B (0:31–0:47). 1) Forma: idéntica a A — intro de piano (0:00–0:04), A1 (0:04–0:18), pizzicato (0:18–0:25), transición arco (0:25–0:31), sección B en modo mayor (0:31–0:47), retransición (0:47–0:53), retorno A2 con enlace ascendente hacia mayor (0:53–1:07), sección C climática en mayor (1:07–1:24) y coda con regreso del motivo inicial del piano y nota final tenida (1:24–1:40). 2) Melodía principal: igual que A en A1 (cima local en 0:15–0:16), A2 y C (cima global en 1:17–1:18), pero en B (0:31–0:47) desaparecen los giros melódicos fluidos y ornamentados de A; en su lugar el violín recorre el mismo esqueleto armónico mediante notas repetidas y pasos más planos y cuadrados (0:31–0:39 y 0:39–0:47), perdiendo aliento cantabile. 3) Bajo y acompañamiento: idénticos a A, con bajo descendente direccional en A1/pizzicato/A2, arpegios fluidos del piano en B (0:31–0:47), acordes pulsantes en 0:47–0:53 y sostén armónico amplio en 1:07–1:24. 4) Contraste: mantiene los contrastes de tonalidad, textura y acompañamiento de A, pero el contraste melódico-rítmico en la sección central (0:31–0:47) resulta más pobre y rígido por la escritura más plana del violín. 5) Clímax: idéntico al de A, situado en 1:17–1:18 y preparado eficazmente desde la retransición (0:47–0:53) y la escala de enlace en 1:06–1:07. Composición vs. producción: la producción es indistinguible de A; la diferencia es puramente compositiva y localizada en la línea del violín de 0:31–0:47."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "0:31–0:39 — En la primera semifrase de la sección lírica B, A enlaza las notas tenidas del violín con giros melódicos ágiles y fluidos, mientras que B los sustituye por un ritmo más cuadrado y esquemático con notas repetidas y pasos planos sobre los mismos arpegios del piano.",
+    "0:39–0:47 — En la segunda semifrase de la sección B, A mantiene la fluidez ornamental y el arco expresivo hasta la cadencia en 0:46, mientras que B continúa con una escritura melódica más rígida, repetitiva y menos cantabile.",
+    "0:00–0:31 y 0:47–1:40 — Ambas grabaciones suenan idénticas tanto en composición (notas, ritmo, forma y armonía) como en producción (timbre, mezcla y sala)."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 3,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "0:04–0:18 — Tema principal memorable en menor sobre bajo descendente direccional en el piano, con ascenso claro hacia 0:15–0:16.",
+      "0:18–0:25 — Cambio de textura a violín en pizzicato que prolonga la misma armonía con ligereza.",
+      "0:31–0:47 — Sección central lírica en mayor con arpegios fluidos; el violín canta con giros ágiles y expresivos que dan auténtico contraste y respiración.",
+      "0:47–1:07 — Retransición tensa y retorno A2 que evita caer a la cadencia grave y lanza una escala ascendente (1:06–1:07) hacia el modo mayor.",
+      "1:07–1:24 — Sección C en mayor con dos arcos melódicos que culminan en un clímax bien ganado en 1:17–1:18.",
+      "1:31–1:40 — Coda coherente que cita el motivo inicial del piano (1:31–1:34) antes de resolver en una nota larga serena."
+    ],
+    "B": [
+      "0:04–0:25 — Misma exposición del tema principal con bajo descendente e interludio en pizzicato que en A.",
+      "0:31–0:47 — En la sección central lírica, el violín pierde los giros fluidos de A y cae en notas repetidas y valores más cuadrados, restando expresividad, fluidez e interés justo en el episodio contrastante.",
+      "0:47–1:07 — Recupera por completo el pulso y la tensión con la retransición y el retorno modificado de A2 hacia el modo mayor.",
+      "1:07–1:24 — Mismo clímax luminoso y bien preparado en 1:17–1:18.",
+      "1:31–1:40 — Mismo cierre cíclico citando la introducción del piano y resolviendo en acorde mayor."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

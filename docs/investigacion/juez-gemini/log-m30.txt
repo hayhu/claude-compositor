@@ -1,0 +1,18 @@
+12 juicios en <repo>\tools\kit-gemini\753f4242
+q01 lento-chelo p01/o1 0 224 s B 5
+q02 lento-chelo p02/o1 0 283 s B 4
+q03 lento-chelo p02/o2 0 399 s B 4
+q04 lento-chelo p03/o1 0 207 s B 5
+q07 CUOTA: 6s.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 37m16s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"507d3b5d-c6c9-48b8-aaf8-a80a21fb2363-1"}
+q05 lento-chelo p04/o2 0 292 s A 5
+q06 lento-chelo p05/o1 0 317 s A 5
+{'registrado': 6, 'pendiente (cuota)': 6}
+12 juicios en <repo>\tools\kit-gemini\753f4242
+q08 lento-violin p02/o2 0 245 s A 5
+q09 lento-violin p03/o1 0 309 s B 5
+q07 lento-violin p01/o1 0 378 s A 5
+q11 lento-violin p05/o1 0 257 s A 4
+q10 lento-violin p04/o2 0 365 s A 4
+q12 lento-violin p05/o2 0 234 s B 4
+{'ya registrado': 6, 'registrado': 6}

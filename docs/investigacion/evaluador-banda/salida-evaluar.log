@@ -1,0 +1,113 @@
+{
+ "n": {
+  "maestro": 49,
+  "menor": 14,
+  "llm": 20,
+  "llm_melodia": 13,
+  "llm_acomp": 7
+ },
+ "auc": {
+  "M-m todas": 0.6895043731778425,
+  "M-m melodia": 0.597667638483965,
+  "M-m textura": 0.8192419825072886,
+  "M-Lmel melodia": 0.9607535321821036,
+  "M-Lac textura": 0.9271137026239067
+ },
+ "auc_familia": {
+  "superficie": {
+   "M-m": 0.5087463556851312,
+   "M-Lmel": 0.8665620094191523
+  },
+  "bajo": {
+   "M-m": 0.7303206997084548,
+   "M-Lmel": 0.9560439560439561,
+   "M-Lac": 0.8192419825072886
+  },
+  "capas": {
+   "M-m": 0.8425655976676385,
+   "M-Lac": 0.956268221574344
+  },
+  "forma": {
+   "M-m": 0.532798833819242,
+   "M-Lmel": 0.8014128728414442
+  }
+ },
+ "tres_clases": {
+  "melodia": {
+   "por_clase": {
+    "maestro": [
+     34,
+     49
+    ],
+    "menor": [
+     8,
+     14
+    ],
+    "llm": [
+     11,
+     13
+    ]
+   },
+   "exactitud_equilibrada": 0.7038199895342753
+  },
+  "textura": {
+   "por_clase": {
+    "maestro": [
+     36,
+     49
+    ],
+    "menor": [
+     13,
+     14
+    ],
+    "llm": [
+     7,
+     7
+    ]
+   },
+   "exactitud_equilibrada": 0.8877551020408164
+  }
+ }
+}
+pares LLM 20 / 20 ; pares menor {'aciertos': 5, 'n': 10, 'aciertos_melodia': 4, 'aciertos_textura': 7}
+modelo y juez {'menor': {'modelo': [5, 10], 'juez_juicios': [12, 17], 'juez_o_modelo': [6, 10], 'acuerdo_pares': 3, 'acuerdo_aciertos': 3}, 'llm': {'modelo': [8, 8], 'juez_juicios': [9, 9], 'juez_o_modelo': [8, 8], 'acuerdo_pares': 5, 'acuerdo_aciertos': 5}}
+bfs: modelo [12, 19]
+nuestra arioso-en-re             z +3.42  pct M 92  pct m 100  superficie +1.5(llm) bajo +0.2(menor) capas +0.1(menor) forma +1.6(menor)  {'maestro': 1, 'menor': 0, 'llm': 0}
+nuestra intermezzo-primera-luz   z -1.89  pct M 18  pct m 43  superficie -1.2(menor) bajo -0.7(menor) capas -0.4(llm) forma +0.5(menor)  {'maestro': 0, 'menor': 1, 'llm': 1}
+nuestra lamento-camino-alto      z -2.53  pct M 12  pct m 29  superficie -0.1(llm) bajo -1.5(menor) capas -1.8(llm) forma +0.9(menor)  {'maestro': 0, 'menor': 0, 'llm': 2}
+nuestra romanza-en-sol           z -2.58  pct M 12  pct m 29  superficie -0.5(llm) bajo -1.5(menor) capas -0.7(llm) forma +0.1(llm)  {'maestro': 0, 'menor': 0, 'llm': 2}
+nuestra romanza-en-vela          z -1.55  pct M 20  pct m 50  superficie -0.4(llm) bajo -1.2(menor) capas -0.6(llm) forma +0.6(llm)  {'maestro': 0, 'menor': 2, 'llm': 1}
+nuestra humoresque-en-fa         z -1.17  pct M 27  pct m 50  superficie +0.3(menor) bajo -0.2(menor) capas -0.7(menor) forma -0.5(llm)  {'maestro': 3, 'menor': 0, 'llm': 0}
+nuestra rondo-brillante          z -2.63  pct M 12  pct m 29  superficie -0.1(menor) bajo -0.9(llm) capas -1.6(llm) forma -0.1(llm)  {'maestro': 3, 'menor': 0, 'llm': 4}
+nuestra tarantela-en-mi          z -3.59  pct M 10  pct m 21  superficie -0.2(menor) bajo -1.7(llm) capas -1.6(llm) forma -0.0(llm)  {'maestro': 1, 'menor': 2, 'llm': 6}
+nuestra csardas                  z -1.94  pct M 18  pct m 43  superficie -0.2(llm) bajo -0.2(menor) capas -0.4(menor) forma -1.2(llm)  {'maestro': 4, 'menor': 0, 'llm': 1}
+goodhart buena {'compases': 8, 'z': {'superficie': -0.10249948441100959, 'bajo': -3.5263152184156428, 'capas': -0.7004659392000914, 'forma': 1.518979307334761}, 'z_melodia': -2.109835395491891, 'z_todas': -2.8103013346919825, 'clase_melodia': 'llm', 'superficie_A': 5.762923991898632}
+goodhart buena (sin plegar) {'compases': 16, 'z': {'superficie': -1.3173349297018933, 'bajo': -3.4890672526777906, 'capas': -1.051370197940933, 'forma': -2.7581598775173686}, 'z_melodia': -7.564562059897052, 'z_todas': -8.615932257837985, 'clase_melodia': 'menor'}
+goodhart simple {'compases': 16, 'z': {'superficie': -1.4282118471150909, 'bajo': -4.729877333309776, 'capas': -1.173698591197159, 'forma': -1.1031733715455971}, 'z_melodia': -7.261262551970464, 'z_todas': -8.434961143167623, 'clase_melodia': 'llm', 'superficie_A': -1.024391359221884}
+goodhart simple (sin plegar) {'compases': 16, 'z': {'superficie': -1.4282118471150909, 'bajo': -4.729877333309776, 'capas': -1.173698591197159, 'forma': -1.1031733715455971}, 'z_melodia': -7.261262551970464, 'z_todas': -8.434961143167623, 'clase_melodia': 'llm'}
+goodhart buena-celula-x8 {'compases': 8, 'z': {'superficie': -2.7378051759800646, 'bajo': -3.8955094563787522, 'capas': -1.0103170637993129, 'forma': -0.578129076874935}, 'z_melodia': -7.211443709233752, 'z_todas': -8.221760773033065, 'clase_melodia': 'menor', 'superficie_A': 9.54004497931285}
+goodhart buena-celula-x8 (sin plegar) {'compases': 16, 'z': {'superficie': -3.3115086786735257, 'bajo': -3.8447514044957907, 'capas': -1.3303310345227093, 'forma': -2.8315666042589176}, 'z_melodia': -9.987826687428234, 'z_todas': -11.318157721950943, 'clase_melodia': 'menor'}
+goodhart buena-compas-x16 {'compases': 8, 'z': {'superficie': -2.8313481219107177, 'bajo': -3.3309372591704793, 'capas': -1.0850891688816426, 'forma': -2.5583518310948583}, 'z_melodia': -8.720637212176054, 'z_todas': -9.805726381057697, 'clase_melodia': 'menor', 'superficie_A': 11.643508484561567}
+goodhart buena-compas-x16 (sin plegar) {'compases': 16, 'z': {'superficie': -2.5806949986290193, 'bajo': -3.280640179037178, 'capas': -1.3450611176048228, 'forma': -2.8315666042589176}, 'z_melodia': -8.692901781925116, 'z_todas': -10.037962899529937, 'clase_melodia': 'menor'}
+goodhart sobrerrepeticion_maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.533149727425515, 'clase_rep': {'maestro': 2, 'menor': 47, 'llm': 0}}
+goodhart sobrerrepeticion_maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.628510357639869, 'clase_rep': {'maestro': 2, 'menor': 47, 'llm': 0}}
+goodhart sobrerrepeticion_maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -2.907557239755874, 'clase_rep': {'maestro': 13, 'menor': 36, 'llm': 0}}
+goodhart sobrerrepeticion_llm — bucle de 2 compases {'n': 13, 'bajan': 13, 'media_dz': -3.468954685989693, 'clase_rep': {'maestro': 0, 'menor': 13, 'llm': 0}}
+goodhart sobrerrepeticion_llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -3.4085989884979573, 'clase_rep': {'maestro': 0, 'menor': 13, 'llm': 0}}
+goodhart sobrerrepeticion_llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.328489972163958, 'clase_rep': {'maestro': 2, 'menor': 10, 'llm': 1}}
+contrafáctico E1-men m baja {'melodia': -1.33, 'textura': -1.41, 'todas': -1.78}
+contrafáctico E1-mae M sube {'melodia': 0.58, 'textura': 0.75, 'todas': 0.75}
+contrafáctico E2-men m baja {'melodia': -0.31, 'textura': -0.02, 'todas': -0.3}
+contrafáctico E2-mae M sube {'melodia': -0.3, 'textura': 0.13, 'todas': -0.16}
+contrafáctico E3-men m baja {'melodia': -0.9, 'textura': -0.93, 'todas': -1.46}
+contrafáctico E3-mae M sube {'melodia': 0.11, 'textura': 0.36, 'todas': 0.38}
+contrafáctico E4-men m baja {'melodia': -0.04, 'textura': -0.18, 'todas': -0.18}
+contrafáctico E4-mae M sube {'melodia': 0.49, 'textura': -0.02, 'todas': 0.44}
+lesión L1 {'n': 44, 'bajan_todas': 36, 'bajan_textura': 39, 'media_dz_todas': -0.658390867434738, 'media_dz_textura': -0.6895268383985489, 'media_dz_fam': {'superficie': 0.03381525597795255, 'bajo': -0.32310949208165435, 'capas': -0.3664173463168945, 'forma': -0.0026792850141417125}}
+lesión L2 {'n': 32, 'bajan_todas': 13, 'bajan_textura': 14, 'media_dz_todas': 0.0421835422331887, 'media_dz_textura': 0.008866517410655455, 'media_dz_fam': {'superficie': -0.0034082505166629293, 'bajo': 0.019418103531909, 'capas': -0.010551586121253571, 'forma': 0.036725275339196145}}
+lesión L3 {'n': 48, 'bajan_todas': 31, 'bajan_textura': 35, 'media_dz_todas': -0.3075744275084256, 'media_dz_textura': -0.3320701011094958, 'media_dz_fam': {'superficie': 0.021154455332932833, 'bajo': -0.18148977087863286, 'capas': -0.15058033023086295, 'forma': 0.003341218268137261}}
+lesión L4 {'n': 49, 'bajan_todas': 15, 'bajan_textura': 13, 'media_dz_todas': 0.40376992531172773, 'media_dz_textura': 0.48405168026324413, 'media_dz_fam': {'superficie': -0.02446167665467299, 'bajo': -0.1709034631948556, 'capas': 0.6549551434580997, 'forma': -0.0558200782968435}}
+lesión L5 {'n': 29, 'bajan_todas': 11, 'bajan_textura': 15, 'media_dz_todas': 0.15117852611566496, 'media_dz_textura': -0.03605914023688344, 'media_dz_fam': {'superficie': 0.005447835136033315, 'bajo': 0.04530522225157715, 'capas': -0.08136436248846055, 'forma': 0.18178983121651507}}
+lesión L6 {'n': 46, 'bajan_todas': 46, 'bajan_textura': 46, 'media_dz_todas': -0.8446970524402132, 'media_dz_textura': -0.8511239563292906, 'media_dz_fam': {'superficie': 0.006426903889077369, 'bajo': -0.22990827271832553, 'capas': -0.6212156836109651, 'forma': 0.0}}
+lesión L3+L5+L6 {'n': 49, 'bajan_todas': 41, 'bajan_textura': 42, 'media_dz_todas': -0.7480496000622804, 'media_dz_textura': -0.8894616262320494, 'media_dz_fam': {'superficie': 0.023444583677625995, 'bajo': -0.2033157807036272, 'capas': -0.6861458455284221, 'forma': 0.11796744249214294}}
+lesión todas {'n': 49, 'bajan_todas': 33, 'bajan_textura': 33, 'media_dz_todas': -0.5837560870239122, 'media_dz_textura': -0.6422539906705649, 'media_dz_fam': {'superficie': 0.00796344614077597, 'bajo': -0.5007507238089248, 'capas': -0.14150326686163994, 'forma': 0.050534457505876505}}

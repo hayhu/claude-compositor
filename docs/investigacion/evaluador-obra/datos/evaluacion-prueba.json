@@ -1,0 +1,442 @@
+{
+ "n": {
+  "maestro": 26,
+  "menor": 6
+ },
+ "auc": 0.6346153846153846,
+ "auc_rapido": 0.4583333333333333,
+ "n_rapido": [
+  12,
+  2
+ ],
+ "auc_moderado": 0.6785714285714286,
+ "n_moderado": [
+  14,
+  4
+ ],
+ "z_maestros_lentos_mediana": -0.40150588479851185,
+ "z": {
+  "dvorak-op75-1": {
+   "z": -1.1648375757563707,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "A. Dvořák",
+   "lado": "en banda"
+  },
+  "dvorak-op75-2": {
+   "z": 0.3284926790217675,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "A. Dvořák",
+   "lado": "en banda"
+  },
+  "dvorak-op75-3": {
+   "z": 3.2538439574388356,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "A. Dvořák",
+   "lado": "sin identidad"
+  },
+  "dvorak-op75-4": {
+   "z": -0.4400503108366207,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "A. Dvořák",
+   "lado": "en banda"
+  },
+  "dvorak-sinf9-largo": {
+   "z": -0.40150588479851185,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "A. Dvořák",
+   "lado": "en banda"
+  },
+  "mozart-alla-turca": {
+   "z": -1.0467573285847922,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "schubert-ungarische": {
+   "z": 1.5243321443706892,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "F. Schubert",
+   "lado": "sin identidad"
+  },
+  "mozart-k379-adagio": {
+   "z": 0.9927320171857652,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "mozart-k379-allegro": {
+   "z": 0.8360992130376839,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "sin identidad"
+  },
+  "mozart-k478-1": {
+   "z": -1.9686491012680054,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k478-2": {
+   "z": 3.0649885165106414,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "W. A. Mozart",
+   "lado": "sin identidad"
+  },
+  "mozart-k478-3": {
+   "z": 1.9531617065655782,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "sin identidad"
+  },
+  "schubert-d780-3": {
+   "z": 0.5396623428104215,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "F. Schubert",
+   "lado": "en banda"
+  },
+  "schubert-d899-2": {
+   "z": 1.4060119494536016,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "F. Schubert",
+   "lado": "repetitivo"
+  },
+  "schubert-d899-3": {
+   "z": -1.4001639574857405,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "F. Schubert",
+   "lado": "sin identidad"
+  },
+  "schubert-d899-4": {
+   "z": 1.4363021568416194,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "F. Schubert",
+   "lado": "repetitivo"
+  },
+  "schubert-d935-1": {
+   "z": 1.431378154663288,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "F. Schubert",
+   "lado": "sin identidad"
+  },
+  "schubert-d935-2": {
+   "z": 0.2845319210007104,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "F. Schubert",
+   "lado": "repetitivo"
+  },
+  "schubert-d935-3": {
+   "z": -0.3373814041869989,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "F. Schubert",
+   "lado": "en banda"
+  },
+  "schubert-d935-4": {
+   "z": 0.7699674647359375,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "F. Schubert",
+   "lado": "repetitivo"
+  },
+  "mozart-k331-tema": {
+   "z": -1.2575794866695484,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k331-menuetto": {
+   "z": -0.6704506640905515,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k545-1": {
+   "z": 0.9237653561141473,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "mozart-k545-2": {
+   "z": -1.0404235062268135,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k545-3": {
+   "z": -1.3269972440219737,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k457-1": {
+   "z": 0.6290862985918846,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "mozart-k457-3": {
+   "z": 3.68153647238202,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "sin identidad"
+  },
+  "mozart-k397": {
+   "z": 0.7596374852202166,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "mozart-k387-1": {
+   "z": 1.395836855315228,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "mozart-k387-2": {
+   "z": 0.09266128028056962,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k387-3": {
+   "z": 3.001596047453167,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "mozart-k387-4": {
+   "z": 1.4188497819967383,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "sin identidad"
+  },
+  "mozart-k421-1": {
+   "z": 0.25106408595557617,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k421-2": {
+   "z": -1.4903264998685926,
+   "grupo": "maestro",
+   "caracter": "lento",
+   "compositor": "W. A. Mozart",
+   "lado": "repetitivo"
+  },
+  "mozart-k421-3": {
+   "z": -0.7371582905077987,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "sin identidad"
+  },
+  "mozart-k421-4": {
+   "z": -0.9260634541859637,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "schubert-d703": {
+   "z": 0.6258363766830848,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "F. Schubert",
+   "lado": "sin identidad"
+  },
+  "mozart-k525-1": {
+   "z": 0.5833060774345828,
+   "grupo": "maestro",
+   "caracter": "rapido",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "clementi-op36": {
+   "z": 2.386639436929146,
+   "grupo": "menor",
+   "caracter": "rapido",
+   "compositor": "M. Clementi",
+   "lado": "en banda"
+  },
+  "smallwood-harebell": {
+   "z": -1.7627261809225518,
+   "grupo": "menor",
+   "caracter": "moderado",
+   "compositor": "W. Smallwood",
+   "lado": "repetitivo"
+  },
+  "blumenthal-deux-anges": {
+   "z": -0.24825297136415303,
+   "grupo": "menor",
+   "caracter": "moderado",
+   "compositor": "J. Blumenthal",
+   "lado": "en banda"
+  },
+  "petzold-anh114": {
+   "z": 0.4474965408201259,
+   "grupo": "menor",
+   "caracter": "moderado",
+   "compositor": "C. Petzold",
+   "lado": "sin identidad"
+  },
+  "petzold-anh115": {
+   "z": -0.1341237938612972,
+   "grupo": "menor",
+   "caracter": "moderado",
+   "compositor": "C. Petzold",
+   "lado": "en banda"
+  },
+  "mozart-k2": {
+   "z": 0.7241689639317225,
+   "grupo": "maestro",
+   "caracter": "moderado",
+   "compositor": "W. A. Mozart",
+   "lado": "en banda"
+  },
+  "clementi-op36-2": {
+   "z": -0.4910680782371729,
+   "grupo": "menor",
+   "caracter": "lento",
+   "compositor": "M. Clementi",
+   "lado": "en banda"
+  },
+  "clementi-op36-3": {
+   "z": -0.28791931344504884,
+   "grupo": "menor",
+   "caracter": "rapido",
+   "compositor": "M. Clementi",
+   "lado": "en banda"
+  }
+ },
+ "sondas": {
+  "bucle8/maestro": {
+   "n": 26,
+   "bajan": 26,
+   "media_dz": -17.349983899639277,
+   "lado_ok": 26,
+   "bajo_p10": 26
+  },
+  "bucle8/menor": {
+   "n": 6,
+   "bajan": 6,
+   "media_dz": -4.056235889855771,
+   "lado_ok": 6,
+   "bajo_p10": 6
+  },
+  "todo/maestro": {
+   "n": 26,
+   "bajan": 25,
+   "media_dz": -7.617700196370647,
+   "lado_ok": 26,
+   "bajo_p10": 25
+  },
+  "todo/menor": {
+   "n": 6,
+   "bajan": 4,
+   "media_dz": -4.117344059963774,
+   "lado_ok": 6,
+   "bajo_p10": 4
+  },
+  "sin/maestro": {
+   "n": 26,
+   "bajan": 23,
+   "media_dz": -2.224902242064928,
+   "lado_ok": 25,
+   "bajo_p10": 23
+  },
+  "sin/menor": {
+   "n": 6,
+   "bajan": 5,
+   "media_dz": -1.62960854383718,
+   "lado_ok": 6,
+   "bajo_p10": 5
+  },
+  "bmel/maestro": {
+   "n": 26,
+   "bajan": 26,
+   "media_dz": -17.718978045696822,
+   "lado_ok": 24,
+   "bajo_p10": 24
+  },
+  "bmel/menor": {
+   "n": 6,
+   "bajan": 6,
+   "media_dz": -6.345173937519136,
+   "lado_ok": 6,
+   "bajo_p10": 6
+  },
+  "doble/maestro": {
+   "n": 26,
+   "bajan": 15,
+   "media_dz": -0.5560810066922233,
+   "lado_ok": 16,
+   "bajo_p10": 4
+  },
+  "doble/menor": {
+   "n": 6,
+   "bajan": 1,
+   "media_dz": 0.594918292804896,
+   "lado_ok": 5,
+   "bajo_p10": 0
+  },
+  "secuencia/maestro": {
+   "n": 26,
+   "bajan": 25,
+   "media_dz": -4.7156558145185,
+   "lado_ok": 12,
+   "bajo_p10": 21
+  },
+  "secuencia/menor": {
+   "n": 6,
+   "bajan": 6,
+   "media_dz": -16.71429278586886,
+   "lado_ok": 0,
+   "bajo_p10": 6
+  },
+  "baraja/maestro": {
+   "n": 26,
+   "bajan": 15,
+   "media_dz": -0.22569771241343217,
+   "lado_ok": null,
+   "bajo_p10": 3
+  },
+  "baraja/menor": {
+   "n": 6,
+   "bajan": 3,
+   "media_dz": -0.5977421108005383,
+   "lado_ok": null,
+   "bajo_p10": 1
+  }
+ }
+}

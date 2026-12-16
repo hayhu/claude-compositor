@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 5
+Por qué: B tiene un tema de siciliana con perfil propio (c. 2-5: arpegio que sube, la nota con puntillo Bb-A-G-A y la caída a D). El tema vuelve literal tres veces (c. 2-9, 34-41, 70-76) y el piano es un socio de verdad: toma el tema en octavas (c. 10-11) y canta el episodio en Mi bemol (c. 44-53) sobre el pedal grave del violonchelo, con color modal (Cb, c. 46 y 57-61). A está bien construida y su clímax se prepara con cuidado (subida de c. 31-44 hasta el F#5 en ff), pero su tema (c. 3-10) es una escalera de grados genérica sobre un piano en «oom-pah» (c. 1-10) y acordes placados. Además, el tema nunca vuelve entero: c. 55 arranca con la cabeza y se desvía enseguida. B también ordena mejor los contrastes: el motivo dramático f/p (c. 26-32, 62-68), con su bajo cromático (c. 18-25) y su vuelta a casa, frente a una A donde el material se renueva sin parar.
+Qué la decide: el tema de B es memorable y vuelve igual, con el piano como socio; el de A es genérico y no regresa.
+¿Reconoces alguna?: B (parece la Sicilienne op. 78 de Fauré, en sol menor); A, ninguna.

@@ -1,0 +1,11 @@
+{
+ "id": "chopin-op9-2",
+ "caracter": "pieza breve para piano solo, movimiento lento",
+ "compases_cambiados": [
+  "31",
+  "32",
+  "33"
+ ],
+ "cambios": "Cambios: c. 31: la línea en octavas desciende ahora por grados conjuntos (Cb–Bb–Bbb–Ab–G–F–Eb–D–C) y elimina el salto incoherente a [Eb6 Eb7]. La mano izquierda pasa a una sola voz con B°7 (Ab en lugar de G, para evitar el choque de novena menor con el Ab de la melodía) y A°7 con nota común. El resultado es una relajación limpia tras el clímax del c. 30. c. 32: sustituye el cúmulo de notas ilegible y la polifonía caótica de voces por una cadencia perfecta clara Eb6/4 → Bb7 → Eb. La melodía cierra con el giro característico de la pieza (Eb–D–Eb) y el bajo y el acompañamiento retoman el patrón de corcheas del movimiento. c. 33: el acorde final, antes con voces descuadradas y un registro confuso (G3 en la m.d. por debajo de la m.i.), es ahora una tónica de Mi bemol que se abre hacia el agudo sobre el patrón de acompañamiento y se apaga sobre una octava grave Eb1–Eb2 en ppp.",
+ "intento": 1
+}

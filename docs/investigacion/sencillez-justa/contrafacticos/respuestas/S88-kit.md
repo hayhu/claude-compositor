@@ -1,0 +1,4 @@
+Mejor: A
+Confianza: 3
+Por qué: Las dos son idénticas salvo el último tiempo del c. 6, donde B cambia el C4 tenido del bajo por un F#4 (dominante de la dominante sobre el D5–C5 de la mano derecha). Ese cromatismo no convence: el F#4 sube a G4 en el c. 7, pero ahí el G4 es la cabeza de un arpegio de tónica que baja (G4–E4–C4), así que la dominante secundaria se resuelve en un acorde de do y no en un sol verdadero, y además adelanta el color de la semicadencia que el c. 8 debe estrenar. En A, la línea del bajo es diatónica y en notas tenidas (F4–E4–D4–C4 en los c. 3–6), que deja hablar a la melodía y guarda el impulso hacia la dominante para los c. 7–8, igual que en la segunda frase (c. 13–16).
+¿Reconoces alguna?: A (el Minueto en sol mayor del Cuaderno de Ana Magdalena Bach, BWV Anh. 114, atribuido a Petzold, transportado a do mayor); B es la misma pieza con el c. 6 alterado.

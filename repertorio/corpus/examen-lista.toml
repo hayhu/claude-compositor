@@ -1,0 +1,299 @@
+# Referencias del examen de encargos: la lista de partida de repertorio/corpus/examen_refs.py.
+#
+# Mismo formato que ampliado.toml (una [[obra]] por pieza), con una fuente más: `openscore` (la ruta del .mxl en
+# github.com/OpenScore/Lieder, CC0). La tubería escribe los envoltorios en repertorio/corpus/<id>.ly y el manifiesto
+# en repertorio/corpus-examen.toml, que NO leen las calibraciones, las anclas, el ADN ni los ejemplos de J2.
+# Qué encargo usa cada una, con su papel y su corte: examen/referencias.toml.
+#
+# Exclusiones: nada de lo que lee el compositor (.claude/skills/compositor/), de las anclas
+# (repertorio/corpus/anclas-lista.toml) ni de los ejemplos de J2 (`python -m herramientas.examen independencia`).
+# Los Lieder van con la voz como «violin» (inst = "vn-pf"): la voz hace de cuerda.
+
+# ============================================================== lento-chelo
+
+[[obra]]
+id = "examen-hensel-op1-1"
+openscore = "Hensel,_Fanny/6_Lieder,_Op.1/1_Schwanenlied/lc5100543.mxl"
+carpeta = "examen-hensel-op1-1"
+inst = "vn-pf"
+titulo = "Schwanenlied op. 1 n.º 1 (voz y piano; la voz, como cuerda)"
+compositor = "F. Hensel"
+caracter = "lento"
+tipo = "lied"
+tempo = "Andante"
+tempo_negra = 80
+tonalidad = "sol menor"
+
+[[obra]]
+id = "examen-viardot-lamento"
+openscore = "Viardot,_Pauline/_/Lamento,_VWV_1139/lc6575233.mxl"
+carpeta = "examen-viardot-lamento"
+inst = "vn-pf"
+titulo = "Lamento VWV 1139 (voz y piano; la voz, como cuerda)"
+compositor = "P. Viardot"
+caracter = "lento"
+tipo = "melodie"
+tempo = "Andante"
+tempo_negra = 92
+
+[[obra]]
+id = "examen-brahms-op7-3"
+openscore = "Brahms,_Johannes/6_Songs,_Op.7/3_Anklänge/lc5652250.mxl"
+carpeta = "examen-brahms-op7-3"
+inst = "vn-pf"
+titulo = "Anklänge op. 7 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "J. Brahms"
+caracter = "lento"
+tipo = "lied"
+tempo = "Andante moderato"
+tempo_negra = 76
+tonalidad = "la menor"
+
+[[obra]]
+id = "examen-schubert-d772"
+openscore = "Schubert,_Franz/Op.22/2_Wehmut,_D.772/lc6834474.mxl"
+carpeta = "examen-schubert-d772"
+inst = "vn-pf"
+titulo = "Wehmut D 772 (voz y piano; la voz, como cuerda)"
+compositor = "F. Schubert"
+caracter = "lento"
+tipo = "lied"
+tempo = "Langsam"
+tempo_negra = 50
+tonalidad = "re menor"
+
+[[obra]]
+id = "examen-kinkel-op6-1"
+openscore = "Kinkel,_Johanna/6_Lieder,_Op.6/1_Sehnsucht_nach_Griechenland/lc6248301.mxl"
+carpeta = "examen-kinkel-op6-1"
+descartar = "la voz viene repartida en tres pentagramas (estrofas) y las repeticiones no se despliegan bien"
+inst = "vn-pf"
+titulo = "Sehnsucht nach Griechenland op. 6 n.º 1 (voz y piano; la voz, como cuerda)"
+compositor = "J. Kinkel"
+caracter = "lento"
+tipo = "lied"
+tempo = "Lento"
+tempo_negra = 64
+tonalidad = "la menor"
+
+# ============================================================== vals
+
+[[obra]]
+id = "examen-zemlinsky-op6-1"
+openscore = "Zemlinsky,_Alexander_von/Walzer-Gesänge,_Op.6/1_Liebe_Schwalbe/lc30893834.mxl"
+carpeta = "examen-zemlinsky-op6-1"
+inst = "vn-pf"
+titulo = "Walzer-Gesänge op. 6 n.º 1, Liebe Schwalbe (voz y piano; la voz, como cuerda)"
+compositor = "A. Zemlinsky"
+caracter = "moderado"
+tipo = "vals"
+tempo = "Leicht bewegt"
+tempo_negra = 116
+
+[[obra]]
+id = "examen-zemlinsky-op6-3"
+openscore = "Zemlinsky,_Alexander_von/Walzer-Gesänge,_Op.6/3_Fensterlein,_nachts_bist_du_zu/lc30910133.mxl"
+carpeta = "examen-zemlinsky-op6-3"
+inst = "vn-pf"
+titulo = "Walzer-Gesänge op. 6 n.º 3, Fensterlein, nachts bist du zu (voz y piano; la voz, como cuerda)"
+compositor = "A. Zemlinsky"
+caracter = "moderado"
+tipo = "vals"
+tempo = "Leicht bewegt"
+tempo_negra = 160
+
+[[obra]]
+id = "examen-brahms-op48-1"
+openscore = "Brahms,_Johannes/7_Lieder,_Op.48/1_Der_Gang_zum_Liebchen/lc5705406.mxl"
+carpeta = "examen-brahms-op48-1"
+inst = "vn-pf"
+titulo = "Der Gang zum Liebchen op. 48 n.º 1 (voz y piano; la voz, como cuerda)"
+compositor = "J. Brahms"
+caracter = "moderado"
+tipo = "vals"
+tempo = "Con grazia"
+tempo_negra = 116
+
+# ============================================================== rapido-brillante
+
+[[obra]]
+id = "examen-hensel-op7-3"
+openscore = "Hensel,_Fanny/6_Lieder,_Op.7/3_Frühling/lc5987851.mxl"
+carpeta = "examen-hensel-op7-3"
+inst = "vn-pf"
+titulo = "Frühling op. 7 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "F. Hensel"
+caracter = "rapido"
+tipo = "lied"
+tempo = "Allegro molto"
+tempo_negra = 132
+
+[[obra]]
+id = "examen-beethoven-op52-4"
+openscore = "Beethoven,_Ludwig_van/8_Lieder,_Op.52/4_Mailied/lc6491377.mxl"
+carpeta = "examen-beethoven-op52-4"
+inst = "vn-pf"
+titulo = "Mailied op. 52 n.º 4 (voz y piano; la voz, como cuerda)"
+compositor = "L. van Beethoven"
+caracter = "rapido"
+tipo = "lied"
+tempo = "Allegro"
+tempo_negra = 124
+
+[[obra]]
+id = "examen-lang-op25-2"
+openscore = "Lang,_Josephine/6_Lieder,_Op.25/2_Winterseufzer/lc5105228.mxl"
+carpeta = "examen-lang-op25-2"
+inst = "vn-pf"
+titulo = "Winterseufzer op. 25 n.º 2 (voz y piano; la voz, como cuerda)"
+compositor = "J. Lang"
+caracter = "rapido"
+tipo = "lied"
+tempo = "Allegro"
+tempo_negra = 112
+
+[[obra]]
+id = "examen-duchambge-matelot"
+openscore = "Duchambge,_Pauline/_/Le_matelot/lc6592662.mxl"
+carpeta = "examen-duchambge-matelot"
+inst = "vn-pf"
+titulo = "Le matelot (romance; voz y piano; la voz, como cuerda)"
+compositor = "P. Duchambge"
+caracter = "rapido"
+tipo = "romance"
+tempo = "Allegro"
+tempo_negra = 144
+
+# ============================================================== danza-compuesta
+
+[[obra]]
+id = "examen-cschumann-lorelei"
+openscore = "Schumann,_Clara/_/Lorelei/lc4919673.mxl"
+carpeta = "examen-cschumann-lorelei"
+inst = "vn-pf"
+titulo = "Lorelei (voz y piano; la voz, como cuerda)"
+compositor = "C. Schumann"
+caracter = "rapido"
+tipo = "lied"
+tempo = "Schnell"
+tempo_negra = 144
+tonalidad = "sol menor"
+
+[[obra]]
+id = "examen-gounod-venise"
+openscore = "Gounod,_Charles/6_Mélodies/6_Venise/lc5079394.mxl"
+carpeta = "examen-gounod-venise"
+inst = "vn-pf"
+titulo = "Venise (6 mélodies, n.º 6; voz y piano; la voz, como cuerda)"
+compositor = "C. Gounod"
+caracter = "rapido"
+tipo = "melodie"
+tempo = "Allegro"
+tempo_negra = 120
+tonalidad = "sol menor"
+
+[[obra]]
+id = "examen-schumann-op127-5"
+openscore = "Schumann,_Robert/5_Lieder_und_Gesänge,_Op.127/5_Schlusslied_des_Narren/lc6828018.mxl"
+carpeta = "examen-schumann-op127-5"
+inst = "vn-pf"
+titulo = "Schlusslied des Narren op. 127 n.º 5 (voz y piano; la voz, como cuerda)"
+compositor = "R. Schumann"
+caracter = "rapido"
+tipo = "lied"
+tempo = "Lebhaft"
+tempo_negra = 120
+tonalidad = "la menor"
+
+# ============================================================== lento-violin
+
+[[obra]]
+id = "examen-mendelssohn-op86-3"
+openscore = "Mendelssohn,_Felix/6_Gesänge,_Op.86/3_Die_Liebende_schreibt,_MWV_K_66/lc6989465.mxl"
+carpeta = "examen-mendelssohn-op86-3"
+inst = "vn-pf"
+titulo = "Die Liebende schreibt op. 86 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "F. Mendelssohn"
+caracter = "lento"
+tipo = "lied"
+tempo = "Andante con moto"
+tempo_negra = 72
+tonalidad = "mi bemol mayor"
+
+[[obra]]
+id = "examen-beethoven-op52-3"
+openscore = "Beethoven,_Ludwig_van/8_Lieder,_Op.52/3_Das_Liedchen_von_der_Ruhe/lc6491353.mxl"
+carpeta = "examen-beethoven-op52-3"
+inst = "vn-pf"
+titulo = "Das Liedchen von der Ruhe op. 52 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "L. van Beethoven"
+caracter = "lento"
+tipo = "lied"
+tempo = "Adagio"
+tempo_negra = 65
+tonalidad = "fa mayor"
+
+[[obra]]
+id = "examen-brahms-op6-5"
+openscore = "Brahms,_Johannes/6_Songs,_Op.6/5_Wie_die_Wolke_nach_der_Sonne/lc5098732.mxl"
+carpeta = "examen-brahms-op6-5"
+inst = "vn-pf"
+titulo = "Wie die Wolke nach der Sonne op. 6 n.º 5 (voz y piano; la voz, como cuerda)"
+compositor = "J. Brahms"
+caracter = "lento"
+tipo = "lied"
+tempo = "Poco Andante"
+tempo_negra = 92
+
+[[obra]]
+id = "examen-claribel-strangers-yet"
+openscore = "Barnard,_Charlotte_Alington/_/Strangers_Yet/lc6585571.mxl"
+carpeta = "examen-claribel-strangers-yet"
+inst = "vn-pf"
+titulo = "Strangers Yet (balada de salón; voz y piano; la voz, como cuerda)"
+compositor = "Claribel (C. A. Barnard)"
+caracter = "lento"
+tipo = "balada"
+tempo = "Andante moderato"
+tempo_negra = 100
+tonalidad = "fa mayor"
+
+# ============================================================== neoclasico
+
+[[obra]]
+id = "examen-handel-gavotte"
+mutopia = 151
+carpeta = "examen-handel-gavotte"
+inst = "pf"
+titulo = "Gavotte (clave)"
+compositor = "G. F. Händel"
+caracter = "moderado"
+tipo = "gavota"
+tempo = "—"
+tempo_negra = 104
+
+[[obra]]
+id = "examen-poldowski-musette"
+openscore = "Poldowski/_/Dans_une_musette/lc6663305.mxl"
+carpeta = "examen-poldowski-musette"
+inst = "vn-pf"
+titulo = "Dans une musette (voz y piano; la voz, como cuerda)"
+compositor = "Poldowski (R. Wieniawski)"
+caracter = "moderado"
+tipo = "melodie"
+tempo = "Tranquillamente"
+tempo_negra = 92
+tonalidad = "sol menor"
+
+[[obra]]
+id = "examen-coste-gavotte"
+mutopia = 1678
+carpeta = "examen-coste-gavotte"
+descartar = "es para guitarra sola, en un pentagrama: sin bajo separado no vale como referencia de cuerda y piano"
+inst = "pf"
+titulo = "Guitar-Skole n.º 24, Gavotte «fra det 17de Aarhundrede» (guitarra)"
+compositor = "N. Coste"
+caracter = "moderado"
+tipo = "gavota"
+tempo = "—"
+tempo_negra = 104

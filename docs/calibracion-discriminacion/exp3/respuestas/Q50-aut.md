@@ -1,0 +1,5 @@
+Original: A
+Confianza: 3
+Por qué: En A, c. 9-12, la anacrusa punteada del violín (E4-D4 → C4) responde en imitación, a un tiempo de distancia, a las octavas punteadas del bajo (D-C-B), y el salto de registro C4 → G#5-A5 en p (c. 10 y 12) es un eco de forte y piano muy clásico e idiosincrásico. La textura de A es económica y de sonatina: la mano derecha dobla el violín al unísono o en terceras (c. 1-2, 7-8), con ornamentación en semicorcheas que varía la repetición (c. 3-4 y 6) y un bajo en registro medio. B, en cambio, convierte los mismos compases en arpegios ascendentes del violín (c. 9-10: G#5-B5-E6-C6-A5; c. 13-14: C5-E5-G5-E5), lleva el bajo a G1/A1 y sube el piano por encima del violín (c. 15, [A5 C6]): suena a una relectura romántica del plan.
+Qué la delata: la melodía de B hecha de arpegios del acorde, con reguladores y acentos «de manual» en cada cadencia; A tiene las rarezas de un original (imitación del bajo, eco de registro, la p del piano en t. 1¼ del c. 16).
+¿Reconoces alguna?: ninguna (parece una sonatina clásica para violín y piano en sol mayor, pero no la identifico)

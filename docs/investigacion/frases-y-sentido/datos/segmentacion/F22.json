@@ -1,0 +1,18 @@
+{"fragmento": "F22", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 3, "tiempo": 1, "nivel": "inciso", "razones": ["nota_larga", "cambio_material"], "confianza": 2,
+   "explicacion": "Tras la caída en octavas desde B5 y la nota larga [F#4 D#5], empieza el tramo en acordes con sf y notas repetidas."},
+  {"compas": 4, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 1,
+   "explicacion": "El mismo diseño de c. 3 (acorde de blanca, blanca, dos negras), un grado más arriba, en mi menor."},
+  {"compas": 7, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "respiracion"], "confianza": 3,
+   "explicacion": "Cadencia en mi mayor (c. 6) con silencio; empieza otra frase, en terceras agudas, sobre mi7."},
+  {"compas": 8, "tiempo": 4, "nivel": "inciso", "razones": ["nota_larga"], "confianza": 1,
+   "explicacion": "Tras la nota larga [C#5 E5], la tercera [D5 F5] inicia la subida cromática y escalonada hasta [A5 C6]."},
+  {"compas": 11, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "respiracion", "cambio_material"], "confianza": 3,
+   "explicacion": "Llegada a [G#5 B5] con silencio de dos tiempos; nueva frase en p, con tresillos de notas repetidas."},
+  {"compas": 13, "tiempo": 1, "nivel": "inciso", "razones": ["respiracion"], "confianza": 2,
+   "explicacion": "Tras el acorde de la mayor y el silencio de c. 12, la segunda mitad de la frase, con la menor y D#5, va al reposo en mi mayor."},
+  {"compas": 15, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "respiracion"], "confianza": 2,
+   "explicacion": "Cadencia en mi mayor con silencio (c. 14); queda un cierre pp de dominante a tónica."}
+ ],
+ "comentario": "Final de una pieza en mi menor que termina en mi mayor (4/4, acompañamiento en tresillos): una frase en ff que cae en octavas y avanza por acordes en secuencia, una frase en terceras que sube hasta el agudo, una frase en p partida en dos por silencios y un cierre pp. Podría ser el final del Nocturno en mi menor op. 72 n.º 1 de Chopin, sin certeza."}

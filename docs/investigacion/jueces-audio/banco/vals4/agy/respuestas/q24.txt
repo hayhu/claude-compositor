@@ -1,0 +1,62 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza de vals para violín y piano (~2:38) con arquitectura clara: intro de piano solo en modo menor (0:00-0:05); sección A (0:05-0:30) con el tema principal melancólico en el violín articulado en dos frases, la segunda ascendiendo a una cima intermedia (~0:23-0:27); variación en pizzicato (0:30-0:42); puente dramático con arco en registro agudo y nota tenida (0:42-0:50); sección B contrastante, más amplia y lírica en nueva tonalidad (0:51-1:18); retransición de tensión sostenida (1:18-1:25); regreso A' (1:25-1:48), que retoma el tema y al final gira al modo mayor para abrir una expansión luminosa/sección C (1:48-2:12); codeta rítmica (2:12-2:24) y cierre que cita textualmente la intro del piano (2:24-2:29) más una larga nota aguda final del violín (2:29-2:38). La melodía principal tiene un motivo oscilante con inflexiones cromáticas muy reconocibles y alcanza su verdadera cima al transformarse en mayor hacia 2:02-2:08. El bajo se mueve con dirección armónica clara (incluyendo un descenso cromático/escalístico muy definido en 2:12-2:24) y el acompañamiento cambia entre secciones: acordes secos de vals (bajo + dos acordes) en A (0:05-0:30), acompañamiento ligero/staccato en el pizzicato (0:30-0:42), arpegios fluidos en B (0:51-1:18), retorno a acordes de vals en A' (1:25-1:48) y acordes más amplios y resonantes en el clímax mayor (1:48-2:12). Ese cambio de textura refuerza el contraste real de tonalidad, registro y carácter entre secciones. El clímax (2:02-2:08) está bien preparado por la retransición tensa (1:18-1:25), el regreso A' y el empuje en dos arcos tras el cambio a mayor (1:48). En producción, la mezcla es limpia y equilibrada, pero el violín suena claramente sintético/sampleado (vibrato constante y articulación uniforme) sobre un piano digital correcto con reverberación moderada.",
+    "B": "Es la misma composición que A —idéntica melodía de violín, forma, armonía, dirección del bajo y plan tonal, con la misma intro (0:00-0:05), variación en pizzicato (0:30-0:42), puente agudo (0:42-0:50), sección B lírica (0:51-1:18), retransición (1:18-1:25), regreso A' (1:25-1:48), clímax en modo mayor con cima en 2:02-2:08 (1:48-2:12), codeta de bajo descendente (2:12-2:24) y retorno de la intro más nota final sostenida (2:24-2:38)— y prácticamente la misma producción (mismos instrumentos virtuales, sala y balance). La diferencia compositiva está en la escritura del acompañamiento de piano: desde la entrada del tema principal (0:05-0:30), en el regreso A' (1:25-1:48) y en la expansión climática en mayor (1:48-2:12), B sustituye los acordes rítmicos de vals de A por arpegios continuos de corcheas, manteniendo los acordes secos solo en la intro (0:00-0:05), el pasaje pizzicato (0:30-0:42) y la codeta/cierre (2:12-2:29). Aunque los arpegios aportan mayor fluidez y densidad continua al piano, igualan la textura entre A, B, A' y el clímax, reduciendo el contraste textural al entrar en la sección B (0:51-1:18) y difuminando ligeramente la sensación de retorno rítmico en A' (1:25)."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "0:05-0:30 — En A el piano acompaña el tema principal con acordes secos de vals (bajo + acordes en tiempos 2 y 3); en B el piano toca arpegios continuos de corcheas sobre la misma armonía.",
+    "0:51-1:18 — Ambas versiones usan arpegios fluidos en la sección B lírica, por lo que en A se produce un contraste textural marcado respecto a la sección A, mientras que en B la textura arpegiada ya estaba presente.",
+    "1:25-1:48 — Al regresar el tema (A'), A vuelve a los acordes rítmicos de vals marcando claramente la recapitulación, mientras que B reanuda el acompañamiento arpegiado continuo.",
+    "1:48-2:12 — En la sección climática en modo mayor, A sostiene el violín con acordes de vals amplios y marcados, mientras que B mantiene los arpegios continuos en el piano."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 3,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "0:00-0:05 — Intro de piano en 3/4 en modo menor que reaparecerá como marco formal en 2:24-2:29.",
+      "0:05-0:30 — Tema principal cantabile en el violín sobre acompañamiento seco de acordes de vals, con segunda frase ascendente hasta ~0:23-0:27.",
+      "0:30-0:42 — Variación lúdica del tema en pizzicato que cambia por completo articulación y carácter.",
+      "0:42-0:50 — Puente con arco en registro agudo y nota tenida que prepara el cambio de sección.",
+      "0:51-1:18 — Sección B en nueva tonalidad donde el piano pasa de acordes de vals a arpegios fluidos, creando contraste real de textura y lirismo.",
+      "1:18-1:25 — Retransición de tensión sobre nota sostenida que prepara el regreso del tema.",
+      "1:25-1:48 — Regreso A' con vuelta a los acordes de vals y modulación final al modo mayor.",
+      "1:48-2:12 — Expansión luminosa en modo mayor que culmina en el clímax agudo hacia 2:02-2:08.",
+      "2:12-2:38 — Codeta rítmica sobre bajo descendente (2:12-2:24), cita literal de la intro (2:24-2:29) y nota aguda sostenida final."
+    ],
+    "B": [
+      "0:00-0:05 — Misma intro de piano que en A.",
+      "0:05-0:30 — Mismo tema principal en el violín, pero con acompañamiento de piano en arpegios continuos en lugar de acordes de vals.",
+      "0:30-0:42 — Misma variación en pizzicato con acompañamiento ligero y rítmico.",
+      "0:51-1:18 — Sección B lírica con arpegios fluidos; el contraste tonal y melódico se mantiene, pero el contraste textural con A es menor que en la grabación A.",
+      "1:25-1:48 — Regreso A' nuevamente sobre arpegios continuos de piano, suavizando la articulación rítmica de la vuelta.",
+      "1:48-2:12 — Mismo giro a modo mayor y cima melódica en 2:02-2:08, respaldados por arpegios constantes.",
+      "2:12-2:38 — Misma codeta con bajo descendente, regreso de la intro en 2:24-2:29 y nota final tenida en el violín."
+    ]
+  },
+  "produccion": {
+    "A": 3,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

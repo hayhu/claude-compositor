@@ -1,0 +1,75 @@
+# Lecturas de estilo: la lista de partida de repertorio/corpus/estilos.py (ficha de estilo neoclásico,
+# .claude/skills/compositor/references/estilos/neoclasico.md; informe en docs/investigacion/estilo-neoclasico.md).
+#
+# Mismo formato que ampliado.toml (una [[obra]] por movimiento). La tubería escribe los envoltorios en
+# repertorio/corpus/<id>.ly (con el prefijo `estilo-`) y el manifiesto en repertorio/corpus-estilos.toml, que
+# las calibraciones NO leen (no está en corpus.toml) ni son anclas del tema.
+#
+# Solo dominio público en España (autores muertos antes de 1946, o hace más de 80 años si murieron antes de 1987)
+# y licencias libres (dominio público, CC BY, CC BY-SA). Ninguna pieza de examen/referencias.toml.
+# `partitura` cuenta también las partituras solo-MIDI de la fuente (Reger: 1, 3, 5 y 6 son los cuatro movimientos).
+
+[[obra]]
+id = "estilo-reger-op42-3-2"
+mutopia = 1690
+carpeta = "estilo-reger-op42-3"
+fichero = "sonate3-lys/sonate3-lys/sonate3.ly"
+partitura = 3
+inst = "vn"
+titulo = "Sonata para violín solo op. 42 n.º 3, II. Andante semplice (Canon)"
+compositor = "M. Reger"
+caracter = "moderado"
+tipo = "canon"
+tempo = "Andante semplice"
+tempo_negra = 69
+
+[[obra]]
+id = "estilo-reger-op42-3-3"
+mutopia = 1690
+carpeta = "estilo-reger-op42-3"
+fichero = "sonate3-lys/sonate3-lys/sonate3.ly"
+partitura = 5
+inst = "vn"
+titulo = "Sonata para violín solo op. 42 n.º 3, III. Prestissimo (Gigue)"
+compositor = "M. Reger"
+caracter = "rapido"
+tipo = "giga"
+tempo = "Prestissimo"
+tempo_negra = 138
+
+[[obra]]
+id = "estilo-satie-gymnopedie-1"
+mutopia = 37
+carpeta = "estilo-satie-gymnopedie-1"
+inst = "pf"
+titulo = "Gymnopédie n.º 1"
+compositor = "E. Satie"
+caracter = "lento"
+tipo = "danza-antigua"
+tempo = "Lent et douloureux"
+tempo_negra = 72
+
+[[obra]]
+id = "estilo-satie-tyrolienne"
+mutopia = 2024
+carpeta = "estilo-satie-tyrolienne"
+inst = "pf"
+titulo = "Croquis et agaceries d'un gros bonhomme en bois, n.º 1, Tyrolienne turque"
+compositor = "E. Satie"
+caracter = "moderado"
+tipo = "parodia-clasica"
+tempo = "Lent / Allegretto"
+tempo_negra = 120
+
+[[obra]]
+id = "estilo-debussy-danseuses"
+mutopia = 2207
+carpeta = "estilo-debussy-preludes-1"
+fichero = "debussy-L117-prels-lys/debussy-L117-prels-lys/L117-prel-1/L117-prel-1-lys/L117-prel-1.ly"
+inst = "pf"
+titulo = "Préludes, libro I, n.º 1, Danseuses de Delphes"
+compositor = "C. Debussy"
+caracter = "lento"
+tipo = "danza-antigua"
+tempo = "Lent et grave"
+tempo_negra = 44

@@ -1,0 +1,59 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza para violín solista y piano de carácter melancólico y lírico (aire de danza lenta en modo menor). Forma: introducción de piano solo (00:00–00:08), sección A en violín con dos frases que se expanden (00:08–00:38), breve interludio de piano solo con acordes marcados (00:38–00:44), extensión/variación A' de mayor tensión (00:44–01:02), sección B contrastante más fluida (01:02–01:47) y regreso de A (01:47–02:02) en la tonalidad y acompañamiento originales, aunque más breve y con un cierre algo abrupto. Melodía principal: línea cantabile y expresiva en el violín construida con notas largas sostenidas y giros/saltos melancólicos; tiene una primera cima local hacia 00:34–00:36 y otra más aguda y tensa hacia 00:54–00:56. Bajo y acompañamiento: el bajo del piano se mueve con clara dirección armónica (especialmente audible en el descenso del puente 00:38–00:44 y en la progresión de B), y el acompañamiento cambia de verdad entre secciones: patrón rítmico marcado en A, acordes en bloque/staccato en 00:38–00:44 y figuración arpegiada fluida en B (01:02–01:46). Contraste entre secciones: real en textura, tonalidad, registro (pasaje más grave y recogido del violín en 01:16–01:25) y carácter rítmico. Clímax: se prepara progresivamente en la segunda mitad de B (01:29–01:46) mediante ascensos secuenciales sobre una armonía más apremiante, culminando en un giro escalístico ascendente (01:42–01:47) que desemboca en la reexposición del tema. Composición frente a producción: la escritura musical está bien articulada y respira, pero la producción suena claramente sintética/MIDI (violín nasal con vibrato uniforme y piano seco, mezcla plana con poca acústica natural).",
+    "B": "Pieza para piano solo en modo menor, de carácter agitado y pulso motor continuo (tipo estudio o preludio breve). Forma: estructura en bloques repetidos A–A–B–A–B sin introducción ni coda; sección A (00:00–00:15), repetición prácticamente literal de A (00:15–00:31), sección B secuencial (00:31–00:51), regreso literal de A sin cambios relevantes (00:51–01:07) y regreso literal de B (01:07–01:26), terminando de golpe en el mismo giro escalístico de enlace sin cierre conclusivo. Melodía principal: motivo ágil e inquieto en la mano derecha con saltos y figuración rápida rematada por un rasgo escalístico cadencial (00:12–00:15); no construye una gran cima global única, sino picos locales repetidos en cada ciclo y en las rápidas escalas agudas al final de B (00:48–00:51 y 01:24–01:26). Bajo y acompañamiento: en A el bajo se mueve con dirección armónica dentro de un arpegio constante en la mano izquierda; en B el acompañamiento cambia de patrón armónico hacia secuencias repetidas, pero mantiene casi la misma densidad y pulso motor incesante. Contraste entre secciones: limitado principalmente al color armónico y al diseño de las secuencias en B (00:31), ya que tempo, textura pianística, articulación y nivel dinámico apenas varían. Clímax: no hay una cima preparada y ganada a escala global; la pieza arranca ya en una meseta de alta energía y se mantiene pareja hasta cortarse al final de la segunda B. Composición frente a producción: el sonido de piano digital es más limpio y verosímil que el violín sintético de A (aunque mecánico y cuantizado), pero la composición resulta mucho más repetitiva y sin arco dramático."
+  },
+  "misma_musica": false,
+  "diferencias_oidas": [
+    "00:00 — Son dos obras completamente distintas: A es un dúo lírico de violín y piano en tempo moderado con introducción de piano, mientras B es una pieza rápida y motora para piano solo que entra de golpe con el tema",
+    "00:31 — En B aparece una sección secuencial que conserva el mismo pulso motor y textura, mientras en A el cambio de sección (01:02) transforma el acompañamiento de rítmico a arpegiado fluido y cambia el carácter y el registro",
+    "00:51 — En B el tema principal vuelve literalmente igual tras una escala rápida y luego repite B sin variación, mientras en A el regreso del tema (01:47) llega tras un desarrollo y preparación tensional más largos",
+    "01:26 vs 02:02 — B termina bruscamente en la escala de transición de su segunda sección B sin cierre resolutivo; A cierra de forma algo breve sobre la vuelta de A, tras una forma global más elaborada",
+    "00:00–final — En producción, A acusa timbres MIDI muy artificiales (especialmente el violín), mientras B ofrece un sonido de piano digital más homogéneo y limpio aunque rígido"
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 3,
+      "coherencia_formal": 2,
+      "contraste": 2,
+      "climax": 2,
+      "expresividad": 2,
+      "interes_sostenido": 2
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:08 — Introducción de piano solo que establece el pulso rítmico y la armonía menor antes de la entrada del violín",
+      "00:08–00:38 — Exposición del tema principal cantabile en el violín con dos frases crecientes y cima local en 00:34–00:36",
+      "00:38–00:44 — Interludio de piano con acordes marcados y bajo descendente con dirección clara",
+      "00:44–01:02 — Extensión del tema que alcanza una cima aguda sostenida hacia 00:54–00:56",
+      "01:02–01:28 — Sección B contrastante: el piano pasa a arpegios fluidos y el violín explora un registro más grave y cálido (01:16–01:25)",
+      "01:29–01:47 — Ascenso progresivo de tensión que culmina en un pasaje escalístico (01:42–01:47) preparando el regreso del tema A",
+      "01:47–02:02 — Reexposición del tema inicial en el carácter original, cerrada de forma algo corta"
+    ],
+    "B": [
+      "00:00–00:15 — Arranque inmediato en modo menor con tema ágil y acompañamiento arpegiado motor, cerrado con un rasgo escalístico (00:12–00:15)",
+      "00:15–00:31 — Repetición casi idéntica de la primera sección A sin desarrollo nuevo",
+      "00:31–00:51 — Sección B basada en secuencias armónicas repetidas (00:31–00:40 y 00:40–00:48) sobre el mismo pulso constante, rematada por una rápida escala aguda (00:48–00:51)",
+      "00:51–01:07 — Regreso literal de A sin transformación textural ni dinámica",
+      "01:07–01:26 — Regreso literal de B que se corta justo tras la escala aguda de enlace (01:24–01:26) sin coda ni resolución final"
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 3
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

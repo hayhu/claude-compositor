@@ -1,0 +1,16 @@
+{"fragmento": "F14", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 2, "tiempo": 4, "nivel": "inciso", "razones": ["nota_larga"], "confianza": 2, "explicacion": "Tras el do5 largo, el re♭5 del t. 4 es anacrusa del segundo inciso ascendente (mi♭5–fa5–sol♭5)."},
+  {"compas": 5, "tiempo": 1, "nivel": "frase", "razones": ["repeticion"], "confianza": 3, "explicacion": "Tras la fioritura del c. 4 (semicadencia), vuelve el tema desde el principio: antecedente y consecuente."},
+  {"compas": 6, "tiempo": 4, "nivel": "inciso", "razones": ["nota_larga", "repeticion"], "confianza": 2, "explicacion": "Igual que en el c. 2: anacrusa re♭5 tras el do5 largo."},
+  {"compas": 8, "tiempo": 4, "nivel": "frase", "razones": ["cadencia", "cambio_material"], "confianza": 3, "explicacion": "Cadencia en re♭5 (t. 3); las corcheas do5–re♭5, en p, son anacrusa de la sección central (mi♭5 repetido, armonía de la♭ menor)."},
+  {"compas": 11, "tiempo": 1, "nivel": "inciso", "razones": ["nota_larga"], "confianza": 2, "explicacion": "Tras el fa5 de blanca, nuevo inciso descendente en corcheas."},
+  {"compas": 13, "tiempo": 1, "nivel": "frase", "razones": ["cadencia", "repeticion"], "confianza": 2, "explicacion": "El la♭4 del c. 12 cierra la frase y vuelve el comienzo de la sección central (mi♭5 repetido)."},
+  {"compas": 15, "tiempo": 1, "nivel": "inciso", "razones": ["nota_larga", "cambio_material"], "confianza": 2, "explicacion": "Tras el fa5 largo ligado, inciso nuevo en si♭ menor que cambia el final del c. 11."},
+  {"compas": 17, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 2, "explicacion": "Repite el inciso de los cc. 15–16, con otro final que sube al fa5 largo del c. 19."},
+  {"compas": 20, "tiempo": 1, "nivel": "frase", "razones": ["nota_larga", "repeticion"], "confianza": 3, "explicacion": "Tras el fa5 largo (c. 19) vuelve el tema del principio, en p."},
+  {"compas": 21, "tiempo": 4, "nivel": "inciso", "razones": ["nota_larga", "repeticion"], "confianza": 2, "explicacion": "Anacrusa re♭5 tras el do5 largo, como en los cc. 2 y 6."},
+  {"compas": 24, "tiempo": 1, "nivel": "frase", "razones": ["repeticion"], "confianza": 3, "explicacion": "Tras la segunda fioritura (c. 23), consecuente del tema."},
+  {"compas": 25, "tiempo": 4, "nivel": "inciso", "razones": ["nota_larga", "repeticion"], "confianza": 2, "explicacion": "Anacrusa re♭5 tras el do5 largo; el inciso acaba suspendido en mi♭5 (c. 27)."}
+ ],
+ "comentario": "Melodía cantabile en re♭ mayor (4/4) sobre arpegios de corcheas, en forma A–B–A: A es un período de 4+4 compases, cada frase con dos incisos (un arco descendente con nota larga y otro ascendente) y una fioritura de septillo entre antecedente y consecuente. La sección central, más silábica, avanza en incisos de dos compases que se repiten con finales distintos. El estilo (fiorituras, bajo en arpegios) es de nocturno de Chopin, quizá el op. 27 n.º 2, pero no estoy seguro."}

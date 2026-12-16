@@ -1,0 +1,11 @@
+{
+ "id": "clementi-op36-2",
+ "caracter": "pieza breve para piano solo, movimiento lento",
+ "compases_cambiados": [
+  "21",
+  "22",
+  "23"
+ ],
+ "cambios": "Cambios: c. 21: en lugar del Eb4 repetido, que caía una sexta desde el C5 y quedaba estático y sin registro, la melodía toma Eb5 como séptima expresiva de F7 y desciende por grados hasta A4. La m.i. incorpora el Eb4 para que el V7/IV suene claro. c. 22: la sensible A4 resuelve por grado en Bb4, y la apoyatura Eb5 resuelve en D5. Así la séptima del compás anterior queda bien conducida. La m.i., que antes era Bb3 2 seguido de silencio y dejaba la textura hueca, pasa a ser un arpegio continuo IV–ii (Bb → Gm). Esto prepara la dominante con un bajo descendente Bb2–G2–C2. c. 23: la m.i. sustituye las notas largas por el arpegio de C7 en tresillos. Con ello se mantiene el pulso de acompañamiento, que enlaza sin cortes con el de c. 24, y la cadencia final gana empuje y continuidad.",
+ "intento": 1
+}

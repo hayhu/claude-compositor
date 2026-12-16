@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: El tema de B (c. 3–11), pentatónico y con su ritmo con puntillo y el sol natural de c. 9, tiene más carácter y se canta más que el de A (c. 3–10), cuya melodía cae de octava cada dos compases (B5–B4, A5–A4) y suena esquemática sobre un bajo que solo baja por grados. B reparte el tema: el piano lo toma en c. 12–19 y en c. 30–37 mientras el violín le hace contracanto, y la cabeza vuelve al violín, pp y con la figura de la introducción (c. 38–41); en cambio, A repite el tema en el violín con el piano en acordes o arpegios de relleno, y en su regreso (c. 29–36) lo hunde una octava sobre un pedal inmóvil de A2–E3. El clímax de B se prepara con una subida de verdad (c. 24–26: F5→C6→F6→G6 ff, con Si♭ y el abanico de registro), y la coda se colorea con un ♭VII (c. 42); el pico de A (c. 25, E6 f) llega por una secuencia de acordes repetidos, con menos tensión armónica.
+Qué la decide: el piano de B hace de socio y lleva el tema; su melodía tiene un perfil propio que se recuerda.
+¿Reconoces alguna?: ninguna (B suena a canción de corte dvořákiano, pero no la identifico)

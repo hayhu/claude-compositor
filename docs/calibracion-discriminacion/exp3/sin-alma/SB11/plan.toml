@@ -1,0 +1,130 @@
+# ============================================================================
+# PLAN DE LA PIEZA SB11 (calibración de discriminación, exp. 3, «sin alma»).
+# Plan armónico, formal y de textura sacado de un fragmento de una obra real de repertorio
+# (sus c. 1–22: primera sección completa, hasta la cadencia perfecta y su codetta). No contiene
+# ninguna nota de la melodía: el compositor inventa el tema, sus ritmos y su contorno.
+# Validar:  python herramientas/validar_plan.py docs/calibracion-discriminacion/exp3/sin-alma/SB11/plan.toml
+#
+# Notas del análisis:
+# - Compás de 12/8: cuatro pulsos de negra con puntillo. El c. 1 es completo (sin anacrusa) y
+#   no hay introducción: melodía y acompañamiento empiezan juntos.
+# - Ritmo armónico: un acorde por medio compás (6 corcheas) como norma; en los compases
+#   cadenciales (c. 8, 15, 17) y de expansión (c. 14, 16), uno por pulso (4 posiciones por
+#   compás, una por negra con puntillo); «%» mantiene el acorde anterior.
+# - Forma: período de 8 + 10 (antecedente con semicadencia; consecuente que repite la armonía
+#   de los cuatro primeros compases y luego se expande con una cadencia evitada antes de la
+#   cadencia perfecta del c. 18) y codetta de 4 compases sobre pedal de tónica.
+# - Bajo implícito (nota más grave de la m.i. en cada medio compás o pulso):
+#   c. 1–4:   Sib | Sol || Sib | Fa || Sib | Solb || Sib | Fa
+#   c. 5–8:   Sib | La || Re | Si || Do | Do || Fa Mib Re Do (pulsos)
+#   c. 9–12:  como c. 1–4
+#   c. 13–18: Sol | Fa || Mi Mi Mi Mib || Re Mib Fa Fa || Mi Mi Mi Mib || Re Mib Fa Fa || Sib
+#   c. 19–22: pedal de Sib (con su quinta) en todo el tramo
+# ============================================================================
+
+[obra]
+titulo = "Pieza SB11"
+slug = "pieza-sb11"
+plantilla = "piano-solo"
+estilo = "romantico"
+caracter = "pieza lírica cantabile, tranquila e íntima"
+tonalidad = "si bemol mayor"
+compas = "12/8"
+tempo = 50                           # negra con puntillo = 50 (Andante); la fuente no da metrónomo
+unidad_tempo = "4."
+anacrusa = false                     # el c. 1 es completo; sin introducción
+duracion_min = 1.8                   # 22 compases × 4 pulsos ÷ 50
+compases_totales = 22
+recurso_firma = "Acompañamiento continuo de corcheas en la m.i.: bajo grave en cada medio compás y acorde quebrado amplio en el registro medio, bajo una única línea cantabile de la m.d.; color del acorde disminuido de nota común (y del disminuido con 6.ª menor prestada) sobre la tónica"
+modo = "autonomo"
+
+[concepto]
+imagen = "Una canción sin palabras al anochecer: calma, ternura y una sombra pasajera"
+narrativa = """
+Pieza lírica romántica temprana para piano: melodía acompañada, una sola voz cantabile en la
+mano derecha sobre un arpegio ondulante y continuo de la izquierda. La primera frase mece la
+tónica, rozada por acordes disminuidos de color; la segunda se ilumina hacia el iii y se abre
+a la dominante, con un breve eco pianissimo como enlace. El consecuente repite el comienzo con
+más sonido y luego se alarga: sube la intensidad, la cadencia esperada se evita con un acorde
+disminuido oscurecido por una nota prestada del modo menor (el punto más intenso, sforzando) y
+solo al segundo intento llega la cadencia perfecta. Una codetta tranquila sobre pedal de tónica
+alterna tónica y dominante y deja la música en reposo.
+"""
+
+[motivo]
+descripcion = "a inventar por el compositor"
+ritmo = "a inventar por el compositor"
+
+[climax]
+compas = 16
+descripcion = "Cadencia evitada: donde el V7 del c. 15 pedía la tónica llega viio7/V en estado fundamental, con la 3.ª menor de la tónica prestada del modo menor (color oscuro), y en el último pulso viio43 (también prestado); sforzando seguido de diminuendo; la melodía sostiene una nota larga en su registro medio-agudo, el bajo en el registro grave-medio sube por semitono. No es el punto más agudo de la pieza sino el de mayor tensión armónica y dinámica; resuelve a la cadencia de los c. 17–18"
+
+# ----------------------------------------------------------------------------
+# SECCIONES. Cifrados relativos a la tonalidad local de cada sección.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "A1"
+funcion = "antecedente, frase 1 (c. 1–4): presentación; la tónica se prolonga con acordes disminuidos de nota común en la 2.ª mitad de los c. 1 y 3; cierre suave sobre la tónica en el c. 4 (dos subfrases de 2 compases, la segunda contestando a la primera)"
+inicio = 1
+fin = 4
+tonalidad = "si bemol mayor"
+cadencia_final = "CAI"
+tension = 2
+armonia = "I viio65/V (o7 de nota común: vuelve a I) | I I64 (bajo arpegiado, no cadencial) | I viio42 (o7 prestado, con 6.ª menor en el bajo) | CAI:I I64 (bajo arpegiado)"
+melodia = "piano"
+textura = "piano solo, melodía acompañada: m.d. con una sola línea cantabile en su registro medio-agudo (sin acordes), con pausas al final de cada subfrase; m.i. en corcheas continuas: bajo grave en el 1.er y el 3.er pulso y, encima, el acorde quebrado amplio en el registro medio (tenor), que abarca más de una octava y no llega a la melodía; pedal de resonancia por medio compás"
+dinamica = "p cantabile, estable"
+
+[[secciones]]
+id = "A2"
+funcion = "antecedente, frase 2 (c. 5–8): tonicización del iii (re menor) y del ii por sus dominantes secundarias, V7/V y semicadencia en el 1.er pulso del c. 8; el resto del c. 8 es un enlace de un compás con el bajo por pulsos (V–V42–I6–V43) que devuelve al comienzo"
+inicio = 5
+fin = 8
+tonalidad = "si bemol mayor"
+cadencia_final = "SC"
+tension = 4
+armonia = "I V7/iii | iii viio7/ii | V7/V % | SC:V V42 I6 V43"
+melodia = "piano"
+textura = "como A1 (m.d. cantabile, m.i. en arpegio continuo de corcheas) en los c. 5–7; en el c. 8, la m.d. deja la línea y responde con breves ecos acentuados y separados, alternando registros (uno de ellos agudo, por encima de todo lo anterior), mientras la m.i. mueve el bajo por negras con puntillo con su acorde quebrado encima"
+dinamica = "crescendo en el c. 5 hacia el c. 6, diminuendo en el c. 7; los ecos del c. 8, pp"
+
+[[secciones]]
+id = "A3"
+funcion = "consecuente, frase 1 (c. 9–12): vuelta del comienzo con la misma armonía que los c. 1–4, con más sonido y la melodía reforzada"
+inicio = 9
+fin = 12
+tonalidad = "si bemol mayor"
+cadencia_final = "CAI"
+tension = 3
+armonia = "I viio65/V (o7 de nota común) | I I64 (bajo arpegiado) | I viio42 (prestado) | CAI:I I64 (bajo arpegiado)"
+melodia = "piano"
+textura = "el mismo arpegio de la m.i. que en A1; la m.d. refuerza la melodía con una nota interior tenida por debajo durante los dos primeros compases (díadas en la m.d.) y vuelve luego a la línea sola"
+dinamica = "mf; diminuye un poco al cerrar en el c. 12"
+
+[[secciones]]
+id = "A4"
+funcion = "consecuente, expansión cadencial (c. 13–18): subdominante, V65/V y un primer intento cadencial (I6–ii6–Cad64–V7, c. 15) que se evita en el c. 16 con viio7/V y un disminuido prestado (clímax); el segundo intento (c. 17, el mismo giro cadencial) cierra con cadencia perfecta en el 1.er tiempo del c. 18, donde empieza ya la figuración de la codetta. Expansión de 4 compases respecto al antecedente (10 frente a 8)"
+inicio = 13
+fin = 18
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 7
+armonia = "IV6 I64 (de paso) | V65/V % % V42 | I6 ii6 Cad64 V7 | viio7/V (clímax, cadencia evitada; con 3.ª menor prestada) % % viio43 (prestado) | I6 ii6 Cad64 V7 | CAP:I (pedal de tónica: arranca la codetta)"
+melodia = "piano"
+textura = "m.d. cantabile, la línea más ornamentada de la pieza (algún giro o grupeto de adorno en los finales de frase); m.i. en arpegio de corcheas con el bajo por pulsos en los compases cadenciales; en el c. 17, la m.i. separa en dos planos un bajo tenido por negras con puntillo y el acorde quebrado encima; en el c. 18, tras la llegada, la m.i. pasa a la pedal de tónica de la codetta"
+dinamica = "crescendo desde el c. 13; diminuendo al entrar el c. 15 y nuevo crescendo al final del compás; sf en el c. 16 con diminuendo; diminuendo al cadenciar en el c. 17"
+sorpresa = "Cadencia evitada en el c. 16: tras el V7 del c. 15 llega viio7/V, oscurecido por una nota prestada del modo menor, en sforzando; la frase se alarga dos compases y repite el giro cadencial"
+
+[[secciones]]
+id = "Codetta"
+funcion = "codetta (c. 19–22): confirmación de la cadencia sobre pedal de tónica, alternando V7 y I por compases (el c. 18 hace de primer compás de tónica), y cierre con acordes de tónica"
+inicio = 19
+fin = 22
+tonalidad = "si bemol mayor"
+cadencia_final = "CAP"
+tension = 1
+armonia = "V7 (sobre pedal de tónica) | I | V7 (sobre pedal de tónica) | CAP:I (acordes de tónica; confirmación sobre la pedal)"
+melodia = "piano"
+textura = "pedal de tónica en la m.i. en corcheas picadas repetidas (bajo grave con su quinta, a veces con la octava), sin arpegio; la m.d. en corcheas picadas continuas en el registro medio, con díadas y tríadas que adornan por grados (también cromáticos) el acorde sobre una nota común tenida; sin línea cantabile; en el c. 22 se aclara: acordes de tónica secos, separados por silencios, y uno final más largo"
+dinamica = "pp, con pequeñas oleadas (< >) dentro de cada compás; cresc. breve en el c. 20 y diminuendo en el c. 21; el cierre, p con acentos suaves en los acordes"

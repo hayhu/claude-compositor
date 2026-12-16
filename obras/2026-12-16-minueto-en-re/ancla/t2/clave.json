@@ -1,0 +1,130 @@
+{
+ "p01/o1": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "minueto-f",
+  "B": "mozart-k2",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    9
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p01/o2": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "mozart-k2",
+  "B": "minueto-f",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    9
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p02/o1": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "minueto-e",
+  "B": "mozart-k2",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    9
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p02/o2": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "mozart-k2",
+  "B": "minueto-e",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    9
+   ],
+   "baj": [
+    -2,
+    -3
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p03/o1": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "minueto-f",
+  "B": "bach-bwv817-menuet",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    10
+   ],
+   "baj": [
+    -1,
+    -2
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p03/o2": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "bach-bwv817-menuet",
+  "B": "minueto-f",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    10
+   ],
+   "baj": [
+    -1,
+    -2
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p04/o1": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "minueto-e",
+  "B": "bach-bwv817-menuet",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    10
+   ],
+   "baj": [
+    -1,
+    -2
+   ]
+  },
+  "tonalidad": "re mayor"
+ },
+ "p04/o2": {
+  "grupo": "minueto-3-4-mayor",
+  "A": "bach-bwv817-menuet",
+  "B": "minueto-e",
+  "transporte_ancla": {
+   "mel": [
+    6,
+    10
+   ],
+   "baj": [
+    -1,
+    -2
+   ]
+  },
+  "tonalidad": "re mayor"
+ }
+}

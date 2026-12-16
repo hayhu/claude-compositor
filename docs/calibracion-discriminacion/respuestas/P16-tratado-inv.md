@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: En A el medio sale del tema: la cabeza pasa a la menor en los c. 20–22 y sube en secuencia por fa mayor (c. 23–25) hasta un clímax preparado y con tensión real, fa6 sobre mi7 con novena menor en el c. 26; en B, en cambio, el episodio de los c. 20–25 es material casi nuevo y culmina en un sol mayor (♭VII, c. 26) que no tensa. A además enriquece el tema en cada regreso sin perderlo: la mezcla de re menor en los c. 13, 21, 34 y 39, el bajo que baja la–sol–fa♯ con V7/IV en los c. 14–16, y el regreso literal en el piano en el c. 30, con contracanto del violín. B tiene la melodía más cantable y pentatónica, y un buen dúo en el c. 12 con el tema en el piano grave, pero repite las mismas 8 notas con la misma capa en los c. 12 y 30 y en la coda calca dos veces la cabeza (c. 38–41), con un bajo muy grave y espeso en los c. 20–25.
+Qué la decide: el clímax de A crece con el tema y tiene una novedad armónica; el de B llega con material ajeno y sin tensión.
+¿Reconoces alguna?: ninguna (B tiene un aire pentatónico a lo Dvořák, pero no la identifico)

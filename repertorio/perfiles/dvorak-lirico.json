@@ -1,0 +1,397 @@
+{
+ "obras": [
+  "dvorak-op75-1",
+  "dvorak-op75-2",
+  "dvorak-op75-3",
+  "dvorak-op75-4",
+  "dvorak-op96-lento",
+  "dvorak-sinf9-largo"
+ ],
+ "perfil": {
+  "mel_notas_pulso": {
+   "media": 1.84,
+   "min": 0.7,
+   "max": 2.95,
+   "de": 0.91,
+   "n": 6
+  },
+  "mel_corta": {
+   "media": 38.15,
+   "min": 7.6,
+   "max": 56.6,
+   "de": 20.92,
+   "n": 6
+  },
+  "mel_media": {
+   "media": 10.33,
+   "min": 0.7,
+   "max": 26.3,
+   "de": 9.9,
+   "n": 6
+  },
+  "mel_pulso": {
+   "media": 16.95,
+   "min": 1.4,
+   "max": 36.4,
+   "de": 12.96,
+   "n": 6
+  },
+  "mel_larga": {
+   "media": 12.88,
+   "min": 0.4,
+   "max": 38.2,
+   "de": 15.62,
+   "n": 6
+  },
+  "mel_puntillo": {
+   "media": 10.58,
+   "min": 0.0,
+   "max": 32.6,
+   "de": 12.0,
+   "n": 6
+  },
+  "mel_tresillo": {
+   "media": 2.13,
+   "min": 0.0,
+   "max": 9.3,
+   "de": 3.45,
+   "n": 6
+  },
+  "mel_entropia_ritmo": {
+   "media": 2.31,
+   "min": 1.54,
+   "max": 3.14,
+   "de": 0.53,
+   "n": 6
+  },
+  "mel_repetida": {
+   "media": 17.65,
+   "min": 9.6,
+   "max": 27.1,
+   "de": 6.3,
+   "n": 6
+  },
+  "mel_paso": {
+   "media": 40.88,
+   "min": 28.9,
+   "max": 56.3,
+   "de": 9.51,
+   "n": 6
+  },
+  "mel_tercera": {
+   "media": 16.27,
+   "min": 11.9,
+   "max": 26.3,
+   "de": 4.82,
+   "n": 6
+  },
+  "mel_salto": {
+   "media": 14.43,
+   "min": 7.7,
+   "max": 21.3,
+   "de": 4.31,
+   "n": 6
+  },
+  "mel_gran_salto": {
+   "media": 10.73,
+   "min": 1.7,
+   "max": 16.9,
+   "de": 6.14,
+   "n": 6
+  },
+  "mel_intervalo_medio": {
+   "media": 3.75,
+   "min": 1.91,
+   "max": 5.21,
+   "de": 1.18,
+   "n": 6
+  },
+  "mel_salto_compensado": {
+   "media": 14.85,
+   "min": 7.0,
+   "max": 27.3,
+   "de": 7.59,
+   "n": 6
+  },
+  "mel_racha": {
+   "media": 1.8,
+   "min": 1.41,
+   "max": 2.97,
+   "de": 0.53,
+   "n": 6
+  },
+  "mel_ambito": {
+   "media": 38.17,
+   "min": 24,
+   "max": 55,
+   "de": 11.31,
+   "n": 6
+  },
+  "mel_cromatismo": {
+   "media": 10.48,
+   "min": 2.8,
+   "max": 24.1,
+   "de": 7.15,
+   "n": 6
+  },
+  "mel_frase": {
+   "media": 27.85,
+   "min": 5.7,
+   "max": 94.7,
+   "de": 31.09,
+   "n": 6
+  },
+  "mel_sincopa": {
+   "media": 0.45,
+   "min": 0.0,
+   "max": 2.3,
+   "de": 0.84,
+   "n": 6
+  },
+  "mel_pulso_ligado": {
+   "media": 20.1,
+   "min": 1.0,
+   "max": 42.2,
+   "de": 15.69,
+   "n": 6
+  },
+  "mel_secuencia": {
+   "media": 19.82,
+   "min": 4.6,
+   "max": 45.6,
+   "de": 13.3,
+   "n": 6
+  },
+  "mel_repeticion": {
+   "media": 24.1,
+   "min": 0.0,
+   "max": 45.8,
+   "de": 15.6,
+   "n": 6
+  },
+  "mel_reuso_motivo": {
+   "media": 55.17,
+   "min": 37.5,
+   "max": 87.8,
+   "de": 16.57,
+   "n": 6
+  },
+  "mel_culmen_pos": {
+   "media": 0.68,
+   "min": 0.41,
+   "max": 0.98,
+   "de": 0.21,
+   "n": 6
+  },
+  "mel_culmen_veces": {
+   "media": 1.33,
+   "min": 1,
+   "max": 2,
+   "de": 0.47,
+   "n": 6
+  },
+  "bajo_notas_pulso": {
+   "media": 1.22,
+   "min": 0.76,
+   "max": 1.96,
+   "de": 0.48,
+   "n": 6
+  },
+  "bajo_ataque_pulso": {
+   "media": 72.28,
+   "min": 49.5,
+   "max": 95.9,
+   "de": 15.81,
+   "n": 6
+  },
+  "bajo_repetida": {
+   "media": 15.03,
+   "min": 2.2,
+   "max": 32.0,
+   "de": 10.36,
+   "n": 6
+  },
+  "bajo_paso": {
+   "media": 15.9,
+   "min": 2.9,
+   "max": 31.7,
+   "de": 10.65,
+   "n": 6
+  },
+  "bajo_paso_desc": {
+   "media": 8.63,
+   "min": 2.9,
+   "max": 15.4,
+   "de": 4.96,
+   "n": 6
+  },
+  "bajo_cuarta_quinta": {
+   "media": 14.1,
+   "min": 6.6,
+   "max": 21.9,
+   "de": 4.48,
+   "n": 6
+  },
+  "bajo_octava": {
+   "media": 24.2,
+   "min": 2.8,
+   "max": 49.6,
+   "de": 17.37,
+   "n": 6
+  },
+  "arm_cambios_compas": {
+   "media": 1.78,
+   "min": 1.12,
+   "max": 2.23,
+   "de": 0.38,
+   "n": 6
+  },
+  "arm_triada_mayor": {
+   "media": 36.47,
+   "min": 20.9,
+   "max": 50.6,
+   "de": 9.58,
+   "n": 6
+  },
+  "arm_triada_menor": {
+   "media": 24.9,
+   "min": 20.8,
+   "max": 32.6,
+   "de": 4.07,
+   "n": 6
+  },
+  "arm_septima": {
+   "media": 30.33,
+   "min": 23.6,
+   "max": 43.4,
+   "de": 6.79,
+   "n": 6
+  },
+  "arm_disminuido": {
+   "media": 13.03,
+   "min": 4.4,
+   "max": 21.6,
+   "de": 6.97,
+   "n": 6
+  },
+  "arm_quinta_desc": {
+   "media": 19.42,
+   "min": 8.3,
+   "max": 25.2,
+   "de": 5.76,
+   "n": 6
+  },
+  "arm_quinta_asc": {
+   "media": 12.92,
+   "min": 5.5,
+   "max": 19.0,
+   "de": 4.46,
+   "n": 6
+  },
+  "arm_segunda": {
+   "media": 23.43,
+   "min": 14.1,
+   "max": 29.5,
+   "de": 5.05,
+   "n": 6
+  },
+  "arm_tercera": {
+   "media": 27.25,
+   "min": 19.0,
+   "max": 38.5,
+   "de": 7.13,
+   "n": 6
+  },
+  "arm_inversion": {
+   "media": 43.13,
+   "min": 35.5,
+   "max": 47.3,
+   "de": 4.84,
+   "n": 6
+  },
+  "arm_disonancia_pulso": {
+   "media": 8.95,
+   "min": 1.7,
+   "max": 15.2,
+   "de": 4.06,
+   "n": 6
+  },
+  "arm_retardos_8": {
+   "media": 0.49,
+   "min": 0.0,
+   "max": 0.94,
+   "de": 0.31,
+   "n": 6
+  },
+  "arm_apoyaturas_8": {
+   "media": 1.89,
+   "min": 0.4,
+   "max": 3.91,
+   "de": 1.34,
+   "n": 6
+  },
+  "arm_cadencias_8": {
+   "media": 0.81,
+   "min": 0.08,
+   "max": 1.53,
+   "de": 0.47,
+   "n": 6
+  },
+  "arm_tonalidades": {
+   "media": 6.17,
+   "min": 5,
+   "max": 7,
+   "de": 0.9,
+   "n": 6
+  },
+  "arm_en_tonica": {
+   "media": 47.22,
+   "min": 28.2,
+   "max": 64.9,
+   "de": 11.65,
+   "n": 6
+  },
+  "tex_voces": {
+   "media": 4.04,
+   "min": 2.9,
+   "max": 5.13,
+   "de": 0.73,
+   "n": 6
+  },
+  "tex_ataques_acomp": {
+   "media": 3.56,
+   "min": 1.23,
+   "max": 5.54,
+   "de": 1.5,
+   "n": 6
+  },
+  "tex_separacion": {
+   "media": 8.35,
+   "min": -3.2,
+   "max": 13.6,
+   "de": 5.9,
+   "n": 6
+  },
+  "tex_ostinato": {
+   "media": 74.08,
+   "min": 25.0,
+   "max": 98.8,
+   "de": 24.41,
+   "n": 6
+  },
+  "exp_dinamicas_8": {
+   "media": 12.93,
+   "min": 5.28,
+   "max": 27.78,
+   "de": 7.68,
+   "n": 6
+  },
+  "exp_reguladores_8": {
+   "media": 12.57,
+   "min": 2.81,
+   "max": 21.54,
+   "de": 6.86,
+   "n": 6
+  }
+ }
+}

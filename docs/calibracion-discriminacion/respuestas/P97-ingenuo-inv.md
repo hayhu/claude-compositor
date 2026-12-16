@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B tiene una forma de arco clara. Expone el tema del giro (c. 3-10), luego lo pasa al piano en registro agudo y deja al violín un contracanto grave (c. 11-18). Sigue una secuencia con acordes sincopados que desemboca en la dominante secundaria de c. 23. Después crece sobre el pedal de fa# (c. 27-34) hasta la cima del sol6 en ff (c. 32), y cierra con una coda fragmentada sobre el pedal de si (c. 43-50). A repite casi nota por nota los c. 1-16 en los c. 17-32, y su melodía son notas largas con caídas de octava (c. 2, 4, 10, 12). Además, la misma figuración de acompañamiento de la mano derecha suena sin cambios durante los 60 compases. Lo mejor de A es el color de la parte central (lab y solb modales, c. 33-44, y el bajo cromático de c. 45-48), pero ahí la dinámica es errática: un f del violín sobre un pp del piano en c. 21 y fz sueltos en c. 18. Y la mano izquierda desaparece en los c. 53-60, lo que deja el final sin bajo.
+Qué la decide: B dirige la tensión hacia una cima y reparte los papeles entre violín y piano; A gira en bucle sobre una sola figuración.
+¿Reconoces alguna?: ninguna

@@ -1,0 +1,51 @@
+# Ancla del tema (F5.5; elegir-versiones.md §8). Kits en el scratchpad con ficha aleatoria; copia en ancla/t1.
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m24/lento-chelo/ancla/experimento.toml <destino>
+# Reales lentos en 6/8 y en menor del grupo anclas-lento (corpus-anclas.toml): Schubert D 774 (la♭ menor, barcarola;
+# la voz, c. 9–20 y 22–25: el c. 21 es un silencio de la voz) y Bach BWV 1031, II (sol menor, siciliano; c. 1–16).
+# Ninguno es el andamio (Mendelssohn op. 19/6), ninguno está en la prueba apartada ni en temas.toml, y ninguno se ha
+# juzgado antes. Solo hay dos menores en 6/8 en el grupo (los demás 6/8 están en mayor y montar_ancla2 exige el mismo
+# modo): 2 reales de 16 c. El candidato (re menor) no está en la tonalidad del andamio (sol menor).
+semilla = 20261224
+
+[[tema]]
+id = "lc-a"
+ly = "examen/obras/m24/lento-chelo/candidatos/lc-tema-a.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "lc-b"
+ly = "examen/obras/m24/lento-chelo/candidatos/lc-tema-b.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "lc-c"
+ly = "examen/obras/m24/lento-chelo/candidatos/lc-tema-c.ly"
+melodia = ["cello"]
+bajo = ["piano-izq"]
+tonalidad = "re menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "d774"
+corpus = "ancla-schubert-d774"
+tramos = [[9, 20], [22, 25]]
+
+[[tema]]
+id = "bwv1031"
+corpus = "ancla-bach-bwv1031-2"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "lento-6-8"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["lc-a", "lc-b", "lc-c"]
+anclas = ["d774", "bwv1031"]
+encargo = "Pieza lenta y cantable en 6/8 (nocturno, barcarola o romanza); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

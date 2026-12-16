@@ -1,0 +1,51 @@
+# Ancla del tema (F5, eleg.ancla; elegir-versiones.md §8). Vals en la menor (examen m29, `vals`).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m29/vals/ancla/experimento.toml examen/obras/m29/vals/ancla
+# Reales: dos temas en 3/4 y en menor del corpus (Pejačević, Gondellied op. 4; Petzold, minueto BWV Anh. 115), los más cercanos al vals, fuera de la prueba apartada, de temas.toml,
+# del andamio (Chopin op. 69/2) y de los reconocidos antes (Chopin op. 69/2, op. 6/1, op. 33/1; Brahms op. 39/15).
+semilla = 20261216
+
+[[tema]]
+id = "tema-a"
+ly = "examen/obras/m29/vals/candidatos/m29vals-tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-b"
+ly = "examen/obras/m29/vals/candidatos/m29vals-tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-c"
+ly = "examen/obras/m29/vals/candidatos/m29vals-tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "gondellied"
+corpus = "ancla-pejacevic-gondellied"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "petzold-anh115"
+corpus = "petzold-anh115"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "vals-3-4-menor"
+compas = "3/4"
+pulso = "4"
+compases = 16
+pruebas = ["tema-a", "tema-b", "tema-c"]
+anclas = ["gondellied", "petzold-anh115"]
+encargo = "Danza en 3/4, modo menor (vals, minueto o barcarola de carácter romántico); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."
+
+# Mozart K. 421/III se descartó: la tubería funde su anacrusa en el c. 1 (compás de 4 negras) y el montaje lo rechaza.
+# Haydn op. 76/2 III, no: en el control del ancla (docs/investigacion/ancla-tema.md §7) perdió todo por el canon aplanado.

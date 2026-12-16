@@ -1,0 +1,1009 @@
+{
+ "pares_llm": {
+  "aciertos": 20,
+  "n": 20
+ },
+ "obras": {
+  "variante-a": {
+   "serie": "particellas (obra)",
+   "orden": null,
+   "v2": {
+    "todas": -2.63,
+    "forma": -1.02,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 80,
+     "total": 152,
+     "no_medidos": [
+      "33–96",
+      "145–152"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.43,
+    "forma": -0.0,
+    "tramos": 16,
+    "cobertura": {
+     "medidos": 152,
+     "total": 152,
+     "no_medidos": [],
+     "plegados": []
+    }
+   }
+  },
+  "particella-a": {
+   "serie": "particellas",
+   "orden": null,
+   "v2": {
+    "todas": -5.27,
+    "forma": 0.64,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 152,
+     "no_medidos": [
+      "1–96",
+      "113–128",
+      "145–152"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -4.3,
+    "forma": 0.07,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 64,
+     "total": 152,
+     "no_medidos": [
+      "1–24",
+      "41–88",
+      "113–120",
+      "145–152"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "variante-b": {
+   "serie": "particellas (obra)",
+   "orden": null,
+   "v2": {
+    "todas": -2.17,
+    "forma": 0.46,
+    "tramos": 4,
+    "cobertura": {
+     "medidos": 64,
+     "total": 138,
+     "no_medidos": [
+      "1–48",
+      "65–80",
+      "129–138"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.51,
+    "forma": 0.47,
+    "tramos": 15,
+    "cobertura": {
+     "medidos": 138,
+     "total": 138,
+     "no_medidos": [],
+     "plegados": []
+    }
+   }
+  },
+  "particella-b": {
+   "serie": "particellas",
+   "orden": null,
+   "v2": {
+    "todas": -3.79,
+    "forma": 0.99,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 138,
+     "no_medidos": [
+      "1–80",
+      "97–112",
+      "129–138"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -3.04,
+    "forma": 0.47,
+    "tramos": 6,
+    "cobertura": {
+     "medidos": 72,
+     "total": 138,
+     "no_medidos": [
+      "33–80",
+      "105–112",
+      "129–138"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "variante-c": {
+   "serie": "particellas (obra)",
+   "orden": null,
+   "v2": {
+    "todas": -2.04,
+    "forma": 0.69,
+    "tramos": 3,
+    "cobertura": {
+     "medidos": 48,
+     "total": 138,
+     "no_medidos": [
+      "1–80",
+      "129–138"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.51,
+    "forma": 0.6,
+    "tramos": 13,
+    "cobertura": {
+     "medidos": 130,
+     "total": 138,
+     "no_medidos": [
+      "49–56"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "particella-c": {
+   "serie": "particellas",
+   "orden": null,
+   "v2": {
+    "todas": -3.79,
+    "forma": 0.99,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 138,
+     "no_medidos": [
+      "1–80",
+      "97–112",
+      "129–138"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -3.12,
+    "forma": 0.47,
+    "tramos": 6,
+    "cobertura": {
+     "medidos": 72,
+     "total": 138,
+     "no_medidos": [
+      "33–80",
+      "105–112",
+      "129–138"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "scherzo-v1": {
+   "serie": "scherzo",
+   "orden": null,
+   "v2": {
+    "todas": -1.15,
+    "forma": 0.73,
+    "tramos": 6,
+    "cobertura": {
+     "medidos": 96,
+     "total": 152,
+     "no_medidos": [
+      "1–4",
+      "101–152"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -0.94,
+    "forma": 0.88,
+    "tramos": 11,
+    "cobertura": {
+     "medidos": 96,
+     "total": 152,
+     "no_medidos": [
+      "1–4",
+      "101–152"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "scherzo-v2": {
+   "serie": "scherzo",
+   "orden": null,
+   "v2": {
+    "todas": -2.63,
+    "forma": -1.02,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 80,
+     "total": 152,
+     "no_medidos": [
+      "33–96",
+      "145–152"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.43,
+    "forma": -0.0,
+    "tramos": 16,
+    "cobertura": {
+     "medidos": 152,
+     "total": 152,
+     "no_medidos": [],
+     "plegados": []
+    }
+   }
+  },
+  "scherzo-v3": {
+   "serie": "scherzo",
+   "orden": null,
+   "v2": {
+    "todas": -2.04,
+    "forma": 0.69,
+    "tramos": 3,
+    "cobertura": {
+     "medidos": 48,
+     "total": 138,
+     "no_medidos": [
+      "1–80",
+      "129–138"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.51,
+    "forma": 0.6,
+    "tramos": 13,
+    "cobertura": {
+     "medidos": 130,
+     "total": 138,
+     "no_medidos": [
+      "49–56"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "rondo": {
+   "serie": "scherzo",
+   "orden": null,
+   "v2": {
+    "todas": -2.41,
+    "forma": 0.17,
+    "tramos": 7,
+    "cobertura": {
+     "medidos": 168,
+     "total": 183,
+     "no_medidos": [
+      "169–183"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.91,
+    "forma": -0.16,
+    "tramos": 15,
+    "cobertura": {
+     "medidos": 183,
+     "total": 183,
+     "no_medidos": [],
+     "plegados": []
+    }
+   }
+  },
+  "rondo-ref-plan-scherzo": {
+   "serie": "scherzo",
+   "orden": null,
+   "v2": {
+    "todas": -1.48,
+    "forma": 0.17,
+    "tramos": 7,
+    "cobertura": {
+     "medidos": 168,
+     "total": 183,
+     "no_medidos": [
+      "169–183"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.56,
+    "forma": -0.16,
+    "tramos": 15,
+    "cobertura": {
+     "medidos": 183,
+     "total": 183,
+     "no_medidos": [],
+     "plegados": []
+    }
+   }
+  },
+  "rondo-v1": {
+   "serie": "rondo",
+   "orden": null,
+   "v2": {
+    "todas": -2.41,
+    "forma": 0.17,
+    "tramos": 7,
+    "cobertura": {
+     "medidos": 168,
+     "total": 183,
+     "no_medidos": [
+      "169–183"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.91,
+    "forma": -0.16,
+    "tramos": 15,
+    "cobertura": {
+     "medidos": 183,
+     "total": 183,
+     "no_medidos": [],
+     "plegados": []
+    }
+   }
+  },
+  "intermezzo-primera-luz@8ca8064": {
+   "serie": "intermezzo-primera-luz",
+   "rev": "8ca8064",
+   "orden": 0,
+   "v2": {
+    "todas": 4.96,
+    "forma": 2.06,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 4,
+     "total": 4,
+     "no_medidos": [],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": 4.96,
+    "forma": 2.06,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 4,
+     "total": 4,
+     "no_medidos": [],
+     "plegados": []
+    }
+   }
+  },
+  "intermezzo-primera-luz@c1c8911": {
+   "serie": "intermezzo-primera-luz",
+   "rev": "c1c8911",
+   "orden": 1,
+   "v2": {
+    "todas": -1.84,
+    "forma": 0.11,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 70,
+     "no_medidos": [
+      "1–2",
+      "19–34",
+      "51–70"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.86,
+    "forma": 0.28,
+    "tramos": 6,
+    "cobertura": {
+     "medidos": 60,
+     "total": 70,
+     "no_medidos": [
+      "1–2",
+      "19–26"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "intermezzo-primera-luz@63e3d23": {
+   "serie": "intermezzo-primera-luz",
+   "rev": "63e3d23",
+   "orden": 2,
+   "v2": {
+    "todas": -1.99,
+    "forma": 0.32,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 70,
+     "no_medidos": [
+      "1–2",
+      "19–34",
+      "51–70"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.81,
+    "forma": 0.38,
+    "tramos": 7,
+    "cobertura": {
+     "medidos": 68,
+     "total": 70,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "intermezzo-primera-luz@06a23c9": {
+   "serie": "intermezzo-primera-luz",
+   "rev": "06a23c9",
+   "orden": 3,
+   "v2": {
+    "todas": -1.89,
+    "forma": 0.49,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 70,
+     "no_medidos": [
+      "1–2",
+      "19–34",
+      "51–70"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.71,
+    "forma": 0.38,
+    "tramos": 7,
+    "cobertura": {
+     "medidos": 68,
+     "total": 70,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "largo-en-do@b1dbf47": {
+   "serie": "largo-en-do",
+   "rev": "b1dbf47",
+   "orden": 0,
+   "v2": {
+    "todas": -0.96,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -0.96,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "largo-en-do@da81fb6": {
+   "serie": "largo-en-do",
+   "rev": "da81fb6",
+   "orden": 1,
+   "v2": {
+    "todas": -1.01,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.01,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "largo-en-do@71d8d3f": {
+   "serie": "largo-en-do",
+   "rev": "71d8d3f",
+   "orden": 2,
+   "v2": {
+    "todas": 1.38,
+    "forma": 0.15,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": 1.38,
+    "forma": 0.15,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "largo-en-do@da55cfa": {
+   "serie": "largo-en-do",
+   "rev": "da55cfa",
+   "orden": 3,
+   "v2": {
+    "todas": 1.38,
+    "forma": 0.15,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": 1.38,
+    "forma": 0.15,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "largo-en-do@e30f1f5": {
+   "serie": "largo-en-do",
+   "rev": "e30f1f5",
+   "orden": 4,
+   "v2": {
+    "todas": -0.89,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -0.89,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "largo-en-do@9c5d423": {
+   "serie": "largo-en-do",
+   "rev": "9c5d423",
+   "orden": 5,
+   "v2": {
+    "todas": 0.01,
+    "forma": 0.81,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": 0.01,
+    "forma": 0.81,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "largo-en-do@a749289": {
+   "serie": "largo-en-do",
+   "rev": "a749289",
+   "orden": 6,
+   "v2": {
+    "todas": -0.52,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -0.52,
+    "forma": 0.42,
+    "tramos": 1,
+    "cobertura": {
+     "medidos": 15,
+     "total": 17,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@b1dbf47": {
+   "serie": "romanza-en-sol",
+   "rev": "b1dbf47",
+   "orden": 0,
+   "v2": {
+    "todas": -3.77,
+    "forma": 0.14,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -3.26,
+    "forma": 0.62,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@acc9aca": {
+   "serie": "romanza-en-sol",
+   "rev": "acc9aca",
+   "orden": 1,
+   "v2": {
+    "todas": -2.1,
+    "forma": -0.09,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -1.9,
+    "forma": -0.33,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@0079410": {
+   "serie": "romanza-en-sol",
+   "rev": "0079410",
+   "orden": 2,
+   "v2": {
+    "todas": -2.74,
+    "forma": 0.52,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.81,
+    "forma": 0.02,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@b380ed8": {
+   "serie": "romanza-en-sol",
+   "rev": "b380ed8",
+   "orden": 3,
+   "v2": {
+    "todas": -2.27,
+    "forma": 0.33,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.57,
+    "forma": 0.02,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@faf4dd4": {
+   "serie": "romanza-en-sol",
+   "rev": "faf4dd4",
+   "orden": 4,
+   "v2": {
+    "todas": -3.08,
+    "forma": 0.66,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.21,
+    "forma": 0.63,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@6e19ef6": {
+   "serie": "romanza-en-sol",
+   "rev": "6e19ef6",
+   "orden": 5,
+   "v2": {
+    "todas": -2.82,
+    "forma": 0.09,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.3,
+    "forma": 0.6,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@bff7c80": {
+   "serie": "romanza-en-sol",
+   "rev": "bff7c80",
+   "orden": 6,
+   "v2": {
+    "todas": -2.68,
+    "forma": 0.09,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.41,
+    "forma": 0.28,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@aab45c5": {
+   "serie": "romanza-en-sol",
+   "rev": "aab45c5",
+   "orden": 7,
+   "v2": {
+    "todas": -2.33,
+    "forma": 0.09,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.41,
+    "forma": 0.28,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  },
+  "romanza-en-sol@1327f57": {
+   "serie": "romanza-en-sol",
+   "rev": "1327f57",
+   "orden": 8,
+   "v2": {
+    "todas": -2.58,
+    "forma": 0.09,
+    "tramos": 2,
+    "cobertura": {
+     "medidos": 32,
+     "total": 44,
+     "no_medidos": [
+      "1–2",
+      "35–44"
+     ],
+     "plegados": []
+    }
+   },
+   "v3": {
+    "todas": -2.41,
+    "forma": 0.28,
+    "tramos": 5,
+    "cobertura": {
+     "medidos": 42,
+     "total": 44,
+     "no_medidos": [
+      "1–2"
+     ],
+     "plegados": []
+    }
+   }
+  }
+ }
+}

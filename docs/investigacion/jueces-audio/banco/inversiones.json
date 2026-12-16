@@ -1,0 +1,2152 @@
+{
+ "vals4:F1-regresos-literales": [
+  {
+   "compases": [
+    13,
+    28
+   ],
+   "dz_todas": 2.38,
+   "dz_familias": {
+    "superficie": 0.93,
+    "bajo": 0.32,
+    "capas": 0.55,
+    "forma": 0.6
+   },
+   "rasgos": [
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": 0.492,
+     "variante": -0.013,
+     "efecto_en_z": 0.48
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.389,
+     "variante": 0.045,
+     "efecto_en_z": -0.4
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ritmo_compas_repetido",
+     "original": 0.75,
+     "variante": 1.0,
+     "efecto_en_z": -0.38
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_literal",
+     "original": 0.188,
+     "variante": 0.375,
+     "efecto_en_z": -0.29
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_hueco_medio",
+     "original": 1.25,
+     "variante": 13.647,
+     "efecto_en_z": -0.27
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_duracion_altura",
+     "original": 0.363,
+     "variante": 0.053,
+     "efecto_en_z": -0.22
+    }
+   ]
+  },
+  {
+   "compases": [
+    21,
+    36
+   ],
+   "dz_todas": 1.63,
+   "dz_familias": {
+    "superficie": 1.23,
+    "bajo": 0.19,
+    "capas": 0.13,
+    "forma": 0.08
+   },
+   "rasgos": [
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.467,
+     "variante": 0.053,
+     "efecto_en_z": -0.53
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": 0.527,
+     "variante": -0.008,
+     "efecto_en_z": 0.5
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 2.003,
+     "variante": 1.457,
+     "efecto_en_z": -0.49
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_grados",
+     "original": 2.955,
+     "variante": 3.428,
+     "efecto_en_z": 0.42
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 12.5,
+     "variante": 7.714,
+     "efecto_en_z": 0.34
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "cima_en_centro",
+     "original": 0.0,
+     "variante": 0.5,
+     "efecto_en_z": -0.27
+    }
+   ]
+  },
+  {
+   "compases": [
+    45,
+    60
+   ],
+   "dz_todas": -1.15,
+   "dz_familias": {
+    "superficie": 0.04,
+    "bajo": -0.06,
+    "capas": -1.13,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.283,
+     "variante": 0.457,
+     "efecto_en_z": 0.42
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 9.657,
+     "variante": 6.471,
+     "efecto_en_z": 0.4
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_hueco_medio",
+     "original": 14.5,
+     "variante": 20.538,
+     "efecto_en_z": 0.28
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_por_grados",
+     "original": 0.05,
+     "variante": 0.219,
+     "efecto_en_z": 0.14
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_repite",
+     "original": 0.256,
+     "variante": 0.442,
+     "efecto_en_z": -0.13
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_duplica_melodia",
+     "original": 0.231,
+     "variante": 0.192,
+     "efecto_en_z": 0.12
+    }
+   ]
+  }
+ ],
+ "vals4:F2-climax-plano": [
+  {
+   "compases": [
+    77,
+    92
+   ],
+   "dz_todas": -1.47,
+   "dz_familias": {
+    "superficie": -0.17,
+    "bajo": -0.59,
+    "capas": -0.71,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "distancia_mel_bajo",
+     "original": 2.831,
+     "variante": 2.319,
+     "efecto_en_z": 0.59
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_hueco_medio",
+     "original": 6.267,
+     "variante": 1.467,
+     "efecto_en_z": 0.37
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_bajo_a_melodia",
+     "original": 30.665,
+     "variante": 25.865,
+     "efecto_en_z": 0.34
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": 0.473,
+     "variante": 0.123,
+     "efecto_en_z": 0.32
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_duracion_altura",
+     "original": 0.464,
+     "variante": 0.27,
+     "efecto_en_z": -0.13
+    }
+   ]
+  },
+  {
+   "compases": [
+    69,
+    84
+   ],
+   "dz_todas": -1.35,
+   "dz_familias": {
+    "superficie": -0.08,
+    "bajo": -0.78,
+    "capas": -0.67,
+    "forma": 0.19
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "distancia_mel_bajo",
+     "original": 2.998,
+     "variante": 2.551,
+     "efecto_en_z": 0.78
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_hueco_medio",
+     "original": 6.387,
+     "variante": 1.742,
+     "efecto_en_z": 0.35
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_bajo_a_melodia",
+     "original": 35.065,
+     "variante": 30.419,
+     "efecto_en_z": 0.33
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_duracion_altura",
+     "original": 0.387,
+     "variante": 0.012,
+     "efecto_en_z": -0.27
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_literal",
+     "original": 0.125,
+     "variante": 0.0,
+     "efecto_en_z": -0.19
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ambito",
+     "original": 9.0,
+     "variante": 19.0,
+     "efecto_en_z": 0.14
+    }
+   ]
+  }
+ ],
+ "vals4:F3-bajo-clavado": [
+  {
+   "compases": [
+    37,
+    52
+   ],
+   "dz_todas": 1.2,
+   "dz_familias": {
+    "superficie": 0.18,
+    "bajo": 0.92,
+    "capas": 0.11,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 36.0,
+     "variante": 24.0,
+     "efecto_en_z": -1.21
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "crom_por_pulso",
+     "original": 0.917,
+     "variante": 0.75,
+     "efecto_en_z": -0.15
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_grados",
+     "original": 3.34,
+     "variante": 3.057,
+     "efecto_en_z": -0.14
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_ambito",
+     "original": 47.0,
+     "variante": 35.0,
+     "efecto_en_z": -0.14
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "perfecta_en_fuerte",
+     "original": 0.312,
+     "variante": 0.188,
+     "efecto_en_z": 0.11
+    }
+   ]
+  },
+  {
+   "compases": [
+    21,
+    36
+   ],
+   "dz_todas": -1.04,
+   "dz_familias": {
+    "superficie": -0.18,
+    "bajo": 0.15,
+    "capas": -0.95,
+    "forma": -0.06
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_hr_distintos_compas",
+     "original": 0.875,
+     "variante": 1.0,
+     "efecto_en_z": 0.27
+    },
+    {
+     "familia": "capas",
+     "rasgo": "h_vocabulario",
+     "original": 0.875,
+     "variante": 1.0,
+     "efecto_en_z": 0.19
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.565,
+     "variante": 0.696,
+     "efecto_en_z": 0.17
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_notas_acorde",
+     "original": 0.993,
+     "variante": 0.979,
+     "efecto_en_z": 0.16
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_voc_entropia",
+     "original": 3.444,
+     "variante": 3.733,
+     "efecto_en_z": 0.12
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_grados",
+     "original": 2.955,
+     "variante": 3.057,
+     "efecto_en_z": 0.11
+    }
+   ]
+  },
+  {
+   "compases": [
+    77,
+    92
+   ],
+   "dz_todas": -1.03,
+   "dz_familias": {
+    "superficie": -0.02,
+    "bajo": -0.2,
+    "capas": -0.82,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.348,
+     "variante": 0.478,
+     "efecto_en_z": 0.36
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_notas_acorde",
+     "original": 0.986,
+     "variante": 0.957,
+     "efecto_en_z": 0.3
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.6,
+     "variante": 0.422,
+     "efecto_en_z": 0.25
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_hr_distintos_compas",
+     "original": 0.625,
+     "variante": 0.812,
+     "efecto_en_z": 0.18
+    },
+    {
+     "familia": "capas",
+     "rasgo": "h_vocabulario",
+     "original": 0.625,
+     "variante": 0.812,
+     "efecto_en_z": 0.14
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "distancia_mel_bajo",
+     "original": 2.831,
+     "variante": 2.902,
+     "efecto_en_z": -0.11
+    }
+   ]
+  }
+ ],
+ "vals4:F4-b-ritmo-de-a": [
+  {
+   "compases": [
+    21,
+    36
+   ],
+   "dz_todas": 0.43,
+   "dz_familias": {
+    "superficie": 0.1,
+    "bajo": -0.03,
+    "capas": -0.01,
+    "forma": 0.37
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.067,
+     "variante": 0.133,
+     "efecto_en_z": -0.37
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ritmo_compas_repetido",
+     "original": 0.733,
+     "variante": 0.867,
+     "efecto_en_z": -0.2
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_grados",
+     "original": 2.955,
+     "variante": 2.791,
+     "efecto_en_z": -0.17
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_salto_duracion",
+     "original": 0.262,
+     "variante": 0.024,
+     "efecto_en_z": 0.16
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_duracion_altura",
+     "original": 0.204,
+     "variante": 0.38,
+     "efecto_en_z": 0.13
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": 0.527,
+     "variante": 0.421,
+     "efecto_en_z": 0.1
+    }
+   ]
+  },
+  {
+   "compases": [
+    37,
+    52
+   ],
+   "dz_todas": -0.38,
+   "dz_familias": {
+    "superficie": 0.03,
+    "bajo": -0.22,
+    "capas": -0.04,
+    "forma": -0.15
+   },
+   "rasgos": [
+    {
+     "familia": "superficie",
+     "rasgo": "sincopas_por_compas",
+     "original": 0.312,
+     "variante": 0.0,
+     "efecto_en_z": -0.99
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.0,
+     "variante": 0.467,
+     "efecto_en_z": 0.84
+    },
+    {
+     "familia": "forma",
+     "rasgo": "cima_compases",
+     "original": 0.5,
+     "variante": 1.0,
+     "efecto_en_z": 0.84
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.071,
+     "variante": 0.2,
+     "efecto_en_z": -0.73
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_salto_duracion",
+     "original": 0.357,
+     "variante": -0.234,
+     "efecto_en_z": 0.31
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "motivo_variado",
+     "original": 0.444,
+     "variante": 0.08,
+     "efecto_en_z": 0.29
+    }
+   ]
+  },
+  {
+   "compases": [
+    45,
+    60
+   ],
+   "dz_todas": -0.32,
+   "dz_familias": {
+    "superficie": -0.42,
+    "bajo": -0.06,
+    "capas": -0.19,
+    "forma": 0.35
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.0,
+     "variante": 0.214,
+     "efecto_en_z": -1.15
+    },
+    {
+     "familia": "forma",
+     "rasgo": "cima_compases",
+     "original": 0.5,
+     "variante": 1.0,
+     "efecto_en_z": 0.71
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "cima_repetida",
+     "original": 0.038,
+     "variante": 0.077,
+     "efecto_en_z": 0.56
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.062,
+     "variante": 0.214,
+     "efecto_en_z": 0.45
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "sincopas_por_compas",
+     "original": 0.062,
+     "variante": 0.0,
+     "efecto_en_z": -0.23
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ritmo_compas_repetido",
+     "original": 0.615,
+     "variante": 0.929,
+     "efecto_en_z": -0.22
+    }
+   ]
+  }
+ ],
+ "vals4:F5-acomp-arpegiado": [
+  {
+   "compases": [
+    29,
+    44
+   ],
+   "dz_todas": 0.78,
+   "dz_familias": {
+    "superficie": 0.0,
+    "bajo": 0.02,
+    "capas": 0.76,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 6.545,
+     "variante": 18.143,
+     "efecto_en_z": -0.84
+    }
+   ]
+  },
+  {
+   "compases": [
+    21,
+    36
+   ],
+   "dz_todas": 0.65,
+   "dz_familias": {
+    "superficie": 0.17,
+    "bajo": 0.1,
+    "capas": 0.38,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 12.5,
+     "variante": 18.0,
+     "efecto_en_z": -0.36
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_grados",
+     "original": 2.955,
+     "variante": 2.793,
+     "efecto_en_z": -0.17
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_notas_por_pulso",
+     "original": 0.708,
+     "variante": 0.854,
+     "efecto_en_z": -0.11
+    }
+   ]
+  },
+  {
+   "compases": [
+    37,
+    52
+   ],
+   "dz_todas": 0.57,
+   "dz_familias": {
+    "superficie": 0.02,
+    "bajo": 0.01,
+    "capas": 0.53,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 5.571,
+     "variante": 14.625,
+     "efecto_en_z": -0.76
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "reparto",
+     "original": 0.296,
+     "variante": 0.377,
+     "efecto_en_z": -0.2
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.062,
+     "variante": 0.0,
+     "efecto_en_z": 0.1
+    }
+   ]
+  }
+ ],
+ "rondo:F1-regresos-literales": [
+  {
+   "compases": [
+    121,
+    144
+   ],
+   "dz_todas": -1.9,
+   "dz_familias": {
+    "superficie": 0.03,
+    "bajo": -1.14,
+    "capas": 0.0,
+    "forma": -0.8
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "cima_compases",
+     "original": 0.667,
+     "variante": 1.667,
+     "efecto_en_z": 0.99
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "distancia_mel_bajo",
+     "original": 2.858,
+     "variante": 2.175,
+     "efecto_en_z": 0.9
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 12.0,
+     "variante": 19.0,
+     "efecto_en_z": 0.59
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 7.471,
+     "variante": 10.647,
+     "efecto_en_z": -0.29
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.087,
+     "variante": 0.13,
+     "efecto_en_z": -0.25
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.395,
+     "variante": 0.222,
+     "efecto_en_z": -0.22
+    }
+   ]
+  },
+  {
+   "compases": [
+    49,
+    72
+   ],
+   "dz_todas": -1.86,
+   "dz_familias": {
+    "superficie": -0.19,
+    "bajo": -0.45,
+    "capas": -0.99,
+    "forma": -0.22
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 26.0,
+     "variante": 19.0,
+     "efecto_en_z": -0.55
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.304,
+     "variante": 0.217,
+     "efecto_en_z": 0.51
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "distancia_mel_bajo",
+     "original": 2.941,
+     "variante": 2.558,
+     "efecto_en_z": 0.48
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_bajo_a_melodia",
+     "original": 32.511,
+     "variante": 25.513,
+     "efecto_en_z": 0.47
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ambito",
+     "original": 15.0,
+     "variante": 30.0,
+     "efecto_en_z": 0.39
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_voc_entropia",
+     "original": 2.676,
+     "variante": 2.056,
+     "efecto_en_z": 0.27
+    }
+   ]
+  },
+  {
+   "compases": [
+    61,
+    84
+   ],
+   "dz_todas": -1.11,
+   "dz_familias": {
+    "superficie": 0.23,
+    "bajo": -0.08,
+    "capas": -1.09,
+    "forma": -0.16
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_bajo_a_melodia",
+     "original": 26.316,
+     "variante": 19.281,
+     "efecto_en_z": 0.54
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "distancia_mel_bajo",
+     "original": 2.312,
+     "variante": 1.903,
+     "efecto_en_z": 0.47
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 15.553,
+     "variante": 10.765,
+     "efecto_en_z": 0.33
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_duplica_melodia",
+     "original": 0.269,
+     "variante": 0.178,
+     "efecto_en_z": 0.28
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.167,
+     "variante": 0.125,
+     "efecto_en_z": 0.23
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 1.735,
+     "variante": 1.891,
+     "efecto_en_z": 0.19
+    }
+   ]
+  }
+ ],
+ "rondo:F2-climax-plano": [
+  {
+   "compases": [
+    97,
+    120
+   ],
+   "dz_todas": -1.97,
+   "dz_familias": {
+    "superficie": -0.32,
+    "bajo": -0.04,
+    "capas": 0.12,
+    "forma": -1.73
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "cima_compases",
+     "original": 0.333,
+     "variante": 1.667,
+     "efecto_en_z": 1.73
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "cima_repetida",
+     "original": 0.011,
+     "variante": 0.054,
+     "efecto_en_z": 0.15
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_hueco_medio",
+     "original": 21.054,
+     "variante": 18.473,
+     "efecto_en_z": -0.12
+    }
+   ]
+  }
+ ],
+ "rondo:F3-bajo-clavado": [
+  {
+   "compases": [
+    157,
+    180
+   ],
+   "dz_todas": -2.04,
+   "dz_familias": {
+    "superficie": -0.21,
+    "bajo": -0.46,
+    "capas": -1.37,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_notas_acorde",
+     "original": 0.996,
+     "variante": 0.933,
+     "efecto_en_z": 0.67
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.48,
+     "variante": 0.2,
+     "efecto_en_z": 0.54
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.318,
+     "variante": 0.432,
+     "efecto_en_z": 0.28
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_por_grados",
+     "original": 0.391,
+     "variante": 0.167,
+     "efecto_en_z": -0.25
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_repite",
+     "original": 0.48,
+     "variante": 0.72,
+     "efecto_en_z": 0.16
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_m_directo",
+     "original": 0.381,
+     "variante": 0.238,
+     "efecto_en_z": 0.16
+    }
+   ]
+  },
+  {
+   "compases": [
+    25,
+    48
+   ],
+   "dz_todas": -1.89,
+   "dz_familias": {
+    "superficie": -0.14,
+    "bajo": -0.75,
+    "capas": -1.0,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.311,
+     "variante": 0.533,
+     "efecto_en_z": 0.63
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.513,
+     "variante": 0.308,
+     "efecto_en_z": 0.45
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_notas_acorde",
+     "original": 0.989,
+     "variante": 0.947,
+     "efecto_en_z": 0.45
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_repite",
+     "original": 0.359,
+     "variante": 0.59,
+     "efecto_en_z": 0.16
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "mov_contrario",
+     "original": 0.462,
+     "variante": 0.2,
+     "efecto_en_z": 0.13
+    }
+   ]
+  },
+  {
+   "compases": [
+    160,
+    183
+   ],
+   "dz_todas": -1.74,
+   "dz_familias": {
+    "superficie": -0.21,
+    "bajo": -0.57,
+    "capas": -0.96,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.5,
+     "variante": 0.182,
+     "efecto_en_z": 0.54
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_notas_acorde",
+     "original": 0.996,
+     "variante": 0.952,
+     "efecto_en_z": 0.49
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.293,
+     "variante": 0.415,
+     "efecto_en_z": 0.3
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "mov_contrario",
+     "original": 0.25,
+     "variante": 0.062,
+     "efecto_en_z": 0.19
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.0,
+     "variante": 0.042,
+     "efecto_en_z": -0.17
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "perfecta_en_fuerte",
+     "original": 0.542,
+     "variante": 0.333,
+     "efecto_en_z": 0.15
+    }
+   ]
+  }
+ ],
+ "rondo:F4-b-ritmo-de-a": [
+  {
+   "compases": [
+    25,
+    48
+   ],
+   "dz_todas": 1.09,
+   "dz_familias": {
+    "superficie": 0.13,
+    "bajo": -0.04,
+    "capas": -0.11,
+    "forma": 1.1
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.273,
+     "variante": 0.455,
+     "efecto_en_z": -1.1
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 2.039,
+     "variante": 1.752,
+     "efecto_en_z": -0.28
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.042,
+     "variante": 0.0,
+     "efecto_en_z": 0.2
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.094,
+     "variante": 0.242,
+     "efecto_en_z": 0.18
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_medio",
+     "original": 2.874,
+     "variante": 3.393,
+     "efecto_en_z": 0.16
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "sincopas_por_compas",
+     "original": 0.083,
+     "variante": 0.0,
+     "efecto_en_z": -0.14
+    }
+   ]
+  },
+  {
+   "compases": [
+    49,
+    72
+   ],
+   "dz_todas": -0.64,
+   "dz_familias": {
+    "superficie": -0.12,
+    "bajo": -0.01,
+    "capas": 0.0,
+    "forma": -0.51
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.304,
+     "variante": 0.217,
+     "efecto_en_z": 0.51
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 1.858,
+     "variante": 1.741,
+     "efecto_en_z": -0.14
+    }
+   ]
+  },
+  {
+   "compases": [
+    37,
+    60
+   ],
+   "dz_todas": 0.48,
+   "dz_familias": {
+    "superficie": 0.16,
+    "bajo": 0.09,
+    "capas": -0.05,
+    "forma": 0.28
+   },
+   "rasgos": [
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 2.042,
+     "variante": 1.599,
+     "efecto_en_z": -0.45
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.364,
+     "variante": 0.409,
+     "efecto_en_z": -0.28
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_prediccion",
+     "original": 2.732,
+     "variante": 3.292,
+     "efecto_en_z": 0.24
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.083,
+     "variante": 0.0,
+     "efecto_en_z": 0.2
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "motivo_literal",
+     "original": 0.485,
+     "variante": 0.15,
+     "efecto_en_z": -0.19
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_medio",
+     "original": 2.554,
+     "variante": 3.115,
+     "efecto_en_z": 0.16
+    }
+   ]
+  }
+ ],
+ "rondo:F5-acomp-arpegiado": [
+  {
+   "compases": [
+    133,
+    156
+   ],
+   "dz_todas": 2.32,
+   "dz_familias": {
+    "superficie": -0.02,
+    "bajo": 1.7,
+    "capas": 0.64,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 9.0,
+     "variante": 23.974,
+     "efecto_en_z": -0.86
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 12.0,
+     "variante": 19.0,
+     "efecto_en_z": 0.7
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "relleno_mel_por_bajo",
+     "original": 5.053,
+     "variante": 2.087,
+     "efecto_en_z": -0.62
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_por_grados",
+     "original": 0.429,
+     "variante": 0.071,
+     "efecto_en_z": -0.43
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_semitonos",
+     "original": 0.286,
+     "variante": 0.0,
+     "efecto_en_z": -0.41
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.5,
+     "variante": 0.727,
+     "efecto_en_z": -0.37
+    }
+   ]
+  },
+  {
+   "compases": [
+    145,
+    168
+   ],
+   "dz_todas": 1.66,
+   "dz_familias": {
+    "superficie": 0.02,
+    "bajo": 1.22,
+    "capas": 0.42,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 20.0,
+     "variante": 29.0,
+     "efecto_en_z": 0.77
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "relleno_mel_por_bajo",
+     "original": 5.333,
+     "variante": 2.489,
+     "efecto_en_z": -0.54
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_por_grados",
+     "original": 0.529,
+     "variante": 0.186,
+     "efecto_en_z": -0.4
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_semitonos",
+     "original": 0.294,
+     "variante": 0.047,
+     "efecto_en_z": -0.37
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.306,
+     "variante": 0.167,
+     "efecto_en_z": -0.35
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.55,
+     "variante": 0.75,
+     "efecto_en_z": -0.31
+    }
+   ]
+  },
+  {
+   "compases": [
+    121,
+    144
+   ],
+   "dz_todas": 1.64,
+   "dz_familias": {
+    "superficie": 0.06,
+    "bajo": 0.63,
+    "capas": 0.96,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 7.471,
+     "variante": 24.0,
+     "efecto_en_z": -1.01
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 12.0,
+     "variante": 19.0,
+     "efecto_en_z": 0.59
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "relleno_mel_por_bajo",
+     "original": 3.406,
+     "variante": 1.912,
+     "efecto_en_z": -0.36
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "reparto",
+     "original": 0.073,
+     "variante": 0.14,
+     "efecto_en_z": -0.21
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_por_grados",
+     "original": 0.278,
+     "variante": 0.096,
+     "efecto_en_z": -0.2
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_semitonos",
+     "original": 0.167,
+     "variante": 0.038,
+     "efecto_en_z": -0.15
+    }
+   ]
+  }
+ ],
+ "tarantela:F1-regresos-literales": [
+  {
+   "compases": [
+    105,
+    120
+   ],
+   "dz_todas": -3.65,
+   "dz_familias": {
+    "superficie": -1.25,
+    "bajo": -0.66,
+    "capas": 0.5,
+    "forma": -2.24
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "cima_compases",
+     "original": 0.5,
+     "variante": 1.5,
+     "efecto_en_z": 1.34
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.4,
+     "variante": 0.267,
+     "efecto_en_z": 0.86
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "sincopas_por_compas",
+     "original": 0.062,
+     "variante": 0.25,
+     "efecto_en_z": 0.6
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 14.0,
+     "variante": 19.0,
+     "efecto_en_z": 0.51
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "cima_en_centro",
+     "original": 1.0,
+     "variante": 0.0,
+     "efecto_en_z": 0.42
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "cima_repetida",
+     "original": 0.013,
+     "variante": 0.048,
+     "efecto_en_z": 0.41
+    }
+   ]
+  },
+  {
+   "compases": [
+    113,
+    128
+   ],
+   "dz_todas": -1.6,
+   "dz_familias": {
+    "superficie": 0.08,
+    "bajo": -1.62,
+    "capas": 0.77,
+    "forma": -0.84
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 30.0,
+     "variante": 36.0,
+     "efecto_en_z": 0.74
+    },
+    {
+     "familia": "forma",
+     "rasgo": "cima_compases",
+     "original": 0.5,
+     "variante": 1.0,
+     "efecto_en_z": 0.65
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.062,
+     "variante": 0.0,
+     "efecto_en_z": 0.37
+    },
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.188,
+     "variante": 0.125,
+     "efecto_en_z": 0.3
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_notas_acorde",
+     "original": 0.933,
+     "variante": 0.962,
+     "efecto_en_z": -0.29
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "arpegio_frac",
+     "original": 0.111,
+     "variante": 0.043,
+     "efecto_en_z": 0.25
+    }
+   ]
+  },
+  {
+   "compases": [
+    97,
+    112
+   ],
+   "dz_todas": -0.8,
+   "dz_familias": {
+    "superficie": -0.71,
+    "bajo": 0.05,
+    "capas": 0.29,
+    "forma": -0.43
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.4,
+     "variante": 0.333,
+     "efecto_en_z": 0.43
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "sincopas_por_compas",
+     "original": 0.125,
+     "variante": 0.25,
+     "efecto_en_z": 0.32
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "motivo_variado",
+     "original": 0.677,
+     "variante": 0.389,
+     "efecto_en_z": 0.23
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": 0.478,
+     "variante": 0.206,
+     "efecto_en_z": 0.18
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "cima_en_centro",
+     "original": 0.667,
+     "variante": 0.333,
+     "efecto_en_z": 0.15
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "arpegio_frac",
+     "original": 0.046,
+     "variante": 0.07,
+     "efecto_en_z": -0.15
+    }
+   ]
+  }
+ ],
+ "tarantela:F2-climax-plano": [
+  {
+   "compases": [
+    89,
+    104
+   ],
+   "dz_todas": -0.91,
+   "dz_familias": {
+    "superficie": -0.03,
+    "bajo": 0.03,
+    "capas": 0.01,
+    "forma": -0.91
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "cima_compases",
+     "original": 0.5,
+     "variante": 1.0,
+     "efecto_en_z": 0.91
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "cima_repetida",
+     "original": 0.015,
+     "variante": 0.03,
+     "efecto_en_z": 0.2
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": 0.278,
+     "variante": 0.006,
+     "efecto_en_z": 0.15
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_duracion_altura",
+     "original": 0.3,
+     "variante": -0.034,
+     "efecto_en_z": -0.15
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 1.75,
+     "variante": 1.651,
+     "efecto_en_z": -0.14
+    }
+   ]
+  },
+  {
+   "compases": [
+    97,
+    112
+   ],
+   "dz_todas": 0.09,
+   "dz_familias": {
+    "superficie": 0.05,
+    "bajo": 0.03,
+    "capas": 0.01,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": 0.478,
+     "variante": 0.04,
+     "efecto_en_z": 0.28
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 1.889,
+     "variante": 1.771,
+     "efecto_en_z": -0.15
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_duracion_altura",
+     "original": 0.288,
+     "variante": 0.049,
+     "efecto_en_z": -0.13
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ambito",
+     "original": 26.0,
+     "variante": 22.0,
+     "efecto_en_z": -0.12
+    }
+   ]
+  }
+ ],
+ "tarantela:F3-bajo-clavado": [
+  {
+   "compases": [
+    105,
+    120
+   ],
+   "dz_todas": -3.03,
+   "dz_familias": {
+    "superficie": -0.36,
+    "bajo": -1.29,
+    "capas": -1.38,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.3,
+     "variante": 0.7,
+     "efecto_en_z": 1.13
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.679,
+     "variante": 0.25,
+     "efecto_en_z": 0.88
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_repite",
+     "original": 0.321,
+     "variante": 0.75,
+     "efecto_en_z": 0.39
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "arpegio_frac",
+     "original": 0.09,
+     "variante": 0.038,
+     "efecto_en_z": 0.38
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.062,
+     "variante": 0.0,
+     "efecto_en_z": 0.37
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "mov_contrario",
+     "original": 0.423,
+     "variante": 0.08,
+     "efecto_en_z": 0.28
+    }
+   ]
+  },
+  {
+   "compases": [
+    113,
+    128
+   ],
+   "dz_todas": -2.86,
+   "dz_familias": {
+    "superficie": -0.21,
+    "bajo": -1.07,
+    "capas": -1.57,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.931,
+     "variante": 0.414,
+     "efecto_en_z": 0.92
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.067,
+     "variante": 0.433,
+     "efecto_en_z": 0.87
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.062,
+     "variante": 0.0,
+     "efecto_en_z": 0.37
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_notas_acorde",
+     "original": 0.933,
+     "variante": 0.878,
+     "efecto_en_z": 0.37
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_repite",
+     "original": 0.069,
+     "variante": 0.552,
+     "efecto_en_z": 0.3
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "mov_contrario",
+     "original": 0.429,
+     "variante": 0.071,
+     "efecto_en_z": 0.29
+    }
+   ]
+  },
+  {
+   "compases": [
+    137,
+    152
+   ],
+   "dz_todas": -2.7,
+   "dz_familias": {
+    "superficie": -0.51,
+    "bajo": -0.33,
+    "capas": -1.86,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_bajo_repite_pulso",
+     "original": 0.2,
+     "variante": 0.667,
+     "efecto_en_z": 1.41
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_cambia_pc",
+     "original": 0.759,
+     "variante": 0.345,
+     "efecto_en_z": 0.73
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 30.0,
+     "variante": 26.0,
+     "efecto_en_z": -0.39
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "paralelas_perfectas_por_compas",
+     "original": 0.062,
+     "variante": 0.0,
+     "efecto_en_z": 0.32
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_m_directo",
+     "original": 0.385,
+     "variante": 0.174,
+     "efecto_en_z": 0.3
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bl_b_repite",
+     "original": 0.207,
+     "variante": 0.655,
+     "efecto_en_z": 0.28
+    }
+   ]
+  }
+ ],
+ "tarantela:F4-b-ritmo-de-a": [
+  {
+   "compases": [
+    41,
+    56
+   ],
+   "dz_todas": 2.31,
+   "dz_familias": {
+    "superficie": 0.42,
+    "bajo": 0.05,
+    "capas": -0.22,
+    "forma": 2.05
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.125,
+     "variante": 0.5,
+     "efecto_en_z": -2.08
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 1.529,
+     "variante": 2.368,
+     "efecto_en_z": 0.74
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_prediccion",
+     "original": 3.46,
+     "variante": 2.53,
+     "efecto_en_z": -0.51
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.031,
+     "variante": 0.5,
+     "efecto_en_z": 0.49
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "largas_altura_rel",
+     "original": -0.224,
+     "variante": 0.124,
+     "efecto_en_z": -0.32
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_medio",
+     "original": 4.075,
+     "variante": 3.086,
+     "efecto_en_z": -0.28
+    }
+   ]
+  },
+  {
+   "compases": [
+    33,
+    48
+   ],
+   "dz_todas": 1.46,
+   "dz_familias": {
+    "superficie": -0.4,
+    "bajo": 0.29,
+    "capas": -0.09,
+    "forma": 1.65
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.125,
+     "variante": 0.438,
+     "efecto_en_z": -1.7
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.062,
+     "variante": 0.576,
+     "efecto_en_z": 0.53
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 1.857,
+     "variante": 2.308,
+     "efecto_en_z": 0.41
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "rho_salto_duracion",
+     "original": -0.168,
+     "variante": 0.382,
+     "efecto_en_z": -0.37
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_prediccion",
+     "original": 3.298,
+     "variante": 2.649,
+     "efecto_en_z": -0.34
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "sincopas_por_compas",
+     "original": 0.0,
+     "variante": 0.25,
+     "efecto_en_z": 0.32
+    }
+   ]
+  },
+  {
+   "compases": [
+    25,
+    40
+   ],
+   "dz_todas": 1.24,
+   "dz_familias": {
+    "superficie": -0.12,
+    "bajo": 0.0,
+    "capas": -0.1,
+    "forma": 1.47
+   },
+   "rasgos": [
+    {
+     "familia": "forma",
+     "rasgo": "eco_ritmo",
+     "original": 0.125,
+     "variante": 0.375,
+     "efecto_en_z": -1.47
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "ic_de",
+     "original": 1.634,
+     "variante": 2.013,
+     "efecto_en_z": 0.36
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "repeticion_nota",
+     "original": 0.061,
+     "variante": 0.271,
+     "efecto_en_z": 0.27
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "sincopas_por_compas",
+     "original": 0.125,
+     "variante": 0.25,
+     "efecto_en_z": 0.19
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_grados",
+     "original": 3.025,
+     "variante": 2.856,
+     "efecto_en_z": -0.15
+    },
+    {
+     "familia": "superficie",
+     "rasgo": "entropia_prediccion",
+     "original": 3.44,
+     "variante": 3.153,
+     "efecto_en_z": -0.14
+    }
+   ]
+  }
+ ],
+ "tarantela:F5-acomp-arpegiado": [
+  {
+   "compases": [
+    89,
+    104
+   ],
+   "dz_todas": -0.78,
+   "dz_familias": {
+    "superficie": -0.08,
+    "bajo": -0.65,
+    "capas": -0.05,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 13.0,
+     "variante": 25.0,
+     "efecto_en_z": 0.55
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_notas_por_pulso",
+     "original": 2.062,
+     "variante": 2.938,
+     "efecto_en_z": -0.24
+    }
+   ]
+  },
+  {
+   "compases": [
+    97,
+    112
+   ],
+   "dz_todas": -0.7,
+   "dz_familias": {
+    "superficie": 0.01,
+    "bajo": -0.52,
+    "capas": -0.18,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_ambito",
+     "original": 13.0,
+     "variante": 24.0,
+     "efecto_en_z": 0.49
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_duplica_melodia",
+     "original": 0.308,
+     "variante": 0.231,
+     "efecto_en_z": 0.17
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_notas_por_pulso",
+     "original": 2.156,
+     "variante": 2.719,
+     "efecto_en_z": -0.15
+    }
+   ]
+  },
+  {
+   "compases": [
+    137,
+    152
+   ],
+   "dz_todas": 0.64,
+   "dz_familias": {
+    "superficie": -0.02,
+    "bajo": 0.58,
+    "capas": 0.08,
+    "forma": 0.0
+   },
+   "rasgos": [
+    {
+     "familia": "capas",
+     "rasgo": "ac_espacio_sobre_bajo",
+     "original": 8.944,
+     "variante": 17.533,
+     "efecto_en_z": -0.67
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_por_grados",
+     "original": 0.333,
+     "variante": 0.015,
+     "efecto_en_z": -0.38
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_hueco_medio",
+     "original": 17.655,
+     "variante": 24.545,
+     "efecto_en_z": 0.33
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "bajo_semitonos",
+     "original": 0.242,
+     "variante": 0.015,
+     "efecto_en_z": -0.31
+    },
+    {
+     "familia": "capas",
+     "rasgo": "ac_acomp_bajo_a_melodia",
+     "original": 30.649,
+     "variante": 26.825,
+     "efecto_en_z": 0.27
+    },
+    {
+     "familia": "bajo",
+     "rasgo": "relleno_mel_por_bajo",
+     "original": 1.375,
+     "variante": 0.809,
+     "efecto_en_z": 0.12
+    }
+   ]
+  }
+ ]
+}

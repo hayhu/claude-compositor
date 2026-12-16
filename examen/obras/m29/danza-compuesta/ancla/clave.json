@@ -1,0 +1,194 @@
+{
+ "p01/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tema-c",
+  "B": "schumann-op68-36",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p01/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "schumann-op68-36",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p02/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tema-c",
+  "B": "chaikovski-op37-8",
+  "transporte_ancla": {
+   "mel": [
+    12,
+    20
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p02/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "chaikovski-op37-8",
+  "B": "tema-c",
+  "transporte_ancla": {
+   "mel": [
+    12,
+    20
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p03/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tema-b",
+  "B": "chaikovski-op37-8",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p03/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "chaikovski-op37-8",
+  "B": "tema-b",
+  "transporte_ancla": {
+   "mel": [
+    5,
+    8
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p04/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tema-a",
+  "B": "schumann-op68-36",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p04/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "schumann-op68-36",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p05/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tema-b",
+  "B": "schumann-op68-36",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p05/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "schumann-op68-36",
+  "B": "tema-b",
+  "transporte_ancla": {
+   "mel": [
+    7,
+    12
+   ],
+   "baj": [
+    0,
+    0
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p06/o1": {
+  "grupo": "seis-octavos-menor",
+  "A": "tema-a",
+  "B": "chaikovski-op37-8",
+  "transporte_ancla": {
+   "mel": [
+    12,
+    20
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ },
+ "p06/o2": {
+  "grupo": "seis-octavos-menor",
+  "A": "chaikovski-op37-8",
+  "B": "tema-a",
+  "transporte_ancla": {
+   "mel": [
+    12,
+    20
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "sol menor"
+ }
+}

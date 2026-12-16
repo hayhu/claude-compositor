@@ -1,0 +1,56 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve de concierto para violín y piano (~02:55) de carácter vivo y clásico-romántico. 1) Forma: exposición del tema principal A en modo mayor (00:00–00:25); sección contrastante B en tonalidad vecina/dominante (00:26–00:51); puente lírico y modulante de carácter sereno (00:52–01:05) que enlaza con un episodio central en modo menor (01:05–01:18); transición trémula/oscilante (01:18–01:28) y desarrollo ascendente hacia el clímax (01:28–01:52); regreso del tema A por primera vez tras la exposición, en versión amplia y con continuación enérgica (01:52–02:13); cadencia de violín solo con dobles cuerdas y arpegio ascendente (02:13–02:27); coda con inicio lírico amplio (02:27–02:38) y cierre brillante y enérgico (02:38–02:55). 2) Melodía principal: motivo ágil, rítmico y saltón en modo mayor con respuestas en escalas rápidas; dentro del tema alcanza un punto agudo luminoso hacia 00:12–00:20, mientras la cima melódica global llega en la nota aguda sostenida del clímax (01:44–01:48). 3) Bajo y acompañamiento: el bajo se mueve siempre con dirección armónica clara (no queda estático) y el acompañamiento cambia de textura por secciones: rítmico y dialogante en A (00:00–00:25), acordes marcados y arpegios ligeros en B (00:26–00:51), arpegios fluidos y suaves en el puente lírico (00:52–01:05), acordes densos y graves en el episodio menor (01:05–01:18), pulsación creciente y escalas en el empuje (01:18–01:44), silencio total en la cadencia (02:13–02:27) y sostén lírico luego incisivo en la coda (02:27–02:55). 4) Contraste: real en ritmo, registro, tonalidad y textura entre la vivacidad inicial, la calma cantabile del puente (00:52), el registro grave y sombrío del episodio menor (01:05), el registro agudo brillante de la transición (01:18) y la desnudez retórica de la cadencia (02:13). 5) Clímax: en 01:44–01:52, muy bien preparado a lo largo de ~40 s desde el episodio menor (01:05), pasando por la oscilación aguda ascendente (01:18) y las secuencias virtuosísticas crecientes (01:28–01:44) hasta la nota aguda sostenida sobre acordes plenos del piano y su descenso cadencial. Separando composición de producción: la escritura formal y temática está muy cuidada, mientras la producción es claramente sintética (violín virtual algo nasal con vibrato uniforme y piano digital limpio pero poco orgánico, con reverberación ligera).",
+    "B": "Versión alternativa de la misma pieza para violín y piano (~02:50) con exactamente la misma producción sintética (mismo timbre de violín y piano virtual, mezcla y sala), pero con dos cambios formales claros respecto a A. 1) Forma: exposición idéntica del tema A (00:00–00:25) y de la sección B (00:26–00:51); en lugar del puente lírico, entra de inmediato un regreso abreviado del tema A (~14 s, 00:52–01:06), configurando un esquema de rondó (A–B–A–C–A); le siguen de forma idéntica el episodio en modo menor (01:06–01:19), la transición aguda oscilante (01:19–01:29) y el ascenso al clímax (01:29–01:53); después el tema A vuelve por segunda vez, de nuevo abreviado (~14 s, 01:53–02:07, sin la continuación brillante que tiene A), pasando directo a la misma cadencia de violín solo (02:07–02:22) y la misma coda (02:22–02:50). 2) Melodía principal: idéntica a A en su idea, impulso y cima local (00:12–00:20) y global en el clímax (01:45–01:49). 3) Bajo y acompañamiento: igualmente direccional en el bajo y variado en texturas en las secciones compartidas, pero sin la textura suave de arpegios fluidos de 00:52–01:05 (aquí vuelve la textura rítmica viva del inicio). 4) Contraste: conserva los contrastes fuertes del episodio menor (01:06), la transición aguda (01:19), la cadencia (02:07) y la coda (02:22), pero pierde el respiro lírico intermedio de 00:52–01:05, manteniendo el mismo pulso vivo durante más de un minuto seguido y cortando de forma más brusca hacia el episodio menor en 01:06. 5) Clímax: idéntico en ubicación relativa y preparación inmediata (01:45–01:53), aunque su resolución al regreso del tema A (01:53–02:07) resulta menos fresca y algo precipitada por repetir el mismo bloque abreviado ya oído en 00:52–01:06. En producción es indistinguible de A."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:52–01:05 — En A hay un puente lírico, suave y modulante (violín cantabile sobre arpegios fluidos del piano) que prepara el cambio a modo menor; en B (00:52–01:06) se sustituye por un regreso abreviado del tema principal A en plena energía, seguido de un paso más brusco al episodio menor.",
+    "01:52–02:13 — Tras el clímax, A presenta el primer regreso del tema principal en forma más amplia (~21 s), con una continuación brillante antes de la cadencia; en B (01:53–02:07) es la segunda reaparición del tema A y se acorta (~14 s, omitiendo esa continuación) para entrar antes en la cadencia."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 5,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 3,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:25 — Tema principal A vivo y reconocible en modo mayor, con bajo móvil y diálogo ágil entre violín y piano.",
+      "00:26–00:51 — Sección B en tonalidad vecina con acordes marcados y arpegios ligeros que refrescan la textura.",
+      "00:52–01:05 — Puente lírico y sereno sobre arpegios fluidos del piano que da respiro expresivo y modula suavemente hacia el modo menor.",
+      "01:05–01:18 — Episodio en modo menor con melodía expresiva en registro grave del violín y acordes solemnes.",
+      "01:18–01:52 — Preparación progresiva del clímax (oscilación aguda, secuencias virtuosísticas ascendentes y cima en nota aguda sostenida en 01:44–01:48).",
+      "01:52–02:13 — Regreso largamente esperado y más completo del tema A con continuación enérgica antes de detenerse para la cadencia.",
+      "02:13–02:55 — Cadencia de violín solo con dobles cuerdas y coda que combina fraseo lírico amplio (02:27) y cierre festivo."
+    ],
+    "B": [
+      "00:00–00:51 — Exposición del tema A y sección B idénticas a la grabación A.",
+      "00:52–01:06 — Regreso temprano y abreviado del tema A en lugar de un puente contrastante; mantiene el mismo empuje rítmico y corta de forma más abrupta hacia el episodio menor en 01:06.",
+      "01:06–01:53 — Episodio menor, transición aguda, desarrollo ascendente y clímax (01:45–01:49) idénticos a A.",
+      "01:53–02:07 — Segundo regreso del tema A, repetido en la misma versión recortada de ~14 s, que resta impacto a la vuelta tras el clímax y apura la llegada a la cadencia.",
+      "02:07–02:50 — Cadencia de violín solo y coda idénticas a A."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

@@ -1,0 +1,220 @@
+# ============================================================================
+# PLAN MODELO DE LO LENTO (método 2.4, «canon»). Se rellena en F2 (concepto), F3 (forma), F4 (dúo y armonía)
+# y F6 (textura). Es un ejemplo completo y válido: sustituye los valores por los de tu obra.
+# Las reglas se citan por su id del canon (references/reglas.toml); las cifras están allí.
+# artefactos/plan.toml es una copia exacta de artefactos/plan-lento.toml: la usa la prueba del validador.
+# Para lo rápido: artefactos/plan-rapido.toml.
+# Validar:  python herramientas/validar_plan.py obras/<fecha>-<slug>/plan.toml
+# ============================================================================
+
+[obra]
+titulo = "Nocturno en re menor"
+slug = "nocturno-en-re"
+plantilla = "violonchelo-piano"      # violonchelo-piano | violin-piano | piano-solo | cuarteto-cuerda
+estilo = "romantico"                 # fichero de references/estilos/
+caracter = "nocturno"                # semillas.md §1
+tonalidad = "re menor"
+compas = "4/4"
+tempo = 60                           # pulsos por minuto (unidad del metrónomo)
+unidad_tempo = "4"                   # "4" = negra, "4." = negra con puntillo, "2." = blanca con puntillo
+anacrusa = false                     # true si empieza con \partial (la primera sección empieza en el c. 0)
+duracion_min = 3.0
+compases_totales = 45                # = duracion_min × tempo ÷ pulsos por compás (forma.compases)
+recurso_firma = "Motivo de suspiro (2.ª descendente con apoyatura) en todas las secciones"
+modo = "colaborativo"                # colaborativo (pausas en F2, F5 y F9) | autonomo
+version_metodo = 2                   # proc.version: 2 = «dúo primero», cada sección declara su bajo
+                                     # ([secciones.bajo]); sin el campo, 1 (planes viejos). Las versiones
+                                     # 2.1–2.4 usan también el 2 y añaden el campo opcional «cambia».
+
+[concepto]
+imagen = "Insomnio: pensamientos que giran"          # semillas.md §5 o propia
+narrativa = """
+La noche empieza quieta (introducción y A). En B, un recuerdo luminoso en fa mayor, que se
+oscurece con un acorde inesperado. La retransición acumula inquietud sobre la dominante y
+el tema vuelve desgarrado en el registro agudo del violonchelo (clímax). La coda se apaga
+con el suspiro del motivo, cada vez más grave.
+"""
+promesa = "El Si♭ de la bordadura (c. 3), nota extraña que la obra reinterpreta: raíz del bVI prestado en B, bajo que baja hacia la N6 en el clímax y semitono Si♭–La de la coda (tema.promesa)"
+linea_fondo = "La (5.º) prolongado en A; Do en B; la cima Re4 solo en el clímax; el descenso 2–1 guardado para la coda (mel.linea-fondo, mel.cima)"
+
+[motivo]
+# La idea germinal (tema.germinal), que se completa en F5. Identidad por el ritmo y una nota que gira
+# (mel.motivo, mel.linea-fondo); el salto, si lo hay, es el del maestro (mel.salto).
+descripcion = "Célula que gira en torno al La (5.º grado), en la cuerda La: La repetido, bordadura Si♭–La y suspiro La–Sol (apoyatura sobre i), en una 3.ª; en el segundo miembro, el mismo ritmo un grado más arriba"
+ritmo = "negra – negra con puntillo – corchea | blanca con apoyatura – negra"
+
+[climax]
+compas = 31                          # clim.sitio: en lo lento, en B o en el regreso del tema con una coda
+                                     # que lo descarga; aquí en el regreso (A2), con una coda de 7 c.
+descripcion = "Clímax armónico (clim.tipo) en el regreso: bajo la nota larga del vc, el bajo nuevo llega a Sol y da la N6, el color firma, una sola vez (arm.color-lento), en f; la figura de corcheas del nocturno sigue meciendo (clim.caracter); se gana con la subida del bajo y la voz interior desde el c. 29 (clim.ganar)"
+
+# ----------------------------------------------------------------------------
+# SECCIONES, en orden y contiguas. Campos:
+#   funcion        forma.md §5
+#   inicio/fin     compases (incluidos)
+#   tonalidad      tonalidad local; los cifrados de «armonia» son relativos a ella
+#   cadencia_final CAP | CAI | SC | CR | PL | CF | - (forma.md §8)
+#   tension        0–10; un único máximo, en la sección del clímax
+#   armonia        un segmento por compás separado por «|»; cifrados ASCII (armonia.md);
+#                  marca la cadencia en el acorde de llegada (CAP:i); notas entre paréntesis
+#   melodia        quién lleva la melodía (cello, violin, viola, piano…). El analizador la sigue: la línea de la
+#                  melodía, la cima del clímax, el piano socio (la sección del piano cuenta como «tema en el
+#                  piano») y [reexposición nueva]. Si en la sección del clímax culmina otra voz (el piano canta
+#                  y el violín sube a la cima), parte la sección donde cambia la voz.
+#   textura        acompañamiento y registros: una figura por sección (tex.figura); en lo lento con cuerda,
+#                  qué hace la m.d. con una línea propia (piano.voz-interior)
+#   dinamica       dinámica de partida y evolución
+#   sorpresa       (opcional) eng.sorpresas
+#   cambia         (opcional; en cada sección que repite o hace regresar un bloque) qué capas cambian DEBAJO de la
+#                  melodía y dónde: bajo, textura, armonía (porque cambia el bajo), portador, registro (rep.regreso).
+#                  Si no cambia ninguna, por qué: rep.sin-cambio.
+#   [secciones.bajo] (F4, «dúo primero»: bajo.plan; opcional en los planes viejos) el bajo como línea:
+#     salida       nota de salida del bajo, en español con octava (do4 = Do central): "re2", "fa#2", "sib1"
+#     meta         nota de llegada (la de la cadencia)
+#     grave        punto más grave de la sección (no por encima de la salida ni de la meta)
+#     tipo         grados | pedal | arpegio | cromatico | saltos | mixto  (uno por frase o sección, y que cambie:
+#                  si todas las secciones tienen el mismo, el validador avisa de plantilla de bajo)
+#     duo          cómo se relaciona con la melodía (texto libre: 10.as, oblicuo, contrario hacia la cadencia…)
+#     repite_de    (opcional) id de una sección ANTERIOR cuyo bloque (melodía y acompañamiento) se repite;
+#                  entonces puede repetir también su textura sin aviso
+#   El analizador comprueba lo escrito con los avisos de banda del bajo (analisis_bajo.py).
+#   En TOML, [secciones.bajo] va AL FINAL de su sección: lo que se escriba debajo cae dentro del bajo.
+# ----------------------------------------------------------------------------
+
+[[secciones]]
+id = "Intro"
+funcion = "introducción"
+inicio = 1
+fin = 2
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 1
+armonia = "i | V"
+melodia = "piano"
+textura = "piano solo: arpegios amplios de la m.i., el motivo apenas insinuado en la m.d."
+dinamica = "pp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "la1"
+grave = "la1"
+tipo = "arpegio"
+duo = "arpegios amplios de la m.i. desde re2; el motivo insinuado encima, en oblicuo"
+
+[[secciones]]
+id = "A"
+funcion = "exposición del tema: período de 8 + extensión cadencial de 2"
+inicio = 3
+fin = 12
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "i | iv V | i V7/III | III V | i | iio6 V | i VI | iv Cad64 | V7 | CAP:i"
+melodia = "cello"
+textura = "vc cantabile en la cuerda La; piano: la figura del nocturno, arpegios de corcheas en la m.i.; la m.d., una voz interior por grados por debajo del vc (Fa–Mi–Re–Do#), que se mueve cuando el vc se queda en sus notas largas (piano.voz-interior)"
+dinamica = "p dolce, oleada a mf en el c. 8, vuelve a p"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "la1"
+tipo = "grados"
+duo = "10.as y oblicuo con el vc; el bajo baja por grados re–do–sib–la hasta la dominante del c. 11 y sube a la tónica"
+
+[[secciones]]
+id = "B"
+funcion = "contraste (forma.b-lento): oración de 12 en la relativa, termina sobre la dominante de re menor"
+inicio = 13
+fin = 24
+tonalidad = "fa mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "I | vi ii6 | V7 | I | V7/IV | IV | bVI (sorpresa; color de paso, préstamo del menor) | iv6 V | I | V7/vi | ii6 V/vi | SC:V/vi"
+melodia = "piano"
+textura = "contraste por textura y segunda línea: el piano canta el tema de B en la m.d., en el registro medio; el vc, contracanto propio por debajo, en notas largas que se mueven cuando el piano se queda (mel.contracanto); pizz. en los c. 21–24; m.i. en negras"
+dinamica = "mp con anima, crescendo por oleadas"
+sorpresa = "Acorde de bVI (re bemol mayor) en el c. 19: la luz se apaga de golpe, subito p"
+
+[secciones.bajo]
+salida = "fa2"
+meta = "la1"
+grave = "la1"
+tipo = "mixto"
+duo = "nota común bajo el canto del piano; bajada cromática fa–mi–mib–re hacia el bVI del c. 19; la1 en la semicadencia"
+
+[[secciones]]
+id = "Retrans"
+funcion = "retransición: pedal de dominante"
+inicio = 25
+fin = 28
+tonalidad = "re menor"
+cadencia_final = "SC"
+tension = 7
+armonia = "V | V7 | viio7 | V7"
+melodia = "cello"
+textura = "pedal de La en el bajo del piano (bajo.quietud): encima, la m.d. con una voz interior cromática La–Sib–Si–Do# en tresillos; el vc liquida la cabeza del tema en secuencia ascendente (forma.retransicion)"
+dinamica = "crescendo largo de p a f"
+
+[secciones.bajo]
+salida = "la1"
+meta = "la1"
+grave = "la1"
+tipo = "pedal"
+duo = "pedal de dominante; el vc sube en secuencia encima: oblicuo"
+
+[[secciones]]
+id = "A2"
+funcion = "regreso interno del tema (rep.regreso), con el clímax: la melodía de A, literal en los c. 29–36, y debajo otro bajo y otra textura"
+inicio = 29
+fin = 38
+tonalidad = "re menor"
+cadencia_final = "CAP"
+tension = 9
+armonia = "i | iv V | N6 (clímax) Cad64 | V7 | CR:VI | iv | iio6 | Cad64 | V7 | CAP:i"
+melodia = "cello"
+textura = "vc en la cuerda La, como en A, appassionato; piano: la misma figura de corcheas, abierta a dos octavas en la m.i.; la m.d. sube la voz interior por encima del vc en los c. 29–30 y la dobla en 8.as solo en la cima (c. 31)"
+dinamica = "f appassionato, ff en el clímax, diminuendo tras la cadencia rota"
+sorpresa = "Cadencia rota (c. 33) donde se espera la CAP: el clímax se prolonga"
+cambia = "debajo del tema de A, literal: otro bajo (re–do–sib–sol hacia la N6, en contrario con el vc; en A, re–do–sib–la a la dominante), la armonía que sale de él (no «por variar») y la textura (la voz interior pasa por encima del vc; arpegios abiertos)"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "sol1"
+tipo = "grados"
+duo = "contrario hacia el clímax: el bajo baja re–do–sib–sol (N6) mientras el vc sube; 6/4 cadencial y rota"
+# repite_de = "A"   # si A2 repitiera el bloque de A (melodía y acompañamiento) con un solo cambio, se
+#                   # declararía así; aquí no: la melodía vuelve y el bajo y la textura cambian (rep.regreso)
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: pedal de tónica, liquidación del motivo"
+inicio = 39
+fin = 45
+tonalidad = "re menor"
+cadencia_final = "PL"
+tension = 2
+armonia = "i | iv | i | iv | i | iv | PL:i"
+melodia = "cello"
+textura = "pedal de Re grave en el piano; la m.d., voz interior con el semitono Sib–La del iv (color de paso); el suspiro del motivo en el vc, cada vez más grave; armónico final (coda.sin-novedades)"
+dinamica = "p, morendo hasta ppp"
+
+[secciones.bajo]
+salida = "re2"
+meta = "re2"
+grave = "re2"
+tipo = "pedal"
+duo = "pedal de tónica; el suspiro del vc baja encima, cada vez más grave: oblicuo"
+
+# ----------------------------------------------------------------------------
+# REGISTRO DE LICENCIAS: cada regla rota a propósito, con sus compases, su regla y el aviso que licencia
+# (proc.licencia). `aviso` es el nombre entre corchetes del informe («paralelas», «sensible», «armonía»…; puede
+# llevar detrás palabras del mensaje: «sensible duplicada») o una lista; la licencia solo tapa ese aviso en su
+# compás. Sin `aviso` (ni `[nombre]` en la regla, ni la regla empezando por «nombre:») tapa todo el compás, y el
+# informe lo anota.
+# ----------------------------------------------------------------------------
+# [[licencias]]
+# compas = 34
+# aviso = "paralelas"
+# regla = "quintas paralelas vc–bajo del piano"
+# justificacion = "efecto arcaico buscado en la reharmonización"

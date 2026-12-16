@@ -1,0 +1,44 @@
+# Segunda tanda (t2; elegir-versiones.md §8): A, B y C perdieron con los dos reales en t1. Candidatos D y E.
+# Ancla del tema de la Tarantela en sol menor (examen m24, danza-compuesta; F5.5, elegir-versiones.md §8).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m24/danza-compuesta/ancla/experimento.toml <scratchpad>/ancla-danza
+# Reales rápidos en 6/8 y en menor del corpus, fuera de la prueba apartada (particion.json), que no son el andamio
+# (Schumann op. 68/8) ni célebres (temas.toml) ni se han usado antes en el registro:
+#   - Chaikovski, Las estaciones op. 37 n.º 8, «Agosto» (si menor, 6/8, Allegro vivace; c. 1–16);
+#   - Schumann, op. 68 n.º 36, «Lied italienischer Marinari» (sol menor, 6/8; c. 3–18: sin la llamada de 2 c.).
+# Descartado: Mendelssohn op. 19/5 (compás de 6/4 en la fuente: distinta duración de compás).
+semilla = 20261232
+
+[[tema]]
+id = "dan-d"
+ly = "examen/obras/m24/danza-compuesta/candidatos/danza-tema-d.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "sol menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "dan-e"
+ly = "examen/obras/m24/danza-compuesta/candidatos/danza-tema-e.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "sol menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "agosto"
+corpus = "chaikovski-op37-8"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "marinari"
+corpus = "schumann-op68-36"
+tramos = [[3, 18]]
+
+[[grupo]]
+id = "rapido-6-8"
+compas = "6/8"
+pulso = "4."
+compases = 16
+pruebas = ["dan-d", "dan-e"]
+anclas = ["agosto", "marinari"]
+encargo = "Danza rápida en compás compuesto (giga o tarantela); los primeros 16 compases del tema. Juzga el tema (la melodía con su bajo y su armonía) y la música que promete, no la riqueza del acompañamiento."

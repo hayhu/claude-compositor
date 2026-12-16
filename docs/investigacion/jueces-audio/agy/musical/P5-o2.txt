@@ -1,0 +1,61 @@
+{
+  "descripcion": {
+    "A": "Pieza para violín y piano (~03:15) con carácter melancólico y aire de danza lírica de salón. 1) Forma ternaria ABA' con introducción, interludios de piano y coda: intro de piano solo (00:00-00:08), sección A en dos frases (00:08-00:24 y 00:24-00:40), interludio de piano solo (00:40-00:48), extensión lírica de A hacia nota pivote (00:48-01:05), sección B contrastante y cantabile (01:05-01:57) con retransición final (01:51-01:57), reexposición A' (01:58-02:27) que al volver evita el cierre anterior y se expande en un clímax agudo (02:28-02:45), regreso del interludio de piano (02:45-02:53) y coda con nota final tenida (02:53-03:15). 2) Melodía principal: arranca en 00:08 con un motivo de suspiro descendente repetido tres veces seguido de un arco cromático expresivo; tiene cimas parciales en 00:34-00:37 y 00:56-01:00, y alcanza su cima absoluta en el registro más agudo en 02:37-02:41. 3) Bajo y acompañamiento: el bajo se mueve con dirección armónica clara (descensos escalonados muy nítidos en 00:00-00:08, 00:40-00:48 y 02:45-02:53); el acompañamiento cambia de acordes rítmicos y articulados en A/A' a arpegios fluidos y ligados en B (01:05-01:57), densificándose en el clímax (02:28-02:44). 4) Contraste: real entre A y B en ritmo (pulso marcado vs. flujo arpegiado), color tonal (menor melancólico hacia región más cálida y luminosa en 01:05), textura y registro (caída de octava al registro grave del violín en 01:21-01:36). 5) Clímax: entre 02:28 y 02:45 (punto álgido en 02:37-02:41), preparado al modificar la segunda frase de A' con un giro ascendente en 02:25-02:27 que impulsa la escalada al agudo antes de resolver hacia el interludio y la coda. Composición vs. producción: la escritura musical está bien estructurada y expresiva, pero la producción suena claramente sintética/MIDI (violín muestreado con vibrato mecánico en notas largas y piano digital plano, aunque la mezcla es limpia y equilibrada).",
+    "B": "Suena audiblemente idéntica a A tanto en composición como en producción (~03:15, violín y piano). 1) Forma: misma estructura ABA' con intro de piano (00:00-00:08), exposición A (00:08-00:40), interludio de piano (00:40-00:48), extensión hacia nota pivote (00:48-01:05), sección B (01:05-01:57), reexposición A' expandida al clímax (01:58-02:45), interludio (02:45-02:53) y coda (02:53-03:15). 2) Melodía principal: mismo motivo de suspiro inicial (00:08), mismas inflexiones y misma cima aguda sostenida en 02:37-02:41. 3) Bajo y acompañamiento: mismo bajo con dirección descendente en los interludios y el mismo cambio de acordes rítmicos articulados (A/A') a arpegios continuos (B, 01:05-01:57). 4) Contraste: mismo contraste rítmico, textural, tonal y registral (incluida la repetición en el registro grave del violín en 01:21-01:36). 5) Clímax: idéntica preparación mediante giro ascendente en 02:25-02:27 y culminación en 02:37-02:41. Composición vs. producción: misma obra y mismo sonido virtual/MIDI limpio pero con vibrato artificial en el violín y articulación mecánica."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "00:00-03:15 — No se perciben diferencias audibles entre A y B ni en las notas, forma o tempo ni en el timbre, sala o mezcla; suenan como la misma grabación."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00-00:08 — Introducción de piano solo con acordes rítmicos articulados y bajo descendente que fija el modo menor.",
+      "00:08-00:40 — Tema principal en violín basado en un motivo de suspiro repetido; dos frases paralelas con ascenso más alto en 00:34-00:37.",
+      "00:40-00:48 — Interludio de piano solo con línea de bajo claramente dirigida en descenso.",
+      "00:48-01:05 — Frase ascendente de cierre de A con salto agudo (00:56-01:00) y nota pivote sostenida (01:03-01:05).",
+      "01:05-01:21 — Cambio neto a sección B: el piano pasa a arpegios fluidos y la armonía se abre a un color más cálido y cantabile.",
+      "01:21-01:36 — Repetición del tema de B una octava más grave en el violín, aportando contraste tímbrico y registral.",
+      "01:51-01:57 — Retransición cromática/ornamental sobre la dominante que prepara el retorno.",
+      "01:58-02:27 — Reexposición A' que altera el final de la segunda frase con un impulso ascendente en 02:25-02:27.",
+      "02:28-02:45 — Clímax principal en registro agudo del violín sobre acompañamiento más lleno, culminando en 02:37-02:41.",
+      "02:45-03:15 — Regreso del interludio de piano (02:45-02:53) y coda con nota final larga sostenida (03:06-03:15), donde se aprecia claramente el vibrato sintético de la producción."
+    ],
+    "B": [
+      "00:00-00:08 — Misma introducción de piano solo con acordes articulados y bajo descendente.",
+      "00:08-00:40 — Mismo tema principal de violín con motivo de suspiro y dos frases paralelas (cima parcial en 00:34-00:37).",
+      "00:40-00:48 — Mismo interludio de piano solo con bajo descendente.",
+      "00:48-01:05 — Misma extensión lírica con salto agudo en 00:56-01:00 y nota pivote en 01:03-01:05.",
+      "01:05-01:21 — Mismo cambio a sección B con arpegios fluidos de piano y melodía cantabile en color tonal más luminoso.",
+      "01:21-01:36 — Misma caída de octava al registro grave del violín.",
+      "01:51-01:57 — Misma retransición hacia el retorno del tema inicial.",
+      "01:58-02:27 — Misma reexposición A' con el impulso ascendente en 02:25-02:27.",
+      "02:28-02:45 — Mismo clímax agudo con cima sostenida en 02:37-02:41.",
+      "02:45-03:15 — Mismo interludio final de piano y coda con nota larga final (03:06-03:15) y el mismo timbre virtual/MIDI que en A."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "iguales",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}

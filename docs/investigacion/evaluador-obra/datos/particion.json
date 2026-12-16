@@ -1,0 +1,76 @@
+{
+ "semilla": 20261216,
+ "objetivo": {
+  "maestro": 38,
+  "menor": 9
+ },
+ "compositores": {
+  "maestro": [
+   "A. Dvořák",
+   "F. Schubert",
+   "W. A. Mozart"
+  ],
+  "menor": [
+   "C. Petzold",
+   "J. Blumenthal",
+   "M. Clementi",
+   "W. Smallwood"
+  ]
+ },
+ "prueba": [
+  "blumenthal-deux-anges",
+  "clementi-op36",
+  "clementi-op36-2",
+  "clementi-op36-3",
+  "dvorak-op75-1",
+  "dvorak-op75-2",
+  "dvorak-op75-3",
+  "dvorak-op75-4",
+  "dvorak-sinf9-largo",
+  "mozart-alla-turca",
+  "mozart-k2",
+  "mozart-k331-menuetto",
+  "mozart-k331-tema",
+  "mozart-k379-adagio",
+  "mozart-k379-allegro",
+  "mozart-k387-1",
+  "mozart-k387-2",
+  "mozart-k387-3",
+  "mozart-k387-4",
+  "mozart-k397",
+  "mozart-k421-1",
+  "mozart-k421-2",
+  "mozart-k421-3",
+  "mozart-k421-4",
+  "mozart-k457-1",
+  "mozart-k457-3",
+  "mozart-k478-1",
+  "mozart-k478-2",
+  "mozart-k478-3",
+  "mozart-k525-1",
+  "mozart-k545-1",
+  "mozart-k545-2",
+  "mozart-k545-3",
+  "petzold-anh114",
+  "petzold-anh115",
+  "schubert-d703",
+  "schubert-d780-3",
+  "schubert-d899-2",
+  "schubert-d899-3",
+  "schubert-d899-4",
+  "schubert-d935-1",
+  "schubert-d935-2",
+  "schubert-d935-3",
+  "schubert-d935-4",
+  "schubert-ungarische",
+  "smallwood-harebell"
+ ],
+ "cuenta_prueba": {
+  "maestro": 39,
+  "menor": 7
+ },
+ "cuenta_total": {
+  "maestro": 151,
+  "menor": 37
+ }
+}

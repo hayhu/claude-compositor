@@ -1,0 +1,33 @@
+# Plan de repeticion-con-paso.ly (prueba de [repetición rearmonizada] con notas de paso, analisis_bajo.py): solo lo que usa el analizador.
+[obra]
+titulo = "repeticion-con-paso"
+tonalidad = "do mayor"
+compas = "4/4"
+tempo = 60
+unidad_tempo = "4"
+compases_totales = 16
+estilo = "romantico"
+
+[[secciones]]
+id = "A1"
+inicio = 1
+fin = 4
+melodia = "violin"
+
+[[secciones]]
+id = "A2"
+inicio = 5
+fin = 8
+melodia = "violin"
+
+[[secciones]]
+id = "A3"
+inicio = 9
+fin = 12
+melodia = "violin"
+
+[[secciones]]
+id = "A4"
+inicio = 13
+fin = 16
+melodia = "violin"

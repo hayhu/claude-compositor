@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Nähe des Geliebten</mp:title>
+    <mp:composer>SchubertF</mp:composer>
+    <mp:opus>D.162</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Voice and Piano</mp:for>
+    <mp:date>1815</mp:date>
+    <mp:style>Romantic</mp:style>
+    <mp:metre/>
+    <mp:arranger/>
+    <mp:source>Erste Fassung: Handschrift von Franz Schubert; Zweite Fassung: Breitkopf &amp;amp; Härtel (IMSLP)</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+
+    <mp:lyFile>SchubertF-D162_NaeheDesGeliebten.ly</mp:lyFile>
+    <mp:midFile>SchubertF-D162_NaeheDesGeliebten.mid</mp:midFile>
+    <mp:psFileA4>SchubertF-D162_NaeheDesGeliebten-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>SchubertF-D162_NaeheDesGeliebten-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>SchubertF-D162_NaeheDesGeliebten-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>SchubertF-D162_NaeheDesGeliebten-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>SchubertF-D162_NaeheDesGeliebten-preview.png</mp:pngFile>
+    <mp:pngHeight>581</mp:pngHeight>
+    <mp:pngWidth>531</mp:pngWidth>
+
+    <mp:id>Mutopia-2007/10/13-1050</mp:id>
+    <mp:maintainer>Ph. Raynaud</mp:maintainer>
+    <mp:maintainerEmail/>
+    <mp:maintainerWeb/>
+    <mp:moreInfo>A source is freely available at http://www.schubert-online.at/ and http://imslp.org/wiki/Accueil</mp:moreInfo>
+    <mp:lilypondVersion>2.11.34</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

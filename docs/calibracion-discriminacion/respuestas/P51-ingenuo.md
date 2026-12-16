@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A tiene arquitectura de verdad: frase inicial con cadencia en c. 4, modulación a si (c. 8) y a do# menor (c. 9), clímax en el la5 forte sobre el sol# grave (c. 11), retransición sobre pedal de si (c. 13-14) y reexposición (c. 15-17) que se desvía con colores nuevos, el re natural en c. 18 y el sol natural en c. 19, antes de bajar el violonchelo al mi3 grave (c. 20-21). B repite la misma célula en casi todos los medios compases (nota larga ligada más cuatro semicorcheas) y el mismo patrón del piano (octava en el bajo y acordes a contratiempo) de c. 1 a c. 21, así que, pese al bonito bajo cromático ascendente de c. 8-11 (sol#-la-la#-si-si#-do#), suena mecánico y sin contraste. La textura de A respira y cambia (pedal en corcheas, bajo que sube en c. 4, piano callado en c. 6, acordes tenidos en c. 9), y eso le da algo que decir al intérprete.
+Qué la decide: la variedad de textura y la forma con retorno transformado de A frente a la uniformidad rítmica y de acompañamiento de B.
+¿Reconoces alguna?: ninguna

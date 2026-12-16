@@ -1,0 +1,386 @@
+[
+ {
+  "par": "vals4:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-vals4-F4-b-ritmo-de-a\\banco-vals4-F4-b-ritmo-de-a.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F4-b-ritmo-de-a",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q01"
+ },
+ {
+  "par": "vals4:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-vals4-F4-b-ritmo-de-a\\banco-vals4-F4-b-ritmo-de-a.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F4-b-ritmo-de-a",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q02"
+ },
+ {
+  "par": "vals4:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-vals4-S6-sin-sfz\\banco-vals4-S6-sin-sfz.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "S6-sin-sfz",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q03"
+ },
+ {
+  "par": "vals4:S1-transporte",
+  "A": "<repo>\\salida\\banco-vals4-S1-transporte\\banco-vals4-S1-transporte.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "S1-transporte",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q04"
+ },
+ {
+  "par": "vals4:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-vals4-F5-acomp-arpegiado\\banco-vals4-F5-acomp-arpegiado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F5-acomp-arpegiado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q05"
+ },
+ {
+  "par": "vals4:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F4-b-ritmo-de-a\\banco-vals4-F4-b-ritmo-de-a.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F4-b-ritmo-de-a"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q06"
+ },
+ {
+  "par": "vals4:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-S6-sin-sfz\\banco-vals4-S6-sin-sfz.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S6-sin-sfz"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q07"
+ },
+ {
+  "par": "vals4:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-S5-sin-sala\\banco-vals4-S5-sin-sala.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S5-sin-sala"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q08"
+ },
+ {
+  "par": "vals4:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F1-regresos-literales\\banco-vals4-F1-regresos-literales.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F1-regresos-literales"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q09"
+ },
+ {
+  "par": "vals4:S1-transporte",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-S1-transporte\\banco-vals4-S1-transporte.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S1-transporte"
+  },
+  "tipo": "S",
+  "repeticion": 0,
+  "id": "q10"
+ },
+ {
+  "par": "vals4:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-vals4-S6-sin-sfz\\banco-vals4-S6-sin-sfz.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "S6-sin-sfz",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q11"
+ },
+ {
+  "par": "vals4:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-vals4-F3-bajo-clavado\\banco-vals4-F3-bajo-clavado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F3-bajo-clavado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q12"
+ },
+ {
+  "par": "vals4:F4-b-ritmo-de-a",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F4-b-ritmo-de-a\\banco-vals4-F4-b-ritmo-de-a.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F4-b-ritmo-de-a"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q13"
+ },
+ {
+  "par": "vals4:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-vals4-F1-regresos-literales\\banco-vals4-F1-regresos-literales.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F1-regresos-literales",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q14"
+ },
+ {
+  "par": "vals4:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F2-climax-plano\\banco-vals4-F2-climax-plano.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F2-climax-plano"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q15"
+ },
+ {
+  "par": "vals4:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F3-bajo-clavado\\banco-vals4-F3-bajo-clavado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F3-bajo-clavado"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q16"
+ },
+ {
+  "par": "vals4:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F2-climax-plano\\banco-vals4-F2-climax-plano.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F2-climax-plano"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q17"
+ },
+ {
+  "par": "vals4:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-vals4-F5-acomp-arpegiado\\banco-vals4-F5-acomp-arpegiado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F5-acomp-arpegiado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q18"
+ },
+ {
+  "par": "vals4:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-vals4-F2-climax-plano\\banco-vals4-F2-climax-plano.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F2-climax-plano",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q19"
+ },
+ {
+  "par": "vals4:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-vals4-F3-bajo-clavado\\banco-vals4-F3-bajo-clavado.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F3-bajo-clavado",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q20"
+ },
+ {
+  "par": "vals4:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-vals4-S5-sin-sala\\banco-vals4-S5-sin-sala.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "S5-sin-sala",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 3,
+  "id": "q21"
+ },
+ {
+  "par": "vals4:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F5-acomp-arpegiado\\banco-vals4-F5-acomp-arpegiado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F5-acomp-arpegiado"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q22"
+ },
+ {
+  "par": "vals4:S6-sin-sfz",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-S6-sin-sfz\\banco-vals4-S6-sin-sfz.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S6-sin-sfz"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q23"
+ },
+ {
+  "par": "vals4:F5-acomp-arpegiado",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F5-acomp-arpegiado\\banco-vals4-F5-acomp-arpegiado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F5-acomp-arpegiado"
+  },
+  "tipo": "F",
+  "repeticion": 2,
+  "id": "q24"
+ },
+ {
+  "par": "vals4:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-vals4-S5-sin-sala\\banco-vals4-S5-sin-sala.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "S5-sin-sala",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q25"
+ },
+ {
+  "par": "vals4:S1-transporte",
+  "A": "<repo>\\salida\\banco-vals4-S1-transporte\\banco-vals4-S1-transporte.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "S1-transporte",
+   "B": "original"
+  },
+  "tipo": "S",
+  "repeticion": 1,
+  "id": "q26"
+ },
+ {
+  "par": "vals4:F3-bajo-clavado",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F3-bajo-clavado\\banco-vals4-F3-bajo-clavado.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F3-bajo-clavado"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q27"
+ },
+ {
+  "par": "vals4:F2-climax-plano",
+  "A": "<repo>\\salida\\banco-vals4-F2-climax-plano\\banco-vals4-F2-climax-plano.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F2-climax-plano",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 3,
+  "id": "q28"
+ },
+ {
+  "par": "vals4:S5-sin-sala",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-S5-sin-sala\\banco-vals4-S5-sin-sala.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S5-sin-sala"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q29"
+ },
+ {
+  "par": "vals4:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-vals4-F1-regresos-literales\\banco-vals4-F1-regresos-literales.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "clave": {
+   "A": "F1-regresos-literales",
+   "B": "original"
+  },
+  "tipo": "F",
+  "repeticion": 1,
+  "id": "q30"
+ },
+ {
+  "par": "vals4:F1-regresos-literales",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-F1-regresos-literales\\banco-vals4-F1-regresos-literales.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "F1-regresos-literales"
+  },
+  "tipo": "F",
+  "repeticion": 0,
+  "id": "q31"
+ },
+ {
+  "par": "vals4:S1-transporte",
+  "A": "<repo>\\salida\\banco-vals4-original\\banco-vals4-original.interpretado.mp3",
+  "B": "<repo>\\salida\\banco-vals4-S1-transporte\\banco-vals4-S1-transporte.interpretado.mp3",
+  "clave": {
+   "A": "original",
+   "B": "S1-transporte"
+  },
+  "tipo": "S",
+  "repeticion": 2,
+  "id": "q32"
+ }
+]

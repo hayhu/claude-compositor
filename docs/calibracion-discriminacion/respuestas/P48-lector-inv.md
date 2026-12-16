@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: En B, la figura de nota larga con un giro de cuatro semicorcheas se presenta en c. 3–4 como secuencia que baja (re–do–si♭–la) y vuelve en c. 10–12, donde lleva al mi♭; en A, los c. 3–4 son otra línea y los c. 8–9 rellenan con arpegios quebrados (do–la–fa–la) en vez de cantar, mientras B pone ahí el salto de octava con el giro (la4–la3, sol4–sol3), que sale del tema. En B, el mi♭ sembrado en c. 10 abre en c. 12–13 la región de si♭ y la napolitana (mi♭/sol, *f*, con la cima fa5 hacia el 76 %), y la escala que cae dos octavas hasta do♯3 lleva la cadencia de c. 14 al grave en que siguen los c. 15–17. A llega a una dominante en *f* sin más color (c. 13) y cadencia en re4, así que el grave de c. 15 entra a saltos.
+Qué la decide: la napolitana preparada por la nota cambiada (mi♭ en c. 10 → c. 12–13) y la caída de registro que cose la cadencia con la coda.
+¿Reconoces alguna?: ninguna (el estilo es barroco, de sonata lenta para violonchelo a lo Vivaldi o Marcello, pero no identifico la obra)

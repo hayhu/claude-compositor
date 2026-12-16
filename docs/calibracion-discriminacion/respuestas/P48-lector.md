@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: En A, una sola célula (nota larga y grupeto de cuatro semicorcheas) genera toda la línea: baja por grados en c. 3–4 (re5–do5–si♭4–la4) y en c. 8–9 vuelve con un salto de octava de violonchelo. En B, c. 3–4 son un canto suelto sin esa célula, y c. 8–9 son arpegios de semicorcheas (do–la–fa–la) que repiten lo que ya hace el piano. Además, A siembra el mi♭ como color (c. 10 sobre sol menor, c. 12 sobre Fa7/la), sube por secuencia re5 → mi♭5 → fa5 (c. 11–13) hasta la cima y la gasta en c. 13 sobre la sexta napolitana (mi♭–sol–si♭ sobre sol). Después cae dos octavas por la disminuida, con el piano en silencio, hasta la cadencia grave de c. 14. B no tiene mi♭: su c. 12–13 es una dominante prolongada en f, sin cima ni color.
+Qué la decide: la secuencia de c. 11–13 de A, que acaba en la napolitana y en la caída al grave, preparada por el mi♭ de c. 10 y 12, frente a la dominante plana y los arpegios de relleno de B.
+¿Reconoces alguna?: ninguna (A tiene la factura de un Largo barroco en re menor, pero no sé decir cuál).

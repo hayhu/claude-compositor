@@ -1,0 +1,53 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve para violín y piano (~02:32) con producción de muestras digitales/MIDI (timbre limpio y equilibrado, pero algo sintético en el vibrato largo y mecánico en las semicorcheas). Forma: 00:00–00:04 gesto introductorio declamatorio del violín con adorno agudo y caída sostenida respondido por acordes graves del piano; 00:04–00:25 sección A rápida y virtuosa en menor basada en figuración ágil de semicorcheas; 00:25–00:31 transición arpegiada rápida; 00:31–00:55 sección B contrastante, lírica y cantabile en color mayor/relativo con melodía de notas largas (cima lírica en 00:46–00:48); 00:55–01:02 retransición veloz; 01:02–01:06 regreso del gesto declamatorio inicial que ancla la forma, seguido de un retorno desarrollado de A (01:06–01:48) con progresiones ascendentes más largas; 01:48–02:02 episodio contrastante despojado sobre un ostinato rítmico-percusivo; 02:02–02:18 solo lento y suspendido de violín con notas largas muy vibradas; 02:18–02:32 coda rápida virtuosa cerrada por cuatro acordes enfáticos. El bajo del piano se mueve con dirección armónica clara y el acompañamiento cambia por sección (acordes graves en la intro, pulso articulado en A, arpegios fluidos en B, ostinato seco en 01:48 y acordes espaciados en 02:02). El clímax se prepara con progresiones ascendentes (01:15–01:28) y desemboca en 01:28–01:35, pero en A la cima melódica de 01:31–01:35 se mantiene en un registro medio-agudo algo contenido respecto al empuje previo.",
+    "B": "Es la misma obra para violín y piano (~02:32) y con la misma producción de muestras digitales/MIDI (idéntico timbre, acústica seca, mezcla y articulación). Presenta exactamente la misma forma, melodías, bajo direccional, cambios de acompañamiento y contrastes entre secciones que A: gesto declamatorio inicial (00:00–00:04), sección A rápida en menor (00:04–00:25), transición arpegiada (00:25–00:31), sección B cantabile en mayor con cima lírica en 00:46–00:48 (00:31–00:55), retransición (00:55–01:02), retorno del gesto inicial (01:02–01:06) y desarrollo de A (01:06–01:48), episodio rítmico-percusivo (01:48–02:02), solo lento suspendido de violín (02:02–02:18) y coda rápida con cuatro acordes finales (02:18–02:32). La diferencia compositiva clave está en el clímax: tras la misma preparación ascendente (01:15–01:28), en 01:31–01:35 la línea del violín en B asciende al registro sobreagudo (aproximadamente una octava más alta que en A), creando una cima mucho más incisiva, tensa y claramente rematada antes de caer en las semicorcheas de 01:35–01:48."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "01:31–01:35 — En el punto culminante del clímax, B lleva la melodía del violín al registro sobreagudo (alrededor de una octava más arriba que en A), logrando un pico más brillante y dramático; el resto de la música y la producción/sonido son prácticamente idénticos."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 3,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    },
+    "B": {
+      "memorabilidad": 4,
+      "coherencia_formal": 4,
+      "contraste": 4,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 4
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:04 — Gesto declamatorio inicial del violín con respuesta grave del piano que establece la idea reconocible.",
+      "00:31–00:55 — Contraste real en textura, ritmo y modo: sección B cantabile con arpegios fluidos y cima lírica en 00:46–00:48.",
+      "01:02–01:06 — Regreso claro del gesto inicial que articula la forma antes de expandir la sección rápida.",
+      "01:15–01:35 — Buena preparación secuencial hacia el clímax, pero en 01:31–01:35 el violín permanece en registro medio-agudo y el pico suena contenido.",
+      "01:48–02:18 — Cambio brusco a ostinato rítmico-percusivo seguido de un solo lento suspendido que mantiene el interés antes de la coda (02:18–02:32)."
+    ],
+    "B": [
+      "00:00–00:04 — Mismo gesto declamatorio inicial y planteamiento temático que A.",
+      "00:31–00:55 — Mismo contraste estructural en la sección B lírica sobre arpegios del piano.",
+      "01:02–01:06 — Mismo regreso del motivo de apertura para reintroducir y ampliar el material rápido.",
+      "01:15–01:35 — La misma preparación ascendente culmina en 01:31–01:35 con el violín subiendo al registro sobreagudo, haciendo el clímax claramente más logrado que en A.",
+      "01:48–02:32 — Mismo episodio percusivo, solo expresivo suspendido (02:02–02:18) y coda virtuosa final."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "B",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```

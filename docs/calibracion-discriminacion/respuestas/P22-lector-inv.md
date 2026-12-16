@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: B sostiene durante toda la pieza una sola célula, el suspiro a contratiempo, sobre una figura de piano fija, y la tuerce cambiando una nota en un sitio ya conocido: el si♮ de c. 9 convierte la tónica en V de do menor, y el la♭5 de c. 15 eleva la misma frase. La armonía se va enriqueciendo (♭9 en c. 6 y 11, disminuidas en c. 4 y 13, el viaje a mi♭/si♭ en c. 21–26), y la cima fz en si♭5, sobre una séptima disminuida (c. 35, ~87 %), llega tras la caída a ppp sobre pedal de sol (c. 32–33) y se apaga en la pedal de c. 37–40. A es una miniatura correcta pero genérica: la melodía de c. 5–7 deambula en semicorcheas, los c. 8–9 son arpegio de relleno en el violonchelo sobre un acompañamiento de corcheas repetidas, y sus llegadas (fa en c. 7, re en c. 14, Picardía en c. 17) son las de manual, sin preparación propia.
+Qué la decide: B tiene una idea que crece con armonía y forma a gran escala, y A solo encadena fórmulas en 17 compases.
+¿Reconoces alguna?: ninguna (B tiene el aire de una elegía romántica tardía para violín, tipo Fauré o Rajmáninov, pero no la identifico)

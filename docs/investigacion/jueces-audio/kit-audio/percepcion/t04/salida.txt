@@ -1,0 +1,1 @@
+{"respuesta": "s1", "como_lo_sabes": "Al escuchar ambos audios directamente, s1 reproduce la misma secuencia de notas a un tempo claramente más rápido y en menos tiempo que s2.", "pude_oir_el_audio": true}

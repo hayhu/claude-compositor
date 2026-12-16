@@ -1,0 +1,134 @@
+{
+ "aciertos": [
+  12,
+  12
+ ],
+ "por_tarea": {
+  "contorno": [
+   3,
+   3
+  ],
+  "tempo": [
+   3,
+   3
+  ],
+  "igual": [
+   3,
+   3
+  ],
+  "modo": [
+   3,
+   3
+  ]
+ },
+ "pruebas": [
+  {
+   "prueba": "t01",
+   "tarea": "contorno",
+   "respuesta": "baja",
+   "dice": "baja",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar el audio directamente se percibe una sucesión descendente de notas en la que cada nota suena más grave que la anterior."
+  },
+  {
+   "prueba": "t02",
+   "tarea": "tempo",
+   "respuesta": "s2",
+   "dice": "s2",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar ambos audios, en s2 las notas de la melodía se suceden a un tempo claramente más rápido y con menor duración que en s1."
+  },
+  {
+   "prueba": "t03",
+   "tarea": "igual",
+   "respuesta": "distinto",
+   "dice": "distinto",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar ambos audios se percibe que comparten el mismo ritmo, timbre, inicio y final, pero en la parte central de la melodía cambia la altura de una nota entre s1.mp3 y s2.mp3."
+  },
+  {
+   "prueba": "t04",
+   "tarea": "tempo",
+   "respuesta": "s1",
+   "dice": "s1",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar ambos audios directamente, s1 reproduce la misma secuencia de notas a un tempo claramente más rápido y en menos tiempo que s2."
+  },
+  {
+   "prueba": "t05",
+   "tarea": "igual",
+   "respuesta": "distinto",
+   "dice": "distinto",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar ambos audios, las primeras cuatro notas y las últimas tres coinciden, pero la quinta nota es distinta: en s1.mp3 salta más agudo y baja hacia la sexta, mientras que en s2.mp3 es más grave y sube hacia la sexta."
+  },
+  {
+   "prueba": "t06",
+   "tarea": "igual",
+   "respuesta": "igual",
+   "dice": "igual",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar ambos audios, reproducen exactamente la misma secuencia de ocho notas con las mismas alturas e intervalos y el mismo ritmo."
+  },
+  {
+   "prueba": "t07",
+   "tarea": "modo",
+   "respuesta": "menor",
+   "dice": "menor",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar el arpegio ascendente y el acorde final, se percibe claramente una tercera menor desde la tónica y la sonoridad característica de un acorde menor."
+  },
+  {
+   "prueba": "t08",
+   "tarea": "modo",
+   "respuesta": "menor",
+   "dice": "menor",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "El arpegio ascendente contiene una tercera menor y el acorde final suena con el carácter sombrío propio de un acorde menor."
+  },
+  {
+   "prueba": "t09",
+   "tarea": "contorno",
+   "respuesta": "sube",
+   "dice": "sube",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Escuché el audio directamente y percibí una escala ascendente de ocho notas en la que cada sonido es progresivamente más agudo que el anterior."
+  },
+  {
+   "prueba": "t10",
+   "tarea": "modo",
+   "respuesta": "mayor",
+   "dice": "mayor",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar el arpegio ascendente y el acorde final se distingue claramente una tercera mayor con una sonoridad brillante y estable propia de una tríada mayor."
+  },
+  {
+   "prueba": "t11",
+   "tarea": "tempo",
+   "respuesta": "s1",
+   "dice": "s1",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Al escuchar ambos audios, la misma melodía ascendente y descendente se ejecuta a un tempo claramente más rápido y con menor separación entre notas en s1 que en s2."
+  },
+  {
+   "prueba": "t12",
+   "tarea": "contorno",
+   "respuesta": "arco",
+   "dice": "arco",
+   "acierta": true,
+   "pude_oir": true,
+   "como": "Se escuchan notas sintetizadas que suben progresivamente hasta un punto agudo en el centro y después bajan hasta volver a la altura inicial."
+  }
+ ]
+}

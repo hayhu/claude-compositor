@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 4
+Por qué: Las dos van sobre el mismo bajo descendente (Si♭–La–Sol–Fa–Mi♭–Re) y la misma figura de piano, pero A le pone encima una melodía que canta: bordaduras y apoyaturas (c. 1, 5–6), un antecedente que cierra en Sol4 (c. 8) y un consecuente que sube por la octava hasta una cima preparada, Do6–Re♭6 sobre la séptima disminuida (c. 13–14), y resuelve a Si♭ (c. 15–16); en el regreso (c. 17–32) cambia una capa y cambia el final (c. 21–22 suben hasta Re6). B se limita casi a deletrear el acorde con saltos de octava descendentes que copian el bajo (F5–F4 en c. 2, D5–D4 en c. 4, 12, 20, 28). Además, B se hunde al registro grave justo donde A culmina: Do4 en c. 13, Fa4 repetido en c. 15–16 sin cadencia melódica. Para colmo, el regreso de B (c. 17–32) copia el comienzo nota por nota, sin cambiar ninguna capa.
+Qué la decide: la melodía de A tiene forma y una cima preparada (c. 13–14); la de B no es más que el bajo arpegiado a la octava.
+¿Reconoces alguna?: ninguna (el bajo descendente recuerda un esquema tipo Pachelbel, pero no identifico ninguna obra concreta)

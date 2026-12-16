@@ -1,0 +1,49 @@
+# Ancla del tema (F5, eleg.ancla): los tres candidatos frente a dos reales del mismo carácter.
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m29/neoclasico/ancla/experimento.toml salida/k7q2
+# (los kits, fuera de la carpeta de la obra, con nombre neutro; la clave se copia aquí y se borra de allí)
+semilla = 20261216
+
+[[tema]]
+id = "tema-a"
+ly = "examen/obras/m29/neoclasico/candidatos/tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-b"
+ly = "examen/obras/m29/neoclasico/candidatos/tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-c"
+ly = "examen/obras/m29/neoclasico/candidatos/tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "re mayor"
+tramos = [[1, 16]]
+
+# Reales: la única gavota del corpus (Bach, BWV 1006: estribillo y primera copla, sin la repetición de signo) y,
+# a falta de una segunda gavota fuera del examen, el moderato en 4/4 mayor más cercano (Dvořák op. 75/1, a + a′).
+[[tema]]
+id = "bach-bwv1006-gavota"
+corpus = "bach-bwv1006-gavota"
+tramos = [[1, 8], [18, 25]]
+
+[[tema]]
+id = "dvorak-op75-1"
+corpus = "dvorak-op75-1"
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "gavota-4-4-mayor"
+compas = "4/4"
+pulso = "4"
+compases = 16
+pruebas = ["tema-a", "tema-b", "tema-c"]
+anclas = ["bach-bwv1006-gavota", "dvorak-op75-1"]
+encargo = "Pieza moderada en 4/4 (o 2/2), modo mayor, de danza o de canción (gavota, danza de corte o pieza de cámara); los primeros 16 compases del tema."

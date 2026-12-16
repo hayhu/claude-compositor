@@ -1,0 +1,163 @@
+# Plan de la variante a (generado por gen_obra.py)
+
+[obra]
+titulo = "Vals"
+slug = "vals-a"
+plantilla = "violin-piano"
+estilo = "romantico"
+caracter = "vals"
+tonalidad = "do menor"
+compas = "3/4"
+tempo = 144
+unidad_tempo = "4"
+anacrusa = false
+duracion_min = 2.17
+compases_totales = 104
+recurso_firma = "mediante cromática Sol → Mi en la entrada de B"
+modo = "autonomo"
+version_metodo = 2
+
+[concepto]
+imagen = "El último baile en un salón que van a cerrar"
+narrativa = """
+-
+"""
+
+[motivo]
+descripcion = "célula"
+ritmo = "negra con puntillo y tres corcheas"
+
+[climax]
+compas = 1
+descripcion = "-"
+
+[[secciones]]
+id = "Intro"
+funcion = "arranque: la célula sobre la dominante"
+inicio = 1
+fin = 4
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 4
+armonia = "V7 | V7 | V7 | V7"
+melodia = "piano"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "A1"
+funcion = "tema: período 8 + 8"
+inicio = 5
+fin = 20
+tonalidad = "do menor"
+cadencia_final = "CAI"
+tension = 4
+armonia = "i | i6 | V43 | V65 | i | ii/o65 | Cad64 V7 | SC:V7 | i | i6 | V43 | V65 | i | ii/o65 | Cad64 V7 | CAI:i"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "A2"
+funcion = "continuación en Mi♭"
+inicio = 21
+fin = 28
+tonalidad = "mi bemol mayor"
+cadencia_final = "CAP"
+tension = 5
+armonia = "I | I6 | ii | ii6 | V7 | I6 | Cad64 V7 | CAP:I"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "TR"
+funcion = "vuelta a la dominante (8)"
+inicio = 29
+fin = 36
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 5
+armonia = "VI | Al6 | V | V7 | V | V7 | V | V"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "B1"
+funcion = "canto de B"
+inicio = 37
+fin = 44
+tonalidad = "mi mayor"
+cadencia_final = "SC"
+tension = 3
+armonia = "I | I6 | V7/V | V7 | IV6 | ii | Cad64 V7 | SC:V7"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "B2"
+funcion = "b′ = b, cadencia perfecta"
+inicio = 45
+fin = 52
+tonalidad = "mi mayor"
+cadencia_final = "CAP"
+tension = 3
+armonia = "I | I6 | V7/V | V7 | IV6 | ii | Cad64 V7 | CAP:I"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "B3"
+funcion = "secuencia de b"
+inicio = 53
+fin = 60
+tonalidad = "mi mayor"
+cadencia_final = "SC"
+tension = 5
+armonia = "vi | vi6 | V7/vi | V7/vi | IV | ii | V7/IV | V7/IV"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "RT"
+funcion = "retransición"
+inicio = 61
+fin = 68
+tonalidad = "do menor"
+cadencia_final = "SC"
+tension = 6
+armonia = "V7/iv | iv | iv6 | iv6 | V7 | V7 | V7 | SC:V7"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "Aprima"
+funcion = "A1 da capo"
+inicio = 69
+fin = 84
+tonalidad = "do menor"
+cadencia_final = "CAI"
+tension = 6
+armonia = "i | i6 | V43 | V65 | i | ii/o65 | Cad64 V7 | SC:V7 | i | i6 | V43 | V65 | i | ii/o65 | Cad64 V7 | CAI:i"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+
+[[secciones]]
+id = "Coda"
+funcion = "coda: B en do mayor y final"
+inicio = 85
+fin = 104
+tonalidad = "do mayor"
+cadencia_final = "CAP"
+tension = 8
+armonia = "I | I | V42/V | V7 | I6 | ii65 | V7 | CAP:I | I | vi | IV | ii7 | V7 | I | ii65 | V7 | I6 | Cad64 | V7 | I"
+melodia = "violin"
+textura = "-"
+dinamica = "-"
+

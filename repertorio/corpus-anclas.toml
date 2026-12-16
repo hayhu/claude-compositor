@@ -1,0 +1,426 @@
+# Anclas del tema (docs/investigacion/ancla-tema.md, «Control y temas de cámara»): temas reales de
+# cámara y de danza de Mutopia para comparar los candidatos de F5. Apartado de corpus.toml a propósito:
+# las calibraciones no lo leen. Lista de partida: repertorio/corpus/anclas-lista.toml; envoltorios:
+# repertorio/corpus/<id>.ly. Ninguna pieza de la prueba apartada (particion.json) ni de temas.toml.
+
+# >>> anclas del tema: sección generada por repertorio/corpus/anclas.py (no editar a mano)
+
+[[pieza]]
+id = "ancla-haydn-op76-1-3"
+titulo = "Cuarteto de cuerda op. 76 n.º 1, III. Menuet: Presto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/ancla-haydn-op76-1-3.ly"
+grupos = ["anclas-cuarteto", "anclas-rapido"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "minueto"
+tempo = "Presto, negra = 228 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 228
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (148 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=383 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-haydn-op76-4-3"
+titulo = "Cuarteto de cuerda op. 76 n.º 4 «La aurora», III. Menuetto: Allegro"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/ancla-haydn-op76-4-3.ly"
+grupos = ["anclas-cuarteto", "anclas-moderado"]
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro, negra = 160 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 160
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (193 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=386 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-haydn-op76-5-3"
+titulo = "Cuarteto de cuerda op. 76 n.º 5, III. Menuetto: Allegro"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/ancla-haydn-op76-5-3.ly"
+grupos = ["anclas-cuarteto", "anclas-moderado"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro, negra = 160 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 160
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (130 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=387 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-haydn-op76-5-4"
+titulo = "Cuarteto de cuerda op. 76 n.º 5, IV. Finale: Presto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/ancla-haydn-op76-5-4.ly"
+grupos = ["anclas-cuarteto", "anclas-rapido"]
+tonalidad = "re mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Presto, negra = 152 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 152
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, sin repeticiones en la fuente (291 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=387 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-haydn-op76-6-3"
+titulo = "Cuarteto de cuerda op. 76 n.º 6, III. Menuetto: Presto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/ancla-haydn-op76-6-3.ly"
+grupos = ["anclas-cuarteto", "anclas-rapido"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "minueto"
+tempo = "Presto, negra = 228 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 228
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (312 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=388 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k428-3"
+titulo = "Cuarteto de cuerda K. 428, III. Menuetto: Allegro"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k428-3.ly"
+grupos = ["anclas-cuarteto", "anclas-moderado"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegro, negra = 138 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 138
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (208 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=274 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k428-4"
+titulo = "Cuarteto de cuerda K. 428, IV. Allegro vivace"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k428-4.ly"
+grupos = ["anclas-cuarteto", "anclas-rapido"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro vivace, negra = 152 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 152
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (376 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=274 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k458-2"
+titulo = "Cuarteto de cuerda K. 458 «La caza», II. Menuetto: Moderato"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k458-2.ly"
+grupos = ["anclas-cuarteto", "anclas-moderado"]
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Moderato, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (122 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=277 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k458-4"
+titulo = "Cuarteto de cuerda K. 458 «La caza», IV. Allegro assai"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k458-4.ly"
+grupos = ["anclas-cuarteto", "anclas-rapido"]
+tonalidad = "si bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "rapido"
+tipo = "rondo"
+tempo = "Allegro assai, negra = 160 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 160
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (670 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=277 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k464-2"
+titulo = "Cuarteto de cuerda K. 464, II. Menuetto"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k464-2.ly"
+grupos = ["anclas-cuarteto", "anclas-moderado"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "moderado"
+tipo = "minueto"
+tempo = "Allegretto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (208 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=278 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-halvorsen-halling"
+titulo = "Danzas noruegas, n.º 1: Halling (tradicional, arr. J. Halvorsen), violín y piano"
+compositor = "Tradicional (arr. J. Halvorsen)"
+ly = "repertorio/corpus/ancla-halvorsen-halling.ly"
+grupos = ["anclas-cuerda-piano", "anclas-moderado"]
+tonalidad = "re menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "danza"
+tempo = "Moderato, negra = 100 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 100
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (36 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1889 (Carl Warmuths Musikforlag; tip. Helge Hafting)"
+licencia = "CC BY-SA 3.0 (atribución: Helge Hafting, Mutopia Project)"
+
+[[pieza]]
+id = "ancla-spagnoletti-farnham"
+titulo = "The Countess of Farnham's Waltz (Lancer's Quadrilles n.º 6)"
+compositor = "Spagnoletti"
+ly = "repertorio/corpus/ancla-spagnoletti-farnham.ly"
+grupos = ["anclas-piano", "anclas-moderado"]
+tonalidad = "si bemol mayor"
+pulso = "4."
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "vals"
+tempo = "Tempo di valse, negra = 92 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 92
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (80 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=682 (Original Sheet Music; tip. Martin Usher)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-pejacevic-gondellied"
+titulo = "Gondellied op. 4"
+compositor = "D. Pejačević"
+ly = "repertorio/corpus/ancla-pejacevic-gondellied.ly"
+grupos = ["anclas-piano", "anclas-moderado"]
+tonalidad = "mi menor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "barcarola"
+tempo = "Andante, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "piano solo"
+fragmento = "completo, sin repeticiones en la fuente (83 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1057 (Dora Pejacsevich' manuscript; tip. Stjepan Brbot)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k428-2"
+titulo = "Cuarteto de cuerda K. 428, II. Andante con moto"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k428-2.ly"
+grupos = ["anclas-cuarteto", "anclas-lento"]
+tonalidad = "la bemol mayor"
+pulso = "4."
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "andante"
+tempo = "Andante con moto, negra = 66 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 66
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, con las repeticiones desplegadas (192 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=274 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k458-3"
+titulo = "Cuarteto de cuerda K. 458 «La caza», III. Adagio"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k458-3.ly"
+grupos = ["anclas-cuarteto", "anclas-lento"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "adagio"
+tempo = "Adagio, negra = 50 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 50
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, sin repeticiones en la fuente (53 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=277 (Breitkopf und Härtel (1882); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-haydn-op76-4-2"
+titulo = "Cuarteto de cuerda op. 76 n.º 4 «La aurora», II. Adagio"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/ancla-haydn-op76-4-2.ly"
+grupos = ["anclas-cuarteto", "anclas-lento"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "adagio"
+tempo = "Adagio, negra = 50 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 50
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, sin repeticiones en la fuente (74 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=386 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-haydn-op76-5-2"
+titulo = "Cuarteto de cuerda op. 76 n.º 5, II. Largo. Cantabile e mesto"
+compositor = "J. Haydn"
+ly = "repertorio/corpus/ancla-haydn-op76-5-2.ly"
+grupos = ["anclas-cuarteto", "anclas-lento"]
+tonalidad = "fa sostenido mayor"
+pulso = "2"
+melodia = ["violin1"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "largo"
+tempo = "Largo, negra = 48 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 48
+instrumentacion = "cuarteto de cuerda"
+fragmento = "completo, sin repeticiones en la fuente (97 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=387 (Kalmus; tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-mozart-k498-1"
+titulo = "Trío K. 498 «Kegelstatt», I. Andante (clarinete o violín, viola y piano)"
+compositor = "W. A. Mozart"
+ly = "repertorio/corpus/ancla-mozart-k498-1.ly"
+grupos = ["anclas-cuerda-piano", "anclas-lento"]
+tonalidad = "mi bemol mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "andante"
+tempo = "Andante, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "cuarteto con piano"
+fragmento = "completo, sin repeticiones en la fuente (129 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=250 (Breitkopf und Haertel (1879); tip. Maurizio Tomasi)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-schubert-d774"
+titulo = "Auf dem Wasser zu singen D 774 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/ancla-schubert-d774.ly"
+grupos = ["anclas-cuerda-piano", "anclas-lento"]
+tonalidad = "la bemol menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "barcarola"
+tempo = "Mäßig geschwind, negra = 84 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 84
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (87 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1052 (C.F. Peters (Band I); tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-bach-bwv1031-2"
+titulo = "Sonata BWV 1031, II. Siciliano (flauta y guitarra; la guitarra, como bajo)"
+compositor = "J. S. Bach"
+ly = "repertorio/corpus/ancla-bach-bwv1031-2.ly"
+grupos = ["anclas-cuerda-piano", "anclas-lento"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["cello"]
+caracter = "lento"
+tipo = "siciliana"
+tempo = "Siciliano, negra = 69 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 69
+instrumentacion = "violín y bajo continuo"
+fragmento = "completo, sin repeticiones en la fuente (33 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1535 (New adaptation from Bach-Gesellschaft; tip. Mike Blackstock)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-schubert-d162"
+titulo = "Nähe des Geliebten D 162 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/ancla-schubert-d162.ly"
+grupos = ["anclas-cuerda-piano", "anclas-lento"]
+tonalidad = "sol bemol mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Langsam, negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (34 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1050 (Erste Fassung: Handschrift von Franz Schubert; Zweite Fassung: Breitkopf & Härtel (IMSLP); tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "ancla-schubert-d120"
+titulo = "Trost in Thränen D 120 (voz y piano; la voz, como melodía)"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/ancla-schubert-d120.ly"
+grupos = ["anclas-cuerda-piano", "anclas-lento"]
+tonalidad = "fa mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Langsam, negra = 60 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 60
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (25 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1578 (Breitkopf & Härtel (1884-1897); tip. Ph. Raynaud)"
+licencia = "Dominio público"
+
+# <<< fin de las anclas

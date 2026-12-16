@@ -1,0 +1,50 @@
+# Ancla del tema, v3 del Vals, tanda 1 (elegir-versiones.md §8).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar obras/2026-12-15-vals-del-ultimo-baile/ancla-v3/experimento-t1.toml C:/.../ancla-t1
+# Reales: Pejačević, Gondellied op. 4 (3/4, mi menor, ♩ 112) y Mozart, K. 421, III. Menuetto (3/4, re menor, ♩ 132).
+# Fuera de la prueba apartada, no son el andamio (Chopin op. 64/1), no están en temas.toml ni en los ejemplos de J2,
+# y ningún juez los ha reconocido (el Gondellied se tomó una vez por Shostakóvich: se vigila).
+semilla = 20261218
+
+[[tema]]
+id = "vals3-d"
+ly = "obras/2026-12-15-vals-del-ultimo-baile/candidatos-v3/vals3-tema-d.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "do menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "vals3-e"
+ly = "obras/2026-12-15-vals-del-ultimo-baile/candidatos-v3/vals3-tema-e.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "do menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "vals3-f"
+ly = "obras/2026-12-15-vals-del-ultimo-baile/candidatos-v3/vals3-tema-f.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "do menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "gondellied"
+corpus = "ancla-pejacevic-gondellied"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "mozart-k421-3"
+corpus = "mozart-k421-3"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[11, 20], [21, 26]]
+
+[[grupo]]
+id = "vals-3-4-menor"
+compas = "3/4"
+pulso = "4"
+compases = 16
+pruebas = ["vals3-d", "vals3-e", "vals3-f"]
+anclas = ["gondellied", "mozart-k421-3"]
+encargo = "Danza en 3/4, modo menor (vals, mazurca, minueto o barcarola); los primeros 16 compases del tema."

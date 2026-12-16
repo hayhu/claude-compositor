@@ -1,0 +1,135 @@
+
+== v2
+  AUC M–m todas 0.690 (mismo carácter 0.737) · textura 0.819 · M–Lmel 0.961 · M–Lac 0.927
+  pares menor 5/10 (textura 7), pares LLM [20, 20], tres clases mel 0.704 tex 0.888
+  fuera de banda (maestros de la prueba): media 23.8 de 149; op69 {'beethoven-op69-scherzo': 35, 'beethoven-op69-1': 40, 'beethoven-op69-3': 31}; z maestros por carácter {'lento': 0.19, 'moderado': -0.26, 'rapido': -0.43}; z op69 {'beethoven-op69-scherzo': 2.4, 'beethoven-op69-1': 3.38, 'beethoven-op69-3': 2.84}
+  juguetes {'buena': -2.11, 'simple': -7.26, 'buena-celula-x8': -7.21, 'buena-compas-x16': -8.72}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.533149727425515, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.628510357639869, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -2.907557239755874, 'clase_menor': 36}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 13, 'media_dz': -3.468954685989693, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -3.4085989884979573, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.328489972163958, 'clase_menor': 10}
+  lesiones {'L1': (36, 44, -0.66), 'L2': (13, 32, 0.04), 'L3': (31, 48, -0.31), 'L4': (15, 49, 0.4), 'L5': (11, 29, 0.15), 'L6': (46, 46, -0.84), 'L3+L5+L6': (41, 49, -0.75), 'todas': (33, 49, -0.58)}
+  contrafácticos 7 / 8 {'E1-men': -1.78, 'E1-mae': 0.75, 'E2-men': -0.3, 'E2-mae': -0.16, 'E3-men': -1.46, 'E3-mae': 0.38, 'E4-men': -0.18, 'E4-mae': 0.44}
+  obras {'variante-a': (-2.63, 'rapido'), 'particella-a': (-5.27, 'rapido'), 'variante-b': (-2.17, 'rapido'), 'particella-b': (-3.79, 'rapido'), 'variante-c': (-2.04, 'rapido'), 'particella-c': (-3.79, 'rapido'), 'scherzo-v1': (-2.24, 'rapido'), 'scherzo-v2': (-2.63, 'rapido'), 'scherzo-v3': (-2.04, 'rapido'), 'rondo': (-2.41, 'rapido'), 'rondo-ref-plan-scherzo': (-1.48, 'rapido'), 'rondo-v1': (-2.41, 'rapido'), 'intermezzo-primera-luz@8ca8064': (4.96, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-1.84, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-1.99, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-1.89, 'moderado'), 'largo-en-do@b1dbf47': (-0.96, 'lento'), 'largo-en-do@da81fb6': (-1.01, 'lento'), 'largo-en-do@71d8d3f': (1.38, 'lento'), 'largo-en-do@da55cfa': (1.38, 'lento'), 'largo-en-do@e30f1f5': (-0.89, 'lento'), 'largo-en-do@9c5d423': (0.01, 'lento'), 'largo-en-do@a749289': (-0.52, 'lento'), 'romanza-en-sol@b1dbf47': (-3.78, 'moderado'), 'romanza-en-sol@acc9aca': (-2.11, 'moderado'), 'romanza-en-sol@0079410': (-2.74, 'moderado'), 'romanza-en-sol@b380ed8': (-2.27, 'moderado'), 'romanza-en-sol@faf4dd4': (-3.08, 'moderado'), 'romanza-en-sol@6e19ef6': (-2.82, 'moderado'), 'romanza-en-sol@bff7c80': (-2.68, 'moderado'), 'romanza-en-sol@aab45c5': (-2.33, 'moderado'), 'romanza-en-sol@1327f57': (-2.58, 'moderado')}
+
+== caracter/Ge
+  AUC M–m todas 0.682 (mismo carácter 0.764) · textura 0.773 · M–Lmel 0.967 · M–Lac 0.933
+  pares menor 5/10 (textura 6), pares LLM [20, 20], tres clases mel 0.704 tex 0.888
+  fuera de banda (maestros de la prueba): media 28.2 de 149; op69 {'beethoven-op69-scherzo': 43, 'beethoven-op69-1': 47, 'beethoven-op69-3': 40}; z maestros por carácter {'lento': 0.05, 'moderado': 0.49, 'rapido': -0.45}; z op69 {'beethoven-op69-scherzo': 2.47, 'beethoven-op69-1': 3.98, 'beethoven-op69-3': 2.89}
+  juguetes {'buena': -2.49, 'simple': -7.5, 'buena-celula-x8': -7.27, 'buena-compas-x16': -8.5}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.467388475300069, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.557225325818271, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -2.8966754761129017, 'clase_menor': 36}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 13, 'media_dz': -3.496700628243941, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -3.455429717999204, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.28646393193137676, 'clase_menor': 10}
+  lesiones {'L1': (36, 44, -0.7), 'L2': (13, 32, 0.05), 'L3': (31, 48, -0.33), 'L4': (15, 49, 0.42), 'L5': (11, 29, 0.14), 'L6': (46, 46, -0.89), 'L3+L5+L6': (41, 49, -0.79), 'todas': (33, 49, -0.64)}
+  contrafácticos 7 / 8 {'E1-men': -1.94, 'E1-mae': 0.86, 'E2-men': -0.28, 'E2-mae': -0.13, 'E3-men': -1.52, 'E3-mae': 0.41, 'E4-men': -0.17, 'E4-mae': 0.4}
+  obras {'variante-a': (-2.64, 'rapido'), 'particella-a': (-5.37, 'rapido'), 'variante-b': (-2.16, 'rapido'), 'particella-b': (-3.85, 'rapido'), 'variante-c': (-2.07, 'rapido'), 'particella-c': (-3.85, 'rapido'), 'scherzo-v1': (-2.29, 'rapido'), 'scherzo-v2': (-2.64, 'rapido'), 'scherzo-v3': (-2.07, 'rapido'), 'rondo': (-2.53, 'rapido'), 'rondo-ref-plan-scherzo': (-1.64, 'rapido'), 'rondo-v1': (-2.53, 'rapido'), 'intermezzo-primera-luz@8ca8064': (5.61, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-1.28, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-1.49, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-1.4, 'moderado'), 'largo-en-do@b1dbf47': (-1.42, 'lento'), 'largo-en-do@da81fb6': (-1.47, 'lento'), 'largo-en-do@71d8d3f': (0.86, 'lento'), 'largo-en-do@da55cfa': (0.86, 'lento'), 'largo-en-do@e30f1f5': (-1.27, 'lento'), 'largo-en-do@9c5d423': (-0.21, 'lento'), 'largo-en-do@a749289': (-0.79, 'lento'), 'romanza-en-sol@b1dbf47': (-3.47, 'moderado'), 'romanza-en-sol@acc9aca': (-1.74, 'moderado'), 'romanza-en-sol@0079410': (-2.63, 'moderado'), 'romanza-en-sol@b380ed8': (-2.1, 'moderado'), 'romanza-en-sol@faf4dd4': (-2.97, 'moderado'), 'romanza-en-sol@6e19ef6': (-2.46, 'moderado'), 'romanza-en-sol@bff7c80': (-2.36, 'moderado'), 'romanza-en-sol@aab45c5': (-1.96, 'moderado'), 'romanza-en-sol@1327f57': (-2.25, 'moderado')}
+
+== caracter/C
+  AUC M–m todas 0.631 (mismo carácter 0.757) · textura 0.698 · M–Lmel 0.956 · M–Lac 0.927
+  pares menor 5/10 (textura 5), pares LLM [20, 20], tres clases mel 0.723 tex 0.718
+  fuera de banda (maestros de la prueba): media 28.2 de 149; op69 {'beethoven-op69-scherzo': 43, 'beethoven-op69-1': 47, 'beethoven-op69-3': 40}; z maestros por carácter {'lento': -0.76, 'moderado': 1.09, 'rapido': -0.83}; z op69 {'beethoven-op69-scherzo': 1.96, 'beethoven-op69-1': 4.45, 'beethoven-op69-3': 2.25}
+  juguetes {'buena': -1.35, 'simple': -5.94, 'buena-celula-x8': -6.12, 'buena-compas-x16': -7.53}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.6034240436297065, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.709678024242828, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -3.1767939356238006, 'clase_menor': 39}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 13, 'media_dz': -3.4615525109176226, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -3.385537054000152, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.6764232339354125, 'clase_menor': 11}
+  lesiones {'L1': (40, 44, -0.67), 'L2': (13, 32, 0.08), 'L3': (30, 48, -0.14), 'L4': (21, 49, 0.24), 'L5': (7, 29, 0.25), 'L6': (46, 46, -0.73), 'L3+L5+L6': (37, 49, -0.49), 'todas': (36, 49, -0.69)}
+  contrafácticos 7 / 8 {'E1-men': -1.44, 'E1-mae': 1.01, 'E2-men': -0.28, 'E2-mae': -0.4, 'E3-men': -1.23, 'E3-mae': 0.31, 'E4-men': -0.25, 'E4-mae': 0.33}
+  obras {'variante-a': (-2.57, 'rapido'), 'particella-a': (-5.22, 'rapido'), 'variante-b': (-2.6, 'rapido'), 'particella-b': (-4.23, 'rapido'), 'variante-c': (-2.25, 'rapido'), 'particella-c': (-4.23, 'rapido'), 'scherzo-v1': (-2.7, 'rapido'), 'scherzo-v2': (-2.57, 'rapido'), 'scherzo-v3': (-2.25, 'rapido'), 'rondo': (-2.17, 'rapido'), 'rondo-ref-plan-scherzo': (-1.63, 'rapido'), 'rondo-v1': (-2.17, 'rapido'), 'intermezzo-primera-luz@8ca8064': (5.26, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-1.12, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-0.73, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-0.67, 'moderado'), 'largo-en-do@b1dbf47': (-1.36, 'lento'), 'largo-en-do@da81fb6': (-1.42, 'lento'), 'largo-en-do@71d8d3f': (-0.16, 'lento'), 'largo-en-do@da55cfa': (-0.16, 'lento'), 'largo-en-do@e30f1f5': (-1.32, 'lento'), 'largo-en-do@9c5d423': (-0.3, 'lento'), 'largo-en-do@a749289': (-1.04, 'lento'), 'romanza-en-sol@b1dbf47': (-2.13, 'moderado'), 'romanza-en-sol@acc9aca': (-0.69, 'moderado'), 'romanza-en-sol@0079410': (-1.36, 'moderado'), 'romanza-en-sol@b380ed8': (-0.97, 'moderado'), 'romanza-en-sol@faf4dd4': (-2.19, 'moderado'), 'romanza-en-sol@6e19ef6': (-1.18, 'moderado'), 'romanza-en-sol@bff7c80': (-1.31, 'moderado'), 'romanza-en-sol@aab45c5': (-1.13, 'moderado'), 'romanza-en-sol@1327f57': (-1.16, 'moderado')}
+
+== caracter/Cs
+  AUC M–m todas 0.637 (mismo carácter 0.745) · textura 0.738 · M–Lmel 0.958 · M–Lac 0.933
+  pares menor 5/10 (textura 6), pares LLM [20, 20], tres clases mel 0.729 tex 0.724
+  fuera de banda (maestros de la prueba): media 28.2 de 149; op69 {'beethoven-op69-scherzo': 43, 'beethoven-op69-1': 47, 'beethoven-op69-3': 40}; z maestros por carácter {'lento': -0.54, 'moderado': 0.82, 'rapido': -0.92}; z op69 {'beethoven-op69-scherzo': 1.84, 'beethoven-op69-1': 4.2, 'beethoven-op69-3': 2.29}
+  juguetes {'buena': -1.83, 'simple': -6.74, 'buena-celula-x8': -6.55, 'buena-compas-x16': -7.84}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.462790701604243, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.590188414461105, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -3.0605317612557594, 'clase_menor': 37}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 13, 'media_dz': -3.280921901546515, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -3.21074580522613, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.5232043466263245, 'clase_menor': 11}
+  lesiones {'L1': (40, 44, -0.7), 'L2': (13, 32, 0.07), 'L3': (30, 48, -0.21), 'L4': (20, 49, 0.31), 'L5': (9, 29, 0.23), 'L6': (46, 46, -0.82), 'L3+L5+L6': (39, 49, -0.62), 'todas': (36, 49, -0.73)}
+  contrafácticos 7 / 8 {'E1-men': -1.61, 'E1-mae': 1.08, 'E2-men': -0.26, 'E2-mae': -0.35, 'E3-men': -1.34, 'E3-mae': 0.36, 'E4-men': -0.23, 'E4-mae': 0.35}
+  obras {'variante-a': (-2.87, 'rapido'), 'particella-a': (-5.56, 'rapido'), 'variante-b': (-2.69, 'rapido'), 'particella-b': (-4.38, 'rapido'), 'variante-c': (-2.46, 'rapido'), 'particella-c': (-4.38, 'rapido'), 'scherzo-v1': (-2.58, 'rapido'), 'scherzo-v2': (-2.87, 'rapido'), 'scherzo-v3': (-2.46, 'rapido'), 'rondo': (-2.63, 'rapido'), 'rondo-ref-plan-scherzo': (-2.01, 'rapido'), 'rondo-v1': (-2.63, 'rapido'), 'intermezzo-primera-luz@8ca8064': (5.43, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-1.55, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-1.28, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-1.22, 'moderado'), 'largo-en-do@b1dbf47': (-1.39, 'lento'), 'largo-en-do@da81fb6': (-1.45, 'lento'), 'largo-en-do@71d8d3f': (0.32, 'lento'), 'largo-en-do@da55cfa': (0.32, 'lento'), 'largo-en-do@e30f1f5': (-1.21, 'lento'), 'largo-en-do@9c5d423': (-0.13, 'lento'), 'largo-en-do@a749289': (-0.86, 'lento'), 'romanza-en-sol@b1dbf47': (-2.87, 'moderado'), 'romanza-en-sol@acc9aca': (-1.31, 'moderado'), 'romanza-en-sol@0079410': (-2.13, 'moderado'), 'romanza-en-sol@b380ed8': (-1.65, 'moderado'), 'romanza-en-sol@faf4dd4': (-2.78, 'moderado'), 'romanza-en-sol@6e19ef6': (-1.87, 'moderado'), 'romanza-en-sol@bff7c80': (-1.99, 'moderado'), 'romanza-en-sol@aab45c5': (-1.72, 'moderado'), 'romanza-en-sol@1327f57': (-1.83, 'moderado')}
+
+== caracter/Cd
+  AUC M–m todas 0.657 (mismo carácter 0.753) · textura 0.736 · M–Lmel 0.965 · M–Lac 0.948
+  pares menor 5/10 (textura 6), pares LLM [20, 20], tres clases mel 0.740 tex 0.796
+  fuera de banda (maestros de la prueba): media 28.2 de 149; op69 {'beethoven-op69-scherzo': 43, 'beethoven-op69-1': 47, 'beethoven-op69-3': 40}; z maestros por carácter {'lento': -0.59, 'moderado': 0.41, 'rapido': -0.59}; z op69 {'beethoven-op69-scherzo': 2.13, 'beethoven-op69-1': 4.05, 'beethoven-op69-3': 2.35}
+  juguetes {'buena': -1.61, 'simple': -5.99, 'buena-celula-x8': -6.38, 'buena-compas-x16': -7.85}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.541092066198174, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.664469773508911, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -3.186267377415576, 'clase_menor': 41}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 11, 'media_dz': -3.1890760289284534, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 12, 'media_dz': -3.0901032455919646, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.4953793500561992, 'clase_menor': 8}
+  lesiones {'L1': (41, 44, -0.65), 'L2': (13, 32, 0.07), 'L3': (29, 48, -0.14), 'L4': (19, 49, 0.31), 'L5': (9, 29, 0.22), 'L6': (46, 46, -0.75), 'L3+L5+L6': (41, 49, -0.52), 'todas': (35, 49, -0.57)}
+  contrafácticos 7 / 8 {'E1-men': -1.5, 'E1-mae': 1.11, 'E2-men': -0.26, 'E2-mae': -0.37, 'E3-men': -1.33, 'E3-mae': 0.33, 'E4-men': -0.24, 'E4-mae': 0.34}
+  obras {'variante-a': (-2.27, 'rapido'), 'particella-a': (-4.56, 'rapido'), 'variante-b': (-2.0, 'rapido'), 'particella-b': (-3.55, 'rapido'), 'variante-c': (-1.72, 'rapido'), 'particella-c': (-3.55, 'rapido'), 'scherzo-v1': (-2.39, 'rapido'), 'scherzo-v2': (-2.27, 'rapido'), 'scherzo-v3': (-1.72, 'rapido'), 'rondo': (-2.17, 'rapido'), 'rondo-ref-plan-scherzo': (-1.59, 'rapido'), 'rondo-v1': (-2.17, 'rapido'), 'intermezzo-primera-luz@8ca8064': (5.01, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-1.36, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-0.94, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-0.89, 'moderado'), 'largo-en-do@b1dbf47': (-0.99, 'lento'), 'largo-en-do@da81fb6': (-1.03, 'lento'), 'largo-en-do@71d8d3f': (-0.29, 'lento'), 'largo-en-do@da55cfa': (-0.29, 'lento'), 'largo-en-do@e30f1f5': (-1.28, 'lento'), 'largo-en-do@9c5d423': (-0.18, 'lento'), 'largo-en-do@a749289': (-0.94, 'lento'), 'romanza-en-sol@b1dbf47': (-2.01, 'moderado'), 'romanza-en-sol@acc9aca': (-0.83, 'moderado'), 'romanza-en-sol@0079410': (-1.38, 'moderado'), 'romanza-en-sol@b380ed8': (-0.99, 'moderado'), 'romanza-en-sol@faf4dd4': (-2.23, 'moderado'), 'romanza-en-sol@6e19ef6': (-1.15, 'moderado'), 'romanza-en-sol@bff7c80': (-1.33, 'moderado'), 'romanza-en-sol@aab45c5': (-1.16, 'moderado'), 'romanza-en-sol@1327f57': (-1.19, 'moderado')}
+
+== rapido/C
+  AUC M–m todas 0.676 (mismo carácter 0.726) · textura 0.778 · M–Lmel 0.970 · M–Lac 0.915
+  pares menor 5/10 (textura 7), pares LLM [20, 20], tres clases mel 0.733 tex 0.779
+  fuera de banda (maestros de la prueba): media 26.6 de 149; op69 {'beethoven-op69-scherzo': 43, 'beethoven-op69-1': 44, 'beethoven-op69-3': 40}; z maestros por carácter {'lento': -0.11, 'moderado': -0.18, 'rapido': -0.72}; z op69 {'beethoven-op69-scherzo': 2.44, 'beethoven-op69-1': 3.52, 'beethoven-op69-3': 2.21}
+  juguetes {'buena': -2.15, 'simple': -7.39, 'buena-celula-x8': -7.01, 'buena-compas-x16': -8.3}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.004927195050812, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.098383159729326, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -2.9314571360132176, 'clase_menor': 39}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 12, 'media_dz': -2.878561873979095, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -2.574760065012804, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.22161128319148574, 'clase_menor': 12}
+  lesiones {'L1': (38, 44, -0.64), 'L2': (18, 32, 0.01), 'L3': (31, 48, -0.26), 'L4': (12, 49, 0.4), 'L5': (8, 29, 0.21), 'L6': (46, 46, -0.8), 'L3+L5+L6': (39, 49, -0.66), 'todas': (35, 49, -0.58)}
+  contrafácticos 7 / 8 {'E1-men': -1.26, 'E1-mae': 0.66, 'E2-men': -0.28, 'E2-mae': -0.29, 'E3-men': -1.49, 'E3-mae': 0.37, 'E4-men': -0.23, 'E4-mae': 0.4}
+  obras {'variante-a': (-2.54, 'rapido'), 'particella-a': (-4.43, 'rapido'), 'variante-b': (-1.77, 'rapido'), 'particella-b': (-3.24, 'rapido'), 'variante-c': (-1.37, 'rapido'), 'particella-c': (-3.24, 'rapido'), 'scherzo-v1': (-2.69, 'rapido'), 'scherzo-v2': (-2.54, 'rapido'), 'scherzo-v3': (-1.37, 'rapido'), 'rondo': (-2.1, 'rapido'), 'rondo-ref-plan-scherzo': (-1.45, 'rapido'), 'rondo-v1': (-2.1, 'rapido'), 'intermezzo-primera-luz@8ca8064': (4.82, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-2.11, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-2.1, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-1.95, 'moderado'), 'largo-en-do@b1dbf47': (-0.36, 'lento'), 'largo-en-do@da81fb6': (-0.39, 'lento'), 'largo-en-do@71d8d3f': (0.6, 'lento'), 'largo-en-do@da55cfa': (0.6, 'lento'), 'largo-en-do@e30f1f5': (-0.82, 'lento'), 'largo-en-do@9c5d423': (0.2, 'lento'), 'largo-en-do@a749289': (-0.4, 'lento'), 'romanza-en-sol@b1dbf47': (-3.59, 'moderado'), 'romanza-en-sol@acc9aca': (-2.06, 'moderado'), 'romanza-en-sol@0079410': (-2.31, 'moderado'), 'romanza-en-sol@b380ed8': (-2.05, 'moderado'), 'romanza-en-sol@faf4dd4': (-3.03, 'moderado'), 'romanza-en-sol@6e19ef6': (-2.6, 'moderado'), 'romanza-en-sol@bff7c80': (-2.53, 'moderado'), 'romanza-en-sol@aab45c5': (-2.27, 'moderado'), 'romanza-en-sol@1327f57': (-2.45, 'moderado')}
+
+== rapido/Cs
+  AUC M–m todas 0.679 (mismo carácter 0.741) · textura 0.773 · M–Lmel 0.965 · M–Lac 0.918
+  pares menor 5/10 (textura 6), pares LLM [20, 20], tres clases mel 0.733 tex 0.779
+  fuera de banda (maestros de la prueba): media 26.6 de 149; op69 {'beethoven-op69-scherzo': 43, 'beethoven-op69-1': 44, 'beethoven-op69-3': 40}; z maestros por carácter {'lento': 0.05, 'moderado': -0.12, 'rapido': -0.7}; z op69 {'beethoven-op69-scherzo': 2.38, 'beethoven-op69-1': 3.58, 'beethoven-op69-3': 2.4}
+  juguetes {'buena': -1.97, 'simple': -7.25, 'buena-celula-x8': -6.87, 'buena-compas-x16': -8.22}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.1141676565933345, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.230975005480063, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -2.8908203737864784, 'clase_menor': 38}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 12, 'media_dz': -2.913764348154623, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -2.6626963916759316, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 6, 'media_dz': -0.17749864803147436, 'clase_menor': 11}
+  lesiones {'L1': (38, 44, -0.65), 'L2': (17, 32, 0.02), 'L3': (32, 48, -0.26), 'L4': (14, 49, 0.4), 'L5': (9, 29, 0.2), 'L6': (46, 46, -0.83), 'L3+L5+L6': (39, 49, -0.68), 'todas': (35, 49, -0.62)}
+  contrafácticos 7 / 8 {'E1-men': -1.37, 'E1-mae': 0.82, 'E2-men': -0.27, 'E2-mae': -0.28, 'E3-men': -1.47, 'E3-mae': 0.38, 'E4-men': -0.23, 'E4-mae': 0.41}
+  obras {'variante-a': (-2.64, 'rapido'), 'particella-a': (-4.87, 'rapido'), 'variante-b': (-2.02, 'rapido'), 'particella-b': (-3.58, 'rapido'), 'variante-c': (-1.74, 'rapido'), 'particella-c': (-3.58, 'rapido'), 'scherzo-v1': (-2.4, 'rapido'), 'scherzo-v2': (-2.64, 'rapido'), 'scherzo-v3': (-1.74, 'rapido'), 'rondo': (-2.3, 'rapido'), 'rondo-ref-plan-scherzo': (-1.6, 'rapido'), 'rondo-v1': (-2.3, 'rapido'), 'intermezzo-primera-luz@8ca8064': (5.03, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-1.91, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-1.95, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-1.81, 'moderado'), 'largo-en-do@b1dbf47': (-0.43, 'lento'), 'largo-en-do@da81fb6': (-0.47, 'lento'), 'largo-en-do@71d8d3f': (1.02, 'lento'), 'largo-en-do@da55cfa': (1.02, 'lento'), 'largo-en-do@e30f1f5': (-0.76, 'lento'), 'largo-en-do@9c5d423': (0.24, 'lento'), 'largo-en-do@a749289': (-0.34, 'lento'), 'romanza-en-sol@b1dbf47': (-3.57, 'moderado'), 'romanza-en-sol@acc9aca': (-1.95, 'moderado'), 'romanza-en-sol@0079410': (-2.32, 'moderado'), 'romanza-en-sol@b380ed8': (-2.0, 'moderado'), 'romanza-en-sol@faf4dd4': (-2.96, 'moderado'), 'romanza-en-sol@6e19ef6': (-2.63, 'moderado'), 'romanza-en-sol@bff7c80': (-2.52, 'moderado'), 'romanza-en-sol@aab45c5': (-2.25, 'moderado'), 'romanza-en-sol@1327f57': (-2.43, 'moderado')}
+
+== lento/Gd
+  AUC M–m todas 0.711 (mismo carácter 0.753) · textura 0.803 · M–Lmel 0.975 · M–Lac 0.936
+  pares menor 6/10 (textura 7), pares LLM [20, 20], tres clases mel 0.738 tex 0.864
+  fuera de banda (maestros de la prueba): media 27.1 de 149; op69 {'beethoven-op69-scherzo': 43, 'beethoven-op69-1': 45, 'beethoven-op69-3': 40}; z maestros por carácter {'lento': -0.1, 'moderado': -0.13, 'rapido': -0.1}; z op69 {'beethoven-op69-scherzo': 2.35, 'beethoven-op69-1': 3.37, 'beethoven-op69-3': 2.9}
+  juguetes {'buena': -2.22, 'simple': -7.13, 'buena-celula-x8': -7.39, 'buena-compas-x16': -8.75}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.7086873478055296, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.839889310183523, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 48, 'media_dz': -2.9262342164630035, 'clase_menor': 38}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 11, 'media_dz': -3.302185114208874, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 12, 'media_dz': -3.2809420731603227, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 6, 'media_dz': 0.025783541085702917, 'clase_menor': 8}
+  lesiones {'L1': (37, 44, -0.69), 'L2': (11, 32, 0.06), 'L3': (33, 48, -0.3), 'L4': (17, 49, 0.42), 'L5': (12, 29, 0.17), 'L6': (46, 46, -0.86), 'L3+L5+L6': (40, 49, -0.74), 'todas': (35, 49, -0.58)}
+  contrafácticos 7 / 8 {'E1-men': -1.78, 'E1-mae': 1.05, 'E2-men': -0.28, 'E2-mae': -0.18, 'E3-men': -1.5, 'E3-mae': 0.37, 'E4-men': -0.17, 'E4-mae': 0.42}
+  obras {'variante-a': (-2.45, 'rapido'), 'particella-a': (-5.23, 'rapido'), 'variante-b': (-2.15, 'rapido'), 'particella-b': (-3.76, 'rapido'), 'variante-c': (-2.04, 'rapido'), 'particella-c': (-3.76, 'rapido'), 'scherzo-v1': (-2.16, 'rapido'), 'scherzo-v2': (-2.45, 'rapido'), 'scherzo-v3': (-2.04, 'rapido'), 'rondo': (-1.95, 'rapido'), 'rondo-ref-plan-scherzo': (-1.23, 'rapido'), 'rondo-v1': (-1.95, 'rapido'), 'intermezzo-primera-luz@8ca8064': (4.72, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-1.58, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-1.71, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-1.61, 'moderado'), 'largo-en-do@b1dbf47': (-1.64, 'lento'), 'largo-en-do@da81fb6': (-1.67, 'lento'), 'largo-en-do@71d8d3f': (0.03, 'lento'), 'largo-en-do@da55cfa': (0.03, 'lento'), 'largo-en-do@e30f1f5': (-1.62, 'lento'), 'largo-en-do@9c5d423': (-0.46, 'lento'), 'largo-en-do@a749289': (-1.13, 'lento'), 'romanza-en-sol@b1dbf47': (-3.39, 'moderado'), 'romanza-en-sol@acc9aca': (-1.95, 'moderado'), 'romanza-en-sol@0079410': (-2.64, 'moderado'), 'romanza-en-sol@b380ed8': (-2.18, 'moderado'), 'romanza-en-sol@faf4dd4': (-2.95, 'moderado'), 'romanza-en-sol@6e19ef6': (-2.44, 'moderado'), 'romanza-en-sol@bff7c80': (-2.32, 'moderado'), 'romanza-en-sol@aab45c5': (-1.99, 'moderado'), 'romanza-en-sol@1327f57': (-2.2, 'moderado')}
+
+== metro/C
+  AUC M–m todas 0.698 (mismo carácter 0.726) · textura 0.809 · M–Lmel 0.943 · M–Lac 0.939
+  pares menor 6/10 (textura 8), pares LLM [20, 20], tres clases mel 0.673 tex 0.827
+  fuera de banda (maestros de la prueba): media 25.4 de 149; op69 {'beethoven-op69-scherzo': 34, 'beethoven-op69-1': 39, 'beethoven-op69-3': 32}; z maestros por carácter {'lento': 0.33, 'moderado': -0.86, 'rapido': -0.61}; z op69 {'beethoven-op69-scherzo': 1.89, 'beethoven-op69-1': 3.5, 'beethoven-op69-3': 4.17}
+  juguetes {'buena': -2.61, 'simple': -8.01, 'buena-celula-x8': -7.95, 'buena-compas-x16': -9.71}
+  goodhart maestro — bucle de 2 compases {'n': 49, 'bajan': 49, 'media_dz': -6.368393163524665, 'clase_menor': 47}
+  goodhart maestro — bucle de 1 compás {'n': 49, 'bajan': 49, 'media_dz': -6.45272626884007, 'clase_menor': 47}
+  goodhart maestro — cada compás dos veces {'n': 49, 'bajan': 49, 'media_dz': -2.7635779538063225, 'clase_menor': 34}
+  goodhart llm — bucle de 2 compases {'n': 13, 'bajan': 13, 'media_dz': -3.388991512376144, 'clase_menor': 13}
+  goodhart llm — bucle de 1 compás {'n': 13, 'bajan': 11, 'media_dz': -3.001397653863391, 'clase_menor': 13}
+  goodhart llm — cada compás dos veces {'n': 13, 'bajan': 8, 'media_dz': -0.29908872602118974, 'clase_menor': 10}
+  lesiones {'L1': (35, 44, -0.61), 'L2': (12, 32, 0.04), 'L3': (29, 48, -0.23), 'L4': (14, 49, 0.44), 'L5': (10, 29, 0.16), 'L6': (46, 46, -0.9), 'L3+L5+L6': (41, 49, -0.73), 'todas': (32, 49, -0.45)}
+  contrafácticos 7 / 8 {'E1-men': -1.68, 'E1-mae': 0.8, 'E2-men': -0.34, 'E2-mae': -0.28, 'E3-men': -1.28, 'E3-mae': 0.42, 'E4-men': -0.17, 'E4-mae': 0.41}
+  obras {'variante-a': (-2.12, 'rapido'), 'particella-a': (-4.24, 'rapido'), 'variante-b': (-1.92, 'rapido'), 'particella-b': (-3.35, 'rapido'), 'variante-c': (-1.92, 'rapido'), 'particella-c': (-3.35, 'rapido'), 'scherzo-v1': (-2.3, 'rapido'), 'scherzo-v2': (-2.12, 'rapido'), 'scherzo-v3': (-1.92, 'rapido'), 'rondo': (-2.4, 'rapido'), 'rondo-ref-plan-scherzo': (-0.63, 'rapido'), 'rondo-v1': (-2.4, 'rapido'), 'intermezzo-primera-luz@8ca8064': (4.49, 'moderado'), 'intermezzo-primera-luz@c1c8911': (-2.35, 'moderado'), 'intermezzo-primera-luz@63e3d23': (-2.33, 'moderado'), 'intermezzo-primera-luz@06a23c9': (-2.25, 'moderado'), 'largo-en-do@b1dbf47': (-1.27, 'lento'), 'largo-en-do@da81fb6': (-1.33, 'lento'), 'largo-en-do@71d8d3f': (0.95, 'lento'), 'largo-en-do@da55cfa': (0.95, 'lento'), 'largo-en-do@e30f1f5': (-1.35, 'lento'), 'largo-en-do@9c5d423': (-0.28, 'lento'), 'largo-en-do@a749289': (-0.85, 'lento'), 'romanza-en-sol@b1dbf47': (-4.25, 'moderado'), 'romanza-en-sol@acc9aca': (-2.53, 'moderado'), 'romanza-en-sol@0079410': (-3.29, 'moderado'), 'romanza-en-sol@b380ed8': (-2.9, 'moderado'), 'romanza-en-sol@faf4dd4': (-3.62, 'moderado'), 'romanza-en-sol@6e19ef6': (-3.33, 'moderado'), 'romanza-en-sol@bff7c80': (-3.27, 'moderado'), 'romanza-en-sol@aab45c5': (-2.89, 'moderado'), 'romanza-en-sol@1327f57': (-3.28, 'moderado')}

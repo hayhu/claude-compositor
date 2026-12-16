@@ -1,0 +1,326 @@
+> score.clear {}  [23 ms]
+Composition cleared. Ready to start fresh.
+
+> score.set_metadata {"title": "Rondó (music.build)", "tempo": 132, "time_signature": "2/4"}  [27 ms]
+Metadata updated. Title: Rondó (music.build) Tempo: 132 BPM Time signature: 2/4
+
+> instrument.info {"instrument": "violin"}  [32 ms]
+Instrument: Violin
+Family: STRING
+Written range: G3-E7 (MIDI 55-100)
+Comfortable range: G3-A6
+MIDI program: 40
+Transposing: no
+Suggested clef: treble
+Articulations: LEGATO, TENUTO, PORTATO, STACCATO, NORMAL, ACCENT
+
+> harmony.set_key {"key": "A major"}  [30 ms]
+Key set to A major (3 sharps).
+
+> harmony.set_bars {"bars": "1:A 2:A 3:E7 4:E7 5:A 6:D 7:E7 8:E 9:A 10:A 11:E7 12:E7 13:D 14:A 15:E7 16:A"}  [15 ms]
+Set 16 bar chord(s): bar 1: Amaj, bar 2: Amaj, bar 3: E7, bar 4: E7, bar 5: Amaj, bar 6: Dmaj, bar 7: E7, bar 8: Emaj, bar 9: Amaj, bar 10: Amaj, bar 11: E7, bar 12: E7, bar 13: Dmaj, bar 14: Amaj, bar 15: E7, bar 16: Amaj.
+
+> voice.create {"name": "violin", "notes": "A4/e~stac C#5/e~stac E5/e~stac A5/e~stac C#6/q~acc B5/s A5/s G#5/s A5/s B4/e~stac E5/e~stac G#5/e~stac B5/e~stac D6/q~acc C#6/s B5/s A5/s B5/s C#6/e~stac A5/e~stac E5/e~stac C#5/e~stac D5/s E5/s F#5/s G#5/s A5/s B5/s C#6/s D6/s E6/q~acc D6/s C#6/s B5/s A5/s B5/e~stac G#5/e~stac E5/q A4/e~stac C#5/e~stac E5/e~stac A5/e~stac C#6/q~acc B5/s A5/s G#5/s A5/s B4/e~stac E5/e~stac G#5/e~stac B5/e~stac D6/q~acc C#6/s B5/s A5/s B5/s D6/e~stac A5/e~stac F#5/e~stac D5/e~stac C#5/s D5/s E5/s F#5/s G#5/s A5/s B5/s C#6/s E6/e~stac D6/e~stac B5/q~trill A5/e~stac E5/e~stac A4/e~stac r/e"}  [36 ms]
+Created voice 'violin' with 75 events.
+
+> motif.save {"voice": "violin", "motif_name": "estribillo_violin", "start_note": 0}  [25 ms]
+Saved events [0, 75) of 'violin' as motif 'estribillo_violin' (75 events).
+
+> voice.create {"name": "piano_izq", "notes": "A2/e E3/e C#3/e E3/e C#3/e A3/e E3/e A3/e B2/e G#3/e D3/e G#3/e G#2/e E3/e D3/e E3/e A2/e E3/e C#3/e E3/e F#2/e D3/e A2/e D3/e E2/e D3/e B2/e D3/e E2/e~stac r/e r/q A2/e E3/e C#3/e E3/e C#3/e A3/e E3/e A3/e B2/e G#3/e D3/e G#3/e G#2/e E3/e D3/e E3/e D3/e A3/e F#3/e A3/e E2/e C#3/e A2/e C#3/e E2/e D3/e B2/e D3/e A2/e~stac E2/e~stac A1/e~stac r/e"}  [15 ms]
+Created voice 'piano_izq' with 63 events.
+
+> motif.save {"voice": "piano_izq", "motif_name": "estribillo_izq", "start_note": 0}  [15 ms]
+Saved events [0, 63) of 'piano_izq' as motif 'estribillo_izq' (63 events).
+
+> voice.create {"name": "piano_der", "notes": "<C#4 E4 A4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <E4 A4>/e~stac r/e <E4 A4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <D4 F#4 A4>/e~stac r/e <D4 F#4 A4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <B3 E4 G#4>/e~stac r/e G#4/s A4/s B4/s C#5/s <C#4 E4 A4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <E4 A4>/e~stac r/e <E4 A4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 E4 G#4>/e~stac r/e <D4 F#4 A4>/e~stac r/e <D4 F#4 A4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <D4 E4 G#4 B4>/e~stac r/e <D4 E4 G#4 B4>/e~stac r/e <C#4 E4 A4>/e~stac r/e r/q"}  [20 ms]
+Created voice 'piano_der' with 65 events.
+
+> motif.save {"voice": "piano_der", "motif_name": "estribillo_der", "start_note": 0}  [26 ms]
+Saved events [0, 65) of 'piano_der' as motif 'estribillo_der' (65 events).
+
+> harmony.suggest_harmony {"voice": "violin"}  [34 ms]
+Suggested harmony for 'violin': I I V ii I ii I V I I V ii IV I ii I → Amaj, Amaj, Emaj, Bm, Amaj, Bm, Amaj, Emaj, Amaj, Amaj, Emaj, Bm, Dmaj, Amaj, Bm, Amaj. Progression saved.
+
+> harmony.set_bars {"bars": "1:A 2:A 3:E7 4:E7 5:A 6:D 7:E7 8:E 9:A 10:A 11:E7 12:E7 13:D 14:A 15:E7 16:A"}  [4 ms]
+Set 16 bar chord(s): bar 1: Amaj, bar 2: Amaj, bar 3: E7, bar 4: E7, bar 5: Amaj, bar 6: Dmaj, bar 7: E7, bar 8: Emaj, bar 9: Amaj, bar 10: Amaj, bar 11: E7, bar 12: E7, bar 13: Dmaj, bar 14: Amaj, bar 15: E7, bar 16: Amaj.
+
+> voice.measure_count {"voice": "violin"}  [8 ms]
+Voice 'violin' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [4 ms]
+Voice 'piano_der' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [4 ms]
+Voice 'piano_izq' has 16 complete bar(s).
+
+> rules.check {}  [18 ms]
+5 violation(s): 0 error(s), 0 warning(s), 5 suggestion(s)
+
+→ voice_leading: Tritone leap at note 10 — consider a different approach (note 10) in 'piano_izq'
+→ voice_leading: Tritone leap at note 11 — consider a different approach (note 11) in 'piano_izq'
+→ voice_leading: Tritone leap at note 41 — consider a different approach (note 41) in 'piano_izq'
+→ voice_leading: Tritone leap at note 42 — consider a different approach (note 42) in 'piano_izq'
+→ voice_leading: Large leap of 17 semitones at note 51 — may be intentional (bass reset, compound melody) (note 51) in 'piano_izq'
+
+> form.create_section {"name": "Estribillo", "measures": 16}  [12 ms]
+Created section 'Estribillo' with 3 voice(s) over 16 measure(s).
+
+> voice.delete {"name": "violin"}  [3 ms]
+Deleted voice 'violin'.
+
+> voice.delete {"name": "piano_der"}  [3 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [3 ms]
+Deleted voice 'piano_izq'.
+
+> harmony.set_key {"key": "E major"}  [3 ms]
+Key set to E major (4 sharps).
+
+> harmony.set_bars {"bars": "1:E 2:E 3:B7 4:E 5:C#m 6:F#m 7:B7 8:E 9:E 10:B7 11:E 12:A 13:F#7 14:B7 15:E7 16:E7"}  [3 ms]
+Set 16 bar chord(s): bar 1: Emaj, bar 2: Emaj, bar 3: B7, bar 4: Emaj, bar 5: C#m, bar 6: F#m, bar 7: B7, bar 8: Emaj, bar 9: Emaj, bar 10: B7, bar 11: Emaj, bar 12: Amaj, bar 13: F#7, bar 14: B7, bar 15: E7, bar 16: E7.
+
+> voice.create {"name": "violin", "notes": "B4/q~ten E5/q~ten G#5/de F#5/s E5/q F#5/q A5/q G#5/h C#6/q B5/q A5/de G#5/s F#5/q B4/e D#5/e F#5/e A5/e G#5/q r/q B4/s G#5/s E5/s G#5/s B4/s G#5/s E5/s G#5/s B4/s A5/s F#5/s A5/s B4/s A5/s F#5/s A5/s B4/s G#5/s E5/s G#5/s B4/s B5/s G#5/s B5/s C#5/s A5/s E5/s A5/s C#5/s A5/s E5/s A5/s C#5/s A#5/s F#5/s A#5/s E5/s A#5/s F#5/s A#5/s D#5/s B5/s F#5/s B5/s A5/s B5/s F#5/s B5/s E5/s F#5/s G#5/s A5/s B5/s C#6/s D6/s E6/s D6/s B5/s G#5/s E5/s D5/s B4/s G#4/s E4/s"}  [6 ms]
+Created voice 'violin' with 83 events.
+
+> harmony.walking_bass {"target_voice": "piano_izq", "octave": 2, "approach": "diatonic"}  [9 ms]
+Generated walking bass 'piano_izq': 16 bar(s), 32 notes at octave 2. Assign to electric_bass or synth_bass for playback.
+
+> query.voice {"voice": "piano_izq"}  [11 ms]
+Voice 'piano_izq': 32 events, total duration 8/1
+  E2/q D#2/q | E2/q A2/q | B2/q D#2/q | E2/q B1/q | C#2/q E2/q | F#2/q A2/q | B2/q D#2/q | E2/q D#2/q | E2/q A2/q | B2/q D#2/q | E2/q G#2/q | A2/q E2/q | F#2/q A2/q | B2/q D#2/q | E2/q D#2/q | E2/q E2/q |
+
+> harmony.comp {"target_voice": "piano_der", "octave": 3, "style": "eighth_pump"}  [6 ms]
+Generated comping voice 'piano_der' (eighth_pump style): 16 bar(s), 64 events at octave 3. Assign to piano, rhodes, or guitar instrument for playback.
+
+> query.voice {"voice": "piano_der"}  [10 ms]
+Voice 'piano_der': 64 events, total duration 8/1
+  <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e | <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <C#3 E3 G#3>/e <C#3 E3 G#3>/e <C#3 E3 G#3>/e <C#3 E3 G#3>/e | <F#3 A3 C#4>/e <F#3 A3 C#4>/e <F#3 A3 C#4>/e <F#3 A3 C#4>/e | <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e | <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e | <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <A3 C#4 E4>/e <A3 C#4 E4>/e <A3 C#4 E4>/e <A3 C#4 E4>/e | <F#3 A#3 C#4 E4>/e <F#3 A#3 C#4 E4>/e <F#3 A#3 C#4 E4>/e <F#3 A#3 C#4 E4>/e | <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e | <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e | <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e |
+
+> voice.replace_range {"voice": "piano_izq", "from_bar": 1, "to_bar": 8, "notes": "E2/h G#2/h A2/h G#2/h C#3/h F#2/h B2/h E2/q r/q"}  [5 ms]
+Replaced bars 1-8 in 'piano_izq' with 9 event(s).
+
+> voice.replace_range {"voice": "piano_der", "from_bar": 1, "to_bar": 8, "notes": "r/e <G#3 B3 E4>/e r/e <G#3 B3 E4>/e r/e <B3 E4>/e r/e <B3 E4>/e r/e <B3 D#4 F#4>/e r/e <B3 D#4 F#4>/e r/e <B3 E4>/e r/e <B3 E4>/e r/e <C#4 E4 G#4>/e r/e <C#4 E4 G#4>/e r/e <C#4 F#4 A4>/e r/e <C#4 F#4 A4>/e r/e <D#4 F#4 A4>/e r/e <D#4 F#4 A4>/e r/e <E4 G#4 B4>/e r/q"}  [4 ms]
+Replaced bars 1-8 in 'piano_der' with 31 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 15, "notes": "E2/q G#2/q"}  [5 ms]
+Replaced bar 15 in 'piano_izq' with 2 event(s).
+
+> voice.set_bar {"voice": "piano_izq", "bar": 16, "notes": "B2/q G#2/q"}  [3 ms]
+Replaced bar 16 in 'piano_izq' with 2 event(s).
+
+> query.voice {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq': 25 events, total duration 8/1
+  E2/h | G#2/h | A2/h | G#2/h | C#3/h | F#2/h | B2/h | E2/q r/q | E2/q A2/q | B2/q D#2/q | E2/q G#2/q | A2/q E2/q | F#2/q A2/q | B2/q D#2/q | E2/q G#2/q | B2/q G#2/q |
+
+> query.voice {"voice": "piano_der"}  [6 ms]
+Voice 'piano_der': 63 events, total duration 8/1
+  r/e <G#3 B3 E4>/e r/e <G#3 B3 E4>/e | r/e <B3 E4>/e r/e <B3 E4>/e | r/e <B3 D#4 F#4>/e r/e <B3 D#4 F#4>/e | r/e <B3 E4>/e r/e <B3 E4>/e | r/e <C#4 E4 G#4>/e r/e <C#4 E4 G#4>/e | r/e <C#4 F#4 A4>/e r/e <C#4 F#4 A4>/e | r/e <D#4 F#4 A4>/e r/e <D#4 F#4 A4>/e | r/e <E4 G#4 B4>/e r/q | <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e | <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e <E3 G#3 B3>/e | <A3 C#4 E4>/e <A3 C#4 E4>/e <A3 C#4 E4>/e <A3 C#4 E4>/e | <F#3 A#3 C#4 E4>/e <F#3 A#3 C#4 E4>/e <F#3 A#3 C#4 E4>/e <F#3 A#3 C#4 E4>/e | <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e <B3 D#4 F#4 A4>/e | <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e | <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e <E3 G#3 B3 D4>/e |
+
+> harmony.suggest_harmony {"voice": "violin"}  [6 ms]
+Suggested harmony for 'violin': I I ii I I ii V I I ii I IV ii V I I → Emaj, Emaj, F#m, Emaj, Emaj, F#m, Bmaj, Emaj, Emaj, F#m, Emaj, Amaj, F#m, Bmaj, Emaj, Emaj. Progression saved.
+
+> harmony.set_key {"key": "E major"}  [3 ms]
+Key set to E major (4 sharps).
+
+> harmony.set_bars {"bars": "1:E 2:E 3:B7 4:E 5:C#m 6:F#m 7:B7 8:E 9:E 10:B7 11:E 12:A 13:F#7 14:B7 15:E7 16:E7"}  [3 ms]
+Set 16 bar chord(s): bar 1: Emaj, bar 2: Emaj, bar 3: B7, bar 4: Emaj, bar 5: C#m, bar 6: F#m, bar 7: B7, bar 8: Emaj, bar 9: Emaj, bar 10: B7, bar 11: Emaj, bar 12: Amaj, bar 13: F#7, bar 14: B7, bar 15: E7, bar 16: E7.
+
+> voice.measure_count {"voice": "violin"}  [3 ms]
+Voice 'violin' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [3 ms]
+Voice 'piano_der' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 16 complete bar(s).
+
+> rules.check {}  [4 ms]
+2 violation(s): 0 error(s), 0 warning(s), 2 suggestion(s)
+
+→ voice_leading: Tritone leap at note 55 — consider a different approach (note 55) in 'violin'
+→ voice_leading: Tritone leap at note 56 — consider a different approach (note 56) in 'violin'
+
+> form.create_section {"name": "Copla", "measures": 16}  [4 ms]
+Created section 'Copla' with 3 voice(s) over 16 measure(s).
+
+> voice.delete {"name": "violin"}  [3 ms]
+Deleted voice 'violin'.
+
+> voice.delete {"name": "piano_der"}  [3 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [3 ms]
+Deleted voice 'piano_izq'.
+
+> harmony.set_key {"key": "A major"}  [3 ms]
+Key set to A major (3 sharps).
+
+> harmony.set_bars {"bars": "1:A 2:A 3:E7 4:E7 5:A 6:D 7:E7 8:E 9:A 10:A 11:E7 12:E7 13:D 14:A 15:E7 16:A"}  [2 ms]
+Set 16 bar chord(s): bar 1: Amaj, bar 2: Amaj, bar 3: E7, bar 4: E7, bar 5: Amaj, bar 6: Dmaj, bar 7: E7, bar 8: Emaj, bar 9: Amaj, bar 10: Amaj, bar 11: E7, bar 12: E7, bar 13: Dmaj, bar 14: Amaj, bar 15: E7, bar 16: Amaj.
+
+> voice.from_motif {"voice_name": "violin", "motif_name": "estribillo_violin"}  [4 ms]
+Created voice 'violin' from motif 'estribillo_violin' (75 events).
+
+> voice.trim {"voice": "violin", "bars": 12}  [4 ms]
+Trimmed 'violin' to 12 bar(s) (56 events).
+
+> voice.from_motif {"voice_name": "piano_izq", "motif_name": "estribillo_izq"}  [2 ms]
+Created voice 'piano_izq' from motif 'estribillo_izq' (63 events).
+
+> voice.trim {"voice": "piano_izq", "bars": 12}  [3 ms]
+Trimmed 'piano_izq' to 12 bar(s) (47 events).
+
+> voice.from_motif {"voice_name": "piano_der", "motif_name": "estribillo_der"}  [2 ms]
+Created voice 'piano_der' from motif 'estribillo_der' (65 events).
+
+> voice.trim {"voice": "piano_der", "bars": 12}  [3 ms]
+Trimmed 'piano_der' to 12 bar(s) (50 events).
+
+> voice.append {"name": "violin", "notes": "D5/s F#5/s A5/s D6/s F#6/e~stac D6/e~stac E6/s C#6/s A5/s E5/s C#5/s E5/s A5/s C#6/s G#5/s A5/s B5/s C#6/s D6/s E6/s F#6/s G#6/s A6/e~acc r/e <E4 C#5 A5>/e~acc r/e"}  [3 ms]
+Appended 26 events to voice 'violin'. Total: 82 events.
+
+> voice.append {"name": "piano_izq", "notes": "D3/e A3/e F#3/e A3/e E2/e C#3/e A2/e C#3/e E2/e D3/e B2/e D3/e <A1 A2>/e~acc r/e <A1 A2>/e~acc r/e"}  [3 ms]
+Appended 16 events to voice 'piano_izq'. Total: 63 events.
+
+> voice.append {"name": "piano_der", "notes": "<D4 F#4 A4>/e~stac r/e <D4 F#4 A4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <C#4 E4 A4>/e~stac r/e <D4 E4 G#4 B4>/e~stac r/e <D4 E4 G#4 B4>/e~stac r/e <C#4 E4 A4>/e~acc r/e <E4 A4 C#5>/e~acc r/e"}  [3 ms]
+Appended 16 events to voice 'piano_der'. Total: 66 events.
+
+> harmony.suggest_harmony {"voice": "violin"}  [5 ms]
+Suggested harmony for 'violin': I I V ii I ii I V I I V ii IV I iii I → Amaj, Amaj, Emaj, Bm, Amaj, Bm, Amaj, Emaj, Amaj, Amaj, Emaj, Bm, Dmaj, Amaj, C#m, Amaj. Progression saved.
+
+> harmony.set_key {"key": "A major"}  [2 ms]
+Key set to A major (3 sharps).
+
+> harmony.set_bars {"bars": "1:A 2:A 3:E7 4:E7 5:A 6:D 7:E7 8:E 9:A 10:A 11:E7 12:E7 13:D 14:A 15:E7 16:A"}  [3 ms]
+Set 16 bar chord(s): bar 1: Amaj, bar 2: Amaj, bar 3: E7, bar 4: E7, bar 5: Amaj, bar 6: Dmaj, bar 7: E7, bar 8: Emaj, bar 9: Amaj, bar 10: Amaj, bar 11: E7, bar 12: E7, bar 13: Dmaj, bar 14: Amaj, bar 15: E7, bar 16: Amaj.
+
+> voice.measure_count {"voice": "violin"}  [3 ms]
+Voice 'violin' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_der"}  [3 ms]
+Voice 'piano_der' has 16 complete bar(s).
+
+> voice.measure_count {"voice": "piano_izq"}  [3 ms]
+Voice 'piano_izq' has 16 complete bar(s).
+
+> rules.check {}  [4 ms]
+5 violation(s): 0 error(s), 0 warning(s), 5 suggestion(s)
+
+→ voice_leading: Tritone leap at note 10 — consider a different approach (note 10) in 'piano_izq'
+→ voice_leading: Tritone leap at note 11 — consider a different approach (note 11) in 'piano_izq'
+→ voice_leading: Tritone leap at note 41 — consider a different approach (note 41) in 'piano_izq'
+→ voice_leading: Tritone leap at note 42 — consider a different approach (note 42) in 'piano_izq'
+→ voice_leading: Large leap of 17 semitones at note 51 — may be intentional (bass reset, compound melody) (note 51) in 'piano_izq'
+
+> form.create_section {"name": "Estribillo2", "measures": 16}  [4 ms]
+Created section 'Estribillo2' with 3 voice(s) over 16 measure(s).
+
+> voice.delete {"name": "violin"}  [3 ms]
+Deleted voice 'violin'.
+
+> voice.delete {"name": "piano_der"}  [2 ms]
+Deleted voice 'piano_der'.
+
+> voice.delete {"name": "piano_izq"}  [3 ms]
+Deleted voice 'piano_izq'.
+
+> form.describe {}  [7 ms]
+EstribilloCoplaEstribillo2: Estribillo(16 bars) → Copla(16 bars) → Estribillo2(16 bars)
+Total: 48 measures.
+
+> form.build {}  [8 ms]
+Built score from formal plan: EstribilloCoplaEstribillo2: Estribillo(16 bars) → Copla(16 bars) → Estribillo2(16 bars)
+Total measures: 48
+Assembled 3 part(s). Use score.describe or export.midi to see/export the result.
+
+> score.assign_instrument {"voice": "violin", "instrument": "violin"}  [4 ms]
+Assigned 'violin' to violin (GM program 40, channel 0).
+
+> score.assign_instrument {"voice": "piano_der", "instrument": "piano"}  [2 ms]
+Assigned 'piano_der' to piano (GM program 0, channel 1).
+
+> score.assign_instrument {"voice": "piano_izq", "instrument": "piano"}  [18 ms]
+Assigned 'piano_izq' to piano (GM program 0, channel 2).
+
+> voice.set_dynamics {"voice": "violin", "dynamics": "f"}  [2 ms]
+Set dynamics for 'violin' to f (velocity 96).
+
+> voice.set_dynamics {"voice": "piano_der", "dynamics": "mp"}  [2 ms]
+Set dynamics for 'piano_der' to mp (velocity 64).
+
+> voice.set_dynamics {"voice": "piano_izq", "dynamics": "mp"}  [2 ms]
+Set dynamics for 'piano_izq' to mp (velocity 64).
+
+> voice.add_expression_curve {"voice": "violin", "start_bar": 17, "end_bar": 24, "from_value": 70, "to_value": 85, "curve": "linear"}  [5 ms]
+Added linear expression curve to 'violin': bars 17–24, CC 11 70 → 85.
+
+> voice.add_expression_curve {"voice": "violin", "start_bar": 25, "end_bar": 32, "from_value": 80, "to_value": 115, "curve": "exponential"}  [2 ms]
+Added exponential expression curve to 'violin': bars 25–32, CC 11 80 → 115.
+
+> voice.add_expression_curve {"voice": "violin", "start_bar": 44, "end_bar": 47, "from_value": 100, "to_value": 127, "curve": "exponential"}  [3 ms]
+Added exponential expression curve to 'violin': bars 44–47, CC 11 100 → 127.
+
+> score.set_tempo_change {"start_bar": 47, "end_bar": 48, "to_bpm": 120, "curve": "linear"}  [5 ms]
+Added ritardando: bars 47–48 → 120 BPM (linear curve). Will affect both MIDI playback and LilyPond notation.
+
+> voice.list {}  [5 ms]
+Voices:
+  piano_der: 48 bars, 194 events, duration 24/1
+  piano_izq: 48 bars, 151 events, duration 24/1
+  violin: 48 bars, 240 events, duration 24/1
+
+> rules.check {}  [9 ms]
+12 violation(s): 0 error(s), 0 warning(s), 12 suggestion(s)
+
+→ voice_leading: Tritone leap at note 130 — consider a different approach (note 130) in 'violin'
+→ voice_leading: Tritone leap at note 131 — consider a different approach (note 131) in 'violin'
+→ voice_leading: Tritone leap at note 10 — consider a different approach (note 10) in 'piano_izq'
+→ voice_leading: Tritone leap at note 11 — consider a different approach (note 11) in 'piano_izq'
+→ voice_leading: Tritone leap at note 41 — consider a different approach (note 41) in 'piano_izq'
+→ voice_leading: Tritone leap at note 42 — consider a different approach (note 42) in 'piano_izq'
+→ voice_leading: Large leap of 17 semitones at note 51 — may be intentional (bass reset, compound melody) (note 51) in 'piano_izq'
+→ voice_leading: Tritone leap at note 98 — consider a different approach (note 98) in 'piano_izq'
+→ voice_leading: Tritone leap at note 99 — consider a different approach (note 99) in 'piano_izq'
+→ voice_leading: Tritone leap at note 129 — consider a different approach (note 129) in 'piano_izq'
+→ voice_leading: Tritone leap at note 130 — consider a different approach (note 130) in 'piano_izq'
+→ voice_leading: Large leap of 17 semitones at note 139 — may be intentional (bass reset, compound melody) (note 139) in 'piano_izq'
+
+> rules.check_range {"voice": "violin", "instrument": "violin"}  [26 ms]
+2 violation(s): 0 error(s), 2 warning(s), 0 suggestion(s)
+
+⚠ range: Note G#6 is in the extreme register of Violin (note 235) in 'violin'
+⚠ range: Note A6 is in the extreme register of Violin (note 236) in 'violin'
+
+> harmony.set_key {"key": "A major"}  [3 ms]
+Key set to A major (3 sharps).
+
+> score.describe {}  [4 ms]
+Title: Rondó (music.build)
+Tempo: 132 BPM
+Time signature: 2/4
+Key: A major
+Progression: I I V ii I ii I V I I V ii IV I iii I
+Bar chords: 48 bars defined
+Voices (3):
+  piano_der: 194 events, duration 24/1 [piano] dyn=mp
+  piano_izq: 151 events, duration 24/1 [piano] dyn=mp
+  violin: 240 events, duration 24/1 [violin] dyn=f
+Motifs (3):
+  estribillo_violin: 75 events
+  estribillo_izq: 63 events
+  estribillo_der: 65 events
+
+> form.describe {}  [3 ms]
+EstribilloCoplaEstribillo2: Estribillo(16 bars) → Copla(16 bars) → Estribillo2(16 bars)
+Total: 48 measures.
+
+> export.all {"folder": "mbd_rapido_brillante"}  [1724 ms]
+<repo>\tools\externos\music.build-salida\examen\rapido-brillante\mbd_rapido_brillante.mid
+<repo>\tools\externos\music.build-salida\examen\rapido-brillante\mbd_rapido_brillante.ly
+
+> export.musicxml {"filename": "mbd_rapido_brillante.musicxml"}  [27 ms]
+MusicXML written to: <repo>\tools\externos\music.build-salida\mbd_rapido_brillante.musicxml
+[recurso mbd_rapido_brillante.musicxml application/vnd.recordare.musicxml+xml]
+
+TOTAL 2.40 s, 87 llamadas

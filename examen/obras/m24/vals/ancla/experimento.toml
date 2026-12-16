@@ -1,0 +1,50 @@
+# Ancla del tema del vals (examen m24), tanda 1 (elegir-versiones.md §8).
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m24/vals/ancla/experimento.toml <scratchpad>/q7
+# Reales: Pejačević, Gondellied op. 4 (3/4, mi menor, ♩ 112) y Mozart, K. 421, III. Menuetto (3/4, re menor, ♩ 132):
+# danzas en 3/4 y en menor, tempo a ±25 % de 144; fuera de la prueba apartada (particion.json), no son el andamio
+# (Chopin op. 69/2), no están en temas.toml ni en los ejemplos de J2.
+semilla = 20261224
+
+[[tema]]
+id = "vals-a"
+ly = "examen/obras/m24/vals/candidatos/tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "vals-b"
+ly = "examen/obras/m24/vals/candidatos/tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "vals-c"
+ly = "examen/obras/m24/vals/candidatos/tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "gondellied"
+corpus = "ancla-pejacevic-gondellied"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "mozart-k421-3"
+corpus = "mozart-k421-3"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[11, 20], [21, 26]]
+
+[[grupo]]
+id = "vals-3-4-menor"
+compas = "3/4"
+pulso = "4"
+compases = 16
+pruebas = ["vals-a", "vals-b", "vals-c"]
+anclas = ["gondellied", "mozart-k421-3"]
+encargo = "Danza en 3/4, modo menor (vals, mazurca, minueto o barcarola); los primeros 16 compases del tema."

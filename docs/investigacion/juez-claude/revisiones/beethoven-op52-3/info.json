@@ -1,0 +1,12 @@
+{
+ "encargo": "lento-violin",
+ "id": "real:beethoven-op52-3",
+ "compases_cambiados": [
+  "12",
+  "13",
+  "34",
+  "35"
+ ],
+ "cambios": "Cambios: c. 12 y c. 34: la solista ya no repite cuatro veces C4. Ahora traza una línea ascendente y cantable (C4–D4–Eb4–G4) sobre el acorde de Cm7/Eb. La m.d. del piano deja de doblar la melodía y sostiene la armonía por debajo, con G3–Bb3 y luego G3–C4. c. 13 y c. 35: se sustituyen las notas repetidas D4/F4 por una frase con forma: F4–Eb4–D4, seguida de un impulso F4–G4 que desemboca en el Ab4 del compás siguiente. La m.d. sostiene Bb3–D4 y después Ab3–D4, de modo que el paso a Bb7 queda claro en la mano derecha y no solo en el bajo. Con esto la sección central gana dirección melódica y una textura de melodía con acompañamiento, en lugar de un doblaje estático. Al aplicar el cambio también en la reexposición se mantiene la coherencia formal.",
+ "intento": 1
+}

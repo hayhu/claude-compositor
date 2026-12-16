@@ -1,0 +1,358 @@
+# Partitura en texto: B
+
+> Alturas absolutas (C4 = do central).
+> Tras cada nota, su duración en negras; `[...]` es un acorde; `—` un silencio;
+> `~` una nota ligada a la siguiente. «t.» es el tiempo del compás (1 = primero).
+
+**c. 1**
+- Violín: D5 3 · F5 1
+- Piano (m.d.): D4 ½ · F4 ¼ ×2 · [Bb4 D5] ½ · F4 ¼ ×2 · D4 ½ · F4 ¼ ×2 · [Bb4 D5] ½ · F4 ¼ ×2
+- Piano (m.i.): Bb2 4 · Bb3 3
+- Indicaciones: ♩ = 92 (t. 1); p (Violín, t. 1); < (Violín, t. 1); p (Piano, t. 1)
+
+**c. 2**
+- Violín: F5 2 · F4 2
+- Piano (m.d.): C4 ½ · F4 ¼ ×2 · [A4 C5] ½ · F4 ¼ ×2 · C4 ½ · F4 ¼ ×2 · [A4 C5] ½ · F4 ¼ ×2
+- Piano (m.i.): A2 4 · A3 3
+- Indicaciones: > (Violín, t. 1)
+
+**c. 3**
+- Violín: Bb4 3 · D5 1
+- Piano (m.d.): Bb3 ½ · D4 ¼ ×2 · [G4 Bb4] ½ · D4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · [G4 Bb4] ½ · D4 ¼ ×2
+- Piano (m.i.): G2 4 · G3 3
+
+**c. 4**
+- Violín: D5 2 · D4 2
+- Piano (m.d.): A3 ½ · D4 ¼ ×2 · [F4 A4] ½ · D4 ¼ ×2 · A3 ½ · D4 ¼ ×2 · [F4 A4] ½ · D4 ¼ ×2
+- Piano (m.i.): F2 4 · F3 3
+- Indicaciones: < (Violín, t. 1); < (Piano, t. 2)
+
+**c. 5**
+- Violín: G4 2 · C5 1 · G4 1
+- Piano (m.d.): G3 ½ · Bb3 ¼ ×2 · [Eb4 G4] ½ · Bb3 ¼ ×2 · G3 ½ · C4 ¼ ×2 · [Eb4 G4] ½ · C4 ¼ ×2
+- Piano (m.i.): Eb2 4 · Eb3 3
+- Indicaciones: f (Violín, t. 1); f (Piano, t. 1)
+
+**c. 6**
+- Violín: Bb4 2 · A4 2
+- Piano (m.d.): G3 ½ · Bb3 ¼ ×2 · [Bb3 G4] ½ · D4 ¼ ×2 · C4 ½ · D4 ¼ ×2 · [A4 D5] ½ · C4 ¼ ×2
+- Piano (m.i.): D2 2 · D3 1 · G3 1 · [D3 F#3] 2
+- Indicaciones: > (Violín, t. 1); > (Piano, t. 2½)
+
+**c. 7**
+- Violín: G4 2 · Eb4 1 · G4 1
+- Piano (m.d.): Bb3 ½ · D4 ¼ ×2 · [G4 Bb4] ½ · D4 ¼ ×2 · G3 ½ · C4 ¼ ×2 · [Eb4 A4] ½ · C4 ¼ ×2
+- Piano (m.i.): G2 2 · G3 1 · C3 2 · G3 1
+- Indicaciones: p (Violín, t. 1); p (Piano, t. 1); > (Violín, t. 3); > (Piano, t. 3)
+
+**c. 8**
+- Violín: G4~ 2 · G4 ½ · A4 ½ · Bb4 ½ · C5 ½
+- Piano (m.d.): Bb3 ½ · D4 ¼ ×2 · [G4 Bb4] ½ · D4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · G4 ½ · A4 ¼ ×2
+- Piano (m.i.): G2 4 · G3 3
+- Indicaciones: > (Violín, t. 1); > (Piano, t. 1½); > (Piano, t. 2½); > (Violín, t. 3)
+
+**c. 9**
+- Violín: D5 3 · G5 ½ · F5 ½
+- Piano (m.d.): D4 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2 · D4 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2
+- Piano (m.i.): Bb3 4 · Bb4 2 · Bb4 1
+- Indicaciones:  (Violín, t. 1); pp (Piano, t. 1)
+
+**c. 10**
+- Violín: F5 2 · F4 2
+- Piano (m.d.): C4 ½ · F4 ¼ ×2 · C5 ½ · F4 ¼ ×2 · C4 ½ · F4 ¼ ×2 · C5 ½ · F4 ¼ ×2
+- Piano (m.i.): A3 4 · A4 2 · A4 1
+
+**c. 11**
+- Violín: Bb4 3 · Eb5 ½ · D5 ½
+- Piano (m.d.): Bb3 ½ · D4 ¼ ×2 · Bb4 ½ · D4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · Bb4 ½ · D4 ¼ ×2
+- Piano (m.i.): G3 4 · G4 2 · G4 1
+- Indicaciones: < (Violín, t. 4)
+
+**c. 12**
+- Violín: D5 2 · D4 2
+- Piano (m.d.): A3 ½ · D4 ¼ ×2 · A4 ½ · D4 ¼ ×2 · A3 ½ · D4 ¼ ×2 · A4 ½ · D4 ¼ ×2
+- Piano (m.i.): F3 4 · F4 2 · F4 1
+- Indicaciones: < (Violín, t. 1); < (Piano, t. 1)
+
+**c. 13**
+- Violín: C4 2 · C5 1 · G4 1
+- Piano (m.d.): G3 ½ · C4 ¼ ×2 · G4 ½ · C4 ¼ ×2 · G3 ½ · C4 ¼ ×2 · G4 ½ · C4 ¼ ×2
+- Piano (m.i.): Eb3 4 · Eb4 2 · Eb4 1
+- Indicaciones: mf (Violín, t. 1); < (Violín, t. 1); mf (Piano, t. 1)
+
+**c. 14**
+- Violín: Bb4 2 · A4 1 · G4 1
+- Piano (m.d.): G3 ½ · Db4 ¼ ×2 · G4 ½ · Db4 ¼ ×2 · Bb3 ½ · Db4 ¼ ×2 · G4 ½ · Db4 ¼ ×2
+- Piano (m.i.): [E2 E3] 3 · E4 2 · [E2 E3] 1
+- Indicaciones: f (Violín, t. 1); f (Piano, t. 1); > (Piano, t. 2¾); > (Violín, t. 3)
+
+**c. 15**
+- Violín: F4 2 ×2
+- Piano (m.d.): F3 ½ · Bb3 ¼ ×2 · C4 ½ · Bb3 ¼ ×2 · F3 ½ · A3 ¼ ×2 · C4 ½ · A3 ¼ ×2
+- Piano (m.i.): F2 1 · F4 1 · F2 1 · F4 1
+- Indicaciones: p (Violín, t. 1); > (Violín, t. 1); p (Piano, t. 1); > (Piano, t. 2¾)
+
+**c. 16**
+- Violín: F4 3 · F4 1
+- Piano (m.d.): F3 ½ · Bb3 ¼ ×2 · D4 ½ · Bb3 ¼ ×2 · F3 ½ · Bb3 ¼ ×2 · D4 ½ · Bb3 ¼ ×2
+- Piano (m.i.): [Bb2 D3] 4 · F4 3
+- Indicaciones: pp (Violín, t. 1); pp (Piano, t. 1)
+
+**c. 17**
+- Violín: D5 3 · F5 1
+- Piano (m.d.): — 1 · [Bb3 D4 F4] 1 · — 1 · [Bb3 D4 F4] 1
+- Piano (m.i.): Bb2 1 · — 1 · Bb2 1 · — 1
+- Indicaciones: p (Violín, t. 1); < (Violín, t. 1); pp (Piano, t. 1); < (Piano, t. 1)
+
+**c. 18**
+- Violín: F5 2 · F4 2
+- Piano (m.d.): — 1 · [A3 C4 F4] 1 · — 1 · [A3 C4 F4] 1
+- Piano (m.i.): A2 1 · — 1 · A2 1 · — 1
+- Indicaciones: > (Violín, t. 1); fz (Piano, t. 1); < (Piano, t. 1); fz (Piano, t. 3)
+
+**c. 19**
+- Violín: Bb4 3 · D5 1
+- Piano (m.d.): — 1 · [Bb3 D4 G4] 1 · — 1 · [Bb3 D4 G4] 1
+- Piano (m.i.): G2 1 · — 1 · G2 1 · — 1
+- Indicaciones: > (Piano, t. 1½); p (Piano, t. 3)
+
+**c. 20**
+- Violín: D5 2 · D4 2
+- Piano (m.d.): — 1 · [A3 D4 F4] 1 · — 1 · [A3 D4 F4] 1
+- Piano (m.i.): F2 1 · — 1 · F2 1 · — 1
+- Indicaciones: < (Violín, t. 1); > (Piano, t. 1½)
+
+**c. 21**
+- Violín: G4 2 · C5 1 · G4 1
+- Piano (m.d.): — 1 · [Bb3 Eb4 G4] 1 · — 1 · [C4 Eb4 G4] 1
+- Piano (m.i.): Eb2 1 · — 1 · Eb2 1 · — 1
+- Indicaciones: f (Violín, t. 1); pp (Piano, t. 1); < (Piano, t. 4)
+
+**c. 22**
+- Violín: Bb4 2 · A4 2
+- Piano (m.d.): — 1 · [Bb3 D4 G4] 1 · — 1 · [A3 C4 F#4] 1
+- Piano (m.i.): D2 1 · — 1 · D3 1 · — 1
+- Indicaciones: > (Violín, t. 1); > (Piano, t. 3); > (Piano, t. 4½)
+
+**c. 23**
+- Violín: G4 2 · Eb4 1 · G4 1
+- Piano (m.d.): — 1 · [Bb3 D4 G4] 1 · — 1 · [A3 Eb4 G4] 1
+- Piano (m.i.): G2 1 · — 1 · C3 1 · — 1
+- Indicaciones: p (Violín, t. 1); p (Piano, t. 2); > (Violín, t. 3); > (Piano, t. 3)
+
+**c. 24**
+- Violín: G4~ 2 · G4 ½ · A4 ½ · Bb4 ½ · C5 ½
+- Piano (m.d.): — 1 · [Bb3 D4 G4] 1 · — 1 · [A3 G4] 1
+- Piano (m.i.): G2 1 · — 1 · G2 1 · — 1
+- Indicaciones: > (Violín, t. 1); pp (Piano, t. 1); > (Violín, t. 3)
+
+**c. 25**
+- Violín: D5 3 · G5 ½ · F5 ½
+- Piano (m.d.): — 1 · [Bb3 D4 F4] 1 · — 1 · [Bb3 D4 F4] 1
+- Piano (m.i.): Bb2 1 · — 1 · Bb2 1 · — 1
+- Indicaciones:  (Violín, t. 1); f (Piano, t. 1)
+
+**c. 26**
+- Violín: F5 2 · F4 2
+- Piano (m.d.): — 1 · [A3 C4 F4] 1 · — 1 · [A3 C4 F4] 1
+- Piano (m.i.): A2 1 · — 1 · A2 1 · — 1
+- Indicaciones: p (Piano, t. 1); > (Piano, t. 2); < (Piano, t. 4)
+
+**c. 27**
+- Violín: Bb4 3 · Eb5 ½ · D5 ½
+- Piano (m.d.): — 1 · [Bb3 D4 G4] 1 · — 1 · [Bb3 D4 G4] 1
+- Piano (m.i.): G2 1 · — 1 · G2 1 · — 1
+- Indicaciones: f (Piano, t. 1); > (Piano, t. 3); < (Violín, t. 4)
+
+**c. 28**
+- Violín: D5 2 · D4 2
+- Piano (m.d.): — 1 · [A3 D4 F4] 1 · — 1 · [A3 D4 F4] 1
+- Piano (m.i.): F2 1 · — 1 · F2 1 · — 1
+- Indicaciones: < (Violín, t. 1); p (Piano, t. 1); > (Piano, t. 1)
+
+**c. 29**
+- Violín: C4 2 · C5 1 · G4 1
+- Piano (m.d.): — 1 · [C4 Eb4 G4] 1 · — 1 · [C4 Eb4 G4] 1
+- Piano (m.i.): Eb3 1 · — 1 · Eb3 1 · — 1
+- Indicaciones: mf (Violín, t. 1); < (Violín, t. 1); pp (Piano, t. 1)
+
+**c. 30**
+- Violín: Bb4 2 · A4 1 · G4 1
+- Piano (m.d.): — 1 · [Db4 E4 G4] 1 · — 1 · [Db4 E4 G4] 1
+- Piano (m.i.): E2 1 · — 1 · E2 1 · — 1
+- Indicaciones: f (Violín, t. 1); > (Violín, t. 3)
+
+**c. 31**
+- Violín: F4 2 ×2
+- Piano (m.d.): — 1 · [Bb3 C4 F4] 1 · — 1 · [A3 C4 F4] 1
+- Piano (m.i.): F2 1 · — 1 · F2 1 · — 1
+- Indicaciones: p (Violín, t. 1); > (Violín, t. 1)
+
+**c. 32**
+- Violín: F4 3 · F4 1
+- Piano (m.d.): — 1 · [Bb3 D4 F4] 1 · — 1 · [Bb3 D4 F4] 1
+- Piano (m.i.): Bb2 1 · — 1 · Bb2 1 · — 1
+- Indicaciones: pp (Violín, t. 1)
+
+**c. 33**
+- Violín: D5 2 · F5 1 · Bb5 ¾ · Ab5 ¼
+- Piano (m.d.): D4 ½ · F4 ¼ ×2 · [Bb4 D5] ½ · F4 ¼ ×2 · F4 ½ · Bb4 ¼ ×2 · [Bb4 F5] ½ · F4 ¼ ×2
+- Piano (m.i.): [Bb2 Bb3] 2 · [D3 D4] 2
+- Indicaciones: p (Violín, t. 1); < (Violín, t. 3); < (Piano, t. 3½)
+
+**c. 34**
+- Violín: Ab5 2 · Ab4 1½ · G4 ½
+- Piano (m.d.): Eb4 ½ · Ab4 ¼ ×2 · [Ab4 Eb5] ½ · Eb4 ¼ ×2 · Ab3 ½ · Eb4 ¼ ×2 · [Eb4 Ab4] ½ · Ab3 ¼ ×2
+- Piano (m.i.): [C3 C4] 2 · [C2 C3] 2
+- Indicaciones: fz (Violín, t. 1); < (Violín, t. 1); f (Piano, t. 1); f (Violín, t. 3)
+
+**c. 35**
+- Violín: F#4 2 · D5 1½ · A4 ½
+- Piano (m.d.): A3 ½ · C4 ¼ ×2 · [F#4 A4] ½ · D4 ¼ ×2 · A3 ½ · C4 ¼ ×2 · [D4 A4] ½ · C4 ¼ ×2
+- Piano (m.i.): [D2 D3] 2 · [F#2 D3] 2
+- Indicaciones: > (Violín, t. 1); > (Piano, t. 1½); p (Violín, t. 3)
+
+**c. 36**
+- Violín: C5 1 · Bb4 1 · — 1 · D5 1
+- Piano (m.d.): Bb3 ½ · D4 ¼ ×2 · [G4 Bb4] ½ · D4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · [G4 Bb4] ½ · D4 ¼ ×2
+- Piano (m.i.): G2 4 · D3 1 · G3 3
+- Indicaciones: > (Violín, t. 1); p (Piano, t. 1); > (Piano, t. 1½)
+
+**c. 37**
+- Violín: E4 2 · F4 1 · C5 ¾ · C5 ¼
+- Piano (m.d.): C4 ½ · G4 ¼ ×2 · C5 ½ · G4 ¼ ×2 · C4 ½ · F4 ¼ ×2 · [C5 F5] ½ · F4 ¼ ×2
+- Piano (m.i.): Bb3 2 · A3 2
+- Indicaciones: pp (Violín, t. 1); pp (Piano, t. 1); < (Violín, t. 3)
+
+**c. 38**
+- Violín: C5 1 · Bb4 1 · D5 1½ · Bb4 ½
+- Piano (m.d.): D4 ½ · G4 ¼ ×2 · [Bb4 D5] ½ · G4 ¼ ×2 · E4 ½ · G4 ¼ ×2 · [Bb4 D5] ½ · E4 ¼ ×2
+- Piano (m.i.): G3 2 · Bb3 1½ · G3 ½
+- Indicaciones: mf (Piano, t. 1); fz (Violín, t. 3); > (Violín, t. 3)
+
+**c. 39**
+- Violín: A4 1 ×2 · Bb4 1 · A4 ¾ · G4 ¼
+- Piano (m.d.): A3 ½ · C4 ¼ ×2 · [F4 A4] ½ · D4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · E4 ½ · C4 ¼ · Bb3 ¼
+- Piano (m.i.): F3 1 · [D2 D3] 1 · [G2 G3] 1 · [C2 C3] 1
+- Indicaciones: p (Violín, t. 2); > (Violín, t. 3)
+
+**c. 40**
+- Violín: F4~ 2 · F4 ½ · — ½ · F5 1
+- Piano (m.d.): A3 ½ · C4 ¼ ×2 · [F4 A4] ½ · C4 ¼ ×2 · A3 ½ · C4 ¼ ×2 · [F4 A4] ½ · C4 ¼ ×2
+- Piano (m.i.): [F2 F3] 3 · [F1 F2] 1
+- Indicaciones: > (Piano, t. 1¾); < (Violín, t. 4)
+
+**c. 41**
+- Violín: Gb5 2 · F5 1 · Eb5 1
+- Piano (m.d.): Bb3 ½ · C4 ¼ ×2 · [Gb4 Bb4] ½ · C4 ¼ ×2 · Bb3 ½ · C4 ¼ ×2 · [Eb4 Bb4] ½ · C4 ¼ ×2
+- Piano (m.i.): [Eb1 Eb2] 2 · [F1 F2] 1 · [Gb1 Gb2] 1
+- Indicaciones: f (Violín, t. 1); p (Piano, t. 1); > (Piano, t. 1); > (Violín, t. 3)
+
+**c. 42**
+- Violín: F5 3 · F5 1
+- Piano (m.d.): A3 ½ · C4 ¼ ×2 · [F4 A4] ½ · C4 ¼ ×2 · A3 ½ · C4 ¼ ×2 · [F4 A4] ½ · C4 ¼ ×2
+- Piano (m.i.): [F1 F2] 3 · [F1 F2] 1
+- Indicaciones: p (Violín, t. 1); > (Violín, t. 1); pp (Piano, t. 1)
+
+**c. 43**
+- Violín: Gb5 1½ · Ab5 ¼ · Gb5 ¼ · F5 1 · Eb5 1
+- Piano (m.d.): Bb3 ½ · C4 ¼ ×2 · [Gb4 Bb4] ½ · C4 ¼ ×2 · Bb3 ½ · C4 ¼ ×2 · [Bb3 Eb4] ½ · C4 ¼ ×2
+- Piano (m.i.): [Eb1 Eb2] 2 · [F1 F2] 1 · [Gb1 Gb2] 1
+- Indicaciones: f (Violín, t. 1); > (Violín, t. 2¾)
+
+**c. 44**
+- Violín: F5 3 · F4 1
+- Piano (m.d.): A3 ½ · C4 ¼ ×2 · [F4 A4] ½ · C4 ¼ ×2 · A3 ½ · C4 ¼ ×2 · [F4 A4] ½ · Eb4 ¼ ×2
+- Piano (m.i.): [F1 F2] 2 · F3 2
+- Indicaciones: p (Violín, t. 1); > (Violín, t. 1);  (Piano, t. 1)
+
+**c. 45**
+- Violín: D5 3 · G5 ¾ · F5 ¼
+- Piano (m.d.): D4 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2 · D4 ½ · F4 ¼ ×2 · Db5 ½ · E4 ¼ ×2
+- Piano (m.i.): Bb3 4 · Bb4 2 · Bb4 1
+- Indicaciones: pp (Violín, t. 1)
+
+**c. 46**
+- Violín: F5 2 · F4 2
+- Piano (m.d.): C4 ½ · F4 ¼ ×2 · C5 ½ · F4 ¼ ×2 · C4 ½ · F4 ¼ ×2 · Cb5 ½ · F4 ¼ ×2
+- Piano (m.i.): A3 3 · A4 2 · [Ab3 Ab4] 1
+
+**c. 47**
+- Violín: Bb4 3 · Eb5 ¾ · D5 ¼
+- Piano (m.d.): Bb3 ½ · D4 ¼ ×2 · Bb4 ½ · D4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · Bb4 ½ · Eb4 ¼ ×2
+- Piano (m.i.): G3 3 · G4 2 · Gb4 1
+
+**c. 48**
+- Violín: D5 2 · D4 2
+- Piano (m.d.): B3 ½ · D4 ¼ ×2 · Ab4 ½ · D4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · G#4 ½ · D4 ¼ ×2
+- Piano (m.i.): F3 3 · F4 2 · [E3 E4] 1
+
+**c. 49**
+- Violín: G4 2 · C#5 1 · G4 1
+- Piano (m.d.): C#4 ½ · G4 ¼ ×2 · Bb4 ½ · G4 ¼ ×2 · G3 ½ · C#4 ¼ ×2 · Bb4 ½ · G4 ¼ ×2
+- Piano (m.i.): Eb2 ½ · Eb3 ½ · C#4 ½ · — ½ · Eb2 ½ · Eb3 ½ · C#4 ½ · — ½
+- Indicaciones: < (Violín, t. 1)
+
+**c. 50**
+- Violín: F#4 1 · D5 1 · C5 ½ · Bb4 ½ · D4 ½ · E4 ½
+- Piano (m.d.): A3 ½ · C4 ¼ ×2 · A4 ½ · C4 ¼ ×2 · Bb3 ½ · D4 ¼ ×2 · Bb4 ½ · [G3 Bb3] ¼ ×2
+- Piano (m.i.): D2 ½ · F#3 ½ · D4 ½ · — ½ · G2 ½ · D3 ½ · G3 ½ · [C2 C3] ½
+- Indicaciones: f (Violín, t. 1)
+
+**c. 51**
+- Violín: F4 3 · Eb4 ¾ · C4 ¼
+- Piano (m.d.): [Bb3 D4] ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2 · [A3 Eb4] ½ · F4 ¼ ×2 · F5 ½ · F4 ¼ ×2
+- Piano (m.i.): F2 ½ · F3 ½ · Bb3 ½ · — ½ · [F2 C3] ½ · A3 ½ · Eb4 ½ · — ½
+- Indicaciones: > (Violín, t. 1)
+
+**c. 52**
+- Violín: Bb3 3 · F4 1
+- Piano (m.d.): D4 ½ · F4 ¼ ×2 · [Bb4 D5] ½ · F4 ¼ ×2 · D4 ½ · F4 ¼ ×2 · [Bb4 D5] ½ · F4 ¼ ×2
+- Piano (m.i.): Bb2 ½ · Bb2 2 · F3 ½ · Bb3 ½ · — ½ · Bb2 ½ · Bb2 2 · F3 ½ · Bb3 ½ · — ½
+- Indicaciones: p (Violín, t. 1); > (Violín, t. 1)
+
+**c. 53**
+- Violín: Ab5 2 · F5 1 · D5 1
+- Piano (m.d.): Bb3 ½ · F4 ¼ ×2 · Bb4 ½ · F4 ¼ ×2 · Bb3 ½ · F4 ¼ ×2 · Bb4 ½ · F4 ¼ ×2
+- Piano (m.i.): (nada)
+- Indicaciones: mf (Violín, t. 1); < (Violín, t. 3)
+
+**c. 54**
+- Violín: D5 1 · Eb5 1 · — 1 · Eb5 1
+- Piano (m.d.): Bb3 ½ · Eb4 ¼ ×2 · Bb4 ½ · Eb4 ¼ ×2 · Bb3 ½ · Eb4 ¼ ×2 · Bb4 ½ · Eb4 ¼ ×2
+- Piano (m.i.): (nada)
+- Indicaciones: > (Violín, t. 1); < (Violín, t. 4)
+
+**c. 55**
+- Violín: Gb5 2 · Eb5 1 · C5 ¾ · A4 ¼
+- Piano (m.d.): A3 ½ · Eb4 ¼ ×2 · [Gb4 A4] ½ · Eb4 ¼ ×2 · A3 ½ · Eb4 ¼ ×2 · [Gb4 A4] ½ · Eb4 ¼ ×2
+- Piano (m.i.): (nada)
+- Indicaciones: > (Violín, t. 1)
+
+**c. 56**
+- Violín: Bb4 2 · Gb4 2
+- Piano (m.d.): Bb3 ½ · Gb4 ¼ ×2 · [Bb4 Db5] ½ · Gb4 ¼ ×2 · Cb4 ½ · Gb4 ¼ ×2 · [Eb4 Cb5] ½ · Gb4 ¼ ×2
+- Piano (m.i.): (nada)
+- Indicaciones: p (Violín, t. 1); > (Violín, t. 1)
+
+**c. 57**
+- Violín: F4 3 · F4 1
+- Piano (m.d.): A3 ½ · F4 ¼ ×2 · [Eb4 C5] ½ · F4 ¼ ×2 · A3 ½ · F4 ¼ ×2 · [Eb4 C5] ½ · F4 ¼ ×2
+- Piano (m.i.): (nada)
+- Indicaciones: pp (Violín, t. 1)
+
+**c. 58**
+- Violín: F4 4
+- Piano (m.d.): D4 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2 · D4 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2
+- Piano (m.i.): (nada)
+
+**c. 59**
+- Violín: Bb3~ 4
+- Piano (m.d.): D5 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2 · D5 ½ · F4 ¼ ×2
+- Piano (m.i.): (nada)
+- Indicaciones:  (Violín, t. 1)
+
+**c. 60**
+- Violín: Bb3 1 · Bb4 3
+- Piano (m.d.): [F4 D5] 2 · [Bb4 D5 F5 Bb5] 2
+- Piano (m.i.): (nada)

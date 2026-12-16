@@ -1,0 +1,30 @@
+# F6: particellas con el mismo material y distinto mapa de repetición (elegir-versiones.md §4). Montaje con la
+# misma reducción del ancla del tema (montar_ancla2.py), toda la obra (48 c.), sin el plan.
+# A: el regreso (c. 33–40) repite la melodía del consecuente sobre un bajo nuevo que baja por grados (P5).
+# B: el regreso repite el bloque entero, con el bajo y la armonía del consecuente (regreso literal).
+semilla = 29481
+
+[[tema]]
+id = "particella-a"
+ly = "examen/obras/m29/vals/candidatos/m29vals-particella-a.ly"
+melodia = ["violin", "piano-der"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 48]]
+
+[[tema]]
+id = "particella-b"
+ly = "examen/obras/m29/vals/candidatos/m29vals-particella-b.ly"
+melodia = ["violin", "piano-der"]
+bajo = ["piano-izq"]
+tonalidad = "la menor"
+tramos = [[1, 48]]
+
+[[grupo]]
+id = "particellas"
+compas = "3/4"
+pulso = "4"
+compases = 48
+pruebas = ["particella-a"]
+anclas = ["particella-b"]
+encargo = "Vals (Tempo di valse) en 3/4, en la menor, para violín y piano; la obra entera en particella (melodía y bajo). Juzga la obra como música: la forma, los regresos, la línea del bajo y la llegada al final."

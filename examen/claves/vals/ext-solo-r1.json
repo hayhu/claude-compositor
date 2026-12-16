@@ -1,0 +1,41 @@
+{
+ "encargo": "vals",
+ "ronda": "ext-solo-r1",
+ "version": "ext-solo",
+ "kit": "examen/vals/ext-solo-r1",
+ "carpeta": "tools/kit-examen/e651001f",
+ "creado": "2026-12-15",
+ "modelo": "claude-opus-5-5",
+ "pares": {
+  "p01/o1": {
+   "A": "real:streabbog-etoiles-1",
+   "B": "examen-vals@ext-solo",
+   "orden": 1
+  },
+  "p01/o2": {
+   "A": "examen-vals@ext-solo",
+   "B": "real:streabbog-etoiles-1",
+   "orden": 2
+  },
+  "p02/o1": {
+   "A": "real:zemlinsky-op6-1",
+   "B": "examen-vals@ext-solo",
+   "orden": 1
+  },
+  "p02/o2": {
+   "A": "examen-vals@ext-solo",
+   "B": "real:zemlinsky-op6-1",
+   "orden": 2
+  },
+  "p03/o1": {
+   "A": "examen-vals@m24",
+   "B": "examen-vals@ext-solo",
+   "orden": 1
+  },
+  "p03/o2": {
+   "A": "examen-vals@ext-solo",
+   "B": "examen-vals@m24",
+   "orden": 2
+  }
+ }
+}

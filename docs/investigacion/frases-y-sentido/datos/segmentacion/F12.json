@@ -1,0 +1,18 @@
+{"fragmento": "F12", "pentagrama": "Piano (m.d.)",
+ "limites": [
+  {"compas": 3, "tiempo": 1, "nivel": "inciso", "razones": ["cadencia", "cambio_material"], "confianza": 1,
+   "explicacion": "Tras el giro V7-I hacia fa (c. 2 → 3), empieza una progresión descendente de suspiros (do-sib, sib-la) sobre negras."},
+  {"compas": 4, "tiempo": 2.25, "nivel": "frase", "razones": ["cadencia", "repeticion"], "confianza": 3,
+   "explicacion": "Semicadencia en do en el t. 2; la escala cromática ascendente en semicorcheas que sigue es la anacrusa de la repetición del tema (c. 5 = c. 1)."},
+  {"compas": 8, "tiempo": 3, "nivel": "frase", "razones": ["cadencia", "respiracion", "cambio_material"], "confianza": 3,
+   "explicacion": "Cadencia perfecta en fa con silencio en las dos manos; la anacrusa do5-fa5 abre una frase aguda sobre el pedal de do."},
+  {"compas": 11, "tiempo": 1, "nivel": "inciso", "razones": ["repeticion"], "confianza": 2,
+   "explicacion": "Vuelve fa5-mi5-fa5, como en el c. 9, ahora hacia el re6."},
+  {"compas": 12, "tiempo": 2, "nivel": "frase", "razones": ["cadencia", "cambio_material"], "confianza": 2,
+   "explicacion": "Llegada a do6 (dominante) y, en pp, el giro ornamental que hace de anacrusa al tema, que vuelve una octava más agudo en el c. 13."},
+  {"compas": 14, "tiempo": 3, "nivel": "inciso", "razones": ["respiracion", "cambio_material"], "confianza": 2,
+   "explicacion": "La cabeza del tema se corta con un silencio; en rf arranca la floritura en semicorcheas que baja hacia la cadencia del c. 16."},
+  {"compas": 16, "tiempo": 3, "nivel": "frase", "razones": ["cadencia", "respiracion"], "confianza": 1,
+   "explicacion": "Cadencia perfecta en fa y silencio; el la5 del t. 3 parece el comienzo de lo siguiente."}
+ ],
+ "comentario": "Tema de 3/4 en fa mayor con anacrusa de ritmo punteado, en frases de 4 compases: tema con semicadencia, repetición enlazada por una escala cromática y cadencia perfecta (c. 8); luego una frase aguda sobre el pedal de dominante que desemboca en el tema una octava más agudo, abreviado y rematado con una floritura cadencial. No la identifico con seguridad (estilo clásico, quizá Mozart o Haydn)."}

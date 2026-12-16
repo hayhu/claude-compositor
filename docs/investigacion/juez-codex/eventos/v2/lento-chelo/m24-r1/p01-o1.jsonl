@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b60-1103-7a10-a647-8dc7a3645453"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: A\nConfianza: 4\nPor qué: A presenta una forma más orgánica, con desarrollo, clímax y reexposición claramente diferenciados (c. 19–30 y c. 31–42). La melodía y la armonía muestran más variedad y dirección que el acompañamiento muy mecánico de B (c. 2–18).\n¿Reconoces alguna?: ninguna"}}
+{"type":"turn.completed","usage":{"input_tokens":21146,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":3197,"reasoning_output_tokens":3106}}

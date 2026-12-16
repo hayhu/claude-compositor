@@ -1,0 +1,388 @@
+# Referencias del examen de encargos (examen/README.md §3, examen/referencias.toml): las que se trajeron
+# para el examen. Apartado de corpus.toml y de corpus-anclas.toml A PROPÓSITO: ninguna calibración, ancla,
+# ADN ni ejemplo de J2 lo lee. Lista de partida: repertorio/corpus/examen-lista.toml; envoltorios:
+# repertorio/corpus/<id>.ly. Las voces de los Lieder se llaman «violin» (la voz hace de cuerda).
+
+# >>> referencias del examen: sección generada por repertorio/corpus/examen_refs.py (no editar a mano)
+
+[[pieza]]
+id = "examen-hensel-op1-1"
+titulo = "Schwanenlied op. 1 n.º 1 (voz y piano; la voz, como cuerda)"
+compositor = "F. Hensel"
+ly = "repertorio/corpus/examen-hensel-op1-1.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Andante, negra = 80 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 80
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (54 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Hensel%2C_Fanny/6_Lieder%2C_Op.1/1_Schwanenlied/lc5100543.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-viardot-lamento"
+titulo = "Lamento VWV 1139 (voz y piano; la voz, como cuerda)"
+compositor = "P. Viardot"
+ly = "repertorio/corpus/examen-viardot-lamento.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "re mayor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "melodie"
+tempo = "Andante, negra = 92 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 92
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (77 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Viardot%2C_Pauline/_/Lamento%2C_VWV_1139/lc6575233.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-brahms-op7-3"
+titulo = "Anklänge op. 7 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "J. Brahms"
+ly = "repertorio/corpus/examen-brahms-op7-3.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "la menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Andante moderato, negra = 76 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 76
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (44 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.7/3_Ankl%C3%A4nge/lc5652250.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-schubert-d772"
+titulo = "Wehmut D 772 (voz y piano; la voz, como cuerda)"
+compositor = "F. Schubert"
+ly = "repertorio/corpus/examen-schubert-d772.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "re menor"
+pulso = "2"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Langsam, negra = 50 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 50
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (39 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Schubert%2C_Franz/Op.22/2_Wehmut%2C_D.772/lc6834474.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-zemlinsky-op6-1"
+titulo = "Walzer-Gesänge op. 6 n.º 1, Liebe Schwalbe (voz y piano; la voz, como cuerda)"
+compositor = "A. Zemlinsky"
+ly = "repertorio/corpus/examen-zemlinsky-op6-1.ly"
+grupos = ["examen-cuerda-piano", "examen-moderado"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "vals"
+tempo = "Leicht bewegt, negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (58 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Zemlinsky%2C_Alexander_von/Walzer-Ges%C3%A4nge%2C_Op.6/1_Liebe_Schwalbe/lc30893834.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-zemlinsky-op6-3"
+titulo = "Walzer-Gesänge op. 6 n.º 3, Fensterlein, nachts bist du zu (voz y piano; la voz, como cuerda)"
+compositor = "A. Zemlinsky"
+ly = "repertorio/corpus/examen-zemlinsky-op6-3.ly"
+grupos = ["examen-cuerda-piano", "examen-moderado"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "vals"
+tempo = "Leicht bewegt, negra = 160 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 160
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (61 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Zemlinsky%2C_Alexander_von/Walzer-Ges%C3%A4nge%2C_Op.6/3_Fensterlein%2C_nachts_bist_du_zu/lc30910133.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-brahms-op48-1"
+titulo = "Der Gang zum Liebchen op. 48 n.º 1 (voz y piano; la voz, como cuerda)"
+compositor = "J. Brahms"
+ly = "repertorio/corpus/examen-brahms-op48-1.ly"
+grupos = ["examen-cuerda-piano", "examen-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "vals"
+tempo = "Con grazia, negra = 116 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 116
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (60 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Brahms%2C_Johannes/7_Lieder%2C_Op.48/1_Der_Gang_zum_Liebchen/lc5705406.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-hensel-op7-3"
+titulo = "Frühling op. 7 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "F. Hensel"
+ly = "repertorio/corpus/examen-hensel-op7-3.ly"
+grupos = ["examen-cuerda-piano", "examen-rapido"]
+tonalidad = "fa sostenido mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "lied"
+tempo = "Allegro molto, negra = 132 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 132
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (58 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Hensel%2C_Fanny/6_Lieder%2C_Op.7/3_Fr%C3%BChling/lc5987851.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-beethoven-op52-4"
+titulo = "Mailied op. 52 n.º 4 (voz y piano; la voz, como cuerda)"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/examen-beethoven-op52-4.ly"
+grupos = ["examen-cuerda-piano", "examen-rapido"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "lied"
+tempo = "Allegro, negra = 124 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 124
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (126 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/4_Mailied/lc6491377.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-lang-op25-2"
+titulo = "Winterseufzer op. 25 n.º 2 (voz y piano; la voz, como cuerda)"
+compositor = "J. Lang"
+ly = "repertorio/corpus/examen-lang-op25-2.ly"
+grupos = ["examen-cuerda-piano", "examen-rapido"]
+tonalidad = "la mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "lied"
+tempo = "Allegro, negra = 112 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 112
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (145 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Lang%2C_Josephine/6_Lieder%2C_Op.25/2_Winterseufzer/lc5105228.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-duchambge-matelot"
+titulo = "Le matelot (romance; voz y piano; la voz, como cuerda)"
+compositor = "P. Duchambge"
+ly = "repertorio/corpus/examen-duchambge-matelot.ly"
+grupos = ["examen-cuerda-piano", "examen-rapido"]
+tonalidad = "mi mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "romance"
+tempo = "Allegro, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (96 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Duchambge%2C_Pauline/_/Le_matelot/lc6592662.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-cschumann-lorelei"
+titulo = "Lorelei (voz y piano; la voz, como cuerda)"
+compositor = "C. Schumann"
+ly = "repertorio/corpus/examen-cschumann-lorelei.ly"
+grupos = ["examen-cuerda-piano", "examen-rapido"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "lied"
+tempo = "Schnell, negra = 144 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 144
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (73 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Schumann%2C_Clara/_/Lorelei/lc4919673.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-gounod-venise"
+titulo = "Venise (6 mélodies, n.º 6; voz y piano; la voz, como cuerda)"
+compositor = "C. Gounod"
+ly = "repertorio/corpus/examen-gounod-venise.ly"
+grupos = ["examen-cuerda-piano", "examen-rapido"]
+tonalidad = "sol menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "melodie"
+tempo = "Allegro, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (140 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Gounod%2C_Charles/6_M%C3%A9lodies/6_Venise/lc5079394.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-schumann-op127-5"
+titulo = "Schlusslied des Narren op. 127 n.º 5 (voz y piano; la voz, como cuerda)"
+compositor = "R. Schumann"
+ly = "repertorio/corpus/examen-schumann-op127-5.ly"
+grupos = ["examen-cuerda-piano", "examen-rapido"]
+tonalidad = "la menor"
+pulso = "4."
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "rapido"
+tipo = "lied"
+tempo = "Lebhaft, negra = 120 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 120
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (35 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Schumann%2C_Robert/5_Lieder_und_Ges%C3%A4nge%2C_Op.127/5_Schlusslied_des_Narren/lc6828018.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-mendelssohn-op86-3"
+titulo = "Die Liebende schreibt op. 86 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "F. Mendelssohn"
+ly = "repertorio/corpus/examen-mendelssohn-op86-3.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "mi bemol mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Andante con moto, negra = 72 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 72
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (47 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Mendelssohn%2C_Felix/6_Ges%C3%A4nge%2C_Op.86/3_Die_Liebende_schreibt%2C_MWV_K_66/lc6989465.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-beethoven-op52-3"
+titulo = "Das Liedchen von der Ruhe op. 52 n.º 3 (voz y piano; la voz, como cuerda)"
+compositor = "L. van Beethoven"
+ly = "repertorio/corpus/examen-beethoven-op52-3.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "fa mayor"
+pulso = "2"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Adagio, negra = 65 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 65
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (87 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Beethoven%2C_Ludwig_van/8_Lieder%2C_Op.52/3_Das_Liedchen_von_der_Ruhe/lc6491353.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-brahms-op6-5"
+titulo = "Wie die Wolke nach der Sonne op. 6 n.º 5 (voz y piano; la voz, como cuerda)"
+compositor = "J. Brahms"
+ly = "repertorio/corpus/examen-brahms-op6-5.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "si mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "lied"
+tempo = "Poco Andante, negra = 92 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 92
+instrumentacion = "violín y piano"
+fragmento = "completo, con las repeticiones desplegadas (49 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Brahms%2C_Johannes/6_Songs%2C_Op.6/5_Wie_die_Wolke_nach_der_Sonne/lc5098732.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-claribel-strangers-yet"
+titulo = "Strangers Yet (balada de salón; voz y piano; la voz, como cuerda)"
+compositor = "Claribel (C. A. Barnard)"
+ly = "repertorio/corpus/examen-claribel-strangers-yet.ly"
+grupos = ["examen-cuerda-piano", "examen-lento"]
+tonalidad = "fa mayor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "lento"
+tipo = "balada"
+tempo = "Andante moderato, negra = 100 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 100
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (58 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Barnard%2C_Charlotte_Alington/_/Strangers_Yet/lc6585571.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+[[pieza]]
+id = "examen-handel-gavotte"
+titulo = "Gavotte (clave)"
+compositor = "G. F. Händel"
+ly = "repertorio/corpus/examen-handel-gavotte.ly"
+grupos = ["examen-piano", "examen-moderado"]
+tonalidad = "sol mayor"
+pulso = "4"
+melodia = ["piano-der"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "gavota"
+tempo = "negra = 104 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 104
+instrumentacion = "piano solo"
+fragmento = "completo, con las repeticiones desplegadas (40 c.)"
+fuente = "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=151 (Edition Schott 1930; tip. Bas Wassink)"
+licencia = "Dominio público"
+
+[[pieza]]
+id = "examen-poldowski-musette"
+titulo = "Dans une musette (voz y piano; la voz, como cuerda)"
+compositor = "Poldowski (R. Wieniawski)"
+ly = "repertorio/corpus/examen-poldowski-musette.ly"
+grupos = ["examen-cuerda-piano", "examen-moderado"]
+tonalidad = "sol menor"
+pulso = "4"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+caracter = "moderado"
+tipo = "melodie"
+tempo = "Tranquillamente, negra = 92 (referencia habitual; la partitura no trae metrónomo y la tubería lo pone en el MIDI)"
+tempo_negra = 92
+instrumentacion = "violín y piano"
+fragmento = "completo, sin repeticiones en la fuente (49 c.)"
+fuente = "https://github.com/OpenScore/Lieder/blob/main/scores/Poldowski/_/Dans_une_musette/lc6663305.mxl (MusicXML de OpenScore convertido con musicxml2ly)"
+licencia = "CC0 1.0 (OpenScore Lieder Corpus)"
+
+# <<< fin de las referencias del examen

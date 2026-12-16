@@ -1,0 +1,48 @@
+# Ancla del tema (F5, eleg.ancla) de rapido-brillante m29.
+# python docs/investigacion/ancla-tema/montar_ancla2.py montar examen/obras/m29/rapido-brillante/ancla/experimento.toml examen/obras/m29/rapido-brillante/ancla
+semilla = 20261216
+
+[[tema]]
+id = "tema-a"
+ly = "examen/obras/m29/rapido-brillante/candidatos/rb29-tema-a.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-b"
+ly = "examen/obras/m29/rapido-brillante/candidatos/rb29-tema-b.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "tema-c"
+ly = "examen/obras/m29/rapido-brillante/candidatos/rb29-tema-c.ly"
+melodia = ["violin"]
+bajo = ["piano-izq"]
+tonalidad = "la mayor"
+tramos = [[1, 16]]
+
+[[tema]]
+id = "mozart-k458-4"
+corpus = "ancla-mozart-k458-4"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 16]]
+
+[[tema]]
+id = "mozart-k428-4"
+corpus = "ancla-mozart-k428-4"
+bajo = ["violin2", "viola", "cello"]
+tramos = [[1, 16]]
+
+[[grupo]]
+id = "rondo-2-4"
+compas = "2/4"
+pulso = "4"
+compases = 16
+pruebas = ["tema-a", "tema-b", "tema-c"]
+anclas = ["mozart-k458-4", "mozart-k428-4"]
+encargo = "Rondó o final rápido en 2/4, modo mayor; los primeros 16 compases del estribillo."

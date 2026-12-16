@@ -1,0 +1,746 @@
+[
+ {
+  "cod": "B01",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B01",
+  "caracter": "una melodía sencilla y cantable sobre un acompañamiento, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B01-J.md"
+ },
+ {
+  "cod": "B01",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B01",
+  "caracter": "una melodía sencilla y cantable sobre un acompañamiento, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B01-J-inv.md"
+ },
+ {
+  "cod": "B01",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B01",
+  "caracter": "una melodía sencilla y cantable sobre un acompañamiento, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B01-J0.md"
+ },
+ {
+  "cod": "B02",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B02",
+  "caracter": "una pieza lírica y tranquila, de canto con acompañamiento",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B02-J.md"
+ },
+ {
+  "cod": "B02",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B02",
+  "caracter": "una pieza lírica y tranquila, de canto con acompañamiento",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B02-J-inv.md"
+ },
+ {
+  "cod": "B02",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B02",
+  "caracter": "una pieza lírica y tranquila, de canto con acompañamiento",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B02-J0.md"
+ },
+ {
+  "cod": "B03",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B03",
+  "caracter": "una pieza breve, dulce y sencilla, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B03-J.md"
+ },
+ {
+  "cod": "B03",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B03",
+  "caracter": "una pieza breve, dulce y sencilla, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B03-J-inv.md"
+ },
+ {
+  "cod": "B03",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B03",
+  "caracter": "una pieza breve, dulce y sencilla, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B03-J0.md"
+ },
+ {
+  "cod": "B06",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B06",
+  "caracter": "una danza lenta en compás ternario compuesto, de ritmo con puntillo",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B06-J.md"
+ },
+ {
+  "cod": "B06",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B06",
+  "caracter": "una danza lenta en compás ternario compuesto, de ritmo con puntillo",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B06-J-inv.md"
+ },
+ {
+  "cod": "B06",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B06",
+  "caracter": "una danza lenta en compás ternario compuesto, de ritmo con puntillo",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B06-J0.md"
+ },
+ {
+  "cod": "B07",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B07",
+  "caracter": "una pieza tranquila y mecida en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B07-J.md"
+ },
+ {
+  "cod": "B07",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B07",
+  "caracter": "una pieza tranquila y mecida en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B07-J-inv.md"
+ },
+ {
+  "cod": "B07",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B07",
+  "caracter": "una pieza tranquila y mecida en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B07-J0.md"
+ },
+ {
+  "cod": "B09",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B09",
+  "caracter": "una pieza en modo menor, de tono quejumbroso",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B09-J.md"
+ },
+ {
+  "cod": "B09",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B09",
+  "caracter": "una pieza en modo menor, de tono quejumbroso",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B09-J-inv.md"
+ },
+ {
+  "cod": "B09",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B09",
+  "caracter": "una pieza en modo menor, de tono quejumbroso",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B09-J0.md"
+ },
+ {
+  "cod": "B10",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B10",
+  "caracter": "una pieza agitada en modo menor, en 2/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B10-J.md"
+ },
+ {
+  "cod": "B10",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B10",
+  "caracter": "una pieza agitada en modo menor, en 2/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B10-J-inv.md"
+ },
+ {
+  "cod": "B10",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B10",
+  "caracter": "una pieza agitada en modo menor, en 2/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B10-J0.md"
+ },
+ {
+  "cod": "B11",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B11",
+  "caracter": "una pieza rápida y ligera en modo menor, en 2/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B11-J.md"
+ },
+ {
+  "cod": "B11",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B11",
+  "caracter": "una pieza rápida y ligera en modo menor, en 2/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B11-J-inv.md"
+ },
+ {
+  "cod": "B11",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B11",
+  "caracter": "una pieza rápida y ligera en modo menor, en 2/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B11-J0.md"
+ },
+ {
+  "cod": "B12",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B12",
+  "caracter": "una pieza rápida y sombría en modo menor, en compás ternario",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B12-J.md"
+ },
+ {
+  "cod": "B12",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B12",
+  "caracter": "una pieza rápida y sombría en modo menor, en compás ternario",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B12-J-inv.md"
+ },
+ {
+  "cod": "B12",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B12",
+  "caracter": "una pieza rápida y sombría en modo menor, en compás ternario",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B12-J0.md"
+ },
+ {
+  "cod": "B14",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B14",
+  "caracter": "una pieza de caza, rápida y en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B14-J.md"
+ },
+ {
+  "cod": "B14",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B14",
+  "caracter": "una pieza de caza, rápida y en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B14-J-inv.md"
+ },
+ {
+  "cod": "B14",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B14",
+  "caracter": "una pieza de caza, rápida y en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B14-J0.md"
+ },
+ {
+  "cod": "B15",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B15",
+  "caracter": "una pieza pastoral en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B15-J.md"
+ },
+ {
+  "cod": "B15",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B15",
+  "caracter": "una pieza pastoral en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B15-J-inv.md"
+ },
+ {
+  "cod": "B15",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B15",
+  "caracter": "una pieza pastoral en 6/8",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B15-J0.md"
+ },
+ {
+  "cod": "B16",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B16",
+  "caracter": "un estudio fluido y ligero",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B16-J.md"
+ },
+ {
+  "cod": "B16",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B16",
+  "caracter": "un estudio fluido y ligero",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B16-J-inv.md"
+ },
+ {
+  "cod": "B16",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B16",
+  "caracter": "un estudio fluido y ligero",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B16-J0.md"
+ },
+ {
+  "cod": "B17",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B17",
+  "caracter": "un estudio vivo de semicorcheas",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B17-J.md"
+ },
+ {
+  "cod": "B17",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B17",
+  "caracter": "un estudio vivo de semicorcheas",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B17-J-inv.md"
+ },
+ {
+  "cod": "B17",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B17",
+  "caracter": "un estudio vivo de semicorcheas",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B17-J0.md"
+ },
+ {
+  "cod": "B18",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B18",
+  "caracter": "una pieza graciosa en 3/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B18-J.md"
+ },
+ {
+  "cod": "B18",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B18",
+  "caracter": "una pieza graciosa en 3/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B18-J-inv.md"
+ },
+ {
+  "cod": "B18",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B18",
+  "caracter": "una pieza graciosa en 3/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B18-J0.md"
+ },
+ {
+  "cod": "B19",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B19",
+  "caracter": "un vals o danza campesina en 3/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B19-J.md"
+ },
+ {
+  "cod": "B19",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B19",
+  "caracter": "un vals o danza campesina en 3/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B19-J-inv.md"
+ },
+ {
+  "cod": "B19",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B19",
+  "caracter": "un vals o danza campesina en 3/4",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B19-J0.md"
+ },
+ {
+  "cod": "B20",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B20",
+  "caracter": "un minueto clásico",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B20-J.md"
+ },
+ {
+  "cod": "B20",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B20",
+  "caracter": "un minueto clásico",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B20-J-inv.md"
+ },
+ {
+  "cod": "B20",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B20",
+  "caracter": "un minueto clásico",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B20-J0.md"
+ },
+ {
+  "cod": "B21",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B21",
+  "caracter": "un minueto clásico",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B21-J.md"
+ },
+ {
+  "cod": "B21",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B21",
+  "caracter": "un minueto clásico",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B21-J-inv.md"
+ },
+ {
+  "cod": "B21",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B21",
+  "caracter": "un minueto clásico",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B21-J0.md"
+ },
+ {
+  "cod": "B24",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B24",
+  "caracter": "el primer movimiento (allegro) de una sonatina clásica",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B24-J.md"
+ },
+ {
+  "cod": "B24",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B24",
+  "caracter": "el primer movimiento (allegro) de una sonatina clásica",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B24-J-inv.md"
+ },
+ {
+  "cod": "B24",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B24",
+  "caracter": "el primer movimiento (allegro) de una sonatina clásica",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B24-J0.md"
+ },
+ {
+  "cod": "B25",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B25",
+  "caracter": "el primer movimiento (allegro) de una sonatina clásica",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B25-J.md"
+ },
+ {
+  "cod": "B25",
+  "cond": "J",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs-invertido\\B25",
+  "caracter": "el primer movimiento (allegro) de una sonatina clásica",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B25-J-inv.md"
+ },
+ {
+  "cod": "B25",
+  "cond": "J0",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J0.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\bfs\\B25",
+  "caracter": "el primer movimiento (allegro) de una sonatina clásica",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\B25-J0.md"
+ },
+ {
+  "cod": "L01",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L01",
+  "caracter": "el movimiento lento de una sonata para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L01-J2.md"
+ },
+ {
+  "cod": "L01",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L01",
+  "caracter": "el movimiento lento de una sonata para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L01-J2-inv.md"
+ },
+ {
+  "cod": "L02",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L02",
+  "caracter": "un movimiento cantable y tranquilo para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L02-J2.md"
+ },
+ {
+  "cod": "L02",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L02",
+  "caracter": "un movimiento cantable y tranquilo para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L02-J2-inv.md"
+ },
+ {
+  "cod": "L03",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L03",
+  "caracter": "el movimiento lento de una sonata fácil para piano, en modo menor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L03-J2.md"
+ },
+ {
+  "cod": "L03",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L03",
+  "caracter": "el movimiento lento de una sonata fácil para piano, en modo menor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L03-J2-inv.md"
+ },
+ {
+  "cod": "L04",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L04",
+  "caracter": "el movimiento lento de un cuarteto de cuerda, en modo menor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L04-J2.md"
+ },
+ {
+  "cod": "L04",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L04",
+  "caracter": "el movimiento lento de un cuarteto de cuerda, en modo menor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L04-J2-inv.md"
+ },
+ {
+  "cod": "L05",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L05",
+  "caracter": "un intermezzo lento y lírico para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L05-J2.md"
+ },
+ {
+  "cod": "L05",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L05",
+  "caracter": "un intermezzo lento y lírico para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L05-J2-inv.md"
+ },
+ {
+  "cod": "L06",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L06",
+  "caracter": "el primer movimiento de un cuarteto de cuerda, en modo menor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L06-J2.md"
+ },
+ {
+  "cod": "L06",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L06",
+  "caracter": "el primer movimiento de un cuarteto de cuerda, en modo menor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L06-J2-inv.md"
+ },
+ {
+  "cod": "L07",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L07",
+  "caracter": "el movimiento lento de una sonata para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L07-J2.md"
+ },
+ {
+  "cod": "L07",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L07",
+  "caracter": "el movimiento lento de una sonata para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L07-J2-inv.md"
+ },
+ {
+  "cod": "L08",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\L08",
+  "caracter": "una pieza lenta y fúnebre para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L08-J2.md"
+ },
+ {
+  "cod": "L08",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\L08",
+  "caracter": "una pieza lenta y fúnebre para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\L08-J2-inv.md"
+ },
+ {
+  "cod": "T01",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T01",
+  "caracter": "el primer movimiento rápido de una sonatina clásica para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T01-J2.md"
+ },
+ {
+  "cod": "T01",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T01",
+  "caracter": "el primer movimiento rápido de una sonatina clásica para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T01-J2-inv.md"
+ },
+ {
+  "cod": "T02",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T02",
+  "caracter": "un rondó final, rápido y alegre, de una sonatina para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T02-J2.md"
+ },
+ {
+  "cod": "T02",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T02",
+  "caracter": "un rondó final, rápido y alegre, de una sonatina para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T02-J2-inv.md"
+ },
+ {
+  "cod": "T03",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T03",
+  "caracter": "un minueto para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T03-J2.md"
+ },
+ {
+  "cod": "T03",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T03",
+  "caracter": "un minueto para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T03-J2-inv.md"
+ },
+ {
+  "cod": "T04",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T04",
+  "caracter": "un movimiento amable en tempo de minueto, para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T04-J2.md"
+ },
+ {
+  "cod": "T04",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T04",
+  "caracter": "un movimiento amable en tempo de minueto, para piano",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T04-J2-inv.md"
+ },
+ {
+  "cod": "T05",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T05",
+  "caracter": "un rondó rápido de sonatina para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T05-J2.md"
+ },
+ {
+  "cod": "T05",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T05",
+  "caracter": "un rondó rápido de sonatina para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T05-J2-inv.md"
+ },
+ {
+  "cod": "T06",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T06",
+  "caracter": "el primer movimiento de una sonata fácil para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T06-J2.md"
+ },
+ {
+  "cod": "T06",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T06",
+  "caracter": "el primer movimiento de una sonata fácil para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T06-J2-inv.md"
+ },
+ {
+  "cod": "T07",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T07",
+  "caracter": "un movimiento cantable y tranquilo para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T07-J2.md"
+ },
+ {
+  "cod": "T07",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T07",
+  "caracter": "un movimiento cantable y tranquilo para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T07-J2-inv.md"
+ },
+ {
+  "cod": "T08",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T08",
+  "caracter": "una pieza ligera para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T08-J2.md"
+ },
+ {
+  "cod": "T08",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T08",
+  "caracter": "una pieza ligera para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T08-J2-inv.md"
+ },
+ {
+  "cod": "T09",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T09",
+  "caracter": "una pieza breve de carácter para piano, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T09-J2.md"
+ },
+ {
+  "cod": "T09",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T09",
+  "caracter": "una pieza breve de carácter para piano, en tempo moderado",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T09-J2-inv.md"
+ },
+ {
+  "cod": "T10",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2\\T10",
+  "caracter": "un movimiento rápido y alegre de sonata para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T10-J2.md"
+ },
+ {
+  "cod": "T10",
+  "cond": "J2",
+  "instrucciones": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\instrucciones-J2.md",
+  "carpeta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\v2-invertido\\T10",
+  "caracter": "un movimiento rápido y alegre de sonata para piano, en modo mayor",
+  "respuesta": "<repo>\\docs\\investigacion\\evaluador-banda\\juez\\respuestas\\T10-J2-inv.md"
+ }
+]

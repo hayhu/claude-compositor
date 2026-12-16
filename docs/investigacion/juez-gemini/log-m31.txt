@@ -1,0 +1,10 @@
+16 juicios en <repo>\tools\kit-gemini\98fea14f
+q02 CUOTA: AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 143h57m42s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"dca091c4-66b3-435b-9050-b347724e560c-1"}
+q01 CUOTA: AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 143h57m42s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"3cd057e5-76a5-4c8d-8baf-67d24fd690c3-1"}
+q03 CUOTA: AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 143h57m42s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"e7f34b20-8589-4436-acb8-f3cc5f6981c8-1"}
+{'pendiente (cuota)': 16}
+16 juicios en <repo>\tools\kit-gemini\98fea14f
+q02 CUOTA: AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 143h17m24s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"ef03e377-2f21-4ab7-92f5-2cbffe501e76-1"}
+q03 CUOTA: AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 143h17m23s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"a97fa761-bbd2-464c-bcea-e08d33f2d3cc-1"}
+q01 CUOTA: AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 143h17m24s.","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true,"error_id":"9a061f7a-6e54-41b4-bd68-20782e2ed513-1"}
+{'pendiente (cuota)': 16}

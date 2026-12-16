@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 4
+Por qué: En B la introducción (c. 1-6) ya tiene vida propia: el bajo con silencios y el acompañamiento en barcarola se interrumpen con una llamada (re, fa natural, mi bemol, re; c. 3-5). Así, cuando la melodía a terceras entra en anacrusa (c. 7-8), llega como respuesta y no como relleno. B varía la textura y el ritmo frase a frase: la blanca con puntillo acentuada y ligada (c. 11), las semicorcheas ornamentales (c. 10), la cima en la aguda con su descenso (c. 15) y la cadencia rota en lo cromático (c. 16-17). A, en cambio, repite casi sin cambios la misma fórmula de acorde por corchea sobre el bajo en negras con puntillo (c. 1-13), y su melodía es una cadena de grados conjuntos en negras con puntillo y corcheas (c. 3-5, 9-11). Su único momento de color (el cromatismo y el sfz de los c. 14-15) llega tarde y se resuelve en una cadencia escolar (c. 16-17).
+Qué la decide: en B la melodía respira y dialoga con un acompañamiento que cambia; A es una fórmula de acompañamiento con una línea previsible encima.
+¿Reconoces alguna?: B (me parece la «Canción de góndola veneciana» op. 19 n.º 6 de Mendelssohn, en sol menor y 6/8, aunque no estoy seguro)

@@ -1,0 +1,5 @@
+Original: A
+Confianza: 4
+Por qué: En A la melodía tiene un perfil vocal muy trabajado: puntillos (¾-¼) que varían de una frase a otra, el cromatismo D5-Db5 sobre el séptimo grado de G en c. 1, y el A5-Ab5 sobre el acorde disminuido en c. 6, que sube hasta la cima de c. 14 (Bb5, f). La reexposición (c. 9-10) añade una segunda voz y vuelve a cadenciar distinto que en c. 2. La coda de A (c. 18-21) cambia en cada compás los acordes cromáticos de bordadura sobre la pedal de F4 y la de Bb, y la textura de las dos voces es la de una partitura real. En B la melodía se reduce a valores largos (3 + 1½ + 1½ en c. 1, 3, 5, 6, 7, 11 y 13), con el mismo molde en casi todos los compases. La coda de B (c. 18-21) es una escala cromática mecánica sobre D4 que se repite dos veces casi idéntica (c. 19 = c. 21).
+Qué la delata: la coda de B: la escala cromática por semitonos sobre una nota fija, calcada en c. 18/20 y c. 19/21, y la melodía de notas largas con el mismo ritmo en cada compás.
+¿Reconoces alguna?: ninguna (A suena a una Romanza sin palabras de Mendelssohn en si bemol, pero no la identifico con seguridad)

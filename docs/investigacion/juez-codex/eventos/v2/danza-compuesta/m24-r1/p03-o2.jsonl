@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"01a27b62-ab0d-73d1-9778-2cdc561e32a5"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Mejor: B\nConfianza: 5\nPor qué: B presenta una línea de violín más cantable y variada, con desarrollo y contraste claro (c. 17–24), además de una intensificación convincente hasta el clímax (c. 29–30 y c. 39–42). A depende mucho de la repetición literal de patrones y acompañamientos (c. 5–11, c. 21–27 y c. 37–43), con menor impulso melódico y formal.\n¿Reconoces alguna?: ninguna"}}
+{"type":"turn.completed","usage":{"input_tokens":20376,"cached_input_tokens":0,"cache_write_input_tokens":0,"output_tokens":1060,"reasoning_output_tokens":936}}

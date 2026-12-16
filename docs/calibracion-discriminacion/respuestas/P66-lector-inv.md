@@ -1,0 +1,5 @@
+Mejor: A
+Confianza: 3
+Por qué: A abre con un bajo de lamento (re–do–si♭–la, c. 1–2) que sostiene la entrada del violonchelo en su registro de tenor, con una melodía de ritmo variado (síncopa en c. 3, carrera en c. 5, cadencia en Fa en c. 7), y el final repite ese mismo bajo una octava más abajo (c. 15–16, si♭1–la1) mientras el violonchelo baja a su registro grave: el final rima con el comienzo y guarda el suelo para el cierre. La subida al clímax de A (c. 10–12) va sobre un bajo cromático sol–sol♯–la–si♭ (Mi7/sol♯ → La → Si♭) y el fa5 *f* cae sobre el VI, con un vii°7 que lleva a la dominante (c. 12–13). B tiene más armonía de manual: secuencias por grados (c. 3–4, una frase repetida un tono abajo; c. 10–13, una escalera re–fa–la–do con c. 11 y c. 12 idénticos en el piano) y mucho arpegio en el violonchelo (c. 5–9) bajo acordes del piano en el agudo; su mejor momento, la napolitana *f* y la cascada de c. 13, no compensa el resto.
+Qué la decide: el bajo de lamento de A, que abre la obra, impulsa el clímax por cromatismo y vuelve en el final; B sube por una escalera mecánica.
+¿Reconoces alguna?: ninguna

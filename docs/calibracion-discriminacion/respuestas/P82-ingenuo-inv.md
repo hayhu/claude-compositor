@@ -1,0 +1,5 @@
+Mejor: B
+Confianza: 3
+Por qué: B tiene un arco de csárdás convincente: un lassú libre con floreos rubato (c. 11, 13-14), un friss que acelera (c. 17, 39, 89, de ♩=126 a 150) y una coda en la mayor en movimiento perpetuo (c. 109-133). Todo sale de una misma célula de segunda aumentada (C-D#-E / F-G#-A, c. 3, 19, 51-52, 73, 83, 103-107), que se reconoce en cada sección. El piano de B dialoga y se reparte la melodía (c. 7-9, 59-68, 73-77). En A, el piano se queda casi siempre en acordes a contratiempo (c. 21-29, 49-52, 105-110), el tema de notas repetidas vuelve demasiadas veces sin transformarse (c. 1, 9, 16, 122, 168, 170), y los cambios de tempo y de tonalidad (c. 73, 93, 138, 150, 160) suenan a episodios cosidos más que a una forma.
+Qué la decide: la unidad motívica y la dramaturgia lento-rápido de B frente al acompañamiento rutinario y la forma deslavazada de A.
+¿Reconoces alguna?: ninguna (B tiene el aire de una rapsodia húngara para violonchelo, al estilo de Popper, pero no la identifico)

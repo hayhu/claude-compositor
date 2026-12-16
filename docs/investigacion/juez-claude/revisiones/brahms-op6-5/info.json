@@ -1,0 +1,11 @@
+{
+ "encargo": "lento-violin",
+ "id": "real:brahms-op6-5",
+ "compases_cambiados": [
+  "31",
+  "32",
+  "33"
+ ],
+ "cambios": "Cambios: c. 31–33 (solo la línea del solista). En el original, el solista repetía el Ab5 durante casi tres compases (ligado, en blancas y en redonda con puntillo). La melodía quedaba estancada justo antes de la cadencia final. **c. 31:** tras el D5 se arranca en anacrusa hacia F5–Ab5–G5, siempre con notas del acorde de Bb7 y de los acordes vecinos del piano, de modo que la frase vuelve a avanzar. **c. 32:** retoma la célula rítmica del tema (1½ · ½ · 1 · 1) y sube por grados F5–G5–Ab5–Bb5 sobre el pedal de dominante, lo que crea tensión hacia el clímax. **c. 33:** C6 sobre el acorde de Ab es la nota más aguda de la reexposición y su punto culminante. Desde ahí la línea desciende por Bb5–Ab5 hasta Eb5, con el mismo ritmo temático, y deja preparado el G5–F5 del c. 34, que se mantiene, y el Ab5 final del c. 35.",
+ "intento": 1
+}

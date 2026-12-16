@@ -1,0 +1,98 @@
+{
+ "p01/o1": {
+  "grupo": "lento-6-8-t2-rep",
+  "A": "tema-b",
+  "B": "mend306",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p01/o2": {
+  "grupo": "lento-6-8-t2-rep",
+  "A": "mend306",
+  "B": "tema-b",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p02/o1": {
+  "grupo": "lento-6-8-menor-t2",
+  "A": "tema-d",
+  "B": "mend306",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p02/o2": {
+  "grupo": "lento-6-8-menor-t2",
+  "A": "mend306",
+  "B": "tema-d",
+  "transporte_ancla": {
+   "mel": [
+    -2,
+    -4
+   ],
+   "baj": [
+    -2,
+    -4
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p03/o1": {
+  "grupo": "lento-6-8-menor-t2",
+  "A": "tema-d",
+  "B": "d774",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ },
+ "p03/o2": {
+  "grupo": "lento-6-8-menor-t2",
+  "A": "d774",
+  "B": "tema-d",
+  "transporte_ancla": {
+   "mel": [
+    -4,
+    -6
+   ],
+   "baj": [
+    -4,
+    -6
+   ]
+  },
+  "tonalidad": "re menor"
+ }
+}

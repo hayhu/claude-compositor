@@ -1,0 +1,55 @@
+```json
+{
+  "descripcion": {
+    "A": "Pieza breve en modo menor para instrumento de cuerda (violonchelo) y piano (~01:42). 1) Forma: introducción de piano solo (00:00–00:05), primera exposición del tema A1 con cierre en semicadencia (00:05–00:22), repetición A2 resuelta en tónica (00:22–00:39), sección central B ascendente hasta el clímax (00:39–01:04), puente/retransición de piano solo sin la cuerda (01:04–01:12), reexposición A' casi literal del tema principal (01:12–01:29) y coda breve en registro grave (01:29–01:42); al volver el tema en 01:12 no cambia en notas ni acompañamiento respecto a A2, pero su entrada destaca mucho más gracias al silencio previo de la cuerda. 2) Melodía principal: motivo lírico y melancólico en grado conjunto (bordadura superior de semitono y descenso gradual) con una cima local hacia 00:14/00:31; la cima global llega en la sección B hacia 00:55–00:58 en el registro agudo. 3) Bajo y acompañamiento: el bajo del piano se mueve con dirección armónica clara (pasos diatónicos y cadenciales hacia dominante y tónica, con apoyo sobre dominante en el puente); el acompañamiento pianístico de acordes pausados cambia poco en figuración, salvo en 01:04–01:12 donde el piano pasa a primer plano solo. 4) Contraste: la sección B (00:39) contrasta en registro (parte grave y sube mucho más alto), dirección melódica ascendente y tensión armónica/cromática, pero mantiene el mismo tempo y ritmo base; el puente de piano solo (01:04–01:12) aporta el principal contraste de textura. 5) Clímax: en 00:55–01:01, preparado desde 00:39 mediante un ascenso secuencial por oleadas desde el registro grave hasta la nota más aguda (00:55) y un giro cromático tenso hacia la dominante (00:59–01:01). Composición vs. producción: la producción es claramente sintética/MIDI (cuerda con vibrato algo artificial y piano limpio pero plano en dinámica), igual que en B; la ventaja de A es compositiva, por el respiro textural del puente.",
+    "B": "Misma pieza breve en modo menor para violonchelo y piano (~01:42) con idéntica producción sintética/MIDI, que coincide nota a nota con A en casi todo el recorrido salvo en la retransición (01:04–01:12). 1) Forma: introducción de piano solo (00:00–00:05), tema A1 en semicadencia (00:05–00:22), repetición A2 en tónica (00:22–00:39), sección B ascendente (00:39–01:04), enlace continuo de la cuerda sobre la dominante sin pausa ni solo de piano (01:04–01:12), reexposición A' casi literal (01:12–01:29) y coda grave (01:29–01:42); al volver el tema en 01:12 no cambia respecto a A2 y la llegada resulta menos marcada al no haber habido pausa en la cuerda. 2) Melodía principal: idéntica a A, con su motivo melancólico en grado conjunto, cima local hacia 00:14/00:31 y cima global en 00:55–00:58. 3) Bajo y acompañamiento: el bajo del piano avanza con la misma dirección armónica clara que en A, pero el acompañamiento no cambia de rol tras la introducción y el piano permanece siempre subordinado a la cuerda. 4) Contraste: conserva el contraste de registro, contorno ascendente y tensión armónica de la sección B (00:39–01:01), pero al mantener el mismo pulso, la misma figuración pianística y la cuerda sonando sin interrupción desde 00:05 hasta el final, hay menor contraste de textura que en A. 5) Clímax: idéntico en ubicación (00:55–01:01) y preparación gradual desde 00:39, aunque la bajada posterior continúa en la cuerda sin dar aire antes de la reexposición. Composición vs. producción: producción idéntica a A (limpia y equilibrada, pero mecánicamente uniforme y de timbre sintético); la diferencia respecto a A es estrictamente compositiva en el enlace 01:04–01:12."
+  },
+  "misma_musica": true,
+  "diferencias_oidas": [
+    "01:04–01:12 — En A la cuerda descansa y el piano interpreta solo un puente sobrio y despejado que prepara la reexposición; en B la cuerda no descansa y prolonga una línea melódica descendente continua sobre el acompañamiento del piano hasta enlazar directamente con el regreso del tema en 01:12.",
+    "01:12 — Consecuencia formal: en A la reentrada de la cuerda con el tema principal tras el solo de piano suena más fresca y claramente articulada, mientras que en B el retorno se percibe más continuo y menos contrastado en textura."
+  ],
+  "composicion": {
+    "A": {
+      "memorabilidad": 3,
+      "coherencia_formal": 4,
+      "contraste": 3,
+      "climax": 4,
+      "expresividad": 4,
+      "interes_sostenido": 3
+    },
+    "B": {
+      "memorabilidad": 3,
+      "coherencia_formal": 3,
+      "contraste": 2,
+      "climax": 4,
+      "expresividad": 3,
+      "interes_sostenido": 3
+    }
+  },
+  "evidencia": {
+    "A": [
+      "00:00–00:05 — Introducción de piano solo grave y pausada que establece la tonalidad menor y el carácter solemne.",
+      "00:05–00:39 — Exposición del tema principal en la cuerda (A1 en semicadencia hasta 00:22; repetición A2 resuelta en tónica hasta 00:39) con bajo pianístico direccional.",
+      "00:39–00:55 — Inicio de la sección B en registro grave de la cuerda y ascenso secuencial progresivo que prepara el punto culminante.",
+      "00:55–01:01 — Clímax en el registro agudo de la cuerda, reforzado por una inflexión cromática hacia la dominante (00:59–01:01).",
+      "01:04–01:12 — Silencio de la cuerda y retransición de piano solo que crea contraste textural, diálogo con la introducción y aire antes del regreso.",
+      "01:12–01:42 — Reexposición clara del tema A' (01:12–01:29), sin variación de acompañamiento, seguida de una coda serena en registro grave (01:29–01:42)."
+    ],
+    "B": [
+      "00:00–00:05 — Misma introducción de piano solo que en A.",
+      "00:05–00:39 — Mismas exposiciones A1 (semicadencia) y A2 (tónica) con idéntica melodía, armonía y bajo direccional.",
+      "00:39–01:01 — Misma sección B ascendente desde el grave y mismo clímax en 00:55–01:01 con inflexión cromática a la dominante.",
+      "01:04–01:12 — La cuerda continúa tocando una línea cantabile descendente sobre la dominante en lugar de ceder el paso al piano, manteniendo la misma textura sin respiro desde 00:05.",
+      "01:12–01:42 — Reexposición A' (01:12–01:29) menos delimitada por la continuidad de la cuerda y misma coda grave conclusiva (01:29–01:42)."
+    ]
+  },
+  "produccion": {
+    "A": 2,
+    "B": 2
+  },
+  "mejor_composicion": "A",
+  "confianza": 4,
+  "reconoces_alguna": "ninguna"
+}
+```
