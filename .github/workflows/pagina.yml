@@ -1,0 +1,38 @@
+# Publica pagina/ (con los audios y partituras de ejemplos/) en GitHub Pages.
+# Requisito: Settings → Pages → Source: «GitHub Actions» (en cuentas gratuitas, el repositorio tiene que ser público).
+name: Página para escuchar
+
+on:
+  push:
+    branches: [main]
+    paths: ["pagina/**", "ejemplos/**", ".github/workflows/pagina.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar el sitio
+        run: |
+          mkdir -p _sitio/audio
+          cp pagina/index.html _sitio/
+          cp ejemplos/*.mp3 ejemplos/*.pdf ejemplos/*.png _sitio/audio/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _sitio
+      - id: despliegue
+        uses: actions/deploy-pages@v4

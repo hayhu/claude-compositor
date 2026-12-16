@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude como compositor · escuchar</title>
+<meta name="description" content="Música de cámara escrita por una IA que no oye: partituras en LilyPond, un harness de fases y jueces a ciegas frente a obras reales.">
+<style>
+  :root {
+    --fondo: #faf8f4; --texto: #1f1d1a; --suave: #5f5a52; --linea: #e4dfd6; --acento: #8a3b12; --tarjeta: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --fondo: #171614; --texto: #ece8e1; --suave: #a8a196; --linea: #2f2c28; --acento: #e39a6c; --tarjeta: #1f1e1b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto);
+         font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 2.1rem; line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 1.25rem; margin: 0 0 4px; }
+  p { margin: 0 0 14px; }
+  .entradilla { font-size: 1.12rem; color: var(--suave); }
+  .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .enlaces { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 36px; }
+  .enlaces a { font-size: .9rem; text-decoration: none; color: var(--acento); border: 1px solid var(--linea);
+               padding: 6px 12px; border-radius: 999px; background: var(--tarjeta); }
+  .enlaces a:hover, .enlaces a:focus-visible { border-color: var(--acento); }
+  .pieza { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 10px; padding: 20px 22px;
+           margin: 0 0 18px; }
+  .pieza .meta { font-size: .85rem; color: var(--suave); margin-bottom: 10px; }
+  .pieza audio { width: 100%; margin: 6px 0 10px; }
+  .pieza .pie { font-size: .85rem; }
+  .pieza .pie a { color: var(--acento); }
+  .base { border-style: dashed; }
+  .aviso { font-size: .9rem; color: var(--suave); border-left: 3px solid var(--linea); padding-left: 14px; margin: 30px 0; }
+  img.partitura { width: 100%; border-radius: 6px; border: 1px solid var(--linea); background: #fff; margin: 4px 0 10px; }
+  h2.grupo { font-size: 1rem; text-transform: uppercase; letter-spacing: .06em;
+             color: var(--acento); margin: 34px 0 6px; }
+  .nota { color: var(--suave); font-size: .9rem; }
+  footer { font-size: .8rem; color: var(--suave); margin-top: 40px; }
+  footer a { color: var(--suave); }
+  .en { font-style: italic; color: var(--suave); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Una IA que compone, pero no oye</h1>
+  <p class="entradilla">Trece piezas de cámara escritas por Claude, nota a nota, en partitura. Nada de lo que suena es
+  audio generado por IA ni una grabación: cada MP3 sale de la partitura, interpretada por reglas y sintetizada con
+  instrumentos virtuales en una sala real.</p>
+  <p class="en" lang="en">Thirteen chamber pieces written by Claude as scores. No AI-generated audio and no recordings:
+  every track is rendered from the score.</p>
+
+  <nav class="enlaces sans" aria-label="Enlaces">
+    <a id="enlace-repo" href="../">Repositorio</a>
+    <a id="enlace-como" href="../">Cómo funciona</a>
+    <a id="enlace-resultados" href="../">Resultados y pruebas</a>
+  </nav>
+
+  <h2 class="grupo sans">Lo más reciente: lentas y rápidas</h2>
+  <p class="sans nota">Las últimas versiones del método (m29–m32), compuestas de cero.</p>
+
+  <section class="pieza sans" aria-labelledby="t7">
+    <h2 id="t7">Mar en calma</h2>
+    <div class="meta">Violín y piano · lenta · 2:15</div>
+    <audio controls preload="none" src="audio/07-mar-en-calma.mp3"></audio>
+    <img class="partitura" src="audio/07-mar-en-calma.png" alt="Primera página de Mar en calma: violín arriba y piano abajo, en mi bemol mayor y 4/4">
+    <p>Gana a su versión anterior en los dos órdenes con el juez externo y gana uno de sus cuatro juicios frente a obras reales (pierde con Beethoven, Brahms y Mendelssohn).</p>
+    <div class="pie"><a href="audio/07-mar-en-calma.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t8">
+    <h2 id="t8">Nocturno en re menor</h2>
+    <div class="meta">Violonchelo y piano · lenta · 1:56</div>
+    <audio controls preload="none" src="audio/08-nocturno-en-re-menor.mp3"></audio>
+    <p>Hemiolia en cada cadencia; la melodía, adornada con medida tras oír que la versión anterior tenía demasiados adornos. Aún sin medir con el juez externo.</p>
+    <div class="pie"><a href="audio/08-nocturno-en-re-menor.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t9">
+    <h2 id="t9">Vals del mirador</h2>
+    <div class="meta">Violín y piano · rápida · 1:08</div>
+    <audio controls preload="none" src="audio/09-vals-del-mirador.mp3"></audio>
+    <p>La melodía, escrita con tres figuras que vuelven cerca; en la coda, armónicos del violín. Aún sin medir con el juez externo.</p>
+    <div class="pie"><a href="audio/09-vals-del-mirador.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t10">
+    <h2 id="t10">Allegro brillante</h2>
+    <div class="meta">Violín y piano · rápida · 0:50</div>
+    <audio controls preload="none" src="audio/10-allegro-brillante.mp3"></audio>
+    <p>Rondó: antes del clímax, un silencio general; la cabeza entra ff en la llegada. Elegida a ciegas entre varias particellas de toda la obra.</p>
+    <div class="pie"><a href="audio/10-allegro-brillante.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t11">
+    <h2 id="t11">La carta sin enviar</h2>
+    <div class="meta">Violín y piano · rápida · 0:52</div>
+    <audio controls preload="none" src="audio/11-la-carta-sin-enviar.mp3"></audio>
+    <p>Tarantela: el ostinato del piano cambia en cada sección, del acorde quebrado al galope que sube como contracanto.</p>
+    <div class="pie"><a href="audio/11-la-carta-sin-enviar.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t12">
+    <h2 id="t12">Campanas en la nieve</h2>
+    <div class="meta">Violín y piano · rápida · 1:28</div>
+    <audio controls preload="none" src="audio/12-campanas-en-la-nieve.mp3"></audio>
+    <p>Gavota y musette neoclásica, sin rubato; final plagal con un Si♭ prestado.</p>
+    <div class="pie"><a href="audio/12-campanas-en-la-nieve.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <h2 class="grupo sans">El camino hasta aquí</h2>
+
+  <p class="sans">La <strong>0</strong> es lo que Claude escribió sin el sistema: compárala con cualquiera de las de arriba.</p>
+
+  <section class="pieza base sans" aria-labelledby="t0">
+    <h2 id="t0">0 · Elegía (línea base, sin el sistema)</h2>
+    <div class="meta">Violonchelo y piano · 2:22 · escrita «a pelo», de una vez, sin plan ni comprobaciones</div>
+    <audio controls preload="none" src="audio/00-linea-base-elegia.mp3"></audio>
+    <p>Compila sin errores, pero el piano repite el mismo acorde durante 32 compases y el bajo no se mueve.</p>
+    <div class="pie"><a href="audio/00-linea-base-elegia.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t4">
+    <h2 id="t4">Vals del último baile</h2>
+    <div class="meta">Violín y piano · 2:12</div>
+    <audio controls preload="none" src="audio/04-vals-del-ultimo-baile.mp3"></audio>
+    <p>El tema vuelve tres veces y cada vez cambia algo por debajo; la sección B regresa como clímax en mayor.</p>
+    <div class="pie"><a href="audio/04-vals-del-ultimo-baile.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t1">
+    <h2 id="t1">Romanza «En vela»</h2>
+    <div class="meta">Violín y piano · 2:15</div>
+    <audio controls preload="none" src="audio/01-romanza-en-vela.mp3"></audio>
+    <p>La mejor nota en la primera escucha a ciegas: 4,0 sobre 5, frente a 2,0 y 2,8 de la línea base (un solo oyente).</p>
+    <div class="pie"><a href="audio/01-romanza-en-vela.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t2">
+    <h2 id="t2">Arioso en re</h2>
+    <div class="meta">Violonchelo y piano · 3:04 · a la manera de Bach</div>
+    <audio controls preload="none" src="audio/02-arioso-en-re.mp3"></audio>
+    <p>En una escucha a ciegas entre imitaciones y obras reales, pasó por auténtica.</p>
+    <div class="pie"><a href="audio/02-arioso-en-re.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t5">
+    <h2 id="t5">Nocturno de las dos orillas</h2>
+    <div class="meta">Violonchelo y piano · 2:42</div>
+    <audio controls preload="none" src="audio/05-nocturno-dos-orillas.mp3"></audio>
+    <p>Gana a su primera versión, pero sigue perdiendo frente a Schumann: es la distancia que el proyecto mide.</p>
+    <div class="pie"><a href="audio/05-nocturno-dos-orillas.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t3">
+    <h2 id="t3">Rondó brillante</h2>
+    <div class="meta">Violín y piano · 3:00</div>
+    <audio controls preload="none" src="audio/03-rondo-brillante.mp3"></audio>
+    <p>La primera obra compuesta «de arriba abajo»: todo sale de una célula y de una nota que se reinterpreta hasta el final.</p>
+    <div class="pie"><a href="audio/03-rondo-brillante.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <section class="pieza sans" aria-labelledby="t6">
+    <h2 id="t6">Minueto en re</h2>
+    <div class="meta">Violín y piano · 0:37 · a la manera del Minueto en sol BWV Anh. 114</div>
+    <audio controls preload="none" src="audio/06-minueto-en-re.mp3"></audio>
+    <p>Seis temas candidatos juzgados a ciegas frente a minuetos reales de Bach y Mozart, cinco versiones. No copia el
+    modelo: lo comprueba una herramienta.</p>
+    <div class="pie"><a href="audio/06-minueto-en-re.pdf">Partitura (PDF)</a></div>
+  </section>
+
+  <p class="aviso sans">Cómo se mide sin oír: cada obra se compara a ciegas con obras reales del mismo carácter, con
+  jueces de otra familia de modelos y una escala estadística con intervalos de confianza. Todavía no están al nivel de
+  los maestros, y el repositorio lo cuenta con datos.</p>
+
+  <footer class="sans">
+    Sonido: piano Salamander Grand Piano (Alexander Holm, CC BY 3.0); violín y violonchelo SWAM (Audio Modeling);
+    sala Jack Lyons Concert Hall, OpenAIR, University of York (CC BY 4.0). Créditos completos en el repositorio
+    (<span id="creditos">docs/creditos-sonido.md</span>). Obras: CC BY 4.0.
+  </footer>
+</main>
+<script>
+  // Enlaces al repositorio deducidos de la dirección de GitHub Pages (<cuenta>.github.io/<repo>/).
+  (function () {
+    var cuenta = location.hostname.split(".")[0];
+    var repo = location.pathname.split("/").filter(Boolean)[0];
+    if (!location.hostname.endsWith("github.io") || !repo) return;
+    var base = "https://github.com/" + cuenta + "/" + repo;
+    document.getElementById("enlace-repo").href = base;
+    document.getElementById("enlace-como").href = base + "/blob/main/docs/COMO-FUNCIONA.md";
+    document.getElementById("enlace-resultados").href = base + "/blob/main/docs/RESULTADOS.md";
+    var c = document.getElementById("creditos");
+    c.innerHTML = '<a href="' + base + '/blob/main/docs/creditos-sonido.md">docs/creditos-sonido.md</a>';
+  })();
+</script>
+</body>
+</html>

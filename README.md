@@ -10,7 +10,33 @@ partituras de maestros y 14 obras terminadas.
 🎧 **[Escuchar los ejemplos](ejemplos/README.md)** · 📐 **[Cómo funciona](docs/COMO-FUNCIONA.md)** ·
 🛠️ **[Instalación](docs/INSTALACION.md)** · 🔬 **[Resultados y pruebas](docs/RESULTADOS.md)**
 
-![Primera página del Minueto en re](ejemplos/06-minueto-en-re.png)
+![Primera página de «Mar en calma», romanza para violín y piano (método m30)](ejemplos/07-mar-en-calma.png)
+
+<details>
+<summary><b>In English</b></summary>
+
+**Claude as a composer.** A system in which an LLM (Claude) composes classical chamber music for violin, cello and
+piano by *writing the score* in LilyPond, not by generating audio. Built in four days with Claude Code: 272 commits,
+67 Python tools (~36,000 lines), 128 craft rules calibrated against real works, 76 analyses of masterworks and 14
+finished pieces.
+
+- **The harness supplies craft and verification; the model supplies ideas.** A 12-phase workflow (brief → concept →
+  form → melody-bass duet → theme → texture → writing → critique), each phase with a written artifact and a gate; an
+  analyzer for harmony, voice leading and form; an independent critic subagent; blind judges.
+- **The hard part was measuring, because the model cannot hear.** Every piece is compared blind, in both orders,
+  against real works of the same character, and ranked on a Bradley–Terry scale with confidence intervals. We learned
+  to distrust judges: a Claude judge shared the Claude composer's taste (its rankings ran opposite to an external
+  Gemini judge, ρ = −0.94), and another model passed the easy test but picked "option A" in 24 of 25 close pairs.
+  Every judge now passes a bank of known-answer changes first, and a fixed six-brief exam acts as a regression test
+  for the method.
+- **Results, honestly:** on two slow briefs the distance to the masters went from −3.2 to −1.4 and from −3.1 to −1.1
+  (0 = master level) over six versions of the method. Not at the masters' level yet, and the repo says so with data.
+
+Everything is open: code, scores, audio and the research notebook (in Spanish). Listen:
+[ejemplos/](ejemplos/README.md) · Design: [docs/COMO-FUNCIONA.md](docs/COMO-FUNCIONA.md) · Setup:
+[docs/INSTALACION.md](docs/INSTALACION.md).
+
+</details>
 
 ## Qué es y qué no es
 
