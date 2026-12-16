@@ -27,8 +27,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Montar el sitio
         run: |
-          mkdir -p _sitio/audio
+          mkdir -p _sitio/audio _sitio/en
           cp pagina/index.html _sitio/
+          cp pagina/en/index.html _sitio/en/
           cp ejemplos/*.mp3 ejemplos/*.pdf ejemplos/*.png _sitio/audio/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

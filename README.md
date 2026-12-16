@@ -1,5 +1,7 @@
 # Claude como compositor
 
+> [English version](README.en.md)
+
 **Un sistema en el que una IA compone música clásica para violín, violonchelo y piano escribiendo la partitura, y
 un conjunto de herramientas, subagentes y jueces comprueba si lo que escribe es bueno, porque la IA no oye.**
 
@@ -32,7 +34,8 @@ finished pieces.
 - **Results, honestly:** on two slow briefs the distance to the masters went from −3.2 to −1.4 and from −3.1 to −1.1
   (0 = master level) over six versions of the method. Not at the masters' level yet, and the repo says so with data.
 
-Everything is open: code, scores, audio and the research notebook (in Spanish). Listen:
+Everything is open: code, scores, audio and the research notebook (in Spanish). Full English README:
+[README.en.md](README.en.md) · Listen:
 [ejemplos/](ejemplos/README.md) · Design: [docs/COMO-FUNCIONA.md](docs/COMO-FUNCIONA.md) · Setup:
 [docs/INSTALACION.md](docs/INSTALACION.md).
 
