@@ -9,7 +9,7 @@ Built in four days (13–16 December 2026) with [Claude Code](https://claude.com
 tools (~36,000 lines), 128 craft rules calibrated against real works, 76 analyses of masterwork scores and 14 finished
 pieces.
 
-🎧 **[Listen to the examples](ejemplos/README.md)** · 📐 **[How it works](docs/COMO-FUNCIONA.md)** ·
+▶️ **[Presentation video (48 s)](https://hayhu.github.io/claude-compositor/en/#video)** · 🎧 **[Listen to the examples](https://hayhu.github.io/claude-compositor/en/)** ([audio and scores](ejemplos/README.md)) · 📐 **[How it works](docs/COMO-FUNCIONA.md)** ·
 🛠️ **[Installation](docs/INSTALACION.md)** · 🔬 **[Results and tests](docs/RESULTADOS.md)** (documents in Spanish)
 
 ![First page of «Mar en calma» (Calm sea), romance for violin and piano (method m30)](ejemplos/07-mar-en-calma.png)

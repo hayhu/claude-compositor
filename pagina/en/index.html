@@ -33,6 +33,10 @@
   .pieza .pie a { color: var(--acento); }
   .base { border-style: dashed; }
   .aviso { font-size: .9rem; color: var(--suave); border-left: 3px solid var(--linea); padding-left: 14px; margin: 30px 0; }
+  .video { margin: 0 0 30px; }
+  .video video { width: 100%; max-width: 480px; display: block; margin: 0 auto; border-radius: 10px;
+                 border: 1px solid var(--linea); background: #0e0d0c; aspect-ratio: 4 / 5; }
+  .video p { text-align: center; font-size: .85rem; color: var(--suave); margin: 8px 0 0; }
   img.partitura { width: 100%; border-radius: 6px; border: 1px solid var(--linea); background: #fff; margin: 4px 0 10px; }
   h2.grupo { font-size: 1rem; text-transform: uppercase; letter-spacing: .06em;
              color: var(--acento); margin: 34px 0 6px; }
@@ -55,6 +59,12 @@
     <a id="enlace-resultados" href="../../">Results and tests (Spanish)</a>
     <a href="../" lang="es">Español</a>
   </nav>
+
+  <figure class="video sans" id="video">
+    <video controls preload="none" playsinline poster="../audio/presentacion-en.jpg" src="../audio/presentacion-en.mp4"
+           aria-label="Presentation video of the project"></video>
+    <p>Presentation video · 48 s · with the «Allegro brillante» as soundtrack</p>
+  </figure>
 
   <h2 class="grupo sans">Latest: slow and fast</h2>
   <p class="sans nota">The latest versions of the method (m29–m32), composed from scratch.</p>

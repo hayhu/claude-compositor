@@ -6,6 +6,10 @@ LilyPond de la obra: no hay audio generado por IA ni grabación humana. El MIDI 
 modelados), el piano con el Salamander Grand Piano, en una sala real por convolución. Créditos del sonido en
 [docs/creditos-sonido.md](../docs/creditos-sonido.md) y dentro de cada MP3.
 
+▶️ **Vídeo de presentación del proyecto (48 s):** [en la página](https://hayhu.github.io/claude-compositor/#video), o el fichero: [presentacion.mp4](presentacion.mp4) · [en inglés](presentacion-en.mp4).
+
+🎧 Para escuchar las piezas sin descargar nada: [la página para escuchar](https://hayhu.github.io/claude-compositor/).
+
 > GitHub no reproduce el MP3 en la página: ábrelo y pulsa «View raw» (o descárgalo).
 
 Las notas de cada obra (su plan, la crítica y los juicios) están en `obras/<fecha>-<nombre>/`.

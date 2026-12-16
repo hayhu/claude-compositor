@@ -27,7 +27,7 @@ jobs:
           mkdir -p _sitio/audio _sitio/en
           cp pagina/index.html _sitio/
           cp pagina/en/index.html _sitio/en/
-          cp ejemplos/*.mp3 ejemplos/*.pdf ejemplos/*.png _sitio/audio/
+          cp ejemplos/*.mp3 ejemplos/*.mp4 ejemplos/*.pdf ejemplos/*.png ejemplos/*.jpg _sitio/audio/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

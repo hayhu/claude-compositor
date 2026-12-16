@@ -9,7 +9,7 @@ Construido en cuatro días (13–16 de diciembre de 2026) con [Claude Code](http
 commits, 67 herramientas en Python (~36 000 líneas), 128 reglas de oficio calibradas con obras reales, 76 análisis de
 partituras de maestros y 14 obras terminadas.
 
-🎧 **[Escuchar los ejemplos](ejemplos/README.md)** · 📐 **[Cómo funciona](docs/COMO-FUNCIONA.md)** ·
+▶️ **[Vídeo de presentación (48 s)](https://hayhu.github.io/claude-compositor/#video)** · 🎧 **[Escuchar los ejemplos](https://hayhu.github.io/claude-compositor/)** ([audios y partituras](ejemplos/README.md)) · 📐 **[Cómo funciona](docs/COMO-FUNCIONA.md)** ·
 🛠️ **[Instalación](docs/INSTALACION.md)** · 🔬 **[Resultados y pruebas](docs/RESULTADOS.md)**
 
 ![Primera página de «Mar en calma», romanza para violín y piano (método m30)](ejemplos/07-mar-en-calma.png)
