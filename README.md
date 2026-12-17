@@ -5,7 +5,7 @@
 **Un sistema en el que una IA compone música clásica para violín, violonchelo y piano escribiendo la partitura, y
 un conjunto de herramientas, subagentes y jueces comprueba si lo que escribe es bueno, porque la IA no oye.**
 
-Construido en cuatro días (13–16 de diciembre de 2026) con [Claude Code](https://claude.com/claude-code): 272
+Construido el fin de semana del 19 y 20 de diciembre de 2026 con [Claude Code](https://claude.com/claude-code): 272
 commits, 67 herramientas en Python (~36 000 líneas), 128 reglas de oficio calibradas con obras reales, 76 análisis de
 partituras de maestros y 14 obras terminadas.
 
@@ -18,7 +18,7 @@ partituras de maestros y 14 obras terminadas.
 <summary><b>In English</b></summary>
 
 **Claude as a composer.** A system in which an LLM (Claude) composes classical chamber music for violin, cello and
-piano by *writing the score* in LilyPond, not by generating audio. Built in four days with Claude Code: 272 commits,
+piano by *writing the score* in LilyPond, not by generating audio. Built over one weekend (19–20 December 2026) with Claude Code: 272 commits,
 67 Python tools (~36,000 lines), 128 craft rules calibrated against real works, 76 analyses of masterworks and 14
 finished pieces.
 

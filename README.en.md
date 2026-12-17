@@ -5,7 +5,7 @@
 **A system in which an AI composes classical music for violin, cello and piano by writing the score, while a set of
 tools, subagents and judges checks whether what it writes is any good, because the AI can't hear.**
 
-Built in four days (13–16 December 2026) with [Claude Code](https://claude.com/claude-code): 272 commits, 67 Python
+Built over the weekend of 19–20 December 2026 with [Claude Code](https://claude.com/claude-code): 272 commits, 67 Python
 tools (~36,000 lines), 128 craft rules calibrated against real works, 76 analyses of masterwork scores and 14 finished
 pieces.
 
